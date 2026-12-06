@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-housework-actions",
+  "type": "teaching",
+  "title": "按物品状态，计划擦干、倒空和整理衣物",
+  "description": "按虚构居家物品卡区分扫、擦、弄干、湿、倒空、装满、折叠、熨烫、悬挂和修理。wet与dry的状态相反，empty与fill的动作相反；选择合理的桌面或衣物整理计划。",
+  "contextDefaults": { "task": null },
+  "words": [
+    {
+      "id": "word-sweep",
+      "english": "sweep",
+      "translation": "扫；打扫",
+      "example": "Sweep the kitchen, then wipe the table.",
+      "exampleTranslation": "扫厨房，再擦桌子。"
+    },
+    {
+      "id": "word-wipe",
+      "english": "wipe",
+      "translation": "擦；擦拭",
+      "example": "Sweep the kitchen, then wipe the table. I will wipe the table and dry it. I'm going to wipe the table and dry it. I plan to wipe the table and dry it.",
+      "exampleTranslation": "扫厨房，再擦桌子。 我会擦桌子并把它弄干。 我会擦桌子并把它弄干。 我会擦桌子并把它弄干。"
+    },
+    {
+      "id": "word-dry",
+      "english": "dry",
+      "translation": "弄干；干的",
+      "example": "The shirt is wet. Please dry it.",
+      "exampleTranslation": "衬衫是湿的。请把它弄干。"
+    },
+    {
+      "id": "word-wet",
+      "english": "wet",
+      "translation": "湿的；弄湿",
+      "example": "The shirt is wet. Please dry it.",
+      "exampleTranslation": "衬衫是湿的。请把它弄干。"
+    },
+    {
+      "id": "word-empty",
+      "english": "empty",
+      "translation": "倒空；空的",
+      "example": "Empty this bucket, then fill it with water.",
+      "exampleTranslation": "倒空这个桶，再把它装满水。"
+    },
+    {
+      "id": "word-fill",
+      "english": "fill",
+      "translation": "装满；填满",
+      "example": "Empty this bucket, then fill it with water.",
+      "exampleTranslation": "倒空这个桶，再把它装满水。"
+    },
+    {
+      "id": "word-fold",
+      "english": "fold",
+      "translation": "折叠",
+      "example": "Fold the towels, then iron the shirt. I will iron the shirts and hang them. I'm going to iron the shirts and hang them. I plan to iron the shirts and hang them.",
+      "exampleTranslation": "折叠毛巾，再熨烫衬衫。 我会熨烫衬衫并挂好它们。 我会熨烫衬衫并挂好它们。 我会熨烫衬衫并挂好它们。"
+    },
+    {
+      "id": "word-iron",
+      "english": "iron",
+      "translation": "熨；熨烫",
+      "example": "Fold the towels, then iron the shirt.",
+      "exampleTranslation": "折叠毛巾，再熨烫衬衫。"
+    },
+    {
+      "id": "word-hang",
+      "english": "hang",
+      "translation": "挂；悬挂",
+      "example": "Hang the coat, then fix the chair.",
+      "exampleTranslation": "挂好外套，再修理椅子。"
+    },
+    {
+      "id": "word-fix",
+      "english": "fix",
+      "translation": "修理；修好",
+      "example": "Hang the coat, then fix the chair.",
+      "exampleTranslation": "挂好外套，再修理椅子。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please wipe the wet table.",
+      "exampleTranslation": "请擦这张湿桌子。"
+    },
+    {
+      "id": "word-kitchen",
+      "english": "kitchen",
+      "translation": "厨房",
+      "example": "Sweep this kitchen.",
+      "exampleTranslation": "扫这间厨房。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "This table is wet.",
+      "exampleTranslation": "这张桌子是湿的。"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "The shirt is dry now on card D.",
+      "exampleTranslation": "D卡写着衬衫现在是干的。"
+    },
+    {
+      "id": "word-towel",
+      "english": "towel",
+      "translation": "毛巾",
+      "example": "Fold the dry towels.",
+      "exampleTranslation": "折叠干毛巾。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "Fill the bucket with water.",
+      "exampleTranslation": "把桶装满水。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-housework-actions-first",
+      "title": "扫擦与干湿状态",
+      "wordIds": ["word-sweep", "word-wipe", "word-dry", "word-wet", "word-empty"]
+    },
+    {
+      "id": "group-housework-actions-second",
+      "title": "倒空、装满与衣物动作",
+      "wordIds": ["word-fill", "word-fold", "word-iron", "word-hang", "word-fix"]
+    },
+    {
+      "id": "group-housework-actions-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-kitchen", "word-table", "word-shirt", "word-towel", "word-water"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "task",
+      "title": "本次家务计划",
+      "values": { "table": "擦桌并弄干", "shirts": "折叠并挂好干衬衫" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-housework-actions-teach-1",
+      "kind": "teach",
+      "title": "扫擦与干湿状态",
+      "prompt": "虚构户型有厨房地面、湿桌面、湿衬衫、装水的桶、已干的毛巾、外套和待修椅子。动作卡A扫厨房后擦桌，B把湿衬衫弄干，C倒空这只桶再装水，D折干毛巾再熨衬衫，E挂外套再修椅子。活动只说语言材料中的计划，不说明实际修理、用电或熨烫操作规则。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-housework-actions-first"
+    },
+    {
+      "id": "unit-housework-actions-teach-2",
+      "kind": "teach",
+      "title": "倒空、装满与衣物动作",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-housework-actions-second"
+    },
+    {
+      "id": "unit-housework-actions-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-housework-actions-support"
+    },
+    {
+      "id": "unit-housework-actions-recognize-1",
+      "kind": "recognize",
+      "title": "区分扫地与擦桌",
+      "prompt": "A卡分别安排厨房地面与桌面的清洁。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-sweep",
+        "word-wipe",
+        "word-kitchen",
+        "word-table",
+        "word-dry",
+        "word-wet",
+        "word-please",
+        "word-shirt"
+      ],
+      "speaker": "模拟居家搭档 Lin",
+      "line": "Sweep the kitchen, then wipe the table.",
+      "lineTranslation": "扫厨房，再擦桌子。",
+      "options": [
+        {
+          "id": "unit-housework-actions-recognize-1-yes",
+          "english": "Sweep the kitchen, then wipe the table.",
+          "translation": "扫厨房，再擦桌子。",
+          "wordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-housework-actions-recognize-1-other",
+          "english": "The shirt is wet. Please dry it.",
+          "translation": "衬衫是湿的。请把它弄干。",
+          "wordIds": ["word-dry", "word-wet", "word-please", "word-shirt"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-housework-actions-recognize-2",
+      "kind": "recognize",
+      "title": "分清湿的状态和弄干动作",
+      "prompt": "B卡衬衫当前湿，dry在请求中表示把它弄干。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-dry",
+        "word-wet",
+        "word-please",
+        "word-shirt",
+        "word-empty",
+        "word-fill",
+        "word-water"
+      ],
+      "speaker": "模拟居家搭档 Lin",
+      "line": "The shirt is wet. Please dry it.",
+      "lineTranslation": "衬衫是湿的。请把它弄干。",
+      "options": [
+        {
+          "id": "unit-housework-actions-recognize-2-yes",
+          "english": "The shirt is wet. Please dry it.",
+          "translation": "衬衫是湿的。请把它弄干。",
+          "wordIds": ["word-dry", "word-wet", "word-please", "word-shirt"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-housework-actions-recognize-2-other",
+          "english": "Empty this bucket, then fill it with water.",
+          "translation": "倒空这个桶，再把它装满水。",
+          "wordIds": ["word-empty", "word-fill", "word-water"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-housework-actions-recognize-3",
+      "kind": "recognize",
+      "title": "区分倒空与装满",
+      "prompt": "C卡同一只桶先倒空再装水，两个动作不混为一谈。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-empty",
+        "word-fill",
+        "word-water",
+        "word-fold",
+        "word-iron",
+        "word-shirt",
+        "word-towel"
+      ],
+      "speaker": "模拟居家搭档 Lin",
+      "line": "Empty this bucket, then fill it with water.",
+      "lineTranslation": "倒空这个桶，再把它装满水。",
+      "options": [
+        {
+          "id": "unit-housework-actions-recognize-3-yes",
+          "english": "Empty this bucket, then fill it with water.",
+          "translation": "倒空这个桶，再把它装满水。",
+          "wordIds": ["word-empty", "word-fill", "word-water"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-housework-actions-recognize-3-other",
+          "english": "Fold the towels, then iron the shirt.",
+          "translation": "折叠毛巾，再熨烫衬衫。",
+          "wordIds": ["word-fold", "word-iron", "word-shirt", "word-towel"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-housework-actions-recognize-4",
+      "kind": "recognize",
+      "title": "分清折叠与熨烫",
+      "prompt": "D卡用已干的毛巾作折叠对象，再列衬衫熨烫动作。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-fold", "word-iron", "word-shirt", "word-towel", "word-hang", "word-fix"],
+      "speaker": "模拟居家搭档 Lin",
+      "line": "Fold the towels, then iron the shirt.",
+      "lineTranslation": "折叠毛巾，再熨烫衬衫。",
+      "options": [
+        {
+          "id": "unit-housework-actions-recognize-4-yes",
+          "english": "Fold the towels, then iron the shirt.",
+          "translation": "折叠毛巾，再熨烫衬衫。",
+          "wordIds": ["word-fold", "word-iron", "word-shirt", "word-towel"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-housework-actions-recognize-4-other",
+          "english": "Hang the coat, then fix the chair.",
+          "translation": "挂好外套，再修理椅子。",
+          "wordIds": ["word-hang", "word-fix"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-housework-actions-recognize-5",
+      "kind": "recognize",
+      "title": "读悬挂与修理计划",
+      "prompt": "E卡给出外套与待修椅子，动作对象不同。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-hang", "word-fix", "word-sweep", "word-wipe", "word-kitchen", "word-table"],
+      "speaker": "模拟居家搭档 Lin",
+      "line": "Hang the coat, then fix the chair.",
+      "lineTranslation": "挂好外套，再修理椅子。",
+      "options": [
+        {
+          "id": "unit-housework-actions-recognize-5-yes",
+          "english": "Hang the coat, then fix the chair.",
+          "translation": "挂好外套，再修理椅子。",
+          "wordIds": ["word-hang", "word-fix"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-housework-actions-recognize-5-other",
+          "english": "Sweep the kitchen, then wipe the table.",
+          "translation": "扫厨房，再擦桌子。",
+          "wordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-housework-actions-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“扫厨房，再擦桌子。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+      "tokens": ["Sweep", "the", "kitchen,", "then", "wipe", "the", "table."],
+      "options": [
+        {
+          "id": "unit-housework-actions-order-answer",
+          "english": "Sweep the kitchen, then wipe the table.",
+          "translation": "扫厨房，再擦桌子。",
+          "wordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Sweep the kitchen, then wipe the table."]
+        }
+      ]
+    },
+    {
+      "id": "unit-housework-actions-choice",
+      "kind": "choice",
+      "title": "本次家务计划",
+      "prompt": "桌面卡显示湿桌需要擦后弄干；衣物卡显示干衬衫可熨烫后挂好。选择一个有对应物品的计划。",
+      "requiresWordIds": [
+        "word-wipe",
+        "word-dry",
+        "word-table",
+        "word-fold",
+        "word-hang",
+        "word-shirt",
+        "word-iron"
+      ],
+      "options": [
+        {
+          "id": "unit-housework-actions-choose-table",
+          "english": "I will wipe the table and dry it.",
+          "translation": "我会擦桌子并把它弄干。",
+          "wordIds": ["word-wipe", "word-dry", "word-table"],
+          "acceptable": true,
+          "feedback": "你选择了擦桌并弄干。接下来用这一项做完整表达。",
+          "effects": { "task": "table" }
+        },
+        {
+          "id": "unit-housework-actions-choose-shirts",
+          "english": "I will iron the shirts and hang them.",
+          "translation": "我会熨烫衬衫并挂好它们。",
+          "wordIds": ["word-iron", "word-hang", "word-shirt"],
+          "acceptable": true,
+          "feedback": "你选择了折叠并挂好干衬衫。接下来用这一项做完整表达。",
+          "effects": { "task": "shirts" }
+        }
+      ]
+    },
+    {
+      "id": "unit-housework-actions-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按物品状态说出计划。",
+      "requiresWordIds": [
+        "word-wipe",
+        "word-dry",
+        "word-table",
+        "word-fold",
+        "word-hang",
+        "word-shirt",
+        "word-iron"
+      ],
+      "speaker": "模拟居家搭档 Lin",
+      "line": "What is your next housework task?",
+      "lineTranslation": "你接下来的家务任务是什么？",
+      "cases": [
+        {
+          "when": { "task": "table" },
+          "prompt": "按物品状态说出计划。",
+          "options": [
+            {
+              "id": "unit-housework-actions-express-table",
+              "english": "I will wipe the table and dry it.",
+              "translation": "我会擦桌子并把它弄干。",
+              "wordIds": ["word-wipe", "word-dry", "word-table"],
+              "acceptable": true,
+              "feedback": "你计划擦湿桌并弄干。",
+              "accepted": [
+                "I will wipe the table and dry it.",
+                "I'm going to wipe the table and dry it.",
+                "I plan to wipe the table and dry it."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "task": "shirts" },
+          "prompt": "按物品状态说出计划。",
+          "options": [
+            {
+              "id": "unit-housework-actions-express-shirts",
+              "english": "I will iron the shirts and hang them.",
+              "translation": "我会熨烫衬衫并挂好它们。",
+              "wordIds": ["word-iron", "word-hang", "word-shirt"],
+              "acceptable": true,
+              "feedback": "你计划折叠并挂好卡片中的干衬衫。",
+              "accepted": [
+                "I will iron the shirts and hang them.",
+                "I'm going to iron the shirts and hang them.",
+                "I plan to iron the shirts and hang them."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What is your next housework task?",
+        "replyTranslation": "你接下来的家务任务是什么？"
+      }
+    },
+    {
+      "id": "unit-housework-actions-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "task": "table" },
+          "prompt": "你计划擦湿桌并弄干， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-housework-actions-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-housework-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "task": "shirts" },
+          "prompt": "你计划折叠并挂好卡片中的干衬衫， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-housework-actions-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-housework-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构居家物品卡区分扫、擦、弄干、湿、倒空、装满、折叠、熨烫、悬挂和修理。wet与dry的状态相反，empty与fill的动作相反；选择合理的桌面或衣物整理计划。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 86,
+    "theme": "home"
+  }
+}

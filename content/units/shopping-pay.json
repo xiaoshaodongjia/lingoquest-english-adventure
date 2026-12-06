@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-shopping-pay",
+  "type": "teaching",
+  "title": "换一件衬衫，再付款并要收据",
+  "description": "在模拟商店觉得50元衬衫偏贵，请求看另一件，确认另一件每件10元后买一件。选择现金或刷卡：现金给20元并按明确资料找10元；刷卡没有现金找零。付款回复后再请求收据。",
+  "contextDefaults": {
+    "payment": null
+  },
+  "words": [
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "This shirt is expensive.",
+      "exampleTranslation": "这件衬衫很贵。"
+    },
+    {
+      "id": "word-expensive",
+      "english": "expensive",
+      "translation": "贵的；昂贵的",
+      "example": "This shirt is expensive.",
+      "exampleTranslation": "这件衬衫很贵。"
+    },
+    {
+      "id": "word-cheap",
+      "english": "cheap",
+      "translation": "便宜的",
+      "example": "The other shirt is cheap.",
+      "exampleTranslation": "另一件衬衫便宜。"
+    },
+    {
+      "id": "word-price",
+      "english": "price",
+      "translation": "价格",
+      "example": "What is the price of this shirt?",
+      "exampleTranslation": "这件衬衫的价格是多少？"
+    },
+    {
+      "id": "word-prefer",
+      "english": "prefer",
+      "translation": "更喜欢；更想要",
+      "example": "I prefer another shirt.",
+      "exampleTranslation": "我更想要另一件衬衫。"
+    },
+    {
+      "id": "word-another",
+      "english": "another",
+      "translation": "另一个；再一个",
+      "example": "Could I see another shirt, please? Can I see another shirt, please? I'd like to see another shirt, please. May I see another shirt, please?",
+      "exampleTranslation": "可以给我看看另一件衬衫吗？ 可以让我看看另一件衬衫吗？ 我想看看另一件衬衫，谢谢。 我可以看看另一件衬衫吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like to buy this shirt, please.",
+      "exampleTranslation": "我想买这件衬衫，谢谢。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have a receipt, please?",
+      "exampleTranslation": "可以请你给我一张收据吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I see another shirt, please?",
+      "exampleTranslation": "可以给我看看另一件衬衫吗？"
+    },
+    {
+      "id": "word-buy",
+      "english": "buy",
+      "translation": "买；购买",
+      "example": "I'd like to buy this shirt, please.",
+      "exampleTranslation": "我想买这件衬衫，谢谢。"
+    },
+    {
+      "id": "word-cost",
+      "english": "cost",
+      "translation": "花费；价钱为",
+      "example": "This shirt costs 10 yuan. How much does this shirt cost? What does this shirt cost? What is the price of this shirt? How much is this shirt?",
+      "exampleTranslation": "这件衬衫价格是10元。 这件衬衫多少钱？ 这件衬衫价钱是多少？ 这件衬衫的价格是多少？ 这件衬衫多少钱？"
+    },
+    {
+      "id": "word-each",
+      "english": "each",
+      "translation": "每个；各自",
+      "example": "These shirts cost 10 yuan each.",
+      "exampleTranslation": "这些衬衫每件10元。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "This shirt costs ten yuan.",
+      "exampleTranslation": "这件衬衫价格是十元。"
+    },
+    {
+      "id": "word-shop",
+      "english": "shop",
+      "translation": "商店",
+      "example": "This shop has shirts.",
+      "exampleTranslation": "这家商店有衬衫。"
+    },
+    {
+      "id": "word-pay",
+      "english": "pay",
+      "translation": "付款；支付",
+      "example": "You can pay in cash or by card.",
+      "exampleTranslation": "你可以用现金或银行卡付款。"
+    },
+    {
+      "id": "word-change",
+      "english": "change",
+      "translation": "找零；零钱",
+      "example": "Here is 10 yuan in change. No cash change is needed for this card payment.",
+      "exampleTranslation": "这是找给你的10元零钱。这次刷卡付款不需要现金找零。"
+    },
+    {
+      "id": "word-receipt",
+      "english": "receipt",
+      "translation": "收据",
+      "example": "Can I have a receipt, please? Could I have a receipt, please? I'd like a receipt, please. May I have a receipt, please?",
+      "exampleTranslation": "可以请你给我一张收据吗？ 可以给我一张收据吗？ 我想要一张收据，谢谢。 可以请你给我一张收据吗？"
+    },
+    {
+      "id": "word-cash",
+      "english": "cash",
+      "translation": "现金",
+      "example": "I'll pay in cash. Here is 20 yuan. I'd like to pay in cash. Here is 20 yuan. I want to pay in cash. Here is 20 yuan. Here is 20 yuan. I'll pay in cash.",
+      "exampleTranslation": "我会用现金付款。这是20元。 我想用现金付款。这是20元。 我想用现金付款。这是20元。 这是20元。我会用现金付款。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "I'll pay by card. I'd like to pay by card. I'd like to use my card, please. I'm paying by card.",
+      "exampleTranslation": "我会刷卡付款。 我想刷卡付款。 我想用我的银行卡付款，谢谢。 我用银行卡付款。"
+    },
+    {
+      "id": "word-money",
+      "english": "money",
+      "translation": "钱",
+      "example": "I have enough money for this shirt.",
+      "exampleTranslation": "我的钱够买这件衬衫。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "Here is 20 yuan.",
+      "exampleTranslation": "这是20元。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-shopping-pay-comparison",
+      "title": "偏贵、偏好与另一件衬衫",
+      "wordIds": [
+        "word-shirt",
+        "word-expensive",
+        "word-cheap",
+        "word-price",
+        "word-prefer",
+        "word-another",
+        "word-like",
+        "word-have",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-shopping-pay-prices",
+      "title": "买一件与每件价格",
+      "wordIds": ["word-buy", "word-cost", "word-each", "word-ten", "word-shop"]
+    },
+    {
+      "id": "group-shopping-pay-payment",
+      "title": "付款、现金找零和收据",
+      "wordIds": [
+        "word-pay",
+        "word-change",
+        "word-receipt",
+        "word-cash",
+        "word-card",
+        "word-money",
+        "word-here"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "payment",
+      "title": "本次模拟付款方式",
+      "values": {
+        "cash": "现金：衬衫10元，给20元，明确找10元",
+        "card": "刷卡：衬衫10元，没有现金找零"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-shopping-pay-teach-comparison",
+      "kind": "teach",
+      "title": "先看偏贵和想看另一件的词句",
+      "prompt": "你在模拟商店看到一件标价50元的衬衫，按本次购物资料觉得它偏贵。expensive 是贵，cheap 是便宜；prefer 是更喜欢或更想要，another 是另一件。先看完整偏好句和看另一件的请求。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-pay-comparison"
+    },
+    {
+      "id": "unit-shopping-pay-recognize-expensive",
+      "kind": "recognize",
+      "title": "认出偏贵的衬衫",
+      "prompt": "这件50元衬衫在本次资料里被认为偏贵。选出表示“贵”的词。",
+      "requiresWordIds": ["word-expensive", "word-cheap", "word-price"],
+      "speaker": "店员",
+      "line": "This shirt is expensive.",
+      "lineTranslation": "这件衬衫很贵。",
+      "options": [
+        {
+          "id": "pay-recognize-expensive",
+          "english": "expensive",
+          "translation": "贵的",
+          "wordIds": ["word-expensive"],
+          "acceptable": true,
+          "feedback": "expensive 是贵的；本次你希望看看另一件。"
+        },
+        {
+          "id": "pay-expensive-cheap",
+          "english": "cheap",
+          "translation": "便宜的",
+          "wordIds": ["word-cheap"],
+          "acceptable": false,
+          "feedback": "cheap 是便宜的，和本次偏贵的资料不一致。"
+        },
+        {
+          "id": "pay-expensive-price",
+          "english": "price",
+          "translation": "价格",
+          "wordIds": ["word-price"],
+          "acceptable": false,
+          "feedback": "price 是价格这个名词，不表示贵。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-order-prefer",
+      "kind": "order",
+      "title": "拼出更想要另一件衬衫的整句",
+      "prompt": "用三个词块说明“我更想要另一件衬衫”。接下来再向店员提出看另一件的请求。",
+      "requiresWordIds": ["word-prefer", "word-another", "word-shirt"],
+      "tokens": ["I", "prefer", "another shirt"],
+      "options": [
+        {
+          "id": "pay-order-prefer",
+          "english": "I prefer another shirt.",
+          "translation": "我更想要另一件衬衫。",
+          "wordIds": ["word-prefer", "word-another", "word-shirt"],
+          "acceptable": true,
+          "feedback": "你说明了更想要另一件衬衫的偏好；还没有收到另一件或付款。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-express-another",
+      "kind": "express",
+      "title": "自己请求看看另一件",
+      "prompt": "你想继续看看另一件衬衫，自己提出这个请求。这里只请求看另一件，不表示已经付款。",
+      "requiresWordIds": ["word-another", "word-shirt", "word-like", "word-please"],
+      "speaker": "店员",
+      "line": "Would you like to see another shirt?",
+      "lineTranslation": "你想看看另一件衬衫吗？",
+      "options": [
+        {
+          "id": "pay-express-another",
+          "english": "Could I see another shirt, please?",
+          "translation": "可以给我看看另一件衬衫吗？",
+          "wordIds": ["word-another", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "店员明确模拟回复：“Here is another shirt.”——这里是另一件衬衫。你现在看到这件替代衬衫，下一步会看价格资料并再次询价。",
+          "accepted": [
+            "Can I see another shirt, please?",
+            "I'd like to see another shirt, please.",
+            "May I see another shirt, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-teach-prices",
+      "kind": "teach",
+      "title": "再看买一件、价钱和每件的说法",
+      "prompt": "情境已给出另一件衬衫。新价格牌明确写着：这一组衬衫每件10元，你本次只买一件。costs 10 yuan 是价钱为10元，each 表示每件；数字直接给定，不需要算钱。先看完整询价和购买句。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-pay-prices"
+    },
+    {
+      "id": "unit-shopping-pay-recognize-each",
+      "kind": "recognize",
+      "title": "认出每件的 each",
+      "prompt": "店员说这一组衬衫每件10元。选出表示“每件”的词。",
+      "requiresWordIds": ["word-each", "word-ten", "word-price", "word-cost"],
+      "speaker": "店员",
+      "line": "These shirts cost 10 yuan each.",
+      "lineTranslation": "这些衬衫每件10元。",
+      "options": [
+        {
+          "id": "pay-recognize-each",
+          "english": "each",
+          "translation": "每件；每个",
+          "wordIds": ["word-each"],
+          "acceptable": true,
+          "feedback": "each 表示每件：本次每件衬衫10元。"
+        },
+        {
+          "id": "pay-each-ten",
+          "english": "ten",
+          "translation": "十",
+          "wordIds": ["word-ten"],
+          "acceptable": false,
+          "feedback": "ten 是十，不是每件。"
+        },
+        {
+          "id": "pay-each-price",
+          "english": "price",
+          "translation": "价格",
+          "wordIds": ["word-price"],
+          "acceptable": false,
+          "feedback": "price 是价格；表示每件的是 each。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-express-cost",
+      "kind": "express",
+      "title": "自己再次确认这件衬衫多少钱",
+      "prompt": "你已经看过本次10元价格牌，现在自己向店员再次确认这件替代衬衫的价钱。询价不会被记录成付款。",
+      "requiresWordIds": ["word-cost", "word-price", "word-shirt"],
+      "speaker": "店员",
+      "line": "Do you want to check the price of this shirt?",
+      "lineTranslation": "你想确认这件衬衫的价格吗？",
+      "options": [
+        {
+          "id": "pay-express-cost",
+          "english": "How much does this shirt cost?",
+          "translation": "这件衬衫多少钱？",
+          "wordIds": ["word-cost", "word-shirt"],
+          "acceptable": true,
+          "feedback": "店员明确模拟回复：“This shirt costs 10 yuan. These shirts cost 10 yuan each.”——这件衬衫10元，这组衬衫每件10元。现在已确认价钱，尚未付款。",
+          "accepted": [
+            "What does this shirt cost?",
+            "What is the price of this shirt?",
+            "How much is this shirt?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-order-buy",
+      "kind": "order",
+      "title": "拼出买这件衬衫的整句",
+      "prompt": "你已得到店员明确的10元报价，决定买这一件替代衬衫。先拼出购买请求，下一步才选付款方式。",
+      "requiresWordIds": ["word-buy", "word-like", "word-shirt", "word-please"],
+      "tokens": ["I'd like to buy", "this shirt", "please"],
+      "options": [
+        {
+          "id": "pay-order-buy",
+          "english": "I'd like to buy this shirt, please.",
+          "translation": "我想买这件衬衫，谢谢。",
+          "wordIds": ["word-buy", "word-like", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你提出了购买这一件10元衬衫的请求，还没有完成模拟付款。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-teach-payment",
+      "kind": "teach",
+      "title": "最后看两种付款、找零和收据",
+      "prompt": "本次只买这一件10元衬衫。现金资料直接规定：给店员20元，找回10元；刷卡则支付10元，没有现金找零。pay 是付款，change 在这里是找零，receipt 是收据。先看两种付款和收据请求的完整句子。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-pay-payment"
+    },
+    {
+      "id": "unit-shopping-pay-choose-payment",
+      "kind": "choice",
+      "title": "本次想用现金还是银行卡",
+      "prompt": "两种付款方式都可选。此页只登记付款方式意愿，下一页自己表达后，店员才给明确的模拟付款回复。",
+      "requiresWordIds": ["word-pay", "word-cash", "word-card", "word-like"],
+      "speaker": "店员",
+      "line": "You can pay in cash or by card.",
+      "lineTranslation": "你可以用现金或银行卡付款。",
+      "options": [
+        {
+          "id": "pay-choose-cash",
+          "english": "I'd like to pay in cash.",
+          "translation": "我想用现金付款。",
+          "wordIds": ["word-pay", "word-cash", "word-like"],
+          "acceptable": true,
+          "feedback": "你选择现金。下一步按已给资料表达给20元的付款。",
+          "effects": {
+            "payment": "cash"
+          }
+        },
+        {
+          "id": "pay-choose-card",
+          "english": "I'd like to pay by card.",
+          "translation": "我想刷卡付款。",
+          "wordIds": ["word-pay", "word-card", "word-like"],
+          "acceptable": true,
+          "feedback": "你选择刷卡。下一步表达银行卡付款。",
+          "effects": {
+            "payment": "card"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "Do you accept cash and cards?",
+        "translation": "你们收现金和银行卡吗？",
+        "reply": "Yes. You can pay in cash or by card.",
+        "replyTranslation": "收。你可以用现金或银行卡付款。"
+      }
+    },
+    {
+      "id": "unit-shopping-pay-express-payment",
+      "kind": "express",
+      "title": "自己表达所选付款方式",
+      "prompt": "按刚才实际选择表达付款。本次一件衬衫10元；现金给20元并找10元，刷卡支付10元，数据都已给定。",
+      "requiresWordIds": ["word-pay", "word-cash", "word-card", "word-here", "word-like"],
+      "speaker": "店员",
+      "cases": [
+        {
+          "when": {
+            "payment": "cash"
+          },
+          "prompt": "你选了现金。衬衫10元，模拟资料给定你递20元、店员找10元。自己说用现金付款并递20元。",
+          "line": "The shirt costs 10 yuan. How would you like to pay?",
+          "lineTranslation": "衬衫10元。你想怎样付款？",
+          "options": [
+            {
+              "id": "pay-express-cash",
+              "english": "I'll pay in cash. Here is 20 yuan.",
+              "translation": "我会用现金付款。这是20元。",
+              "wordIds": ["word-pay", "word-cash", "word-here"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Thank you. Your shirt costs 10 yuan. Here is 10 yuan in change.”——谢谢。衬衫10元，这是找给你的10元零钱。本次现金付款已完成，收据尚未请求。",
+              "accepted": [
+                "I'd like to pay in cash. Here is 20 yuan.",
+                "I want to pay in cash. Here is 20 yuan.",
+                "Here is 20 yuan. I'll pay in cash."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "payment": "card"
+          },
+          "prompt": "你选了刷卡。衬衫10元，自己表达用银行卡付款。本分支没有现金找零。",
+          "line": "The shirt costs 10 yuan. How would you like to pay?",
+          "lineTranslation": "衬衫10元。你想怎样付款？",
+          "options": [
+            {
+              "id": "pay-express-card",
+              "english": "I'll pay by card.",
+              "translation": "我会刷卡付款。",
+              "wordIds": ["word-pay", "word-card"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Your card payment of 10 yuan is complete.”——你的10元刷卡付款已完成。本分支没有现金找零，收据尚未请求。",
+              "accepted": [
+                "I'd like to pay by card.",
+                "I'd like to use my card, please.",
+                "I'm paying by card."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-recognize-change",
+      "kind": "recognize",
+      "title": "按实际付款方式看找零资料",
+      "prompt": "读取刚才店员明确的模拟付款回复：现金给20元、价10元、找10元；刷卡没有现金找零。",
+      "requiresWordIds": ["word-change", "word-receipt", "word-money", "word-cash", "word-card", "word-ten"],
+      "speaker": "店员",
+      "cases": [
+        {
+          "when": {
+            "payment": "cash"
+          },
+          "prompt": "你刚才用现金给20元，店员已明确找10元。选出这句话中表示找零的词。",
+          "line": "Here is 10 yuan in change.",
+          "lineTranslation": "这是找给你的10元零钱。",
+          "options": [
+            {
+              "id": "pay-recognize-change-cash",
+              "english": "change",
+              "translation": "找零",
+              "wordIds": ["word-change"],
+              "acceptable": true,
+              "feedback": "change 在这次现金付款里是找零；10元金额由本次资料直接给出。"
+            },
+            {
+              "id": "pay-change-receipt",
+              "english": "receipt",
+              "translation": "收据",
+              "wordIds": ["word-receipt"],
+              "acceptable": false,
+              "feedback": "receipt 是收据；这一句在说找零。"
+            },
+            {
+              "id": "pay-change-money",
+              "english": "money",
+              "translation": "钱",
+              "wordIds": ["word-money"],
+              "acceptable": false,
+              "feedback": "money 泛指钱，本次表示找零的具体词是 change。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "payment": "card"
+          },
+          "prompt": "你刚才刷卡支付10元。按本次实际刷卡资料选出合理说法。",
+          "line": "Your card payment is complete. No cash change is needed.",
+          "lineTranslation": "你的刷卡付款已完成，不需要现金找零。",
+          "options": [
+            {
+              "id": "pay-recognize-change-card",
+              "english": "No cash change is needed.",
+              "translation": "不需要现金找零。",
+              "wordIds": ["word-cash", "word-change"],
+              "acceptable": true,
+              "feedback": "和你的刷卡选择一致。本次没有递20元或收到现金找零。"
+            },
+            {
+              "id": "pay-card-cash-change",
+              "english": "Here is 10 yuan in change.",
+              "translation": "这是找给你的10元零钱。",
+              "wordIds": ["word-ten", "word-change"],
+              "acceptable": false,
+              "feedback": "这是现金分支的资料；你实际选择了刷卡。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-express-receipt",
+      "kind": "express",
+      "title": "付款完成后自己请求收据",
+      "prompt": "店员刚才已经明确确认本次模拟付款完成。现在自己请求一张收据；只有反馈中明确给出收据后，回顾才会写成已收到。",
+      "requiresWordIds": ["word-receipt", "word-have", "word-like", "word-please"],
+      "speaker": "店员",
+      "line": "Would you like a receipt?",
+      "lineTranslation": "你想要一张收据吗？",
+      "options": [
+        {
+          "id": "pay-express-receipt",
+          "english": "Can I have a receipt, please?",
+          "translation": "可以请你给我一张收据吗？",
+          "wordIds": ["word-receipt", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "店员明确模拟回复：“Here is your receipt.”——这是你的收据。现在本次模拟情境已给出收据。",
+          "accepted": [
+            "Could I have a receipt, please?",
+            "I'd like a receipt, please.",
+            "May I have a receipt, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-pay-review",
+      "kind": "review",
+      "title": "回顾替代衬衫和实际付款",
+      "prompt": "回顾你表达的偏好、另一件衬衫的报价、实际付款方式和明确给出的收据。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "payment": "cash"
+          },
+          "prompt": "你觉得原来的50元衬衫偏贵，说明更想要另一件并请求查看。店员给出替代衬衫，再明确报价每件10元，你买一件。你实际选择现金，按资料给20元，店员明确找10元并完成模拟付款。最后你请求收据，店员也明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "pay-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "pay-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "payment": "card"
+          },
+          "prompt": "你觉得原来的50元衬衫偏贵，说明更想要另一件并请求查看。店员给出替代衬衫，再明确报价每件10元，你买一件。你实际选择刷卡，店员明确确认10元付款完成，没有现金找零。最后你请求收据，店员也明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "pay-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "pay-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟商店觉得50元衬衫偏贵，请求看另一件，确认另一件每件10元后买一件。选择现金或刷卡：现金给20元并按明确资料找10元；刷卡没有现金找零。付款回复后再请求收据。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 26,
+    "theme": "shopping"
+  }
+}

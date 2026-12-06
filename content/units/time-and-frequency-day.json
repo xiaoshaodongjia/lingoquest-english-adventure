@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-time-and-frequency-day",
+  "type": "application",
+  "title": "综合：报告查票状态、每周频次和当天会面计划",
+  "description": "在虚拟2027年4月2日10:30，选已经或还没查票的角色卡、每周一次或两次的习惯卡，再选中午或今晚会面；八种组合保留状态与时间。",
+  "contextDefaults": { "status": null, "frequency": null, "clock": null },
+  "words": [
+    {
+      "id": "word-already",
+      "english": "already",
+      "translation": "已经",
+      "example": "I have already checked the ticket. I meet my friend once a week. I will meet my friend at noon today. I've already checked the ticket. My friend and I meet once each week. Today at noon, I will meet my friend. I have checked the ticket already. Once a week, I meet my friend. I am going to meet my friend at noon today. I have already checked the ticket. I meet my friend once a week. I will meet my friend tonight. I've already checked the ticket. My friend and I meet once each week. Tonight, I will meet my friend. I have checked the ticket already. Once a week, I meet my friend. I am going to meet my friend tonight. I have already checked the ticket. I meet my friend twice a week. I will meet my friend at noon today. I've already checked the ticket. My friend and I meet twice each week. Today at noon, I will meet my friend. I have checked the ticket already. Twice a week, I meet my friend. I am going to meet my friend at noon today. I have already checked the ticket. I meet my friend twice a week. I will meet my friend tonight. I've already checked the ticket. My friend and I meet twice each week. Tonight, I will meet my friend. I have checked the ticket already. Twice a week, I meet my friend. I am going to meet my friend tonight.",
+      "exampleTranslation": "我已经查票。我每周和朋友会面一次。我今天中午会和朋友会面。 我已经查票。我每周和朋友会面一次。我今天中午会和朋友会面。 我已经查票。我每周和朋友会面一次。我今天中午会和朋友会面。 我已经查票。我每周和朋友会面一次。我今晚会和朋友会面。 我已经查票。我每周和朋友会面一次。我今晚会和朋友会面。 我已经查票。我每周和朋友会面一次。我今晚会和朋友会面。 我已经查票。我每周和朋友会面两次。我今天中午会和朋友会面。 我已经查票。我每周和朋友会面两次。我今天中午会和朋友会面。 我已经查票。我每周和朋友会面两次。我今天中午会和朋友会面。 我已经查票。我每周和朋友会面两次。我今晚会和朋友会面。 我已经查票。我每周和朋友会面两次。我今晚会和朋友会面。 我已经查票。我每周和朋友会面两次。我今晚会和朋友会面。"
+    },
+    {
+      "id": "word-yet",
+      "english": "yet",
+      "translation": "还；尚；已经（用于否定或疑问）",
+      "example": "I have not checked the ticket yet. I have not checked the ticket yet. I meet my friend once a week. I will meet my friend at noon today. I haven't checked the ticket yet. My friend and I meet once each week. Today at noon, I will meet my friend. I haven't yet checked the ticket. Once a week, I meet my friend. I am going to meet my friend at noon today. I have not checked the ticket yet. I meet my friend once a week. I will meet my friend tonight. I haven't checked the ticket yet. My friend and I meet once each week. Tonight, I will meet my friend. I haven't yet checked the ticket. Once a week, I meet my friend. I am going to meet my friend tonight. I have not checked the ticket yet. I meet my friend twice a week. I will meet my friend at noon today. I haven't checked the ticket yet. My friend and I meet twice each week. Today at noon, I will meet my friend. I haven't yet checked the ticket. Twice a week, I meet my friend. I am going to meet my friend at noon today. I have not checked the ticket yet. I meet my friend twice a week. I will meet my friend tonight. I haven't checked the ticket yet. My friend and I meet twice each week. Tonight, I will meet my friend. I haven't yet checked the ticket. Twice a week, I meet my friend. I am going to meet my friend tonight.",
+      "exampleTranslation": "我还没检查票。 我还没查票。我每周和朋友会面一次。我今天中午会和朋友会面。 我还没查票。我每周和朋友会面一次。我今天中午会和朋友会面。 我还没查票。我每周和朋友会面一次。我今天中午会和朋友会面。 我还没查票。我每周和朋友会面一次。我今晚会和朋友会面。 我还没查票。我每周和朋友会面一次。我今晚会和朋友会面。 我还没查票。我每周和朋友会面一次。我今晚会和朋友会面。 我还没查票。我每周和朋友会面两次。我今天中午会和朋友会面。 我还没查票。我每周和朋友会面两次。我今天中午会和朋友会面。 我还没查票。我每周和朋友会面两次。我今天中午会和朋友会面。 我还没查票。我每周和朋友会面两次。我今晚会和朋友会面。 我还没查票。我每周和朋友会面两次。我今晚会和朋友会面。 我还没查票。我每周和朋友会面两次。我今晚会和朋友会面。"
+    },
+    {
+      "id": "word-since",
+      "english": "since",
+      "translation": "自从；从……以来",
+      "example": "I have waited here since 10:00. During the wait, I read the guide.",
+      "exampleTranslation": "我从10:00起一直在这里等，等待期间读了指南。"
+    },
+    {
+      "id": "word-during",
+      "english": "during",
+      "translation": "在……期间",
+      "example": "I have waited here since 10:00. During the wait, I read the guide.",
+      "exampleTranslation": "我从10:00起一直在这里等，等待期间读了指南。"
+    },
+    {
+      "id": "word-moment",
+      "english": "moment",
+      "translation": "片刻；一会儿；时刻",
+      "example": "Wait a moment, please. The timer shows one second.",
+      "exampleTranslation": "请等片刻，计时器显示一秒。"
+    },
+    {
+      "id": "word-second",
+      "english": "second",
+      "translation": "秒；第二",
+      "example": "Wait a moment, please. The timer shows one second.",
+      "exampleTranslation": "请等片刻，计时器显示一秒。"
+    },
+    {
+      "id": "word-once",
+      "english": "once",
+      "translation": "一次；曾经",
+      "example": "I meet my friend once a week.",
+      "exampleTranslation": "我每周和朋友会面一次。"
+    },
+    {
+      "id": "word-twice",
+      "english": "twice",
+      "translation": "两次",
+      "example": "I meet my friend twice a week.",
+      "exampleTranslation": "我每周和朋友会面两次。"
+    },
+    {
+      "id": "word-noon",
+      "english": "noon",
+      "translation": "中午；正午",
+      "example": "I will meet my friend at noon today.",
+      "exampleTranslation": "我今天中午会和朋友会面。"
+    },
+    {
+      "id": "word-tonight",
+      "english": "tonight",
+      "translation": "今晚；今天晚上",
+      "example": "I will meet my friend tonight.",
+      "exampleTranslation": "我今晚会和朋友会面。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I have waited here since 10:00. During the wait, I read the guide.",
+      "exampleTranslation": "我从10:00起一直在这里等，等待期间读了指南。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I have already checked the ticket.",
+      "exampleTranslation": "我已经检查了票。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "I have already checked the ticket.",
+      "exampleTranslation": "我已经检查了票。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I have waited here since 10:00. During the wait, I read the guide.",
+      "exampleTranslation": "我从10:00起一直在这里等，等待期间读了指南。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I have waited here since 10:00. During the wait, I read the guide.",
+      "exampleTranslation": "我从10:00起一直在这里等，等待期间读了指南。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "I have waited here since 10:00. During the wait, I read the guide.",
+      "exampleTranslation": "我从10:00起一直在这里等，等待期间读了指南。"
+    },
+    {
+      "id": "word-meet",
+      "english": "meet",
+      "translation": "遇见；认识",
+      "example": "I meet my friend once a week.",
+      "exampleTranslation": "我每周和朋友会面一次。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "I meet my friend once a week.",
+      "exampleTranslation": "我每周和朋友会面一次。"
+    },
+    {
+      "id": "word-week",
+      "english": "week",
+      "translation": "周；星期",
+      "example": "I meet my friend once a week.",
+      "exampleTranslation": "我每周和朋友会面一次。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "I will meet my friend at noon today.",
+      "exampleTranslation": "我今天中午会和朋友会面。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "time-and-frequency-day-group-set-1",
+      "title": "先读虚拟当天的时间线",
+      "wordIds": [
+        "word-already",
+        "word-yet",
+        "word-since",
+        "word-during",
+        "word-moment",
+        "word-second",
+        "word-once"
+      ]
+    },
+    {
+      "id": "time-and-frequency-day-group-set-2",
+      "title": "频次与状态由所选卡明示",
+      "wordIds": [
+        "word-twice",
+        "word-noon",
+        "word-tonight",
+        "word-i",
+        "word-check",
+        "word-ticket",
+        "word-wait"
+      ]
+    },
+    {
+      "id": "time-and-frequency-day-group-set-3",
+      "title": "中午或今晚都仍是计划",
+      "wordIds": ["word-read", "word-guide", "word-meet", "word-friend", "word-week", "word-today"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "status",
+      "title": "选查票状态卡",
+      "values": { "checked": "角色已经查票", "pending": "角色还没查票" }
+    },
+    {
+      "key": "frequency",
+      "title": "选每周会面频次",
+      "values": { "once": "每周会面一次", "twice": "每周会面两次" }
+    },
+    {
+      "key": "clock",
+      "title": "选当天会面时段",
+      "values": { "noon": "计划今天中午会面", "tonight": "计划今晚会面" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-time-and-frequency-day-teach-set-1",
+      "kind": "teach",
+      "title": "先读虚拟当天的时间线",
+      "prompt": "本课虚拟今天为2027年4月2日，现在10:30。人物从10:00起等候，手中已有纸质指南并在等候期间读过。后面的查票状态来自独立勾选卡，不由等待时间推断。",
+      "requiresWordIds": [],
+      "groupId": "time-and-frequency-day-group-set-1"
+    },
+    {
+      "id": "unit-time-and-frequency-day-teach-set-2",
+      "kind": "teach",
+      "title": "频次与状态由所选卡明示",
+      "prompt": "会面习惯卡分别写每周一次或两次；查票角色卡分别为已勾选或未勾选。所有组合都可采用当天的一次会面计划，不要求计算本周余下次数。",
+      "requiresWordIds": [],
+      "groupId": "time-and-frequency-day-group-set-2"
+    },
+    {
+      "id": "unit-time-and-frequency-day-teach-set-3",
+      "kind": "teach",
+      "title": "中午或今晚都仍是计划",
+      "prompt": "计划可选虚拟当天12:00中午，或当天晚上。最后说法保留already或否定yet、每周once或twice、noon或tonight；不会由自己的自由表达改变所选卡。",
+      "requiresWordIds": [],
+      "groupId": "time-and-frequency-day-group-set-3"
+    },
+    {
+      "id": "unit-time-and-frequency-day-recognize-time-line",
+      "kind": "recognize",
+      "title": "从何时起与等候期间",
+      "prompt": "固定人物卡直接写从10:00起等待，在这期间读过指南。",
+      "requiresWordIds": ["word-i", "word-wait", "word-since", "word-during", "word-read", "word-guide"],
+      "speaker": "虚构人物卡",
+      "line": "I have waited here since 10:00. During the wait, I read the guide.",
+      "lineTranslation": "我从10:00起一直在这里等，等待期间读了指南。",
+      "options": [
+        {
+          "id": "time-and-frequency-day-recognize-time-line-right",
+          "english": "I have waited here since 10:00. During the wait, I read the guide.",
+          "translation": "我从10:00起一直在这里等，等待期间读了指南。",
+          "wordIds": ["word-i", "word-wait", "word-since", "word-during", "word-read", "word-guide"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "time-and-frequency-day-recognize-time-line-other",
+          "english": "I have waited here since 11:00.",
+          "translation": "我从11:00起一直在这里等。",
+          "wordIds": ["word-i", "word-wait", "word-since"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-time-and-frequency-day-recognize-pause",
+      "kind": "recognize",
+      "title": "片刻请求与一秒计时",
+      "prompt": "两张独立卡分别写等片刻的请求和一秒计时标签。",
+      "requiresWordIds": ["word-wait", "word-moment", "word-second"],
+      "speaker": "情境卡",
+      "line": "Wait a moment, please. The timer shows one second.",
+      "lineTranslation": "请等片刻，计时器显示一秒。",
+      "options": [
+        {
+          "id": "time-and-frequency-day-recognize-pause-right",
+          "english": "Wait a moment, please. The timer shows one second.",
+          "translation": "请等片刻，计时器显示一秒。",
+          "wordIds": ["word-wait", "word-moment", "word-second"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "time-and-frequency-day-recognize-pause-other",
+          "english": "The timer shows five seconds.",
+          "translation": "计时器显示五秒。",
+          "wordIds": ["word-second"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-time-and-frequency-day-choose-status",
+      "kind": "choice",
+      "title": "选查票状态卡",
+      "prompt": "状态由卡上的已勾选或未勾选明示。",
+      "requiresWordIds": ["word-i", "word-already", "word-check", "word-ticket", "word-yet"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "time-and-frequency-day-choose-status-checked",
+          "english": "I have already checked the ticket.",
+          "translation": "我已经检查了票。",
+          "wordIds": ["word-i", "word-already", "word-check", "word-ticket"],
+          "acceptable": true,
+          "feedback": "你选择了角色已经查票，后面会沿用这个选择。",
+          "effects": { "status": "checked" }
+        },
+        {
+          "id": "time-and-frequency-day-choose-status-pending",
+          "english": "I have not checked the ticket yet.",
+          "translation": "我还没检查票。",
+          "wordIds": ["word-i", "word-check", "word-ticket", "word-yet"],
+          "acceptable": true,
+          "feedback": "你选择了角色还没查票，后面会沿用这个选择。",
+          "effects": { "status": "pending" }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-and-frequency-day-choose-frequency",
+      "kind": "choice",
+      "title": "选每周会面频次",
+      "prompt": "习惯卡直接写每周一次或两次，不改成每月或偶尔。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week", "word-twice"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "time-and-frequency-day-choose-frequency-once",
+          "english": "I meet my friend once a week.",
+          "translation": "我每周和朋友会面一次。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week"],
+          "acceptable": true,
+          "feedback": "你选择了每周会面一次，后面会沿用这个选择。",
+          "effects": { "frequency": "once" }
+        },
+        {
+          "id": "time-and-frequency-day-choose-frequency-twice",
+          "english": "I meet my friend twice a week.",
+          "translation": "我每周和朋友会面两次。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-twice", "word-week"],
+          "acceptable": true,
+          "feedback": "你选择了每周会面两次，后面会沿用这个选择。",
+          "effects": { "frequency": "twice" }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-and-frequency-day-choose-clock",
+      "kind": "choice",
+      "title": "选当天会面时段",
+      "prompt": "中午是本课当天12:00，今晚是同一天晚上，没有另设晚上精确钟点。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-noon", "word-tonight"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "time-and-frequency-day-choose-clock-noon",
+          "english": "I will meet my friend at noon today.",
+          "translation": "我今天中午会和朋友会面。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-noon"],
+          "acceptable": true,
+          "feedback": "你选择了计划今天中午会面，后面会沿用这个选择。",
+          "effects": { "clock": "noon" }
+        },
+        {
+          "id": "time-and-frequency-day-choose-clock-tonight",
+          "english": "I will meet my friend tonight.",
+          "translation": "我今晚会和朋友会面。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-tonight"],
+          "acceptable": true,
+          "feedback": "你选择了计划今晚会面，后面会沿用这个选择。",
+          "effects": { "clock": "tonight" }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-and-frequency-day-order-yet",
+      "kind": "order",
+      "title": "复习还没查票的完整句",
+      "prompt": "固定句型复习不覆盖实际选定的状态卡。",
+      "requiresWordIds": ["word-i", "word-check", "word-ticket", "word-yet"],
+      "speaker": "你",
+      "tokens": ["I", "have", "not", "checked", "the", "ticket", "yet."],
+      "options": [
+        {
+          "id": "time-and-frequency-day-order-yet-right",
+          "english": "I have not checked the ticket yet.",
+          "translation": "我还没检查票。",
+          "wordIds": ["word-i", "word-check", "word-ticket", "word-yet"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-time-and-frequency-day-express-final",
+      "kind": "express",
+      "title": "把状态、频次和当天计划都说准确",
+      "prompt": "按三个实际选择说完整，不把还没说成已经、一次说成两次或今晚说成中午。",
+      "requiresWordIds": [
+        "word-i",
+        "word-check",
+        "word-ticket",
+        "word-already",
+        "word-meet",
+        "word-friend",
+        "word-once",
+        "word-week",
+        "word-noon",
+        "word-tonight",
+        "word-twice",
+        "word-yet"
+      ],
+      "speaker": "模拟服务台伙伴",
+      "cases": [
+        {
+          "when": { "status": "checked", "frequency": "once", "clock": "noon" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-checked-once-noon",
+              "english": "I have already checked the ticket. I meet my friend once a week. I will meet my friend at noon today.",
+              "translation": "我已经查票。我每周和朋友会面一次。我今天中午会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-already",
+                "word-meet",
+                "word-friend",
+                "word-once",
+                "word-week",
+                "word-noon"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have already checked the ticket. I meet my friend once a week. I will meet my friend at noon today.",
+                "I've already checked the ticket. My friend and I meet once each week. Today at noon, I will meet my friend.",
+                "I have checked the ticket already. Once a week, I meet my friend. I am going to meet my friend at noon today."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "checked", "frequency": "once", "clock": "tonight" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-checked-once-tonight",
+              "english": "I have already checked the ticket. I meet my friend once a week. I will meet my friend tonight.",
+              "translation": "我已经查票。我每周和朋友会面一次。我今晚会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-already",
+                "word-meet",
+                "word-friend",
+                "word-once",
+                "word-week",
+                "word-tonight"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have already checked the ticket. I meet my friend once a week. I will meet my friend tonight.",
+                "I've already checked the ticket. My friend and I meet once each week. Tonight, I will meet my friend.",
+                "I have checked the ticket already. Once a week, I meet my friend. I am going to meet my friend tonight."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "checked", "frequency": "twice", "clock": "noon" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-checked-twice-noon",
+              "english": "I have already checked the ticket. I meet my friend twice a week. I will meet my friend at noon today.",
+              "translation": "我已经查票。我每周和朋友会面两次。我今天中午会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-already",
+                "word-meet",
+                "word-friend",
+                "word-twice",
+                "word-week",
+                "word-noon"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have already checked the ticket. I meet my friend twice a week. I will meet my friend at noon today.",
+                "I've already checked the ticket. My friend and I meet twice each week. Today at noon, I will meet my friend.",
+                "I have checked the ticket already. Twice a week, I meet my friend. I am going to meet my friend at noon today."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "checked", "frequency": "twice", "clock": "tonight" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-checked-twice-tonight",
+              "english": "I have already checked the ticket. I meet my friend twice a week. I will meet my friend tonight.",
+              "translation": "我已经查票。我每周和朋友会面两次。我今晚会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-already",
+                "word-meet",
+                "word-friend",
+                "word-twice",
+                "word-week",
+                "word-tonight"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have already checked the ticket. I meet my friend twice a week. I will meet my friend tonight.",
+                "I've already checked the ticket. My friend and I meet twice each week. Tonight, I will meet my friend.",
+                "I have checked the ticket already. Twice a week, I meet my friend. I am going to meet my friend tonight."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "once", "clock": "noon" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-pending-once-noon",
+              "english": "I have not checked the ticket yet. I meet my friend once a week. I will meet my friend at noon today.",
+              "translation": "我还没查票。我每周和朋友会面一次。我今天中午会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-yet",
+                "word-meet",
+                "word-friend",
+                "word-once",
+                "word-week",
+                "word-noon"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have not checked the ticket yet. I meet my friend once a week. I will meet my friend at noon today.",
+                "I haven't checked the ticket yet. My friend and I meet once each week. Today at noon, I will meet my friend.",
+                "I haven't yet checked the ticket. Once a week, I meet my friend. I am going to meet my friend at noon today."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "once", "clock": "tonight" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-pending-once-tonight",
+              "english": "I have not checked the ticket yet. I meet my friend once a week. I will meet my friend tonight.",
+              "translation": "我还没查票。我每周和朋友会面一次。我今晚会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-yet",
+                "word-meet",
+                "word-friend",
+                "word-once",
+                "word-week",
+                "word-tonight"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have not checked the ticket yet. I meet my friend once a week. I will meet my friend tonight.",
+                "I haven't checked the ticket yet. My friend and I meet once each week. Tonight, I will meet my friend.",
+                "I haven't yet checked the ticket. Once a week, I meet my friend. I am going to meet my friend tonight."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "twice", "clock": "noon" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-pending-twice-noon",
+              "english": "I have not checked the ticket yet. I meet my friend twice a week. I will meet my friend at noon today.",
+              "translation": "我还没查票。我每周和朋友会面两次。我今天中午会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-yet",
+                "word-meet",
+                "word-friend",
+                "word-twice",
+                "word-week",
+                "word-noon"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have not checked the ticket yet. I meet my friend twice a week. I will meet my friend at noon today.",
+                "I haven't checked the ticket yet. My friend and I meet twice each week. Today at noon, I will meet my friend.",
+                "I haven't yet checked the ticket. Twice a week, I meet my friend. I am going to meet my friend at noon today."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "twice", "clock": "tonight" },
+          "options": [
+            {
+              "id": "time-and-frequency-day-final-pending-twice-tonight",
+              "english": "I have not checked the ticket yet. I meet my friend twice a week. I will meet my friend tonight.",
+              "translation": "我还没查票。我每周和朋友会面两次。我今晚会和朋友会面。",
+              "wordIds": [
+                "word-i",
+                "word-check",
+                "word-ticket",
+                "word-yet",
+                "word-meet",
+                "word-friend",
+                "word-twice",
+                "word-week",
+                "word-tonight"
+              ],
+              "acceptable": true,
+              "feedback": "你按所选角色卡与习惯卡，说明了状态、每周次数和当天会面计划。",
+              "accepted": [
+                "I have not checked the ticket yet. I meet my friend twice a week. I will meet my friend tonight.",
+                "I haven't checked the ticket yet. My friend and I meet twice each week. Tonight, I will meet my friend.",
+                "I haven't yet checked the ticket. Twice a week, I meet my friend. I am going to meet my friend tonight."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "What is your ticket status, weekly meeting habit and plan for today?",
+      "lineTranslation": "你的查票状态、每周会面习惯和今天计划是什么？",
+      "clarification": {
+        "english": "Is noon 12:00 on this card?",
+        "translation": "这张卡的中午是12:00吗？",
+        "reply": "Yes. Noon is 12:00 on this card.",
+        "replyTranslation": "是的，这张卡中午是12:00。"
+      }
+    },
+    {
+      "id": "unit-time-and-frequency-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "status": "checked", "frequency": "once", "clock": "noon" },
+          "prompt": "这次你按卡报告已经查票，每周会面一次，并计划虚拟4月2日中午12:00会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "checked", "frequency": "once", "clock": "tonight" },
+          "prompt": "这次你按卡报告已经查票，每周会面一次，并计划虚拟4月2日晚上会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "checked", "frequency": "twice", "clock": "noon" },
+          "prompt": "这次你按卡报告已经查票，每周会面两次，并计划虚拟4月2日中午12:00会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "checked", "frequency": "twice", "clock": "tonight" },
+          "prompt": "这次你按卡报告已经查票，每周会面两次，并计划虚拟4月2日晚上会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "once", "clock": "noon" },
+          "prompt": "这次你按卡报告还没查票，每周会面一次，并计划虚拟4月2日中午12:00会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "once", "clock": "tonight" },
+          "prompt": "这次你按卡报告还没查票，每周会面一次，并计划虚拟4月2日晚上会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "twice", "clock": "noon" },
+          "prompt": "这次你按卡报告还没查票，每周会面两次，并计划虚拟4月2日中午12:00会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "frequency": "twice", "clock": "tonight" },
+          "prompt": "这次你按卡报告还没查票，每周会面两次，并计划虚拟4月2日晚上会面。未说会面已经发生。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "time-and-frequency-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "time-and-frequency-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚拟2027年4月2日10:30，选已经或还没查票的角色卡、每周一次或两次的习惯卡，再选中午或今晚会面；八种组合保留状态与时间。",
+    "icon": "book",
+    "minutes": 18,
+    "order": 107,
+    "theme": "time"
+  }
+}

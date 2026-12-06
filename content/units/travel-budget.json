@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-travel-budget",
+  "type": "teaching",
+  "title": "读虚构收费样例，请确认费用或税额",
+  "description": "读预算、支出、费用、税、小费、订金和余款标签，再确认一个给定金额。",
+  "contextDefaults": { "amount": null },
+  "words": [
+    {
+      "id": "word-budget",
+      "english": "budget",
+      "translation": "预算",
+      "example": "The expense is 10 C within a 20 C budget.",
+      "exampleTranslation": "这笔支出为10 C，在20 C预算以内。"
+    },
+    {
+      "id": "word-expense",
+      "english": "expense",
+      "translation": "支出；费用",
+      "example": "The expense is 10 C within a 20 C budget.",
+      "exampleTranslation": "这笔支出为10 C，在20 C预算以内。"
+    },
+    {
+      "id": "word-fee",
+      "english": "fee",
+      "translation": "费用；服务费",
+      "example": "The fee is 8 C, and the tax is 2 C. Please confirm that the fee is 8 C. Can you check whether the fee is 8 C?",
+      "exampleTranslation": "费用是8 C，税额是2 C。 可以请你确认费用是8 C吗？ 可以请你确认费用是8 C吗？"
+    },
+    {
+      "id": "word-tax",
+      "english": "tax",
+      "translation": "税；税费",
+      "example": "The fee is 8 C, and the tax is 2 C. Could you confirm the tax of 2 C, please? Can you check whether the tax is 2 C?",
+      "exampleTranslation": "费用是8 C，税额是2 C。 可以请你确认税额是2 C吗？ 可以请你确认税额是2 C吗？"
+    },
+    {
+      "id": "word-charge",
+      "english": "charge",
+      "translation": "收费；费用",
+      "example": "The charge is 10 C, and the sample bill says 10 C.",
+      "exampleTranslation": "收费是10 C，样例账单也写10 C。"
+    },
+    {
+      "id": "word-bill",
+      "english": "bill",
+      "translation": "账单",
+      "example": "The charge is 10 C, and the sample bill says 10 C.",
+      "exampleTranslation": "收费是10 C，样例账单也写10 C。"
+    },
+    {
+      "id": "word-tip",
+      "english": "tip",
+      "translation": "小费",
+      "example": "The tip label says 1 C; the deposit label says 5 C.",
+      "exampleTranslation": "小费标签写1 C；订金标签写5 C。"
+    },
+    {
+      "id": "word-deposit",
+      "english": "deposit",
+      "translation": "订金；押金",
+      "example": "The tip label says 1 C; the deposit label says 5 C.",
+      "exampleTranslation": "小费标签写1 C；订金标签写5 C。"
+    },
+    {
+      "id": "word-balance",
+      "english": "balance",
+      "translation": "待付余款；余额",
+      "example": "The balance is 5 C in the currency on this card.",
+      "exampleTranslation": "这张卡用所标货币表示待付余款5 C。"
+    },
+    {
+      "id": "word-currency",
+      "english": "currency",
+      "translation": "货币",
+      "example": "The balance is 5 C in the currency on this card.",
+      "exampleTranslation": "这张卡用所标货币表示待付余款5 C。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please confirm the fee of 8 C. Could you confirm the fee of 8 C, please? Please confirm that the tax is 2 C.",
+      "exampleTranslation": "请确认8 C的费用。 可以请你确认费用是8 C吗？ 可以请你确认税额是2 C吗？"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "One optional tip label says 1 C.",
+      "exampleTranslation": "一个自愿小费标签写1 C。"
+    },
+    {
+      "id": "word-price",
+      "english": "price",
+      "translation": "价格",
+      "example": "The price on the sample bill is 10 C.",
+      "exampleTranslation": "样例账单的价格是10 C。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-travel-budget-first",
+      "title": "预算、支出与收费",
+      "wordIds": ["word-budget", "word-expense", "word-fee", "word-tax", "word-charge"]
+    },
+    {
+      "id": "group-travel-budget-second",
+      "title": "账单、订金与货币标签",
+      "wordIds": ["word-bill", "word-tip", "word-deposit", "word-balance", "word-currency"]
+    },
+    {
+      "id": "group-travel-budget-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-one", "word-price"]
+    }
+  ],
+  "resultFields": [
+    { "key": "amount", "title": "本次请求确认的金额", "values": { "fee": "费用8 C", "tax": "税额2 C" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-travel-budget-teach-1",
+      "kind": "teach",
+      "title": "预算、支出与收费",
+      "prompt": "本课只读虚构费用单，C是本卡计价代码。预算20 C，基础支出10 C由费用8 C与税2 C组成；charge和bill都标10 C。自愿小费标签1 C另列，订金5 C与待付余款5 C分拆同一基础10 C。卡片说明金额，没有真实付款或银行操作。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-budget-first"
+    },
+    {
+      "id": "unit-travel-budget-teach-2",
+      "kind": "teach",
+      "title": "账单、订金与货币标签",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-budget-second"
+    },
+    {
+      "id": "unit-travel-budget-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-budget-support"
+    },
+    {
+      "id": "unit-travel-budget-recognize-1",
+      "kind": "recognize",
+      "title": "读预算与一笔支出",
+      "prompt": "A卡预算20 C，一笔基础支出10 C。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-budget", "word-expense", "word-fee", "word-tax"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The expense is 10 C within a 20 C budget.",
+      "lineTranslation": "这笔支出为10 C，在20 C预算以内。",
+      "options": [
+        {
+          "id": "unit-travel-budget-recognize-1-yes",
+          "english": "The expense is 10 C within a 20 C budget.",
+          "translation": "这笔支出为10 C，在20 C预算以内。",
+          "wordIds": ["word-budget", "word-expense"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-budget-recognize-1-other",
+          "english": "The fee is 8 C, and the tax is 2 C.",
+          "translation": "费用是8 C，税额是2 C。",
+          "wordIds": ["word-fee", "word-tax"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-budget-recognize-2",
+      "kind": "recognize",
+      "title": "读组成基础金额的两项",
+      "prompt": "B卡费用8 C、税额2 C，合计基础金额10 C。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-fee", "word-tax", "word-charge", "word-bill"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The fee is 8 C, and the tax is 2 C.",
+      "lineTranslation": "费用是8 C，税额是2 C。",
+      "options": [
+        {
+          "id": "unit-travel-budget-recognize-2-yes",
+          "english": "The fee is 8 C, and the tax is 2 C.",
+          "translation": "费用是8 C，税额是2 C。",
+          "wordIds": ["word-fee", "word-tax"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-budget-recognize-2-other",
+          "english": "The charge is 10 C, and the sample bill says 10 C.",
+          "translation": "收费是10 C，样例账单也写10 C。",
+          "wordIds": ["word-charge", "word-bill"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-budget-recognize-3",
+      "kind": "recognize",
+      "title": "分清费用与账单",
+      "prompt": "C卡的收费金额与样例账单金额一致。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-charge", "word-bill", "word-tip", "word-deposit"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The charge is 10 C, and the sample bill says 10 C.",
+      "lineTranslation": "收费是10 C，样例账单也写10 C。",
+      "options": [
+        {
+          "id": "unit-travel-budget-recognize-3-yes",
+          "english": "The charge is 10 C, and the sample bill says 10 C.",
+          "translation": "收费是10 C，样例账单也写10 C。",
+          "wordIds": ["word-charge", "word-bill"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-budget-recognize-3-other",
+          "english": "The tip label says 1 C; the deposit label says 5 C.",
+          "translation": "小费标签写1 C；订金标签写5 C。",
+          "wordIds": ["word-tip", "word-deposit"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-budget-recognize-4",
+      "kind": "recognize",
+      "title": "读另列的小费与订金",
+      "prompt": "D卡小费是自愿标签，订金是基础金额的分拆项，均未支付。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-tip", "word-deposit", "word-balance", "word-currency"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The tip label says 1 C; the deposit label says 5 C.",
+      "lineTranslation": "小费标签写1 C；订金标签写5 C。",
+      "options": [
+        {
+          "id": "unit-travel-budget-recognize-4-yes",
+          "english": "The tip label says 1 C; the deposit label says 5 C.",
+          "translation": "小费标签写1 C；订金标签写5 C。",
+          "wordIds": ["word-tip", "word-deposit"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-budget-recognize-4-other",
+          "english": "The balance is 5 C in the currency on this card.",
+          "translation": "这张卡用所标货币表示待付余款5 C。",
+          "wordIds": ["word-balance", "word-currency"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-budget-recognize-5",
+      "kind": "recognize",
+      "title": "读余款与计价代码",
+      "prompt": "E卡balance指分拆订金之后待付的余款5 C，不是预算剩余金额。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-balance", "word-currency", "word-budget", "word-expense"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The balance is 5 C in the currency on this card.",
+      "lineTranslation": "这张卡用所标货币表示待付余款5 C。",
+      "options": [
+        {
+          "id": "unit-travel-budget-recognize-5-yes",
+          "english": "The balance is 5 C in the currency on this card.",
+          "translation": "这张卡用所标货币表示待付余款5 C。",
+          "wordIds": ["word-balance", "word-currency"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-budget-recognize-5-other",
+          "english": "The expense is 10 C within a 20 C budget.",
+          "translation": "这笔支出为10 C，在20 C预算以内。",
+          "wordIds": ["word-budget", "word-expense"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-budget-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“费用是8 C，税额是2 C。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-fee", "word-tax"],
+      "tokens": ["The", "fee", "is", "8", "C,", "and", "the", "tax", "is", "2", "C."],
+      "options": [
+        {
+          "id": "unit-travel-budget-order-answer",
+          "english": "The fee is 8 C, and the tax is 2 C.",
+          "translation": "费用是8 C，税额是2 C。",
+          "wordIds": ["word-fee", "word-tax"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["The fee is 8 C, and the tax is 2 C."]
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-budget-choice",
+      "kind": "choice",
+      "title": "本次请求确认的金额",
+      "prompt": "可请接待员确认费用8 C或税额2 C。两项金额都来自这张样例卡。",
+      "requiresWordIds": ["word-fee", "word-please", "word-tax"],
+      "options": [
+        {
+          "id": "unit-travel-budget-choose-fee",
+          "english": "Could you confirm the fee of 8 C, please?",
+          "translation": "可以请你确认费用是8 C吗？",
+          "wordIds": ["word-fee", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了费用8 C。接下来用这一项做完整表达。",
+          "effects": { "amount": "fee" }
+        },
+        {
+          "id": "unit-travel-budget-choose-tax",
+          "english": "Could you confirm the tax of 2 C, please?",
+          "translation": "可以请你确认税额是2 C吗？",
+          "wordIds": ["word-tax", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了税额2 C。接下来用这一项做完整表达。",
+          "effects": { "amount": "tax" }
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-budget-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "询问所选金额，尚未给出确认答复。",
+      "requiresWordIds": ["word-fee", "word-please", "word-tax"],
+      "speaker": "模拟费用资料员 Jo",
+      "line": "Which amount would you like confirmed?",
+      "lineTranslation": "你想请我确认哪项金额？",
+      "cases": [
+        {
+          "when": { "amount": "fee" },
+          "prompt": "询问所选金额，尚未给出确认答复。",
+          "options": [
+            {
+              "id": "unit-travel-budget-express-fee",
+              "english": "Could you confirm the fee of 8 C, please?",
+              "translation": "可以请你确认费用是8 C吗？",
+              "wordIds": ["word-fee", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求确认样例卡上的费用8 C。",
+              "accepted": [
+                "Could you confirm the fee of 8 C, please?",
+                "Please confirm that the fee is 8 C.",
+                "Can you check whether the fee is 8 C?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "amount": "tax" },
+          "prompt": "询问所选金额，尚未给出确认答复。",
+          "options": [
+            {
+              "id": "unit-travel-budget-express-tax",
+              "english": "Could you confirm the tax of 2 C, please?",
+              "translation": "可以请你确认税额是2 C吗？",
+              "wordIds": ["word-tax", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求确认样例卡上的税额2 C。",
+              "accepted": [
+                "Could you confirm the tax of 2 C, please?",
+                "Please confirm that the tax is 2 C.",
+                "Can you check whether the tax is 2 C?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which amount would you like confirmed?",
+        "replyTranslation": "你想请我确认哪项金额？"
+      }
+    },
+    {
+      "id": "unit-travel-budget-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "amount": "fee" },
+          "prompt": "你请求确认样例卡上的费用8 C。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-budget-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-budget-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "amount": "tax" },
+          "prompt": "你请求确认样例卡上的税额2 C。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-budget-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-budget-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读预算、支出、费用、税、小费、订金和余款标签，再确认一个给定金额。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 142,
+    "theme": "travel"
+  }
+}

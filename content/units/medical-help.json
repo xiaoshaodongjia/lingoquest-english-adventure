@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-medical-help",
+  "type": "teaching",
+  "title": "扮演虚构患者，说疼痛并请求医护沟通",
+  "description": "用虚构医疗资料卡认识医生、护士、诊所、医院、患者、药物、疼痛、生病与发烧。角色A卡给出膝盖痛，角色B卡给出发烧；选择角色后只报告卡片信息并请求沟通。",
+  "contextDefaults": { "role": null },
+  "words": [
+    {
+      "id": "word-doctor",
+      "english": "doctor",
+      "translation": "医生",
+      "example": "A doctor and a nurse work at this clinic. I have pain in my knee. Could I speak to a doctor, please? There is pain in my knee. I'd like to speak to a doctor, please. I feel pain in my knee. Please let me speak to a doctor.",
+      "exampleTranslation": "这间虚构诊所有一位医生和一位护士。 我的膝盖疼。可以请你让我与医生交谈吗？ 我的膝盖疼。可以请你让我与医生交谈吗？ 我的膝盖疼。可以请你让我与医生交谈吗？"
+    },
+    {
+      "id": "word-nurse",
+      "english": "nurse",
+      "translation": "护士",
+      "example": "A doctor and a nurse work at this clinic. I have a fever. Could I speak to a nurse, please? I'm running a fever. I'd like to speak to a nurse, please. I have a fever. Please let me speak to a nurse.",
+      "exampleTranslation": "这间虚构诊所有一位医生和一位护士。 我发烧了。可以请你让我与护士交谈吗？ 我发烧了。可以请你让我与护士交谈吗？ 我发烧了。可以请你让我与护士交谈吗？"
+    },
+    {
+      "id": "word-clinic",
+      "english": "clinic",
+      "translation": "诊所",
+      "example": "This card lists a clinic and a hospital.",
+      "exampleTranslation": "这张卡列出一家诊所和一家医院。"
+    },
+    {
+      "id": "word-hospital",
+      "english": "hospital",
+      "translation": "医院",
+      "example": "This card lists a clinic and a hospital.",
+      "exampleTranslation": "这张卡列出一家诊所和一家医院。"
+    },
+    {
+      "id": "word-patient",
+      "english": "patient",
+      "translation": "病人；患者",
+      "example": "The patient asks about the medicine.",
+      "exampleTranslation": "患者询问这份药物。"
+    },
+    {
+      "id": "word-medicine",
+      "english": "medicine",
+      "translation": "药；药物",
+      "example": "The patient asks about the medicine.",
+      "exampleTranslation": "患者询问这份药物。"
+    },
+    {
+      "id": "word-pain",
+      "english": "pain",
+      "translation": "疼痛",
+      "example": "I have pain in my knee. My knee hurts.",
+      "exampleTranslation": "我的膝盖疼。我的膝盖疼。"
+    },
+    {
+      "id": "word-hurt",
+      "english": "hurt",
+      "translation": "疼；使疼痛",
+      "example": "I have pain in my knee. My knee hurts.",
+      "exampleTranslation": "我的膝盖疼。我的膝盖疼。"
+    },
+    {
+      "id": "word-sick",
+      "english": "sick",
+      "translation": "生病的；不舒服的",
+      "example": "I feel sick, and I have a fever.",
+      "exampleTranslation": "我感觉不舒服，而且发烧。"
+    },
+    {
+      "id": "word-fever",
+      "english": "fever",
+      "translation": "发烧；发热",
+      "example": "I feel sick, and I have a fever.",
+      "exampleTranslation": "我感觉不舒服，而且发烧。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I speak to a doctor, please?",
+      "exampleTranslation": "可以请你让我与医生交谈吗？"
+    },
+    {
+      "id": "word-knee",
+      "english": "knee",
+      "translation": "膝盖",
+      "example": "My knee hurts in this role card.",
+      "exampleTranslation": "这张角色卡写着我的膝盖疼。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-medical-help-first",
+      "title": "医护人员与场所",
+      "wordIds": ["word-doctor", "word-nurse", "word-clinic", "word-hospital", "word-patient"]
+    },
+    {
+      "id": "group-medical-help-second",
+      "title": "药物、疼痛与不适",
+      "wordIds": ["word-medicine", "word-pain", "word-hurt", "word-sick", "word-fever"]
+    },
+    {
+      "id": "group-medical-help-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-knee"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "role",
+      "title": "本次虚构患者角色",
+      "values": { "pain": "角色A：膝盖疼，请求医生沟通", "fever": "角色B：发烧，请求护士沟通" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-medical-help-teach-1",
+      "kind": "teach",
+      "title": "医护人员与场所",
+      "prompt": "本课扮演虚构医疗资料卡上的角色。诊所A和医院B都设医生与护士资料；patient指患者，medicine指药物。角色A卡写膝盖痛，角色B卡写不舒服且发烧。先读卡片，再报告不适并请求与医护人员交谈。本次还没有医护答复。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-medical-help-first"
+    },
+    {
+      "id": "unit-medical-help-teach-2",
+      "kind": "teach",
+      "title": "药物、疼痛与不适",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-medical-help-second"
+    },
+    {
+      "id": "unit-medical-help-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-medical-help-support"
+    },
+    {
+      "id": "unit-medical-help-recognize-1",
+      "kind": "recognize",
+      "title": "认出两类医护人员",
+      "prompt": "人员卡明确列出这间虚构诊所的医生与护士。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-doctor", "word-nurse", "word-clinic", "word-hospital"],
+      "speaker": "模拟医疗资料员 Lin",
+      "line": "A doctor and a nurse work at this clinic.",
+      "lineTranslation": "这间虚构诊所有一位医生和一位护士。",
+      "options": [
+        {
+          "id": "unit-medical-help-recognize-1-yes",
+          "english": "A doctor and a nurse work at this clinic.",
+          "translation": "这间虚构诊所有一位医生和一位护士。",
+          "wordIds": ["word-doctor", "word-nurse", "word-clinic"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-medical-help-recognize-1-other",
+          "english": "This card lists a clinic and a hospital.",
+          "translation": "这张卡列出一家诊所和一家医院。",
+          "wordIds": ["word-clinic", "word-hospital"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-medical-help-recognize-2",
+      "kind": "recognize",
+      "title": "认出两种医疗场所",
+      "prompt": "场所卡分别列出虚构诊所A和虚构医院B。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-clinic", "word-hospital", "word-patient", "word-medicine"],
+      "speaker": "模拟医疗资料员 Lin",
+      "line": "This card lists a clinic and a hospital.",
+      "lineTranslation": "这张卡列出一家诊所和一家医院。",
+      "options": [
+        {
+          "id": "unit-medical-help-recognize-2-yes",
+          "english": "This card lists a clinic and a hospital.",
+          "translation": "这张卡列出一家诊所和一家医院。",
+          "wordIds": ["word-clinic", "word-hospital"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-medical-help-recognize-2-other",
+          "english": "The patient asks about the medicine.",
+          "translation": "患者询问这份药物。",
+          "wordIds": ["word-patient", "word-medicine"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-medical-help-recognize-3",
+      "kind": "recognize",
+      "title": "区分患者和药物",
+      "prompt": "对话图只显示患者在问药物，没有显示服药或治疗完成。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-patient", "word-medicine", "word-pain", "word-hurt", "word-knee"],
+      "speaker": "模拟医疗资料员 Lin",
+      "line": "The patient asks about the medicine.",
+      "lineTranslation": "患者询问这份药物。",
+      "options": [
+        {
+          "id": "unit-medical-help-recognize-3-yes",
+          "english": "The patient asks about the medicine.",
+          "translation": "患者询问这份药物。",
+          "wordIds": ["word-patient", "word-medicine"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-medical-help-recognize-3-other",
+          "english": "I have pain in my knee. My knee hurts.",
+          "translation": "我的膝盖疼。我的膝盖疼。",
+          "wordIds": ["word-pain", "word-hurt", "word-knee"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-medical-help-recognize-4",
+      "kind": "recognize",
+      "title": "用两种结构说疼",
+      "prompt": "角色A卡给出的同一信息可用pain名词或hurts动词表达。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-pain", "word-hurt", "word-knee", "word-sick", "word-fever"],
+      "speaker": "卡上的虚构患者 A",
+      "line": "I have pain in my knee. My knee hurts.",
+      "lineTranslation": "我的膝盖疼。我的膝盖疼。",
+      "options": [
+        {
+          "id": "unit-medical-help-recognize-4-yes",
+          "english": "I have pain in my knee. My knee hurts.",
+          "translation": "我的膝盖疼。我的膝盖疼。",
+          "wordIds": ["word-pain", "word-hurt", "word-knee"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-medical-help-recognize-4-other",
+          "english": "I feel sick, and I have a fever.",
+          "translation": "我感觉不舒服，而且发烧。",
+          "wordIds": ["word-sick", "word-fever"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-medical-help-recognize-5",
+      "kind": "recognize",
+      "title": "读角色B的不适卡",
+      "prompt": "角色B明确有不舒服和发烧两项预设信息，不由本课推断原因。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sick", "word-fever", "word-doctor", "word-nurse", "word-clinic"],
+      "speaker": "卡上的虚构患者 B",
+      "line": "I feel sick, and I have a fever.",
+      "lineTranslation": "我感觉不舒服，而且发烧。",
+      "options": [
+        {
+          "id": "unit-medical-help-recognize-5-yes",
+          "english": "I feel sick, and I have a fever.",
+          "translation": "我感觉不舒服，而且发烧。",
+          "wordIds": ["word-sick", "word-fever"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-medical-help-recognize-5-other",
+          "english": "A doctor and a nurse work at this clinic.",
+          "translation": "这间虚构诊所有一位医生和一位护士。",
+          "wordIds": ["word-doctor", "word-nurse", "word-clinic"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-medical-help-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我的膝盖疼。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-hurt", "word-knee"],
+      "tokens": ["My", "knee", "hurts."],
+      "options": [
+        {
+          "id": "unit-medical-help-order-answer",
+          "english": "My knee hurts.",
+          "translation": "我的膝盖疼。",
+          "wordIds": ["word-hurt", "word-knee"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["My knee hurts."]
+        }
+      ]
+    },
+    {
+      "id": "unit-medical-help-choice",
+      "kind": "choice",
+      "title": "本次虚构患者角色",
+      "prompt": "选A卡的膝盖疼，向医生请求沟通；或B卡的发烧，向护士请求沟通。本次两类工作人员都可接收沟通请求。",
+      "requiresWordIds": ["word-doctor", "word-pain", "word-please", "word-knee", "word-nurse", "word-fever"],
+      "options": [
+        {
+          "id": "unit-medical-help-choose-pain",
+          "english": "I have pain in my knee. Could I speak to a doctor, please?",
+          "translation": "我的膝盖疼。可以请你让我与医生交谈吗？",
+          "wordIds": ["word-doctor", "word-pain", "word-please", "word-knee"],
+          "acceptable": true,
+          "feedback": "你选择了角色A：膝盖疼，请求医生沟通。接下来用这一项做完整表达。",
+          "effects": { "role": "pain" }
+        },
+        {
+          "id": "unit-medical-help-choose-fever",
+          "english": "I have a fever. Could I speak to a nurse, please?",
+          "translation": "我发烧了。可以请你让我与护士交谈吗？",
+          "wordIds": ["word-nurse", "word-fever", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了角色B：发烧，请求护士沟通。接下来用这一项做完整表达。",
+          "effects": { "role": "fever" }
+        }
+      ]
+    },
+    {
+      "id": "unit-medical-help-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "扮演所选角色，报告卡片上的不适，再请求与所选医护人员交谈。",
+      "requiresWordIds": ["word-doctor", "word-pain", "word-please", "word-knee", "word-nurse", "word-fever"],
+      "speaker": "模拟医疗资料台接待员 Lin",
+      "line": "How can I help you with this role card?",
+      "lineTranslation": "你想怎样就这张角色卡请求帮助？",
+      "cases": [
+        {
+          "when": { "role": "pain" },
+          "prompt": "扮演所选角色，报告卡片上的不适，再请求与所选医护人员交谈。",
+          "options": [
+            {
+              "id": "unit-medical-help-express-pain",
+              "english": "I have pain in my knee. Could I speak to a doctor, please?",
+              "translation": "我的膝盖疼。可以请你让我与医生交谈吗？",
+              "wordIds": ["word-doctor", "word-pain", "word-please", "word-knee"],
+              "acceptable": true,
+              "feedback": "你扮演A卡患者，报告膝盖疼并请求医生沟通。",
+              "accepted": [
+                "I have pain in my knee. Could I speak to a doctor, please?",
+                "There is pain in my knee. I'd like to speak to a doctor, please.",
+                "I feel pain in my knee. Please let me speak to a doctor."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "role": "fever" },
+          "prompt": "扮演所选角色，报告卡片上的不适，再请求与所选医护人员交谈。",
+          "options": [
+            {
+              "id": "unit-medical-help-express-fever",
+              "english": "I have a fever. Could I speak to a nurse, please?",
+              "translation": "我发烧了。可以请你让我与护士交谈吗？",
+              "wordIds": ["word-nurse", "word-fever", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演B卡患者，报告卡片中的发烧并请求护士沟通。",
+              "accepted": [
+                "I have a fever. Could I speak to a nurse, please?",
+                "I'm running a fever. I'd like to speak to a nurse, please.",
+                "I have a fever. Please let me speak to a nurse."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "How can I help you with this role card?",
+        "replyTranslation": "你想怎样就这张角色卡请求帮助？"
+      }
+    },
+    {
+      "id": "unit-medical-help-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "role": "pain" },
+          "prompt": "你扮演A卡患者，报告膝盖疼并请求医生沟通。你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-medical-help-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-medical-help-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "role": "fever" },
+          "prompt": "你扮演B卡患者，报告卡片中的发烧并请求护士沟通。你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-medical-help-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-medical-help-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构医疗资料卡认识医生、护士、诊所、医院、患者、药物、疼痛、生病与发烧。角色A卡给出膝盖痛，角色B卡给出发烧；选择角色后只报告卡片信息并请求沟通。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 90,
+    "theme": "health"
+  }
+}

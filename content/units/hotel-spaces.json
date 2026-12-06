@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-hotel-spaces",
+  "type": "teaching",
+  "title": "在模拟酒店找前台、楼层和房间",
+  "description": "看虚构酒店平面图，认前台人员、大堂、英美电梯名称、楼层、走廊和阳台，再按所选楼上或楼下房间询问位置。",
+  "contextDefaults": {
+    "place": null
+  },
+  "words": [
+    {
+      "id": "word-reception",
+      "english": "reception",
+      "translation": "接待处；酒店前台",
+      "example": "The receptionist is at reception.",
+      "exampleTranslation": "接待员在酒店前台。"
+    },
+    {
+      "id": "word-receptionist",
+      "english": "receptionist",
+      "translation": "接待员；前台接待员",
+      "example": "The receptionist is at reception. The receptionist is in the lobby.",
+      "exampleTranslation": "接待员在酒店前台。 接待员在大堂里。"
+    },
+    {
+      "id": "word-lobby",
+      "english": "lobby",
+      "translation": "大堂",
+      "example": "The lift is in the lobby. The receptionist is in the lobby.",
+      "exampleTranslation": "电梯在大堂里。 接待员在大堂里。"
+    },
+    {
+      "id": "word-lift",
+      "english": "lift",
+      "translation": "电梯（英式常用）",
+      "example": "The lift is in the lobby.",
+      "exampleTranslation": "电梯在大堂里。"
+    },
+    {
+      "id": "word-elevator",
+      "english": "elevator",
+      "translation": "电梯（美式常用）",
+      "example": "The elevator is on this floor, not another floor.",
+      "exampleTranslation": "电梯在这一层，不是另一层。"
+    },
+    {
+      "id": "word-floor",
+      "english": "floor",
+      "translation": "楼层",
+      "example": "The elevator is on this floor, not another floor.",
+      "exampleTranslation": "电梯在这一层，不是另一层。"
+    },
+    {
+      "id": "word-upstairs",
+      "english": "upstairs",
+      "translation": "在楼上；到楼上",
+      "example": "Room one is upstairs. Room two is downstairs. My sample room is upstairs. Where is my room upstairs? Could you tell me where my room upstairs is? Can you tell me where my upstairs room is? Where can I find my upstairs room?",
+      "exampleTranslation": "一号房间在楼上，二号房间在楼下。 我的示例房间在楼上。 我那间楼上的房间在哪里？ 我那间楼上的房间在哪里？ 我那间楼上的房间在哪里？ 我那间楼上的房间在哪里？"
+    },
+    {
+      "id": "word-downstairs",
+      "english": "downstairs",
+      "translation": "在楼下；到楼下",
+      "example": "Room one is upstairs. Room two is downstairs. My sample room is downstairs. Where is my room downstairs? Could you tell me where my room downstairs is? Can you tell me where my downstairs room is? Where can I find my downstairs room?",
+      "exampleTranslation": "一号房间在楼上，二号房间在楼下。 我的示例房间在楼下。 我那间楼下的房间在哪里？ 我那间楼下的房间在哪里？ 我那间楼下的房间在哪里？ 我那间楼下的房间在哪里？"
+    },
+    {
+      "id": "word-hallway",
+      "english": "hallway",
+      "translation": "走廊",
+      "example": "The hallway leads to the balcony.",
+      "exampleTranslation": "走廊通向阳台。"
+    },
+    {
+      "id": "word-balcony",
+      "english": "balcony",
+      "translation": "阳台",
+      "example": "The hallway leads to the balcony.",
+      "exampleTranslation": "走廊通向阳台。"
+    },
+    {
+      "id": "word-another",
+      "english": "another",
+      "translation": "另一个；再一个",
+      "example": "The elevator is on this floor, not another floor.",
+      "exampleTranslation": "电梯在这一层，不是另一层。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "Room one is upstairs. Room two is downstairs. My sample room is upstairs. My sample room is downstairs. Where is my room upstairs? Where is my room downstairs?",
+      "exampleTranslation": "一号房间在楼上，二号房间在楼下。 我的示例房间在楼上。 我的示例房间在楼下。 我那间楼上的房间在哪里？ 我那间楼下的房间在哪里？"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "Room one is upstairs. Room two is downstairs.",
+      "exampleTranslation": "一号房间在楼上，二号房间在楼下。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Room one is upstairs. Room two is downstairs.",
+      "exampleTranslation": "一号房间在楼上，二号房间在楼下。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is my room upstairs? Where is my room downstairs?",
+      "exampleTranslation": "我那间楼上的房间在哪里？ 我那间楼下的房间在哪里？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-hotel-spaces-1",
+      "title": "前台与大堂电梯",
+      "wordIds": ["word-reception", "word-receptionist", "word-lobby", "word-lift", "word-elevator"]
+    },
+    {
+      "id": "group-hotel-spaces-2",
+      "title": "楼层和楼上楼下",
+      "wordIds": ["word-floor", "word-upstairs", "word-downstairs", "word-hallway", "word-balcony"]
+    },
+    {
+      "id": "group-hotel-spaces-3",
+      "title": "走廊、阳台与位置请求",
+      "wordIds": ["word-another", "word-room", "word-one", "word-two", "word-where"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "place",
+      "title": "本次练习的模拟房间位置",
+      "values": {
+        "upstairs": "楼上示例房间",
+        "downstairs": "楼下示例房间"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-hotel-spaces-teach-1",
+      "kind": "teach",
+      "title": "前台与大堂电梯",
+      "prompt": "先看虚构酒店地图词卡；lift 是英式常用电梯词，elevator 是美式常用词。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-spaces-1"
+    },
+    {
+      "id": "unit-hotel-spaces-teach-2",
+      "kind": "teach",
+      "title": "楼层和楼上楼下",
+      "prompt": "floor 在本课取楼层义项；upstairs/downstairs 表示楼上楼下，示例位置明确给定。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-spaces-2"
+    },
+    {
+      "id": "unit-hotel-spaces-teach-3",
+      "kind": "teach",
+      "title": "走廊、阳台与位置请求",
+      "prompt": "整句提问与回答仅属于这张虚构图，先看全句再表达。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-spaces-3"
+    },
+    {
+      "id": "unit-hotel-spaces-reception",
+      "kind": "recognize",
+      "title": "找到前台接待员",
+      "prompt": "平面图A把接待员标在 reception；不是在阳台。",
+      "requiresWordIds": ["word-receptionist", "word-reception", "word-balcony"],
+      "speaker": "模拟资料卡",
+      "line": "The receptionist is at reception.",
+      "lineTranslation": "接待员在酒店前台。",
+      "options": [
+        {
+          "id": "hotel-spaces-reception-match",
+          "english": "The receptionist is at reception.",
+          "translation": "接待员在酒店前台。",
+          "wordIds": ["word-receptionist", "word-reception"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：接待员在酒店前台。"
+        },
+        {
+          "id": "hotel-spaces-reception-other",
+          "english": "The receptionist is on the balcony.",
+          "translation": "接待员在阳台上。",
+          "wordIds": ["word-receptionist", "word-balcony"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“接待员在酒店前台。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-lobby",
+      "kind": "recognize",
+      "title": "读大堂里的电梯",
+      "prompt": "图A标明 Lift in lobby。lift 是英式英语常用的电梯说法。",
+      "requiresWordIds": ["word-lift", "word-lobby", "word-hallway"],
+      "speaker": "模拟资料卡",
+      "line": "The lift is in the lobby.",
+      "lineTranslation": "电梯在大堂里。",
+      "options": [
+        {
+          "id": "hotel-spaces-lobby-match",
+          "english": "The lift is in the lobby.",
+          "translation": "电梯在大堂里。",
+          "wordIds": ["word-lift", "word-lobby"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：电梯在大堂里。"
+        },
+        {
+          "id": "hotel-spaces-lobby-other",
+          "english": "The lift is in the hallway.",
+          "translation": "电梯在走廊里。",
+          "wordIds": ["word-lift", "word-hallway"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“电梯在大堂里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-floor",
+      "kind": "recognize",
+      "title": "读本层的美式电梯标签",
+      "prompt": "图B使用美式英语 Elevator，并明确标在当前这一层。elevator 与 lift 都可指电梯。",
+      "requiresWordIds": ["word-elevator", "word-floor", "word-another"],
+      "speaker": "模拟资料卡",
+      "line": "The elevator is on this floor.",
+      "lineTranslation": "电梯在这一层。",
+      "options": [
+        {
+          "id": "hotel-spaces-floor-match",
+          "english": "The elevator is on this floor, not another floor.",
+          "translation": "电梯在这一层，不是另一层。",
+          "wordIds": ["word-elevator", "word-floor", "word-another"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：电梯在这一层，不是另一层。"
+        },
+        {
+          "id": "hotel-spaces-floor-other",
+          "english": "The elevator is on another floor.",
+          "translation": "电梯在另一层。",
+          "wordIds": ["word-elevator", "word-floor", "word-another"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“电梯在这一层，不是另一层。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-up-down",
+      "kind": "recognize",
+      "title": "分清示例房间在楼上还是楼下",
+      "prompt": "房间示例卡给定：一号房间在楼上，二号房间在楼下。数字只是示例标签。",
+      "requiresWordIds": ["word-room", "word-one", "word-upstairs", "word-two", "word-downstairs"],
+      "speaker": "模拟资料卡",
+      "line": "Room one is upstairs. Room two is downstairs.",
+      "lineTranslation": "一号房间在楼上，二号房间在楼下。",
+      "options": [
+        {
+          "id": "hotel-spaces-up-down-match",
+          "english": "Room one is upstairs. Room two is downstairs.",
+          "translation": "一号房间在楼上，二号房间在楼下。",
+          "wordIds": ["word-room", "word-one", "word-upstairs", "word-two", "word-downstairs"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：一号房间在楼上，二号房间在楼下。"
+        },
+        {
+          "id": "hotel-spaces-up-down-other",
+          "english": "Room one is downstairs. Room two is upstairs.",
+          "translation": "一号房间在楼下，二号房间在楼上。",
+          "wordIds": ["word-room", "word-one", "word-downstairs", "word-two", "word-upstairs"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“一号房间在楼上，二号房间在楼下。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-balcony",
+      "kind": "recognize",
+      "title": "沿示意图找到走廊与阳台",
+      "prompt": "这张图明确画出走廊通向阳台，前台在另一侧。",
+      "requiresWordIds": ["word-hallway", "word-balcony", "word-reception"],
+      "speaker": "模拟资料卡",
+      "line": "The hallway leads to the balcony.",
+      "lineTranslation": "走廊通向阳台。",
+      "options": [
+        {
+          "id": "hotel-spaces-balcony-match",
+          "english": "The hallway leads to the balcony.",
+          "translation": "走廊通向阳台。",
+          "wordIds": ["word-hallway", "word-balcony"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：走廊通向阳台。"
+        },
+        {
+          "id": "hotel-spaces-balcony-other",
+          "english": "The hallway leads to reception.",
+          "translation": "走廊通向前台。",
+          "wordIds": ["word-hallway", "word-reception"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“走廊通向阳台。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-order-lobby",
+      "kind": "order",
+      "title": "拼出大堂里的接待员",
+      "prompt": "独立位置卡给定接待员现在来到大堂。按这张卡拼句。",
+      "requiresWordIds": ["word-receptionist", "word-lobby"],
+      "tokens": ["The receptionist", "is", "in the lobby"],
+      "options": [
+        {
+          "id": "hotel-spaces-order-lobby-sentence",
+          "english": "The receptionist is in the lobby.",
+          "translation": "接待员在大堂里。",
+          "wordIds": ["word-receptionist", "word-lobby"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：接待员在大堂里。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-choose-place",
+      "kind": "choice",
+      "title": "选一张房间位置示例卡",
+      "prompt": "选择楼上示例房间或楼下示例房间。这只是练习卡选择，没有预订或分配真实房间。",
+      "requiresWordIds": ["word-room", "word-upstairs", "word-downstairs"],
+      "speaker": "前台接待员",
+      "line": "Would you like to practice with the upstairs room or the downstairs room?",
+      "lineTranslation": "你想用楼上的房间还是楼下的房间练习？",
+      "clarification": {
+        "english": "Is the lift in the lobby?",
+        "translation": "电梯在大堂里吗？",
+        "reply": "Yes. The lift is in the lobby on this map.",
+        "replyTranslation": "是的，这张地图上的电梯在大堂里。"
+      },
+      "options": [
+        {
+          "id": "hotel-spaces-choose-place-upstairs",
+          "english": "My sample room is upstairs.",
+          "translation": "我的示例房间在楼上。",
+          "wordIds": ["word-room", "word-upstairs"],
+          "acceptable": true,
+          "feedback": "你选择了“楼上房间”，后续按这个真实选择表达。",
+          "effects": {
+            "place": "upstairs"
+          }
+        },
+        {
+          "id": "hotel-spaces-choose-place-downstairs",
+          "english": "My sample room is downstairs.",
+          "translation": "我的示例房间在楼下。",
+          "wordIds": ["word-room", "word-downstairs"],
+          "acceptable": true,
+          "feedback": "你选择了“楼下房间”，后续按这个真实选择表达。",
+          "effects": {
+            "place": "downstairs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-express-location",
+      "kind": "express",
+      "title": "按实际房间询问位置",
+      "prompt": "请向前台询问你所选示例房间的位置；回答只适用于这张酒店图。",
+      "requiresWordIds": ["word-where", "word-room", "word-upstairs", "word-downstairs"],
+      "speaker": "前台接待员",
+      "cases": [
+        {
+          "when": {
+            "place": "upstairs"
+          },
+          "prompt": "你选了楼上示例房间。请问清该房间在哪里。",
+          "line": "Which room are you asking about?",
+          "lineTranslation": "你在问哪一个房间？",
+          "options": [
+            {
+              "id": "hotel-spaces-express-location-upstairs",
+              "english": "Where is my room upstairs?",
+              "translation": "我那间楼上的房间在哪里？",
+              "wordIds": ["word-where", "word-room", "word-upstairs"],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“Your upstairs room is near the lift on floor two.”——你的楼上示例房间在二层的电梯附近。这是已给定模拟图的回答。",
+              "accepted": [
+                "Could you tell me where my room upstairs is?",
+                "Can you tell me where my upstairs room is?",
+                "Where can I find my upstairs room?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs"
+          },
+          "prompt": "你选了楼下示例房间。请问清该房间在哪里。",
+          "line": "Which room are you asking about?",
+          "lineTranslation": "你在问哪一个房间？",
+          "options": [
+            {
+              "id": "hotel-spaces-express-location-downstairs",
+              "english": "Where is my room downstairs?",
+              "translation": "我那间楼下的房间在哪里？",
+              "wordIds": ["word-where", "word-room", "word-downstairs"],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“Your downstairs room is near the lift on floor one.”——你的楼下示例房间在一层的电梯附近。这是已给定模拟图的回答。",
+              "accepted": [
+                "Could you tell me where my room downstairs is?",
+                "Can you tell me where my downstairs room is?",
+                "Where can I find my downstairs room?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-spaces-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "place": "upstairs"
+          },
+          "prompt": "你读了酒店前台、大堂、lift/elevator 两个电梯词、楼层、走廊和阳台。本次实际使用楼上示例房间，询问后得到前台明确位置回复：二层电梯附近。没有真实订房或入住。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-spaces-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-spaces-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs"
+          },
+          "prompt": "你读了酒店前台、大堂、lift/elevator 两个电梯词、楼层、走廊和阳台。本次实际使用楼下示例房间，询问后得到前台明确位置回复：一层电梯附近。没有真实订房或入住。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-spaces-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-spaces-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "看虚构酒店平面图，认前台人员、大堂、英美电梯名称、楼层、走廊和阳台，再按所选楼上或楼下房间询问位置。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 68,
+    "theme": "hotel"
+  }
+}

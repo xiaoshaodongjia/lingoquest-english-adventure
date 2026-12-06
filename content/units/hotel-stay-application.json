@@ -1,0 +1,678 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-hotel-stay-application",
+  "type": "application",
+  "title": "把酒店入住和需求说清楚",
+  "description": "在故事里的酒店确认预订，选择单人间或双人间，说明房间需求，再安排早餐时间与饮料。最后把请求用到大厅的新情境。所有选择是练习情境，不需要真实姓名或预订信息。",
+  "contextDefaults": {
+    "reservation-checked": false,
+    "room-type": null,
+    "need": null,
+    "breakfast-time": null,
+    "drink": null
+  },
+  "words": [
+    {
+      "id": "word-hotel",
+      "english": "hotel",
+      "translation": "酒店",
+      "example": "The hotel is here.",
+      "exampleTranslation": "酒店在这里。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "Your room is ready.",
+      "exampleTranslation": "你的房间准备好了。"
+    },
+    {
+      "id": "word-reservation",
+      "english": "reservation",
+      "translation": "预订",
+      "example": "I have a reservation.",
+      "exampleTranslation": "我有预订。"
+    },
+    {
+      "id": "word-book",
+      "english": "book",
+      "translation": "预订",
+      "example": "I would like to book a room.",
+      "exampleTranslation": "我想预订一个房间。"
+    },
+    {
+      "id": "word-date",
+      "english": "date",
+      "translation": "日期",
+      "example": "What is the date?",
+      "exampleTranslation": "今天是几号？"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "I need a room today.",
+      "exampleTranslation": "我今天需要一个房间。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "I would like a room for tomorrow.",
+      "exampleTranslation": "我想订一个明天入住的房间。"
+    },
+    {
+      "id": "word-night",
+      "english": "night",
+      "translation": "夜晚；住宿的一晚",
+      "example": "A room for one night, please.",
+      "exampleTranslation": "请给我一个房间，住一晚。"
+    },
+    {
+      "id": "word-single",
+      "english": "single",
+      "translation": "单人的；单个的",
+      "example": "A single room, please.",
+      "exampleTranslation": "请给我一个单人间。"
+    },
+    {
+      "id": "word-double",
+      "english": "double",
+      "translation": "双人的；双倍的",
+      "example": "A double room, please.",
+      "exampleTranslation": "请给我一个双人间。"
+    },
+    {
+      "id": "word-confirm",
+      "english": "confirm",
+      "translation": "确认",
+      "example": "Can you confirm my reservation?",
+      "exampleTranslation": "你可以确认我的预订吗？"
+    },
+    {
+      "id": "word-key",
+      "english": "key",
+      "translation": "钥匙；房间钥匙",
+      "example": "Can I have the room key, please?",
+      "exampleTranslation": "可以请你给我房间钥匙吗？"
+    },
+    {
+      "id": "word-towel",
+      "english": "towel",
+      "translation": "毛巾",
+      "example": "A towel, please.",
+      "exampleTranslation": "请给我一条毛巾。"
+    },
+    {
+      "id": "word-shower",
+      "english": "shower",
+      "translation": "淋浴；淋浴设备",
+      "example": "The water in the shower is cold.",
+      "exampleTranslation": "淋浴的水很冷。"
+    },
+    {
+      "id": "word-clean",
+      "english": "clean",
+      "translation": "干净的；清洁",
+      "example": "I would like a clean towel.",
+      "exampleTranslation": "我想要一条干净的毛巾。"
+    },
+    {
+      "id": "word-hot",
+      "english": "hot",
+      "translation": "热的",
+      "example": "The water is hot.",
+      "exampleTranslation": "水是热的。"
+    },
+    {
+      "id": "word-cold",
+      "english": "cold",
+      "translation": "冷的",
+      "example": "The water is cold.",
+      "exampleTranslation": "水是冷的。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could you help me, please?",
+      "exampleTranslation": "可以请你帮我吗？"
+    },
+    {
+      "id": "word-breakfast",
+      "english": "breakfast",
+      "translation": "早餐",
+      "example": "Breakfast is at seven.",
+      "exampleTranslation": "早餐在七点。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "What time is breakfast?",
+      "exampleTranslation": "早餐是几点？"
+    },
+    {
+      "id": "word-seven",
+      "english": "seven",
+      "translation": "七",
+      "example": "Breakfast starts at seven.",
+      "exampleTranslation": "早餐七点开始。"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "Breakfast starts at eight.",
+      "exampleTranslation": "早餐八点开始。"
+    },
+    {
+      "id": "word-coffee",
+      "english": "coffee",
+      "translation": "咖啡",
+      "example": "A coffee, please.",
+      "exampleTranslation": "请给我一杯咖啡。"
+    },
+    {
+      "id": "word-tea",
+      "english": "tea",
+      "translation": "茶",
+      "example": "I'd like tea, please.",
+      "exampleTranslation": "我想要茶，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks!",
+      "exampleTranslation": "谢谢！"
+    }
+  ],
+  "groups": [
+    {
+      "id": "stay-reservation",
+      "title": "预订与日期",
+      "wordIds": ["word-hotel", "word-room", "word-reservation", "word-book", "word-date", "word-today"]
+    },
+    {
+      "id": "stay-arrival",
+      "title": "入住与房间",
+      "wordIds": ["word-tomorrow", "word-night", "word-single", "word-double", "word-confirm", "word-key"]
+    },
+    {
+      "id": "stay-help",
+      "title": "房间需求",
+      "wordIds": ["word-towel", "word-shower", "word-clean", "word-hot", "word-cold", "word-help"]
+    },
+    {
+      "id": "stay-breakfast",
+      "title": "早餐与礼貌表达",
+      "wordIds": [
+        "word-breakfast",
+        "word-time",
+        "word-seven",
+        "word-eight",
+        "word-coffee",
+        "word-tea",
+        "word-please",
+        "word-thanks"
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "确认入住、提出需求，再安排自己的早餐。",
+    "icon": "book",
+    "minutes": 15,
+    "order": 7,
+    "theme": "hotel"
+  },
+  "resultFields": [
+    {
+      "key": "reservation-checked",
+      "title": "预订说明",
+      "values": {
+        "true": "已向接待员说明预订"
+      }
+    },
+    {
+      "key": "room-type",
+      "title": "本次选择的房间",
+      "values": {
+        "single": "单人间",
+        "double": "双人间"
+      }
+    },
+    {
+      "key": "need",
+      "title": "请求过的帮助",
+      "values": {
+        "towel": "一条干净毛巾",
+        "shower": "请人检查冷水淋浴"
+      }
+    },
+    {
+      "key": "breakfast-time",
+      "title": "本次早餐时间",
+      "values": {
+        "seven": "七点",
+        "eight": "八点"
+      }
+    },
+    {
+      "key": "drink",
+      "title": "早餐选择的饮料",
+      "values": {
+        "coffee": "咖啡",
+        "tea": "茶"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-hotel-stay-application-teach-1",
+      "kind": "teach",
+      "title": "预订与日期",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "stay-reservation"
+    },
+    {
+      "id": "unit-hotel-stay-application-teach-2",
+      "kind": "teach",
+      "title": "入住与房间",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "stay-arrival"
+    },
+    {
+      "id": "unit-hotel-stay-application-teach-3",
+      "kind": "teach",
+      "title": "房间需求",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "stay-help"
+    },
+    {
+      "id": "unit-hotel-stay-application-teach-4",
+      "kind": "teach",
+      "title": "早餐与礼貌表达",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "stay-breakfast"
+    },
+    {
+      "id": "unit-hotel-stay-application-reservation",
+      "kind": "choice",
+      "title": "先说明你有预订",
+      "prompt": "这次故事里，你已为今天订好房间。接住接待员的问题，说明你有预订。",
+      "requiresWordIds": ["word-reservation", "word-confirm", "word-today"],
+      "speaker": "接待员米卡",
+      "line": "Do you have a reservation for today?",
+      "lineTranslation": "你有今天的预订吗？",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "A reservation for today. Do you have one?",
+        "replyTranslation": "今天的预订。你有吗？"
+      },
+      "options": [
+        {
+          "id": "stay-has-reservation",
+          "english": "Yes, I have a reservation.",
+          "translation": "是的，我有预订。",
+          "wordIds": ["word-reservation"],
+          "acceptable": true,
+          "feedback": "接待员收到了你有预订的说明。",
+          "effects": {
+            "reservation-checked": true
+          }
+        },
+        {
+          "id": "stay-no-reservation",
+          "english": "No, I do not.",
+          "translation": "不，我没有。",
+          "wordIds": ["word-reservation"],
+          "acceptable": false,
+          "feedback": "这个故事里已经订好房间。可以再对照 reservation 的意思，再说明这次的事实。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-stay-application-room",
+      "kind": "choice",
+      "title": "选择这次的房间",
+      "prompt": "接待员让你在当前可提供的两种房间里选择。单人间和双人间都合理。",
+      "requiresWordIds": ["word-single", "word-double", "word-room", "word-please"],
+      "speaker": "接待员米卡",
+      "line": "We have a single room and a double room. Which would you like?",
+      "lineTranslation": "我们有单人间和双人间。你想要哪一种？",
+      "options": [
+        {
+          "id": "stay-single",
+          "english": "A single room, please.",
+          "translation": "请给我一个单人间。",
+          "wordIds": ["word-single", "word-room", "word-please"],
+          "acceptable": true,
+          "feedback": "这次入住安排为单人间。",
+          "effects": {
+            "room-type": "single"
+          }
+        },
+        {
+          "id": "stay-double",
+          "english": "A double room, please.",
+          "translation": "请给我一个双人间。",
+          "wordIds": ["word-double", "word-room", "word-please"],
+          "acceptable": true,
+          "feedback": "这次入住安排为双人间。",
+          "effects": {
+            "room-type": "double"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-stay-application-confirm-room",
+      "kind": "express",
+      "title": "确认你自己选的房间",
+      "prompt": "对照接待员的回应，用一句自己的英语确认这次的房间。",
+      "requiresWordIds": ["word-single", "word-double", "word-room", "word-confirm", "word-please"],
+      "speaker": "接待员米卡",
+      "cases": [
+        {
+          "when": {
+            "room-type": "single"
+          },
+          "prompt": "你选了单人间。告诉接待员你想要的是单人间。",
+          "line": "A single room. Is that right?",
+          "lineTranslation": "一个单人间，对吗？",
+          "options": [
+            {
+              "id": "stay-confirm-single",
+              "english": "A single room, please.",
+              "translation": "请给我一个单人间。",
+              "wordIds": ["word-single", "word-room", "word-please"],
+              "acceptable": true,
+              "feedback": "你核对过了这次选择的单人间。",
+              "accepted": [
+                "A single room, please.",
+                "Yes, a single room.",
+                "I would like a single room, please.",
+                "Yes, that is right."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "room-type": "double"
+          },
+          "prompt": "你选了双人间。告诉接待员你想要的是双人间。",
+          "line": "A double room. Is that right?",
+          "lineTranslation": "一个双人间，对吗？",
+          "options": [
+            {
+              "id": "stay-confirm-double",
+              "english": "A double room, please.",
+              "translation": "请给我一个双人间。",
+              "wordIds": ["word-double", "word-room", "word-please"],
+              "acceptable": true,
+              "feedback": "你核对过了这次选择的双人间。",
+              "accepted": [
+                "A double room, please.",
+                "Yes, a double room.",
+                "I would like a double room, please.",
+                "Yes, that is right."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-stay-application-need",
+      "kind": "choice",
+      "title": "房间里需要哪种帮助",
+      "prompt": "在故事里，你可以请求一条干净毛巾，或者请人检查冷水淋浴。选择这次真正想说明的事。",
+      "requiresWordIds": ["word-towel", "word-clean", "word-shower", "word-cold", "word-help", "word-please"],
+      "speaker": "接待员米卡",
+      "line": "How can I help with your room?",
+      "lineTranslation": "房间方面有什么需要我帮忙的吗？",
+      "options": [
+        {
+          "id": "stay-need-towel",
+          "english": "A clean towel, please.",
+          "translation": "请给我一条干净的毛巾。",
+          "wordIds": ["word-clean", "word-towel", "word-please"],
+          "acceptable": true,
+          "feedback": "接待员收到了干净毛巾的请求，准备送到你的房间。",
+          "effects": {
+            "need": "towel"
+          }
+        },
+        {
+          "id": "stay-need-shower",
+          "english": "The water in the shower is cold. Could you help?",
+          "translation": "淋浴水很冷。你可以帮忙吗？",
+          "wordIds": ["word-shower", "word-cold", "word-help"],
+          "acceptable": true,
+          "feedback": "接待员收到了检查淋浴的请求，准备安排人查看。",
+          "effects": {
+            "need": "shower"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-stay-application-acknowledge-help",
+      "kind": "express",
+      "title": "接住对方的帮助",
+      "prompt": "对方回应了你刚才的需求。用自己的说法感谢这次帮助。",
+      "requiresWordIds": ["word-thanks", "word-towel", "word-clean", "word-shower", "word-help"],
+      "speaker": "接待员米卡",
+      "cases": [
+        {
+          "when": {
+            "need": "towel"
+          },
+          "prompt": "接待员答应带来干净毛巾。回应一句感谢。",
+          "line": "I will bring you a clean towel.",
+          "lineTranslation": "我会给你送一条干净毛巾。",
+          "options": [
+            {
+              "id": "stay-thanks-towel",
+              "english": "Thanks for the towel.",
+              "translation": "谢谢你送毛巾。",
+              "wordIds": ["word-thanks", "word-towel"],
+              "acceptable": true,
+              "feedback": "你回应过这次送毛巾的安排；记录不表示毛巾已经实际送达。",
+              "accepted": ["Thanks for the towel.", "Thank you for the towel.", "Thanks!", "Thank you."]
+            }
+          ]
+        },
+        {
+          "when": {
+            "need": "shower"
+          },
+          "prompt": "接待员答应安排人检查淋浴。回应一句感谢。",
+          "line": "I will ask someone to check the shower.",
+          "lineTranslation": "我会请人检查淋浴。",
+          "options": [
+            {
+              "id": "stay-thanks-shower",
+              "english": "Thanks for your help.",
+              "translation": "谢谢你的帮助。",
+              "wordIds": ["word-thanks", "word-help"],
+              "acceptable": true,
+              "feedback": "你回应过检查淋浴的安排；记录不表示问题已经修好。",
+              "accepted": ["Thanks for your help.", "Thank you for your help.", "Thanks!", "Thank you."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-stay-application-breakfast-time",
+      "kind": "choice",
+      "title": "早餐时间由你选择",
+      "prompt": "这家故事酒店可在七点或八点去用早餐。接住回应，选适合这次安排的时间。",
+      "requiresWordIds": ["word-breakfast", "word-time", "word-seven", "word-eight", "word-please"],
+      "speaker": "接待员米卡",
+      "line": "You can have breakfast at seven or at eight. Which time would you like?",
+      "lineTranslation": "你可以七点或八点用早餐。你想选哪个时间？",
+      "clarification": {
+        "english": "What time is breakfast?",
+        "translation": "早餐是几点？",
+        "reply": "You can choose seven or eight.",
+        "replyTranslation": "你可以选择七点或八点。"
+      },
+      "options": [
+        {
+          "id": "stay-breakfast-seven",
+          "english": "Seven, please.",
+          "translation": "请安排七点。",
+          "wordIds": ["word-seven", "word-please"],
+          "acceptable": true,
+          "feedback": "这次早餐时间选为七点。",
+          "effects": {
+            "breakfast-time": "seven"
+          }
+        },
+        {
+          "id": "stay-breakfast-eight",
+          "english": "Eight, please.",
+          "translation": "请安排八点。",
+          "wordIds": ["word-eight", "word-please"],
+          "acceptable": true,
+          "feedback": "这次早餐时间选为八点。",
+          "effects": {
+            "breakfast-time": "eight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-stay-application-drink",
+      "kind": "choice",
+      "title": "早餐搭配什么饮料",
+      "prompt": "你可以搭配咖啡或茶。根据自己的需求选择，后面的请求会使用这次选择。",
+      "requiresWordIds": ["word-breakfast", "word-coffee", "word-tea", "word-please"],
+      "speaker": "早餐服务员艾米",
+      "line": "Would you like coffee or tea with breakfast?",
+      "lineTranslation": "早餐想搭配咖啡还是茶？",
+      "options": [
+        {
+          "id": "stay-drink-coffee",
+          "english": "Coffee, please.",
+          "translation": "请给我咖啡。",
+          "wordIds": ["word-coffee", "word-please"],
+          "acceptable": true,
+          "feedback": "这次早餐饮料选择了咖啡。",
+          "effects": {
+            "drink": "coffee"
+          }
+        },
+        {
+          "id": "stay-drink-tea",
+          "english": "Tea, please.",
+          "translation": "请给我茶。",
+          "wordIds": ["word-tea", "word-please"],
+          "acceptable": true,
+          "feedback": "这次早餐饮料选择了茶。",
+          "effects": {
+            "drink": "tea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-stay-application-transfer",
+      "kind": "express",
+      "title": "离开前，在大厅再用一次",
+      "prompt": "换到酒店大厅，礼貌地请求一份与早餐所选相同的饮料。可以换一种自然说法。",
+      "requiresWordIds": ["word-coffee", "word-tea", "word-please"],
+      "speaker": "大厅服务员诺拉",
+      "line": "What would you like before you leave?",
+      "lineTranslation": "离开之前，你想要什么？",
+      "cases": [
+        {
+          "when": {
+            "drink": "coffee"
+          },
+          "prompt": "你早餐选了咖啡。在大厅礼貌地再请求一份咖啡。",
+          "options": [
+            {
+              "id": "stay-transfer-coffee",
+              "english": "Coffee, please.",
+              "translation": "请给我咖啡。",
+              "wordIds": ["word-coffee", "word-please"],
+              "acceptable": true,
+              "feedback": "你把咖啡请求用到了大厅的新情境。",
+              "accepted": [
+                "Coffee, please.",
+                "Can I have coffee, please?",
+                "Could I have coffee, please?",
+                "I would like coffee, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "drink": "tea"
+          },
+          "prompt": "你早餐选了茶。在大厅礼貌地再请求一份茶。",
+          "options": [
+            {
+              "id": "stay-transfer-tea",
+              "english": "Tea, please.",
+              "translation": "请给我茶。",
+              "wordIds": ["word-tea", "word-please"],
+              "acceptable": true,
+              "feedback": "你把茶的请求用到了大厅的新情境。",
+              "accepted": [
+                "Tea, please.",
+                "Can I have tea, please?",
+                "Could I have tea, please?",
+                "I would like tea, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "请求可以用 …, please，也可以用 Can I have…?。示例只帮助对照意思，不要求逐字照抄。"
+    },
+    {
+      "id": "unit-hotel-stay-application-review",
+      "kind": "review",
+      "title": "回顾这次的入住安排",
+      "prompt": "回顾你选择的房间、请求的帮助、早餐时间和饮料。下面记录的是自己的下一步想法，不是学习成绩。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "stay-review-ready",
+          "english": "愿意换个酒店情境再试",
+          "translation": "自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你愿意在新情境中再试。"
+        },
+        {
+          "id": "stay-review-again",
+          "english": "想先回看词句与示例",
+          "translation": "自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你想回看；完成页可以重新打开这组。"
+        }
+      ]
+    }
+  ]
+}

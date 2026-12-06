@@ -1,0 +1,1965 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "groupId": "course-group-scenario-renting-day",
+      "tasks": [
+        {
+          "id": "writing-renting-1",
+          "title": "向房东核对宽带",
+          "situation": "你准备签租约，想确认租金是否包含宽带，以及连接问题应该找谁处理。",
+          "sourceUnitId": "unit-scenario-renting-first",
+          "wordIds": ["word-landlord", "word-broadband"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明租住需求"
+            },
+            {
+              "id": "request",
+              "label": "询问宽带费用"
+            },
+            {
+              "id": "detail",
+              "label": "确认联系对象"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you ask the landlord whether broadband is included in the rent?",
+              "translation": "你能问问房东，租金是否包含宽带吗？"
+            },
+            {
+              "english": "I would like to check the broadband connection with the landlord before I move in.",
+              "translation": "我想在搬入前和房东核对宽带连接的情况。"
+            }
+          ]
+        },
+        {
+          "id": "writing-renting-2",
+          "title": "核对押金和转租",
+          "situation": "你打算短租一个月，付款前需要了解押金能否退还，以及能否转租。",
+          "sourceUnitId": "unit-scenario-renting-second",
+          "wordIds": ["word-refundable", "word-sublet"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明租住安排"
+            },
+            {
+              "id": "request",
+              "label": "问清押金退还"
+            },
+            {
+              "id": "detail",
+              "label": "询问转租许可"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Is the deposit refundable, and am I allowed to sublet the flat for one month?",
+              "translation": "押金可以退还吗？我可以把公寓转租一个月吗？"
+            },
+            {
+              "english": "Could you confirm whether the deposit is refundable and whether I can sublet this room?",
+              "translation": "请确认一下押金是否可退，以及我能否转租这个房间。"
+            }
+          ]
+        },
+        {
+          "id": "writing-renting-3",
+          "title": "询问住处和楼宇联系人",
+          "situation": "你正在找下周入住的住处，想知道这栋楼是否有可以联系的看管员。",
+          "sourceUnitId": "unit-scenario-renting-third",
+          "wordIds": ["word-caretaker", "word-accommodation"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说清入住需求"
+            },
+            {
+              "id": "request",
+              "label": "询问住处信息"
+            },
+            {
+              "id": "detail",
+              "label": "确认联系对象"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I am looking for accommodation for next week. Is there a caretaker I can speak to?",
+              "translation": "我在找下周的住处。这里有我可以联系的楼宇看管员吗？"
+            },
+            {
+              "english": "Could the caretaker tell me whether any accommodation is available in this building?",
+              "translation": "看管员能告诉我这栋楼里是否有可住的房间吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-laundry-day",
+      "tasks": [
+        {
+          "id": "writing-laundry-1",
+          "title": "询问洗涤剂的用法",
+          "situation": "你第一次使用一款洗涤剂，不知道应该用多少，也想确认衣物是否需要再次漂洗。",
+          "sourceUnitId": "unit-scenario-laundry-first",
+          "wordIds": ["word-detergent", "word-rinse"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明不熟悉产品"
+            },
+            {
+              "id": "request",
+              "label": "问清用量"
+            },
+            {
+              "id": "detail",
+              "label": "询问漂洗步骤"
+            }
+          ],
+          "examples": [
+            {
+              "english": "How much detergent should I use, and should I rinse the shirt again?",
+              "translation": "我应该用多少洗涤剂？这件衬衫还需要再漂洗一次吗？"
+            },
+            {
+              "english": "Could you show me how to use this detergent and rinse these clothes?",
+              "translation": "你能教我如何使用这种洗涤剂并漂洗这些衣服吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-laundry-2",
+          "title": "确认清洁顺序",
+          "situation": "你需要清洗一块布并清洁餐桌，想确认先浸泡还是先消毒。",
+          "sourceUnitId": "unit-scenario-laundry-second",
+          "wordIds": ["word-soak", "word-disinfect"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明要清洁的物品"
+            },
+            {
+              "id": "request",
+              "label": "询问处理顺序"
+            },
+            {
+              "id": "detail",
+              "label": "明确两项动作"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Should I soak the cloth first and then disinfect the table?",
+              "translation": "我应该先浸泡这块布，再给桌子消毒吗？"
+            },
+            {
+              "english": "Could you help me soak this cloth and disinfect the kitchen table afterwards?",
+              "translation": "你能帮我浸泡这块布，之后再给厨房桌子消毒吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-laundry-3",
+          "title": "请人处理床品和脏衣",
+          "situation": "客人即将到来，你想请室友清洗厚被子并清空脏衣篮。",
+          "sourceUnitId": "unit-scenario-laundry-third",
+          "wordIds": ["word-duvet", "word-hamper"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "交代准备背景"
+            },
+            {
+              "id": "request",
+              "label": "提出具体请求"
+            },
+            {
+              "id": "detail",
+              "label": "说明需要处理的物品"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you wash the duvet and empty the hamper before our guests arrive?",
+              "translation": "客人到来前，你能洗一下厚被子并清空脏衣篮吗？"
+            },
+            {
+              "english": "The duvet needs washing. Could you take the clothes out of the hamper too?",
+              "translation": "厚被子需要清洗。你也能把脏衣篮里的衣服拿出来吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-home-day",
+      "tasks": [
+        {
+          "id": "writing-home-1",
+          "title": "向房东说明温控和管道问题",
+          "situation": "房间很冷，而且水管出现问题。你需要请房东检查两个地方。",
+          "sourceUnitId": "unit-scenario-home-first",
+          "wordIds": ["word-thermostat", "word-plumbing"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "描述房屋问题"
+            },
+            {
+              "id": "request",
+              "label": "指出两处设施"
+            },
+            {
+              "id": "detail",
+              "label": "请求安排检查"
+            }
+          ],
+          "examples": [
+            {
+              "english": "The room is cold. Could you check the thermostat and the plumbing?",
+              "translation": "房间很冷。你能检查一下温控器和管道吗？"
+            },
+            {
+              "english": "I think there is a problem with the thermostat and the plumbing. Could someone have a look?",
+              "translation": "我觉得温控器和管道有问题。能请人来看一下吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-home-2",
+          "title": "安排水管工并说明电灯问题",
+          "situation": "你发现水管漏水，同时电灯开关不工作，想联系物业安排维修。",
+          "sourceUnitId": "unit-scenario-home-second",
+          "wordIds": ["word-plumber", "word-switch"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明维修需求"
+            },
+            {
+              "id": "request",
+              "label": "请求水管工"
+            },
+            {
+              "id": "detail",
+              "label": "补充开关问题"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you call a plumber? The light switch is not working either.",
+              "translation": "你能联系水管工吗？电灯开关也不工作了。"
+            },
+            {
+              "english": "I need a plumber for the leak, and I would like someone to check the switch.",
+              "translation": "我需要水管工处理漏水，也想请人检查开关。"
+            }
+          ]
+        },
+        {
+          "id": "writing-home-3",
+          "title": "借工具更换灯泡",
+          "situation": "灯泡坏了，你想向邻居借工具箱，并确认能否自行更换。",
+          "sourceUnitId": "unit-scenario-home-third",
+          "wordIds": ["word-bulb", "word-toolbox"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明灯泡问题"
+            },
+            {
+              "id": "request",
+              "label": "提出借物请求"
+            },
+            {
+              "id": "detail",
+              "label": "询问更换方法"
+            }
+          ],
+          "examples": [
+            {
+              "english": "May I borrow your toolbox to replace this bulb?",
+              "translation": "我可以借你的工具箱来更换这个灯泡吗？"
+            },
+            {
+              "english": "The bulb has stopped working. Could you help me find a toolbox?",
+              "translation": "灯泡不亮了。你能帮我找一个工具箱吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-road-day",
+      "tasks": [
+        {
+          "id": "writing-road-1",
+          "title": "说明轮胎和雨刷问题",
+          "situation": "车辆轮胎可能被扎破，雨刷也损坏了，你需要向维修店说明情况。",
+          "sourceUnitId": "unit-scenario-road-first",
+          "wordIds": ["word-puncture", "word-wiper"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明车辆问题"
+            },
+            {
+              "id": "request",
+              "label": "指出两个部件"
+            },
+            {
+              "id": "detail",
+              "label": "请求检查"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I think I have a puncture, and the wiper is broken. Could you check the car?",
+              "translation": "我觉得轮胎被扎破了，雨刷也坏了。你能检查一下车吗？"
+            },
+            {
+              "english": "Could you repair the puncture and have a look at the wiper?",
+              "translation": "你能修补轮胎破口，并检查一下雨刷吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-road-2",
+          "title": "请求道路救援并说明导航问题",
+          "situation": "你的车停在路边，导航设备也没有反应，你需要请求帮助定位。",
+          "sourceUnitId": "unit-scenario-road-second",
+          "wordIds": ["word-roadside", "word-satnav"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "交代路边状况"
+            },
+            {
+              "id": "request",
+              "label": "提出救援请求"
+            },
+            {
+              "id": "detail",
+              "label": "说明导航困难"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I need roadside help. My satnav is not working, so I am not sure where I am.",
+              "translation": "我需要道路救援。我的卫星导航不工作，所以不确定自己在哪里。"
+            },
+            {
+              "english": "Could you send roadside assistance? I cannot get a location from the satnav.",
+              "translation": "你能派道路救援吗？我无法从导航设备获得位置。"
+            }
+          ]
+        },
+        {
+          "id": "writing-road-3",
+          "title": "请维修店检查车灯和油门",
+          "situation": "开车时你发现一个车前灯不亮，油门反应也异常，需要预约检查。",
+          "sourceUnitId": "unit-scenario-road-third",
+          "wordIds": ["word-headlight", "word-accelerator"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明驾驶问题"
+            },
+            {
+              "id": "request",
+              "label": "指出车灯和油门"
+            },
+            {
+              "id": "detail",
+              "label": "请求维修安排"
+            }
+          ],
+          "examples": [
+            {
+              "english": "One headlight is not working, and the accelerator feels unusual. Could I book a check?",
+              "translation": "一个车前灯不亮，油门的感觉也不正常。我可以预约检查吗？"
+            },
+            {
+              "english": "Could you check the headlight and the accelerator before I drive again?",
+              "translation": "在我再次驾驶前，你能检查车前灯和油门吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-airtravel-day",
+      "tasks": [
+        {
+          "id": "writing-airtravel-1",
+          "title": "航班取消后询问补助",
+          "situation": "你的航班取消了，航空公司安排你等到第二天，你想询问餐食代金券。",
+          "sourceUnitId": "unit-scenario-airtravel-first",
+          "wordIds": ["word-voucher", "word-cancellation"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明航班取消"
+            },
+            {
+              "id": "request",
+              "label": "提出代金券请求"
+            },
+            {
+              "id": "detail",
+              "label": "说明等待安排"
+            }
+          ],
+          "examples": [
+            {
+              "english": "My flight has been cancelled. Can I get a meal voucher because of the cancellation?",
+              "translation": "我的航班取消了。因为这次取消，我能领取餐食代金券吗？"
+            },
+            {
+              "english": "Could you explain the cancellation and tell me whether a voucher is available?",
+              "translation": "你能说明取消的情况，并告诉我是否可以领取代金券吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-airtravel-2",
+          "title": "听到广播后申请改订",
+          "situation": "广播通知了航班变动，你没有听清下一步，想确认如何重新预订。",
+          "sourceUnitId": "unit-scenario-airtravel-second",
+          "wordIds": ["word-rebook", "word-announcement"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "交代广播背景"
+            },
+            {
+              "id": "request",
+              "label": "询问改订方法"
+            },
+            {
+              "id": "detail",
+              "label": "请求明确说明"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I heard the announcement. Could you help me rebook my flight?",
+              "translation": "我听到了广播。你能帮我重新预订航班吗？"
+            },
+            {
+              "english": "Could you repeat the announcement and tell me where I can rebook?",
+              "translation": "你能重复一下广播，并告诉我在哪里可以改订吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-airtravel-3",
+          "title": "核对登机手续和安全带",
+          "situation": "你已经换到了另一个座位，想确认登机凭证是否仍有效，以及安全带如何系好。",
+          "sourceUnitId": "unit-scenario-airtravel-third",
+          "wordIds": ["word-valid", "word-seatbelt"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明座位变动"
+            },
+            {
+              "id": "request",
+              "label": "核对凭证有效性"
+            },
+            {
+              "id": "detail",
+              "label": "询问安全带用法"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Is my boarding pass still valid for this seat, and could you help me with the seatbelt?",
+              "translation": "我的登机牌在这个座位上仍然有效吗？你能帮我系好安全带吗？"
+            },
+            {
+              "english": "Could you check that my ticket is valid and show me how to fasten the seatbelt?",
+              "translation": "你能核对我的机票是否有效，并示范如何系好安全带吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-shopping-day",
+      "tasks": [
+        {
+          "id": "writing-shopping-1",
+          "title": "核对优惠券与订阅费用",
+          "situation": "你准备购买一项按月收费的服务，想确认优惠券能否使用以及优惠持续多久。",
+          "sourceUnitId": "unit-scenario-shopping-first",
+          "wordIds": ["word-coupon", "word-subscription"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明订阅项目"
+            },
+            {
+              "id": "request",
+              "label": "询问优惠券规则"
+            },
+            {
+              "id": "detail",
+              "label": "核对费用安排"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Can I use this coupon for the subscription, and how long does the discount last?",
+              "translation": "我可以用这张优惠券订阅服务吗？优惠能持续多久？"
+            },
+            {
+              "english": "Could you check whether the coupon applies to my monthly subscription?",
+              "translation": "你能核对这张优惠券是否适用于我的月度订阅吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-shopping-2",
+          "title": "向售后描述故障商品",
+          "situation": "刚收到的商品不能使用，你已准备好包装条码，需要询问退换方式。",
+          "sourceUnitId": "unit-scenario-shopping-second",
+          "wordIds": ["word-faulty", "word-barcode"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明商品故障"
+            },
+            {
+              "id": "request",
+              "label": "提供条码信息"
+            },
+            {
+              "id": "detail",
+              "label": "询问售后办法"
+            }
+          ],
+          "examples": [
+            {
+              "english": "This item is faulty. Here is the barcode. Could I exchange it?",
+              "translation": "这个商品有故障。这是条码。我可以换货吗？"
+            },
+            {
+              "english": "Could you use the barcode to find my order? The product is faulty.",
+              "translation": "你能用条码查找我的订单吗？这个产品有故障。"
+            }
+          ]
+        },
+        {
+          "id": "writing-shopping-3",
+          "title": "向客服说明购物车问题",
+          "situation": "网店页面能打开，但你无法把商品加入购物车，需要请客服帮助。",
+          "sourceUnitId": "unit-scenario-shopping-third",
+          "wordIds": ["word-storefront", "word-cart"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明购物页面"
+            },
+            {
+              "id": "request",
+              "label": "描述购物车问题"
+            },
+            {
+              "id": "detail",
+              "label": "请求技术帮助"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I can open the storefront, but I cannot add anything to the cart. Could you help?",
+              "translation": "我能打开网店页面，但无法把任何东西加入购物车。你能帮忙吗？"
+            },
+            {
+              "english": "Could you check the cart on your storefront? My order will not go through.",
+              "translation": "你能检查网店的购物车吗？我的订单提交不了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-banking-day",
+      "tasks": [
+        {
+          "id": "writing-banking-1",
+          "title": "询问取款与还款安排",
+          "situation": "你需要取出部分现金，同时想核对本月还款日期和金额。",
+          "sourceUnitId": "unit-scenario-banking-first",
+          "wordIds": ["word-withdraw", "word-repayment"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明现金需求"
+            },
+            {
+              "id": "request",
+              "label": "询问取款办法"
+            },
+            {
+              "id": "detail",
+              "label": "核对还款安排"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I would like to withdraw some cash and check this month's repayment.",
+              "translation": "我想取一些现金，并核对这个月的还款。"
+            },
+            {
+              "english": "Could you tell me how much I can withdraw before my next repayment?",
+              "translation": "你能告诉我，在下次还款之前我可以取出多少钱吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-banking-2",
+          "title": "核对非接触式付款记录",
+          "situation": "你刷卡付款后看到一笔不熟悉的交易，需要请银行确认来源。",
+          "sourceUnitId": "unit-scenario-banking-second",
+          "wordIds": ["word-transaction", "word-contactless"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明付款方式"
+            },
+            {
+              "id": "request",
+              "label": "指出陌生交易"
+            },
+            {
+              "id": "detail",
+              "label": "请求核对"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I used contactless payment, but I do not recognise this transaction. Could you check it?",
+              "translation": "我使用了非接触式付款，但不认识这笔交易。你能核对一下吗？"
+            },
+            {
+              "english": "Could you tell me which transaction came from my contactless card payment?",
+              "translation": "你能告诉我，哪笔交易来自我的非接触式刷卡付款吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-banking-3",
+          "title": "寻找取款机并确认贷款联系人",
+          "situation": "你来到银行网点，既想找取款机，也需要知道贷款事务应该联系谁。",
+          "sourceUnitId": "unit-scenario-banking-third",
+          "wordIds": ["word-lender", "word-cashpoint"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明两项需求"
+            },
+            {
+              "id": "request",
+              "label": "询问取款机位置"
+            },
+            {
+              "id": "detail",
+              "label": "确认贷款联系人"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Where is the nearest cashpoint, and who should I contact at the lender?",
+              "translation": "最近的取款机在哪里？我应该联系贷款方的哪位工作人员？"
+            },
+            {
+              "english": "Could you direct me to a cashpoint and give me the lender's contact details?",
+              "translation": "你能告诉我取款机的位置，并给我贷款方的联系方式吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-digital-day",
+      "tasks": [
+        {
+          "id": "writing-digital-1",
+          "title": "向同事确认网页刷新步骤",
+          "situation": "网页没有更新，你不确定应该刷新当前标签页还是打开新的页面。",
+          "sourceUnitId": "unit-scenario-digital-first",
+          "wordIds": ["word-refresh", "word-tab"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "描述网页问题"
+            },
+            {
+              "id": "request",
+              "label": "询问标签页操作"
+            },
+            {
+              "id": "detail",
+              "label": "确认刷新步骤"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Should I refresh this tab, or open a new one?",
+              "translation": "我应该刷新这个标签页，还是打开一个新的？"
+            },
+            {
+              "english": "The page has not changed. Could you show me how to refresh the tab?",
+              "translation": "页面没有变化。你能示范如何刷新标签页吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-digital-2",
+          "title": "向技术支持发送错误截图",
+          "situation": "应用出现错误，你想先发截图给技术支持，再确认是否需要重启。",
+          "sourceUnitId": "unit-scenario-digital-second",
+          "wordIds": ["word-restart", "word-screenshot"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "描述应用故障"
+            },
+            {
+              "id": "request",
+              "label": "提供截图"
+            },
+            {
+              "id": "detail",
+              "label": "询问是否重启"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I can send you a screenshot of the error. Should I restart the app?",
+              "translation": "我可以给你发送错误截图。我应该重启应用吗？"
+            },
+            {
+              "english": "Could you look at this screenshot before I restart the computer?",
+              "translation": "在我重启电脑之前，你能先看一下这张截图吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-digital-3",
+          "title": "确认会议静音与文件备份",
+          "situation": "在线会议马上开始，你想确认麦克风已静音，并检查工作文件的备份。",
+          "sourceUnitId": "unit-scenario-digital-third",
+          "wordIds": ["word-mute", "word-backup"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明会议准备"
+            },
+            {
+              "id": "request",
+              "label": "核对静音状态"
+            },
+            {
+              "id": "detail",
+              "label": "询问备份情况"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you check that I am on mute and that the file has a backup?",
+              "translation": "你能检查我是否已静音，以及文件是否有备份吗？"
+            },
+            {
+              "english": "I will mute my microphone. Could you help me make a backup first?",
+              "translation": "我会把麦克风静音。你能先帮我做一份备份吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-clinic-day",
+      "tasks": [
+        {
+          "id": "writing-clinic-1",
+          "title": "预约牙科与视力检查",
+          "situation": "你需要牙科检查，也想检查眼镜度数，希望前台介绍相应专业人员。",
+          "sourceUnitId": "unit-scenario-clinic-first",
+          "wordIds": ["word-dentist", "word-optician"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明两类检查"
+            },
+            {
+              "id": "request",
+              "label": "询问预约安排"
+            },
+            {
+              "id": "detail",
+              "label": "明确专业人员"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could I make appointments with a dentist and an optician?",
+              "translation": "我可以预约牙医和验光师吗？"
+            },
+            {
+              "english": "I need a dentist for a tooth problem and an optician to check my glasses.",
+              "translation": "我需要牙医处理牙齿问题，也需要验光师检查眼镜。"
+            }
+          ]
+        },
+        {
+          "id": "writing-clinic-2",
+          "title": "咨询疫苗并补充视力情况",
+          "situation": "你准备预约疫苗接种，同时最近视力有变化，想询问该如何安排检查。",
+          "sourceUnitId": "unit-scenario-clinic-second",
+          "wordIds": ["word-vaccine", "word-eyesight"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明疫苗需求"
+            },
+            {
+              "id": "request",
+              "label": "补充视力变化"
+            },
+            {
+              "id": "detail",
+              "label": "请求安排建议"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I would like to ask about a vaccine. My eyesight has changed too. Who should I see?",
+              "translation": "我想咨询疫苗。我的视力也有变化。我应该找谁检查？"
+            },
+            {
+              "english": "Could you book a vaccine appointment and a check of my eyesight?",
+              "translation": "你能安排疫苗预约和视力检查吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-clinic-3",
+          "title": "描述皮疹并请求医生解释",
+          "situation": "你发现手臂上有皮疹，医生说明了诊断，但你没有完全理解。",
+          "sourceUnitId": "unit-scenario-clinic-third",
+          "wordIds": ["word-rash", "word-diagnosis"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "描述皮疹位置"
+            },
+            {
+              "id": "request",
+              "label": "询问诊断含义"
+            },
+            {
+              "id": "detail",
+              "label": "请求易懂说明"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I have a rash on my arm. Could you explain the diagnosis in simple words?",
+              "translation": "我的手臂上有皮疹。你能用简单的话解释诊断吗？"
+            },
+            {
+              "english": "Could you tell me what this rash means and explain your diagnosis?",
+              "translation": "你能告诉我这个皮疹意味着什么，并解释你的诊断吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-wellbeing-day",
+      "tasks": [
+        {
+          "id": "writing-wellbeing-1",
+          "title": "询问营养产品的标签",
+          "situation": "你在查看一款补充剂的标签，想知道其中蛋白质含量，并请工作人员解释。",
+          "sourceUnitId": "unit-scenario-wellbeing-first",
+          "wordIds": ["word-protein", "word-supplement"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明产品类型"
+            },
+            {
+              "id": "request",
+              "label": "询问蛋白质含量"
+            },
+            {
+              "id": "detail",
+              "label": "请求标签说明"
+            }
+          ],
+          "examples": [
+            {
+              "english": "How much protein is in this supplement? Could you explain the label?",
+              "translation": "这种补充剂含多少蛋白质？你能解释一下标签吗？"
+            },
+            {
+              "english": "Could you help me compare the protein in these two supplement products?",
+              "translation": "你能帮我比较这两种补充剂中的蛋白质吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-wellbeing-2",
+          "title": "向护士补充脚踝和心率情况",
+          "situation": "你来到诊所，脚踝不舒服，想请护士检查并测量脉搏。",
+          "sourceUnitId": "unit-scenario-wellbeing-second",
+          "wordIds": ["word-pulse", "word-ankle"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明脚踝不适"
+            },
+            {
+              "id": "request",
+              "label": "请求检查"
+            },
+            {
+              "id": "detail",
+              "label": "提出脉搏测量需求"
+            }
+          ],
+          "examples": [
+            {
+              "english": "My ankle hurts. Could you check it and take my pulse?",
+              "translation": "我的脚踝疼。你能检查一下并测量我的脉搏吗？"
+            },
+            {
+              "english": "Could you take my pulse before looking at the swelling around my ankle?",
+              "translation": "你能先测量我的脉搏，再检查脚踝周围的肿胀吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-wellbeing-3",
+          "title": "向教练询问锻炼安排",
+          "situation": "你想参加有氧锻炼，但最近肌肉不舒服，希望教练帮助调整强度。",
+          "sourceUnitId": "unit-scenario-wellbeing-third",
+          "wordIds": ["word-muscle", "word-aerobic"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明锻炼目标"
+            },
+            {
+              "id": "request",
+              "label": "描述肌肉情况"
+            },
+            {
+              "id": "detail",
+              "label": "请求合适安排"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I have a sore muscle. Could we choose a lighter aerobic exercise today?",
+              "translation": "我的肌肉酸痛。今天可以选择强度轻一些的有氧运动吗？"
+            },
+            {
+              "english": "Could you explain which aerobic activities are suitable when a muscle feels sore?",
+              "translation": "你能说明肌肉酸痛时哪些有氧活动比较合适吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-food-day",
+      "tasks": [
+        {
+          "id": "writing-food-1",
+          "title": "在市场询问两种蔬菜",
+          "situation": "你准备做晚饭，想买茄子和花椰菜，并询问是否可以少量购买。",
+          "sourceUnitId": "unit-scenario-food-first",
+          "wordIds": ["word-aubergine", "word-cauliflower"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明要买的蔬菜"
+            },
+            {
+              "id": "request",
+              "label": "询问售卖情况"
+            },
+            {
+              "id": "detail",
+              "label": "交代数量需求"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Do you have aubergine and cauliflower? I only need a small amount of each.",
+              "translation": "你这里有茄子和花椰菜吗？每种我只需要少量。"
+            },
+            {
+              "english": "Could I buy one aubergine and half a cauliflower?",
+              "translation": "我可以买一个茄子和半个花椰菜吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-food-2",
+          "title": "在面包店核对原料",
+          "situation": "你想购买黑麦面包，但需要确认是否含芝麻，请店员查看原料标签。",
+          "sourceUnitId": "unit-scenario-food-second",
+          "wordIds": ["word-rye", "word-sesame"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明面包类型"
+            },
+            {
+              "id": "request",
+              "label": "询问芝麻成分"
+            },
+            {
+              "id": "detail",
+              "label": "请求核对标签"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Does this rye bread contain sesame? Could you check the ingredients?",
+              "translation": "这个黑麦面包含芝麻吗？你能核对原料吗？"
+            },
+            {
+              "english": "I would like rye bread without sesame. Do you have any?",
+              "translation": "我想要不含芝麻的黑麦面包。你这里有吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-food-3",
+          "title": "请厨师减少腌料中的辣椒",
+          "situation": "你在点菜，担心腌料太辣，想请厨师少放辣椒并说明做法。",
+          "sourceUnitId": "unit-scenario-food-third",
+          "wordIds": ["word-chilli", "word-marinade"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明口味需求"
+            },
+            {
+              "id": "request",
+              "label": "指出辣椒和腌料"
+            },
+            {
+              "id": "detail",
+              "label": "提出调整请求"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you use less chilli in the marinade? I prefer a mild flavour.",
+              "translation": "你能在腌料里少放些辣椒吗？我喜欢温和一点的味道。"
+            },
+            {
+              "english": "Does the marinade contain chilli, and could you make it less spicy?",
+              "translation": "腌料里有辣椒吗？你能把它做得不那么辣吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-cooking-day",
+      "tasks": [
+        {
+          "id": "writing-cooking-1",
+          "title": "向朋友确认烹饪动作",
+          "situation": "你第一次按配方做汤，不确定应该小火煨多久，以及是否需要搅打。",
+          "sourceUnitId": "unit-scenario-cooking-first",
+          "wordIds": ["word-simmer", "word-whisk"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明烹饪任务"
+            },
+            {
+              "id": "request",
+              "label": "询问小火煨制"
+            },
+            {
+              "id": "detail",
+              "label": "确认搅打动作"
+            }
+          ],
+          "examples": [
+            {
+              "english": "How long should I simmer the soup, and do I need to whisk it?",
+              "translation": "我应该把汤小火煨多久？需要搅打吗？"
+            },
+            {
+              "english": "Could you show me when to whisk this mixture and when to let it simmer?",
+              "translation": "你能示范什么时候搅打这个混合物，以及什么时候让它小火慢煨吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-cooking-2",
+          "title": "核对配方中的预热要求",
+          "situation": "你准备烘焙，配方说明不够清楚，你想确认烤箱的预热温度和时间。",
+          "sourceUnitId": "unit-scenario-cooking-second",
+          "wordIds": ["word-preheat", "word-recipe"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明所用配方"
+            },
+            {
+              "id": "request",
+              "label": "询问预热要求"
+            },
+            {
+              "id": "detail",
+              "label": "请求具体温度时间"
+            }
+          ],
+          "examples": [
+            {
+              "english": "The recipe says to preheat the oven. What temperature should I use?",
+              "translation": "配方说要预热烤箱。我应该用什么温度？"
+            },
+            {
+              "english": "Could you help me read this recipe and tell me how long to preheat the oven?",
+              "translation": "你能帮我读这份配方，并告诉我需要预热烤箱多久吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-cooking-3",
+          "title": "请同伴递厨房用品",
+          "situation": "你正在准备面条，手里拿着食物，需要同伴递滤水篮和围裙。",
+          "sourceUnitId": "unit-scenario-cooking-third",
+          "wordIds": ["word-colander", "word-apron"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "交代当前任务"
+            },
+            {
+              "id": "request",
+              "label": "请求两样用品"
+            },
+            {
+              "id": "detail",
+              "label": "使用清楚礼貌表达"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you pass me the colander and an apron, please?",
+              "translation": "请把滤水篮和一条围裙递给我好吗？"
+            },
+            {
+              "english": "I need to drain the pasta. Where are the colander and the apron?",
+              "translation": "我需要把意面的水沥干。滤水篮和围裙在哪里？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-outdoors-day",
+      "tasks": [
+        {
+          "id": "writing-outdoors-1",
+          "title": "到营地后借照明用品",
+          "situation": "你傍晚到达营地，没有带够照明用品，想向管理员借手电筒。",
+          "sourceUnitId": "unit-scenario-outdoors-first",
+          "wordIds": ["word-campsite", "word-torch"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明到达营地"
+            },
+            {
+              "id": "request",
+              "label": "提出借物请求"
+            },
+            {
+              "id": "detail",
+              "label": "交代照明需求"
+            }
+          ],
+          "examples": [
+            {
+              "english": "We have just arrived at the campsite. Could we borrow a torch?",
+              "translation": "我们刚到营地。可以借一支手电筒吗？"
+            },
+            {
+              "english": "Is there a torch available at the campsite office?",
+              "translation": "营地办公室有可以借用的手电筒吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-outdoors-2",
+          "title": "向向导询问景点路线",
+          "situation": "你想从草地走到瀑布，但不熟悉路线，需要向导说明方向。",
+          "sourceUnitId": "unit-scenario-outdoors-second",
+          "wordIds": ["word-waterfall", "word-meadow"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明起点与目的地"
+            },
+            {
+              "id": "request",
+              "label": "询问行走路线"
+            },
+            {
+              "id": "detail",
+              "label": "请求方向说明"
+            }
+          ],
+          "examples": [
+            {
+              "english": "How do we get from the meadow to the waterfall?",
+              "translation": "我们怎样从草地走到瀑布？"
+            },
+            {
+              "english": "Could you show us the path to the waterfall from this meadow?",
+              "translation": "你能告诉我们从这片草地通往瀑布的路吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-outdoors-3",
+          "title": "向工作人员询问徒步和划船",
+          "situation": "你想先走一段步道，再体验独木舟，需要询问活动位置和安排。",
+          "sourceUnitId": "unit-scenario-outdoors-third",
+          "wordIds": ["word-trail", "word-canoe"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明两项活动"
+            },
+            {
+              "id": "request",
+              "label": "询问步道"
+            },
+            {
+              "id": "detail",
+              "label": "确认独木舟安排"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Where does the trail start, and can we hire a canoe afterwards?",
+              "translation": "步道从哪里开始？之后我们可以租一条独木舟吗？"
+            },
+            {
+              "english": "Could you recommend a short trail near the canoe rental point?",
+              "translation": "你能推荐独木舟租赁点附近的一条短步道吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-environment-day",
+      "tasks": [
+        {
+          "id": "writing-environment-1",
+          "title": "讨论社区能源方案",
+          "situation": "社区准备更新能源设施，你想了解太阳能是否有助于减少污染。",
+          "sourceUnitId": "unit-scenario-environment-first",
+          "wordIds": ["word-pollution", "word-solar"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "提出社区问题"
+            },
+            {
+              "id": "request",
+              "label": "询问太阳能方案"
+            },
+            {
+              "id": "detail",
+              "label": "联系减少污染目标"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could solar power help us reduce pollution in this area?",
+              "translation": "太阳能能帮助我们减少这个地区的污染吗？"
+            },
+            {
+              "english": "I would like to learn how solar energy might reduce local pollution.",
+              "translation": "我想了解太阳能可能怎样减少当地污染。"
+            }
+          ]
+        },
+        {
+          "id": "writing-environment-2",
+          "title": "向同伴提出环保选择",
+          "situation": "活动现场提供一次性杯子，你想建议改用可重复使用的杯子以节省资源。",
+          "sourceUnitId": "unit-scenario-environment-second",
+          "wordIds": ["word-reusable", "word-conserve"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "指出当前用品"
+            },
+            {
+              "id": "request",
+              "label": "提出可重复使用方案"
+            },
+            {
+              "id": "detail",
+              "label": "说明节约目的"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could we use reusable cups to conserve resources?",
+              "translation": "我们可以用可重复使用的杯子来节约资源吗？"
+            },
+            {
+              "english": "I suggest bringing a reusable bottle so we can conserve water and materials.",
+              "translation": "我建议带一个可重复使用的水瓶，这样我们可以节约水和材料。"
+            }
+          ]
+        },
+        {
+          "id": "writing-environment-3",
+          "title": "为清洁自然区域征求支持",
+          "situation": "公园里出现垃圾，你想邀请邻居参加清理，并说明保护生物多样性的目标。",
+          "sourceUnitId": "unit-scenario-environment-third",
+          "wordIds": ["word-litter", "word-biodiversity"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明垃圾问题"
+            },
+            {
+              "id": "request",
+              "label": "邀请参加行动"
+            },
+            {
+              "id": "detail",
+              "label": "交代保护目标"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you help us pick up litter to protect biodiversity in the park?",
+              "translation": "你能帮我们捡拾垃圾，以保护公园的生物多样性吗？"
+            },
+            {
+              "english": "We want to reduce litter and protect biodiversity. Would you join the clean-up?",
+              "translation": "我们想减少垃圾并保护生物多样性。你愿意参加清理活动吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-education-day",
+      "tasks": [
+        {
+          "id": "writing-education-1",
+          "title": "向老师核对考试和作业时间",
+          "situation": "你担心把两个截止时间记混，想请老师确认考试日期与作业提交时间。",
+          "sourceUnitId": "unit-scenario-education-first",
+          "wordIds": ["word-exam", "word-assignment"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明时间不确定"
+            },
+            {
+              "id": "request",
+              "label": "核对考试日期"
+            },
+            {
+              "id": "detail",
+              "label": "询问作业截止时间"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you confirm the exam date and the deadline for the assignment?",
+              "translation": "你能确认考试日期和作业的截止时间吗？"
+            },
+            {
+              "english": "I am not sure when the exam is or when to hand in the assignment. Could you clarify?",
+              "translation": "我不确定考试时间和作业提交时间。你能说明一下吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-education-2",
+          "title": "向学校询问报名与奖学金",
+          "situation": "你准备报名一门课程，希望了解奖学金是否需要提前申请。",
+          "sourceUnitId": "unit-scenario-education-second",
+          "wordIds": ["word-scholarship", "word-enrol"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明报名计划"
+            },
+            {
+              "id": "request",
+              "label": "询问奖学金申请"
+            },
+            {
+              "id": "detail",
+              "label": "核对办理顺序"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I would like to enrol in this course. Should I apply for the scholarship first?",
+              "translation": "我想报名这门课程。我应该先申请奖学金吗？"
+            },
+            {
+              "english": "Could you explain how to enrol and whether a scholarship is available?",
+              "translation": "你能说明如何报名，以及是否有奖学金吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-education-3",
+          "title": "请老师指导复习与评分标准",
+          "situation": "你准备用闪卡复习一项任务，希望老师解释评分量表中的要求。",
+          "sourceUnitId": "unit-scenario-education-third",
+          "wordIds": ["word-flashcard", "word-rubric"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明复习方式"
+            },
+            {
+              "id": "request",
+              "label": "询问评分标准"
+            },
+            {
+              "id": "detail",
+              "label": "请求具体指导"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could I use a flashcard for each topic in the rubric?",
+              "translation": "我可以为评分量表中的每个主题制作一张闪卡吗？"
+            },
+            {
+              "english": "Could you explain the rubric and suggest what to put on a flashcard?",
+              "translation": "你能解释评分量表，并建议闪卡上应该写些什么吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-jobsearch-day",
+      "tasks": [
+        {
+          "id": "writing-jobsearch-1",
+          "title": "向招聘人员补充申请材料",
+          "situation": "招聘人员要求补充材料，你想确认是否需要发送简历和推荐信息。",
+          "sourceUnitId": "unit-scenario-jobsearch-first",
+          "wordIds": ["word-resume", "word-reference"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明申请背景"
+            },
+            {
+              "id": "request",
+              "label": "核对简历"
+            },
+            {
+              "id": "detail",
+              "label": "询问推荐材料"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Should I send my resume and a reference with the application?",
+              "translation": "我应该随申请发送简历和推荐信息吗？"
+            },
+            {
+              "english": "Could you confirm whether you need an updated resume and a reference?",
+              "translation": "你能确认是否需要更新后的简历和推荐信息吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-jobsearch-2",
+          "title": "面试时询问工作安排",
+          "situation": "你正在了解一份临时工作，想询问工作时间是否灵活。",
+          "sourceUnitId": "unit-scenario-jobsearch-second",
+          "wordIds": ["word-flexible", "word-temporary"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明临时岗位"
+            },
+            {
+              "id": "request",
+              "label": "询问时间安排"
+            },
+            {
+              "id": "detail",
+              "label": "核对灵活性"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Is this temporary role suitable for someone who needs flexible hours?",
+              "translation": "这个临时岗位适合需要灵活工作时间的人吗？"
+            },
+            {
+              "english": "Could you tell me whether the hours are flexible and how long the temporary contract lasts?",
+              "translation": "你能告诉我工作时间是否灵活，以及临时合同持续多久吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-jobsearch-3",
+          "title": "展示作品前核对保密要求",
+          "situation": "你想在面试时展示作品集，但其中有客户资料，需要先说明保密限制。",
+          "sourceUnitId": "unit-scenario-jobsearch-third",
+          "wordIds": ["word-portfolio", "word-confidential"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明作品集内容"
+            },
+            {
+              "id": "request",
+              "label": "指出保密要求"
+            },
+            {
+              "id": "detail",
+              "label": "询问展示范围"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Some work in my portfolio is confidential. May I show only the public examples?",
+              "translation": "我的作品集中有些工作内容是保密的。我可以只展示公开案例吗？"
+            },
+            {
+              "english": "Could you advise me on sharing my portfolio without revealing confidential information?",
+              "translation": "你能建议我如何分享作品集而不泄露保密信息吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-services-day",
+      "tasks": [
+        {
+          "id": "writing-services-1",
+          "title": "向社区服务中心询问店铺",
+          "situation": "你需要配一把钥匙并修改衣服，想向服务中心询问锁匠和裁缝的地址。",
+          "sourceUnitId": "unit-scenario-services-first",
+          "wordIds": ["word-locksmith", "word-tailor"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明两项服务需求"
+            },
+            {
+              "id": "request",
+              "label": "询问锁匠"
+            },
+            {
+              "id": "detail",
+              "label": "询问裁缝"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you recommend a locksmith and a tailor nearby?",
+              "translation": "你能推荐附近的锁匠和裁缝吗？"
+            },
+            {
+              "english": "I need a spare key and a clothing repair. Where can I find a locksmith and a tailor?",
+              "translation": "我需要备用钥匙和衣物修补。在哪里能找到锁匠和裁缝？"
+            }
+          ]
+        },
+        {
+          "id": "writing-services-2",
+          "title": "预约理发与手部护理",
+          "situation": "你希望在周末预约理发和美甲，需要确认能否安排在同一天。",
+          "sourceUnitId": "unit-scenario-services-second",
+          "wordIds": ["word-haircut", "word-manicure"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明想预约的服务"
+            },
+            {
+              "id": "request",
+              "label": "交代周末时间"
+            },
+            {
+              "id": "detail",
+              "label": "询问同日安排"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could I book a haircut and a manicure for Saturday?",
+              "translation": "我可以预约周六理发和美甲吗？"
+            },
+            {
+              "english": "Are a haircut and a manicure available on the same day this weekend?",
+              "translation": "这个周末可以在同一天安排理发和美甲吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-services-3",
+          "title": "为孩子询问照护登记",
+          "situation": "你准备登记儿童照护服务，想确认监护人需要提交哪些信息。",
+          "sourceUnitId": "unit-scenario-services-third",
+          "wordIds": ["word-childcare", "word-guardian"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明照护需求"
+            },
+            {
+              "id": "request",
+              "label": "询问登记材料"
+            },
+            {
+              "id": "detail",
+              "label": "明确监护人身份"
+            }
+          ],
+          "examples": [
+            {
+              "english": "What information does the guardian need to provide for childcare?",
+              "translation": "办理儿童照护服务时，监护人需要提供哪些信息？"
+            },
+            {
+              "english": "I am the child's guardian. Could you explain the childcare registration process?",
+              "translation": "我是孩子的监护人。你能说明儿童照护的登记流程吗？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-social-day",
+      "tasks": [
+        {
+          "id": "writing-social-1",
+          "title": "感谢同行者的帮助",
+          "situation": "旅途中同行者一直提供帮助，你想真诚表达感谢并说明对方的重要性。",
+          "sourceUnitId": "unit-scenario-social-first",
+          "wordIds": ["word-companion", "word-gratitude"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明得到的帮助"
+            },
+            {
+              "id": "request",
+              "label": "表达感谢"
+            },
+            {
+              "id": "detail",
+              "label": "提到同行关系"
+            }
+          ],
+          "examples": [
+            {
+              "english": "You have been a wonderful companion. I would like to express my gratitude for your help.",
+              "translation": "你是一位很好的同行者。我想表达对你帮助的感谢。"
+            },
+            {
+              "english": "I am grateful to have you as my companion. Thank you for all your support.",
+              "translation": "我很感激能有你作伴。谢谢你所有的支持。"
+            }
+          ]
+        },
+        {
+          "id": "writing-social-2",
+          "title": "化解一次尴尬误会",
+          "situation": "你刚才的话让对方感到不舒服，希望真诚道歉，并说明自己并非有意冒犯。",
+          "sourceUnitId": "unit-scenario-social-second",
+          "wordIds": ["word-sincere", "word-awkward"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "承认气氛尴尬"
+            },
+            {
+              "id": "request",
+              "label": "表达真诚歉意"
+            },
+            {
+              "id": "detail",
+              "label": "说明并非有意冒犯"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I am sorry that the conversation became awkward. My apology is sincere.",
+              "translation": "很抱歉，这次谈话变得尴尬了。我的道歉是真诚的。"
+            },
+            {
+              "english": "I feel awkward about what happened, and I want to offer a sincere apology.",
+              "translation": "我对刚才的事情感到尴尬，并想真诚地道歉。"
+            }
+          ]
+        },
+        {
+          "id": "writing-social-3",
+          "title": "在重聚时修复关系",
+          "situation": "你与朋友很久没有见面，希望在重聚时为以前的不愉快请求谅解。",
+          "sourceUnitId": "unit-scenario-social-third",
+          "wordIds": ["word-reunion", "word-forgive"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "交代重聚背景"
+            },
+            {
+              "id": "request",
+              "label": "提到过去的不愉快"
+            },
+            {
+              "id": "detail",
+              "label": "请求谅解"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I am glad we could have this reunion. Can you forgive me for what happened before?",
+              "translation": "我很高兴我们能再次相聚。你能原谅以前发生的事情吗？"
+            },
+            {
+              "english": "Before the reunion, I wanted to ask if you could forgive my mistake.",
+              "translation": "在重聚之前，我想问你能否原谅我的错误。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-leisure-day",
+      "tasks": [
+        {
+          "id": "writing-leisure-1",
+          "title": "向朋友询问书影音推荐",
+          "situation": "你想在通勤时听节目、周末读书，希望朋友推荐播客和小说。",
+          "sourceUnitId": "unit-scenario-leisure-first",
+          "wordIds": ["word-podcast", "word-novel"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明休闲需求"
+            },
+            {
+              "id": "request",
+              "label": "询问播客"
+            },
+            {
+              "id": "detail",
+              "label": "询问小说推荐"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you recommend a podcast for my journey and a novel for the weekend?",
+              "translation": "你能推荐一个旅途中听的播客，以及一本周末读的小说吗？"
+            },
+            {
+              "english": "I am looking for a good podcast and a new novel. Do you have any suggestions?",
+              "translation": "我在找一个好播客和一本新小说。你有什么建议吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-leisure-2",
+          "title": "观影前询问预告和字幕",
+          "situation": "你想观看一部电影，但需要英文字幕，希望确认预告片是否也提供字幕。",
+          "sourceUnitId": "unit-scenario-leisure-second",
+          "wordIds": ["word-trailer", "word-subtitle"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明观影需求"
+            },
+            {
+              "id": "request",
+              "label": "询问预告片"
+            },
+            {
+              "id": "detail",
+              "label": "核对字幕"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Does the trailer have an English subtitle option?",
+              "translation": "这段预告片有英文字幕选项吗？"
+            },
+            {
+              "english": "Could you send me the trailer and tell me where to turn on the subtitle option?",
+              "translation": "你能给我发送预告片，并告诉我在哪里打开字幕选项吗？"
+            }
+          ]
+        },
+        {
+          "id": "writing-leisure-3",
+          "title": "为活动准备管弦乐播放列表",
+          "situation": "你要为一个小型活动准备音乐，想请同伴推荐管弦乐曲目。",
+          "sourceUnitId": "unit-scenario-leisure-third",
+          "wordIds": ["word-playlist", "word-orchestra"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明活动准备"
+            },
+            {
+              "id": "request",
+              "label": "询问音乐选择"
+            },
+            {
+              "id": "detail",
+              "label": "请求播放列表建议"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you help me make a playlist of music played by an orchestra?",
+              "translation": "你能帮我制作一份由管弦乐队演奏的音乐播放列表吗？"
+            },
+            {
+              "english": "I would like some orchestra music for our playlist. What would you recommend?",
+              "translation": "我想在播放列表中加入一些管弦乐。你会推荐什么？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "course-group-scenario-communication-day",
+      "tasks": [
+        {
+          "id": "writing-communication-1",
+          "title": "向工作人员说明咨询目的",
+          "situation": "你到服务台咨询活动，希望清楚说明自己的意图并询问安排。",
+          "sourceUnitId": "unit-scenario-communication-first",
+          "wordIds": ["word-enquire", "word-intention"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明到访目的"
+            },
+            {
+              "id": "request",
+              "label": "提出具体咨询"
+            },
+            {
+              "id": "detail",
+              "label": "清楚表达意图"
+            }
+          ],
+          "examples": [
+            {
+              "english": "I would like to enquire about the event. My intention is to join as a volunteer.",
+              "translation": "我想咨询这项活动。我的意图是以志愿者身份参加。"
+            },
+            {
+              "english": "May I enquire about the arrangements? My intention is to attend the whole day.",
+              "translation": "我可以咨询安排吗？我打算参加一整天。"
+            }
+          ]
+        },
+        {
+          "id": "writing-communication-2",
+          "title": "打断后澄清误解",
+          "situation": "会议中你发现大家误解了自己的意思，需要礼貌打断并重新说明。",
+          "sourceUnitId": "unit-scenario-communication-second",
+          "wordIds": ["word-interruption", "word-misunderstanding"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "礼貌说明打断"
+            },
+            {
+              "id": "request",
+              "label": "指出存在误解"
+            },
+            {
+              "id": "detail",
+              "label": "请求澄清机会"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Sorry for the interruption, but I think there has been a misunderstanding.",
+              "translation": "抱歉打断一下，但我认为这里有一个误解。"
+            },
+            {
+              "english": "Could I clarify one point? I apologise for the interruption and want to avoid a misunderstanding.",
+              "translation": "我可以澄清一点吗？很抱歉打断，我希望避免误解。"
+            }
+          ]
+        },
+        {
+          "id": "writing-communication-3",
+          "title": "向负责人确认批准并请求支持",
+          "situation": "你提出了一个活动计划，希望负责人确认是否批准，并给予团队鼓励。",
+          "sourceUnitId": "unit-scenario-communication-third",
+          "wordIds": ["word-approval", "word-encouragement"],
+          "checks": [
+            {
+              "id": "purpose",
+              "label": "说明提出的计划"
+            },
+            {
+              "id": "request",
+              "label": "询问批准结果"
+            },
+            {
+              "id": "detail",
+              "label": "请求团队支持"
+            }
+          ],
+          "examples": [
+            {
+              "english": "Could you confirm your approval of the plan and offer the team some encouragement?",
+              "translation": "你能确认是否批准这个计划，并给团队一些鼓励吗？"
+            },
+            {
+              "english": "We are waiting for approval, and a little encouragement would help the team.",
+              "translation": "我们正在等待批准，一些鼓励也会对团队有帮助。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

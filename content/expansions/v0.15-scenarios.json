@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "id": "v0.15",
+  "scope": "intended contexts recorded separately from authored case arrays",
+  "scenarios": {
+    "unit-quality-and-use": [
+      { "material": "map", "state": "ready" },
+      { "material": "map", "state": "sure" },
+      { "material": "guide", "state": "ready" },
+      { "material": "guide", "state": "sure" }
+    ],
+    "unit-accuracy-and-details": [
+      { "accuracy": "correct", "scope": "park" },
+      { "accuracy": "correct", "scope": "island" },
+      { "accuracy": "wrong", "scope": "park" },
+      { "accuracy": "wrong", "scope": "island" }
+    ],
+    "unit-common-and-current": [
+      { "version": "new", "meeting": "current" },
+      { "version": "new", "meeting": "regular" },
+      { "version": "original", "meeting": "current" },
+      { "version": "original", "meeting": "regular" }
+    ],
+    "unit-describe-a-choice-day": [
+      { "version": "new", "scope": "park", "quality": "beautiful" },
+      { "version": "new", "scope": "park", "quality": "clear" },
+      { "version": "new", "scope": "island", "quality": "beautiful" },
+      { "version": "new", "scope": "island", "quality": "clear" },
+      { "version": "original", "scope": "park", "quality": "beautiful" },
+      { "version": "original", "scope": "park", "quality": "clear" },
+      { "version": "original", "scope": "island", "quality": "beautiful" },
+      { "version": "original", "scope": "island", "quality": "clear" }
+    ],
+    "unit-movement-prepositions": [
+      { "direction-plan": "park", "placement-plan": "table" },
+      { "direction-plan": "park", "placement-plan": "bag" },
+      { "direction-plan": "stairs", "placement-plan": "table" },
+      { "direction-plan": "stairs", "placement-plan": "bag" }
+    ],
+    "unit-linking-conditions": [
+      { "condition-plan": "rain", "today-focus": "reason" },
+      { "condition-plan": "rain", "today-focus": "alternative" },
+      { "condition-plan": "opening", "today-focus": "reason" },
+      { "condition-plan": "opening", "today-focus": "alternative" }
+    ],
+    "unit-possibility-and-transitions": [
+      { "forecast-card": "possible", "focus-card": "comparison" },
+      { "forecast-card": "possible", "focus-card": "simultaneous" },
+      { "forecast-card": "likely", "focus-card": "comparison" },
+      { "forecast-card": "likely", "focus-card": "simultaneous" }
+    ],
+    "unit-precise-directions-day": [
+      { "direction-plan": "park", "condition-plan": "rain", "forecast-card": "possible" },
+      { "direction-plan": "park", "condition-plan": "rain", "forecast-card": "likely" },
+      { "direction-plan": "park", "condition-plan": "opening", "forecast-card": "possible" },
+      { "direction-plan": "park", "condition-plan": "opening", "forecast-card": "likely" },
+      { "direction-plan": "stairs", "condition-plan": "rain", "forecast-card": "possible" },
+      { "direction-plan": "stairs", "condition-plan": "rain", "forecast-card": "likely" },
+      { "direction-plan": "stairs", "condition-plan": "opening", "forecast-card": "possible" },
+      { "direction-plan": "stairs", "condition-plan": "opening", "forecast-card": "likely" }
+    ],
+    "unit-everyday-gestures": [
+      { "refreshment-plan": "eat", "response-plan": "yes" },
+      { "refreshment-plan": "eat", "response-plan": "no" },
+      { "refreshment-plan": "drink", "response-plan": "yes" },
+      { "refreshment-plan": "drink", "response-plan": "no" }
+    ],
+    "unit-building-and-deciding": [
+      { "activity-plan": "apply", "project-plan": "bridge" },
+      { "activity-plan": "apply", "project-plan": "map" },
+      { "activity-plan": "consider", "project-plan": "bridge" },
+      { "activity-plan": "consider", "project-plan": "map" }
+    ],
+    "unit-packing-and-moving": [
+      { "door-plan": "push", "bag-plan": "pack" },
+      { "door-plan": "push", "bag-plan": "unpack" },
+      { "door-plan": "pull", "bag-plan": "pack" },
+      { "door-plan": "pull", "bag-plan": "unpack" }
+    ],
+    "unit-prepare-and-act-day": [
+      { "activity-plan": "apply", "refreshment-plan": "eat", "bag-plan": "pack" },
+      { "activity-plan": "apply", "refreshment-plan": "eat", "bag-plan": "unpack" },
+      { "activity-plan": "apply", "refreshment-plan": "drink", "bag-plan": "pack" },
+      { "activity-plan": "apply", "refreshment-plan": "drink", "bag-plan": "unpack" },
+      { "activity-plan": "consider", "refreshment-plan": "eat", "bag-plan": "pack" },
+      { "activity-plan": "consider", "refreshment-plan": "eat", "bag-plan": "unpack" },
+      { "activity-plan": "consider", "refreshment-plan": "drink", "bag-plan": "pack" },
+      { "activity-plan": "consider", "refreshment-plan": "drink", "bag-plan": "unpack" }
+    ],
+    "unit-nuts-and-fruit": [{ "bowl": "almond" }, { "bowl": "walnut" }],
+    "unit-vegetable-recipes": [{ "soup": "pumpkin" }, { "soup": "cabbage" }],
+    "unit-everyday-meals": [{ "main": "salmon" }, { "main": "pizza" }],
+    "unit-meal-choice-day": [
+      { "fruit": "kiwi", "soup": "pumpkin", "main": "salmon" },
+      { "fruit": "kiwi", "soup": "pumpkin", "main": "pizza" },
+      { "fruit": "kiwi", "soup": "cabbage", "main": "salmon" },
+      { "fruit": "kiwi", "soup": "cabbage", "main": "pizza" },
+      { "fruit": "plum", "soup": "pumpkin", "main": "salmon" },
+      { "fruit": "plum", "soup": "pumpkin", "main": "pizza" },
+      { "fruit": "plum", "soup": "cabbage", "main": "salmon" },
+      { "fruit": "plum", "soup": "cabbage", "main": "pizza" }
+    ],
+    "unit-sports-and-games": [{ "sport": "football" }, { "sport": "chess" }],
+    "unit-scores-and-matches": [{ "result": "win" }, { "result": "defeat" }],
+    "unit-creative-hobbies": [{ "instrument": "guitar" }, { "instrument": "piano" }],
+    "unit-activity-plan-day": [
+      { "sport": "football", "result": "win", "instrument": "guitar" },
+      { "sport": "football", "result": "win", "instrument": "piano" },
+      { "sport": "football", "result": "defeat", "instrument": "guitar" },
+      { "sport": "football", "result": "defeat", "instrument": "piano" },
+      { "sport": "chess", "result": "win", "instrument": "guitar" },
+      { "sport": "chess", "result": "win", "instrument": "piano" },
+      { "sport": "chess", "result": "defeat", "instrument": "guitar" },
+      { "sport": "chess", "result": "defeat", "instrument": "piano" }
+    ],
+    "unit-weather-events": [{ "weather": "fog" }, { "weather": "rainbow" }],
+    "unit-land-and-coast": [{ "land": "coast" }, { "land": "desert" }],
+    "unit-small-animals": [{ "animal": "bee" }, { "animal": "whale" }],
+    "unit-outdoor-choice-day": [
+      { "weather": "rainbow", "land": "coast", "animal": "bee" },
+      { "weather": "rainbow", "land": "coast", "animal": "whale" },
+      { "weather": "rainbow", "land": "desert", "animal": "bee" },
+      { "weather": "rainbow", "land": "desert", "animal": "whale" },
+      { "weather": "fog", "land": "coast", "animal": "bee" },
+      { "weather": "fog", "land": "coast", "animal": "whale" },
+      { "weather": "fog", "land": "desert", "animal": "bee" },
+      { "weather": "fog", "land": "desert", "animal": "whale" }
+    ],
+    "unit-regions-and-countries": [{ "place-map": "capital" }, { "place-map": "town" }],
+    "unit-compass-and-travel": [{ "route-direction": "north" }, { "route-direction": "south" }],
+    "unit-visitor-destinations": [{ "visitor-place": "zoo" }, { "visitor-place": "aquarium" }],
+    "unit-destination-choice-day": [
+      { "place-map": "capital", "route-direction": "north", "visitor-place": "zoo" },
+      { "place-map": "capital", "route-direction": "north", "visitor-place": "aquarium" },
+      { "place-map": "capital", "route-direction": "south", "visitor-place": "zoo" },
+      { "place-map": "capital", "route-direction": "south", "visitor-place": "aquarium" },
+      { "place-map": "town", "route-direction": "north", "visitor-place": "zoo" },
+      { "place-map": "town", "route-direction": "north", "visitor-place": "aquarium" },
+      { "place-map": "town", "route-direction": "south", "visitor-place": "zoo" },
+      { "place-map": "town", "route-direction": "south", "visitor-place": "aquarium" }
+    ],
+    "unit-incident-reports": [{ "incident": "accident" }, { "incident": "flood" }],
+    "unit-community-safety": [{ "contact": "police" }, { "contact": "guard" }],
+    "unit-help-and-checking": [{ "help-task": "describe" }, { "help-task": "locate" }],
+    "unit-safety-conversation-day": [
+      { "incident": "accident", "contact": "police", "help-task": "describe" },
+      { "incident": "accident", "contact": "police", "help-task": "locate" },
+      { "incident": "accident", "contact": "guard", "help-task": "describe" },
+      { "incident": "accident", "contact": "guard", "help-task": "locate" },
+      { "incident": "flood", "contact": "police", "help-task": "describe" },
+      { "incident": "flood", "contact": "police", "help-task": "locate" },
+      { "incident": "flood", "contact": "guard", "help-task": "describe" },
+      { "incident": "flood", "contact": "guard", "help-task": "locate" }
+    ],
+    "unit-vehicle-parts": [{ "part-label": "engine" }, { "part-label": "tire" }],
+    "unit-road-features": [{ "walking-route": "path" }, { "walking-route": "sidewalk" }],
+    "unit-transport-people": [{ "transport-contact": "mechanic" }, { "transport-contact": "attendant" }],
+    "unit-transport-help-day": [
+      { "part-label": "engine", "walking-route": "path", "transport-contact": "mechanic" },
+      { "part-label": "engine", "walking-route": "path", "transport-contact": "attendant" },
+      { "part-label": "engine", "walking-route": "sidewalk", "transport-contact": "mechanic" },
+      { "part-label": "engine", "walking-route": "sidewalk", "transport-contact": "attendant" },
+      { "part-label": "tire", "walking-route": "path", "transport-contact": "mechanic" },
+      { "part-label": "tire", "walking-route": "path", "transport-contact": "attendant" },
+      { "part-label": "tire", "walking-route": "sidewalk", "transport-contact": "mechanic" },
+      { "part-label": "tire", "walking-route": "sidewalk", "transport-contact": "attendant" }
+    ],
+    "unit-schools-and-courses": [{ "learning-info": "class" }, { "learning-info": "course" }],
+    "unit-learning-language": [{ "language-help": "vocabulary" }, { "language-help": "pronunciation" }],
+    "unit-roles-and-tasks": [{ "study-task": "read" }, { "study-task": "practice" }],
+    "unit-learning-story-day": [
+      { "learning-info": "class", "language-help": "vocabulary", "study-task": "read" },
+      { "learning-info": "class", "language-help": "vocabulary", "study-task": "practice" },
+      { "learning-info": "class", "language-help": "pronunciation", "study-task": "read" },
+      { "learning-info": "class", "language-help": "pronunciation", "study-task": "practice" },
+      { "learning-info": "course", "language-help": "vocabulary", "study-task": "read" },
+      { "learning-info": "course", "language-help": "vocabulary", "study-task": "practice" },
+      { "learning-info": "course", "language-help": "pronunciation", "study-task": "read" },
+      { "learning-info": "course", "language-help": "pronunciation", "study-task": "practice" }
+    ]
+  },
+  "pauseSteps": {
+    "unit-describe-a-choice-day": "unit-describe-a-choice-day-express-final",
+    "unit-precise-directions-day": "unit-precise-directions-day-express-final",
+    "unit-prepare-and-act-day": "unit-prepare-and-act-day-express-final",
+    "unit-meal-choice-day": "unit-meal-choice-day-express-final",
+    "unit-activity-plan-day": "unit-activity-plan-day-express-final",
+    "unit-outdoor-choice-day": "unit-outdoor-choice-day-express-final",
+    "unit-destination-choice-day": "unit-destination-choice-day-express-final",
+    "unit-safety-conversation-day": "unit-safety-conversation-day-express-final",
+    "unit-transport-help-day": "unit-transport-help-day-express-final",
+    "unit-learning-story-day": "unit-learning-story-day-express-final"
+  },
+  "pauseContexts": {
+    "unit-describe-a-choice-day": { "version": "original", "scope": "island", "quality": "clear" },
+    "unit-precise-directions-day": {
+      "direction-plan": "stairs",
+      "condition-plan": "opening",
+      "forecast-card": "likely"
+    },
+    "unit-prepare-and-act-day": {
+      "activity-plan": "consider",
+      "refreshment-plan": "drink",
+      "bag-plan": "unpack"
+    },
+    "unit-meal-choice-day": { "fruit": "kiwi", "soup": "pumpkin", "main": "salmon" },
+    "unit-activity-plan-day": { "sport": "football", "result": "win", "instrument": "guitar" },
+    "unit-outdoor-choice-day": { "weather": "rainbow", "land": "coast", "animal": "bee" },
+    "unit-destination-choice-day": {
+      "place-map": "town",
+      "route-direction": "south",
+      "visitor-place": "aquarium"
+    },
+    "unit-safety-conversation-day": { "incident": "flood", "contact": "guard", "help-task": "locate" },
+    "unit-transport-help-day": {
+      "part-label": "tire",
+      "walking-route": "sidewalk",
+      "transport-contact": "attendant"
+    },
+    "unit-learning-story-day": {
+      "learning-info": "course",
+      "language-help": "pronunciation",
+      "study-task": "practice"
+    }
+  },
+  "authorSources": {
+    "general": {
+      "report": ".local-backups/expansion1500-2026-11-25/author-general.report.json",
+      "sha256": "f59c633f6fae6ede8fed4a2cff3f14b489b3978405825e0e55319f7aef15b2f8"
+    },
+    "life": {
+      "report": ".local-backups/expansion1500-2026-11-25/author-life.report.json",
+      "sha256": "32d91a5a4bf5953a3c06507703310b8805f11c6acdd33a294276937bdd54b22d"
+    },
+    "conversation": {
+      "report": ".local-backups/expansion1500-2026-11-25/author-conversation.report.json",
+      "sha256": "0a637ccff991bb489e690367f4ff915680762ef8dad31b3e197e74a70c2d6a96"
+    }
+  }
+}

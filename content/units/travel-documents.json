@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-travel-documents",
+  "type": "teaching",
+  "title": "读旅行样例文件，再请求演示卡",
+  "description": "在离线模拟卡上读文件、表格、签证、邮件和网站标签，辨认公开给定的样例密码与代码，再请求一张样例表格或邮件卡。",
+  "contextDefaults": {
+    "sample": null
+  },
+  "words": [
+    {
+      "id": "word-document",
+      "english": "document",
+      "translation": "文件；证件",
+      "example": "This document is a sample form. Please check the document.",
+      "exampleTranslation": "这份文件是一张样例表格。 请检查这份文件。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "This document is a sample form. Check the details and signature on the form. The sample form, please. Can I have the sample form, please? Could I have the sample form, please? I'd like the sample form, please. May I have the sample form, please?",
+      "exampleTranslation": "这份文件是一张样例表格。 检查表格上的详细信息和签名。 请给我那张样例表格。 可以请你给我那张样例表格吗？ 可以请你给我那张样例表格吗？ 可以请你给我那张样例表格吗？ 可以请你给我那张样例表格吗？"
+    },
+    {
+      "id": "word-visa",
+      "english": "visa",
+      "translation": "签证",
+      "example": "This is a sample visa.",
+      "exampleTranslation": "这是一份样例签证。"
+    },
+    {
+      "id": "word-online",
+      "english": "online",
+      "translation": "在线的；在线",
+      "example": "The sample website is online.",
+      "exampleTranslation": "示例网站是在线的。"
+    },
+    {
+      "id": "word-email",
+      "english": "email",
+      "translation": "电子邮件",
+      "example": "The sample email has a code. The sample email, please. Can I have the sample email, please? Could I have the sample email, please? I'd like the sample email, please. May I have the sample email, please?",
+      "exampleTranslation": "示例邮件里有一个识别码。 请给我那张样例邮件卡。 可以请你给我那张样例邮件卡吗？ 可以请你给我那张样例邮件卡吗？ 可以请你给我那张样例邮件卡吗？ 可以请你给我那张样例邮件卡吗？"
+    },
+    {
+      "id": "word-website",
+      "english": "website",
+      "translation": "网站",
+      "example": "The sample website is online.",
+      "exampleTranslation": "示例网站是在线的。"
+    },
+    {
+      "id": "word-password",
+      "english": "password",
+      "translation": "密码",
+      "example": "This is a sample password.",
+      "exampleTranslation": "这是一个样例密码。"
+    },
+    {
+      "id": "word-code",
+      "english": "code",
+      "translation": "代码；识别码",
+      "example": "The sample email has a code.",
+      "exampleTranslation": "示例邮件里有一个识别码。"
+    },
+    {
+      "id": "word-detail",
+      "english": "detail",
+      "translation": "细节；详细信息",
+      "example": "Check the details and signature on the form.",
+      "exampleTranslation": "检查表格上的详细信息和签名。"
+    },
+    {
+      "id": "word-signature",
+      "english": "signature",
+      "translation": "签名",
+      "example": "Check the details and signature on the form.",
+      "exampleTranslation": "检查表格上的详细信息和签名。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "Check the details and signature on the form. Please check the document.",
+      "exampleTranslation": "检查表格上的详细信息和签名。 请检查这份文件。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please check the document. The sample form, please. The sample email, please. Can I have the sample form, please? Can I have the sample email, please?",
+      "exampleTranslation": "请检查这份文件。 请给我那张样例表格。 请给我那张样例邮件卡。 可以请你给我那张样例表格吗？ 可以请你给我那张样例邮件卡吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have the sample form, please? Can I have the sample email, please?",
+      "exampleTranslation": "可以请你给我那张样例表格吗？ 可以请你给我那张样例邮件卡吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have the sample form, please? Can I have the sample email, please?",
+      "exampleTranslation": "可以请你给我那张样例表格吗？ 可以请你给我那张样例邮件卡吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-travel-documents-1",
+      "title": "样例旅行文件",
+      "wordIds": ["word-document", "word-form", "word-visa", "word-online", "word-email"]
+    },
+    {
+      "id": "group-travel-documents-2",
+      "title": "邮件、网站和公开演示标签",
+      "wordIds": ["word-website", "word-password", "word-code", "word-detail", "word-signature"]
+    },
+    {
+      "id": "group-travel-documents-3",
+      "title": "核对信息并请求卡片",
+      "wordIds": ["word-check", "word-please", "word-can", "word-have"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "sample",
+      "title": "本次请求并收到的模拟样例卡",
+      "values": {
+        "form": "样例表格卡",
+        "email": "样例邮件卡"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-travel-documents-teach-1",
+      "kind": "teach",
+      "title": "样例旅行文件",
+      "prompt": "所有文件、签证和表格都是给定的虚构演示卡；先读词义与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-documents-1"
+    },
+    {
+      "id": "unit-travel-documents-teach-2",
+      "kind": "teach",
+      "title": "邮件、网站和公开演示标签",
+      "prompt": "online 是在线；email、website、password 和 code 各有自己的标签。样例密码公开给定，只阅读。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-documents-2"
+    },
+    {
+      "id": "unit-travel-documents-teach-3",
+      "kind": "teach",
+      "title": "核对信息并请求卡片",
+      "prompt": "先看核对与请求的完整句子；请求得到明确给卡回复后才算收到演示卡。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-documents-3"
+    },
+    {
+      "id": "unit-travel-documents-form",
+      "kind": "recognize",
+      "title": "认出文件里的表格",
+      "prompt": "模拟资料卡A标着“Document: sample form”。它是样例表格，不是签证。",
+      "requiresWordIds": ["word-document", "word-form", "word-visa"],
+      "speaker": "模拟资料卡",
+      "line": "This document is a sample form.",
+      "lineTranslation": "这份文件是一张样例表格。",
+      "options": [
+        {
+          "id": "travel-documents-form-match",
+          "english": "This document is a sample form.",
+          "translation": "这份文件是一张样例表格。",
+          "wordIds": ["word-document", "word-form"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份文件是一张样例表格。"
+        },
+        {
+          "id": "travel-documents-form-other",
+          "english": "This document is a sample visa.",
+          "translation": "这份文件是一份样例签证。",
+          "wordIds": ["word-document", "word-visa"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份文件是一张样例表格。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-visa",
+      "kind": "recognize",
+      "title": "辨认样例签证标签",
+      "prompt": "卡B仅供辨认 visa 的词义；本课不判断任何真实旅客是否需要签证。",
+      "requiresWordIds": ["word-visa", "word-form"],
+      "speaker": "模拟资料卡",
+      "line": "This is a sample visa.",
+      "lineTranslation": "这是一份样例签证。",
+      "options": [
+        {
+          "id": "travel-documents-visa-match",
+          "english": "This is a sample visa.",
+          "translation": "这是一份样例签证。",
+          "wordIds": ["word-visa"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这是一份样例签证。"
+        },
+        {
+          "id": "travel-documents-visa-other",
+          "english": "This is a sample form.",
+          "translation": "这是一张样例表格。",
+          "wordIds": ["word-form"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这是一份样例签证。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-website",
+      "kind": "recognize",
+      "title": "读在线网站标签",
+      "prompt": "卡C画着示例网站并标 Online；你只读卡片，不访问真实网站。",
+      "requiresWordIds": ["word-website", "word-online", "word-code", "word-form"],
+      "speaker": "模拟资料卡",
+      "line": "The sample website is online.",
+      "lineTranslation": "示例网站是在线的。",
+      "options": [
+        {
+          "id": "travel-documents-website-match",
+          "english": "The sample website is online.",
+          "translation": "示例网站是在线的。",
+          "wordIds": ["word-website", "word-online"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：示例网站是在线的。"
+        },
+        {
+          "id": "travel-documents-website-other",
+          "english": "The code is on the form.",
+          "translation": "代码在表格上。",
+          "wordIds": ["word-code", "word-form"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“示例网站是在线的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-email-code",
+      "kind": "recognize",
+      "title": "看邮件里的识别码",
+      "prompt": "公开给定的模拟邮件写有 Code: DEMO2。请选择邮件信息，不需要输入或发送真实邮件。",
+      "requiresWordIds": ["word-email", "word-code", "word-signature", "word-form"],
+      "speaker": "模拟资料卡",
+      "line": "The sample email has a code.",
+      "lineTranslation": "示例邮件里有一个识别码。",
+      "options": [
+        {
+          "id": "travel-documents-email-code-match",
+          "english": "The sample email has a code.",
+          "translation": "示例邮件里有一个识别码。",
+          "wordIds": ["word-email", "word-code"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：示例邮件里有一个识别码。"
+        },
+        {
+          "id": "travel-documents-email-code-other",
+          "english": "The signature is on the form.",
+          "translation": "签名在表格上。",
+          "wordIds": ["word-signature", "word-form"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“示例邮件里有一个识别码。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-password",
+      "kind": "recognize",
+      "title": "读公开给定的样例密码",
+      "prompt": "卡D公开写着 Sample password: DEMOONLY。只读这张公开演示卡，不用输入密码。",
+      "requiresWordIds": ["word-password", "word-signature"],
+      "speaker": "模拟资料卡",
+      "line": "This is a sample password.",
+      "lineTranslation": "这是一个样例密码。",
+      "options": [
+        {
+          "id": "travel-documents-password-match",
+          "english": "This is a sample password.",
+          "translation": "这是一个样例密码。",
+          "wordIds": ["word-password"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这是一个样例密码。"
+        },
+        {
+          "id": "travel-documents-password-other",
+          "english": "This is a sample signature.",
+          "translation": "这是一份样例签名。",
+          "wordIds": ["word-signature"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这是一个样例密码。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-detail",
+      "kind": "recognize",
+      "title": "检查样例详细信息和签名",
+      "prompt": "表格卡已经给出虚构姓名、航班号和画好的样例签名。接待员让你检查这两处信息，不签署真实文件。",
+      "requiresWordIds": [
+        "word-check",
+        "word-detail",
+        "word-signature",
+        "word-form",
+        "word-website",
+        "word-code"
+      ],
+      "speaker": "模拟接待员",
+      "line": "Check the details and signature on the form.",
+      "lineTranslation": "检查表格上的详细信息和签名。",
+      "options": [
+        {
+          "id": "travel-documents-detail-match",
+          "english": "Check the details and signature on the form.",
+          "translation": "检查表格上的详细信息和签名。",
+          "wordIds": ["word-check", "word-detail", "word-signature", "word-form"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：检查表格上的详细信息和签名。"
+        },
+        {
+          "id": "travel-documents-detail-other",
+          "english": "Check the website and code.",
+          "translation": "检查网站和识别码。",
+          "wordIds": ["word-check", "word-website", "word-code"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“检查表格上的详细信息和签名。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-order-check",
+      "kind": "order",
+      "title": "拼出检查文件的请求",
+      "prompt": "用已教整句请求检查给定的样例文件。",
+      "requiresWordIds": ["word-please", "word-check", "word-document"],
+      "tokens": ["Please", "check", "the document"],
+      "options": [
+        {
+          "id": "travel-documents-order-check-sentence",
+          "english": "Please check the document.",
+          "translation": "请检查这份文件。",
+          "wordIds": ["word-please", "word-check", "word-document"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：请检查这份文件。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-choose-sample",
+      "kind": "choice",
+      "title": "选择本次想看的样例",
+      "prompt": "接待员明确提供两张演示卡：样例表格和样例邮件。选择后再自己请求，不读取私人文件。",
+      "requiresWordIds": ["word-form", "word-please", "word-email"],
+      "speaker": "模拟接待员",
+      "line": "Would you like the sample form or the sample email?",
+      "lineTranslation": "你想看样例表格还是样例邮件？",
+      "clarification": {
+        "english": "Is this a sample document?",
+        "translation": "这是一份样例文件吗？",
+        "reply": "Yes. It is a sample document for this exercise.",
+        "replyTranslation": "是的，这是本练习用的样例文件。"
+      },
+      "options": [
+        {
+          "id": "travel-documents-choose-sample-form",
+          "english": "The sample form, please.",
+          "translation": "请给我那张样例表格。",
+          "wordIds": ["word-form", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“样例表格”，后续按这个真实选择表达。",
+          "effects": {
+            "sample": "form"
+          }
+        },
+        {
+          "id": "travel-documents-choose-sample-email",
+          "english": "The sample email, please.",
+          "translation": "请给我那张样例邮件卡。",
+          "wordIds": ["word-email", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“样例邮件”，后续按这个真实选择表达。",
+          "effects": {
+            "sample": "email"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-express-sample",
+      "kind": "express",
+      "title": "请求刚才所选的样例卡",
+      "prompt": "按实际选择礼貌请求一张演示卡，反馈中才明确给出卡片。",
+      "requiresWordIds": ["word-can", "word-have", "word-form", "word-please", "word-email"],
+      "speaker": "模拟接待员",
+      "cases": [
+        {
+          "when": {
+            "sample": "form"
+          },
+          "prompt": "你刚才选择了样例表格。请向接待员请求这张演示卡。",
+          "line": "Which sample would you like?",
+          "lineTranslation": "你想要哪张样例卡？",
+          "options": [
+            {
+              "id": "travel-documents-express-sample-form",
+              "english": "Can I have the sample form, please?",
+              "translation": "可以请你给我那张样例表格吗？",
+              "wordIds": ["word-can", "word-have", "word-form", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is the sample form.”——这是那张样例表格。现在你在模拟中收到这张卡，没有访问网站或使用真实账号。",
+              "accepted": [
+                "Could I have the sample form, please?",
+                "I'd like the sample form, please.",
+                "May I have the sample form, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email"
+          },
+          "prompt": "你刚才选择了样例邮件。请向接待员请求这张演示卡。",
+          "line": "Which sample would you like?",
+          "lineTranslation": "你想要哪张样例卡？",
+          "options": [
+            {
+              "id": "travel-documents-express-sample-email",
+              "english": "Can I have the sample email, please?",
+              "translation": "可以请你给我那张样例邮件卡吗？",
+              "wordIds": ["word-can", "word-have", "word-email", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is the sample email.”——这是那张样例邮件卡。现在你在模拟中收到这张卡，没有访问网站或使用真实账号。",
+              "accepted": [
+                "Could I have the sample email, please?",
+                "I'd like the sample email, please.",
+                "May I have the sample email, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-documents-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "sample": "form"
+          },
+          "prompt": "你辨认了给定的文件、表格、签证、在线网站、样例邮件、公开样例密码、识别码和签名。本次实际请求样例表格，接待员明确给出了该卡。任何样例都没有说明真实签证要求或账号操作规则。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "travel-documents-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "travel-documents-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email"
+          },
+          "prompt": "你辨认了给定的文件、表格、签证、在线网站、样例邮件、公开样例密码、识别码和签名。本次实际请求样例邮件卡，接待员明确给出了该卡。任何样例都没有说明真实签证要求或账号操作规则。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "travel-documents-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "travel-documents-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在离线模拟卡上读文件、表格、签证、邮件和网站标签，辨认公开给定的样例密码与代码，再请求一张样例表格或邮件卡。",
+    "icon": "plane",
+    "minutes": 12,
+    "order": 61,
+    "theme": "travel"
+  }
+}

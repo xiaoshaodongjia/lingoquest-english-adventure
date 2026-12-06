@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-polite-discussion",
+  "type": "teaching",
+  "title": "分清道歉、借过和没听清，再回复会面提议",
+  "description": "在虚构社区对话中区分sorry的道歉、excuse me的礼貌借过与pardon的没听清，再理解同意、拒绝、解释、建议、决定、分享和支持。对十点会面提议可同意或礼貌谢绝。",
+  "contextDefaults": { "reply": null },
+  "words": [
+    {
+      "id": "word-sorry",
+      "english": "sorry",
+      "translation": "对不起；抱歉",
+      "example": "I'm sorry about the spill. Excuse me, may I pass? I'm sorry, but I must refuse the invitation to meet at ten. Thank you, but I have to refuse this invitation to meet at ten. I'm sorry; I need to refuse the invitation to meet at ten today.",
+      "exampleTranslation": "洒到东西我很抱歉。劳驾，我可以借过吗？ 很抱歉，但我必须谢绝十点会面的邀请。 很抱歉，但我必须谢绝十点会面的邀请。 很抱歉，但我必须谢绝十点会面的邀请。"
+    },
+    {
+      "id": "word-excuse",
+      "english": "excuse",
+      "translation": "原谅；excuse me 用于礼貌引起注意或借过",
+      "example": "I'm sorry about the spill. Excuse me, may I pass?",
+      "exampleTranslation": "洒到东西我很抱歉。劳驾，我可以借过吗？"
+    },
+    {
+      "id": "word-pardon",
+      "english": "pardon",
+      "translation": "请再说一遍；pardon 用于没听清时",
+      "example": "Pardon? Could you explain the plan again?",
+      "exampleTranslation": "请再说一遍？可以再解释一下计划吗？"
+    },
+    {
+      "id": "word-agree",
+      "english": "agree",
+      "translation": "同意",
+      "example": "I agree to the morning meeting, but I refuse the late invitation. I agree to meet at ten. Ten works for me; I agree to meet then. I agree that we should meet at ten.",
+      "exampleTranslation": "我同意早上的会面，但谢绝晚场邀请。 我同意十点会面。 我同意十点会面。 我同意十点会面。"
+    },
+    {
+      "id": "word-refuse",
+      "english": "refuse",
+      "translation": "拒绝；谢绝",
+      "example": "I agree to the morning meeting, but I refuse the late invitation.",
+      "exampleTranslation": "我同意早上的会面，但谢绝晚场邀请。"
+    },
+    {
+      "id": "word-explain",
+      "english": "explain",
+      "translation": "解释；说明",
+      "example": "Pardon? Could you explain the plan again? Please explain the plan again.",
+      "exampleTranslation": "请再说一遍？可以再解释一下计划吗？ 请再解释一下计划。"
+    },
+    {
+      "id": "word-suggest",
+      "english": "suggest",
+      "translation": "建议；提议",
+      "example": "I suggest ten o'clock; we decide to meet then.",
+      "exampleTranslation": "我建议十点；我们决定那时会面。"
+    },
+    {
+      "id": "word-decide",
+      "english": "decide",
+      "translation": "决定",
+      "example": "I suggest ten o'clock; we decide to meet then.",
+      "exampleTranslation": "我建议十点；我们决定那时会面。"
+    },
+    {
+      "id": "word-share",
+      "english": "share",
+      "translation": "分享；共用",
+      "example": "I will share the table and support the plan.",
+      "exampleTranslation": "我会共用桌子，并支持这个计划。"
+    },
+    {
+      "id": "word-support",
+      "english": "support",
+      "translation": "支持；帮助支持",
+      "example": "I will share the table and support the plan.",
+      "exampleTranslation": "我会共用桌子，并支持这个计划。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain the plan again.",
+      "exampleTranslation": "请再解释一下计划。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "My friend suggests meeting at ten.",
+      "exampleTranslation": "我的朋友建议十点会面。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "I agree to meet at ten.",
+      "exampleTranslation": "我同意十点会面。"
+    },
+    {
+      "id": "word-invitation",
+      "english": "invitation",
+      "translation": "邀请；邀请函",
+      "example": "I must refuse the invitation to meet at ten.",
+      "exampleTranslation": "我必须谢绝十点会面的邀请。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-polite-discussion-first",
+      "title": "道歉、借过与同意拒绝",
+      "wordIds": ["word-sorry", "word-excuse", "word-pardon", "word-agree", "word-refuse"]
+    },
+    {
+      "id": "group-polite-discussion-second",
+      "title": "解释、建议与共用支持",
+      "wordIds": ["word-explain", "word-suggest", "word-decide", "word-share", "word-support"]
+    },
+    {
+      "id": "group-polite-discussion-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-friend", "word-ten", "word-invitation"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "reply",
+      "title": "本次十点会面邀请的回复",
+      "values": { "agree": "同意十点会面", "refuse": "礼貌谢绝十点会面" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-polite-discussion-teach-1",
+      "kind": "teach",
+      "title": "道歉、借过与同意拒绝",
+      "prompt": "虚构社区对话卡A分别表示为洒到东西道歉、需要借过时礼貌引起注意；B没听清计划时请再解释；C给出同意早场而谢绝晚场的回复；D先建议十点，伙伴明确答应后双方决定十点会面；E计划共用桌子并支持欢迎活动。最后可同意或礼貌谢绝本次十点邀请。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-polite-discussion-first"
+    },
+    {
+      "id": "unit-polite-discussion-teach-2",
+      "kind": "teach",
+      "title": "解释、建议与共用支持",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-polite-discussion-second"
+    },
+    {
+      "id": "unit-polite-discussion-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-polite-discussion-support"
+    },
+    {
+      "id": "unit-polite-discussion-recognize-1",
+      "kind": "recognize",
+      "title": "区分道歉与借过",
+      "prompt": "A卡有两个情境：为洒到东西道歉，用excuse me借过。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sorry", "word-excuse", "word-pardon", "word-explain"],
+      "speaker": "模拟社区访客 Lin",
+      "line": "I'm sorry about the spill. Excuse me, may I pass?",
+      "lineTranslation": "洒到东西我很抱歉。劳驾，我可以借过吗？",
+      "options": [
+        {
+          "id": "unit-polite-discussion-recognize-1-yes",
+          "english": "I'm sorry about the spill. Excuse me, may I pass?",
+          "translation": "洒到东西我很抱歉。劳驾，我可以借过吗？",
+          "wordIds": ["word-sorry", "word-excuse"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-polite-discussion-recognize-1-other",
+          "english": "Pardon? Could you explain the plan again?",
+          "translation": "请再说一遍？可以再解释一下计划吗？",
+          "wordIds": ["word-pardon", "word-explain"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-polite-discussion-recognize-2",
+      "kind": "recognize",
+      "title": "没听清后请求解释",
+      "prompt": "B卡刚没听清，用pardon并请求再次解释，不是在为做错事道歉。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-pardon", "word-explain", "word-agree", "word-refuse", "word-invitation"],
+      "speaker": "模拟社区访客 Lin",
+      "line": "Pardon? Could you explain the plan again?",
+      "lineTranslation": "请再说一遍？可以再解释一下计划吗？",
+      "options": [
+        {
+          "id": "unit-polite-discussion-recognize-2-yes",
+          "english": "Pardon? Could you explain the plan again?",
+          "translation": "请再说一遍？可以再解释一下计划吗？",
+          "wordIds": ["word-pardon", "word-explain"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-polite-discussion-recognize-2-other",
+          "english": "I agree to the morning meeting, but I refuse the late invitation.",
+          "translation": "我同意早上的会面，但谢绝晚场邀请。",
+          "wordIds": ["word-agree", "word-refuse", "word-invitation"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-polite-discussion-recognize-3",
+      "kind": "recognize",
+      "title": "分清同意与谢绝",
+      "prompt": "C卡分别回复早场和晚场两份邀请，两个结果不能混成同一请求。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-agree",
+        "word-refuse",
+        "word-invitation",
+        "word-suggest",
+        "word-decide",
+        "word-ten"
+      ],
+      "speaker": "模拟社区访客 Lin",
+      "line": "I agree to the morning meeting, but I refuse the late invitation.",
+      "lineTranslation": "我同意早上的会面，但谢绝晚场邀请。",
+      "options": [
+        {
+          "id": "unit-polite-discussion-recognize-3-yes",
+          "english": "I agree to the morning meeting, but I refuse the late invitation.",
+          "translation": "我同意早上的会面，但谢绝晚场邀请。",
+          "wordIds": ["word-agree", "word-refuse", "word-invitation"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-polite-discussion-recognize-3-other",
+          "english": "I suggest ten o'clock; we decide to meet then.",
+          "translation": "我建议十点；我们决定那时会面。",
+          "wordIds": ["word-suggest", "word-decide", "word-ten"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-polite-discussion-recognize-4",
+      "kind": "recognize",
+      "title": "建议后才记录决定",
+      "prompt": "D卡先有十点建议，伙伴明确答应之后，双方才决定十点会面。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-suggest", "word-decide", "word-ten", "word-share", "word-support"],
+      "speaker": "模拟朋友 Lin",
+      "line": "I suggest ten o'clock; we decide to meet then.",
+      "lineTranslation": "我建议十点；我们决定那时会面。",
+      "options": [
+        {
+          "id": "unit-polite-discussion-recognize-4-yes",
+          "english": "I suggest ten o'clock; we decide to meet then.",
+          "translation": "我建议十点；我们决定那时会面。",
+          "wordIds": ["word-suggest", "word-decide", "word-ten"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-polite-discussion-recognize-4-other",
+          "english": "I will share the table and support the plan.",
+          "translation": "我会共用桌子，并支持这个计划。",
+          "wordIds": ["word-share", "word-support"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-polite-discussion-recognize-5",
+      "kind": "recognize",
+      "title": "分清共用与支持",
+      "prompt": "E卡给出两项自愿计划，不因为拒绝其他邀请而否定支持。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-share", "word-support", "word-sorry", "word-excuse"],
+      "speaker": "模拟志愿者 Jo",
+      "line": "I will share the table and support the plan.",
+      "lineTranslation": "我会共用桌子，并支持这个计划。",
+      "options": [
+        {
+          "id": "unit-polite-discussion-recognize-5-yes",
+          "english": "I will share the table and support the plan.",
+          "translation": "我会共用桌子，并支持这个计划。",
+          "wordIds": ["word-share", "word-support"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-polite-discussion-recognize-5-other",
+          "english": "I'm sorry about the spill. Excuse me, may I pass?",
+          "translation": "洒到东西我很抱歉。劳驾，我可以借过吗？",
+          "wordIds": ["word-sorry", "word-excuse"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-polite-discussion-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“请再解释一下计划。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-explain", "word-please"],
+      "tokens": ["Please", "explain", "the", "plan", "again."],
+      "options": [
+        {
+          "id": "unit-polite-discussion-order-answer",
+          "english": "Please explain the plan again.",
+          "translation": "请再解释一下计划。",
+          "wordIds": ["word-explain", "word-please"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Please explain the plan again."]
+        }
+      ]
+    },
+    {
+      "id": "unit-polite-discussion-choice",
+      "kind": "choice",
+      "title": "本次十点会面邀请的回复",
+      "prompt": "虚构朋友提出今天十点会面，活动自愿。可以同意，也可以礼貌谢绝，无需推断任何能力或身份。",
+      "requiresWordIds": ["word-agree", "word-ten", "word-sorry", "word-refuse", "word-invitation"],
+      "options": [
+        {
+          "id": "unit-polite-discussion-choose-agree",
+          "english": "I agree to meet at ten.",
+          "translation": "我同意十点会面。",
+          "wordIds": ["word-agree", "word-ten"],
+          "acceptable": true,
+          "feedback": "你选择了同意十点会面。接下来用这一项做完整表达。",
+          "effects": { "reply": "agree" }
+        },
+        {
+          "id": "unit-polite-discussion-choose-refuse",
+          "english": "I'm sorry, but I must refuse the invitation to meet at ten.",
+          "translation": "很抱歉，但我必须谢绝十点会面的邀请。",
+          "wordIds": ["word-sorry", "word-refuse", "word-ten", "word-invitation"],
+          "acceptable": true,
+          "feedback": "你选择了礼貌谢绝十点会面。接下来用这一项做完整表达。",
+          "effects": { "reply": "refuse" }
+        }
+      ]
+    },
+    {
+      "id": "unit-polite-discussion-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按选择回复这同一份十点邀请。同意是意愿，谢绝是本次选择，都不表示会面已发生。",
+      "requiresWordIds": ["word-agree", "word-ten", "word-sorry", "word-refuse", "word-invitation"],
+      "speaker": "模拟朋友 Lin",
+      "line": "Would you like to meet at ten?",
+      "lineTranslation": "你愿意十点会面吗？",
+      "cases": [
+        {
+          "when": { "reply": "agree" },
+          "prompt": "按选择回复这同一份十点邀请。同意是意愿，谢绝是本次选择，都不表示会面已发生。",
+          "options": [
+            {
+              "id": "unit-polite-discussion-express-agree",
+              "english": "I agree to meet at ten.",
+              "translation": "我同意十点会面。",
+              "wordIds": ["word-agree", "word-ten"],
+              "acceptable": true,
+              "feedback": "你同意十点会面的提议，尚未实际会面。",
+              "accepted": [
+                "I agree to meet at ten.",
+                "Ten works for me; I agree to meet then.",
+                "I agree that we should meet at ten."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "reply": "refuse" },
+          "prompt": "按选择回复这同一份十点邀请。同意是意愿，谢绝是本次选择，都不表示会面已发生。",
+          "options": [
+            {
+              "id": "unit-polite-discussion-express-refuse",
+              "english": "I'm sorry, but I must refuse the invitation to meet at ten.",
+              "translation": "很抱歉，但我必须谢绝十点会面的邀请。",
+              "wordIds": ["word-sorry", "word-refuse", "word-ten", "word-invitation"],
+              "acceptable": true,
+              "feedback": "你礼貌谢绝十点会面，未把这个选择解释为身份或能力限制。",
+              "accepted": [
+                "I'm sorry, but I must refuse the invitation to meet at ten.",
+                "Thank you, but I have to refuse this invitation to meet at ten.",
+                "I'm sorry; I need to refuse the invitation to meet at ten today."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Would you like to meet at ten?",
+        "replyTranslation": "你愿意十点会面吗？"
+      }
+    },
+    {
+      "id": "unit-polite-discussion-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "reply": "agree" },
+          "prompt": "你同意十点会面的提议，尚未实际会面。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-polite-discussion-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-polite-discussion-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "reply": "refuse" },
+          "prompt": "你礼貌谢绝十点会面，未把这个选择解释为身份或能力限制。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-polite-discussion-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-polite-discussion-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构社区对话中区分sorry的道歉、excuse me的礼貌借过与pardon的没听清，再理解同意、拒绝、解释、建议、决定、分享和支持。对十点会面提议可同意或礼貌谢绝。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 98,
+    "theme": "social"
+  }
+}

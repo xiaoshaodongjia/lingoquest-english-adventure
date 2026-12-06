@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-past-and-future",
+  "type": "teaching",
+  "title": "读等待时间线，分清已经做与还没做",
+  "description": "按虚拟10:30的服务台时间线认识午夜、片刻、一秒、过去、未来、从何时起、期间、多久前、已经和还没；选择查票状态与暂停请求。",
+  "contextDefaults": { "status": null, "pause": null },
+  "words": [
+    {
+      "id": "word-midnight",
+      "english": "midnight",
+      "translation": "午夜；子夜",
+      "example": "Midnight is 00:00 on this clock.",
+      "exampleTranslation": "这张时钟卡的午夜是00:00。"
+    },
+    {
+      "id": "word-moment",
+      "english": "moment",
+      "translation": "片刻；一会儿；时刻",
+      "example": "Wait a moment, please. Please wait a moment. Could you wait a moment, please? Would you mind waiting a moment?",
+      "exampleTranslation": "请等一会儿。moment在这个请求中是短暂的一会儿，不指定精确秒数。 请等片刻。 可以请你等片刻吗？ 可以请你等片刻吗？"
+    },
+    {
+      "id": "word-second",
+      "english": "second",
+      "translation": "秒；第二",
+      "example": "The timer shows one second. Please wait one second. Could you wait one second, please? Would you mind waiting one second?",
+      "exampleTranslation": "计时器显示一秒。本课这句second表示秒。 请等一秒。 可以请你等一秒吗？ 可以请你等一秒吗？"
+    },
+    {
+      "id": "word-past",
+      "english": "past",
+      "translation": "过去；过去的",
+      "example": "The 9:00 departure is in the past.",
+      "exampleTranslation": "9:00的出发已经是过去。这张时间线的现在是10:30。"
+    },
+    {
+      "id": "word-future",
+      "english": "future",
+      "translation": "未来；将来的",
+      "example": "The 11:00 departure is in the future.",
+      "exampleTranslation": "11:00的出发还在未来。这张时间线的现在是10:30。"
+    },
+    {
+      "id": "word-since",
+      "english": "since",
+      "translation": "自从；从……以来",
+      "example": "I have waited here since 10:00.",
+      "exampleTranslation": "我从10:00起一直在这里等。这是Lin的虚拟角色卡。"
+    },
+    {
+      "id": "word-during",
+      "english": "during",
+      "translation": "在……期间",
+      "example": "During the wait, I read the guide.",
+      "exampleTranslation": "等待期间，我阅读了纸质指南。这是Jo的角色卡。"
+    },
+    {
+      "id": "word-ago",
+      "english": "ago",
+      "translation": "……以前",
+      "example": "I arrived five minutes ago.",
+      "exampleTranslation": "我五分钟前到达。Jo的卡在10:30直接标明五分钟前到达。"
+    },
+    {
+      "id": "word-already",
+      "english": "already",
+      "translation": "已经",
+      "example": "I have already checked the time. I have already checked the ticket. I've already checked the ticket. I have checked the ticket already.",
+      "exampleTranslation": "我已经核对了时间。Lin的卡明确勾选了这项已完成动作。 我已经检查了票。 我已经检查了票。 我已经检查了票。"
+    },
+    {
+      "id": "word-yet",
+      "english": "yet",
+      "translation": "还；尚；已经（用于否定或疑问）",
+      "example": "I have not checked the ticket yet. I haven't checked the ticket yet. I haven't yet checked the ticket.",
+      "exampleTranslation": "我还没检查票。Lin的卡明确标为尚未完成。 我还没检查票。 我还没检查票。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "The 11:00 departure is in the future. I have waited here since 10:00.",
+      "exampleTranslation": "11:00的出发在未来，我从10:00起一直在这里等。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "Midnight is 00:00. Wait a moment, please.",
+      "exampleTranslation": "午夜是00:00，请等一会儿。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "During the wait, I read the guide. I arrived five minutes ago.",
+      "exampleTranslation": "等待期间我读了指南，我五分钟前到达。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "During the wait, I read the guide. I arrived five minutes ago.",
+      "exampleTranslation": "等待期间我读了指南，我五分钟前到达。"
+    },
+    {
+      "id": "word-five",
+      "english": "five",
+      "translation": "五",
+      "example": "I arrived five minutes ago.",
+      "exampleTranslation": "我五分钟前到达。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "I arrived five minutes ago.",
+      "exampleTranslation": "我五分钟前到达。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I have already checked the time. I have not checked the ticket yet.",
+      "exampleTranslation": "我已经核对时间，还没检查票。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "I have already checked the time. I have not checked the ticket yet.",
+      "exampleTranslation": "我已经核对时间，还没检查票。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "I have already checked the time. I have not checked the ticket yet.",
+      "exampleTranslation": "我已经核对时间，还没检查票。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "past-and-future-group-set-1",
+      "title": "先读午夜、片刻和一秒",
+      "wordIds": [
+        "word-midnight",
+        "word-moment",
+        "word-second",
+        "word-past",
+        "word-future",
+        "word-since",
+        "word-during"
+      ]
+    },
+    {
+      "id": "past-and-future-group-set-2",
+      "title": "过去、未来和两张人物卡",
+      "wordIds": ["word-ago", "word-already", "word-yet", "word-i", "word-wait", "word-guide", "word-read"]
+    },
+    {
+      "id": "past-and-future-group-set-3",
+      "title": "已经与还没由勾选卡明示",
+      "wordIds": ["word-five", "word-minute", "word-check", "word-time", "word-ticket"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "status",
+      "title": "选本次查票角色卡",
+      "values": { "checked": "报告角色已经查票", "pending": "报告角色还没查票" }
+    },
+    {
+      "key": "pause",
+      "title": "选片刻或一秒的请求",
+      "values": { "moment": "请求等片刻", "second": "请求等一秒" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-past-and-future-teach-set-1",
+      "kind": "teach",
+      "title": "先读午夜、片刻和一秒",
+      "prompt": "全部是虚拟时钟与资料卡，当前时间线标10:30。午夜卡标00:00；等片刻的请求不指定精确时长，计时器卡则直接显示一秒。",
+      "requiresWordIds": [],
+      "groupId": "past-and-future-group-set-1"
+    },
+    {
+      "id": "unit-past-and-future-teach-set-2",
+      "kind": "teach",
+      "title": "过去、未来和两张人物卡",
+      "prompt": "9:00的出发标过去，11:00的出发标未来。Lin卡写从10:00起等待；独立Jo卡直接写五分钟前到达，并在等待期间读过指南，不要求计算时间差。",
+      "requiresWordIds": [],
+      "groupId": "past-and-future-group-set-2"
+    },
+    {
+      "id": "unit-past-and-future-teach-set-3",
+      "kind": "teach",
+      "title": "已经与还没由勾选卡明示",
+      "prompt": "例子卡中查时间已经完成、查票还没完成。后面的选择采用两张独立查票角色卡：已勾选或未勾选；只有勾选卡可报告已经查票。",
+      "requiresWordIds": [],
+      "groupId": "past-and-future-group-set-3"
+    },
+    {
+      "id": "unit-past-and-future-recognize-midnight-moment",
+      "kind": "recognize",
+      "title": "午夜时点与片刻请求",
+      "prompt": "两张独立卡分别写午夜00:00与等一会儿。",
+      "requiresWordIds": ["word-midnight", "word-moment", "word-wait", "word-second"],
+      "speaker": "情境卡",
+      "line": "Midnight is 00:00. Wait a moment, please.",
+      "lineTranslation": "午夜是00:00，请等一会儿。",
+      "options": [
+        {
+          "id": "past-and-future-recognize-midnight-moment-right",
+          "english": "Midnight is 00:00. Wait a moment, please.",
+          "translation": "午夜是00:00，请等一会儿。",
+          "wordIds": ["word-midnight", "word-moment", "word-wait"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "past-and-future-recognize-midnight-moment-other",
+          "english": "Wait one second, please.",
+          "translation": "请等一秒。",
+          "wordIds": ["word-second", "word-wait"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-recognize-second-past",
+      "kind": "recognize",
+      "title": "一秒计时与过去的出发",
+      "prompt": "计时器显示一秒，9:00出发标为过去。",
+      "requiresWordIds": ["word-second", "word-past", "word-future"],
+      "speaker": "情境卡",
+      "line": "The timer shows one second. The 9:00 departure is in the past.",
+      "lineTranslation": "计时器显示一秒，9:00的出发属于过去。",
+      "options": [
+        {
+          "id": "past-and-future-recognize-second-past-right",
+          "english": "The timer shows one second. The 9:00 departure is in the past.",
+          "translation": "计时器显示一秒，9:00的出发属于过去。",
+          "wordIds": ["word-second", "word-past"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "past-and-future-recognize-second-past-other",
+          "english": "The 11:00 departure is in the future.",
+          "translation": "11:00的出发属于未来。",
+          "wordIds": ["word-future"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-recognize-future-since",
+      "kind": "recognize",
+      "title": "未来时点与开始等待时点",
+      "prompt": "现在10:30，11:00标未来；Lin从10:00起等待。",
+      "requiresWordIds": [
+        "word-future",
+        "word-i",
+        "word-wait",
+        "word-since",
+        "word-five",
+        "word-minute",
+        "word-ago"
+      ],
+      "speaker": "Lin的虚构角色卡",
+      "line": "The 11:00 departure is in the future. I have waited here since 10:00.",
+      "lineTranslation": "11:00的出发在未来，我从10:00起一直在这里等。",
+      "options": [
+        {
+          "id": "past-and-future-recognize-future-since-right",
+          "english": "The 11:00 departure is in the future. I have waited here since 10:00.",
+          "translation": "11:00的出发在未来，我从10:00起一直在这里等。",
+          "wordIds": ["word-future", "word-i", "word-wait", "word-since"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "past-and-future-recognize-future-since-other",
+          "english": "I arrived five minutes ago.",
+          "translation": "我五分钟前到达。",
+          "wordIds": ["word-i", "word-five", "word-minute", "word-ago"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-recognize-during-ago",
+      "kind": "recognize",
+      "title": "Jo的等待期间与多久前",
+      "prompt": "Jo卡直接写五分钟前到达，并在等待期间读过指南。",
+      "requiresWordIds": [
+        "word-during",
+        "word-i",
+        "word-wait",
+        "word-read",
+        "word-guide",
+        "word-five",
+        "word-minute",
+        "word-ago",
+        "word-since"
+      ],
+      "speaker": "Jo的虚构角色卡",
+      "line": "During the wait, I read the guide. I arrived five minutes ago.",
+      "lineTranslation": "等待期间我读了指南，我五分钟前到达。",
+      "options": [
+        {
+          "id": "past-and-future-recognize-during-ago-right",
+          "english": "During the wait, I read the guide. I arrived five minutes ago.",
+          "translation": "等待期间我读了指南，我五分钟前到达。",
+          "wordIds": [
+            "word-during",
+            "word-i",
+            "word-wait",
+            "word-read",
+            "word-guide",
+            "word-five",
+            "word-minute",
+            "word-ago"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "past-and-future-recognize-during-ago-other",
+          "english": "I have waited here since 10:00.",
+          "translation": "我从10:00起一直在这里等。",
+          "wordIds": ["word-i", "word-wait", "word-since"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-recognize-already-yet",
+      "kind": "recognize",
+      "title": "已勾选与未勾选的两项动作",
+      "prompt": "例子卡查时间已勾选，查票尚未勾选。",
+      "requiresWordIds": ["word-i", "word-already", "word-check", "word-time", "word-ticket", "word-yet"],
+      "speaker": "虚拟勾选卡",
+      "line": "I have already checked the time. I have not checked the ticket yet.",
+      "lineTranslation": "我已经核对时间，还没检查票。",
+      "options": [
+        {
+          "id": "past-and-future-recognize-already-yet-right",
+          "english": "I have already checked the time. I have not checked the ticket yet.",
+          "translation": "我已经核对时间，还没检查票。",
+          "wordIds": ["word-i", "word-already", "word-check", "word-time", "word-ticket", "word-yet"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "past-and-future-recognize-already-yet-other",
+          "english": "I have already checked the ticket.",
+          "translation": "我已经检查了票。",
+          "wordIds": ["word-i", "word-already", "word-check", "word-ticket"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-order-pending",
+      "kind": "order",
+      "title": "拼出还没检查票",
+      "prompt": "保留否定与yet，不说已经完成。",
+      "requiresWordIds": ["word-i", "word-check", "word-ticket", "word-yet"],
+      "speaker": "你",
+      "tokens": ["I", "have", "not", "checked", "the", "ticket", "yet."],
+      "options": [
+        {
+          "id": "past-and-future-order-pending-right",
+          "english": "I have not checked the ticket yet.",
+          "translation": "我还没检查票。",
+          "wordIds": ["word-i", "word-check", "word-ticket", "word-yet"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-choose-status",
+      "kind": "choice",
+      "title": "选本次查票角色卡",
+      "prompt": "选已勾选的查票卡，或未勾选的查票卡；状态由卡明示。",
+      "requiresWordIds": ["word-i", "word-already", "word-check", "word-ticket", "word-yet"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "past-and-future-choose-status-checked",
+          "english": "I have already checked the ticket.",
+          "translation": "我已经检查了票。",
+          "wordIds": ["word-i", "word-already", "word-check", "word-ticket"],
+          "acceptable": true,
+          "feedback": "你选择了报告角色已经查票，后面会沿用这个选择。",
+          "effects": { "status": "checked" }
+        },
+        {
+          "id": "past-and-future-choose-status-pending",
+          "english": "I have not checked the ticket yet.",
+          "translation": "我还没检查票。",
+          "wordIds": ["word-i", "word-check", "word-ticket", "word-yet"],
+          "acceptable": true,
+          "feedback": "你选择了报告角色还没查票，后面会沿用这个选择。",
+          "effects": { "status": "pending" }
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-express-status",
+      "kind": "express",
+      "title": "把已经与还没保持清楚",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-already", "word-check", "word-ticket", "word-yet"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "status": "checked" },
+          "options": [
+            {
+              "id": "past-and-future-status-checked",
+              "english": "I have already checked the ticket.",
+              "translation": "我已经检查了票。",
+              "wordIds": ["word-i", "word-already", "word-check", "word-ticket"],
+              "acceptable": true,
+              "feedback": "你依据已勾选角色卡报告已经查票。",
+              "accepted": [
+                "I have already checked the ticket.",
+                "I've already checked the ticket.",
+                "I have checked the ticket already."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending" },
+          "options": [
+            {
+              "id": "past-and-future-status-pending",
+              "english": "I have not checked the ticket yet.",
+              "translation": "我还没检查票。",
+              "wordIds": ["word-i", "word-check", "word-ticket", "word-yet"],
+              "acceptable": true,
+              "feedback": "你依据未勾选角色卡报告还没查票。",
+              "accepted": [
+                "I have not checked the ticket yet.",
+                "I haven't checked the ticket yet.",
+                "I haven't yet checked the ticket."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-choose-pause",
+      "kind": "choice",
+      "title": "选片刻或一秒的请求",
+      "prompt": "片刻不指定精确秒数，一秒请求则明确为一秒。两项不能混成同一时长。",
+      "requiresWordIds": ["word-wait", "word-moment", "word-second"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "past-and-future-choose-pause-moment",
+          "english": "Please wait a moment.",
+          "translation": "请等片刻。",
+          "wordIds": ["word-wait", "word-moment"],
+          "acceptable": true,
+          "feedback": "你选择了请求等片刻，后面会沿用这个选择。",
+          "effects": { "pause": "moment" }
+        },
+        {
+          "id": "past-and-future-choose-pause-second",
+          "english": "Please wait one second.",
+          "translation": "请等一秒。",
+          "wordIds": ["word-wait", "word-second"],
+          "acceptable": true,
+          "feedback": "你选择了请求等一秒，后面会沿用这个选择。",
+          "effects": { "pause": "second" }
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-express-pause",
+      "kind": "express",
+      "title": "保留所选等待请求的时长",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-wait", "word-moment", "word-second"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "pause": "moment" },
+          "options": [
+            {
+              "id": "past-and-future-pause-moment",
+              "english": "Please wait a moment.",
+              "translation": "请等片刻。",
+              "wordIds": ["word-wait", "word-moment"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Please wait a moment.",
+                "Could you wait a moment, please?",
+                "Would you mind waiting a moment?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pause": "second" },
+          "options": [
+            {
+              "id": "past-and-future-pause-second",
+              "english": "Please wait one second.",
+              "translation": "请等一秒。",
+              "wordIds": ["word-wait", "word-second"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Please wait one second.",
+                "Could you wait one second, please?",
+                "Would you mind waiting one second?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-past-and-future-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "status": "checked", "pause": "moment" },
+          "prompt": "这次你依据角色卡报告已经查票，并请求等片刻，未指定秒数。查票状态与请求时长分别保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "past-and-future-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "past-and-future-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "checked", "pause": "second" },
+          "prompt": "这次你依据角色卡报告已经查票，并请求等一秒。查票状态与请求时长分别保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "past-and-future-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "past-and-future-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "pause": "moment" },
+          "prompt": "这次你依据角色卡报告还没查票，并请求等片刻，未指定秒数。查票状态与请求时长分别保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "past-and-future-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "past-and-future-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "status": "pending", "pause": "second" },
+          "prompt": "这次你依据角色卡报告还没查票，并请求等一秒。查票状态与请求时长分别保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "past-and-future-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "past-and-future-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚拟10:30的服务台时间线认识午夜、片刻、一秒、过去、未来、从何时起、期间、多久前、已经和还没；选择查票状态与暂停请求。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 105,
+    "theme": "time"
+  }
+}

@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-airport-arrival",
+  "type": "teaching",
+  "title": "落地取行李，再去酒店",
+  "description": "在模拟国际机场认行李提取处、海关和出口的标识，练习说明领取行李，再选择出租车或已经预约的司机去酒店。根据选择问酒店地址或借电话联系接人，最后把接驳请求用到酒店的新情境。标识、酒店地址和司机资料都是练习信息。",
+  "contextDefaults": {
+    "luggage": null,
+    "route": null,
+    "transfer": null
+  },
+  "words": [
+    {
+      "id": "word-baggage",
+      "english": "baggage",
+      "translation": "行李",
+      "example": "Where is baggage claim, please? Where is baggage claim? Where's baggage claim?",
+      "exampleTranslation": "请问行李提取处在哪里？ 行李提取处在哪里？ 行李提取处在哪里？"
+    },
+    {
+      "id": "word-claim",
+      "english": "claim",
+      "translation": "领取；认领",
+      "example": "Please claim your baggage here.",
+      "exampleTranslation": "请在这里领取行李。"
+    },
+    {
+      "id": "word-customs",
+      "english": "customs",
+      "translation": "海关",
+      "example": "The customs sign is here.",
+      "exampleTranslation": "海关指示牌在这里。"
+    },
+    {
+      "id": "word-exit",
+      "english": "exit",
+      "translation": "出口",
+      "example": "The exit is on the left.",
+      "exampleTranslation": "出口在左边。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the exit?",
+      "exampleTranslation": "出口在哪里？"
+    },
+    {
+      "id": "word-left",
+      "english": "left",
+      "translation": "左边；向左",
+      "example": "Baggage claim is on the left.",
+      "exampleTranslation": "行李提取处在左边。"
+    },
+    {
+      "id": "word-pick",
+      "english": "pick",
+      "translation": "挑选；接（pick up）",
+      "example": "Can you pick me up at exit two, please? Could you pick me up at exit two, please? Please pick me up at exit two.",
+      "exampleTranslation": "可以请你到出口2来接我吗？ 可以请你到出口2来接我吗？ 请到出口2来接我。"
+    },
+    {
+      "id": "word-up",
+      "english": "up",
+      "translation": "向上；与 pick 构成接人",
+      "example": "The driver will pick me up.",
+      "exampleTranslation": "司机会来接我。"
+    },
+    {
+      "id": "word-phone",
+      "english": "phone",
+      "translation": "电话；手机",
+      "example": "Can I use your phone to call my driver, please? Could I use your phone to call my driver? May I use this phone to call the driver, please?",
+      "exampleTranslation": "我可以借用你的电话给我的司机打个电话吗？ 我可以用你的电话给我的司机打电话吗？ 请问我可以用这部电话给司机打电话吗？"
+    },
+    {
+      "id": "word-luggage",
+      "english": "luggage",
+      "translation": "行李",
+      "example": "I need to pick up my luggage.",
+      "exampleTranslation": "我需要领取我的行李。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Where is baggage claim, please?",
+      "exampleTranslation": "请问行李提取处在哪里？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could you help me get a taxi, please? Can you get me a taxi, please? I'd like a taxi, please.",
+      "exampleTranslation": "可以请你帮我找一辆出租车吗？ 可以请你帮我找辆出租车吗？ 我想要一辆出租车，谢谢。"
+    },
+    {
+      "id": "word-taxi",
+      "english": "taxi",
+      "translation": "出租车",
+      "example": "I'd like a taxi to the hotel.",
+      "exampleTranslation": "我想乘出租车去酒店。"
+    },
+    {
+      "id": "word-address",
+      "english": "address",
+      "translation": "地址",
+      "example": "What is the hotel address? What is the hotel's address? What is the address of the hotel?",
+      "exampleTranslation": "酒店的地址是什么？ 酒店的地址是什么？ 酒店的地址是什么？"
+    },
+    {
+      "id": "word-driver",
+      "english": "driver",
+      "translation": "司机",
+      "example": "Can the driver pick me up at the hotel, please? Could my driver pick me up at the hotel, please? Could you ask the driver to pick me up at the hotel?",
+      "exampleTranslation": "可以请司机到酒店来接我吗？ 可以请我的司机到酒店来接我吗？ 你可以请司机到酒店来接我吗？"
+    },
+    {
+      "id": "word-hotel",
+      "english": "hotel",
+      "translation": "酒店",
+      "example": "I'm going to the Bay Hotel. The address is 12 Lake Road. The Bay Hotel, please. The address is 12 Lake Road. Please take me to the Bay Hotel at 12 Lake Road.",
+      "exampleTranslation": "我要去海湾酒店，地址是湖路12号。 请去海湾酒店，地址是湖路12号。 请带我去湖路12号的海湾酒店。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "This is exit one.",
+      "exampleTranslation": "这里是出口1。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Meet me at exit two.",
+      "exampleTranslation": "在出口2与我见面。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-airport-arrival-signs",
+      "title": "行李提取、海关和出口",
+      "wordIds": ["word-baggage", "word-claim", "word-customs", "word-exit", "word-where", "word-left"]
+    },
+    {
+      "id": "group-airport-arrival-pickup",
+      "title": "领取行李、借电话与接人",
+      "wordIds": ["word-pick", "word-up", "word-phone", "word-luggage", "word-please", "word-help"]
+    },
+    {
+      "id": "group-airport-arrival-transport",
+      "title": "酒店接驳与会合信息",
+      "wordIds": ["word-taxi", "word-address", "word-driver", "word-hotel", "word-one", "word-two"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "luggage",
+      "title": "模拟情境中的行李过程",
+      "values": {
+        "collected": "说明领取需求，随后在练习情境中领到自己的行李"
+      }
+    },
+    {
+      "key": "route",
+      "title": "模拟机场内的路线",
+      "values": {
+        "customs-exit": "按海关指示完成检查，再到出口"
+      }
+    },
+    {
+      "key": "transfer",
+      "title": "这次机场到酒店的接驳",
+      "values": {
+        "taxi": "出租车：查到海湾酒店地址，再告诉司机12 Lake Road",
+        "pickup": "预约司机：借电话联系Sam，确认在出口2接人"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-airport-arrival-teach-signs",
+      "kind": "teach",
+      "title": "先认到达大厅的标识",
+      "prompt": "你的国际航班已在这座模拟机场落地。先认这组标识和问路词句，也可以点朗读。这里的 baggage claim 是行李提取处，customs 是海关。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-arrival-signs"
+    },
+    {
+      "id": "unit-airport-arrival-find-baggage",
+      "kind": "recognize",
+      "title": "认出行李提取处",
+      "prompt": "模拟到达大厅有三块指示牌。你还没有领到行李，先找表示“行李提取处”的牌子。",
+      "requiresWordIds": ["word-baggage", "word-claim", "word-customs", "word-exit"],
+      "line": "Baggage claim. Customs. Exit.",
+      "lineTranslation": "行李提取处。海关。出口。",
+      "speaker": "模拟到达大厅指示牌",
+      "options": [
+        {
+          "id": "arrival-sign-baggage",
+          "english": "Baggage claim",
+          "translation": "行李提取处",
+          "wordIds": ["word-baggage", "word-claim"],
+          "acceptable": true,
+          "feedback": "baggage claim 这块牌子指向行李提取处。接着练习向工作人员问位置。"
+        },
+        {
+          "id": "arrival-sign-customs",
+          "english": "Customs",
+          "translation": "海关",
+          "wordIds": ["word-customs"],
+          "acceptable": false,
+          "feedback": "customs 是海关。当前先要找到提取行李的位置。"
+        },
+        {
+          "id": "arrival-sign-exit",
+          "english": "Exit",
+          "translation": "出口",
+          "wordIds": ["word-exit"],
+          "acceptable": false,
+          "feedback": "exit 是出口。你还没有领取行李，先找 baggage claim。"
+        }
+      ],
+      "pitfall": "baggage claim 是整体标识，指行李提取处。baggage 和 luggage 都常作不可数名词，不说 a baggage 或 a luggage。"
+    },
+    {
+      "id": "unit-airport-arrival-teach-pickup",
+      "kind": "teach",
+      "title": "带上领取、借电话和接人的说法",
+      "prompt": "pick 和 up 分别登记，组合 pick up 可以表示领取或接人。先看领取行李、借电话和请人帮忙的例句。接人时常说 pick me up，把 me 放在中间。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-arrival-pickup"
+    },
+    {
+      "id": "unit-airport-arrival-ask-baggage",
+      "kind": "express",
+      "title": "问行李提取处在哪里",
+      "prompt": "刚才认出了 baggage claim。现在换到模拟机场工作人员，自己问一句行李提取处在哪里。",
+      "requiresWordIds": ["word-baggage", "word-claim", "word-where", "word-please", "word-left"],
+      "line": "How can I help you?",
+      "lineTranslation": "我可以帮你什么？",
+      "speaker": "模拟机场工作人员",
+      "options": [
+        {
+          "id": "arrival-ask-baggage-location",
+          "english": "Where is baggage claim, please?",
+          "translation": "请问行李提取处在哪里？",
+          "wordIds": ["word-where", "word-baggage", "word-claim", "word-please"],
+          "acceptable": true,
+          "feedback": "工作人员在练习中告诉你：Baggage claim is on the left. 行李提取处在左边。",
+          "accepted": [
+            "Where is baggage claim?",
+            "Where's baggage claim?",
+            "Could you tell me where baggage claim is, please?",
+            "Where can I find baggage claim?",
+            "Where is the baggage claim area?"
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Baggage claim is on the left.",
+        "replyTranslation": "行李提取处在左边。"
+      }
+    },
+    {
+      "id": "unit-airport-arrival-order-luggage",
+      "kind": "order",
+      "title": "说明要领取自己的行李",
+      "prompt": "来到模拟行李提取处，用三个词块向工作人员说明：我需要领取我的行李。",
+      "requiresWordIds": ["word-pick", "word-up", "word-luggage"],
+      "tokens": ["my luggage", "I need to", "pick up"],
+      "options": [
+        {
+          "id": "arrival-claim-luggage",
+          "english": "I need to pick up my luggage.",
+          "translation": "我需要领取我的行李。",
+          "wordIds": ["word-pick", "word-up", "word-luggage"],
+          "acceptable": true,
+          "feedback": "你说明了领取行李的需求。模拟情境中随后领到自己的行李，下一步查看海关指示。",
+          "effects": {
+            "luggage": "collected"
+          }
+        }
+      ],
+      "pitfall": "这里 pick up my luggage 表示领取行李；请求接自己时说 pick me up。luggage 通常不加 a，也不加复数 s。"
+    },
+    {
+      "id": "unit-airport-arrival-find-customs",
+      "kind": "recognize",
+      "title": "领到行李后看海关标识",
+      "prompt": "模拟流程板写着：提取行李→按海关指示完成检查→出口。你已领到行李，现在找表示“海关”的标识。",
+      "requiresWordIds": ["word-customs", "word-exit", "word-baggage", "word-claim"],
+      "line": "Follow the customs sign before the exit.",
+      "lineTranslation": "去出口前先按海关标识走。",
+      "speaker": "模拟机场流程板",
+      "options": [
+        {
+          "id": "arrival-follow-customs",
+          "english": "Customs",
+          "translation": "海关",
+          "wordIds": ["word-customs"],
+          "acceptable": true,
+          "feedback": "customs 对应海关。本页模拟情境中按指示完成检查后，再来到出口。",
+          "effects": {
+            "route": "customs-exit"
+          }
+        },
+        {
+          "id": "arrival-go-exit-first",
+          "english": "Exit",
+          "translation": "出口",
+          "wordIds": ["word-exit"],
+          "acceptable": false,
+          "feedback": "exit 是出口。这块流程板当前先让你找 customs 海关标识。"
+        },
+        {
+          "id": "arrival-return-baggage",
+          "english": "Baggage claim",
+          "translation": "行李提取处",
+          "wordIds": ["word-baggage", "word-claim"],
+          "acceptable": false,
+          "feedback": "你在模拟情境中已领到行李。当前要找的是 customs 海关标识。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-arrival-teach-transport",
+      "kind": "teach",
+      "title": "先认出租车、地址和司机信息",
+      "prompt": "练习目的地是海湾酒店 Bay Hotel。机场接驳可以选择出租车，也可以联系已经预约的司机Sam。先认酒店地址、司机和出口编号的词句。所有资料都是模拟信息。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-arrival-transport"
+    },
+    {
+      "id": "unit-airport-arrival-choose-transfer",
+      "kind": "choice",
+      "title": "选择这次去酒店的接驳",
+      "prompt": "你已在模拟情境中取完行李并按海关指示走到出口。去海湾酒店可以搭出租车，也可以让已经预约的司机Sam在出口2接你，两种选择都合理。",
+      "requiresWordIds": [
+        "word-taxi",
+        "word-driver",
+        "word-pick",
+        "word-up",
+        "word-exit",
+        "word-two",
+        "word-hotel",
+        "word-baggage",
+        "word-claim"
+      ],
+      "line": "You can take a taxi, or your driver can pick you up at exit two.",
+      "lineTranslation": "你可以搭出租车，也可以让你的司机在出口2接你。",
+      "speaker": "模拟旅客服务台",
+      "options": [
+        {
+          "id": "arrival-transfer-taxi",
+          "english": "I'd like a taxi to the hotel.",
+          "translation": "我想乘出租车去酒店。",
+          "wordIds": ["word-taxi", "word-hotel"],
+          "acceptable": true,
+          "feedback": "这次练习选择出租车接驳。接着先查酒店地址，再告诉司机。",
+          "effects": {
+            "transfer": "taxi"
+          }
+        },
+        {
+          "id": "arrival-transfer-pickup",
+          "english": "My driver will pick me up at exit two.",
+          "translation": "我的司机会在出口2接我。",
+          "wordIds": ["word-driver", "word-pick", "word-up", "word-exit", "word-two"],
+          "acceptable": true,
+          "feedback": "这次练习选择已经预约的司机Sam。接着借电话联系他，确认出口2这个会合地点。",
+          "effects": {
+            "transfer": "pickup"
+          }
+        },
+        {
+          "id": "arrival-transfer-stay",
+          "english": "I'll stay at baggage claim.",
+          "translation": "我会留在行李提取处。",
+          "wordIds": ["word-baggage", "word-claim"],
+          "acceptable": false,
+          "feedback": "这次任务准备从机场去酒店。可以选出租车或预约司机；留在行李提取处没有完成当前接驳任务。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-arrival-request-info",
+      "kind": "express",
+      "title": "按自己的选择询问信息或借电话",
+      "prompt": "根据刚才的接驳选择，向旅客服务台提出当前需要的请求。",
+      "requiresWordIds": ["word-address", "word-hotel", "word-phone", "word-driver", "word-please"],
+      "speaker": "模拟旅客服务台",
+      "cases": [
+        {
+          "when": {
+            "transfer": "taxi"
+          },
+          "prompt": "你选择了出租车。模拟行程卡写着海湾酒店 Bay Hotel，还没有地址。向旅客服务员询问酒店的地址。",
+          "line": "How can I help you?",
+          "lineTranslation": "我可以帮你什么？",
+          "options": [
+            {
+              "id": "arrival-taxi-ask-address",
+              "english": "What is the hotel address?",
+              "translation": "酒店的地址是什么？",
+              "wordIds": ["word-address", "word-hotel"],
+              "acceptable": true,
+              "feedback": "旅客服务台查到模拟地址：Bay Hotel, 12 Lake Road（海湾酒店，湖路12号）。下一页把酒店和地址告诉司机。",
+              "accepted": [
+                "What is the hotel's address?",
+                "What is the address of the hotel?",
+                "Could you tell me the hotel's address, please?",
+                "What is the address of the Bay Hotel?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "transfer": "pickup"
+          },
+          "prompt": "你选择了已经预约的司机Sam。模拟手机提示：自己的手机暂时不能拨打电话，Sam可到出口2接你。先向旅客服务台请求借电话，好联系司机。",
+          "line": "You can contact your driver here.",
+          "lineTranslation": "你可以在这里联系你的司机。",
+          "options": [
+            {
+              "id": "arrival-pickup-borrow-phone",
+              "english": "Can I use your phone to call my driver, please?",
+              "translation": "我可以借用你的电话给我的司机打个电话吗？",
+              "wordIds": ["word-phone", "word-driver", "word-please"],
+              "acceptable": true,
+              "feedback": "服务台在练习中借给你电话，并接通预约司机Sam。下一页向他说明在出口2接你。",
+              "accepted": [
+                "Could I use your phone to call my driver?",
+                "May I use this phone to call the driver, please?",
+                "Can I use your phone, please?",
+                "Could I borrow your phone to call my driver, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-arrival-confirm-transfer",
+      "kind": "express",
+      "title": "把地址或接人地点说明白",
+      "prompt": "换到模拟司机，用一句或两句说明当前接驳需要的信息。",
+      "requiresWordIds": [
+        "word-address",
+        "word-hotel",
+        "word-driver",
+        "word-pick",
+        "word-up",
+        "word-exit",
+        "word-one",
+        "word-two",
+        "word-please"
+      ],
+      "speaker": "模拟司机",
+      "cases": [
+        {
+          "when": {
+            "transfer": "taxi"
+          },
+          "prompt": "你选择出租车。模拟地址卡：海湾酒店 Bay Hotel，12 Lake Road（湖路12号）。向出租车司机说明酒店名字和完整地址。",
+          "line": "Where are you going?",
+          "lineTranslation": "你要去哪里？",
+          "options": [
+            {
+              "id": "arrival-taxi-state-destination",
+              "english": "I'm going to the Bay Hotel. The address is 12 Lake Road.",
+              "translation": "我要去海湾酒店。地址是湖路12号。",
+              "wordIds": ["word-hotel", "word-address"],
+              "acceptable": true,
+              "feedback": "你把酒店名字与12 Lake Road的地址一起告诉了模拟出租车司机。练习情境随后到达海湾酒店。",
+              "accepted": [
+                "The Bay Hotel, please. The address is 12 Lake Road.",
+                "Please take me to the Bay Hotel at 12 Lake Road.",
+                "I'd like to go to the Bay Hotel at 12 Lake Road.",
+                "I'm going to the Bay Hotel at 12 Lake Road."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "transfer": "pickup"
+          },
+          "prompt": "电话已在练习中接通预约司机Sam。会合信息：出口2（Exit 2），不是出口1。向司机请求在出口2接你。",
+          "line": "Hi, it's Sam. Where should I pick you up?",
+          "lineTranslation": "你好，我是Sam。我应该到哪里接你？",
+          "options": [
+            {
+              "id": "arrival-pickup-state-location",
+              "english": "Can you pick me up at exit two, please?",
+              "translation": "可以请你到出口2来接我吗？",
+              "wordIds": ["word-pick", "word-up", "word-exit", "word-two", "word-please"],
+              "acceptable": true,
+              "feedback": "你向模拟预约司机说明了出口2这个接人地点。练习情境随后到达海湾酒店。",
+              "accepted": [
+                "Could you pick me up at exit two, please?",
+                "Please pick me up at exit two.",
+                "I'm at exit two. Can you pick me up here?",
+                "Can you pick me up at exit 2, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "出租车需要这次的酒店名字与地址，预约司机需要出口2这个会合地点。接自己时说 pick me up，把 me 放在 pick 和 up 中间。"
+    },
+    {
+      "id": "unit-airport-arrival-transfer-request",
+      "kind": "express",
+      "title": "换到酒店，把接驳请求再用一次",
+      "prompt": "你在练习中到达海湾酒店。现在换到酒店前台，把刚才同类接驳请求用到新的角色和地点。",
+      "requiresWordIds": [
+        "word-taxi",
+        "word-help",
+        "word-driver",
+        "word-pick",
+        "word-up",
+        "word-hotel",
+        "word-please"
+      ],
+      "speaker": "模拟酒店前台",
+      "cases": [
+        {
+          "when": {
+            "transfer": "taxi"
+          },
+          "prompt": "你刚才选择出租车来到酒店。现在想从酒店出门，请酒店前台帮你找一辆出租车。",
+          "line": "How can I help you with your trip this evening?",
+          "lineTranslation": "今晚的出行，我可以帮你什么？",
+          "options": [
+            {
+              "id": "arrival-hotel-request-taxi",
+              "english": "Could you help me get a taxi, please?",
+              "translation": "可以请你帮我找一辆出租车吗？",
+              "wordIds": ["word-help", "word-taxi", "word-please"],
+              "acceptable": true,
+              "feedback": "你把机场里的出租车请求换到酒店前台说了一次。",
+              "accepted": [
+                "Can you get me a taxi, please?",
+                "I'd like a taxi, please.",
+                "Please help me get a taxi.",
+                "Could you call a taxi for me, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "transfer": "pickup"
+          },
+          "prompt": "你刚才选择预约司机来到酒店。现在要从酒店再次出门，预约司机稍后会来。请酒店前台转达：让司机在酒店接你。",
+          "line": "Your driver can meet you at the hotel.",
+          "lineTranslation": "你的司机可以在酒店与你见面。",
+          "options": [
+            {
+              "id": "arrival-hotel-request-pickup",
+              "english": "Can the driver pick me up at the hotel, please?",
+              "translation": "可以请司机到酒店来接我吗？",
+              "wordIds": ["word-driver", "word-pick", "word-up", "word-hotel", "word-please"],
+              "acceptable": true,
+              "feedback": "你把pick me up的接人请求换到了酒店这个新地点。",
+              "accepted": [
+                "Could my driver pick me up at the hotel, please?",
+                "Could you ask the driver to pick me up at the hotel?",
+                "I'd like the driver to pick me up at the hotel.",
+                "Please ask the driver to pick me up at the hotel."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-arrival-review",
+      "kind": "review",
+      "title": "回顾行李和这次接驳",
+      "prompt": "回顾baggage claim、customs和pick me up的意思，再想一想自己的接驳选择：问地址后搭出租车，或借电话联系预约司机。这里记录下一步想法。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "arrival-review-ready",
+          "english": "愿意换个机场或酒店情境再试一次",
+          "translation": "下一步自我报告。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你愿意在新机场或酒店情境里再试一次。"
+        },
+        {
+          "id": "arrival-review-revisit",
+          "english": "想先回看标识、接人说法和地址示例",
+          "translation": "下一步自我报告。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想先回看这次用到的词句和示例。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在机场认行李和海关标识，选择接驳，再问地址或联系模拟司机。",
+    "icon": "plane",
+    "minutes": 14,
+    "order": 14,
+    "theme": "travel"
+  }
+}

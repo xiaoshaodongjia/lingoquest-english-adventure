@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-cooking-second",
+  "type": "teaching",
+  "title": "读食谱并准备烹饪",
+  "description": "读食谱并准备烹饪，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-mash",
+      "english": "mash",
+      "translation": "捣碎；糊状物",
+      "example": "Mash the potatoes with a fork.",
+      "exampleTranslation": "用叉子把土豆捣碎。"
+    },
+    {
+      "id": "word-garnish",
+      "english": "garnish",
+      "translation": "装饰菜肴；配菜装饰",
+      "example": "Garnish the soup with parsley.",
+      "exampleTranslation": "用欧芹装饰这道汤。"
+    },
+    {
+      "id": "word-season",
+      "english": "season",
+      "translation": "给食物调味；季节",
+      "example": "Season the soup with a little pepper.",
+      "exampleTranslation": "用少量胡椒给汤调味。"
+    },
+    {
+      "id": "word-thaw",
+      "english": "thaw",
+      "translation": "解冻；融化",
+      "example": "The recipe says to let the food thaw first.",
+      "exampleTranslation": "食谱上说先让食物解冻。"
+    },
+    {
+      "id": "word-defrost",
+      "english": "defrost",
+      "translation": "除霜；使解冻",
+      "example": "I need to defrost the freezer.",
+      "exampleTranslation": "我需要给冷冻柜除霜。"
+    },
+    {
+      "id": "word-preheat",
+      "english": "preheat",
+      "translation": "预热",
+      "example": "The recipe asks us to preheat the oven. I will preheat the oven. I am going to preheat the oven. I plan to preheat the oven.",
+      "exampleTranslation": "食谱要求我们预热烤箱。 我会预热烤箱。 我打算预热烤箱。 我计划预热烤箱。"
+    },
+    {
+      "id": "word-recipe",
+      "english": "recipe",
+      "translation": "食谱；配方",
+      "example": "Could you send me the recipe? I will read the recipe. I am going to read the recipe. I plan to read the recipe.",
+      "exampleTranslation": "你能把食谱发给我吗？ 我会阅读食谱。 我打算阅读食谱。 我计划阅读食谱。"
+    },
+    {
+      "id": "word-saucepan",
+      "english": "saucepan",
+      "translation": "带柄深锅",
+      "example": "The saucepan is on the stove.",
+      "exampleTranslation": "带柄深锅放在炉子上。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-cooking-second-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-mash",
+        "word-garnish",
+        "word-season",
+        "word-thaw",
+        "word-defrost",
+        "word-preheat",
+        "word-recipe",
+        "word-saucepan"
+      ]
+    },
+    {
+      "id": "group-scenario-cooking-second-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会预热烤箱。", "b": "我会阅读食谱。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-cooking-second-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-cooking-second-1"
+    },
+    {
+      "id": "unit-scenario-cooking-second-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-cooking-second-expressions"
+    },
+    {
+      "id": "unit-scenario-cooking-second-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 mash 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Mash the potatoes with a fork.",
+      "lineTranslation": "用叉子把土豆捣碎。",
+      "requiresWordIds": ["word-mash", "word-garnish"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-second-recognize-1-target",
+          "english": "mash",
+          "translation": "捣碎；糊状物",
+          "wordIds": ["word-mash"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-second-recognize-1-other",
+          "english": "garnish",
+          "translation": "装饰菜肴；配菜装饰",
+          "wordIds": ["word-garnish"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-second-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 season 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Season the soup with a little pepper.",
+      "lineTranslation": "用少量胡椒给汤调味。",
+      "requiresWordIds": ["word-season", "word-thaw"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-second-recognize-2-target",
+          "english": "season",
+          "translation": "给食物调味；季节",
+          "wordIds": ["word-season"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-second-recognize-2-other",
+          "english": "thaw",
+          "translation": "解冻；融化",
+          "wordIds": ["word-thaw"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-second-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 defrost 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I need to defrost the freezer.",
+      "lineTranslation": "我需要给冷冻柜除霜。",
+      "requiresWordIds": ["word-defrost", "word-preheat"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-second-recognize-3-target",
+          "english": "defrost",
+          "translation": "除霜；使解冻",
+          "wordIds": ["word-defrost"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-second-recognize-3-other",
+          "english": "preheat",
+          "translation": "预热",
+          "wordIds": ["word-preheat"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-second-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 recipe 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Could you send me the recipe? I will read the recipe.",
+      "lineTranslation": "你能把食谱发给我吗？ 我会阅读食谱。",
+      "requiresWordIds": ["word-recipe", "word-saucepan"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-second-recognize-4-target",
+          "english": "recipe",
+          "translation": "食谱；配方",
+          "wordIds": ["word-recipe"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-second-recognize-4-other",
+          "english": "saucepan",
+          "translation": "带柄深锅",
+          "wordIds": ["word-saucepan"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-second-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会预热烤箱。",
+      "requiresWordIds": ["word-preheat", "word-i"],
+      "tokens": ["I", "will", "preheat", "the", "oven."],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-second-order-plan",
+          "english": "I will preheat the oven.",
+          "translation": "我会预热烤箱。",
+          "wordIds": ["word-preheat", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will preheat the oven.",
+            "I am going to preheat the oven.",
+            "I plan to preheat the oven."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-second-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-preheat",
+        "word-recipe",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-second-choose-choice1-a",
+          "english": "I will preheat the oven.",
+          "translation": "我会预热烤箱。",
+          "wordIds": ["word-preheat", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will preheat the oven.",
+            "I am going to preheat the oven.",
+            "I plan to preheat the oven."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-cooking-second-choose-choice1-b",
+          "english": "I will read the recipe.",
+          "translation": "我会阅读食谱。",
+          "wordIds": ["word-recipe", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will read the recipe.",
+            "I am going to read the recipe.",
+            "I plan to read the recipe."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-second-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-preheat",
+        "word-recipe",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-second-express-choice1-a",
+              "english": "I will preheat the oven.",
+              "translation": "我会预热烤箱。",
+              "wordIds": ["word-preheat", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will preheat the oven.",
+                "I am going to preheat the oven.",
+                "I plan to preheat the oven."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-second-express-choice1-b",
+              "english": "I will read the recipe.",
+              "translation": "我会阅读食谱。",
+              "wordIds": ["word-recipe", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will read the recipe.",
+                "I am going to read the recipe.",
+                "I plan to read the recipe."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-cooking-second-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-second-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 313,
+    "theme": "food",
+    "summary": "2500词进阶场景 · 烹饪动作与厨房工具",
+    "minutes": 10
+  }
+}

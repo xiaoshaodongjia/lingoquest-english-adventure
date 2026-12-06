@@ -1,0 +1,1130 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-meal-choice-day",
+  "type": "application",
+  "title": "综合：选水果碗、汤和主菜，再完整请求",
+  "description": "复习三组食材，根据菜单各选一份水果碗、汤和主菜，保持三项选择完成请求。",
+  "contextDefaults": { "fruit": null, "soup": null, "main": null },
+  "words": [
+    {
+      "id": "word-peanut",
+      "english": "peanut",
+      "translation": "花生",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives. The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu. The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes. Please confirm your fruit bowl, soup, and main dish. Are these three separate portions? Yes. One fruit bowl, one soup, and one main dish.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。 菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。 菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。 请确认你要的水果碗、汤和主菜。 这是三份独立餐食吗？ 是的，一份水果碗、一份汤和一份主菜。"
+    },
+    {
+      "id": "word-almond",
+      "english": "almond",
+      "translation": "扁桃仁；杏仁（通常指扁桃仁）",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+    },
+    {
+      "id": "word-walnut",
+      "english": "walnut",
+      "translation": "核桃",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+    },
+    {
+      "id": "word-coconut",
+      "english": "coconut",
+      "translation": "椰子",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+    },
+    {
+      "id": "word-apricot",
+      "english": "apricot",
+      "translation": "杏；杏子",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+    },
+    {
+      "id": "word-plum",
+      "english": "plum",
+      "translation": "李子",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives. The plum bowl, please. I'd like the plum bowl, pumpkin soup, and salmon, please. I'd like the plum bowl, pumpkin soup, and pizza, please. I'd like the plum bowl, cabbage soup, and salmon, please. I'd like the plum bowl, cabbage soup, and pizza, please.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。 请给我李子碗。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-raspberry",
+      "english": "raspberry",
+      "translation": "覆盆子；树莓",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+    },
+    {
+      "id": "word-kiwi",
+      "english": "kiwi",
+      "translation": "猕猴桃；奇异果（水果）",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives. The kiwi bowl, please. I'd like the kiwi bowl, pumpkin soup, and salmon, please. I'd like the kiwi bowl, pumpkin soup, and pizza, please. I'd like the kiwi bowl, cabbage soup, and salmon, please. I'd like the kiwi bowl, cabbage soup, and pizza, please.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。 请给我猕猴桃碗。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-lime",
+      "english": "lime",
+      "translation": "青柠（水果）",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+    },
+    {
+      "id": "word-olive",
+      "english": "olive",
+      "translation": "橄榄；橄榄果",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+    },
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives. The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu. The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes. The menu has pumpkin soup and cabbage soup.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。 菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。 菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。 菜单有南瓜汤和卷心菜汤。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives. The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu. The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes. The menu has pumpkin soup and cabbage soup.",
+      "exampleTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。 菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。 菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。 菜单有南瓜汤和卷心菜汤。"
+    },
+    {
+      "id": "word-pumpkin",
+      "english": "pumpkin",
+      "translation": "南瓜",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu. The menu has pumpkin soup and cabbage soup. The pumpkin soup, please. I'd like the kiwi bowl, pumpkin soup, and salmon, please. I'd like the kiwi bowl, pumpkin soup, and pizza, please. I'd like the plum bowl, pumpkin soup, and salmon, please. I'd like the plum bowl, pumpkin soup, and pizza, please.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。 菜单有南瓜汤和卷心菜汤。 请给我南瓜汤。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-cabbage",
+      "english": "cabbage",
+      "translation": "卷心菜；甘蓝",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu. The menu has pumpkin soup and cabbage soup. The cabbage soup, please. I'd like the kiwi bowl, cabbage soup, and salmon, please. I'd like the kiwi bowl, cabbage soup, and pizza, please. I'd like the plum bowl, cabbage soup, and salmon, please. I'd like the plum bowl, cabbage soup, and pizza, please.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。 菜单有南瓜汤和卷心菜汤。 请给我卷心菜汤。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-broccoli",
+      "english": "broccoli",
+      "translation": "西兰花",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-spinach",
+      "english": "spinach",
+      "translation": "菠菜",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-celery",
+      "english": "celery",
+      "translation": "芹菜",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-radish",
+      "english": "radish",
+      "translation": "萝卜",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-ginger",
+      "english": "ginger",
+      "translation": "姜；生姜",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-beetroot",
+      "english": "beetroot",
+      "translation": "甜菜根",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-lentil",
+      "english": "lentil",
+      "translation": "小扁豆",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-tofu",
+      "english": "tofu",
+      "translation": "豆腐",
+      "example": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "exampleTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+    },
+    {
+      "id": "word-sausage",
+      "english": "sausage",
+      "translation": "香肠",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-bacon",
+      "english": "bacon",
+      "translation": "培根；熏制咸猪肉",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-ham",
+      "english": "ham",
+      "translation": "火腿",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-turkey",
+      "english": "turkey",
+      "translation": "火鸡；火鸡肉",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-salmon",
+      "english": "salmon",
+      "translation": "鲑鱼；三文鱼；其鱼肉",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes. Salmon, please. I'd like the kiwi bowl, pumpkin soup, and salmon, please. Could I have the kiwi bowl, pumpkin soup, and salmon, please? May I have the kiwi bowl, pumpkin soup, and salmon, please? I'd like the kiwi bowl, cabbage soup, and salmon, please. Could I have the kiwi bowl, cabbage soup, and salmon, please? May I have the kiwi bowl, cabbage soup, and salmon, please? I'd like the plum bowl, pumpkin soup, and salmon, please. Could I have the plum bowl, pumpkin soup, and salmon, please? May I have the plum bowl, pumpkin soup, and salmon, please? I'd like the plum bowl, cabbage soup, and salmon, please. Could I have the plum bowl, cabbage soup, and salmon, please? May I have the plum bowl, cabbage soup, and salmon, please?",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。 请给我三文鱼主菜。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-crab",
+      "english": "crab",
+      "translation": "蟹；蟹肉",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-lobster",
+      "english": "lobster",
+      "translation": "龙虾",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-noodle",
+      "english": "noodle",
+      "translation": "面条（通常用复数 noodles）",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-pizza",
+      "english": "pizza",
+      "translation": "披萨；比萨饼",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes. Pizza, please. I'd like the kiwi bowl, pumpkin soup, and pizza, please. Could I have the kiwi bowl, pumpkin soup, and pizza, please? May I have the kiwi bowl, pumpkin soup, and pizza, please? I'd like the kiwi bowl, cabbage soup, and pizza, please. Could I have the kiwi bowl, cabbage soup, and pizza, please? May I have the kiwi bowl, cabbage soup, and pizza, please? I'd like the plum bowl, pumpkin soup, and pizza, please. Could I have the plum bowl, pumpkin soup, and pizza, please? May I have the plum bowl, pumpkin soup, and pizza, please? I'd like the plum bowl, cabbage soup, and pizza, please. Could I have the plum bowl, cabbage soup, and pizza, please? May I have the plum bowl, cabbage soup, and pizza, please?",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。 请给我披萨主菜。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-pancake",
+      "english": "pancake",
+      "translation": "薄煎饼；西式煎饼",
+      "example": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "exampleTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+    },
+    {
+      "id": "word-soup",
+      "english": "soup",
+      "translation": "汤",
+      "example": "The menu has pumpkin soup and cabbage soup. The pumpkin soup, please. The cabbage soup, please. I'd like the kiwi bowl, pumpkin soup, and salmon, please. I'd like the kiwi bowl, pumpkin soup, and pizza, please. I'd like the kiwi bowl, cabbage soup, and salmon, please. I'd like the kiwi bowl, cabbage soup, and pizza, please. I'd like the plum bowl, pumpkin soup, and salmon, please. I'd like the plum bowl, pumpkin soup, and pizza, please. I'd like the plum bowl, cabbage soup, and salmon, please. I'd like the plum bowl, cabbage soup, and pizza, please.",
+      "exampleTranslation": "菜单有南瓜汤和卷心菜汤。 请给我南瓜汤。 请给我卷心菜汤。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "The kiwi bowl, please. The plum bowl, please. I'd like the kiwi bowl, pumpkin soup, and salmon, please. I'd like the kiwi bowl, pumpkin soup, and pizza, please. I'd like the kiwi bowl, cabbage soup, and salmon, please. I'd like the kiwi bowl, cabbage soup, and pizza, please. I'd like the plum bowl, pumpkin soup, and salmon, please. I'd like the plum bowl, pumpkin soup, and pizza, please. I'd like the plum bowl, cabbage soup, and salmon, please. I'd like the plum bowl, cabbage soup, and pizza, please.",
+      "exampleTranslation": "请给我猕猴桃碗。 请给我李子碗。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The kiwi bowl, please. The plum bowl, please. The pumpkin soup, please. The cabbage soup, please. Salmon, please. Pizza, please. I'd like the kiwi bowl, pumpkin soup, and salmon, please. I'd like the kiwi bowl, pumpkin soup, and pizza, please. I'd like the kiwi bowl, cabbage soup, and salmon, please. I'd like the kiwi bowl, cabbage soup, and pizza, please. I'd like the plum bowl, pumpkin soup, and salmon, please. I'd like the plum bowl, pumpkin soup, and pizza, please. I'd like the plum bowl, cabbage soup, and salmon, please. I'd like the plum bowl, cabbage soup, and pizza, please.",
+      "exampleTranslation": "请给我猕猴桃碗。 请给我李子碗。 请给我南瓜汤。 请给我卷心菜汤。 请给我三文鱼主菜。 请给我披萨主菜。 我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like the kiwi bowl, pumpkin soup, and salmon, please. I'd like the kiwi bowl, pumpkin soup, and pizza, please. I'd like the kiwi bowl, cabbage soup, and salmon, please. I'd like the kiwi bowl, cabbage soup, and pizza, please. I'd like the plum bowl, pumpkin soup, and salmon, please. I'd like the plum bowl, pumpkin soup, and pizza, please. I'd like the plum bowl, cabbage soup, and salmon, please. I'd like the plum bowl, cabbage soup, and pizza, please.",
+      "exampleTranslation": "我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。 我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。 我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-meal-choice-day-1",
+      "title": "小食果实及水果碗",
+      "wordIds": [
+        "word-peanut",
+        "word-almond",
+        "word-walnut",
+        "word-coconut",
+        "word-apricot",
+        "word-plum",
+        "word-raspberry",
+        "word-kiwi",
+        "word-lime",
+        "word-olive",
+        "word-menu",
+        "word-have"
+      ]
+    },
+    {
+      "id": "group-meal-choice-day-2",
+      "title": "蔬菜配料与汤",
+      "wordIds": [
+        "word-pumpkin",
+        "word-cabbage",
+        "word-broccoli",
+        "word-spinach",
+        "word-celery",
+        "word-radish",
+        "word-ginger",
+        "word-beetroot",
+        "word-lentil",
+        "word-tofu",
+        "word-sausage",
+        "word-bacon"
+      ]
+    },
+    {
+      "id": "group-meal-choice-day-3",
+      "title": "餐食主菜及三项完整请求",
+      "wordIds": [
+        "word-ham",
+        "word-turkey",
+        "word-salmon",
+        "word-crab",
+        "word-lobster",
+        "word-noodle",
+        "word-pizza",
+        "word-pancake",
+        "word-soup",
+        "word-bowl",
+        "word-please",
+        "word-like"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "fruit", "title": "本次水果碗", "values": { "kiwi": "猕猴桃碗", "plum": "李子碗" } },
+    { "key": "soup", "title": "本次汤品", "values": { "pumpkin": "南瓜汤", "cabbage": "卷心菜汤" } },
+    { "key": "main", "title": "本次主菜", "values": { "salmon": "三文鱼主菜", "pizza": "披萨主菜" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-meal-choice-day-teach-1",
+      "kind": "teach",
+      "title": "小食果实及水果碗",
+      "prompt": "虚构菜单F、V、M是三张独立复习卡，后面的点餐栏另给猕猴桃碗或李子碗、南瓜汤或卷心菜汤、三文鱼或披萨。每次各选一份，八种组合均可请求。菜单只给名称和配料，不声称过敏原或麸质安全。先读词卡与整句。",
+      "requiresWordIds": [],
+      "groupId": "group-meal-choice-day-1"
+    },
+    {
+      "id": "unit-meal-choice-day-teach-2",
+      "kind": "teach",
+      "title": "蔬菜配料与汤",
+      "prompt": "先复习蔬菜与豆类。汤与水果碗是独立餐食，不把复习配料清单全部放进所选汤。",
+      "requiresWordIds": [],
+      "groupId": "group-meal-choice-day-2"
+    },
+    {
+      "id": "unit-meal-choice-day-teach-3",
+      "kind": "teach",
+      "title": "餐食主菜及三项完整请求",
+      "prompt": "先看三项完整请求。选择分别记住水果碗、汤和主菜，最后一页确认三项，各一份。",
+      "requiresWordIds": [],
+      "groupId": "group-meal-choice-day-3"
+    },
+    {
+      "id": "unit-meal-choice-day-recognize-1",
+      "kind": "recognize",
+      "title": "复习小食与果实菜单",
+      "prompt": "独立F菜单卡列本组三十食材中的小食与果实。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-peanut",
+        "word-almond",
+        "word-walnut",
+        "word-coconut",
+        "word-apricot",
+        "word-plum",
+        "word-raspberry",
+        "word-kiwi",
+        "word-lime",
+        "word-olive",
+        "word-menu",
+        "word-have",
+        "word-pumpkin",
+        "word-cabbage",
+        "word-broccoli",
+        "word-spinach",
+        "word-celery",
+        "word-radish",
+        "word-ginger",
+        "word-beetroot",
+        "word-lentil",
+        "word-tofu"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+      "lineTranslation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。",
+      "options": [
+        {
+          "id": "meal-choice-day-recognize-1-match",
+          "english": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+          "translation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。",
+          "wordIds": [
+            "word-peanut",
+            "word-almond",
+            "word-walnut",
+            "word-coconut",
+            "word-apricot",
+            "word-plum",
+            "word-raspberry",
+            "word-kiwi",
+            "word-lime",
+            "word-olive",
+            "word-menu",
+            "word-have"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。"
+        },
+        {
+          "id": "meal-choice-day-recognize-1-other",
+          "english": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+          "translation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。",
+          "wordIds": [
+            "word-pumpkin",
+            "word-cabbage",
+            "word-broccoli",
+            "word-spinach",
+            "word-celery",
+            "word-radish",
+            "word-ginger",
+            "word-beetroot",
+            "word-lentil",
+            "word-tofu",
+            "word-menu",
+            "word-have"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-recognize-2",
+      "kind": "recognize",
+      "title": "复习蔬菜配料菜单",
+      "prompt": "独立V菜单卡列蔬菜与豆类配料，不是F水果碗的配料。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-pumpkin",
+        "word-cabbage",
+        "word-broccoli",
+        "word-spinach",
+        "word-celery",
+        "word-radish",
+        "word-ginger",
+        "word-beetroot",
+        "word-lentil",
+        "word-tofu",
+        "word-menu",
+        "word-have",
+        "word-sausage",
+        "word-bacon",
+        "word-ham",
+        "word-turkey",
+        "word-salmon",
+        "word-crab",
+        "word-lobster",
+        "word-noodle",
+        "word-pizza",
+        "word-pancake"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+      "lineTranslation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。",
+      "options": [
+        {
+          "id": "meal-choice-day-recognize-2-match",
+          "english": "The menu has pumpkin, cabbage, broccoli, spinach, celery, radish, ginger, beetroot, lentils, and tofu.",
+          "translation": "菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。",
+          "wordIds": [
+            "word-pumpkin",
+            "word-cabbage",
+            "word-broccoli",
+            "word-spinach",
+            "word-celery",
+            "word-radish",
+            "word-ginger",
+            "word-beetroot",
+            "word-lentil",
+            "word-tofu",
+            "word-menu",
+            "word-have"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。"
+        },
+        {
+          "id": "meal-choice-day-recognize-2-other",
+          "english": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+          "translation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。",
+          "wordIds": [
+            "word-sausage",
+            "word-bacon",
+            "word-ham",
+            "word-turkey",
+            "word-salmon",
+            "word-crab",
+            "word-lobster",
+            "word-noodle",
+            "word-pizza",
+            "word-pancake",
+            "word-menu",
+            "word-have"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有南瓜、卷心菜、西兰花、菠菜、芹菜、萝卜、姜、甜菜根、小扁豆和豆腐。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-recognize-3",
+      "kind": "recognize",
+      "title": "复习餐食菜单",
+      "prompt": "独立M菜单卡列肉类和常见餐食，各有自己的菜品项。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-sausage",
+        "word-bacon",
+        "word-ham",
+        "word-turkey",
+        "word-salmon",
+        "word-crab",
+        "word-lobster",
+        "word-noodle",
+        "word-pizza",
+        "word-pancake",
+        "word-menu",
+        "word-have",
+        "word-peanut",
+        "word-almond",
+        "word-walnut",
+        "word-coconut",
+        "word-apricot",
+        "word-plum",
+        "word-raspberry",
+        "word-kiwi",
+        "word-lime",
+        "word-olive"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+      "lineTranslation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。",
+      "options": [
+        {
+          "id": "meal-choice-day-recognize-3-match",
+          "english": "The menu has sausage, bacon, ham, turkey, salmon, crab, lobster, noodles, pizza, and pancakes.",
+          "translation": "菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。",
+          "wordIds": [
+            "word-sausage",
+            "word-bacon",
+            "word-ham",
+            "word-turkey",
+            "word-salmon",
+            "word-crab",
+            "word-lobster",
+            "word-noodle",
+            "word-pizza",
+            "word-pancake",
+            "word-menu",
+            "word-have"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。"
+        },
+        {
+          "id": "meal-choice-day-recognize-3-other",
+          "english": "The menu has peanuts, almonds, walnuts, coconut, apricots, plums, raspberries, kiwi, lime, and olives.",
+          "translation": "菜单有花生、扁桃仁、核桃、椰子、杏、李子、树莓、猕猴桃、青柠和橄榄。",
+          "wordIds": [
+            "word-peanut",
+            "word-almond",
+            "word-walnut",
+            "word-coconut",
+            "word-apricot",
+            "word-plum",
+            "word-raspberry",
+            "word-kiwi",
+            "word-lime",
+            "word-olive",
+            "word-menu",
+            "word-have"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有香肠、培根、火腿、火鸡肉、三文鱼、蟹、龙虾、面条、披萨和薄煎饼。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-order",
+      "kind": "order",
+      "title": "拼出两款独立汤的菜单句",
+      "prompt": "先拼已教的菜单句，再进行三项选择。",
+      "requiresWordIds": ["word-menu", "word-have", "word-pumpkin", "word-soup", "word-cabbage"],
+      "tokens": ["The menu", "has", "pumpkin soup", "and", "cabbage soup."],
+      "options": [
+        {
+          "id": "meal-choice-day-order-sentence",
+          "english": "The menu has pumpkin soup and cabbage soup.",
+          "translation": "菜单有南瓜汤和卷心菜汤。",
+          "wordIds": ["word-menu", "word-have", "word-pumpkin", "word-soup", "word-cabbage"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：菜单有南瓜汤和卷心菜汤。"
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-choose-fruit",
+      "kind": "choice",
+      "title": "选择水果碗",
+      "prompt": "两款水果碗各固定一份，选猕猴桃碗或李子碗。",
+      "requiresWordIds": ["word-kiwi", "word-bowl", "word-please", "word-plum"],
+      "options": [
+        {
+          "id": "meal-choice-day-choose-fruit-kiwi",
+          "english": "The kiwi bowl, please.",
+          "translation": "请给我猕猴桃碗。",
+          "wordIds": ["word-kiwi", "word-bowl", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“猕猴桃碗”，后续沿用本次选择表达。",
+          "effects": { "fruit": "kiwi" }
+        },
+        {
+          "id": "meal-choice-day-choose-fruit-plum",
+          "english": "The plum bowl, please.",
+          "translation": "请给我李子碗。",
+          "wordIds": ["word-plum", "word-bowl", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“李子碗”，后续沿用本次选择表达。",
+          "effects": { "fruit": "plum" }
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-choose-soup",
+      "kind": "choice",
+      "title": "选择一份汤",
+      "prompt": "汤品固定一份，选南瓜汤或卷心菜汤。",
+      "requiresWordIds": ["word-pumpkin", "word-soup", "word-please", "word-cabbage"],
+      "options": [
+        {
+          "id": "meal-choice-day-choose-soup-pumpkin",
+          "english": "The pumpkin soup, please.",
+          "translation": "请给我南瓜汤。",
+          "wordIds": ["word-pumpkin", "word-soup", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“南瓜汤”，后续沿用本次选择表达。",
+          "effects": { "soup": "pumpkin" }
+        },
+        {
+          "id": "meal-choice-day-choose-soup-cabbage",
+          "english": "The cabbage soup, please.",
+          "translation": "请给我卷心菜汤。",
+          "wordIds": ["word-cabbage", "word-soup", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“卷心菜汤”，后续沿用本次选择表达。",
+          "effects": { "soup": "cabbage" }
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-choose-main",
+      "kind": "choice",
+      "title": "选择一份主菜",
+      "prompt": "两款主菜各固定一份，选三文鱼或披萨。",
+      "requiresWordIds": ["word-salmon", "word-please", "word-pizza"],
+      "options": [
+        {
+          "id": "meal-choice-day-choose-main-salmon",
+          "english": "Salmon, please.",
+          "translation": "请给我三文鱼主菜。",
+          "wordIds": ["word-salmon", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“三文鱼主菜”，后续沿用本次选择表达。",
+          "effects": { "main": "salmon" }
+        },
+        {
+          "id": "meal-choice-day-choose-main-pizza",
+          "english": "Pizza, please.",
+          "translation": "请给我披萨主菜。",
+          "wordIds": ["word-pizza", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“披萨主菜”，后续沿用本次选择表达。",
+          "effects": { "main": "pizza" }
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-express-final",
+      "kind": "express",
+      "title": "确认三项后，完整请求",
+      "prompt": "水果碗、汤和主菜均已选择；各一份，按三项选择请求。",
+      "requiresWordIds": [
+        "word-kiwi",
+        "word-bowl",
+        "word-pumpkin",
+        "word-soup",
+        "word-salmon",
+        "word-like",
+        "word-please",
+        "word-pizza",
+        "word-cabbage",
+        "word-plum"
+      ],
+      "speaker": "模拟菜单台 Jo",
+      "clarification": {
+        "english": "Are these three separate portions?",
+        "translation": "这是三份独立餐食吗？",
+        "reply": "Yes. One fruit bowl, one soup, and one main dish.",
+        "replyTranslation": "是的，一份水果碗、一份汤和一份主菜。"
+      },
+      "cases": [
+        {
+          "when": { "fruit": "kiwi", "soup": "pumpkin", "main": "salmon" },
+          "prompt": "本次：猕猴桃碗、南瓜汤与三文鱼主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-kiwi-pumpkin-salmon",
+              "english": "I'd like the kiwi bowl, pumpkin soup, and salmon, please.",
+              "translation": "我想要猕猴桃碗、南瓜汤与三文鱼主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-kiwi",
+                "word-bowl",
+                "word-pumpkin",
+                "word-soup",
+                "word-salmon",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了猕猴桃碗、南瓜汤与三文鱼主菜，三项各一份。",
+              "accepted": [
+                "I'd like the kiwi bowl, pumpkin soup, and salmon, please.",
+                "Could I have the kiwi bowl, pumpkin soup, and salmon, please?",
+                "May I have the kiwi bowl, pumpkin soup, and salmon, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "kiwi", "soup": "pumpkin", "main": "pizza" },
+          "prompt": "本次：猕猴桃碗、南瓜汤与披萨主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-kiwi-pumpkin-pizza",
+              "english": "I'd like the kiwi bowl, pumpkin soup, and pizza, please.",
+              "translation": "我想要猕猴桃碗、南瓜汤与披萨主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-kiwi",
+                "word-bowl",
+                "word-pumpkin",
+                "word-soup",
+                "word-pizza",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了猕猴桃碗、南瓜汤与披萨主菜，三项各一份。",
+              "accepted": [
+                "I'd like the kiwi bowl, pumpkin soup, and pizza, please.",
+                "Could I have the kiwi bowl, pumpkin soup, and pizza, please?",
+                "May I have the kiwi bowl, pumpkin soup, and pizza, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "kiwi", "soup": "cabbage", "main": "salmon" },
+          "prompt": "本次：猕猴桃碗、卷心菜汤与三文鱼主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-kiwi-cabbage-salmon",
+              "english": "I'd like the kiwi bowl, cabbage soup, and salmon, please.",
+              "translation": "我想要猕猴桃碗、卷心菜汤与三文鱼主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-kiwi",
+                "word-bowl",
+                "word-cabbage",
+                "word-soup",
+                "word-salmon",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了猕猴桃碗、卷心菜汤与三文鱼主菜，三项各一份。",
+              "accepted": [
+                "I'd like the kiwi bowl, cabbage soup, and salmon, please.",
+                "Could I have the kiwi bowl, cabbage soup, and salmon, please?",
+                "May I have the kiwi bowl, cabbage soup, and salmon, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "kiwi", "soup": "cabbage", "main": "pizza" },
+          "prompt": "本次：猕猴桃碗、卷心菜汤与披萨主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-kiwi-cabbage-pizza",
+              "english": "I'd like the kiwi bowl, cabbage soup, and pizza, please.",
+              "translation": "我想要猕猴桃碗、卷心菜汤与披萨主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-kiwi",
+                "word-bowl",
+                "word-cabbage",
+                "word-soup",
+                "word-pizza",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了猕猴桃碗、卷心菜汤与披萨主菜，三项各一份。",
+              "accepted": [
+                "I'd like the kiwi bowl, cabbage soup, and pizza, please.",
+                "Could I have the kiwi bowl, cabbage soup, and pizza, please?",
+                "May I have the kiwi bowl, cabbage soup, and pizza, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "pumpkin", "main": "salmon" },
+          "prompt": "本次：李子碗、南瓜汤与三文鱼主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-plum-pumpkin-salmon",
+              "english": "I'd like the plum bowl, pumpkin soup, and salmon, please.",
+              "translation": "我想要李子碗、南瓜汤与三文鱼主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-plum",
+                "word-bowl",
+                "word-pumpkin",
+                "word-soup",
+                "word-salmon",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了李子碗、南瓜汤与三文鱼主菜，三项各一份。",
+              "accepted": [
+                "I'd like the plum bowl, pumpkin soup, and salmon, please.",
+                "Could I have the plum bowl, pumpkin soup, and salmon, please?",
+                "May I have the plum bowl, pumpkin soup, and salmon, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "pumpkin", "main": "pizza" },
+          "prompt": "本次：李子碗、南瓜汤与披萨主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-plum-pumpkin-pizza",
+              "english": "I'd like the plum bowl, pumpkin soup, and pizza, please.",
+              "translation": "我想要李子碗、南瓜汤与披萨主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-plum",
+                "word-bowl",
+                "word-pumpkin",
+                "word-soup",
+                "word-pizza",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了李子碗、南瓜汤与披萨主菜，三项各一份。",
+              "accepted": [
+                "I'd like the plum bowl, pumpkin soup, and pizza, please.",
+                "Could I have the plum bowl, pumpkin soup, and pizza, please?",
+                "May I have the plum bowl, pumpkin soup, and pizza, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "cabbage", "main": "salmon" },
+          "prompt": "本次：李子碗、卷心菜汤与三文鱼主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-plum-cabbage-salmon",
+              "english": "I'd like the plum bowl, cabbage soup, and salmon, please.",
+              "translation": "我想要李子碗、卷心菜汤与三文鱼主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-plum",
+                "word-bowl",
+                "word-cabbage",
+                "word-soup",
+                "word-salmon",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了李子碗、卷心菜汤与三文鱼主菜，三项各一份。",
+              "accepted": [
+                "I'd like the plum bowl, cabbage soup, and salmon, please.",
+                "Could I have the plum bowl, cabbage soup, and salmon, please?",
+                "May I have the plum bowl, cabbage soup, and salmon, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "cabbage", "main": "pizza" },
+          "prompt": "本次：李子碗、卷心菜汤与披萨主菜，各一份。请请求这三项。",
+          "line": "Please confirm your fruit bowl, soup, and main dish.",
+          "lineTranslation": "请确认你要的水果碗、汤和主菜。",
+          "options": [
+            {
+              "id": "meal-choice-day-express-final-plum-cabbage-pizza",
+              "english": "I'd like the plum bowl, cabbage soup, and pizza, please.",
+              "translation": "我想要李子碗、卷心菜汤与披萨主菜，各一份，谢谢。",
+              "wordIds": [
+                "word-plum",
+                "word-bowl",
+                "word-cabbage",
+                "word-soup",
+                "word-pizza",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你完整请求了李子碗、卷心菜汤与披萨主菜，三项各一份。",
+              "accepted": [
+                "I'd like the plum bowl, cabbage soup, and pizza, please.",
+                "Could I have the plum bowl, cabbage soup, and pizza, please?",
+                "May I have the plum bowl, cabbage soup, and pizza, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-meal-choice-day-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "fruit": "kiwi", "soup": "pumpkin", "main": "salmon" },
+          "prompt": "你按菜单请求了猕猴桃碗、南瓜汤与三文鱼主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "kiwi", "soup": "pumpkin", "main": "pizza" },
+          "prompt": "你按菜单请求了猕猴桃碗、南瓜汤与披萨主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "kiwi", "soup": "cabbage", "main": "salmon" },
+          "prompt": "你按菜单请求了猕猴桃碗、卷心菜汤与三文鱼主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "kiwi", "soup": "cabbage", "main": "pizza" },
+          "prompt": "你按菜单请求了猕猴桃碗、卷心菜汤与披萨主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "pumpkin", "main": "salmon" },
+          "prompt": "你按菜单请求了李子碗、南瓜汤与三文鱼主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "pumpkin", "main": "pizza" },
+          "prompt": "你按菜单请求了李子碗、南瓜汤与披萨主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "cabbage", "main": "salmon" },
+          "prompt": "你按菜单请求了李子碗、卷心菜汤与三文鱼主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "plum", "soup": "cabbage", "main": "pizza" },
+          "prompt": "你按菜单请求了李子碗、卷心菜汤与披萨主菜，各一份。资料没有给出交付结果。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "meal-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "meal-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "复习三组食材，根据菜单各选一份水果碗、汤和主菜，保持三项选择完成请求。",
+    "icon": "cup",
+    "minutes": 15,
+    "order": 175,
+    "theme": "food"
+  }
+}

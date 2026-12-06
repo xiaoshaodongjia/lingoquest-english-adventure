@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-home-day",
+  "type": "application",
+  "title": "家人来访，一起安排居家一天",
+  "description": "使用虚构 Lin 家庭与活动地图：选择妹妹或哥哥计划来访、共同上午厨房做饭或书桌阅读，以及 Lin 自己晚间沙发放松或床上睡觉。三个独立选择形成八种情境，表达与回顾保留实际计划。",
+  "contextDefaults": {
+    "guest": null,
+    "task": null,
+    "rest": null
+  },
+  "words": [
+    {
+      "id": "word-family",
+      "english": "family",
+      "translation": "家人；家庭",
+      "example": "This is my family.",
+      "exampleTranslation": "这是我的家人（虚构 Lin 的口吻）。"
+    },
+    {
+      "id": "word-mother",
+      "english": "mother",
+      "translation": "母亲；妈妈",
+      "example": "Eva is Lin's mother. Dan is Lin's father.",
+      "exampleTranslation": "Eva 是 Lin 的母亲。Dan 是 Lin 的父亲。"
+    },
+    {
+      "id": "word-father",
+      "english": "father",
+      "translation": "父亲；爸爸",
+      "example": "Eva is Lin's mother. Dan is Lin's father.",
+      "exampleTranslation": "Eva 是 Lin 的母亲。Dan 是 Lin 的父亲。"
+    },
+    {
+      "id": "word-sister",
+      "english": "sister",
+      "translation": "姐姐；妹妹",
+      "example": "This is my sister, May. May is my sister. My sister's name is May.",
+      "exampleTranslation": "这是我的妹妹 May。 May 是我的妹妹。 我的妹妹叫 May。"
+    },
+    {
+      "id": "word-brother",
+      "english": "brother",
+      "translation": "哥哥；弟弟",
+      "example": "This is my brother, Ben. Ben is my brother. My brother's name is Ben.",
+      "exampleTranslation": "这是我的哥哥 Ben。 Ben 是我的哥哥。 我的哥哥叫 Ben。"
+    },
+    {
+      "id": "word-husband",
+      "english": "husband",
+      "translation": "丈夫",
+      "example": "Alex is Lin's husband. Lin is Alex's wife.",
+      "exampleTranslation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。"
+    },
+    {
+      "id": "word-wife",
+      "english": "wife",
+      "translation": "妻子",
+      "example": "Alex is Lin's husband. Lin is Alex's wife.",
+      "exampleTranslation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。"
+    },
+    {
+      "id": "word-son",
+      "english": "son",
+      "translation": "儿子",
+      "example": "Sam is Lin and Alex's son. Mia is Lin and Alex's daughter.",
+      "exampleTranslation": "Sam 是 Lin 和 Alex 的儿子。Mia 是 Lin 和 Alex 的女儿。"
+    },
+    {
+      "id": "word-daughter",
+      "english": "daughter",
+      "translation": "女儿",
+      "example": "Sam is Lin and Alex's son. Mia is Lin and Alex's daughter.",
+      "exampleTranslation": "Sam 是 Lin 和 Alex 的儿子。Mia 是 Lin 和 Alex 的女儿。"
+    },
+    {
+      "id": "word-home",
+      "english": "home",
+      "translation": "家；住所",
+      "example": "Welcome to my home.",
+      "exampleTranslation": "欢迎来我家。"
+    },
+    {
+      "id": "word-house",
+      "english": "house",
+      "translation": "房子；住宅",
+      "example": "This is Lin's house.",
+      "exampleTranslation": "这是 Lin 的房子。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "My family is here.",
+      "exampleTranslation": "我的家人在这里。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "We'd like to cook in the kitchen. We'd like to read at the desk.",
+      "exampleTranslation": "我们想在厨房做饭。 我们想在书桌旁阅读。"
+    },
+    {
+      "id": "word-kitchen",
+      "english": "kitchen",
+      "translation": "厨房",
+      "example": "The fridge is in the kitchen. We cook in the kitchen.",
+      "exampleTranslation": "冰箱在厨房里。我们在厨房做饭。"
+    },
+    {
+      "id": "word-bathroom",
+      "english": "bathroom",
+      "translation": "浴室；卫生间",
+      "example": "I wash my hands in the bathroom.",
+      "exampleTranslation": "我在浴室洗手。"
+    },
+    {
+      "id": "word-sofa",
+      "english": "sofa",
+      "translation": "沙发",
+      "example": "I want to relax on the sofa. I'd like to relax on the sofa. I'll relax on the sofa.",
+      "exampleTranslation": "我想在沙发上放松。 我想在沙发上放松。 我会在沙发上放松。"
+    },
+    {
+      "id": "word-chair",
+      "english": "chair",
+      "translation": "椅子",
+      "example": "The chair is next to the desk.",
+      "exampleTranslation": "椅子在书桌旁边。"
+    },
+    {
+      "id": "word-desk",
+      "english": "desk",
+      "translation": "书桌",
+      "example": "The chair is next to the desk. We read at the desk.",
+      "exampleTranslation": "椅子在书桌旁边。我们在书桌旁阅读。"
+    },
+    {
+      "id": "word-light",
+      "english": "light",
+      "translation": "灯；光",
+      "example": "The light is above the desk.",
+      "exampleTranslation": "灯在书桌上方。"
+    },
+    {
+      "id": "word-fridge",
+      "english": "fridge",
+      "translation": "冰箱",
+      "example": "The fridge is in the kitchen.",
+      "exampleTranslation": "冰箱在厨房里。"
+    },
+    {
+      "id": "word-bed",
+      "english": "bed",
+      "translation": "床",
+      "example": "I want to sleep in my bed. I'd like to sleep in my bed. I'll sleep in my bed.",
+      "exampleTranslation": "我想在我的床上睡觉。 我想在我的床上睡觉。 我会在我的床上睡觉。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "I tidy my room.",
+      "exampleTranslation": "我整理我的房间。"
+    },
+    {
+      "id": "word-cook",
+      "english": "cook",
+      "translation": "做饭；烹饪",
+      "example": "My sister is coming today. We want to cook in the kitchen. My sister will visit today. We'll cook in the kitchen. Today, my sister is coming. We'd like to cook in the kitchen. My brother is coming today. We want to cook in the kitchen. My brother will visit today. We'll cook in the kitchen. Today, my brother is coming. We'd like to cook in the kitchen.",
+      "exampleTranslation": "我的妹妹今天要来。我们想在厨房做饭。 我的妹妹今天会来访。我们会在厨房做饭。 今天，我的妹妹要来。我们想在厨房做饭。 我的哥哥今天要来。我们想在厨房做饭。 我的哥哥今天会来访。我们会在厨房做饭。 今天，我的哥哥要来。我们想在厨房做饭。"
+    },
+    {
+      "id": "word-wash",
+      "english": "wash",
+      "translation": "洗；清洗",
+      "example": "I wake up at seven. I wash my hands in the bathroom.",
+      "exampleTranslation": "我七点醒来。我在浴室洗手。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "My sister is coming today. We want to read at the desk. My sister will visit today. We'll read at the desk. Today, my sister is coming. We'd like to read at the desk. My brother is coming today. We want to read at the desk. My brother will visit today. We'll read at the desk. Today, my brother is coming. We'd like to read at the desk.",
+      "exampleTranslation": "我的妹妹今天要来。我们想在书桌旁阅读。 我的妹妹今天会来访。我们会在书桌旁阅读。 今天，我的妹妹要来。我们想在书桌旁阅读。 我的哥哥今天要来。我们想在书桌旁阅读。 我的哥哥今天会来访。我们会在书桌旁阅读。 今天，我的哥哥要来。我们想在书桌旁阅读。"
+    },
+    {
+      "id": "word-watch",
+      "english": "watch",
+      "translation": "观看",
+      "example": "In the afternoon, I watch TV, listen to music, and tidy my room.",
+      "exampleTranslation": "下午，我看电视、听音乐，然后整理房间。"
+    },
+    {
+      "id": "word-listen",
+      "english": "listen",
+      "translation": "听；倾听",
+      "example": "In the afternoon, I watch TV, listen to music, and tidy my room.",
+      "exampleTranslation": "下午，我看电视、听音乐，然后整理房间。"
+    },
+    {
+      "id": "word-sleep",
+      "english": "sleep",
+      "translation": "睡觉",
+      "example": "I want to sleep in my bed. I'd like to sleep in my bed. I'll sleep in my bed.",
+      "exampleTranslation": "我想在我的床上睡觉。 我想在我的床上睡觉。 我会在我的床上睡觉。"
+    },
+    {
+      "id": "word-wake",
+      "english": "wake",
+      "translation": "醒来；唤醒",
+      "example": "I wake up at seven. I wash my hands in the bathroom.",
+      "exampleTranslation": "我七点醒来。我在浴室洗手。"
+    },
+    {
+      "id": "word-tidy",
+      "english": "tidy",
+      "translation": "整理",
+      "example": "In the afternoon, I watch TV, listen to music, and tidy my room.",
+      "exampleTranslation": "下午，我看电视、听音乐，然后整理房间。"
+    },
+    {
+      "id": "word-relax",
+      "english": "relax",
+      "translation": "放松；休息",
+      "example": "I want to relax on the sofa. I'd like to relax on the sofa. I'll relax on the sofa.",
+      "exampleTranslation": "我想在沙发上放松。 我想在沙发上放松。 我会在沙发上放松。"
+    },
+    {
+      "id": "word-morning",
+      "english": "morning",
+      "translation": "早晨；上午",
+      "example": "In the morning, I wake up at seven.",
+      "exampleTranslation": "早晨，我七点醒来。"
+    },
+    {
+      "id": "word-afternoon",
+      "english": "afternoon",
+      "translation": "下午",
+      "example": "In the afternoon, I watch TV, listen to music, and tidy my room.",
+      "exampleTranslation": "下午，我看电视、听音乐，然后整理房间。"
+    },
+    {
+      "id": "word-evening",
+      "english": "evening",
+      "translation": "傍晚；晚上",
+      "example": "In the evening, I relax on the sofa. In the evening, I sleep in my bed.",
+      "exampleTranslation": "晚上，我在沙发上放松。晚上，我在自己的床上睡觉。"
+    },
+    {
+      "id": "word-seven",
+      "english": "seven",
+      "translation": "七",
+      "example": "I wake up at seven.",
+      "exampleTranslation": "我七点醒来。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-home-day-family",
+      "title": "虚构家人、来访与欢迎",
+      "wordIds": [
+        "word-family",
+        "word-mother",
+        "word-father",
+        "word-sister",
+        "word-brother",
+        "word-husband",
+        "word-wife",
+        "word-son",
+        "word-daughter",
+        "word-home",
+        "word-house",
+        "word-here",
+        "word-like"
+      ]
+    },
+    {
+      "id": "group-home-day-map",
+      "title": "家里的活动地图",
+      "wordIds": [
+        "word-kitchen",
+        "word-bathroom",
+        "word-sofa",
+        "word-chair",
+        "word-desk",
+        "word-light",
+        "word-fridge",
+        "word-bed",
+        "word-room"
+      ]
+    },
+    {
+      "id": "group-home-day-routine",
+      "title": "一天的活动与完整计划句",
+      "wordIds": [
+        "word-cook",
+        "word-wash",
+        "word-read",
+        "word-watch",
+        "word-listen",
+        "word-sleep",
+        "word-wake",
+        "word-tidy",
+        "word-relax",
+        "word-morning",
+        "word-afternoon",
+        "word-evening",
+        "word-seven"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "guest",
+      "title": "本次虚构来访计划",
+      "values": {
+        "sister": "妹妹 May",
+        "brother": "哥哥 Ben"
+      }
+    },
+    {
+      "key": "task",
+      "title": "共同上午活动计划",
+      "values": {
+        "cook": "上午一起在厨房做饭",
+        "read": "上午一起在书桌旁阅读"
+      }
+    },
+    {
+      "key": "rest",
+      "title": "Lin 自己的晚间计划",
+      "values": {
+        "relax": "Lin 晚上在沙发上放松",
+        "sleep": "Lin 晚上在自己的床上睡觉"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-home-day-teach-family",
+      "kind": "teach",
+      "title": "为虚构的居家一天做准备",
+      "prompt": "本课使用虚构的 Lin 家庭关系卡：Lin 是成人，Eva 是 Lin 的母亲，Dan 是 Lin 的父亲；May 是 Lin 的妹妹，Ben 是 Lin 的哥哥；Alex 是 Lin 的丈夫，Lin 是 Alex 的妻子；Sam 是 Lin 和 Alex 的儿子，Mia 是他们的女儿。所有姓名和关系仅用于本课模拟。你扮演虚构主人 Lin，朋友 Jo 和你在家看家庭卡，安排今天的来访。本次先选想邀请的妹妹 May 或哥哥 Ben，再选共同上午活动和 Lin 自己的晚间收尾；这些是模拟计划，不是向真实家人发邀请。两位家人都可以选择做饭或阅读，家庭角色不决定活动能力。",
+      "requiresWordIds": [],
+      "groupId": "group-home-day-family"
+    },
+    {
+      "id": "unit-home-day-recognize-parents",
+      "kind": "recognize",
+      "title": "先确认这张卡里的父母",
+      "prompt": "按同一张虚构家庭卡，选择同时正确说明 Eva 与 Dan 关系的两句。",
+      "requiresWordIds": ["word-mother", "word-father"],
+      "speaker": "虚构家庭关系卡",
+      "line": "Eva is Lin's mother. Dan is Lin's father.",
+      "lineTranslation": "Eva 是 Lin 的母亲。Dan 是 Lin 的父亲。",
+      "options": [
+        {
+          "id": "day-identify-parents",
+          "english": "Eva is Lin's mother. Dan is Lin's father.",
+          "translation": "Eva 是 Lin 的母亲。Dan 是 Lin 的父亲。",
+          "wordIds": ["word-mother", "word-father"],
+          "acceptable": true,
+          "feedback": "两句都沿用本课明确给出的父母关系。"
+        },
+        {
+          "id": "day-reverse-parents",
+          "english": "Eva is Lin's father. Dan is Lin's mother.",
+          "translation": "Eva 是 Lin 的父亲。Dan 是 Lin 的母亲。",
+          "wordIds": ["word-father", "word-mother"],
+          "acceptable": false,
+          "feedback": "这与卡上的关系相反；按已给的虚构资料识别。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-recognize-household",
+      "kind": "recognize",
+      "title": "确认配偶与孩子的关系",
+      "prompt": "卡上 Alex 与 Lin 是配偶，Sam 和 Mia 是两人的孩子。选择全部符合卡上关系的一组完整句。",
+      "requiresWordIds": [
+        "word-husband",
+        "word-wife",
+        "word-son",
+        "word-daughter",
+        "word-brother",
+        "word-sister"
+      ],
+      "speaker": "虚构家庭关系卡",
+      "line": "Alex is Lin's husband. Lin is Alex's wife. Sam is Lin and Alex's son. Mia is Lin and Alex's daughter.",
+      "lineTranslation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。Sam 是 Lin 和 Alex 的儿子。Mia 是两人的女儿。",
+      "options": [
+        {
+          "id": "day-identify-household",
+          "english": "Alex is Lin's husband. Lin is Alex's wife. Sam is Lin and Alex's son. Mia is Lin and Alex's daughter.",
+          "translation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。Sam 是两人的儿子。Mia 是两人的女儿。",
+          "wordIds": ["word-husband", "word-wife", "word-son", "word-daughter"],
+          "acceptable": true,
+          "feedback": "每个关系都明确对应本课的主语和家庭卡。"
+        },
+        {
+          "id": "day-household-as-siblings",
+          "english": "Alex is Lin's brother. Lin is Alex's sister. Sam is Lin and Alex's daughter. Mia is Lin and Alex's son.",
+          "translation": "Alex 是 Lin 的哥哥。Lin 是 Alex 的妹妹。Sam 是两人的女儿。Mia 是两人的儿子。",
+          "wordIds": ["word-brother", "word-sister", "word-daughter", "word-son"],
+          "acceptable": false,
+          "feedback": "这组关系与已给卡片不同；本课按明确模拟资料识别。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-choose-guest",
+      "kind": "choice",
+      "title": "选择今天的虚构来访家人",
+      "prompt": "选择今天计划邀请妹妹 May 或哥哥 Ben 来家里，两种都可以；上午活动稍后独立选择。",
+      "requiresWordIds": ["word-sister", "word-brother"],
+      "speaker": "虚构来访计划卡",
+      "options": [
+        {
+          "id": "day-choose-sister",
+          "english": "My sister, May, is coming today.",
+          "translation": "我的妹妹 May 今天计划来访。",
+          "wordIds": ["word-sister"],
+          "acceptable": true,
+          "feedback": "今天的来访计划选择为妹妹 May。",
+          "effects": {
+            "guest": "sister"
+          }
+        },
+        {
+          "id": "day-choose-brother",
+          "english": "My brother, Ben, is coming today.",
+          "translation": "我的哥哥 Ben 今天计划来访。",
+          "wordIds": ["word-brother"],
+          "acceptable": true,
+          "feedback": "今天的来访计划选择为哥哥 Ben。",
+          "effects": {
+            "guest": "brother"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-order-welcome",
+      "kind": "order",
+      "title": "练习家人到来时的欢迎句",
+      "prompt": "来访仍是今天的计划。先按词卡拼出将来迎接这位家人时可用的“欢迎来我家”。",
+      "requiresWordIds": ["word-home"],
+      "tokens": ["Welcome", "to", "my", "home."],
+      "options": [
+        {
+          "id": "day-order-welcome",
+          "english": "Welcome to my home.",
+          "translation": "欢迎来我家。",
+          "wordIds": ["word-home"],
+          "acceptable": true,
+          "feedback": "你练习了迎接家人的完整句；这里仍是本次模拟计划。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-express-guest",
+      "kind": "express",
+      "title": "向 Jo 介绍计划来访的人",
+      "prompt": "指着家庭卡，以 Lin 的口吻向 Jo 介绍今天实际选中的家人。",
+      "requiresWordIds": ["word-sister", "word-brother"],
+      "speaker": "模拟朋友 Jo",
+      "line": "Who is coming today?",
+      "lineTranslation": "今天谁计划来？",
+      "cases": [
+        {
+          "when": {
+            "guest": "sister"
+          },
+          "prompt": "今天计划来访的是妹妹 May。指着家庭关系卡向 Jo 介绍这位实际选中的家人。",
+          "options": [
+            {
+              "id": "day-introduce-sister",
+              "english": "This is my sister, May.",
+              "translation": "这是我的妹妹 May。",
+              "wordIds": ["word-sister"],
+              "acceptable": true,
+              "feedback": "你介绍了实际选择的来访家人；姓名和关系均来自虚构卡。",
+              "accepted": ["This is my sister, May.", "May is my sister.", "My sister's name is May."]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother"
+          },
+          "prompt": "今天计划来访的是哥哥 Ben。指着家庭关系卡向 Jo 介绍这位实际选中的家人。",
+          "options": [
+            {
+              "id": "day-introduce-brother",
+              "english": "This is my brother, Ben.",
+              "translation": "这是我的哥哥 Ben。",
+              "wordIds": ["word-brother"],
+              "acceptable": true,
+              "feedback": "你介绍了实际选择的来访家人；姓名和关系均来自虚构卡。",
+              "accepted": ["This is my brother, Ben.", "Ben is my brother.", "My brother's name is Ben."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-teach-map",
+      "kind": "teach",
+      "title": "先把活动地点看清楚",
+      "prompt": "本课虚构活动地图明确：厨房有冰箱，可以做饭；浴室用于洗手；客厅的两把椅子在书桌旁，书桌用于阅读，灯在书桌上方，沙发用于放松；卧室里的 Lin 自己的床用于睡觉。共同上午活动只在厨房或书桌，晚间休息由 Lin 单独安排；不把浴室当作做饭地点。",
+      "requiresWordIds": [],
+      "groupId": "group-home-day-map"
+    },
+    {
+      "id": "unit-home-day-recognize-fridge",
+      "kind": "recognize",
+      "title": "确认厨房里的冰箱",
+      "prompt": "按本课明确地图，选择冰箱的位置。",
+      "requiresWordIds": ["word-fridge", "word-kitchen", "word-bathroom"],
+      "speaker": "虚构居家地图",
+      "line": "The fridge is in the kitchen.",
+      "lineTranslation": "冰箱在厨房里。",
+      "options": [
+        {
+          "id": "day-fridge-kitchen",
+          "english": "The fridge is in the kitchen.",
+          "translation": "冰箱在厨房里。",
+          "wordIds": ["word-fridge", "word-kitchen"],
+          "acceptable": true,
+          "feedback": "这与本次厨房地图一致。"
+        },
+        {
+          "id": "day-fridge-bathroom",
+          "english": "The fridge is in the bathroom.",
+          "translation": "冰箱在浴室里。",
+          "wordIds": ["word-fridge", "word-bathroom"],
+          "acceptable": false,
+          "feedback": "本次地图把冰箱放在厨房。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-recognize-chair",
+      "kind": "recognize",
+      "title": "找到书桌旁可坐的椅子",
+      "prompt": "按地图，选择说明椅子在书桌旁的句子。",
+      "requiresWordIds": ["word-chair", "word-desk", "word-sofa"],
+      "speaker": "虚构居家地图",
+      "line": "The chair is next to the desk.",
+      "lineTranslation": "椅子在书桌旁边。",
+      "options": [
+        {
+          "id": "day-chair-desk",
+          "english": "The chair is next to the desk.",
+          "translation": "椅子在书桌旁边。",
+          "wordIds": ["word-chair", "word-desk"],
+          "acceptable": true,
+          "feedback": "这张地图把阅读座位的椅子放在书桌旁。"
+        },
+        {
+          "id": "day-chair-sofa",
+          "english": "The chair is next to the sofa.",
+          "translation": "椅子在沙发旁边。",
+          "wordIds": ["word-chair", "word-sofa"],
+          "acceptable": false,
+          "feedback": "这与本课椅子的位置不同。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-recognize-light",
+      "kind": "recognize",
+      "title": "确认书桌上方的灯",
+      "prompt": "按本次地图，选择灯的位置。",
+      "requiresWordIds": ["word-light", "word-desk", "word-sofa"],
+      "speaker": "虚构居家地图",
+      "line": "The light is above the desk.",
+      "lineTranslation": "灯在书桌上方。",
+      "options": [
+        {
+          "id": "day-light-desk",
+          "english": "The light is above the desk.",
+          "translation": "灯在书桌上方。",
+          "wordIds": ["word-light", "word-desk"],
+          "acceptable": true,
+          "feedback": "本课 light 指书桌上方这盏灯。"
+        },
+        {
+          "id": "day-light-sofa",
+          "english": "The light is above the sofa.",
+          "translation": "灯在沙发上方。",
+          "wordIds": ["word-light", "word-sofa"],
+          "acceptable": false,
+          "feedback": "这与本课地图不同；灯在书桌上方。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-teach-routine",
+      "kind": "teach",
+      "title": "读完整的居家一天计划句",
+      "prompt": "现在看一天的模拟计划：Lin 早晨七点醒来、在浴室洗手；与选中的妹妹或哥哥一起在厨房做饭或书桌阅读；下午自己看电视、听音乐并整理房间；晚上自己在沙发放松或在自己的床上睡觉。先看全部家人／活动组合的三种完整计划表达。is coming、will visit 表示计划来访，We want to／We'd like to 表示我们想做，We'll 表示我们会做。计划句没有声称这些活动已经完成。",
+      "requiresWordIds": [],
+      "groupId": "group-home-day-routine"
+    },
+    {
+      "id": "unit-home-day-recognize-morning",
+      "kind": "recognize",
+      "title": "按时间顺序认出早晨两项",
+      "prompt": "在来访安排之前，日程卡固定先七点醒来，再到浴室洗手。选出这个顺序。",
+      "requiresWordIds": ["word-wake", "word-seven", "word-wash", "word-bathroom", "word-sleep", "word-bed"],
+      "speaker": "虚构早晨日程卡",
+      "line": "I wake up at seven. I wash my hands in the bathroom.",
+      "lineTranslation": "我七点醒来。我在浴室洗手。",
+      "options": [
+        {
+          "id": "day-morning-sequence",
+          "english": "I wake up at seven. I wash my hands in the bathroom.",
+          "translation": "我七点醒来。我在浴室洗手。",
+          "wordIds": ["word-wake", "word-seven", "word-wash", "word-bathroom"],
+          "acceptable": true,
+          "feedback": "这两句按本卡的早晨先后顺序出现。"
+        },
+        {
+          "id": "day-morning-as-sleep",
+          "english": "I sleep in my bed.",
+          "translation": "我在我的床上睡觉。",
+          "wordIds": ["word-sleep", "word-bed"],
+          "acceptable": false,
+          "feedback": "睡觉是本课可选的晚间收尾；这里在识别早晨醒来和洗手。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-choose-task",
+      "kind": "choice",
+      "title": "独立选择与家人的上午活动",
+      "prompt": "来访家人沿用刚才选择。妹妹或哥哥都可以一起做饭或阅读；现在按偏好选择厨房做饭或书桌阅读。",
+      "requiresWordIds": ["word-cook", "word-read", "word-kitchen", "word-desk"],
+      "speaker": "虚构上午活动卡",
+      "options": [
+        {
+          "id": "day-choose-cook",
+          "english": "We want to cook in the kitchen.",
+          "translation": "我们想在厨房做饭。",
+          "wordIds": ["word-cook", "word-kitchen"],
+          "acceptable": true,
+          "feedback": "共同上午活动选择为厨房做饭；来访者保持先前选择。",
+          "effects": {
+            "task": "cook"
+          }
+        },
+        {
+          "id": "day-choose-read",
+          "english": "We want to read at the desk.",
+          "translation": "我们想在书桌旁阅读。",
+          "wordIds": ["word-read", "word-desk"],
+          "acceptable": true,
+          "feedback": "共同上午活动选择为书桌阅读；来访者保持先前选择。",
+          "effects": {
+            "task": "read"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-express-task",
+      "kind": "express",
+      "title": "把来访者和共同活动一起说清楚",
+      "prompt": "以 Lin 的口吻向 Jo 说明今天谁计划来访，以及你们实际选择的上午活动和地点。",
+      "requiresWordIds": [
+        "word-sister",
+        "word-brother",
+        "word-cook",
+        "word-read",
+        "word-kitchen",
+        "word-desk",
+        "word-like"
+      ],
+      "speaker": "模拟朋友 Jo",
+      "line": "Who is coming, and what will you do together?",
+      "lineTranslation": "谁计划来，你们打算一起做什么？",
+      "cases": [
+        {
+          "when": {
+            "guest": "sister",
+            "task": "cook"
+          },
+          "prompt": "本次来访者是妹妹 May，共同活动选了上午一起在厨房做饭。向 Jo 用两个短句说清这两个实际选择。",
+          "options": [
+            {
+              "id": "day-plan-sister-cook",
+              "english": "My sister is coming today. We want to cook in the kitchen.",
+              "translation": "我的妹妹今天要来。我们想在厨房做饭。",
+              "wordIds": ["word-sister", "word-cook", "word-kitchen"],
+              "acceptable": true,
+              "feedback": "来访者、上午活动和地点都沿用本次选择；这是计划表达。",
+              "accepted": [
+                "My sister is coming today. We want to cook in the kitchen.",
+                "My sister will visit today. We'll cook in the kitchen.",
+                "Today, my sister is coming. We'd like to cook in the kitchen."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "sister",
+            "task": "read"
+          },
+          "prompt": "本次来访者是妹妹 May，共同活动选了上午一起在书桌旁阅读。向 Jo 用两个短句说清这两个实际选择。",
+          "options": [
+            {
+              "id": "day-plan-sister-read",
+              "english": "My sister is coming today. We want to read at the desk.",
+              "translation": "我的妹妹今天要来。我们想在书桌旁阅读。",
+              "wordIds": ["word-sister", "word-read", "word-desk"],
+              "acceptable": true,
+              "feedback": "来访者、上午活动和地点都沿用本次选择；这是计划表达。",
+              "accepted": [
+                "My sister is coming today. We want to read at the desk.",
+                "My sister will visit today. We'll read at the desk.",
+                "Today, my sister is coming. We'd like to read at the desk."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "cook"
+          },
+          "prompt": "本次来访者是哥哥 Ben，共同活动选了上午一起在厨房做饭。向 Jo 用两个短句说清这两个实际选择。",
+          "options": [
+            {
+              "id": "day-plan-brother-cook",
+              "english": "My brother is coming today. We want to cook in the kitchen.",
+              "translation": "我的哥哥今天要来。我们想在厨房做饭。",
+              "wordIds": ["word-brother", "word-cook", "word-kitchen"],
+              "acceptable": true,
+              "feedback": "来访者、上午活动和地点都沿用本次选择；这是计划表达。",
+              "accepted": [
+                "My brother is coming today. We want to cook in the kitchen.",
+                "My brother will visit today. We'll cook in the kitchen.",
+                "Today, my brother is coming. We'd like to cook in the kitchen."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "read"
+          },
+          "prompt": "本次来访者是哥哥 Ben，共同活动选了上午一起在书桌旁阅读。向 Jo 用两个短句说清这两个实际选择。",
+          "options": [
+            {
+              "id": "day-plan-brother-read",
+              "english": "My brother is coming today. We want to read at the desk.",
+              "translation": "我的哥哥今天要来。我们想在书桌旁阅读。",
+              "wordIds": ["word-brother", "word-read", "word-desk"],
+              "acceptable": true,
+              "feedback": "来访者、上午活动和地点都沿用本次选择；这是计划表达。",
+              "accepted": [
+                "My brother is coming today. We want to read at the desk.",
+                "My brother will visit today. We'll read at the desk.",
+                "Today, my brother is coming. We'd like to read at the desk."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-recognize-afternoon",
+      "kind": "recognize",
+      "title": "接着认出下午的固定安排",
+      "prompt": "共同上午活动之后，Lin 的下午卡按顺序安排看电视、听音乐、整理房间。选择与这张卡一致的句子。",
+      "requiresWordIds": [
+        "word-afternoon",
+        "word-watch",
+        "word-listen",
+        "word-tidy",
+        "word-room",
+        "word-sleep",
+        "word-bed"
+      ],
+      "speaker": "虚构下午日程卡",
+      "line": "In the afternoon, I watch TV, listen to music, and tidy my room.",
+      "lineTranslation": "下午，我看电视、听音乐，然后整理房间。",
+      "options": [
+        {
+          "id": "day-afternoon-sequence",
+          "english": "In the afternoon, I watch TV, listen to music, and tidy my room.",
+          "translation": "下午，我看电视、听音乐，然后整理房间。",
+          "wordIds": ["word-afternoon", "word-watch", "word-listen", "word-tidy", "word-room"],
+          "acceptable": true,
+          "feedback": "watch TV、listen to music、tidy my room 按本次下午卡的顺序出现。"
+        },
+        {
+          "id": "day-afternoon-as-sleep",
+          "english": "In the afternoon, I sleep in my bed.",
+          "translation": "下午，我在我的床上睡觉。",
+          "wordIds": ["word-afternoon", "word-sleep", "word-bed"],
+          "acceptable": false,
+          "feedback": "这与本次下午卡不同；床上睡觉是晚间可选安排。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-choose-rest",
+      "kind": "choice",
+      "title": "最后选择 Lin 自己的晚间收尾",
+      "prompt": "来访与共同上午活动计划保留。下午固定示范之后，为 Lin 自己选择晚间在沙发放松或在自己的床上睡觉；这项安排不指来访家人的床位。",
+      "requiresWordIds": ["word-relax", "word-sleep", "word-sofa", "word-bed", "word-evening"],
+      "speaker": "虚构晚间安排卡",
+      "options": [
+        {
+          "id": "day-choose-relax",
+          "english": "I want to relax on the sofa.",
+          "translation": "我想在沙发上放松。",
+          "wordIds": ["word-relax", "word-sofa"],
+          "acceptable": true,
+          "feedback": "Lin 的晚间安排选择为沙发放松；来访和上午活动选择继续保留。",
+          "effects": {
+            "rest": "relax"
+          }
+        },
+        {
+          "id": "day-choose-sleep",
+          "english": "I want to sleep in my bed.",
+          "translation": "我想在我的床上睡觉。",
+          "wordIds": ["word-sleep", "word-bed"],
+          "acceptable": true,
+          "feedback": "Lin 的晚间安排选择为自己的床上睡觉；来访和上午活动选择继续保留。",
+          "effects": {
+            "rest": "sleep"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-express-rest",
+      "kind": "express",
+      "title": "说清自己实际选中的晚间安排",
+      "prompt": "以虚构 Lin 的口吻，向 Alex 说明自己的晚间计划；之前的来访和共同活动已向 Jo 说清。",
+      "requiresWordIds": ["word-relax", "word-sleep", "word-sofa", "word-bed", "word-like"],
+      "speaker": "模拟配偶 Alex",
+      "line": "What is your plan for this evening?",
+      "lineTranslation": "你今天晚上的计划是什么？",
+      "cases": [
+        {
+          "when": {
+            "guest": "sister",
+            "task": "cook",
+            "rest": "relax"
+          },
+          "prompt": "本次计划妹妹 May来访，上午一起在厨房做饭；这两个选择保留。晚间安排是Lin 晚上在沙发上放松。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-relax",
+              "english": "I want to relax on the sofa.",
+              "translation": "我想在沙发上放松。",
+              "wordIds": ["word-relax", "word-sofa"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to relax on the sofa.",
+                "I'd like to relax on the sofa.",
+                "I'll relax on the sofa."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "sister",
+            "task": "cook",
+            "rest": "sleep"
+          },
+          "prompt": "本次计划妹妹 May来访，上午一起在厨房做饭；这两个选择保留。晚间安排是Lin 晚上在自己的床上睡觉。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-sleep",
+              "english": "I want to sleep in my bed.",
+              "translation": "我想在我的床上睡觉。",
+              "wordIds": ["word-sleep", "word-bed"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to sleep in my bed.",
+                "I'd like to sleep in my bed.",
+                "I'll sleep in my bed."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "sister",
+            "task": "read",
+            "rest": "relax"
+          },
+          "prompt": "本次计划妹妹 May来访，上午一起在书桌旁阅读；这两个选择保留。晚间安排是Lin 晚上在沙发上放松。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-relax",
+              "english": "I want to relax on the sofa.",
+              "translation": "我想在沙发上放松。",
+              "wordIds": ["word-relax", "word-sofa"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to relax on the sofa.",
+                "I'd like to relax on the sofa.",
+                "I'll relax on the sofa."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "sister",
+            "task": "read",
+            "rest": "sleep"
+          },
+          "prompt": "本次计划妹妹 May来访，上午一起在书桌旁阅读；这两个选择保留。晚间安排是Lin 晚上在自己的床上睡觉。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-sleep",
+              "english": "I want to sleep in my bed.",
+              "translation": "我想在我的床上睡觉。",
+              "wordIds": ["word-sleep", "word-bed"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to sleep in my bed.",
+                "I'd like to sleep in my bed.",
+                "I'll sleep in my bed."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "cook",
+            "rest": "relax"
+          },
+          "prompt": "本次计划哥哥 Ben来访，上午一起在厨房做饭；这两个选择保留。晚间安排是Lin 晚上在沙发上放松。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-relax",
+              "english": "I want to relax on the sofa.",
+              "translation": "我想在沙发上放松。",
+              "wordIds": ["word-relax", "word-sofa"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to relax on the sofa.",
+                "I'd like to relax on the sofa.",
+                "I'll relax on the sofa."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "cook",
+            "rest": "sleep"
+          },
+          "prompt": "本次计划哥哥 Ben来访，上午一起在厨房做饭；这两个选择保留。晚间安排是Lin 晚上在自己的床上睡觉。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-sleep",
+              "english": "I want to sleep in my bed.",
+              "translation": "我想在我的床上睡觉。",
+              "wordIds": ["word-sleep", "word-bed"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to sleep in my bed.",
+                "I'd like to sleep in my bed.",
+                "I'll sleep in my bed."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "read",
+            "rest": "relax"
+          },
+          "prompt": "本次计划哥哥 Ben来访，上午一起在书桌旁阅读；这两个选择保留。晚间安排是Lin 晚上在沙发上放松。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-relax",
+              "english": "I want to relax on the sofa.",
+              "translation": "我想在沙发上放松。",
+              "wordIds": ["word-relax", "word-sofa"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to relax on the sofa.",
+                "I'd like to relax on the sofa.",
+                "I'll relax on the sofa."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "read",
+            "rest": "sleep"
+          },
+          "prompt": "本次计划哥哥 Ben来访，上午一起在书桌旁阅读；这两个选择保留。晚间安排是Lin 晚上在自己的床上睡觉。现在向 Alex 说清 Lin 自己的晚间活动和地点。",
+          "options": [
+            {
+              "id": "day-rest-sleep",
+              "english": "I want to sleep in my bed.",
+              "translation": "我想在我的床上睡觉。",
+              "wordIds": ["word-sleep", "word-bed"],
+              "acceptable": true,
+              "feedback": "你说清了 Lin 自己实际选择的晚间计划。",
+              "accepted": [
+                "I want to sleep in my bed.",
+                "I'd like to sleep in my bed.",
+                "I'll sleep in my bed."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-home-day-review",
+      "kind": "review",
+      "title": "按三个选择回顾居家一天",
+      "prompt": "按来访者、共同上午活动和 Lin 的晚间安排三个实际选择回顾今天的模拟计划。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "guest": "sister",
+            "task": "cook",
+            "rest": "relax"
+          },
+          "prompt": "你为虚构 Lin 计划邀请妹妹 May来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在厨房做饭，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在沙发上放松，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My sister will visit. We'll cook in the kitchen. I'll relax on the sofa.",
+          "lineTranslation": "来访计划：妹妹 May；共同活动：上午一起在厨房做饭；晚间安排：Lin 晚上在沙发上放松。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "sister",
+            "task": "cook",
+            "rest": "sleep"
+          },
+          "prompt": "你为虚构 Lin 计划邀请妹妹 May来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在厨房做饭，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在自己的床上睡觉，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My sister will visit. We'll cook in the kitchen. I'll sleep in my bed.",
+          "lineTranslation": "来访计划：妹妹 May；共同活动：上午一起在厨房做饭；晚间安排：Lin 晚上在自己的床上睡觉。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "sister",
+            "task": "read",
+            "rest": "relax"
+          },
+          "prompt": "你为虚构 Lin 计划邀请妹妹 May来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在书桌旁阅读，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在沙发上放松，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My sister will visit. We'll read at the desk. I'll relax on the sofa.",
+          "lineTranslation": "来访计划：妹妹 May；共同活动：上午一起在书桌旁阅读；晚间安排：Lin 晚上在沙发上放松。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "sister",
+            "task": "read",
+            "rest": "sleep"
+          },
+          "prompt": "你为虚构 Lin 计划邀请妹妹 May来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在书桌旁阅读，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在自己的床上睡觉，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My sister will visit. We'll read at the desk. I'll sleep in my bed.",
+          "lineTranslation": "来访计划：妹妹 May；共同活动：上午一起在书桌旁阅读；晚间安排：Lin 晚上在自己的床上睡觉。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "cook",
+            "rest": "relax"
+          },
+          "prompt": "你为虚构 Lin 计划邀请哥哥 Ben来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在厨房做饭，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在沙发上放松，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My brother will visit. We'll cook in the kitchen. I'll relax on the sofa.",
+          "lineTranslation": "来访计划：哥哥 Ben；共同活动：上午一起在厨房做饭；晚间安排：Lin 晚上在沙发上放松。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "cook",
+            "rest": "sleep"
+          },
+          "prompt": "你为虚构 Lin 计划邀请哥哥 Ben来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在厨房做饭，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在自己的床上睡觉，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My brother will visit. We'll cook in the kitchen. I'll sleep in my bed.",
+          "lineTranslation": "来访计划：哥哥 Ben；共同活动：上午一起在厨房做饭；晚间安排：Lin 晚上在自己的床上睡觉。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "read",
+            "rest": "relax"
+          },
+          "prompt": "你为虚构 Lin 计划邀请哥哥 Ben来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在书桌旁阅读，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在沙发上放松，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My brother will visit. We'll read at the desk. I'll relax on the sofa.",
+          "lineTranslation": "来访计划：哥哥 Ben；共同活动：上午一起在书桌旁阅读；晚间安排：Lin 晚上在沙发上放松。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "guest": "brother",
+            "task": "read",
+            "rest": "sleep"
+          },
+          "prompt": "你为虚构 Lin 计划邀请哥哥 Ben来访，向 Jo 介绍了这位家人，并练习欢迎句。按地图与日程卡，早晨先七点醒来、浴室洗手；本次共同上午活动选择一起在书桌旁阅读，已经向 Jo 说清家人和地点。下午卡示范看电视、听音乐、整理房间；晚间选择Lin 晚上在自己的床上睡觉，并向 Alex 说明。这里回顾的是模拟计划和表达，没有声称真实邀请或活动已经完成。选择下一次想怎样练习。",
+          "line": "My brother will visit. We'll read at the desk. I'll sleep in my bed.",
+          "lineTranslation": "来访计划：哥哥 Ben；共同活动：上午一起在书桌旁阅读；晚间安排：Lin 晚上在自己的床上睡觉。",
+          "options": [
+            {
+              "id": "day-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "day-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "选择来访家人、共同上午活动和自己的晚间收尾，按八种组合保留实际计划。",
+    "icon": "book",
+    "minutes": 24,
+    "order": 35,
+    "theme": "home"
+  }
+}

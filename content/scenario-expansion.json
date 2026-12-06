@@ -1,0 +1,3249 @@
+{
+  "schemaVersion": 1,
+  "version": "0.153.0",
+  "addedWords": 500,
+  "totalWords": 2500,
+  "originalUnitFiles": [
+    {
+      "name": "content/units/greet-introduce.json",
+      "sha256": "9a2225daca5d3c6eb26700d0f4c89f5661544c0edc3f43f49b705154b3d33bfb"
+    },
+    {
+      "name": "content/units/cafe-teaching.json",
+      "sha256": "1d28db35dbb5700e4cc1ca05a7df428f15db59c1e802cae6cc4d6637c921940c"
+    },
+    {
+      "name": "content/units/menu-order.json",
+      "sha256": "746b37367dfa212cef3d59a9063c62a5f77c522c44031a2e179c35dc9632c35f"
+    },
+    {
+      "name": "content/units/journey-application.json",
+      "sha256": "3395b824d7f5a9cb5a6225642fa103824334f1bad64959653ec970e0bfa82f33"
+    },
+    {
+      "name": "content/units/hotel-book.json",
+      "sha256": "a196599369c938bc4473e713635b06dee2e5bc9e87837ba85d52da14a3ec5093"
+    },
+    {
+      "name": "content/units/room-request.json",
+      "sha256": "0ce4ee8de3a660fdce1268cf95af9127f266271b7d39b76dc1dda362cbf64500"
+    },
+    {
+      "name": "content/units/breakfast-plan.json",
+      "sha256": "db9ee7688d932520f9cbd34bc6c42b11e3036310802f4d1da807854c861349b4"
+    },
+    {
+      "name": "content/units/hotel-stay-application.json",
+      "sha256": "44ee815fe3b96ef2fb7920b408bc3560b4bb82f5488ea4cca7283a1a627de505"
+    },
+    {
+      "name": "content/units/city-directions.json",
+      "sha256": "b47fce91c24175802c21d6670025b40b8dada99aca6eecbd86c212c544e514d5"
+    },
+    {
+      "name": "content/units/travel-tickets.json",
+      "sha256": "ab0b2f0ba88c51d36c64b3378673dbf836b0d18548ded809c1447d9506270918"
+    },
+    {
+      "name": "content/units/shop-price.json",
+      "sha256": "27f9917f0857cc00d95ecff5c0fcd3037bfa7729595c57c07c5c26804c4ff159"
+    },
+    {
+      "name": "content/units/city-trip-application.json",
+      "sha256": "a04cf616f73f7b6fd59002b4ae34c475f79db5816c5fa91d96041e65e1ae7db6"
+    },
+    {
+      "name": "content/units/airport-checkin.json",
+      "sha256": "ea7896724dd18032479073e51b994cf6b829a998fef1c651164e25a080624b62"
+    },
+    {
+      "name": "content/units/airport-boarding.json",
+      "sha256": "e2ebff14872103452c26064c8079523c29c93c6df588024ab1a92d4646dd489a"
+    },
+    {
+      "name": "content/units/airport-arrival.json",
+      "sha256": "467bbbd2fd309a97589973811c54b9bfd1a9dae2fb848179e2a57e0cc51d0df4"
+    },
+    {
+      "name": "content/units/airport-journey.json",
+      "sha256": "e06c064cfe6579701ec94f6505e0b2cea18bfb4bc72d15043ce2e6f9b8530cd1"
+    },
+    {
+      "name": "content/units/restaurant-order.json",
+      "sha256": "0c3eab7ebf86464fc41767b08ad7b60494d59ee39f5996b9408531ba1d61d399"
+    },
+    {
+      "name": "content/units/food-requests.json",
+      "sha256": "f9ebc5c67e3629704a92c690cc09f2c5f04354f97ebfbe0820e2d13eea3a35fc"
+    },
+    {
+      "name": "content/units/market-produce.json",
+      "sha256": "17d46863680688508c799419d1a25dc8280deb15d9106dabeccb71fa126314d6"
+    },
+    {
+      "name": "content/units/food-day.json",
+      "sha256": "d50db5c1c00c97e6eeb19862a85a2206c8bec0b1e81631378a45a008dae15552"
+    },
+    {
+      "name": "content/units/visit-tickets.json",
+      "sha256": "ee6e7811b4030260db694ddfec3ae59bc5161dbaeb0ebe1cddac96dd94050895"
+    },
+    {
+      "name": "content/units/weather-plan.json",
+      "sha256": "fe758471ad83f8dedec1f0901faa2d061ccd403df8f4d1b5ce8fffb635bb3be0"
+    },
+    {
+      "name": "content/units/visitor-facilities.json",
+      "sha256": "289191068923f767b759758d9cba24e48bc15543c95517c195ef811955788c57"
+    },
+    {
+      "name": "content/units/city-visit.json",
+      "sha256": "5d89e9d33477966a20253f92698d4fdd4d395a98f2d19ff8c4ce5542a856cee4"
+    },
+    {
+      "name": "content/units/shopping-fit.json",
+      "sha256": "8f6d78cb46c151ba439147ca83a959c9aae0b1f2547478ce4aee09a2ffefaba5"
+    },
+    {
+      "name": "content/units/clothes-selection.json",
+      "sha256": "94ea5ce374b14c690f2adfefb0539b75fe9c7ad8262d2439015119f2e2c651c4"
+    },
+    {
+      "name": "content/units/shopping-pay.json",
+      "sha256": "04dca87d755c472aff039f77cd99d818f1723a5c1970bd33169432ff9c4f6289"
+    },
+    {
+      "name": "content/units/shopping-day.json",
+      "sha256": "cdac0ce64abad85b394224770d956c975b9c48186ffa5edb616177d14a686619"
+    },
+    {
+      "name": "content/units/time-quantity.json",
+      "sha256": "cfab568595a69eafbae5a5c6224ae71c791d1e2d6dc597c9cd05d05854d068a6"
+    },
+    {
+      "name": "content/units/week-plan.json",
+      "sha256": "b5718af1ccba44082902f95aec4b6888621b213fcd720a9a621bbd2fd4776998"
+    },
+    {
+      "name": "content/units/appointment-request.json",
+      "sha256": "d30418fcbc17a291d487f919d4b59e1550bc41b9d898701aef3f3e70c73eda9b"
+    },
+    {
+      "name": "content/units/time-day.json",
+      "sha256": "b921ae2d35663db8569b6e3deff48010ece8313d6dd41aa3c52c80d82c328569"
+    },
+    {
+      "name": "content/units/family-introduce.json",
+      "sha256": "4feb0020c4a2ae080f7bdb348a801b269959deaf4b98dfa426439c3c17625e75"
+    },
+    {
+      "name": "content/units/home-spaces.json",
+      "sha256": "b70352ec5a2c04bd262717d4fae7d031ddc6020acafb39c1e370e8f5f32e8fd7"
+    },
+    {
+      "name": "content/units/home-routine.json",
+      "sha256": "1c329ea5601bf43f1fbadff8fc9e7a6245e7e181109d83accd83e4e572b3b45a"
+    },
+    {
+      "name": "content/units/home-day.json",
+      "sha256": "ef38db9ab6a7a7ce0c62def0cd4a2058697db5d4d49eec11740c98337308e774"
+    },
+    {
+      "name": "content/units/basic-needs.json",
+      "sha256": "796dbfbe71f7f4a55f5a395ef9d77e690125770d90fef9e70f0a8e4917f8c690"
+    },
+    {
+      "name": "content/units/communication-help.json",
+      "sha256": "66acd0e785a96f891da3fe9e58aad86f66137587286efe411d38e30f3d0ac7c1"
+    },
+    {
+      "name": "content/units/plan-permission.json",
+      "sha256": "0ab08d89ba306e755cb36369392bde17bbd5be469409e6b6b861170106367d16"
+    },
+    {
+      "name": "content/units/communication-day.json",
+      "sha256": "9859030c75e233eb401ce8f75e1c8a4a2abb97585acce4ae99a319f317a8b39e"
+    },
+    {
+      "name": "content/units/people-pronouns.json",
+      "sha256": "bb5425cbcb550862387f89f05e97358915a512a707c330b9c42b4c43091e302b"
+    },
+    {
+      "name": "content/units/quantity-language.json",
+      "sha256": "3c0a8fbba4e5850bb1b790f5118f63ac085610f40738a4e05ce245cbba376f30"
+    },
+    {
+      "name": "content/units/linking-ideas.json",
+      "sha256": "8a46828892fd70fb00b225b3aecca6bf26e7ce0fab3b8b86dc2199e72d722f71"
+    },
+    {
+      "name": "content/units/people-plan-day.json",
+      "sha256": "d50ff5ca0315801a671ac8c11afa6a453c2313a73bf0edb5ccc12e3bc52b3a4f"
+    },
+    {
+      "name": "content/units/everyday-prepositions.json",
+      "sha256": "06b37f2aac47f3a311b51edb429cf0d7f9c63623809455b9dd351dffdcb9be95"
+    },
+    {
+      "name": "content/units/relative-places.json",
+      "sha256": "d48b43acba7ff7d27d23158d275233582da6cc3527e6d42d779c1271063ef868"
+    },
+    {
+      "name": "content/units/question-language.json",
+      "sha256": "8ecd7c681cfd20ffecf934d101db7d73c33425416338d025db88e3651cb1bf82"
+    },
+    {
+      "name": "content/units/ask-and-find-day.json",
+      "sha256": "9abe42d129e2715477fdd611c0e7b75b0b4128e44bfd6fb0023a1952b3652e66"
+    },
+    {
+      "name": "content/units/simple-descriptions.json",
+      "sha256": "5d409103c8447324eafa3cf286f3c844456ea4d364283672d1672658d0bce9b0"
+    },
+    {
+      "name": "content/units/sound-and-feel.json",
+      "sha256": "13bf9ec1b11076e1d775725d1b01821f9dbc13b266406ee319bbc922e217dbf5"
+    },
+    {
+      "name": "content/units/shape-and-size.json",
+      "sha256": "81a083782bb441dfdb2088ca3ee4e3a684dcb99f7e95f3237cc731049494473e"
+    },
+    {
+      "name": "content/units/describe-and-choose-day.json",
+      "sha256": "894ee802b7fe5e7437728f46cba423b1beb09526f807be8758104a5a4d747052"
+    },
+    {
+      "name": "content/units/everyday-feelings.json",
+      "sha256": "30d9d9cd695e688268f7ac9f7dd6582233ecf4da2d8cea52b293024a2712e179"
+    },
+    {
+      "name": "content/units/thoughts-and-wishes.json",
+      "sha256": "a323e81c665e6f2e8d35786a69ba9092696a2170be331183adc3c90f7a9f3bbd"
+    },
+    {
+      "name": "content/units/preferences-and-reasons.json",
+      "sha256": "1cd312b57ba12c619233085fc7ed71e44e21e77dfa82b9bf5b6c5b0d34994e5f"
+    },
+    {
+      "name": "content/units/feelings-conversation-day.json",
+      "sha256": "412d5c61ee7b014c47eb41bd510b7ad654810a815b48b42957053b623ad9c5f8"
+    },
+    {
+      "name": "content/units/hobbies-and-interests.json",
+      "sha256": "7beeb522f0b94e59a42ce05e694edbf3748a34329daedbcf9347a283cb6dadac"
+    },
+    {
+      "name": "content/units/learn-and-play.json",
+      "sha256": "b1fa80d7926e25428418d0451b0f3a0ef7cb834b92e5703b3007ffed2267a753"
+    },
+    {
+      "name": "content/units/plan-your-time.json",
+      "sha256": "6285679659d5b9c85ee4fb9db8e05e4cc8a9a831baf7f70c42ee71abb6b3b606"
+    },
+    {
+      "name": "content/units/leisure-plan-day.json",
+      "sha256": "209b1bf63462bcae59b782296c3a018cfe358213ffeef146167e5794d9280f83"
+    },
+    {
+      "name": "content/units/airport-people.json",
+      "sha256": "c65733919afe35f66c64b9ba0425d84b80131ba42345e91d60b3b961a8f76b2a"
+    },
+    {
+      "name": "content/units/travel-documents.json",
+      "sha256": "305017b437c276a4d93b0c2d225531428a062187a9d341d45706f31ef738bce1"
+    },
+    {
+      "name": "content/units/airport-actions.json",
+      "sha256": "22decde3805ff887e6bec0318425c4bc94bbf46b15d5511dd4b0d555f8ca1a32"
+    },
+    {
+      "name": "content/units/airport-help-journey.json",
+      "sha256": "c503eb6ca7d2fc355e72fc51440c3fc9de1681e3ef05e14397d6897f179321e9"
+    },
+    {
+      "name": "content/units/city-vehicles.json",
+      "sha256": "ae0b3a979b3b711d2b8486dd96a308b6b3c3e37d1a57e963258641a141a6481e"
+    },
+    {
+      "name": "content/units/city-movement.json",
+      "sha256": "05847cefead871128fba824af59fe0a182ed19c5da5b13d046bcdec435caf535"
+    },
+    {
+      "name": "content/units/city-routes.json",
+      "sha256": "1447f8a93379045b1e0c4b958fad161f453c2a9d5420d04ebbc200e08f62e19f"
+    },
+    {
+      "name": "content/units/city-transfer-day.json",
+      "sha256": "4cb49cb17f225f4b17e1849380ecd33a3ef5d39ceba7b5965983bbf1a192a11e"
+    },
+    {
+      "name": "content/units/hotel-spaces.json",
+      "sha256": "5f5f78ea29e75888876cd3adf880ddcea95410e23ec8d862b13616cc2ca5218d"
+    },
+    {
+      "name": "content/units/hotel-amenities.json",
+      "sha256": "1ac7f5b82213ede946ae70ec303df55904e6d605b5fa6deeb7d4d9f673dd67ff"
+    },
+    {
+      "name": "content/units/hotel-connections.json",
+      "sha256": "7aba46420132ba397b45f665bb300f4fe0a2621b53ff2cfec71eda044396e74b"
+    },
+    {
+      "name": "content/units/hotel-help-day.json",
+      "sha256": "3b97ed87db42fc283d64035608a16a6d921ab1967e8d257f23bd5e48b8750094"
+    },
+    {
+      "name": "content/units/snack-break.json",
+      "sha256": "f9af30269029795a0a15f0041c3ae0cc9553abc80cd2fe64961072714303b136"
+    },
+    {
+      "name": "content/units/food-ingredients.json",
+      "sha256": "837f8c244e31fcef0e2a43eb4d971ef243f6303b625c2235a2db30c2092af470"
+    },
+    {
+      "name": "content/units/dietary-request.json",
+      "sha256": "73e5587c730ee4de66bfd9fccf1cb97e12f291365751aba3b30034e72635f94f"
+    },
+    {
+      "name": "content/units/dining-choices-day.json",
+      "sha256": "f87bc4564d744663deeff761fe4d2ecb2ab0af81d98542d95f6af23ecf8aa2f2"
+    },
+    {
+      "name": "content/units/outdoor-places.json",
+      "sha256": "9bc3d493c1c4130f0f650f6bed016cd02fb5f9e000503f32042542c442fe593d"
+    },
+    {
+      "name": "content/units/landmark-visit.json",
+      "sha256": "edf5a5aab746e638aabaa66b56d5edf939060afb74d53ed17e4371c8dd2620f5"
+    },
+    {
+      "name": "content/units/arts-events.json",
+      "sha256": "eca14165e2d409634b511723e0bf2b53c7543f3be159fdc2d421278003243071"
+    },
+    {
+      "name": "content/units/explore-city-day.json",
+      "sha256": "106f32200a5981f0a7611d09ddb0c5b87d1d73613342af0a9062616189ce00ed"
+    },
+    {
+      "name": "content/units/fruit-basket.json",
+      "sha256": "1a085f86af59479ae2c50feda0ca3af0eded949ed10fe9f096f0a38c0e51b193"
+    },
+    {
+      "name": "content/units/pantry-foods.json",
+      "sha256": "112ba67cad4a1dcbe271b299f252eeef1edd0027dce70e084c0c8b5dd0b7d9bf"
+    },
+    {
+      "name": "content/units/cooking-actions.json",
+      "sha256": "05a75199c0990a2c6aa1d2d8b4d344b62a8178333840763af4760a8885586316"
+    },
+    {
+      "name": "content/units/cook-a-meal-day.json",
+      "sha256": "af50099f2e35e99a744f3947360551930b36652313c76f9d279294d3134cb3fe"
+    },
+    {
+      "name": "content/units/kitchen-and-storage.json",
+      "sha256": "c102193b390ae7be12273c500b9b2a2c8750e64318d1445869604ef92ec1f4cd"
+    },
+    {
+      "name": "content/units/cleaning-tools.json",
+      "sha256": "c77b85f4d3d43ff4afd1e058afcc42404573d7d2b0722394128d1085177c40b2"
+    },
+    {
+      "name": "content/units/housework-actions.json",
+      "sha256": "cf26305926dc65b2de0487e26b3a4d72b46f2a615d96993833e9067bb5ef8649"
+    },
+    {
+      "name": "content/units/home-care-day.json",
+      "sha256": "5157b40f5125693db3a8407fe868ac0b5c3118d41a9c3fcd450d4a9305de226c"
+    },
+    {
+      "name": "content/units/face-and-head.json",
+      "sha256": "f621c004a8af7f101eddf9c41c42ee6aacf6e96db11b976bffb8507d95647072"
+    },
+    {
+      "name": "content/units/body-and-limbs.json",
+      "sha256": "84fb8117d04173d3eb971994d4713ed176d9e1cb2058b9862d4a866b8050362e"
+    },
+    {
+      "name": "content/units/medical-help.json",
+      "sha256": "d4c2eb4c0b6d686d3a289edb5d271c3a960ffc2da6fd11c2e19593bfc8a46042"
+    },
+    {
+      "name": "content/units/clinic-visit-day.json",
+      "sha256": "2a385cafe16e6589546b7fca4a8e673e9e8bd8a29b661b8b4dad90f03d92a401"
+    },
+    {
+      "name": "content/units/health-feelings.json",
+      "sha256": "12fa47a967d3467d457a37f404f4eba524d7a749e35649aced1f0141cdbb911e"
+    },
+    {
+      "name": "content/units/rest-and-recovery.json",
+      "sha256": "f7a36680b8b0ef45ea348d6cb111ee07e875277207e2dee1d07e7ebe618ee4c3"
+    },
+    {
+      "name": "content/units/pharmacy-help.json",
+      "sha256": "4a9f640aab6e35e9e68fc6e81b4f57c9ef12c4db807e5e00467f996342205e45"
+    },
+    {
+      "name": "content/units/health-help-day.json",
+      "sha256": "1a18646b2ef4126d17ec138a647a65b97063db2fe372c51e846d41f68a4e870d"
+    },
+    {
+      "name": "content/units/people-and-community.json",
+      "sha256": "665dbe846175c63db069d10de2de473fb7a12aae2ef72b1e1f304a7d6836b83e"
+    },
+    {
+      "name": "content/units/celebrations.json",
+      "sha256": "fedfeaade6374261219241f79014d718a536a28a687c797d7801f77badbed70e"
+    },
+    {
+      "name": "content/units/polite-discussion.json",
+      "sha256": "e0224a655b7d5f0daf8e7be50cfc4d4043b949758262fb507907dac2d6b7491f"
+    },
+    {
+      "name": "content/units/community-visit-day.json",
+      "sha256": "c527b7a212740b1d086d5cc5cf186b500558c263fa548a2a964cfa7c36957cfb"
+    },
+    {
+      "name": "content/units/number-labels.json",
+      "sha256": "ad0ac6dae2738878c1fff257a9b0309bc19981c9fc7463be149fdc4a0ff6c88d"
+    },
+    {
+      "name": "content/units/large-number-labels.json",
+      "sha256": "476981b84117078cd6ac3538ae840b1ffa106221f658709cae3387f5f843bb80"
+    },
+    {
+      "name": "content/units/month-names.json",
+      "sha256": "ac62b281568e0add646e2083dab6d436b7b5c746123165f7ebcc6649a75a5088"
+    },
+    {
+      "name": "content/units/number-and-date-day.json",
+      "sha256": "57410d7b0b2f66cf498f28c0bbf7cd3bc8d690dbaf5ef98cc354a00a443e4bc6"
+    },
+    {
+      "name": "content/units/seasons-and-days.json",
+      "sha256": "7d5676e2340d5051d15443945033c2cdc2fc05dcba209142be78772fd5d2dccf"
+    },
+    {
+      "name": "content/units/past-and-future.json",
+      "sha256": "d5a40bcae6002b95fa15d4fb4ef8c76b9754b60648de49a962688662f52cd07c"
+    },
+    {
+      "name": "content/units/frequency-words.json",
+      "sha256": "70c27ad81cb15d65b688074feae5cf1b2a388c050e4b867b97c93345c7603e02"
+    },
+    {
+      "name": "content/units/time-and-frequency-day.json",
+      "sha256": "a276aafc29852befdb112488d6e9cf2ead0b43d6075d4f39385ecc35dd0e808a"
+    },
+    {
+      "name": "content/units/negative-and-focus.json",
+      "sha256": "49e15b1cfa9151721dfbdb8bef5ad42eae4fde82d7e715feefcf6639b1e8c1eb"
+    },
+    {
+      "name": "content/units/scope-and-options.json",
+      "sha256": "84a4958cb5f50ea98c40a25c82fb8d209004df3b1e0b2805718fb4c4929a8ec8"
+    },
+    {
+      "name": "content/units/indefinite-language.json",
+      "sha256": "7cbaccb9cde418925725b3d857d068f7dbc207acd7204481817a69ed5b2816ce"
+    },
+    {
+      "name": "content/units/precision-request-day.json",
+      "sha256": "1fed4ea982fc916beaabb189e357776701c76c0eb24475cce908deca7f8e07be"
+    },
+    {
+      "name": "content/units/changes-and-completion.json",
+      "sha256": "1fe3cc050f8e9c5acc377be73ff1f7b1200c869c4f62456b36defb114ebf322e"
+    },
+    {
+      "name": "content/units/progress-and-direction.json",
+      "sha256": "0e6474ccdb95b6797ec4a6abb2e1248260600173a9553cb67c7ebfc93cbca7ae"
+    },
+    {
+      "name": "content/units/everyday-actions.json",
+      "sha256": "8327c8ff6352e3e214fc300588c85f9d0f3d6993878d5074e4902f5868ff0d1b"
+    },
+    {
+      "name": "content/units/everyday-action-day.json",
+      "sha256": "fce9a398e28818ee331eca8eb608c28268a93f608688dfa78c50100eb869407b"
+    },
+    {
+      "name": "content/units/parts-and-amounts.json",
+      "sha256": "a64336a1b4ede9ee83fd46cbc9801fe872d54343f9ed979a19383c1ae3fb198d"
+    },
+    {
+      "name": "content/units/types-and-methods.json",
+      "sha256": "d178a5c338cead6bc84bdbcf75655b64068dbc491d5d6a67f2e36aa4755e4a02"
+    },
+    {
+      "name": "content/units/facts-and-problems.json",
+      "sha256": "a9702f87028f137db7a29a7401aa3c2ec19a8981d8ce78cbf98bf2d81847aefa"
+    },
+    {
+      "name": "content/units/explain-a-small-problem-day.json",
+      "sha256": "541c4b0a3b5b65577e03d4bfabefe717cf4e8875bfc979eb5b6b2b076220363a"
+    },
+    {
+      "name": "content/units/plants-and-trees.json",
+      "sha256": "10cdfa5b9cc0787b2d3f3768e44753954c61aac6ef8604122859ae4da268eb38"
+    },
+    {
+      "name": "content/units/animals-and-pets.json",
+      "sha256": "ca90ef8e4b36ca97387b6a182ed234a2c2ca2522173d30ca3378e1e52af89f95"
+    },
+    {
+      "name": "content/units/sky-and-weather.json",
+      "sha256": "b1d140ecbbf13d340631b04571872f1488e27354ddba9f9cf6b885d88580eb20"
+    },
+    {
+      "name": "content/units/nature-outing-day.json",
+      "sha256": "e9f0258067b787f247f1082778a58b3986eea4155e2928f84fecdd41bb097f18"
+    },
+    {
+      "name": "content/units/clothing-extras.json",
+      "sha256": "44a54326ee70d125bb65faaa95240360a5aacbf58d20a70cb9d67e8beaf97f9f"
+    },
+    {
+      "name": "content/units/accessories-and-parts.json",
+      "sha256": "407a03b86783777f1a3f93323778cbd45c2d0af272fd06f278ffaabeb46a718d"
+    },
+    {
+      "name": "content/units/materials-and-colors.json",
+      "sha256": "6d62798a95cbea9874eb1edb41e2ae94ce5ead1f7ea10109f90fa0f687c93221"
+    },
+    {
+      "name": "content/units/clothing-detail-day.json",
+      "sha256": "d895443e14c8d62a81a76bbea4c7b195e604078f028b403f6b1a7609b4397e7a"
+    },
+    {
+      "name": "content/units/buildings-and-homes.json",
+      "sha256": "fd6d42dd9977123b1314cb08623f43018bcf7c26a90873520ec27e3cbae648f9"
+    },
+    {
+      "name": "content/units/rooms-and-furnishings.json",
+      "sha256": "fe4c0bb4f358cf7c2e0949e5ca7a6ef825ec31df3d6de3eed12462ff8efb0744"
+    },
+    {
+      "name": "content/units/colors-and-neighborhoods.json",
+      "sha256": "bdd82e8e22b82af3e1924de93ca02fab883f7d152cc90c40b105b843de47d0ed"
+    },
+    {
+      "name": "content/units/choose-a-place-day.json",
+      "sha256": "71beaf8446725b4c14a9aab7d504a83faf90941e6c65db0d65f0dd6bedc6b558"
+    },
+    {
+      "name": "content/units/shops-and-services.json",
+      "sha256": "713e5fd928ba5ad6c6e7713c0ac33b655e4904557e78cd34ca5575f4ad45140a"
+    },
+    {
+      "name": "content/units/post-and-delivery.json",
+      "sha256": "882ab0451c727bb6d339281513c14f9b64603b584972712ea7c04f393972f746"
+    },
+    {
+      "name": "content/units/purchase-and-refund.json",
+      "sha256": "56be50ea87dc4429e409677de66a1aea43fb393249d4017e2587493ec4e29dbd"
+    },
+    {
+      "name": "content/units/shopping-service-day.json",
+      "sha256": "f913041cc42d03a2465a6d7ecf9a9765de94543fe42ec875e25c965ef0aef81a"
+    },
+    {
+      "name": "content/units/computer-equipment.json",
+      "sha256": "4462e07eed6d76468cd32549324e5efefa35d6c777b79da044d3bf0eb4fb652d"
+    },
+    {
+      "name": "content/units/files-and-actions.json",
+      "sha256": "49caf3d42cf1daab33cfc312ebac4c0139b5c8aac31c117271bcc0bc8358ae3a"
+    },
+    {
+      "name": "content/units/media-and-messages.json",
+      "sha256": "2f7ecad3223cd412f5eb9f99547479866de600951e8980bcda31be4f1ed4e088"
+    },
+    {
+      "name": "content/units/technology-help-day.json",
+      "sha256": "519457bd7a35a3a8854f2ea99840e6b7eeb3975fc6425ef96561dd3be645b588"
+    },
+    {
+      "name": "content/units/travel-and-destinations.json",
+      "sha256": "cb768ca63e894d1942f410313afadc4c2b3c060abe16580b120b5bbc52af488c"
+    },
+    {
+      "name": "content/units/tours-and-scenery.json",
+      "sha256": "1ada5900c731204ec79968428bf842a649fa642b1b18770154827c2f27631b41"
+    },
+    {
+      "name": "content/units/travel-budget.json",
+      "sha256": "830e32ae7d8cc45c5751c4980bc64ee620a6fa1f125a3b77b82cdcc9f7acffe8"
+    },
+    {
+      "name": "content/units/travel-planning-day.json",
+      "sha256": "dc8fd7f938d7db10a0d92c3bbf8974af00953c038f6b857176334005715da3cd"
+    },
+    {
+      "name": "content/units/measures-and-fractions.json",
+      "sha256": "5cd36f8d76ccc2f9e058dd997f3e5dcd214d25064cae6a69a1a05daaf36cc7de"
+    },
+    {
+      "name": "content/units/currencies-and-money.json",
+      "sha256": "be372dba3ec86975351452300d4ed64adb48a937a9cd546778ecd413ea88e034"
+    },
+    {
+      "name": "content/units/amount-actions.json",
+      "sha256": "a7ab245620a6139727153972a9a80e3776ed3bab771df7eb3cd3b1259378114a"
+    },
+    {
+      "name": "content/units/quantity-and-budget-day.json",
+      "sha256": "28be5de8d4776ec65891b92b13f6e4c03af9bcf65ba23e1e0d2638dce89eeaef"
+    },
+    {
+      "name": "content/units/travel-experiences.json",
+      "sha256": "0e7750ca161bf1a1d4e669b428069dc1fea7d3c65940d7f18eef6af48af575d7"
+    },
+    {
+      "name": "content/units/outcomes-and-chances.json",
+      "sha256": "4129107d1d760c8b15cc17a5c138fdde0f846654a653352e376acada6379ab7d"
+    },
+    {
+      "name": "content/units/resolve-and-organize.json",
+      "sha256": "8f28fc2afeba0c590e1fdd0631777d67df672e54b73563da13b7c9c5d4b328ee"
+    },
+    {
+      "name": "content/units/experience-and-change-day.json",
+      "sha256": "40bab90363a0fd2579e502e8b5d436c907485ed4e8dd90a2b8f42656d590f740"
+    },
+    {
+      "name": "content/units/information-and-memory.json",
+      "sha256": "c5dbfde1e18ff95f98443d5893ab6c8273084ae9c35b9ad241887657941359df"
+    },
+    {
+      "name": "content/units/requests-and-replies.json",
+      "sha256": "e46a24dd28a4e1db32e2c3bd2d88d0dbe8f59b9a2bb015e623addb43c10b920e"
+    },
+    {
+      "name": "content/units/people-in-service.json",
+      "sha256": "a17e37bfc8c393a8ee5cae5fa1c738c553dd7c89db7cc06559906338958dd9b7"
+    },
+    {
+      "name": "content/units/service-conversation-day.json",
+      "sha256": "1f7623ce08bdcee7b9dc4a22760358bc3cb7e54a6106b0c50c95e7f3dc71b35c"
+    },
+    {
+      "name": "content/units/people-and-relatives.json",
+      "sha256": "087a855df41e6e84298c51509266ae9e745da35403d9069b579dabc8201b607d"
+    },
+    {
+      "name": "content/units/generations-and-age.json",
+      "sha256": "1837bc622df2ca4aeb01fd9ea20cfbe4116d0f6b45e36217fb39cd16e3d437cb"
+    },
+    {
+      "name": "content/units/relationships-and-life.json",
+      "sha256": "37b0f048a922897f5d637c64e8b6cabf873267221552c2a95ef433c6fc484a8d"
+    },
+    {
+      "name": "content/units/family-story-day.json",
+      "sha256": "167d393f86b89288e37ab4433bc13e5adc889487bea49fb06a8d88d5269cebfc"
+    },
+    {
+      "name": "content/units/quality-and-use.json",
+      "sha256": "9940ba10aaaab3dac217de6d48532e89d839ece52ec23ebf0f73c4a57ecb4cc0"
+    },
+    {
+      "name": "content/units/accuracy-and-details.json",
+      "sha256": "1b7901e99e53784de9a502b224b66dd97a4ce02e664c9f4e3608738cd0ed52ca"
+    },
+    {
+      "name": "content/units/common-and-current.json",
+      "sha256": "ad5f971cc04f8d46eef7435b54b45179ca4a64e5582b52252b7cb7c560dab7b1"
+    },
+    {
+      "name": "content/units/describe-a-choice-day.json",
+      "sha256": "b91ee2960434241895f1bdc1bac797377a0a283b773844722ad4023c275d9a5d"
+    },
+    {
+      "name": "content/units/movement-prepositions.json",
+      "sha256": "a4a4a7c2698cce9266a95ab2a60bae091c01fb6ebb1baa1856fcd3a7cf82e430"
+    },
+    {
+      "name": "content/units/linking-conditions.json",
+      "sha256": "fc20e95ea123d523ef8e1ea2cebfd346d75e516294ce06255a5fe4f0b25cc28e"
+    },
+    {
+      "name": "content/units/possibility-and-transitions.json",
+      "sha256": "9b4e499d426f093f48d4d43a937034c748181ced66b6b407498f9f53005abd33"
+    },
+    {
+      "name": "content/units/precise-directions-day.json",
+      "sha256": "0c6849f71134d1ecad1d8198f763aded3b58a8f6371bcdf2d899a76f56add724"
+    },
+    {
+      "name": "content/units/everyday-gestures.json",
+      "sha256": "32bde9a70bf1dfd0d2331ad78638cbfbf9f3b19f7dc7b3c80f1da9abb092ee6a"
+    },
+    {
+      "name": "content/units/building-and-deciding.json",
+      "sha256": "2c3da8ac83f720c33a53fe1d34588fa660ad7d93836765ab554c5e610ff42a92"
+    },
+    {
+      "name": "content/units/packing-and-moving.json",
+      "sha256": "d0f74e37862f09a1fe0cf8fa18d6fd4c4a3a5f16cc97428d11ed0b7d038e6dc5"
+    },
+    {
+      "name": "content/units/prepare-and-act-day.json",
+      "sha256": "1aa6840fb1d93679cafc324ae392b3ae06d66d52e609ebb67cd1f1327825a511"
+    },
+    {
+      "name": "content/units/nuts-and-fruit.json",
+      "sha256": "c24b05573957216868656743575e3d5dba248a2f9b8ba86f732d92a6d84eea2f"
+    },
+    {
+      "name": "content/units/vegetable-recipes.json",
+      "sha256": "14495df5ec5b9cfb1a5e8de0875383b029e038b44f7daf499343713ec316cb2b"
+    },
+    {
+      "name": "content/units/everyday-meals.json",
+      "sha256": "ce4e63950756e1e12460b8b33413590bb6ccf0c16f624a32f0b86f9a44e23f22"
+    },
+    {
+      "name": "content/units/meal-choice-day.json",
+      "sha256": "faacfcde9f3b97524b4068d77432b177bc740c5440f6f8836f4777c2ea344282"
+    },
+    {
+      "name": "content/units/sports-and-games.json",
+      "sha256": "6eb9067efe0529bc0c50e4e394155aea201b275bef14d935c54b2e6961b594a8"
+    },
+    {
+      "name": "content/units/scores-and-matches.json",
+      "sha256": "654a4047716c7acdcf39ec45bcc0d12f8c0e9449441fac7426afae0d22289c12"
+    },
+    {
+      "name": "content/units/creative-hobbies.json",
+      "sha256": "99d630022979883226c5cf27220f526e7362d9d9d0e704828a2b9a0d62c54a25"
+    },
+    {
+      "name": "content/units/activity-plan-day.json",
+      "sha256": "c6dfc1ff94dd8d0d56ef5434d8603f719307d9a68738af29b38df30de046cd9e"
+    },
+    {
+      "name": "content/units/weather-events.json",
+      "sha256": "513219cd176345d7665bc41c487b369367ab65d0b3ba152d71e2c601f231f0ab"
+    },
+    {
+      "name": "content/units/land-and-coast.json",
+      "sha256": "73432585fe3ea898d54e1fea2821e83e492adaa6dbe4d170ef067ba909a7750b"
+    },
+    {
+      "name": "content/units/small-animals.json",
+      "sha256": "eeee650b7dc5276a06599906f250ffb4cef1ff409cc70b485fee007d78fda0ae"
+    },
+    {
+      "name": "content/units/outdoor-choice-day.json",
+      "sha256": "a1492f71f9cf66fe90cc240700a6562fd03113a4845dde28106ed247e1ded00b"
+    },
+    {
+      "name": "content/units/regions-and-countries.json",
+      "sha256": "98fb280c4908ed1c51df561f9d36e04b1b18c8598b361f8c1f7d6c241b00e8c5"
+    },
+    {
+      "name": "content/units/compass-and-travel.json",
+      "sha256": "3ecab0eef617ea1adc1ae7c33bb26a5701dcd922219dd9804201c3f587045171"
+    },
+    {
+      "name": "content/units/visitor-destinations.json",
+      "sha256": "295cb297d98b7993d19c66b8909fe39ae9e3642973aae7cb72d9e99df840e156"
+    },
+    {
+      "name": "content/units/destination-choice-day.json",
+      "sha256": "0b4fea749140680e2de748e77dcc5cab65fc6af350a7e7a970f48b3a69301676"
+    },
+    {
+      "name": "content/units/incident-reports.json",
+      "sha256": "6d6b97520189e9972257e84f3c6e3295df3f4f0a600b839f5095a7804bb817ca"
+    },
+    {
+      "name": "content/units/community-safety.json",
+      "sha256": "8e20aab63fbc9842ee1f3d8c161e3a327493413d2b32a20d307a52c4f22274de"
+    },
+    {
+      "name": "content/units/help-and-checking.json",
+      "sha256": "2c8b6d476ee3002923885be35f48d973cc308c38415e952f018cba2f000034d4"
+    },
+    {
+      "name": "content/units/safety-conversation-day.json",
+      "sha256": "7fd73533cbcf68323475b26bc3c29a9f1c485b4e41edd0bae0f9d7518b573cb5"
+    },
+    {
+      "name": "content/units/vehicle-parts.json",
+      "sha256": "8bf609377431feb18dc07e0ac11879bb83647099c13c54dba0dac4d8a8198581"
+    },
+    {
+      "name": "content/units/road-features.json",
+      "sha256": "f1feae1078919071f47b64ffadf42d3f148867e8c4b51b798e0bf0643c648af9"
+    },
+    {
+      "name": "content/units/transport-people.json",
+      "sha256": "6c4bcc10135e1f0d488ba9efbc4a7d87adebc241e898414bf3b47085e91ef384"
+    },
+    {
+      "name": "content/units/transport-help-day.json",
+      "sha256": "4de72d33e1db7c966f700eca89d64e5ba6f431576c5bbbf12ef8f43b09feb4c1"
+    },
+    {
+      "name": "content/units/schools-and-courses.json",
+      "sha256": "22b1b1356866e87d93d5f004f011091321b00a58e0a72a7672a75735a6b4dc81"
+    },
+    {
+      "name": "content/units/learning-language.json",
+      "sha256": "b687f1eef56e91a677b96f628f61568856ff48ea39851cdf9336d13259c8a475"
+    },
+    {
+      "name": "content/units/roles-and-tasks.json",
+      "sha256": "ddbdd4e24f6a102ebd3609652ae91539005a40f8ac7c88e60df9b98e7770b263"
+    },
+    {
+      "name": "content/units/learning-story-day.json",
+      "sha256": "9dcf63454e193a619e1c34c02f61d37726e0516107f067613b22b94f6a1940d3"
+    },
+    {
+      "name": "content/units/work-meeting-first.json",
+      "sha256": "9020db9af10e6dff3dd585b9059cc20e0385714268d877778f5953f06d7d53c9"
+    },
+    {
+      "name": "content/units/work-meeting-second.json",
+      "sha256": "f58a635499af100053231cca794dfddb7a8e4436c2addbb65ac2e6d21a1c7ffd"
+    },
+    {
+      "name": "content/units/work-meeting-third.json",
+      "sha256": "f09285e9f7268e65b77eaeb03339f9e570e3207c3ff950b3bc22c87965ef06ec"
+    },
+    {
+      "name": "content/units/work-meeting-day.json",
+      "sha256": "f4e1619e373c6d8a790a1e209ffc32234943e618153dffbaf4b83ac6bdc7710c"
+    },
+    {
+      "name": "content/units/work-documents-first.json",
+      "sha256": "aef81a7f114d86783b54c59617afca3362b025a7ac0bf10ffc0a124f2b906d8a"
+    },
+    {
+      "name": "content/units/work-documents-second.json",
+      "sha256": "8e4cc65972c15c0e827519054078dc6edb90b508d68e3e5016a3fd9c64303149"
+    },
+    {
+      "name": "content/units/work-documents-third.json",
+      "sha256": "4c51aebcf193479b5820046cda5a582f215ff678d48ecd8bbeba198960cbf0b4"
+    },
+    {
+      "name": "content/units/work-documents-day.json",
+      "sha256": "0bbc5d87a83bdd2be499c6728c1660e9e11c86ceaac035281f97a166fb87ce3a"
+    },
+    {
+      "name": "content/units/work-project-first.json",
+      "sha256": "8f9113941ae1d7200925091b5f09a67ec9f35b12b6e449c4febcc8cd97edbca7"
+    },
+    {
+      "name": "content/units/work-project-second.json",
+      "sha256": "5a351a35ecc7d41e42e8df9002a16f9950c22288853dca9afff045bc66d8db6f"
+    },
+    {
+      "name": "content/units/work-project-third.json",
+      "sha256": "bd6e59f7deb9dbdfbb6ae771b3bf8738e8d54798137e27e9e1ea2a7e45697a0c"
+    },
+    {
+      "name": "content/units/work-project-day.json",
+      "sha256": "492ed74e346c1abcf36b6687a3dd3bd11a926dc5e08b7827d5af93d91ec04fdb"
+    },
+    {
+      "name": "content/units/work-team-first.json",
+      "sha256": "1b1ef6151bc0755b0301dba77e87ce3e730951a1d54c5b084d31c94b6b5fb86f"
+    },
+    {
+      "name": "content/units/work-team-second.json",
+      "sha256": "a756c485e208a22e924fa9bf75ff96644c6bf597a4cf029362e50fbeab8ad987"
+    },
+    {
+      "name": "content/units/work-team-third.json",
+      "sha256": "8f9b4ab4d3b2a7799c531574f5282bfa6788776ce845b4ad574cb2f1094e8ced"
+    },
+    {
+      "name": "content/units/work-team-day.json",
+      "sha256": "cff206c094a810e9ff97e9831f3ea6faf90ea77e00e9c1c330ec75b8b66dd43b"
+    },
+    {
+      "name": "content/units/work-service-first.json",
+      "sha256": "8a5ccdb05cf32a94c6b21026c1a3b9c94a947e048515a52f88a35639cb97c461"
+    },
+    {
+      "name": "content/units/work-service-second.json",
+      "sha256": "19693ad682021dc455167a7738055071ee08d8c5e90df9ba855546b5a8d7d8ca"
+    },
+    {
+      "name": "content/units/work-service-third.json",
+      "sha256": "c7afa11ed24061b4b1bf33c6bbdb08e1a59f16a221c2e08e4697e11746bc935b"
+    },
+    {
+      "name": "content/units/work-service-day.json",
+      "sha256": "86396ef34593055d5c52839d979e0065e6916fb1718e7545b24dac151eca4b78"
+    },
+    {
+      "name": "content/units/work-procurement-first.json",
+      "sha256": "1df813faa2e360f86404dcdc109ce8be5aebeed5b2d8dd99053d7a7b83f58d40"
+    },
+    {
+      "name": "content/units/work-procurement-second.json",
+      "sha256": "7e05a664a1449e37f89d80e4c421238075dca15b9c84630a6897ab07bf3fe236"
+    },
+    {
+      "name": "content/units/work-procurement-third.json",
+      "sha256": "4b0e5f353b9e70e21234b2ea2cf8691bd6ea504a2a2eabe9f4bc87ac23db22ab"
+    },
+    {
+      "name": "content/units/work-procurement-day.json",
+      "sha256": "a13000c57b610504a9ee0452386f69724bed287c5ebdcabbdeeba14f2ad4464b"
+    },
+    {
+      "name": "content/units/work-finance-first.json",
+      "sha256": "ba8988a1bda7f4a514e1e9210e75cd8f6faa59c52a257e11b9c9d57057059242"
+    },
+    {
+      "name": "content/units/work-finance-second.json",
+      "sha256": "b0299a063776ca724de6f675189342450dcc3150e66a8679a63cfb7b9290b9ec"
+    },
+    {
+      "name": "content/units/work-finance-third.json",
+      "sha256": "3b8d95faec157f90702a83c136fe6a64e2c6fc1244d4298a3c23a03c4fa73e31"
+    },
+    {
+      "name": "content/units/work-finance-day.json",
+      "sha256": "50d5864eeda9f94d8d981f0be3110cab65188f931644bf11e5f4c13a534d5bef"
+    },
+    {
+      "name": "content/units/work-digital-first.json",
+      "sha256": "54bfb23f9f259562834bca7f60da9f0174f1642e04f3ebf45efdc74ca3774bab"
+    },
+    {
+      "name": "content/units/work-digital-second.json",
+      "sha256": "dca39fcb0aa55dd7f958c9d1f9683ab828424dcf36eb03efcb0b204f1eacc11f"
+    },
+    {
+      "name": "content/units/work-digital-third.json",
+      "sha256": "703076fcff626538a195df0caa7373e522fd0a83045c406f77873f41f8534cd5"
+    },
+    {
+      "name": "content/units/work-digital-day.json",
+      "sha256": "bab45ba968af0c87e143509ead984c81d7112293305f3374bb54b62fed30b16d"
+    },
+    {
+      "name": "content/units/work-training-first.json",
+      "sha256": "f54989db046179a89dce92674a5faf455dfbb19407e2b21efd184b2affcb1048"
+    },
+    {
+      "name": "content/units/work-training-second.json",
+      "sha256": "21dffc00ab0cdc7a9d706fb15dfbaee9366ea04883aea21981c62b2c9f0a6d3b"
+    },
+    {
+      "name": "content/units/work-training-third.json",
+      "sha256": "bfefabca4edc572fe71e7bec361132f81f8811e6d66d60098a8a845ea2291f60"
+    },
+    {
+      "name": "content/units/work-training-day.json",
+      "sha256": "467df867f4728f0cda23004ac3efd4d89259cf543bf7f44368ed43332978207c"
+    },
+    {
+      "name": "content/units/work-negotiation-first.json",
+      "sha256": "c29b6f972d246eb8fc01ca7f06482c37035280a06c9a1529c40163a0067680a1"
+    },
+    {
+      "name": "content/units/work-negotiation-second.json",
+      "sha256": "b7d2559f77701bbbc52a7e6d40a0b5c1412d9361b598c9cbda154699e1e36d0f"
+    },
+    {
+      "name": "content/units/work-negotiation-third.json",
+      "sha256": "6226b26a8902ada1ae3f305d95cda23f7d8e811969afac88acf86ba829828fd1"
+    },
+    {
+      "name": "content/units/work-negotiation-day.json",
+      "sha256": "43dca4258e6fb21f4fec922443026a200f13f521614c309b91ab9fd9025bc710"
+    },
+    {
+      "name": "content/units/work-reports-first.json",
+      "sha256": "36fcfca9fcf9f9229aa77b38262066aba7c576978b363f1aa010528b33288d75"
+    },
+    {
+      "name": "content/units/work-reports-second.json",
+      "sha256": "6118e97cc3a1e2aad35e72a1f514da95f85ad1882dde1016c1f01b9418bfe8ab"
+    },
+    {
+      "name": "content/units/work-reports-third.json",
+      "sha256": "934d45bfae28add2f1e5e9f415c5b444da8de91db7e60e63d0df41be0ab214e6"
+    },
+    {
+      "name": "content/units/work-reports-day.json",
+      "sha256": "76f1df1b1715c0b7bb0e0888074ce532eedf4e9c6a7dc190165f1862d950cb1e"
+    },
+    {
+      "name": "content/units/work-scheduling-first.json",
+      "sha256": "fb62dcda606202d2289f1b4723c7025b44c31ae2313b69580b4916592cd76b0c"
+    },
+    {
+      "name": "content/units/work-scheduling-second.json",
+      "sha256": "f3535b09d340424df09a52ebeab187de5ea5a9019e6a52853ddb041453a38853"
+    },
+    {
+      "name": "content/units/work-scheduling-third.json",
+      "sha256": "fcc6a2211bc115ff08430a2754ddf8f947757d2232a76fee571ac72e92d8fed7"
+    },
+    {
+      "name": "content/units/work-scheduling-day.json",
+      "sha256": "e8d393a628d8607ae342e2670507575010b5fded1d6608151bde6c19b5db0414"
+    },
+    {
+      "name": "content/units/work-maintenance-first.json",
+      "sha256": "a2058415974ac4fd23fd9b205914de3309625fcef06a95f4b760b6a032f77ab8"
+    },
+    {
+      "name": "content/units/work-maintenance-second.json",
+      "sha256": "88b0accbfac62366b98b85259e28dd27d25e442b7919c1729c7dee4f89123e26"
+    },
+    {
+      "name": "content/units/work-maintenance-third.json",
+      "sha256": "f0875933725a1e3c1c931c402b2453ff65705d4116180fb5e7e330b845a33949"
+    },
+    {
+      "name": "content/units/work-maintenance-day.json",
+      "sha256": "cdbc6436cd8799f42351e15caf14633d13050cab97d98e676bfc8ec363d559ac"
+    },
+    {
+      "name": "content/units/work-travel-first.json",
+      "sha256": "ee4e7124223932bc64de3d9d9add93886dff554af8c4e6f22cf9eb7acc53f185"
+    },
+    {
+      "name": "content/units/work-travel-second.json",
+      "sha256": "98a160ad7b205b779115de9457d806c9f647fedabcd7abca2a3aa96e34a6821b"
+    },
+    {
+      "name": "content/units/work-travel-third.json",
+      "sha256": "09e0c46235792bf12e982f7f664cb89849ae0b7e48c7500d1409189a8366fa06"
+    },
+    {
+      "name": "content/units/work-travel-day.json",
+      "sha256": "d6066cc17dae2b8b57c24b03653e79067f80ef964e74372e9d13e1b46e61f1d0"
+    },
+    {
+      "name": "content/units/work-administration-first.json",
+      "sha256": "5f8bea143575490b8b99bbd33d6b49dc971141211af42044c5b031d55a6587e3"
+    },
+    {
+      "name": "content/units/work-administration-second.json",
+      "sha256": "6d35326baa351873f5092a981f22e7a97b8e176656c0efb356e569c3541464cd"
+    },
+    {
+      "name": "content/units/work-administration-third.json",
+      "sha256": "9a7743ec686f545c47b0b7be822b908c3f220a85fbe1e44e5958d42e803db86e"
+    },
+    {
+      "name": "content/units/work-administration-day.json",
+      "sha256": "977ef3814dc44e8359c02fd3700232f024fdf5b101a2daf5ec30ea70fd064dab"
+    },
+    {
+      "name": "content/units/work-wellbeing-first.json",
+      "sha256": "24edcf3d91d2e0f10642f7c150f8055c5c0e5f795d4b7cd3c89d749cacb364e6"
+    },
+    {
+      "name": "content/units/work-wellbeing-second.json",
+      "sha256": "8a1006d04d0f534fa94675e0ff997262c267f7b20aba565892faa78bc9c6085e"
+    },
+    {
+      "name": "content/units/work-wellbeing-third.json",
+      "sha256": "8b75bc05d3ca163fe0c3aff61961b430c7db8be1faf1801fbf12ecda30655f8a"
+    },
+    {
+      "name": "content/units/work-wellbeing-day.json",
+      "sha256": "457ce569c0566a544b2c004b0f621ab1b0cd4285a4c94aa9009b8feec78653d3"
+    },
+    {
+      "name": "content/units/work-reasoning-first.json",
+      "sha256": "73586464fa78712fc1c533339c11bab5b3e9e0144ead28aef17a47f5c0ab954a"
+    },
+    {
+      "name": "content/units/work-reasoning-second.json",
+      "sha256": "ca55ad801b82d48a4134e8dd8a93c9d0299637fa4c2939d942d598e6f961eee5"
+    },
+    {
+      "name": "content/units/work-reasoning-third.json",
+      "sha256": "9b6bb0b6048b973355f2446c216653b0be438c92b1af4626f9bc9669243aba57"
+    },
+    {
+      "name": "content/units/work-reasoning-day.json",
+      "sha256": "d4ca39cac7d184dcacacd25eba4fc1891281548385008ceb1e16676f77f55b5d"
+    }
+  ],
+  "originalWordsSha256": "59a87e5be862eeb4d33b9b6faf122d260302e43f6d3f07ac543b22ee1519060b",
+  "originalGroupsSha256": "217390a836a8305c1e895a21a822d987dd19734952f3b9c0f4042f29306e5c89",
+  "originalUnitIds": [
+    "unit-greet-introduce",
+    "unit-cafe-first",
+    "unit-menu-order",
+    "unit-journey-checkin",
+    "unit-hotel-book",
+    "unit-room-request",
+    "unit-breakfast-plan",
+    "unit-hotel-stay-application",
+    "unit-city-directions",
+    "unit-travel-tickets",
+    "unit-shop-price",
+    "unit-city-trip-application",
+    "unit-airport-checkin",
+    "unit-airport-boarding",
+    "unit-airport-arrival",
+    "unit-airport-journey",
+    "unit-restaurant-order",
+    "unit-food-requests",
+    "unit-market-produce",
+    "unit-food-day",
+    "unit-visit-tickets",
+    "unit-weather-plan",
+    "unit-visitor-facilities",
+    "unit-city-visit",
+    "unit-shopping-fit",
+    "unit-clothes-selection",
+    "unit-shopping-pay",
+    "unit-shopping-day",
+    "unit-time-quantity",
+    "unit-week-plan",
+    "unit-appointment-request",
+    "unit-time-day",
+    "unit-family-introduce",
+    "unit-home-spaces",
+    "unit-home-routine",
+    "unit-home-day",
+    "unit-basic-needs",
+    "unit-communication-help",
+    "unit-plan-permission",
+    "unit-communication-day",
+    "unit-people-pronouns",
+    "unit-quantity-language",
+    "unit-linking-ideas",
+    "unit-people-plan-day",
+    "unit-everyday-prepositions",
+    "unit-relative-places",
+    "unit-question-language",
+    "unit-ask-and-find-day",
+    "unit-simple-descriptions",
+    "unit-sound-and-feel",
+    "unit-shape-and-size",
+    "unit-describe-and-choose-day",
+    "unit-everyday-feelings",
+    "unit-thoughts-and-wishes",
+    "unit-preferences-and-reasons",
+    "unit-feelings-conversation-day",
+    "unit-hobbies-and-interests",
+    "unit-learn-and-play",
+    "unit-plan-your-time",
+    "unit-leisure-plan-day",
+    "unit-airport-people",
+    "unit-travel-documents",
+    "unit-airport-actions",
+    "unit-airport-help-journey",
+    "unit-city-vehicles",
+    "unit-city-movement",
+    "unit-city-routes",
+    "unit-city-transfer-day",
+    "unit-hotel-spaces",
+    "unit-hotel-amenities",
+    "unit-hotel-connections",
+    "unit-hotel-help-day",
+    "unit-snack-break",
+    "unit-food-ingredients",
+    "unit-dietary-request",
+    "unit-dining-choices-day",
+    "unit-outdoor-places",
+    "unit-landmark-visit",
+    "unit-arts-events",
+    "unit-explore-city-day",
+    "unit-fruit-basket",
+    "unit-pantry-foods",
+    "unit-cooking-actions",
+    "unit-cook-a-meal-day",
+    "unit-kitchen-and-storage",
+    "unit-cleaning-tools",
+    "unit-housework-actions",
+    "unit-home-care-day",
+    "unit-face-and-head",
+    "unit-body-and-limbs",
+    "unit-medical-help",
+    "unit-clinic-visit-day",
+    "unit-health-feelings",
+    "unit-rest-and-recovery",
+    "unit-pharmacy-help",
+    "unit-health-help-day",
+    "unit-people-and-community",
+    "unit-celebrations",
+    "unit-polite-discussion",
+    "unit-community-visit-day",
+    "unit-number-labels",
+    "unit-large-number-labels",
+    "unit-month-names",
+    "unit-number-and-date-day",
+    "unit-seasons-and-days",
+    "unit-past-and-future",
+    "unit-frequency-words",
+    "unit-time-and-frequency-day",
+    "unit-negative-and-focus",
+    "unit-scope-and-options",
+    "unit-indefinite-language",
+    "unit-precision-request-day",
+    "unit-changes-and-completion",
+    "unit-progress-and-direction",
+    "unit-everyday-actions",
+    "unit-everyday-action-day",
+    "unit-parts-and-amounts",
+    "unit-types-and-methods",
+    "unit-facts-and-problems",
+    "unit-explain-a-small-problem-day",
+    "unit-plants-and-trees",
+    "unit-animals-and-pets",
+    "unit-sky-and-weather",
+    "unit-nature-outing-day",
+    "unit-clothing-extras",
+    "unit-accessories-and-parts",
+    "unit-materials-and-colors",
+    "unit-clothing-detail-day",
+    "unit-buildings-and-homes",
+    "unit-rooms-and-furnishings",
+    "unit-colors-and-neighborhoods",
+    "unit-choose-a-place-day",
+    "unit-shops-and-services",
+    "unit-post-and-delivery",
+    "unit-purchase-and-refund",
+    "unit-shopping-service-day",
+    "unit-computer-equipment",
+    "unit-files-and-actions",
+    "unit-media-and-messages",
+    "unit-technology-help-day",
+    "unit-travel-and-destinations",
+    "unit-tours-and-scenery",
+    "unit-travel-budget",
+    "unit-travel-planning-day",
+    "unit-measures-and-fractions",
+    "unit-currencies-and-money",
+    "unit-amount-actions",
+    "unit-quantity-and-budget-day",
+    "unit-travel-experiences",
+    "unit-outcomes-and-chances",
+    "unit-resolve-and-organize",
+    "unit-experience-and-change-day",
+    "unit-information-and-memory",
+    "unit-requests-and-replies",
+    "unit-people-in-service",
+    "unit-service-conversation-day",
+    "unit-people-and-relatives",
+    "unit-generations-and-age",
+    "unit-relationships-and-life",
+    "unit-family-story-day",
+    "unit-quality-and-use",
+    "unit-accuracy-and-details",
+    "unit-common-and-current",
+    "unit-describe-a-choice-day",
+    "unit-movement-prepositions",
+    "unit-linking-conditions",
+    "unit-possibility-and-transitions",
+    "unit-precise-directions-day",
+    "unit-everyday-gestures",
+    "unit-building-and-deciding",
+    "unit-packing-and-moving",
+    "unit-prepare-and-act-day",
+    "unit-nuts-and-fruit",
+    "unit-vegetable-recipes",
+    "unit-everyday-meals",
+    "unit-meal-choice-day",
+    "unit-sports-and-games",
+    "unit-scores-and-matches",
+    "unit-creative-hobbies",
+    "unit-activity-plan-day",
+    "unit-weather-events",
+    "unit-land-and-coast",
+    "unit-small-animals",
+    "unit-outdoor-choice-day",
+    "unit-regions-and-countries",
+    "unit-compass-and-travel",
+    "unit-visitor-destinations",
+    "unit-destination-choice-day",
+    "unit-incident-reports",
+    "unit-community-safety",
+    "unit-help-and-checking",
+    "unit-safety-conversation-day",
+    "unit-vehicle-parts",
+    "unit-road-features",
+    "unit-transport-people",
+    "unit-transport-help-day",
+    "unit-schools-and-courses",
+    "unit-learning-language",
+    "unit-roles-and-tasks",
+    "unit-learning-story-day",
+    "unit-work-meeting-first",
+    "unit-work-meeting-second",
+    "unit-work-meeting-third",
+    "unit-work-meeting-day",
+    "unit-work-documents-first",
+    "unit-work-documents-second",
+    "unit-work-documents-third",
+    "unit-work-documents-day",
+    "unit-work-project-first",
+    "unit-work-project-second",
+    "unit-work-project-third",
+    "unit-work-project-day",
+    "unit-work-team-first",
+    "unit-work-team-second",
+    "unit-work-team-third",
+    "unit-work-team-day",
+    "unit-work-service-first",
+    "unit-work-service-second",
+    "unit-work-service-third",
+    "unit-work-service-day",
+    "unit-work-procurement-first",
+    "unit-work-procurement-second",
+    "unit-work-procurement-third",
+    "unit-work-procurement-day",
+    "unit-work-finance-first",
+    "unit-work-finance-second",
+    "unit-work-finance-third",
+    "unit-work-finance-day",
+    "unit-work-digital-first",
+    "unit-work-digital-second",
+    "unit-work-digital-third",
+    "unit-work-digital-day",
+    "unit-work-training-first",
+    "unit-work-training-second",
+    "unit-work-training-third",
+    "unit-work-training-day",
+    "unit-work-negotiation-first",
+    "unit-work-negotiation-second",
+    "unit-work-negotiation-third",
+    "unit-work-negotiation-day",
+    "unit-work-reports-first",
+    "unit-work-reports-second",
+    "unit-work-reports-third",
+    "unit-work-reports-day",
+    "unit-work-scheduling-first",
+    "unit-work-scheduling-second",
+    "unit-work-scheduling-third",
+    "unit-work-scheduling-day",
+    "unit-work-maintenance-first",
+    "unit-work-maintenance-second",
+    "unit-work-maintenance-third",
+    "unit-work-maintenance-day",
+    "unit-work-travel-first",
+    "unit-work-travel-second",
+    "unit-work-travel-third",
+    "unit-work-travel-day",
+    "unit-work-administration-first",
+    "unit-work-administration-second",
+    "unit-work-administration-third",
+    "unit-work-administration-day",
+    "unit-work-wellbeing-first",
+    "unit-work-wellbeing-second",
+    "unit-work-wellbeing-third",
+    "unit-work-wellbeing-day",
+    "unit-work-reasoning-first",
+    "unit-work-reasoning-second",
+    "unit-work-reasoning-third",
+    "unit-work-reasoning-day"
+  ],
+  "newWordIds": [
+    "word-tenant",
+    "word-landlord",
+    "word-guarantor",
+    "word-tenancy",
+    "word-furnish",
+    "word-studio",
+    "word-utility",
+    "word-broadband",
+    "word-occupancy",
+    "word-roommate",
+    "word-sublet",
+    "word-eviction",
+    "word-arrears",
+    "word-refundable",
+    "word-leasehold",
+    "word-rental",
+    "word-communal",
+    "word-caretaker",
+    "word-buzzer",
+    "word-intercom",
+    "word-possession",
+    "word-property",
+    "word-landlady",
+    "word-basement",
+    "word-accommodation",
+    "word-detergent",
+    "word-fabric",
+    "word-bleach",
+    "word-stain",
+    "word-tumble",
+    "word-laundry",
+    "word-laundrette",
+    "word-rinse",
+    "word-soak",
+    "word-scrub",
+    "word-sponge",
+    "word-polish",
+    "word-disinfect",
+    "word-disinfectant",
+    "word-mildew",
+    "word-mould",
+    "word-lint",
+    "word-crease",
+    "word-wrinkle",
+    "word-linen",
+    "word-duvet",
+    "word-doormat",
+    "word-hamper",
+    "word-peg",
+    "word-spotless",
+    "word-kettle",
+    "word-toaster",
+    "word-blender",
+    "word-dishwasher",
+    "word-freezer",
+    "word-thermostat",
+    "word-radiator",
+    "word-plumbing",
+    "word-plumber",
+    "word-electrician",
+    "word-leak",
+    "word-drain",
+    "word-gutter",
+    "word-insulation",
+    "word-draught",
+    "word-switch",
+    "word-fuse",
+    "word-bulb",
+    "word-hinge",
+    "word-latch",
+    "word-knob",
+    "word-tile",
+    "word-crack",
+    "word-sealant",
+    "word-toolbox",
+    "word-windscreen",
+    "word-wiper",
+    "word-bumper",
+    "word-clutch",
+    "word-gearbox",
+    "word-dashboard",
+    "word-bonnet",
+    "word-puncture",
+    "word-spare",
+    "word-ignition",
+    "word-navigation",
+    "word-satnav",
+    "word-breakdown",
+    "word-roadside",
+    "word-collision",
+    "word-skid",
+    "word-overtake",
+    "word-congestion",
+    "word-dent",
+    "word-accelerator",
+    "word-odometer",
+    "word-steer",
+    "word-headlight",
+    "word-suspension",
+    "word-hubcap",
+    "word-cancellation",
+    "word-disruption",
+    "word-reroute",
+    "word-replacement",
+    "word-voucher",
+    "word-strand",
+    "word-upgrade",
+    "word-standby",
+    "word-overbook",
+    "word-turbulence",
+    "word-diversion",
+    "word-cabin",
+    "word-mask",
+    "word-rebook",
+    "word-cockpit",
+    "word-announcement",
+    "word-compartment",
+    "word-berth",
+    "word-priority",
+    "word-downgrade",
+    "word-revalidate",
+    "word-valid",
+    "word-invalid",
+    "word-seatbelt",
+    "word-oxygen",
+    "word-checkout",
+    "word-basket",
+    "word-coupon",
+    "word-promo",
+    "word-subscription",
+    "word-unsubscribe",
+    "word-stock",
+    "word-restock",
+    "word-defective",
+    "word-faulty",
+    "word-counterfeit",
+    "word-genuine",
+    "word-expiry",
+    "word-barcode",
+    "word-scan",
+    "word-merchandise",
+    "word-auction",
+    "word-auctioneer",
+    "word-trace",
+    "word-secure",
+    "word-browse",
+    "word-wishlist",
+    "word-cart",
+    "word-storefront",
+    "word-outlet",
+    "word-withdraw",
+    "word-withdrawal",
+    "word-overdraft",
+    "word-mortgage",
+    "word-credit",
+    "word-collateral",
+    "word-repayment",
+    "word-repay",
+    "word-transaction",
+    "word-beneficiary",
+    "word-remittance",
+    "word-fraud",
+    "word-scam",
+    "word-suspicious",
+    "word-verification",
+    "word-contactless",
+    "word-decline",
+    "word-monthly",
+    "word-annual",
+    "word-lender",
+    "word-borrower",
+    "word-principal",
+    "word-rebate",
+    "word-exemption",
+    "word-cashpoint",
+    "word-browser",
+    "word-tab",
+    "word-bookmark",
+    "word-refresh",
+    "word-scroll",
+    "word-cursor",
+    "word-swipe",
+    "word-reboot",
+    "word-restart",
+    "word-troubleshoot",
+    "word-offline",
+    "word-popup",
+    "word-screenshot",
+    "word-configuration",
+    "word-hotspot",
+    "word-wireless",
+    "word-bluetooth",
+    "word-storage",
+    "word-voicemail",
+    "word-mute",
+    "word-vibration",
+    "word-ringtone",
+    "word-aircraft",
+    "word-sync",
+    "word-backup",
+    "word-dentist",
+    "word-dental",
+    "word-cavity",
+    "word-gum",
+    "word-toothache",
+    "word-orthodontist",
+    "word-hygienist",
+    "word-optician",
+    "word-eyesight",
+    "word-vision",
+    "word-inject",
+    "word-vaccination",
+    "word-vaccine",
+    "word-infection",
+    "word-infectious",
+    "word-inflammation",
+    "word-swell",
+    "word-rash",
+    "word-itch",
+    "word-nausea",
+    "word-diarrhoea",
+    "word-vomit",
+    "word-constipation",
+    "word-antibiotic",
+    "word-diagnosis",
+    "word-protein",
+    "word-carbohydrate",
+    "word-calorie",
+    "word-fibre",
+    "word-vitamin",
+    "word-mineral",
+    "word-supplement",
+    "word-dehydrate",
+    "word-pulse",
+    "word-heartbeat",
+    "word-insomnia",
+    "word-snore",
+    "word-stamina",
+    "word-posture",
+    "word-ankle",
+    "word-wrist",
+    "word-elbow",
+    "word-heel",
+    "word-spine",
+    "word-joint",
+    "word-tendon",
+    "word-muscle",
+    "word-strength",
+    "word-obesity",
+    "word-aerobic",
+    "word-aubergine",
+    "word-courgette",
+    "word-cauliflower",
+    "word-asparagus",
+    "word-leek",
+    "word-turnip",
+    "word-sweetcorn",
+    "word-chickpea",
+    "word-couscous",
+    "word-quinoa",
+    "word-buckwheat",
+    "word-rye",
+    "word-sesame",
+    "word-cumin",
+    "word-cinnamon",
+    "word-turmeric",
+    "word-coriander",
+    "word-parsley",
+    "word-basil",
+    "word-oregano",
+    "word-thyme",
+    "word-rosemary",
+    "word-saffron",
+    "word-chilli",
+    "word-marinade",
+    "word-simmer",
+    "word-steam",
+    "word-grill",
+    "word-knead",
+    "word-grate",
+    "word-peel",
+    "word-sift",
+    "word-whisk",
+    "word-mash",
+    "word-garnish",
+    "word-season",
+    "word-thaw",
+    "word-defrost",
+    "word-preheat",
+    "word-recipe",
+    "word-saucepan",
+    "word-skillet",
+    "word-colander",
+    "word-sieve",
+    "word-ladle",
+    "word-spatula",
+    "word-tongs",
+    "word-apron",
+    "word-drizzle",
+    "word-poach",
+    "word-campsite",
+    "word-camp",
+    "word-tent",
+    "word-rucksack",
+    "word-flask",
+    "word-torch",
+    "word-compass",
+    "word-binoculars",
+    "word-wildlife",
+    "word-waterfall",
+    "word-stream",
+    "word-marsh",
+    "word-meadow",
+    "word-cliff",
+    "word-slope",
+    "word-summit",
+    "word-trail",
+    "word-hike",
+    "word-trek",
+    "word-waterproof",
+    "word-thermal",
+    "word-repellent",
+    "word-canoe",
+    "word-paddle",
+    "word-boulder",
+    "word-pollution",
+    "word-emission",
+    "word-carbon",
+    "word-footprint",
+    "word-sustainable",
+    "word-renewable",
+    "word-solar",
+    "word-turbine",
+    "word-landfill",
+    "word-compost",
+    "word-biodegradable",
+    "word-reusable",
+    "word-reuse",
+    "word-conserve",
+    "word-conservation",
+    "word-habitat",
+    "word-biodiversity",
+    "word-ecosystem",
+    "word-drought",
+    "word-erosion",
+    "word-deforestation",
+    "word-endanger",
+    "word-extinction",
+    "word-litter",
+    "word-sewage",
+    "word-exam",
+    "word-semester",
+    "word-essay",
+    "word-assignment",
+    "word-coursework",
+    "word-dissertation",
+    "word-thesis",
+    "word-research",
+    "word-scholarship",
+    "word-tuition",
+    "word-enrol",
+    "word-graduation",
+    "word-graduate",
+    "word-diploma",
+    "word-certificate",
+    "word-qualification",
+    "word-memorise",
+    "word-flashcard",
+    "word-notebook",
+    "word-stationery",
+    "word-grade",
+    "word-rubric",
+    "word-plagiarism",
+    "word-algebra",
+    "word-geometry",
+    "word-resume",
+    "word-referee",
+    "word-reference",
+    "word-aptitude",
+    "word-weakness",
+    "word-shortlist",
+    "word-negotiable",
+    "word-permanent",
+    "word-temporary",
+    "word-flexible",
+    "word-freelance",
+    "word-freelancer",
+    "word-redundancy",
+    "word-redundant",
+    "word-resign",
+    "word-resignation",
+    "word-severance",
+    "word-unemployment",
+    "word-portfolio",
+    "word-credential",
+    "word-resourceful",
+    "word-ambition",
+    "word-professional",
+    "word-confidential",
+    "word-enthusiastic",
+    "word-launder",
+    "word-cobbler",
+    "word-locksmith",
+    "word-seamstress",
+    "word-tailor",
+    "word-optometry",
+    "word-physiotherapy",
+    "word-physiotherapist",
+    "word-barber",
+    "word-haircut",
+    "word-trim",
+    "word-fringe",
+    "word-curl",
+    "word-curly",
+    "word-straightener",
+    "word-manicure",
+    "word-pedicure",
+    "word-daycare",
+    "word-childcare",
+    "word-babysitter",
+    "word-nursery",
+    "word-nanny",
+    "word-toddler",
+    "word-infant",
+    "word-guardian",
+    "word-acquaintance",
+    "word-companion",
+    "word-friendship",
+    "word-gratitude",
+    "word-considerate",
+    "word-respectful",
+    "word-reliable",
+    "word-dependable",
+    "word-generous",
+    "word-selfish",
+    "word-awkward",
+    "word-embarrass",
+    "word-embarrassment",
+    "word-sincere",
+    "word-sincerity",
+    "word-modest",
+    "word-jealous",
+    "word-jealousy",
+    "word-gossip",
+    "word-rumour",
+    "word-farewell",
+    "word-reunion",
+    "word-anniversary",
+    "word-sympathy",
+    "word-forgive",
+    "word-podcast",
+    "word-documentary",
+    "word-comedy",
+    "word-thriller",
+    "word-novel",
+    "word-fiction",
+    "word-nonfiction",
+    "word-poetry",
+    "word-poet",
+    "word-author",
+    "word-audience",
+    "word-episode",
+    "word-series",
+    "word-sequel",
+    "word-trailer",
+    "word-subtitle",
+    "word-playlist",
+    "word-membership",
+    "word-acoustic",
+    "word-orchestra",
+    "word-violin",
+    "word-cello",
+    "word-flute",
+    "word-melody",
+    "word-rhythm",
+    "word-enquire",
+    "word-intent",
+    "word-intention",
+    "word-doubtful",
+    "word-skeptical",
+    "word-confident",
+    "word-confidence",
+    "word-hesitant",
+    "word-hesitation",
+    "word-interrupt",
+    "word-interruption",
+    "word-misunderstand",
+    "word-misunderstanding",
+    "word-misinterpret",
+    "word-disagreement",
+    "word-conflict",
+    "word-approval",
+    "word-disapproval",
+    "word-encourage",
+    "word-encouragement",
+    "word-criticism",
+    "word-criticize",
+    "word-praise",
+    "word-assertive",
+    "word-assertiveness"
+  ],
+  "unitIds": [
+    "unit-scenario-renting-first",
+    "unit-scenario-renting-second",
+    "unit-scenario-renting-third",
+    "unit-scenario-renting-day",
+    "unit-scenario-laundry-first",
+    "unit-scenario-laundry-second",
+    "unit-scenario-laundry-third",
+    "unit-scenario-laundry-day",
+    "unit-scenario-home-first",
+    "unit-scenario-home-second",
+    "unit-scenario-home-third",
+    "unit-scenario-home-day",
+    "unit-scenario-road-first",
+    "unit-scenario-road-second",
+    "unit-scenario-road-third",
+    "unit-scenario-road-day",
+    "unit-scenario-airtravel-first",
+    "unit-scenario-airtravel-second",
+    "unit-scenario-airtravel-third",
+    "unit-scenario-airtravel-day",
+    "unit-scenario-shopping-first",
+    "unit-scenario-shopping-second",
+    "unit-scenario-shopping-third",
+    "unit-scenario-shopping-day",
+    "unit-scenario-banking-first",
+    "unit-scenario-banking-second",
+    "unit-scenario-banking-third",
+    "unit-scenario-banking-day",
+    "unit-scenario-digital-first",
+    "unit-scenario-digital-second",
+    "unit-scenario-digital-third",
+    "unit-scenario-digital-day",
+    "unit-scenario-clinic-first",
+    "unit-scenario-clinic-second",
+    "unit-scenario-clinic-third",
+    "unit-scenario-clinic-day",
+    "unit-scenario-wellbeing-first",
+    "unit-scenario-wellbeing-second",
+    "unit-scenario-wellbeing-third",
+    "unit-scenario-wellbeing-day",
+    "unit-scenario-food-first",
+    "unit-scenario-food-second",
+    "unit-scenario-food-third",
+    "unit-scenario-food-day",
+    "unit-scenario-cooking-first",
+    "unit-scenario-cooking-second",
+    "unit-scenario-cooking-third",
+    "unit-scenario-cooking-day",
+    "unit-scenario-outdoors-first",
+    "unit-scenario-outdoors-second",
+    "unit-scenario-outdoors-third",
+    "unit-scenario-outdoors-day",
+    "unit-scenario-environment-first",
+    "unit-scenario-environment-second",
+    "unit-scenario-environment-third",
+    "unit-scenario-environment-day",
+    "unit-scenario-education-first",
+    "unit-scenario-education-second",
+    "unit-scenario-education-third",
+    "unit-scenario-education-day",
+    "unit-scenario-jobsearch-first",
+    "unit-scenario-jobsearch-second",
+    "unit-scenario-jobsearch-third",
+    "unit-scenario-jobsearch-day",
+    "unit-scenario-services-first",
+    "unit-scenario-services-second",
+    "unit-scenario-services-third",
+    "unit-scenario-services-day",
+    "unit-scenario-social-first",
+    "unit-scenario-social-second",
+    "unit-scenario-social-third",
+    "unit-scenario-social-day",
+    "unit-scenario-leisure-first",
+    "unit-scenario-leisure-second",
+    "unit-scenario-leisure-third",
+    "unit-scenario-leisure-day",
+    "unit-scenario-communication-first",
+    "unit-scenario-communication-second",
+    "unit-scenario-communication-third",
+    "unit-scenario-communication-day"
+  ],
+  "groups": [
+    {
+      "id": "course-group-scenario-renting-day",
+      "topicId": "renting",
+      "title": "租房与安顿",
+      "theme": "home",
+      "unitIds": [
+        "unit-scenario-renting-first",
+        "unit-scenario-renting-second",
+        "unit-scenario-renting-third",
+        "unit-scenario-renting-day"
+      ],
+      "wordIds": [
+        "word-tenant",
+        "word-landlord",
+        "word-guarantor",
+        "word-tenancy",
+        "word-furnish",
+        "word-studio",
+        "word-utility",
+        "word-broadband",
+        "word-occupancy",
+        "word-roommate",
+        "word-sublet",
+        "word-eviction",
+        "word-arrears",
+        "word-refundable",
+        "word-leasehold",
+        "word-rental",
+        "word-communal",
+        "word-caretaker",
+        "word-buzzer",
+        "word-intercom",
+        "word-possession",
+        "word-property",
+        "word-landlady",
+        "word-basement",
+        "word-accommodation"
+      ]
+    },
+    {
+      "id": "course-group-scenario-laundry-day",
+      "topicId": "laundry",
+      "title": "洗衣与家务",
+      "theme": "home",
+      "unitIds": [
+        "unit-scenario-laundry-first",
+        "unit-scenario-laundry-second",
+        "unit-scenario-laundry-third",
+        "unit-scenario-laundry-day"
+      ],
+      "wordIds": [
+        "word-detergent",
+        "word-fabric",
+        "word-bleach",
+        "word-stain",
+        "word-tumble",
+        "word-laundry",
+        "word-laundrette",
+        "word-rinse",
+        "word-soak",
+        "word-scrub",
+        "word-sponge",
+        "word-polish",
+        "word-disinfect",
+        "word-disinfectant",
+        "word-mildew",
+        "word-mould",
+        "word-lint",
+        "word-crease",
+        "word-wrinkle",
+        "word-linen",
+        "word-duvet",
+        "word-doormat",
+        "word-hamper",
+        "word-peg",
+        "word-spotless"
+      ]
+    },
+    {
+      "id": "course-group-scenario-home-day",
+      "topicId": "home",
+      "title": "家电与房屋报修",
+      "theme": "home",
+      "unitIds": [
+        "unit-scenario-home-first",
+        "unit-scenario-home-second",
+        "unit-scenario-home-third",
+        "unit-scenario-home-day"
+      ],
+      "wordIds": [
+        "word-kettle",
+        "word-toaster",
+        "word-blender",
+        "word-dishwasher",
+        "word-freezer",
+        "word-thermostat",
+        "word-radiator",
+        "word-plumbing",
+        "word-plumber",
+        "word-electrician",
+        "word-leak",
+        "word-drain",
+        "word-gutter",
+        "word-insulation",
+        "word-draught",
+        "word-switch",
+        "word-fuse",
+        "word-bulb",
+        "word-hinge",
+        "word-latch",
+        "word-knob",
+        "word-tile",
+        "word-crack",
+        "word-sealant",
+        "word-toolbox"
+      ]
+    },
+    {
+      "id": "course-group-scenario-road-day",
+      "topicId": "road",
+      "title": "车辆与道路求助",
+      "theme": "travel",
+      "unitIds": [
+        "unit-scenario-road-first",
+        "unit-scenario-road-second",
+        "unit-scenario-road-third",
+        "unit-scenario-road-day"
+      ],
+      "wordIds": [
+        "word-windscreen",
+        "word-wiper",
+        "word-bumper",
+        "word-clutch",
+        "word-gearbox",
+        "word-dashboard",
+        "word-bonnet",
+        "word-puncture",
+        "word-spare",
+        "word-ignition",
+        "word-navigation",
+        "word-satnav",
+        "word-breakdown",
+        "word-roadside",
+        "word-collision",
+        "word-skid",
+        "word-overtake",
+        "word-congestion",
+        "word-dent",
+        "word-accelerator",
+        "word-odometer",
+        "word-steer",
+        "word-headlight",
+        "word-suspension",
+        "word-hubcap"
+      ]
+    },
+    {
+      "id": "course-group-scenario-airtravel-day",
+      "topicId": "airtravel",
+      "title": "航班变动与接续行程",
+      "theme": "travel",
+      "unitIds": [
+        "unit-scenario-airtravel-first",
+        "unit-scenario-airtravel-second",
+        "unit-scenario-airtravel-third",
+        "unit-scenario-airtravel-day"
+      ],
+      "wordIds": [
+        "word-cancellation",
+        "word-disruption",
+        "word-reroute",
+        "word-replacement",
+        "word-voucher",
+        "word-strand",
+        "word-upgrade",
+        "word-standby",
+        "word-overbook",
+        "word-turbulence",
+        "word-diversion",
+        "word-cabin",
+        "word-mask",
+        "word-rebook",
+        "word-cockpit",
+        "word-announcement",
+        "word-compartment",
+        "word-berth",
+        "word-priority",
+        "word-downgrade",
+        "word-revalidate",
+        "word-valid",
+        "word-invalid",
+        "word-seatbelt",
+        "word-oxygen"
+      ]
+    },
+    {
+      "id": "course-group-scenario-shopping-day",
+      "topicId": "shopping",
+      "title": "网上购物与售后",
+      "theme": "shopping",
+      "unitIds": [
+        "unit-scenario-shopping-first",
+        "unit-scenario-shopping-second",
+        "unit-scenario-shopping-third",
+        "unit-scenario-shopping-day"
+      ],
+      "wordIds": [
+        "word-checkout",
+        "word-basket",
+        "word-coupon",
+        "word-promo",
+        "word-subscription",
+        "word-unsubscribe",
+        "word-stock",
+        "word-restock",
+        "word-defective",
+        "word-faulty",
+        "word-counterfeit",
+        "word-genuine",
+        "word-expiry",
+        "word-barcode",
+        "word-scan",
+        "word-merchandise",
+        "word-auction",
+        "word-auctioneer",
+        "word-trace",
+        "word-secure",
+        "word-browse",
+        "word-wishlist",
+        "word-cart",
+        "word-storefront",
+        "word-outlet"
+      ]
+    },
+    {
+      "id": "course-group-scenario-banking-day",
+      "topicId": "banking",
+      "title": "银行业务与账户安全",
+      "theme": "money",
+      "unitIds": [
+        "unit-scenario-banking-first",
+        "unit-scenario-banking-second",
+        "unit-scenario-banking-third",
+        "unit-scenario-banking-day"
+      ],
+      "wordIds": [
+        "word-withdraw",
+        "word-withdrawal",
+        "word-overdraft",
+        "word-mortgage",
+        "word-credit",
+        "word-collateral",
+        "word-repayment",
+        "word-repay",
+        "word-transaction",
+        "word-beneficiary",
+        "word-remittance",
+        "word-fraud",
+        "word-scam",
+        "word-suspicious",
+        "word-verification",
+        "word-contactless",
+        "word-decline",
+        "word-monthly",
+        "word-annual",
+        "word-lender",
+        "word-borrower",
+        "word-principal",
+        "word-rebate",
+        "word-exemption",
+        "word-cashpoint"
+      ]
+    },
+    {
+      "id": "course-group-scenario-digital-day",
+      "topicId": "digital",
+      "title": "手机电脑与数字沟通",
+      "theme": "technology",
+      "unitIds": [
+        "unit-scenario-digital-first",
+        "unit-scenario-digital-second",
+        "unit-scenario-digital-third",
+        "unit-scenario-digital-day"
+      ],
+      "wordIds": [
+        "word-browser",
+        "word-tab",
+        "word-bookmark",
+        "word-refresh",
+        "word-scroll",
+        "word-cursor",
+        "word-swipe",
+        "word-reboot",
+        "word-restart",
+        "word-troubleshoot",
+        "word-offline",
+        "word-popup",
+        "word-screenshot",
+        "word-configuration",
+        "word-hotspot",
+        "word-wireless",
+        "word-bluetooth",
+        "word-storage",
+        "word-voicemail",
+        "word-mute",
+        "word-vibration",
+        "word-ringtone",
+        "word-aircraft",
+        "word-sync",
+        "word-backup"
+      ]
+    },
+    {
+      "id": "course-group-scenario-clinic-day",
+      "topicId": "clinic",
+      "title": "问诊与健康情况描述",
+      "theme": "health",
+      "unitIds": [
+        "unit-scenario-clinic-first",
+        "unit-scenario-clinic-second",
+        "unit-scenario-clinic-third",
+        "unit-scenario-clinic-day"
+      ],
+      "wordIds": [
+        "word-dentist",
+        "word-dental",
+        "word-cavity",
+        "word-gum",
+        "word-toothache",
+        "word-orthodontist",
+        "word-hygienist",
+        "word-optician",
+        "word-eyesight",
+        "word-vision",
+        "word-inject",
+        "word-vaccination",
+        "word-vaccine",
+        "word-infection",
+        "word-infectious",
+        "word-inflammation",
+        "word-swell",
+        "word-rash",
+        "word-itch",
+        "word-nausea",
+        "word-diarrhoea",
+        "word-vomit",
+        "word-constipation",
+        "word-antibiotic",
+        "word-diagnosis"
+      ]
+    },
+    {
+      "id": "course-group-scenario-wellbeing-day",
+      "topicId": "wellbeing",
+      "title": "营养标签与身体感受",
+      "theme": "health",
+      "unitIds": [
+        "unit-scenario-wellbeing-first",
+        "unit-scenario-wellbeing-second",
+        "unit-scenario-wellbeing-third",
+        "unit-scenario-wellbeing-day"
+      ],
+      "wordIds": [
+        "word-protein",
+        "word-carbohydrate",
+        "word-calorie",
+        "word-fibre",
+        "word-vitamin",
+        "word-mineral",
+        "word-supplement",
+        "word-dehydrate",
+        "word-pulse",
+        "word-heartbeat",
+        "word-insomnia",
+        "word-snore",
+        "word-stamina",
+        "word-posture",
+        "word-ankle",
+        "word-wrist",
+        "word-elbow",
+        "word-heel",
+        "word-spine",
+        "word-joint",
+        "word-tendon",
+        "word-muscle",
+        "word-strength",
+        "word-obesity",
+        "word-aerobic"
+      ]
+    },
+    {
+      "id": "course-group-scenario-food-day",
+      "topicId": "food",
+      "title": "新食材与香草调味",
+      "theme": "food",
+      "unitIds": [
+        "unit-scenario-food-first",
+        "unit-scenario-food-second",
+        "unit-scenario-food-third",
+        "unit-scenario-food-day"
+      ],
+      "wordIds": [
+        "word-aubergine",
+        "word-courgette",
+        "word-cauliflower",
+        "word-asparagus",
+        "word-leek",
+        "word-turnip",
+        "word-sweetcorn",
+        "word-chickpea",
+        "word-couscous",
+        "word-quinoa",
+        "word-buckwheat",
+        "word-rye",
+        "word-sesame",
+        "word-cumin",
+        "word-cinnamon",
+        "word-turmeric",
+        "word-coriander",
+        "word-parsley",
+        "word-basil",
+        "word-oregano",
+        "word-thyme",
+        "word-rosemary",
+        "word-saffron",
+        "word-chilli",
+        "word-marinade"
+      ]
+    },
+    {
+      "id": "course-group-scenario-cooking-day",
+      "topicId": "cooking",
+      "title": "烹饪动作与厨房工具",
+      "theme": "food",
+      "unitIds": [
+        "unit-scenario-cooking-first",
+        "unit-scenario-cooking-second",
+        "unit-scenario-cooking-third",
+        "unit-scenario-cooking-day"
+      ],
+      "wordIds": [
+        "word-simmer",
+        "word-steam",
+        "word-grill",
+        "word-knead",
+        "word-grate",
+        "word-peel",
+        "word-sift",
+        "word-whisk",
+        "word-mash",
+        "word-garnish",
+        "word-season",
+        "word-thaw",
+        "word-defrost",
+        "word-preheat",
+        "word-recipe",
+        "word-saucepan",
+        "word-skillet",
+        "word-colander",
+        "word-sieve",
+        "word-ladle",
+        "word-spatula",
+        "word-tongs",
+        "word-apron",
+        "word-drizzle",
+        "word-poach"
+      ]
+    },
+    {
+      "id": "course-group-scenario-outdoors-day",
+      "topicId": "outdoors",
+      "title": "露营徒步与户外活动",
+      "theme": "nature",
+      "unitIds": [
+        "unit-scenario-outdoors-first",
+        "unit-scenario-outdoors-second",
+        "unit-scenario-outdoors-third",
+        "unit-scenario-outdoors-day"
+      ],
+      "wordIds": [
+        "word-campsite",
+        "word-camp",
+        "word-tent",
+        "word-rucksack",
+        "word-flask",
+        "word-torch",
+        "word-compass",
+        "word-binoculars",
+        "word-wildlife",
+        "word-waterfall",
+        "word-stream",
+        "word-marsh",
+        "word-meadow",
+        "word-cliff",
+        "word-slope",
+        "word-summit",
+        "word-trail",
+        "word-hike",
+        "word-trek",
+        "word-waterproof",
+        "word-thermal",
+        "word-repellent",
+        "word-canoe",
+        "word-paddle",
+        "word-boulder"
+      ]
+    },
+    {
+      "id": "course-group-scenario-environment-day",
+      "topicId": "environment",
+      "title": "环保选择与自然保护",
+      "theme": "nature",
+      "unitIds": [
+        "unit-scenario-environment-first",
+        "unit-scenario-environment-second",
+        "unit-scenario-environment-third",
+        "unit-scenario-environment-day"
+      ],
+      "wordIds": [
+        "word-pollution",
+        "word-emission",
+        "word-carbon",
+        "word-footprint",
+        "word-sustainable",
+        "word-renewable",
+        "word-solar",
+        "word-turbine",
+        "word-landfill",
+        "word-compost",
+        "word-biodegradable",
+        "word-reusable",
+        "word-reuse",
+        "word-conserve",
+        "word-conservation",
+        "word-habitat",
+        "word-biodiversity",
+        "word-ecosystem",
+        "word-drought",
+        "word-erosion",
+        "word-deforestation",
+        "word-endanger",
+        "word-extinction",
+        "word-litter",
+        "word-sewage"
+      ]
+    },
+    {
+      "id": "course-group-scenario-education-day",
+      "topicId": "education",
+      "title": "课程报名与学习任务",
+      "theme": "communication",
+      "unitIds": [
+        "unit-scenario-education-first",
+        "unit-scenario-education-second",
+        "unit-scenario-education-third",
+        "unit-scenario-education-day"
+      ],
+      "wordIds": [
+        "word-exam",
+        "word-semester",
+        "word-essay",
+        "word-assignment",
+        "word-coursework",
+        "word-dissertation",
+        "word-thesis",
+        "word-research",
+        "word-scholarship",
+        "word-tuition",
+        "word-enrol",
+        "word-graduation",
+        "word-graduate",
+        "word-diploma",
+        "word-certificate",
+        "word-qualification",
+        "word-memorise",
+        "word-flashcard",
+        "word-notebook",
+        "word-stationery",
+        "word-grade",
+        "word-rubric",
+        "word-plagiarism",
+        "word-algebra",
+        "word-geometry"
+      ]
+    },
+    {
+      "id": "course-group-scenario-jobsearch-day",
+      "topicId": "jobsearch",
+      "title": "求职面试与职业选择",
+      "theme": "work",
+      "unitIds": [
+        "unit-scenario-jobsearch-first",
+        "unit-scenario-jobsearch-second",
+        "unit-scenario-jobsearch-third",
+        "unit-scenario-jobsearch-day"
+      ],
+      "wordIds": [
+        "word-resume",
+        "word-referee",
+        "word-reference",
+        "word-aptitude",
+        "word-weakness",
+        "word-shortlist",
+        "word-negotiable",
+        "word-permanent",
+        "word-temporary",
+        "word-flexible",
+        "word-freelance",
+        "word-freelancer",
+        "word-redundancy",
+        "word-redundant",
+        "word-resign",
+        "word-resignation",
+        "word-severance",
+        "word-unemployment",
+        "word-portfolio",
+        "word-credential",
+        "word-resourceful",
+        "word-ambition",
+        "word-professional",
+        "word-confidential",
+        "word-enthusiastic"
+      ]
+    },
+    {
+      "id": "course-group-scenario-services-day",
+      "topicId": "services",
+      "title": "社区服务与家庭照护",
+      "theme": "social",
+      "unitIds": [
+        "unit-scenario-services-first",
+        "unit-scenario-services-second",
+        "unit-scenario-services-third",
+        "unit-scenario-services-day"
+      ],
+      "wordIds": [
+        "word-launder",
+        "word-cobbler",
+        "word-locksmith",
+        "word-seamstress",
+        "word-tailor",
+        "word-optometry",
+        "word-physiotherapy",
+        "word-physiotherapist",
+        "word-barber",
+        "word-haircut",
+        "word-trim",
+        "word-fringe",
+        "word-curl",
+        "word-curly",
+        "word-straightener",
+        "word-manicure",
+        "word-pedicure",
+        "word-daycare",
+        "word-childcare",
+        "word-babysitter",
+        "word-nursery",
+        "word-nanny",
+        "word-toddler",
+        "word-infant",
+        "word-guardian"
+      ]
+    },
+    {
+      "id": "course-group-scenario-social-day",
+      "topicId": "social",
+      "title": "人际关系与礼貌表达",
+      "theme": "social",
+      "unitIds": [
+        "unit-scenario-social-first",
+        "unit-scenario-social-second",
+        "unit-scenario-social-third",
+        "unit-scenario-social-day"
+      ],
+      "wordIds": [
+        "word-acquaintance",
+        "word-companion",
+        "word-friendship",
+        "word-gratitude",
+        "word-considerate",
+        "word-respectful",
+        "word-reliable",
+        "word-dependable",
+        "word-generous",
+        "word-selfish",
+        "word-awkward",
+        "word-embarrass",
+        "word-embarrassment",
+        "word-sincere",
+        "word-sincerity",
+        "word-modest",
+        "word-jealous",
+        "word-jealousy",
+        "word-gossip",
+        "word-rumour",
+        "word-farewell",
+        "word-reunion",
+        "word-anniversary",
+        "word-sympathy",
+        "word-forgive"
+      ]
+    },
+    {
+      "id": "course-group-scenario-leisure-day",
+      "topicId": "leisure",
+      "title": "书影音与音乐活动",
+      "theme": "leisure",
+      "unitIds": [
+        "unit-scenario-leisure-first",
+        "unit-scenario-leisure-second",
+        "unit-scenario-leisure-third",
+        "unit-scenario-leisure-day"
+      ],
+      "wordIds": [
+        "word-podcast",
+        "word-documentary",
+        "word-comedy",
+        "word-thriller",
+        "word-novel",
+        "word-fiction",
+        "word-nonfiction",
+        "word-poetry",
+        "word-poet",
+        "word-author",
+        "word-audience",
+        "word-episode",
+        "word-series",
+        "word-sequel",
+        "word-trailer",
+        "word-subtitle",
+        "word-playlist",
+        "word-membership",
+        "word-acoustic",
+        "word-orchestra",
+        "word-violin",
+        "word-cello",
+        "word-flute",
+        "word-melody",
+        "word-rhythm"
+      ]
+    },
+    {
+      "id": "course-group-scenario-communication-day",
+      "topicId": "communication",
+      "title": "清楚沟通与表达意见",
+      "theme": "communication",
+      "unitIds": [
+        "unit-scenario-communication-first",
+        "unit-scenario-communication-second",
+        "unit-scenario-communication-third",
+        "unit-scenario-communication-day"
+      ],
+      "wordIds": [
+        "word-enquire",
+        "word-intent",
+        "word-intention",
+        "word-doubtful",
+        "word-skeptical",
+        "word-confident",
+        "word-confidence",
+        "word-hesitant",
+        "word-hesitation",
+        "word-interrupt",
+        "word-interruption",
+        "word-misunderstand",
+        "word-misunderstanding",
+        "word-misinterpret",
+        "word-disagreement",
+        "word-conflict",
+        "word-approval",
+        "word-disapproval",
+        "word-encourage",
+        "word-encouragement",
+        "word-criticism",
+        "word-criticize",
+        "word-praise",
+        "word-assertive",
+        "word-assertiveness"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "assessment-settling",
+      "title": "居家安顿与道路出行",
+      "number": 1,
+      "groups": [
+        "course-group-scenario-renting-day",
+        "course-group-scenario-laundry-day",
+        "course-group-scenario-home-day",
+        "course-group-scenario-road-day"
+      ],
+      "unitIds": [
+        "unit-scenario-renting-first",
+        "unit-scenario-renting-second",
+        "unit-scenario-renting-third",
+        "unit-scenario-renting-day",
+        "unit-scenario-laundry-first",
+        "unit-scenario-laundry-second",
+        "unit-scenario-laundry-third",
+        "unit-scenario-laundry-day",
+        "unit-scenario-home-first",
+        "unit-scenario-home-second",
+        "unit-scenario-home-third",
+        "unit-scenario-home-day",
+        "unit-scenario-road-first",
+        "unit-scenario-road-second",
+        "unit-scenario-road-third",
+        "unit-scenario-road-day"
+      ],
+      "wordCount": 100,
+      "questionCount": 10,
+      "questions": [
+        {
+          "id": "assessment-settling-q1",
+          "optionIds": ["assessment-settling-q1-o1", "assessment-settling-q1-o2", "assessment-settling-q1-o3"]
+        },
+        {
+          "id": "assessment-settling-q2",
+          "optionIds": ["assessment-settling-q2-o2", "assessment-settling-q2-o3", "assessment-settling-q2-o1"]
+        },
+        {
+          "id": "assessment-settling-q3",
+          "optionIds": ["assessment-settling-q3-o3", "assessment-settling-q3-o1", "assessment-settling-q3-o2"]
+        },
+        {
+          "id": "assessment-settling-q4",
+          "optionIds": ["assessment-settling-q4-o1", "assessment-settling-q4-o2", "assessment-settling-q4-o3"]
+        },
+        {
+          "id": "assessment-settling-q5",
+          "optionIds": ["assessment-settling-q5-o2", "assessment-settling-q5-o3", "assessment-settling-q5-o1"]
+        },
+        {
+          "id": "assessment-settling-q6",
+          "optionIds": ["assessment-settling-q6-o3", "assessment-settling-q6-o1", "assessment-settling-q6-o2"]
+        },
+        {
+          "id": "assessment-settling-q7",
+          "optionIds": ["assessment-settling-q7-o1", "assessment-settling-q7-o2", "assessment-settling-q7-o3"]
+        },
+        {
+          "id": "assessment-settling-q8",
+          "optionIds": ["assessment-settling-q8-o2", "assessment-settling-q8-o3", "assessment-settling-q8-o1"]
+        },
+        {
+          "id": "assessment-settling-q9",
+          "optionIds": ["assessment-settling-q9-o3", "assessment-settling-q9-o1", "assessment-settling-q9-o2"]
+        },
+        {
+          "id": "assessment-settling-q10",
+          "optionIds": [
+            "assessment-settling-q10-o1",
+            "assessment-settling-q10-o2",
+            "assessment-settling-q10-o3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assessment-digital-services",
+      "title": "出行变动与数字服务",
+      "number": 2,
+      "groups": [
+        "course-group-scenario-airtravel-day",
+        "course-group-scenario-shopping-day",
+        "course-group-scenario-banking-day",
+        "course-group-scenario-digital-day"
+      ],
+      "unitIds": [
+        "unit-scenario-airtravel-first",
+        "unit-scenario-airtravel-second",
+        "unit-scenario-airtravel-third",
+        "unit-scenario-airtravel-day",
+        "unit-scenario-shopping-first",
+        "unit-scenario-shopping-second",
+        "unit-scenario-shopping-third",
+        "unit-scenario-shopping-day",
+        "unit-scenario-banking-first",
+        "unit-scenario-banking-second",
+        "unit-scenario-banking-third",
+        "unit-scenario-banking-day",
+        "unit-scenario-digital-first",
+        "unit-scenario-digital-second",
+        "unit-scenario-digital-third",
+        "unit-scenario-digital-day"
+      ],
+      "wordCount": 100,
+      "questionCount": 10,
+      "questions": [
+        {
+          "id": "assessment-digital-services-q1",
+          "optionIds": [
+            "assessment-digital-services-q1-o1",
+            "assessment-digital-services-q1-o2",
+            "assessment-digital-services-q1-o3"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q2",
+          "optionIds": [
+            "assessment-digital-services-q2-o2",
+            "assessment-digital-services-q2-o3",
+            "assessment-digital-services-q2-o1"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q3",
+          "optionIds": [
+            "assessment-digital-services-q3-o3",
+            "assessment-digital-services-q3-o1",
+            "assessment-digital-services-q3-o2"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q4",
+          "optionIds": [
+            "assessment-digital-services-q4-o1",
+            "assessment-digital-services-q4-o2",
+            "assessment-digital-services-q4-o3"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q5",
+          "optionIds": [
+            "assessment-digital-services-q5-o2",
+            "assessment-digital-services-q5-o3",
+            "assessment-digital-services-q5-o1"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q6",
+          "optionIds": [
+            "assessment-digital-services-q6-o3",
+            "assessment-digital-services-q6-o1",
+            "assessment-digital-services-q6-o2"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q7",
+          "optionIds": [
+            "assessment-digital-services-q7-o1",
+            "assessment-digital-services-q7-o2",
+            "assessment-digital-services-q7-o3"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q8",
+          "optionIds": [
+            "assessment-digital-services-q8-o2",
+            "assessment-digital-services-q8-o3",
+            "assessment-digital-services-q8-o1"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q9",
+          "optionIds": [
+            "assessment-digital-services-q9-o3",
+            "assessment-digital-services-q9-o1",
+            "assessment-digital-services-q9-o2"
+          ]
+        },
+        {
+          "id": "assessment-digital-services-q10",
+          "optionIds": [
+            "assessment-digital-services-q10-o1",
+            "assessment-digital-services-q10-o2",
+            "assessment-digital-services-q10-o3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assessment-health-food",
+      "title": "健康沟通与饮食",
+      "number": 3,
+      "groups": [
+        "course-group-scenario-clinic-day",
+        "course-group-scenario-wellbeing-day",
+        "course-group-scenario-food-day",
+        "course-group-scenario-cooking-day"
+      ],
+      "unitIds": [
+        "unit-scenario-clinic-first",
+        "unit-scenario-clinic-second",
+        "unit-scenario-clinic-third",
+        "unit-scenario-clinic-day",
+        "unit-scenario-wellbeing-first",
+        "unit-scenario-wellbeing-second",
+        "unit-scenario-wellbeing-third",
+        "unit-scenario-wellbeing-day",
+        "unit-scenario-food-first",
+        "unit-scenario-food-second",
+        "unit-scenario-food-third",
+        "unit-scenario-food-day",
+        "unit-scenario-cooking-first",
+        "unit-scenario-cooking-second",
+        "unit-scenario-cooking-third",
+        "unit-scenario-cooking-day"
+      ],
+      "wordCount": 100,
+      "questionCount": 10,
+      "questions": [
+        {
+          "id": "assessment-health-food-q1",
+          "optionIds": [
+            "assessment-health-food-q1-o1",
+            "assessment-health-food-q1-o2",
+            "assessment-health-food-q1-o3"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q2",
+          "optionIds": [
+            "assessment-health-food-q2-o2",
+            "assessment-health-food-q2-o3",
+            "assessment-health-food-q2-o1"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q3",
+          "optionIds": [
+            "assessment-health-food-q3-o3",
+            "assessment-health-food-q3-o1",
+            "assessment-health-food-q3-o2"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q4",
+          "optionIds": [
+            "assessment-health-food-q4-o1",
+            "assessment-health-food-q4-o2",
+            "assessment-health-food-q4-o3"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q5",
+          "optionIds": [
+            "assessment-health-food-q5-o2",
+            "assessment-health-food-q5-o3",
+            "assessment-health-food-q5-o1"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q6",
+          "optionIds": [
+            "assessment-health-food-q6-o3",
+            "assessment-health-food-q6-o1",
+            "assessment-health-food-q6-o2"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q7",
+          "optionIds": [
+            "assessment-health-food-q7-o1",
+            "assessment-health-food-q7-o2",
+            "assessment-health-food-q7-o3"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q8",
+          "optionIds": [
+            "assessment-health-food-q8-o2",
+            "assessment-health-food-q8-o3",
+            "assessment-health-food-q8-o1"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q9",
+          "optionIds": [
+            "assessment-health-food-q9-o3",
+            "assessment-health-food-q9-o1",
+            "assessment-health-food-q9-o2"
+          ]
+        },
+        {
+          "id": "assessment-health-food-q10",
+          "optionIds": [
+            "assessment-health-food-q10-o1",
+            "assessment-health-food-q10-o2",
+            "assessment-health-food-q10-o3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assessment-study-outdoors",
+      "title": "户外环保与学习工作",
+      "number": 4,
+      "groups": [
+        "course-group-scenario-outdoors-day",
+        "course-group-scenario-environment-day",
+        "course-group-scenario-education-day",
+        "course-group-scenario-jobsearch-day"
+      ],
+      "unitIds": [
+        "unit-scenario-outdoors-first",
+        "unit-scenario-outdoors-second",
+        "unit-scenario-outdoors-third",
+        "unit-scenario-outdoors-day",
+        "unit-scenario-environment-first",
+        "unit-scenario-environment-second",
+        "unit-scenario-environment-third",
+        "unit-scenario-environment-day",
+        "unit-scenario-education-first",
+        "unit-scenario-education-second",
+        "unit-scenario-education-third",
+        "unit-scenario-education-day",
+        "unit-scenario-jobsearch-first",
+        "unit-scenario-jobsearch-second",
+        "unit-scenario-jobsearch-third",
+        "unit-scenario-jobsearch-day"
+      ],
+      "wordCount": 100,
+      "questionCount": 10,
+      "questions": [
+        {
+          "id": "assessment-study-outdoors-q1",
+          "optionIds": [
+            "assessment-study-outdoors-q1-o1",
+            "assessment-study-outdoors-q1-o2",
+            "assessment-study-outdoors-q1-o3"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q2",
+          "optionIds": [
+            "assessment-study-outdoors-q2-o2",
+            "assessment-study-outdoors-q2-o3",
+            "assessment-study-outdoors-q2-o1"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q3",
+          "optionIds": [
+            "assessment-study-outdoors-q3-o3",
+            "assessment-study-outdoors-q3-o1",
+            "assessment-study-outdoors-q3-o2"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q4",
+          "optionIds": [
+            "assessment-study-outdoors-q4-o1",
+            "assessment-study-outdoors-q4-o2",
+            "assessment-study-outdoors-q4-o3"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q5",
+          "optionIds": [
+            "assessment-study-outdoors-q5-o2",
+            "assessment-study-outdoors-q5-o3",
+            "assessment-study-outdoors-q5-o1"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q6",
+          "optionIds": [
+            "assessment-study-outdoors-q6-o3",
+            "assessment-study-outdoors-q6-o1",
+            "assessment-study-outdoors-q6-o2"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q7",
+          "optionIds": [
+            "assessment-study-outdoors-q7-o1",
+            "assessment-study-outdoors-q7-o2",
+            "assessment-study-outdoors-q7-o3"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q8",
+          "optionIds": [
+            "assessment-study-outdoors-q8-o2",
+            "assessment-study-outdoors-q8-o3",
+            "assessment-study-outdoors-q8-o1"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q9",
+          "optionIds": [
+            "assessment-study-outdoors-q9-o3",
+            "assessment-study-outdoors-q9-o1",
+            "assessment-study-outdoors-q9-o2"
+          ]
+        },
+        {
+          "id": "assessment-study-outdoors-q10",
+          "optionIds": [
+            "assessment-study-outdoors-q10-o1",
+            "assessment-study-outdoors-q10-o2",
+            "assessment-study-outdoors-q10-o3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assessment-community-expression",
+      "title": "社区生活与人际表达",
+      "number": 5,
+      "groups": [
+        "course-group-scenario-services-day",
+        "course-group-scenario-social-day",
+        "course-group-scenario-leisure-day",
+        "course-group-scenario-communication-day"
+      ],
+      "unitIds": [
+        "unit-scenario-services-first",
+        "unit-scenario-services-second",
+        "unit-scenario-services-third",
+        "unit-scenario-services-day",
+        "unit-scenario-social-first",
+        "unit-scenario-social-second",
+        "unit-scenario-social-third",
+        "unit-scenario-social-day",
+        "unit-scenario-leisure-first",
+        "unit-scenario-leisure-second",
+        "unit-scenario-leisure-third",
+        "unit-scenario-leisure-day",
+        "unit-scenario-communication-first",
+        "unit-scenario-communication-second",
+        "unit-scenario-communication-third",
+        "unit-scenario-communication-day"
+      ],
+      "wordCount": 100,
+      "questionCount": 10,
+      "questions": [
+        {
+          "id": "assessment-community-expression-q1",
+          "optionIds": [
+            "assessment-community-expression-q1-o1",
+            "assessment-community-expression-q1-o2",
+            "assessment-community-expression-q1-o3"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q2",
+          "optionIds": [
+            "assessment-community-expression-q2-o2",
+            "assessment-community-expression-q2-o3",
+            "assessment-community-expression-q2-o1"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q3",
+          "optionIds": [
+            "assessment-community-expression-q3-o3",
+            "assessment-community-expression-q3-o1",
+            "assessment-community-expression-q3-o2"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q4",
+          "optionIds": [
+            "assessment-community-expression-q4-o1",
+            "assessment-community-expression-q4-o2",
+            "assessment-community-expression-q4-o3"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q5",
+          "optionIds": [
+            "assessment-community-expression-q5-o2",
+            "assessment-community-expression-q5-o3",
+            "assessment-community-expression-q5-o1"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q6",
+          "optionIds": [
+            "assessment-community-expression-q6-o3",
+            "assessment-community-expression-q6-o1",
+            "assessment-community-expression-q6-o2"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q7",
+          "optionIds": [
+            "assessment-community-expression-q7-o1",
+            "assessment-community-expression-q7-o2",
+            "assessment-community-expression-q7-o3"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q8",
+          "optionIds": [
+            "assessment-community-expression-q8-o2",
+            "assessment-community-expression-q8-o3",
+            "assessment-community-expression-q8-o1"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q9",
+          "optionIds": [
+            "assessment-community-expression-q9-o3",
+            "assessment-community-expression-q9-o1",
+            "assessment-community-expression-q9-o2"
+          ]
+        },
+        {
+          "id": "assessment-community-expression-q10",
+          "optionIds": [
+            "assessment-community-expression-q10-o1",
+            "assessment-community-expression-q10-o2",
+            "assessment-community-expression-q10-o3"
+          ]
+        }
+      ]
+    }
+  ]
+}

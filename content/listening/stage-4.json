@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 4,
+  "tracks": [
+    {
+      "id": "listening-outdoors",
+      "title": "调整雨天步道",
+      "groupTitle": "露营徒步与户外活动",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-outdoors-day",
+      "lines": [
+        {
+          "speaker": "游客",
+          "english": "Is the trail to the waterfall open today?",
+          "translation": "今天去瀑布的步道开放吗？"
+        },
+        {
+          "speaker": "管理员",
+          "english": "The upper trail is closed because of heavy rain.",
+          "translation": "上方步道因大雨关闭了。"
+        },
+        {
+          "speaker": "游客",
+          "english": "Is there another route we can take?",
+          "translation": "我们还有其他路线可以走吗？"
+        },
+        {
+          "speaker": "管理员",
+          "english": "Take the lower trail beside the lake. Turn back before the wooden bridge.",
+          "translation": "走湖边的下方步道。到木桥之前就折返。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-outdoors-q1",
+          "question": "哪条步道关闭了？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "上方步道"
+            },
+            {
+              "id": "option-2",
+              "label": "湖边下方步道"
+            },
+            {
+              "id": "option-3",
+              "label": "所有步道"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：上方步道因大雨关闭了。"
+        },
+        {
+          "id": "listening-outdoors-q2",
+          "question": "为什么关闭？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "门票售完"
+            },
+            {
+              "id": "option-2",
+              "label": "下了大雨"
+            },
+            {
+              "id": "option-3",
+              "label": "木桥太远"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：上方步道因大雨关闭了。"
+        },
+        {
+          "id": "listening-outdoors-q3",
+          "question": "何时需要折返？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "过木桥以后"
+            },
+            {
+              "id": "option-2",
+              "label": "到瀑布以后"
+            },
+            {
+              "id": "option-3",
+              "label": "到木桥之前"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：走湖边的下方步道。到木桥之前就折返。"
+        }
+      ]
+    },
+    {
+      "id": "listening-environment",
+      "title": "分类回收容器",
+      "groupTitle": "环保选择与自然保护",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-environment-day",
+      "lines": [
+        {
+          "speaker": "居民",
+          "english": "Can this glass jar go in the recycling bin?",
+          "translation": "这个玻璃罐能放进回收箱吗？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "Yes. Rinse it first and remove the lid.",
+          "translation": "可以。先冲洗，并取下盖子。"
+        },
+        {
+          "speaker": "居民",
+          "english": "Which bin should I use for the lid?",
+          "translation": "盖子应该放进哪个箱子？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "The lid is metal. Put it in the blue bin, not the glass bin.",
+          "translation": "盖子是金属的。放进蓝色箱子，不要放进玻璃回收箱。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-environment-q1",
+          "question": "玻璃罐回收前要做什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "打碎并包在纸里"
+            },
+            {
+              "id": "option-2",
+              "label": "冲洗并取下盖子"
+            },
+            {
+              "id": "option-3",
+              "label": "灌满水"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。先冲洗，并取下盖子。"
+        },
+        {
+          "id": "listening-environment-q2",
+          "question": "盖子是什么材质？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "玻璃"
+            },
+            {
+              "id": "option-2",
+              "label": "纸"
+            },
+            {
+              "id": "option-3",
+              "label": "金属"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：盖子是金属的。放进蓝色箱子，不要放进玻璃回收箱。"
+        },
+        {
+          "id": "listening-environment-q3",
+          "question": "盖子放在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "蓝色箱子"
+            },
+            {
+              "id": "option-2",
+              "label": "玻璃回收箱"
+            },
+            {
+              "id": "option-3",
+              "label": "厨房水槽"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：盖子是金属的。放进蓝色箱子，不要放进玻璃回收箱。"
+        }
+      ]
+    },
+    {
+      "id": "listening-education",
+      "title": "调整课程报名",
+      "groupTitle": "课程报名与学习任务",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-education-day",
+      "lines": [
+        {
+          "speaker": "学员",
+          "english": "I would like to enrol in the evening English course.",
+          "translation": "我想报名晚上的英语课。"
+        },
+        {
+          "speaker": "老师",
+          "english": "There are classes on Tuesdays and Thursdays, from seven to eight.",
+          "translation": "周二和周四有课，时间是七点到八点。"
+        },
+        {
+          "speaker": "学员",
+          "english": "I cannot attend on Thursdays. Is there another option?",
+          "translation": "我周四不能参加。还有其他选择吗？"
+        },
+        {
+          "speaker": "老师",
+          "english": "You can take the Saturday morning course instead. It starts at nine.",
+          "translation": "你可以改上周六上午的课程，九点开始。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-education-q1",
+          "question": "晚间课安排在哪两天？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周一和周三"
+            },
+            {
+              "id": "option-2",
+              "label": "周六和周日"
+            },
+            {
+              "id": "option-3",
+              "label": "周二和周四"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：周二和周四有课，时间是七点到八点。"
+        },
+        {
+          "id": "listening-education-q2",
+          "question": "学员哪天不能参加？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四"
+            },
+            {
+              "id": "option-2",
+              "label": "周二"
+            },
+            {
+              "id": "option-3",
+              "label": "周六"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：我周四不能参加。还有其他选择吗？"
+        },
+        {
+          "id": "listening-education-q3",
+          "question": "替代课程何时开始？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四晚上九点"
+            },
+            {
+              "id": "option-2",
+              "label": "周六上午九点"
+            },
+            {
+              "id": "option-3",
+              "label": "周日中午十二点"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：你可以改上周六上午的课程，九点开始。"
+        }
+      ]
+    },
+    {
+      "id": "listening-jobsearch",
+      "title": "确认面试安排",
+      "groupTitle": "求职面试与职业选择",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-jobsearch-day",
+      "lines": [
+        {
+          "speaker": "应聘者",
+          "english": "Thank you for inviting me to an interview. Where should I go?",
+          "translation": "谢谢邀请我面试。我应该去哪里？"
+        },
+        {
+          "speaker": "招聘人员",
+          "english": "Come to our office on the second floor at ten on Friday.",
+          "translation": "周五十点来我们二楼的办公室。"
+        },
+        {
+          "speaker": "应聘者",
+          "english": "Should I bring a printed copy of my CV?",
+          "translation": "我要带一份打印的简历吗？"
+        },
+        {
+          "speaker": "招聘人员",
+          "english": "Yes, and please prepare a short example of your teamwork experience.",
+          "translation": "是的，还请准备一个简短的团队合作经历例子。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-jobsearch-q1",
+          "question": "面试在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "二楼办公室"
+            },
+            {
+              "id": "option-2",
+              "label": "一楼餐厅"
+            },
+            {
+              "id": "option-3",
+              "label": "网上聊天室"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：周五十点来我们二楼的办公室。"
+        },
+        {
+          "id": "listening-jobsearch-q2",
+          "question": "面试时间是什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四两点"
+            },
+            {
+              "id": "option-2",
+              "label": "周五十点"
+            },
+            {
+              "id": "option-3",
+              "label": "周六九点"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：周五十点来我们二楼的办公室。"
+        },
+        {
+          "id": "listening-jobsearch-q3",
+          "question": "除简历外还要准备什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "银行账户密码"
+            },
+            {
+              "id": "option-2",
+              "label": "一份购物清单"
+            },
+            {
+              "id": "option-3",
+              "label": "团队合作经历例子"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：是的，还请准备一个简短的团队合作经历例子。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-rooms-and-furnishings",
+  "type": "teaching",
+  "title": "认房间用品和空间，再问小毯或靠垫",
+  "description": "读虚构房间图的地毯、窗帘、小毯、靠垫、家具、装饰物、角落、区域、空间和车库，再问小毯或靠垫的位置。",
+  "contextDefaults": { "item": null },
+  "words": [
+    {
+      "id": "word-carpet",
+      "english": "carpet",
+      "translation": "地毯（常指整铺地毯）",
+      "example": "The room has a carpet and curtains.",
+      "exampleTranslation": "房间有地毯和窗帘。"
+    },
+    {
+      "id": "word-curtain",
+      "english": "curtain",
+      "translation": "窗帘",
+      "example": "The room has a carpet and curtains.",
+      "exampleTranslation": "房间有地毯和窗帘。"
+    },
+    {
+      "id": "word-rug",
+      "english": "rug",
+      "translation": "小地毯；块毯",
+      "example": "The rug is under the table. The cushion is on the sofa. I want to find the rug. Where is the rug? Where can I find the rug? Could you tell me where the rug is? Can you tell me where the rug is?",
+      "exampleTranslation": "小毯在桌下；靠垫在沙发上。 我想找到小地毯。 小地毯在哪里？ 小地毯在哪里？ 小地毯在哪里？ 小地毯在哪里？"
+    },
+    {
+      "id": "word-cushion",
+      "english": "cushion",
+      "translation": "坐垫；靠垫",
+      "example": "The rug is under the table. The cushion is on the sofa. I want to find the cushion. Where is the cushion? Where can I find the cushion? Could you tell me where the cushion is? Can you tell me where the cushion is?",
+      "exampleTranslation": "小毯在桌下；靠垫在沙发上。 我想找到靠垫。 靠垫在哪里？ 靠垫在哪里？ 靠垫在哪里？ 靠垫在哪里？"
+    },
+    {
+      "id": "word-furniture",
+      "english": "furniture",
+      "translation": "家具（不可数）",
+      "example": "The room has furniture and a decoration.",
+      "exampleTranslation": "房间有家具和一件装饰物。"
+    },
+    {
+      "id": "word-decoration",
+      "english": "decoration",
+      "translation": "装饰；装饰物",
+      "example": "The room has furniture and a decoration.",
+      "exampleTranslation": "房间有家具和一件装饰物。"
+    },
+    {
+      "id": "word-corner",
+      "english": "corner",
+      "translation": "角落",
+      "example": "This corner is a reading area.",
+      "exampleTranslation": "这个角落是阅读区。"
+    },
+    {
+      "id": "word-area",
+      "english": "area",
+      "translation": "区域",
+      "example": "This corner is a reading area.",
+      "exampleTranslation": "这个角落是阅读区。"
+    },
+    {
+      "id": "word-space",
+      "english": "space",
+      "translation": "空间",
+      "example": "The garage has space for a car.",
+      "exampleTranslation": "车库有停一辆汽车的空间。"
+    },
+    {
+      "id": "word-garage",
+      "english": "garage",
+      "translation": "车库",
+      "example": "The garage has space for a car.",
+      "exampleTranslation": "车库有停一辆汽车的空间。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "The room has a carpet and curtains. The room has furniture and a decoration.",
+      "exampleTranslation": "房间有地毯和窗帘。 房间有家具和一件装饰物。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The room has a carpet and curtains. The room has furniture and a decoration. The garage has space for a car.",
+      "exampleTranslation": "房间有地毯和窗帘。 房间有家具和一件装饰物。 车库有停一辆汽车的空间。"
+    },
+    {
+      "id": "word-under",
+      "english": "under",
+      "translation": "在……下面",
+      "example": "The rug is under the table. The cushion is on the sofa.",
+      "exampleTranslation": "小毯在桌下；靠垫在沙发上。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The rug is under the table. The cushion is on the sofa.",
+      "exampleTranslation": "小毯在桌下；靠垫在沙发上。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The rug is under the table. The cushion is on the sofa.",
+      "exampleTranslation": "小毯在桌下；靠垫在沙发上。"
+    },
+    {
+      "id": "word-sofa",
+      "english": "sofa",
+      "translation": "沙发",
+      "example": "The rug is under the table. The cushion is on the sofa.",
+      "exampleTranslation": "小毯在桌下；靠垫在沙发上。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "The room has furniture and a decoration. This corner is a reading area. The garage has space for a car.",
+      "exampleTranslation": "房间有家具和一件装饰物。 这个角落是阅读区。 车库有停一辆汽车的空间。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "This corner is a reading area.",
+      "exampleTranslation": "这个角落是阅读区。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "This corner is a reading area.",
+      "exampleTranslation": "这个角落是阅读区。"
+    },
+    {
+      "id": "word-for",
+      "english": "for",
+      "translation": "为；给；为了",
+      "example": "The garage has space for a car.",
+      "exampleTranslation": "车库有停一辆汽车的空间。"
+    },
+    {
+      "id": "word-car",
+      "english": "car",
+      "translation": "汽车",
+      "example": "The garage has space for a car.",
+      "exampleTranslation": "车库有停一辆汽车的空间。"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to find the rug. I want to find the cushion.",
+      "exampleTranslation": "我想找到小地毯。 我想找到靠垫。"
+    },
+    {
+      "id": "word-find",
+      "english": "find",
+      "translation": "找到",
+      "example": "I want to find the rug. I want to find the cushion.",
+      "exampleTranslation": "我想找到小地毯。 我想找到靠垫。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the rug? Where is the cushion?",
+      "exampleTranslation": "小地毯在哪里？ 靠垫在哪里？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-rooms-and-furnishings-1",
+      "title": "地毯窗帘、小毯和靠垫",
+      "wordIds": [
+        "word-carpet",
+        "word-curtain",
+        "word-rug",
+        "word-cushion",
+        "word-furniture",
+        "word-decoration",
+        "word-corner",
+        "word-area"
+      ]
+    },
+    {
+      "id": "group-rooms-and-furnishings-2",
+      "title": "家具装饰与阅读区域",
+      "wordIds": [
+        "word-space",
+        "word-garage",
+        "word-room",
+        "word-have",
+        "word-under",
+        "word-table",
+        "word-on",
+        "word-sofa"
+      ]
+    },
+    {
+      "id": "group-rooms-and-furnishings-3",
+      "title": "空间车库与完整位置问句",
+      "wordIds": [
+        "word-a",
+        "word-this",
+        "word-read",
+        "word-for",
+        "word-car",
+        "word-want",
+        "word-find",
+        "word-where"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "item",
+      "title": "本次询问位置的模拟用品",
+      "values": { "rug": "询问小地毯的位置", "cushion": "询问靠垫的位置" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-rooms-and-furnishings-teach-1",
+      "kind": "teach",
+      "title": "地毯窗帘、小毯和靠垫",
+      "prompt": "carpet 是本图较大整铺地毯，rug 是小块地毯；窗帘常用复数 curtains。",
+      "requiresWordIds": [],
+      "groupId": "group-rooms-and-furnishings-1"
+    },
+    {
+      "id": "unit-rooms-and-furnishings-teach-2",
+      "kind": "teach",
+      "title": "家具装饰与阅读区域",
+      "prompt": "furniture 是不可数家具，a decoration 是一件装饰物；corner / area 分别是角落/区域。",
+      "requiresWordIds": [],
+      "groupId": "group-rooms-and-furnishings-2"
+    },
+    {
+      "id": "unit-rooms-and-furnishings-teach-3",
+      "kind": "teach",
+      "title": "空间车库与完整位置问句",
+      "prompt": "space 在这里是空间。先看完整位置问句，后面的回答只沿用给定图。",
+      "requiresWordIds": [],
+      "groupId": "group-rooms-and-furnishings-3"
+    },
+    {
+      "id": "unit-rooms-and-furnishings-carpet-curtain",
+      "kind": "recognize",
+      "title": "读地毯与窗帘",
+      "prompt": "房间图A给定整铺地毯和窗帘。curtains 是 curtain 的常见复数。",
+      "requiresWordIds": [
+        "word-room",
+        "word-have",
+        "word-carpet",
+        "word-curtain",
+        "word-rug",
+        "word-cushion"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The room has a carpet and curtains.",
+      "lineTranslation": "房间有地毯和窗帘。",
+      "options": [
+        {
+          "id": "rooms-and-furnishings-carpet-curtain-match",
+          "english": "The room has a carpet and curtains.",
+          "translation": "房间有地毯和窗帘。",
+          "wordIds": ["word-room", "word-have", "word-carpet", "word-curtain"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：房间有地毯和窗帘。"
+        },
+        {
+          "id": "rooms-and-furnishings-carpet-curtain-other",
+          "english": "The room has a rug and cushions.",
+          "translation": "房间有小地毯和靠垫。",
+          "wordIds": ["word-room", "word-have", "word-rug", "word-cushion"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“房间有地毯和窗帘。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-rug-cushion",
+      "kind": "recognize",
+      "title": "看小毯和靠垫的固定位置",
+      "prompt": "房间图B明确小毯在桌下，靠垫在沙发上；后面的询问仍沿用这张图。",
+      "requiresWordIds": ["word-rug", "word-under", "word-table", "word-cushion", "word-on", "word-sofa"],
+      "speaker": "模拟资料卡",
+      "line": "The rug is under the table. The cushion is on the sofa.",
+      "lineTranslation": "小毯在桌下；靠垫在沙发上。",
+      "options": [
+        {
+          "id": "rooms-and-furnishings-rug-cushion-match",
+          "english": "The rug is under the table. The cushion is on the sofa.",
+          "translation": "小毯在桌下；靠垫在沙发上。",
+          "wordIds": ["word-rug", "word-under", "word-table", "word-cushion", "word-on", "word-sofa"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：小毯在桌下；靠垫在沙发上。"
+        },
+        {
+          "id": "rooms-and-furnishings-rug-cushion-other",
+          "english": "The rug is on the sofa. The cushion is under the table.",
+          "translation": "小毯在沙发上；靠垫在桌下。",
+          "wordIds": ["word-rug", "word-on", "word-sofa", "word-cushion", "word-under", "word-table"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“小毯在桌下；靠垫在沙发上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-furniture-decoration",
+      "kind": "recognize",
+      "title": "分清家具和装饰物",
+      "prompt": "房间图C有家具和一件装饰物。furniture 在此不可数，不使用 a furniture 或 furnitures。",
+      "requiresWordIds": [
+        "word-room",
+        "word-have",
+        "word-furniture",
+        "word-a",
+        "word-decoration",
+        "word-curtain",
+        "word-carpet"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The room has furniture and a decoration.",
+      "lineTranslation": "房间有家具和一件装饰物。",
+      "options": [
+        {
+          "id": "rooms-and-furnishings-furniture-decoration-match",
+          "english": "The room has furniture and a decoration.",
+          "translation": "房间有家具和一件装饰物。",
+          "wordIds": ["word-room", "word-have", "word-furniture", "word-a", "word-decoration"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：房间有家具和一件装饰物。"
+        },
+        {
+          "id": "rooms-and-furnishings-furniture-decoration-other",
+          "english": "The room has curtains and a carpet.",
+          "translation": "房间有窗帘和地毯。",
+          "wordIds": ["word-room", "word-have", "word-curtain", "word-a", "word-carpet"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“房间有家具和一件装饰物。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-corner-area",
+      "kind": "recognize",
+      "title": "读角落里的阅读区",
+      "prompt": "图D把房间角落标为阅读区。corner 是角落，area 是一片区域。",
+      "requiresWordIds": ["word-this", "word-corner", "word-a", "word-read", "word-area", "word-garage"],
+      "speaker": "模拟资料卡",
+      "line": "This corner is a reading area.",
+      "lineTranslation": "这个角落是阅读区。",
+      "options": [
+        {
+          "id": "rooms-and-furnishings-corner-area-match",
+          "english": "This corner is a reading area.",
+          "translation": "这个角落是阅读区。",
+          "wordIds": ["word-this", "word-corner", "word-a", "word-read", "word-area"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这个角落是阅读区。"
+        },
+        {
+          "id": "rooms-and-furnishings-corner-area-other",
+          "english": "This corner is a garage.",
+          "translation": "这个角落是车库。",
+          "wordIds": ["word-this", "word-corner", "word-a", "word-garage"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这个角落是阅读区。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-garage-space",
+      "kind": "recognize",
+      "title": "读车库里的空间",
+      "prompt": "图E明确车库有放一辆车的空间；不要求测量面积或推算能停几辆。",
+      "requiresWordIds": [
+        "word-garage",
+        "word-have",
+        "word-space",
+        "word-for",
+        "word-a",
+        "word-car",
+        "word-furniture"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The garage has space for a car.",
+      "lineTranslation": "车库有停一辆汽车的空间。",
+      "options": [
+        {
+          "id": "rooms-and-furnishings-garage-space-match",
+          "english": "The garage has space for a car.",
+          "translation": "车库有停一辆汽车的空间。",
+          "wordIds": ["word-garage", "word-have", "word-space", "word-for", "word-a", "word-car"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：车库有停一辆汽车的空间。"
+        },
+        {
+          "id": "rooms-and-furnishings-garage-space-other",
+          "english": "The garage has furniture.",
+          "translation": "车库里有家具。",
+          "wordIds": ["word-garage", "word-have", "word-furniture"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“车库有停一辆汽车的空间。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-order-space",
+      "kind": "order",
+      "title": "拼出车库空间的整句",
+      "prompt": "沿用车库图的明确说明拼句。",
+      "requiresWordIds": ["word-garage", "word-have", "word-space", "word-for", "word-a", "word-car"],
+      "tokens": ["The garage", "has space", "for a car"],
+      "options": [
+        {
+          "id": "rooms-and-furnishings-order-space-sentence",
+          "english": "The garage has space for a car.",
+          "translation": "车库有停一辆汽车的空间。",
+          "wordIds": ["word-garage", "word-have", "word-space", "word-for", "word-a", "word-car"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：车库有停一辆汽车的空间。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-choose-item",
+      "kind": "choice",
+      "title": "选本次要问位置的用品",
+      "prompt": "选择房间图B的小地毯或靠垫，下一页向展示员问它在哪里。",
+      "requiresWordIds": ["word-want", "word-find", "word-rug", "word-cushion"],
+      "speaker": "模拟房间展示员",
+      "line": "Would you like to find the rug or the cushion?",
+      "lineTranslation": "你想找小地毯还是靠垫？",
+      "clarification": {
+        "english": "Is this the same room picture?",
+        "translation": "这是同一张房间图吗？",
+        "reply": "Yes. The rug and cushion are in room picture B.",
+        "replyTranslation": "是的，小地毯和靠垫都在房间图B。"
+      },
+      "options": [
+        {
+          "id": "rooms-and-furnishings-choose-item-rug",
+          "english": "I want to find the rug.",
+          "translation": "我想找到小地毯。",
+          "wordIds": ["word-want", "word-find", "word-rug"],
+          "acceptable": true,
+          "feedback": "你选择了“小地毯”，后续按这个真实选择表达。",
+          "effects": { "item": "rug" }
+        },
+        {
+          "id": "rooms-and-furnishings-choose-item-cushion",
+          "english": "I want to find the cushion.",
+          "translation": "我想找到靠垫。",
+          "wordIds": ["word-want", "word-find", "word-cushion"],
+          "acceptable": true,
+          "feedback": "你选择了“靠垫”，后续按这个真实选择表达。",
+          "effects": { "item": "cushion" }
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-express-location",
+      "kind": "express",
+      "title": "问实际所选用品的位置",
+      "prompt": "按刚才选择询问，展示员会明确重复图B的给定位置。",
+      "requiresWordIds": ["word-where", "word-rug", "word-cushion"],
+      "speaker": "模拟房间展示员",
+      "cases": [
+        {
+          "when": { "item": "rug" },
+          "prompt": "你选择小地毯。请问它在哪里。",
+          "line": "Which item are you asking about?",
+          "lineTranslation": "你想问哪件用品？",
+          "options": [
+            {
+              "id": "rooms-and-furnishings-express-location-rug",
+              "english": "Where is the rug?",
+              "translation": "小地毯在哪里？",
+              "wordIds": ["word-where", "word-rug"],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“The rug is under the table.”——小地毯在桌下。回答与本次图B一致。",
+              "accepted": [
+                "Where can I find the rug?",
+                "Could you tell me where the rug is?",
+                "Can you tell me where the rug is?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "cushion" },
+          "prompt": "你选择靠垫。请问它在哪里。",
+          "line": "Which item are you asking about?",
+          "lineTranslation": "你想问哪件用品？",
+          "options": [
+            {
+              "id": "rooms-and-furnishings-express-location-cushion",
+              "english": "Where is the cushion?",
+              "translation": "靠垫在哪里？",
+              "wordIds": ["word-where", "word-cushion"],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“The cushion is on the sofa.”——靠垫在沙发上。回答与本次图B一致。",
+              "accepted": [
+                "Where can I find the cushion?",
+                "Could you tell me where the cushion is?",
+                "Can you tell me where the cushion is?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-rooms-and-furnishings-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "item": "rug" },
+          "prompt": "你读了房间用品、家具、装饰物与车库空间。本次实际询问小地毯，展示员明确回答它在桌下。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "rooms-and-furnishings-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "rooms-and-furnishings-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "cushion" },
+          "prompt": "你读了房间用品、家具、装饰物与车库空间。本次实际询问靠垫，展示员明确回答它在沙发上。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "rooms-and-furnishings-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "rooms-and-furnishings-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读虚构房间图的地毯、窗帘、小毯、靠垫、家具、装饰物、角落、区域、空间和车库，再问小毯或靠垫的位置。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 129,
+    "theme": "home"
+  }
+}

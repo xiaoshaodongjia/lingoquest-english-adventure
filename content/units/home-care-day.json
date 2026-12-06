@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-home-care-day",
+  "type": "application",
+  "title": "综合：选家务地点、工具与桶的处理计划",
+  "description": "在虚构户型中选择厨房或浴室、扫帚或拖把，再按对应状态卡计划倒空装水的桶或把空桶装水。两处地面都能使用给定工具，三项选择形成八种合理情境。",
+  "contextDefaults": { "room": null, "tool": null, "bucket": null },
+  "words": [
+    {
+      "id": "word-sink",
+      "english": "sink",
+      "translation": "水槽；洗涤槽",
+      "example": "The tap is above the sink.",
+      "exampleTranslation": "水龙头在水槽上方。"
+    },
+    {
+      "id": "word-tap",
+      "english": "tap",
+      "translation": "水龙头（英式用语）",
+      "example": "The tap is above the sink.",
+      "exampleTranslation": "水龙头在水槽上方。"
+    },
+    {
+      "id": "word-faucet",
+      "english": "faucet",
+      "translation": "水龙头（美式用语）",
+      "example": "This is the faucet, and that is the oven.",
+      "exampleTranslation": "这是水龙头，那是烤箱。"
+    },
+    {
+      "id": "word-oven",
+      "english": "oven",
+      "translation": "烤箱",
+      "example": "This is the faucet, and that is the oven.",
+      "exampleTranslation": "这是水龙头，那是烤箱。"
+    },
+    {
+      "id": "word-stove",
+      "english": "stove",
+      "translation": "炉灶",
+      "example": "The stove is beside the microwave.",
+      "exampleTranslation": "炉灶在微波炉旁边。"
+    },
+    {
+      "id": "word-microwave",
+      "english": "microwave",
+      "translation": "微波炉",
+      "example": "The stove is beside the microwave.",
+      "exampleTranslation": "炉灶在微波炉旁边。"
+    },
+    {
+      "id": "word-cupboard",
+      "english": "cupboard",
+      "translation": "橱柜",
+      "example": "There is a shelf in the cupboard.",
+      "exampleTranslation": "橱柜里有一块搁板。"
+    },
+    {
+      "id": "word-shelf",
+      "english": "shelf",
+      "translation": "架子；搁板",
+      "example": "There is a shelf in the cupboard.",
+      "exampleTranslation": "橱柜里有一块搁板。"
+    },
+    {
+      "id": "word-drawer",
+      "english": "drawer",
+      "translation": "抽屉",
+      "example": "The drawer is below the mirror.",
+      "exampleTranslation": "抽屉在镜子下方。"
+    },
+    {
+      "id": "word-mirror",
+      "english": "mirror",
+      "translation": "镜子",
+      "example": "The drawer is below the mirror.",
+      "exampleTranslation": "抽屉在镜子下方。"
+    },
+    {
+      "id": "word-broom",
+      "english": "broom",
+      "translation": "扫帚",
+      "example": "The broom and mop are by the kitchen door. I will sweep the kitchen with the broom and empty the bucket. I'm going to sweep the kitchen with the broom and empty the bucket. I plan to sweep the kitchen with the broom and empty the bucket. I will sweep the kitchen with the broom and fill the bucket with water. I'm going to sweep the kitchen with the broom and fill the bucket with water. I plan to sweep the kitchen with the broom and fill the bucket with water. I will sweep the bathroom with the broom and empty the bucket. I'm going to sweep the bathroom with the broom and empty the bucket. I plan to sweep the bathroom with the broom and empty the bucket. I will sweep the bathroom with the broom and fill the bucket with water. I'm going to sweep the bathroom with the broom and fill the bucket with water. I plan to sweep the bathroom with the broom and fill the bucket with water.",
+      "exampleTranslation": "扫帚和拖把在厨房门边。 我会用扫帚扫厨房并倒空卡片上装水的桶。 我会用扫帚扫厨房并倒空卡片上装水的桶。 我会用扫帚扫厨房并倒空卡片上装水的桶。 我会用扫帚扫厨房并把卡片上的空桶装满水。 我会用扫帚扫厨房并把卡片上的空桶装满水。 我会用扫帚扫厨房并把卡片上的空桶装满水。 我会用扫帚扫浴室并倒空卡片上装水的桶。 我会用扫帚扫浴室并倒空卡片上装水的桶。 我会用扫帚扫浴室并倒空卡片上装水的桶。 我会用扫帚扫浴室并把卡片上的空桶装满水。 我会用扫帚扫浴室并把卡片上的空桶装满水。 我会用扫帚扫浴室并把卡片上的空桶装满水。"
+    },
+    {
+      "id": "word-mop",
+      "english": "mop",
+      "translation": "拖把",
+      "example": "The broom and mop are by the kitchen door. I will wipe the kitchen floor with the mop and empty the bucket. I'm going to wipe the kitchen floor with the mop and empty the bucket. I plan to wipe the kitchen floor with the mop and empty the bucket. I will wipe the kitchen floor with the mop and fill the bucket with water. I'm going to wipe the kitchen floor with the mop and fill the bucket with water. I plan to wipe the kitchen floor with the mop and fill the bucket with water. I will wipe the bathroom floor with the mop and empty the bucket. I'm going to wipe the bathroom floor with the mop and empty the bucket. I plan to wipe the bathroom floor with the mop and empty the bucket. I will wipe the bathroom floor with the mop and fill the bucket with water. I'm going to wipe the bathroom floor with the mop and fill the bucket with water. I plan to wipe the bathroom floor with the mop and fill the bucket with water.",
+      "exampleTranslation": "扫帚和拖把在厨房门边。 我会用拖把擦厨房地面并倒空卡片上装水的桶。 我会用拖把擦厨房地面并倒空卡片上装水的桶。 我会用拖把擦厨房地面并倒空卡片上装水的桶。 我会用拖把擦厨房地面并把卡片上的空桶装满水。 我会用拖把擦厨房地面并把卡片上的空桶装满水。 我会用拖把擦厨房地面并把卡片上的空桶装满水。 我会用拖把擦浴室地面并倒空卡片上装水的桶。 我会用拖把擦浴室地面并倒空卡片上装水的桶。 我会用拖把擦浴室地面并倒空卡片上装水的桶。 我会用拖把擦浴室地面并把卡片上的空桶装满水。 我会用拖把擦浴室地面并把卡片上的空桶装满水。 我会用拖把擦浴室地面并把卡片上的空桶装满水。"
+    },
+    {
+      "id": "word-brush",
+      "english": "brush",
+      "translation": "刷子",
+      "example": "The brush is in the bucket.",
+      "exampleTranslation": "刷子在水桶里。"
+    },
+    {
+      "id": "word-bucket",
+      "english": "bucket",
+      "translation": "水桶；桶",
+      "example": "The brush is in the bucket.",
+      "exampleTranslation": "刷子在水桶里。"
+    },
+    {
+      "id": "word-dust",
+      "english": "dust",
+      "translation": "灰尘",
+      "example": "There is dust here, and the rubbish is there.",
+      "exampleTranslation": "这里有灰尘，垃圾在那里。"
+    },
+    {
+      "id": "word-rubbish",
+      "english": "rubbish",
+      "translation": "垃圾（英式用语）",
+      "example": "There is dust here, and the rubbish is there.",
+      "exampleTranslation": "这里有灰尘，垃圾在那里。"
+    },
+    {
+      "id": "word-garbage",
+      "english": "garbage",
+      "translation": "垃圾（美式用语）",
+      "example": "Put the garbage here; recycle the marked paper.",
+      "exampleTranslation": "把垃圾放在这里；回收有标记的纸。"
+    },
+    {
+      "id": "word-recycle",
+      "english": "recycle",
+      "translation": "回收利用",
+      "example": "Put the garbage here; recycle the marked paper.",
+      "exampleTranslation": "把垃圾放在这里；回收有标记的纸。"
+    },
+    {
+      "id": "word-trash",
+      "english": "trash",
+      "translation": "垃圾（美式用语）",
+      "example": "Put this trash in the bin.",
+      "exampleTranslation": "把这些垃圾放进垃圾桶。"
+    },
+    {
+      "id": "word-bin",
+      "english": "bin",
+      "translation": "垃圾桶；容器",
+      "example": "Put this trash in the bin.",
+      "exampleTranslation": "把这些垃圾放进垃圾桶。"
+    },
+    {
+      "id": "word-sweep",
+      "english": "sweep",
+      "translation": "扫；打扫",
+      "example": "Sweep the kitchen, then wipe the table.",
+      "exampleTranslation": "扫厨房，再擦桌子。"
+    },
+    {
+      "id": "word-wipe",
+      "english": "wipe",
+      "translation": "擦；擦拭",
+      "example": "Sweep the kitchen, then wipe the table.",
+      "exampleTranslation": "扫厨房，再擦桌子。"
+    },
+    {
+      "id": "word-dry",
+      "english": "dry",
+      "translation": "弄干；干的",
+      "example": "The shirt is wet. Please dry it.",
+      "exampleTranslation": "衬衫是湿的。请把它弄干。"
+    },
+    {
+      "id": "word-wet",
+      "english": "wet",
+      "translation": "湿的；弄湿",
+      "example": "The shirt is wet. Please dry it.",
+      "exampleTranslation": "衬衫是湿的。请把它弄干。"
+    },
+    {
+      "id": "word-empty",
+      "english": "empty",
+      "translation": "倒空；空的",
+      "example": "Empty this bucket, then fill it with water.",
+      "exampleTranslation": "倒空这个桶，再把它装满水。"
+    },
+    {
+      "id": "word-fill",
+      "english": "fill",
+      "translation": "装满；填满",
+      "example": "Empty this bucket, then fill it with water.",
+      "exampleTranslation": "倒空这个桶，再把它装满水。"
+    },
+    {
+      "id": "word-fold",
+      "english": "fold",
+      "translation": "折叠",
+      "example": "Fold the towels, then iron the shirt.",
+      "exampleTranslation": "折叠毛巾，再熨烫衬衫。"
+    },
+    {
+      "id": "word-iron",
+      "english": "iron",
+      "translation": "熨；熨烫",
+      "example": "Fold the towels, then iron the shirt.",
+      "exampleTranslation": "折叠毛巾，再熨烫衬衫。"
+    },
+    {
+      "id": "word-hang",
+      "english": "hang",
+      "translation": "挂；悬挂",
+      "example": "Hang the coat, then fix the chair.",
+      "exampleTranslation": "挂好外套，再修理椅子。"
+    },
+    {
+      "id": "word-fix",
+      "english": "fix",
+      "translation": "修理；修好",
+      "example": "Hang the coat, then fix the chair.",
+      "exampleTranslation": "挂好外套，再修理椅子。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please bring the broom to the kitchen.",
+      "exampleTranslation": "请把扫帚带到厨房。"
+    },
+    {
+      "id": "word-kitchen",
+      "english": "kitchen",
+      "translation": "厨房",
+      "example": "The kitchen floor is on this task card.",
+      "exampleTranslation": "这张任务卡标出厨房地面。"
+    },
+    {
+      "id": "word-bathroom",
+      "english": "bathroom",
+      "translation": "浴室；卫生间",
+      "example": "The bathroom floor is on this task card.",
+      "exampleTranslation": "这张任务卡标出浴室地面。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The wet table is beside the cupboard.",
+      "exampleTranslation": "湿桌子在橱柜旁。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "Fill the empty bucket with water.",
+      "exampleTranslation": "把空桶装满水。"
+    },
+    {
+      "id": "word-coat",
+      "english": "coat",
+      "translation": "外套",
+      "example": "Hang the coat beside the mirror.",
+      "exampleTranslation": "把外套挂在镜子旁边。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-home-care-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-sink",
+        "word-tap",
+        "word-faucet",
+        "word-oven",
+        "word-stove",
+        "word-microwave",
+        "word-cupboard",
+        "word-shelf",
+        "word-drawer",
+        "word-mirror",
+        "word-please",
+        "word-kitchen"
+      ]
+    },
+    {
+      "id": "group-home-care-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-broom",
+        "word-mop",
+        "word-brush",
+        "word-bucket",
+        "word-dust",
+        "word-rubbish",
+        "word-garbage",
+        "word-recycle",
+        "word-trash",
+        "word-bin",
+        "word-bathroom",
+        "word-table"
+      ]
+    },
+    {
+      "id": "group-home-care-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-sweep",
+        "word-wipe",
+        "word-dry",
+        "word-wet",
+        "word-empty",
+        "word-fill",
+        "word-fold",
+        "word-iron",
+        "word-hang",
+        "word-fix",
+        "word-water",
+        "word-coat"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "room", "title": "本次家务地点", "values": { "kitchen": "厨房", "bathroom": "浴室" } },
+    { "key": "tool", "title": "本次地面工具", "values": { "broom": "扫帚", "mop": "拖把" } },
+    {
+      "key": "bucket",
+      "title": "本次桶的状态与动作卡",
+      "values": { "empty": "装水的桶：计划倒空", "fill": "空桶：计划装水" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-home-care-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "虚构户型有厨房和浴室，两处地面都适合本次演示用的扫帚或拖把，工具放在厨房门旁可带到任一处。桶有两张不同状态卡：倒空卡给出装水的桶；装满卡给出空桶和水源。选择第三项时同时采用对应状态卡，不把空桶说成需要倒空，或把装满的桶说成还需装满。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-home-care-day-1"
+    },
+    {
+      "id": "unit-home-care-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-home-care-day-2"
+    },
+    {
+      "id": "unit-home-care-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-home-care-day-3"
+    },
+    {
+      "id": "unit-home-care-day-recognize-1",
+      "kind": "recognize",
+      "title": "找水槽上的水龙头",
+      "prompt": "厨房左侧的水龙头在水槽上方。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sink", "word-tap", "word-broom", "word-mop", "word-kitchen"],
+      "speaker": "模拟主人 Lin",
+      "line": "The tap is above the sink.",
+      "lineTranslation": "水龙头在水槽上方。",
+      "options": [
+        {
+          "id": "unit-home-care-day-recognize-1-yes",
+          "english": "The tap is above the sink.",
+          "translation": "水龙头在水槽上方。",
+          "wordIds": ["word-sink", "word-tap"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-home-care-day-recognize-1-other",
+          "english": "The broom and mop are by the kitchen door.",
+          "translation": "扫帚和拖把在厨房门边。",
+          "wordIds": ["word-broom", "word-mop", "word-kitchen"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-care-day-recognize-2",
+      "kind": "recognize",
+      "title": "找门边两件工具",
+      "prompt": "A图的厨房门边放着扫帚与拖把。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-broom", "word-mop", "word-kitchen", "word-sweep", "word-wipe", "word-table"],
+      "speaker": "模拟居家助手 Jo",
+      "line": "The broom and mop are by the kitchen door.",
+      "lineTranslation": "扫帚和拖把在厨房门边。",
+      "options": [
+        {
+          "id": "unit-home-care-day-recognize-2-yes",
+          "english": "The broom and mop are by the kitchen door.",
+          "translation": "扫帚和拖把在厨房门边。",
+          "wordIds": ["word-broom", "word-mop", "word-kitchen"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-home-care-day-recognize-2-other",
+          "english": "Sweep the kitchen, then wipe the table.",
+          "translation": "扫厨房，再擦桌子。",
+          "wordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-care-day-recognize-3",
+      "kind": "recognize",
+      "title": "区分扫地与擦桌",
+      "prompt": "A卡分别安排厨房地面与桌面的清洁。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table", "word-sink", "word-tap"],
+      "speaker": "模拟居家搭档 Lin",
+      "line": "Sweep the kitchen, then wipe the table.",
+      "lineTranslation": "扫厨房，再擦桌子。",
+      "options": [
+        {
+          "id": "unit-home-care-day-recognize-3-yes",
+          "english": "Sweep the kitchen, then wipe the table.",
+          "translation": "扫厨房，再擦桌子。",
+          "wordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-home-care-day-recognize-3-other",
+          "english": "The tap is above the sink.",
+          "translation": "水龙头在水槽上方。",
+          "wordIds": ["word-sink", "word-tap"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-care-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“扫厨房，再擦桌子。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+      "tokens": ["Sweep", "the", "kitchen,", "then", "wipe", "the", "table."],
+      "options": [
+        {
+          "id": "unit-home-care-day-order-answer",
+          "english": "Sweep the kitchen, then wipe the table.",
+          "translation": "扫厨房，再擦桌子。",
+          "wordIds": ["word-sweep", "word-wipe", "word-kitchen", "word-table"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Sweep the kitchen, then wipe the table."]
+        }
+      ]
+    },
+    {
+      "id": "unit-home-care-day-choice-1",
+      "kind": "choice",
+      "title": "本次家务地点",
+      "prompt": "厨房与浴室的演示地面均可使用两种工具。选一个准备打扫的地点。",
+      "requiresWordIds": ["word-kitchen", "word-bathroom"],
+      "options": [
+        {
+          "id": "unit-home-care-day-choose-1-kitchen",
+          "english": "I will work in the kitchen.",
+          "translation": "我会在厨房做家务。",
+          "wordIds": ["word-kitchen"],
+          "acceptable": true,
+          "feedback": "本次计划在厨房做家务。接下来沿用这一项。",
+          "effects": { "room": "kitchen" }
+        },
+        {
+          "id": "unit-home-care-day-choose-1-bathroom",
+          "english": "I will work in the bathroom.",
+          "translation": "我会在浴室做家务。",
+          "wordIds": ["word-bathroom"],
+          "acceptable": true,
+          "feedback": "本次计划在浴室做家务。接下来沿用这一项。",
+          "effects": { "room": "bathroom" }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-care-day-choice-2",
+      "kind": "choice",
+      "title": "本次地面工具",
+      "prompt": "扫帚用于扫所选地面，拖把用于擦所选地面。两处都允许使用，选一件工具。",
+      "requiresWordIds": ["word-broom", "word-mop"],
+      "options": [
+        {
+          "id": "unit-home-care-day-choose-2-broom",
+          "english": "I need the broom.",
+          "translation": "我需要扫帚。",
+          "wordIds": ["word-broom"],
+          "acceptable": true,
+          "feedback": "本次选择扫帚，计划扫地。接下来沿用这一项。",
+          "effects": { "tool": "broom" }
+        },
+        {
+          "id": "unit-home-care-day-choose-2-mop",
+          "english": "I need the mop.",
+          "translation": "我需要拖把。",
+          "wordIds": ["word-mop"],
+          "acceptable": true,
+          "feedback": "本次选择拖把，计划擦地。接下来沿用这一项。",
+          "effects": { "tool": "mop" }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-care-day-choice-3",
+      "kind": "choice",
+      "title": "本次桶的状态与动作卡",
+      "prompt": "倒空卡显示桶里已有水；装满卡显示桶是空的。选择一张状态与动作相符的卡，后面沿用该卡。",
+      "requiresWordIds": ["word-bucket", "word-empty", "word-fill", "word-water"],
+      "options": [
+        {
+          "id": "unit-home-care-day-choose-3-empty",
+          "english": "I will empty the bucket.",
+          "translation": "我会倒空桶。",
+          "wordIds": ["word-bucket", "word-empty"],
+          "acceptable": true,
+          "feedback": "本次采用装水的桶卡并计划倒空。接下来沿用这一项。",
+          "effects": { "bucket": "empty" }
+        },
+        {
+          "id": "unit-home-care-day-choose-3-fill",
+          "english": "I will fill the bucket with water.",
+          "translation": "我会把桶装满水。",
+          "wordIds": ["word-bucket", "word-fill", "word-water"],
+          "acceptable": true,
+          "feedback": "本次采用空桶卡并计划装水。接下来沿用这一项。",
+          "effects": { "bucket": "fill" }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-care-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-broom",
+        "word-bucket",
+        "word-sweep",
+        "word-empty",
+        "word-kitchen",
+        "word-fill",
+        "word-water",
+        "word-mop",
+        "word-wipe",
+        "word-bathroom"
+      ],
+      "speaker": "模拟居家搭档 Jo",
+      "line": "Which room and tool will you use, and what will you do with the bucket?",
+      "lineTranslation": "你会选哪个房间和工具，并怎样处理这张状态卡上的桶？",
+      "cases": [
+        {
+          "when": { "room": "kitchen", "tool": "broom", "bucket": "empty" },
+          "prompt": "这次选了厨房、扫帚、装水的桶：计划倒空。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-1",
+              "english": "I will sweep the kitchen with the broom and empty the bucket.",
+              "translation": "我会用扫帚扫厨房并倒空卡片上装水的桶。",
+              "wordIds": ["word-broom", "word-bucket", "word-sweep", "word-empty", "word-kitchen"],
+              "acceptable": true,
+              "feedback": "你计划用扫帚扫厨房，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will sweep the kitchen with the broom and empty the bucket.",
+                "I'm going to sweep the kitchen with the broom and empty the bucket.",
+                "I plan to sweep the kitchen with the broom and empty the bucket."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "kitchen", "tool": "broom", "bucket": "fill" },
+          "prompt": "这次选了厨房、扫帚、空桶：计划装水。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-2",
+              "english": "I will sweep the kitchen with the broom and fill the bucket with water.",
+              "translation": "我会用扫帚扫厨房并把卡片上的空桶装满水。",
+              "wordIds": [
+                "word-broom",
+                "word-bucket",
+                "word-sweep",
+                "word-fill",
+                "word-kitchen",
+                "word-water"
+              ],
+              "acceptable": true,
+              "feedback": "你计划用扫帚扫厨房，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will sweep the kitchen with the broom and fill the bucket with water.",
+                "I'm going to sweep the kitchen with the broom and fill the bucket with water.",
+                "I plan to sweep the kitchen with the broom and fill the bucket with water."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "kitchen", "tool": "mop", "bucket": "empty" },
+          "prompt": "这次选了厨房、拖把、装水的桶：计划倒空。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-3",
+              "english": "I will wipe the kitchen floor with the mop and empty the bucket.",
+              "translation": "我会用拖把擦厨房地面并倒空卡片上装水的桶。",
+              "wordIds": ["word-mop", "word-bucket", "word-wipe", "word-empty", "word-kitchen"],
+              "acceptable": true,
+              "feedback": "你计划用拖把擦厨房地面，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will wipe the kitchen floor with the mop and empty the bucket.",
+                "I'm going to wipe the kitchen floor with the mop and empty the bucket.",
+                "I plan to wipe the kitchen floor with the mop and empty the bucket."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "kitchen", "tool": "mop", "bucket": "fill" },
+          "prompt": "这次选了厨房、拖把、空桶：计划装水。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-4",
+              "english": "I will wipe the kitchen floor with the mop and fill the bucket with water.",
+              "translation": "我会用拖把擦厨房地面并把卡片上的空桶装满水。",
+              "wordIds": ["word-mop", "word-bucket", "word-wipe", "word-fill", "word-kitchen", "word-water"],
+              "acceptable": true,
+              "feedback": "你计划用拖把擦厨房地面，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will wipe the kitchen floor with the mop and fill the bucket with water.",
+                "I'm going to wipe the kitchen floor with the mop and fill the bucket with water.",
+                "I plan to wipe the kitchen floor with the mop and fill the bucket with water."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "broom", "bucket": "empty" },
+          "prompt": "这次选了浴室、扫帚、装水的桶：计划倒空。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-5",
+              "english": "I will sweep the bathroom with the broom and empty the bucket.",
+              "translation": "我会用扫帚扫浴室并倒空卡片上装水的桶。",
+              "wordIds": ["word-broom", "word-bucket", "word-sweep", "word-empty", "word-bathroom"],
+              "acceptable": true,
+              "feedback": "你计划用扫帚扫浴室，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will sweep the bathroom with the broom and empty the bucket.",
+                "I'm going to sweep the bathroom with the broom and empty the bucket.",
+                "I plan to sweep the bathroom with the broom and empty the bucket."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "broom", "bucket": "fill" },
+          "prompt": "这次选了浴室、扫帚、空桶：计划装水。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-6",
+              "english": "I will sweep the bathroom with the broom and fill the bucket with water.",
+              "translation": "我会用扫帚扫浴室并把卡片上的空桶装满水。",
+              "wordIds": [
+                "word-broom",
+                "word-bucket",
+                "word-sweep",
+                "word-fill",
+                "word-bathroom",
+                "word-water"
+              ],
+              "acceptable": true,
+              "feedback": "你计划用扫帚扫浴室，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will sweep the bathroom with the broom and fill the bucket with water.",
+                "I'm going to sweep the bathroom with the broom and fill the bucket with water.",
+                "I plan to sweep the bathroom with the broom and fill the bucket with water."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "mop", "bucket": "empty" },
+          "prompt": "这次选了浴室、拖把、装水的桶：计划倒空。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-7",
+              "english": "I will wipe the bathroom floor with the mop and empty the bucket.",
+              "translation": "我会用拖把擦浴室地面并倒空卡片上装水的桶。",
+              "wordIds": ["word-mop", "word-bucket", "word-wipe", "word-empty", "word-bathroom"],
+              "acceptable": true,
+              "feedback": "你计划用拖把擦浴室地面，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will wipe the bathroom floor with the mop and empty the bucket.",
+                "I'm going to wipe the bathroom floor with the mop and empty the bucket.",
+                "I plan to wipe the bathroom floor with the mop and empty the bucket."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "mop", "bucket": "fill" },
+          "prompt": "这次选了浴室、拖把、空桶：计划装水。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-home-care-day-final-8",
+              "english": "I will wipe the bathroom floor with the mop and fill the bucket with water.",
+              "translation": "我会用拖把擦浴室地面并把卡片上的空桶装满水。",
+              "wordIds": ["word-mop", "word-bucket", "word-wipe", "word-fill", "word-bathroom", "word-water"],
+              "acceptable": true,
+              "feedback": "你计划用拖把擦浴室地面，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择。",
+              "accepted": [
+                "I will wipe the bathroom floor with the mop and fill the bucket with water.",
+                "I'm going to wipe the bathroom floor with the mop and fill the bucket with water.",
+                "I plan to wipe the bathroom floor with the mop and fill the bucket with water."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Tell me the room, the tool, and whether you will empty or fill the bucket on your selected card.",
+        "replyTranslation": "说清房间、工具，以及你选的卡上准备倒空桶还是装水。"
+      }
+    },
+    {
+      "id": "unit-home-care-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "room": "kitchen", "tool": "broom", "bucket": "empty" },
+          "prompt": "你计划用扫帚扫厨房，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "kitchen", "tool": "broom", "bucket": "fill" },
+          "prompt": "你计划用扫帚扫厨房，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "kitchen", "tool": "mop", "bucket": "empty" },
+          "prompt": "你计划用拖把擦厨房地面，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "kitchen", "tool": "mop", "bucket": "fill" },
+          "prompt": "你计划用拖把擦厨房地面，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "broom", "bucket": "empty" },
+          "prompt": "你计划用扫帚扫浴室，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "broom", "bucket": "fill" },
+          "prompt": "你计划用扫帚扫浴室，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "mop", "bucket": "empty" },
+          "prompt": "你计划用拖把擦浴室地面，并倒空卡片上装水的桶。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "bathroom", "tool": "mop", "bucket": "fill" },
+          "prompt": "你计划用拖把擦浴室地面，并把卡片上的空桶装满水。地点、工具与桶的状态均沿用实际选择， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-home-care-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-home-care-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构户型中选择厨房或浴室、扫帚或拖把，再按对应状态卡计划倒空装水的桶或把空桶装水。两处地面都能使用给定工具，三项选择形成八种合理情境。",
+    "icon": "book",
+    "minutes": 16,
+    "order": 87,
+    "theme": "home"
+  }
+}

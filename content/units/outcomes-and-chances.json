@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-outcomes-and-chances",
+  "type": "teaching",
+  "title": "读模拟任务结果，分清成功、失败与机会",
+  "description": "用虚构故事卡认识错过、失败、成功、运气、机会与风险，再复述成功或失败的预设结果。",
+  "contextDefaults": { "outcome": null },
+  "words": [
+    {
+      "id": "word-miss",
+      "english": "miss",
+      "translation": "错过；想念",
+      "example": "In this story, I miss the bus and fail to reach the meeting.",
+      "exampleTranslation": "在这个故事里，我错过公交车，未能到达会面地点。"
+    },
+    {
+      "id": "word-fail",
+      "english": "fail",
+      "translation": "失败；未能做到",
+      "example": "In this story, I miss the bus and fail to reach the meeting.",
+      "exampleTranslation": "在这个故事里，我错过公交车，未能到达会面地点。"
+    },
+    {
+      "id": "word-succeed",
+      "english": "succeed",
+      "translation": "成功；做成",
+      "example": "I succeeded in the task; it was a success.",
+      "exampleTranslation": "我做成了这项任务；它成功了。"
+    },
+    {
+      "id": "word-success",
+      "english": "success",
+      "translation": "成功（名词）",
+      "example": "I succeeded in the task; it was a success. The task was a success. I succeeded in this task. This task ended in success.",
+      "exampleTranslation": "我做成了这项任务；它成功了。 这项任务成功了。 这项任务成功了。 这项任务成功了。"
+    },
+    {
+      "id": "word-failure",
+      "english": "failure",
+      "translation": "失败（名词）",
+      "example": "My first search was a failure, but I had good luck on the next one. The task was a failure. I failed in this task. This task ended in failure.",
+      "exampleTranslation": "我第一次查找失败，但下一次运气好。 这项任务失败了。 这项任务失败了。 这项任务失败了。"
+    },
+    {
+      "id": "word-luck",
+      "english": "luck",
+      "translation": "运气",
+      "example": "My first search was a failure, but I had good luck on the next one.",
+      "exampleTranslation": "我第一次查找失败，但下一次运气好。"
+    },
+    {
+      "id": "word-lucky",
+      "english": "lucky",
+      "translation": "幸运的",
+      "example": "I was lucky to get another chance.",
+      "exampleTranslation": "我很幸运得到另一次机会。"
+    },
+    {
+      "id": "word-chance",
+      "english": "chance",
+      "translation": "机会；可能性",
+      "example": "I was lucky to get another chance.",
+      "exampleTranslation": "我很幸运得到另一次机会。"
+    },
+    {
+      "id": "word-opportunity",
+      "english": "opportunity",
+      "translation": "机会；有利时机",
+      "example": "The card shows an opportunity and a risk.",
+      "exampleTranslation": "卡片显示一个机会和一项风险。"
+    },
+    {
+      "id": "word-risk",
+      "english": "risk",
+      "translation": "风险",
+      "example": "The card shows an opportunity and a risk.",
+      "exampleTranslation": "卡片显示一个机会和一项风险。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please read the result card.",
+      "exampleTranslation": "请读结果卡。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "The story says Lin missed the bus.",
+      "exampleTranslation": "故事写着Lin错过了公交车。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "The story says Lin did not reach the meeting.",
+      "exampleTranslation": "故事写着Lin没到会面地点。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-outcomes-and-chances-first",
+      "title": "错过与任务结果",
+      "wordIds": ["word-miss", "word-fail", "word-succeed", "word-success", "word-failure"]
+    },
+    {
+      "id": "group-outcomes-and-chances-second",
+      "title": "运气、机会与风险",
+      "wordIds": ["word-luck", "word-lucky", "word-chance", "word-opportunity", "word-risk"]
+    },
+    {
+      "id": "group-outcomes-and-chances-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-bus", "word-meeting"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "outcome",
+      "title": "本次预设故事结果",
+      "values": { "success": "个人任务成功", "failure": "个人任务失败" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-outcomes-and-chances-teach-1",
+      "kind": "teach",
+      "title": "错过与任务结果",
+      "prompt": "本课是虚构故事，不评价你的学习结果。A故事写错过公交且未能到会面；B故事写任务成功；C故事写第一次查找失败、下一次运气好；D角色幸运地得到另一次机会；E卡列出可参加的活动机会和错过下一班车这一项风险。最后从两张结果卡选一张复述。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-outcomes-and-chances-first"
+    },
+    {
+      "id": "unit-outcomes-and-chances-teach-2",
+      "kind": "teach",
+      "title": "运气、机会与风险",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-outcomes-and-chances-second"
+    },
+    {
+      "id": "unit-outcomes-and-chances-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-outcomes-and-chances-support"
+    },
+    {
+      "id": "unit-outcomes-and-chances-recognize-1",
+      "kind": "recognize",
+      "title": "读已给的两项事件",
+      "prompt": "A故事卡明确给出错过公交与未到会面两项事实，不作一般规律。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-miss",
+        "word-fail",
+        "word-bus",
+        "word-meeting",
+        "word-succeed",
+        "word-success"
+      ],
+      "speaker": "卡上的虚构 Lin",
+      "line": "In this story, I miss the bus and fail to reach the meeting.",
+      "lineTranslation": "在这个故事里，我错过公交车，未能到达会面地点。",
+      "options": [
+        {
+          "id": "unit-outcomes-and-chances-recognize-1-yes",
+          "english": "In this story, I miss the bus and fail to reach the meeting.",
+          "translation": "在这个故事里，我错过公交车，未能到达会面地点。",
+          "wordIds": ["word-miss", "word-fail", "word-bus", "word-meeting"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-outcomes-and-chances-recognize-1-other",
+          "english": "I succeeded in the task; it was a success.",
+          "translation": "我做成了这项任务；它成功了。",
+          "wordIds": ["word-succeed", "word-success"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outcomes-and-chances-recognize-2",
+      "kind": "recognize",
+      "title": "区分成功动词与名词",
+      "prompt": "B卡的个人任务已经成功，succeeded是succeed的过去形式。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-succeed", "word-success", "word-failure", "word-luck"],
+      "speaker": "卡上的虚构 Lin",
+      "line": "I succeeded in the task; it was a success.",
+      "lineTranslation": "我做成了这项任务；它成功了。",
+      "options": [
+        {
+          "id": "unit-outcomes-and-chances-recognize-2-yes",
+          "english": "I succeeded in the task; it was a success.",
+          "translation": "我做成了这项任务；它成功了。",
+          "wordIds": ["word-succeed", "word-success"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-outcomes-and-chances-recognize-2-other",
+          "english": "My first search was a failure, but I had good luck on the next one.",
+          "translation": "我第一次查找失败，但下一次运气好。",
+          "wordIds": ["word-failure", "word-luck"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outcomes-and-chances-recognize-3",
+      "kind": "recognize",
+      "title": "读失败与后来运气",
+      "prompt": "C卡明确第一次查找失败、下一次运气好，是两个阶段。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-failure", "word-luck", "word-lucky", "word-chance"],
+      "speaker": "卡上的虚构 Lin",
+      "line": "My first search was a failure, but I had good luck on the next one.",
+      "lineTranslation": "我第一次查找失败，但下一次运气好。",
+      "options": [
+        {
+          "id": "unit-outcomes-and-chances-recognize-3-yes",
+          "english": "My first search was a failure, but I had good luck on the next one.",
+          "translation": "我第一次查找失败，但下一次运气好。",
+          "wordIds": ["word-failure", "word-luck"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-outcomes-and-chances-recognize-3-other",
+          "english": "I was lucky to get another chance.",
+          "translation": "我很幸运得到另一次机会。",
+          "wordIds": ["word-lucky", "word-chance"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outcomes-and-chances-recognize-4",
+      "kind": "recognize",
+      "title": "区分幸运与机会",
+      "prompt": "D故事卡给角色一次新的机会，lucky是形容词。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-lucky", "word-chance", "word-opportunity", "word-risk"],
+      "speaker": "卡上的虚构 Lin",
+      "line": "I was lucky to get another chance.",
+      "lineTranslation": "我很幸运得到另一次机会。",
+      "options": [
+        {
+          "id": "unit-outcomes-and-chances-recognize-4-yes",
+          "english": "I was lucky to get another chance.",
+          "translation": "我很幸运得到另一次机会。",
+          "wordIds": ["word-lucky", "word-chance"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-outcomes-and-chances-recognize-4-other",
+          "english": "The card shows an opportunity and a risk.",
+          "translation": "卡片显示一个机会和一项风险。",
+          "wordIds": ["word-opportunity", "word-risk"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outcomes-and-chances-recognize-5",
+      "kind": "recognize",
+      "title": "读机会卡的两个栏目",
+      "prompt": "E卡一栏是活动机会，另一栏是错过下一班车的风险。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-opportunity",
+        "word-risk",
+        "word-miss",
+        "word-fail",
+        "word-bus",
+        "word-meeting"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The card shows an opportunity and a risk.",
+      "lineTranslation": "卡片显示一个机会和一项风险。",
+      "options": [
+        {
+          "id": "unit-outcomes-and-chances-recognize-5-yes",
+          "english": "The card shows an opportunity and a risk.",
+          "translation": "卡片显示一个机会和一项风险。",
+          "wordIds": ["word-opportunity", "word-risk"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-outcomes-and-chances-recognize-5-other",
+          "english": "In this story, I miss the bus and fail to reach the meeting.",
+          "translation": "在这个故事里，我错过公交车，未能到达会面地点。",
+          "wordIds": ["word-miss", "word-fail", "word-bus", "word-meeting"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outcomes-and-chances-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我做成了这项任务；它成功了。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-succeed", "word-success"],
+      "tokens": ["I", "succeeded", "in", "the", "task;", "it", "was", "a", "success."],
+      "options": [
+        {
+          "id": "unit-outcomes-and-chances-order-answer",
+          "english": "I succeeded in the task; it was a success.",
+          "translation": "我做成了这项任务；它成功了。",
+          "wordIds": ["word-succeed", "word-success"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I succeeded in the task; it was a success."]
+        }
+      ]
+    },
+    {
+      "id": "unit-outcomes-and-chances-choice",
+      "kind": "choice",
+      "title": "本次预设故事结果",
+      "prompt": "两张独立任务卡分别标成功和失败。选一张按卡片复述，不是为你的学习打分。",
+      "requiresWordIds": ["word-success", "word-failure"],
+      "options": [
+        {
+          "id": "unit-outcomes-and-chances-choose-success",
+          "english": "The task was a success.",
+          "translation": "这项任务成功了。",
+          "wordIds": ["word-success"],
+          "acceptable": true,
+          "feedback": "你选择了个人任务成功。接下来用这一项做完整表达。",
+          "effects": { "outcome": "success" }
+        },
+        {
+          "id": "unit-outcomes-and-chances-choose-failure",
+          "english": "The task was a failure.",
+          "translation": "这项任务失败了。",
+          "wordIds": ["word-failure"],
+          "acceptable": true,
+          "feedback": "你选择了个人任务失败。接下来用这一项做完整表达。",
+          "effects": { "outcome": "failure" }
+        }
+      ]
+    },
+    {
+      "id": "unit-outcomes-and-chances-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按所选卡片说已经给出的结果。",
+      "requiresWordIds": ["word-success", "word-failure"],
+      "speaker": "模拟故事阅读搭档 Jo",
+      "line": "What was the result on your story card?",
+      "lineTranslation": "你的故事卡上写的结果是什么？",
+      "cases": [
+        {
+          "when": { "outcome": "success" },
+          "prompt": "按所选卡片说已经给出的结果。",
+          "options": [
+            {
+              "id": "unit-outcomes-and-chances-express-success",
+              "english": "The task was a success.",
+              "translation": "这项任务成功了。",
+              "wordIds": ["word-success"],
+              "acceptable": true,
+              "feedback": "你按成功卡复述个人任务的成功结果。",
+              "accepted": [
+                "The task was a success.",
+                "I succeeded in this task.",
+                "This task ended in success."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "outcome": "failure" },
+          "prompt": "按所选卡片说已经给出的结果。",
+          "options": [
+            {
+              "id": "unit-outcomes-and-chances-express-failure",
+              "english": "The task was a failure.",
+              "translation": "这项任务失败了。",
+              "wordIds": ["word-failure"],
+              "acceptable": true,
+              "feedback": "你按失败卡复述个人任务的失败结果，语言表达仍然合理。",
+              "accepted": ["The task was a failure.", "I failed in this task.", "This task ended in failure."]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What was the result on your story card?",
+        "replyTranslation": "你的故事卡上写的结果是什么？"
+      }
+    },
+    {
+      "id": "unit-outcomes-and-chances-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "outcome": "success" },
+          "prompt": "你按成功卡复述个人任务的成功结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-outcomes-and-chances-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-outcomes-and-chances-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "outcome": "failure" },
+          "prompt": "你按失败卡复述个人任务的失败结果，语言表达仍然合理。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-outcomes-and-chances-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-outcomes-and-chances-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构故事卡认识错过、失败、成功、运气、机会与风险，再复述成功或失败的预设结果。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 149,
+    "theme": "travel"
+  }
+}

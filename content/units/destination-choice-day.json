@@ -1,0 +1,992 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-destination-choice-day",
+  "type": "application",
+  "title": "综合：请求地图，选路线与景点意向",
+  "description": "请求首都或小镇地图，选北路或南路，再表达动物园或水族馆参观意向。",
+  "contextDefaults": { "place-map": null, "route-direction": null, "visitor-place": null },
+  "words": [
+    {
+      "id": "word-country",
+      "english": "country",
+      "translation": "国家",
+      "example": "This country is called Kora. Kora is a fictional nation.",
+      "exampleTranslation": "这个国家叫Kora。Kora是虚构国家。"
+    },
+    {
+      "id": "word-nation",
+      "english": "nation",
+      "translation": "国家；民族",
+      "example": "This country is called Kora. Kora is a fictional nation.",
+      "exampleTranslation": "这个国家叫Kora。Kora是虚构国家。"
+    },
+    {
+      "id": "word-capital",
+      "english": "capital",
+      "translation": "首都",
+      "example": "Luma is the capital city of Kora. Could I have a map of the capital, please? I will follow the north route. I would like to visit the zoo. I would like a map of the capital, please. I am going to follow the south route. I'd like to visit the aquarium.",
+      "exampleTranslation": "Luma是Kora的首都城市。 我请求首都Luma地图，计划沿当地北路前进，并想参观动物园。 我请求首都Luma地图，计划沿当地南路前进，并想参观水族馆。"
+    },
+    {
+      "id": "word-city",
+      "english": "city",
+      "translation": "城市",
+      "example": "Luma is the capital city of Kora.",
+      "exampleTranslation": "Luma是Kora的首都城市。"
+    },
+    {
+      "id": "word-town",
+      "english": "town",
+      "translation": "城镇；小镇",
+      "example": "The town of Pavo is in Delta district. Could I have a map of the town, please? I will follow the north route. I would like to visit the zoo. Please give me a map of the town. I plan to follow the north route. I want to visit the zoo. Could I have a map of the town, please? I will follow the south route. I would like to visit the aquarium.",
+      "exampleTranslation": "Pavo小镇在Delta区。 我请求小镇Pavo地图，计划沿当地北路前进，并想参观动物园。 我请求小镇Pavo地图，计划沿当地北路前进，并想参观动物园。 我请求小镇Pavo地图，计划沿当地南路前进，并想参观水族馆。"
+    },
+    {
+      "id": "word-district",
+      "english": "district",
+      "translation": "区；地区",
+      "example": "The town of Pavo is in Delta district.",
+      "exampleTranslation": "Pavo小镇在Delta区。"
+    },
+    {
+      "id": "word-province",
+      "english": "province",
+      "translation": "省",
+      "example": "Mira province is in the Coast region.",
+      "exampleTranslation": "Mira省在Coast区域。"
+    },
+    {
+      "id": "word-region",
+      "english": "region",
+      "translation": "区域；地区",
+      "example": "Mira province is in the Coast region.",
+      "exampleTranslation": "Mira省在Coast区域。"
+    },
+    {
+      "id": "word-continent",
+      "english": "continent",
+      "translation": "洲；大陆",
+      "example": "This continent is marked on the world map.",
+      "exampleTranslation": "这片大陆标在世界地图上。"
+    },
+    {
+      "id": "word-world",
+      "english": "world",
+      "translation": "世界",
+      "example": "This continent is marked on the world map.",
+      "exampleTranslation": "这片大陆标在世界地图上。"
+    },
+    {
+      "id": "word-north",
+      "english": "north",
+      "translation": "北；北方",
+      "example": "The north gate is above the south gate on this map. I would like a map of the town, please. I am going to follow the north route. I'd like to visit the zoo.",
+      "exampleTranslation": "本图北门在南门上方。 我请求小镇Pavo地图，计划沿当地北路前进，并想参观动物园。"
+    },
+    {
+      "id": "word-south",
+      "english": "south",
+      "translation": "南；南方",
+      "example": "The north gate is above the south gate on this map. I would like a map of the capital, please. I am going to follow the south route. I'd like to visit the zoo. Please give me a map of the town. I plan to follow the south route. I want to visit the zoo.",
+      "exampleTranslation": "本图北门在南门上方。 我请求首都Luma地图，计划沿当地南路前进，并想参观动物园。 我请求小镇Pavo地图，计划沿当地南路前进，并想参观动物园。"
+    },
+    {
+      "id": "word-east",
+      "english": "east",
+      "translation": "东；东方",
+      "example": "The east gate is to the right of the west gate on this map.",
+      "exampleTranslation": "本图东门在西门右侧。"
+    },
+    {
+      "id": "word-west",
+      "english": "west",
+      "translation": "西；西方",
+      "example": "The east gate is to the right of the west gate on this map.",
+      "exampleTranslation": "本图东门在西门右侧。"
+    },
+    {
+      "id": "word-central",
+      "english": "central",
+      "translation": "中央的；中心的",
+      "example": "The central station has an international information desk.",
+      "exampleTranslation": "中心车站有国际咨询桌。"
+    },
+    {
+      "id": "word-international",
+      "english": "international",
+      "translation": "国际的",
+      "example": "The central station has an international information desk.",
+      "exampleTranslation": "中心车站有国际咨询桌。"
+    },
+    {
+      "id": "word-foreign",
+      "english": "foreign",
+      "translation": "外国的；来自国外的",
+      "example": "This foreign visitor is from abroad.",
+      "exampleTranslation": "这位外国访客来自国外。"
+    },
+    {
+      "id": "word-abroad",
+      "english": "abroad",
+      "translation": "在国外；到国外",
+      "example": "This foreign visitor is from abroad.",
+      "exampleTranslation": "这位外国访客来自国外。"
+    },
+    {
+      "id": "word-overseas",
+      "english": "overseas",
+      "translation": "在海外；海外的",
+      "example": "The overseas trip crosses the sea; the domestic trip stays in Kora.",
+      "exampleTranslation": "海外行程跨海；国内行程留在Kora境内。"
+    },
+    {
+      "id": "word-domestic",
+      "english": "domestic",
+      "translation": "国内的",
+      "example": "The overseas trip crosses the sea; the domestic trip stays in Kora.",
+      "exampleTranslation": "海外行程跨海；国内行程留在Kora境内。"
+    },
+    {
+      "id": "word-sight",
+      "english": "sight",
+      "translation": "景点；值得一看的事物",
+      "example": "The old tower is a sight and a landmark.",
+      "exampleTranslation": "这座旧塔是一处景点和地标。"
+    },
+    {
+      "id": "word-landmark",
+      "english": "landmark",
+      "translation": "地标；标志性建筑",
+      "example": "The old tower is a sight and a landmark.",
+      "exampleTranslation": "这座旧塔是一处景点和地标。"
+    },
+    {
+      "id": "word-attraction",
+      "english": "attraction",
+      "translation": "景点；有吸引力的地方",
+      "example": "The zoo is an attraction on this visitor map.",
+      "exampleTranslation": "动物园是这张游客图上的景点。"
+    },
+    {
+      "id": "word-zoo",
+      "english": "zoo",
+      "translation": "动物园",
+      "example": "The zoo is an attraction on this visitor map. Could I have a map of the capital, please? I will follow the south route. I would like to visit the zoo. Could I have a map of the town, please? I will follow the south route. I would like to visit the zoo.",
+      "exampleTranslation": "动物园是这张游客图上的景点。 我请求首都Luma地图，计划沿当地南路前进，并想参观动物园。 我请求小镇Pavo地图，计划沿当地南路前进，并想参观动物园。"
+    },
+    {
+      "id": "word-aquarium",
+      "english": "aquarium",
+      "translation": "水族馆",
+      "example": "The aquarium is west of the stadium. Could I have a map of the capital, please? I will follow the north route. I would like to visit the aquarium. I would like a map of the town, please. I am going to follow the north route. I'd like to visit the aquarium.",
+      "exampleTranslation": "水族馆在体育场西边。 我请求首都Luma地图，计划沿当地北路前进，并想参观水族馆。 我请求小镇Pavo地图，计划沿当地北路前进，并想参观水族馆。"
+    },
+    {
+      "id": "word-stadium",
+      "english": "stadium",
+      "translation": "体育场",
+      "example": "The aquarium is west of the stadium.",
+      "exampleTranslation": "水族馆在体育场西边。"
+    },
+    {
+      "id": "word-campus",
+      "english": "campus",
+      "translation": "校园",
+      "example": "The campus is north of the harbor.",
+      "exampleTranslation": "校园在港口北边。"
+    },
+    {
+      "id": "word-harbor",
+      "english": "harbor",
+      "translation": "港口；海港",
+      "example": "The campus is north of the harbor.",
+      "exampleTranslation": "校园在港口北边。"
+    },
+    {
+      "id": "word-dock",
+      "english": "dock",
+      "translation": "码头",
+      "example": "The dock is beside the tunnel entrance.",
+      "exampleTranslation": "码头在隧道入口旁。"
+    },
+    {
+      "id": "word-tunnel",
+      "english": "tunnel",
+      "translation": "隧道",
+      "example": "The dock is beside the tunnel entrance.",
+      "exampleTranslation": "码头在隧道入口旁。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will follow the north route. I would like to visit the zoo. Please give me a map of the capital. I plan to follow the south route. I want to visit the zoo. I would like a map of the town, please. I am going to follow the south route. I'd like to visit the zoo.",
+      "exampleTranslation": "我会沿北路前进。 我想参观动物园。 我请求首都Luma地图，计划沿当地南路前进，并想参观动物园。 我请求小镇Pavo地图，计划沿当地南路前进，并想参观动物园。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I have a map of the capital, please? Please give me a map of the capital. I plan to follow the north route. I want to visit the aquarium. Could I have a map of the town, please? I will follow the north route. I would like to visit the aquarium.",
+      "exampleTranslation": "可以给我一张首都地图吗？ 我请求首都Luma地图，计划沿当地北路前进，并想参观水族馆。 我请求小镇Pavo地图，计划沿当地北路前进，并想参观水族馆。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map shows the selected place. I would like a map of the capital, please. I am going to follow the north route. I'd like to visit the zoo. Please give me a map of the capital. I plan to follow the south route. I want to visit the aquarium. Please give me a map of the town. I plan to follow the south route. I want to visit the aquarium.",
+      "exampleTranslation": "地图表示本次所选地点。 我请求首都Luma地图，计划沿当地北路前进，并想参观动物园。 我请求首都Luma地图，计划沿当地南路前进，并想参观水族馆。 我请求小镇Pavo地图，计划沿当地南路前进，并想参观水族馆。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "Both routes lead to the visitor square. I would like a map of the capital, please. I am going to follow the north route. I'd like to visit the aquarium. Please give me a map of the town. I plan to follow the north route. I want to visit the aquarium.",
+      "exampleTranslation": "两条路线都到游客广场。 我请求首都Luma地图，计划沿当地北路前进，并想参观水族馆。 我请求小镇Pavo地图，计划沿当地北路前进，并想参观水族馆。"
+    },
+    {
+      "id": "word-visit",
+      "english": "visit",
+      "translation": "参观；访问；一次参观",
+      "example": "I would like to visit the aquarium. Please give me a map of the capital. I plan to follow the north route. I want to visit the zoo. Could I have a map of the capital, please? I will follow the south route. I would like to visit the aquarium. I would like a map of the town, please. I am going to follow the south route. I'd like to visit the aquarium.",
+      "exampleTranslation": "我想参观水族馆。 我请求首都Luma地图，计划沿当地北路前进，并想参观动物园。 我请求首都Luma地图，计划沿当地南路前进，并想参观水族馆。 我请求小镇Pavo地图，计划沿当地南路前进，并想参观水族馆。"
+    },
+    {
+      "id": "word-follow",
+      "english": "follow",
+      "translation": "沿着；遵循",
+      "example": "I will follow the north route. I am going to follow the north route. I plan to follow the north route. I will follow the south route. I am going to follow the south route. I plan to follow the south route.",
+      "exampleTranslation": "以下分别示范北路或南路的完整计划句，不是同一时刻走两条：我会沿北路前进。我打算沿北路前进。我计划沿北路前进。我会沿南路前进。我打算沿南路前进。我计划沿南路前进。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-destination-choice-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-country",
+        "word-nation",
+        "word-capital",
+        "word-city",
+        "word-town",
+        "word-district",
+        "word-province",
+        "word-region",
+        "word-continent",
+        "word-world",
+        "word-i",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-destination-choice-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-north",
+        "word-south",
+        "word-east",
+        "word-west",
+        "word-central",
+        "word-international",
+        "word-foreign",
+        "word-abroad",
+        "word-overseas",
+        "word-domestic",
+        "word-map",
+        "word-route"
+      ]
+    },
+    {
+      "id": "group-destination-choice-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-sight",
+        "word-landmark",
+        "word-attraction",
+        "word-zoo",
+        "word-aquarium",
+        "word-stadium",
+        "word-campus",
+        "word-harbor",
+        "word-dock",
+        "word-tunnel",
+        "word-visit",
+        "word-follow"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "place-map",
+      "title": "本次地点地图",
+      "values": { "capital": "首都Luma地图", "town": "小镇Pavo地图" }
+    },
+    { "key": "route-direction", "title": "本次路线计划", "values": { "north": "北路", "south": "南路" } },
+    { "key": "visitor-place", "title": "本次参观意向", "values": { "zoo": "动物园", "aquarium": "水族馆" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-destination-choice-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "整组使用虚构地图：国家Kora的首都是城市Luma，小镇Pavo在Delta区，Delta区属于Mira省，Mira省在Coast区域。Kora与另一个国家Bora在同一片虚构大陆上；世界示意图只标这片大陆。nation在这张卡指Kora这个国家，不推断族群。所有地名与关系由标签给定。 虚构欢迎区地图V的北箭头朝上，北门在南门上方，东门在西门右侧。中心车站有标为国际咨询的服务桌。来自Bora的访客在Kora卡上称外国访客；abroad相对Kora，overseas示例跨海，domestic示例只在Kora境内。北路与南路均通往同一游客广场。 虚构游客图V明确：旧塔是地标和景点，动物园是景点；水族馆在体育场西边，校园在港口北边，码头在隧道入口旁。北箭头仍朝上。动物园与水族馆在游客广场旁，均可作为参观意向；选择不表示已经参观。 资料包另有首都与小镇两张游客图：两处各有北路和南路，均到当地游客广场；两处广场旁各有可参观的动物园和水族馆。所选地图、路线与景点属于同一所选地点，八种组合都合理。所有选择是请求或计划。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-destination-choice-day-1"
+    },
+    {
+      "id": "unit-destination-choice-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-destination-choice-day-2"
+    },
+    {
+      "id": "unit-destination-choice-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-destination-choice-day-3"
+    },
+    {
+      "id": "unit-destination-choice-day-recognize-1",
+      "kind": "recognize",
+      "title": "读国家的两个名称",
+      "prompt": "卡A把country和nation用于同一个虚构国家Kora。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-country", "word-nation", "word-north", "word-south", "word-map"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "This country is called Kora. Kora is a fictional nation.",
+      "lineTranslation": "这个国家叫Kora。Kora是虚构国家。",
+      "options": [
+        {
+          "id": "unit-destination-choice-day-recognize-1-yes",
+          "english": "This country is called Kora. Kora is a fictional nation.",
+          "translation": "这个国家叫Kora。Kora是虚构国家。",
+          "wordIds": ["word-country", "word-nation"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-destination-choice-day-recognize-1-other",
+          "english": "The north gate is above the south gate on this map.",
+          "translation": "本图北门在南门上方。",
+          "wordIds": ["word-north", "word-south", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-destination-choice-day-recognize-2",
+      "kind": "recognize",
+      "title": "按箭头读北与南",
+      "prompt": "卡A北箭头朝上，门位置直接标好。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-north", "word-south", "word-map", "word-sight", "word-landmark"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The north gate is above the south gate on this map.",
+      "lineTranslation": "本图北门在南门上方。",
+      "options": [
+        {
+          "id": "unit-destination-choice-day-recognize-2-yes",
+          "english": "The north gate is above the south gate on this map.",
+          "translation": "本图北门在南门上方。",
+          "wordIds": ["word-north", "word-south", "word-map"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-destination-choice-day-recognize-2-other",
+          "english": "The old tower is a sight and a landmark.",
+          "translation": "这座旧塔是一处景点和地标。",
+          "wordIds": ["word-sight", "word-landmark"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-destination-choice-day-recognize-3",
+      "kind": "recognize",
+      "title": "读塔的两个标签",
+      "prompt": "卡A直接把塔标为景点和地标，不从外观猜是否著名。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sight", "word-landmark", "word-country", "word-nation"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The old tower is a sight and a landmark.",
+      "lineTranslation": "这座旧塔是一处景点和地标。",
+      "options": [
+        {
+          "id": "unit-destination-choice-day-recognize-3-yes",
+          "english": "The old tower is a sight and a landmark.",
+          "translation": "这座旧塔是一处景点和地标。",
+          "wordIds": ["word-sight", "word-landmark"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-destination-choice-day-recognize-3-other",
+          "english": "This country is called Kora. Kora is a fictional nation.",
+          "translation": "这个国家叫Kora。Kora是虚构国家。",
+          "wordIds": ["word-country", "word-nation"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-destination-choice-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我想参观动物园。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-zoo", "word-i", "word-visit"],
+      "tokens": ["I", "would", "like", "to", "visit", "the", "zoo."],
+      "options": [
+        {
+          "id": "unit-destination-choice-day-order-answer",
+          "english": "I would like to visit the zoo.",
+          "translation": "我想参观动物园。",
+          "wordIds": ["word-zoo", "word-i", "word-visit"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I would like to visit the zoo."]
+        }
+      ]
+    },
+    {
+      "id": "unit-destination-choice-day-choice-1",
+      "kind": "choice",
+      "title": "本次地点地图",
+      "prompt": "首都与小镇两张图都可请求，且各有两条路线和两处景点。",
+      "requiresWordIds": ["word-capital", "word-i", "word-please", "word-map", "word-town"],
+      "options": [
+        {
+          "id": "unit-destination-choice-day-choose-1-capital",
+          "english": "Could I have a map of the capital, please?",
+          "translation": "可以给我一张首都地图吗？",
+          "wordIds": ["word-capital", "word-i", "word-please", "word-map"],
+          "acceptable": true,
+          "feedback": "本次请求首都Luma地图。接下来沿用这一项。",
+          "effects": { "place-map": "capital" }
+        },
+        {
+          "id": "unit-destination-choice-day-choose-1-town",
+          "english": "Could I have a map of the town, please?",
+          "translation": "可以给我一张小镇地图吗？",
+          "wordIds": ["word-town", "word-i", "word-please", "word-map"],
+          "acceptable": true,
+          "feedback": "本次请求小镇Pavo地图。接下来沿用这一项。",
+          "effects": { "place-map": "town" }
+        }
+      ]
+    },
+    {
+      "id": "unit-destination-choice-day-choice-2",
+      "kind": "choice",
+      "title": "本次路线计划",
+      "prompt": "在刚选地点，北路与南路都到当地游客广场。选一条计划路线。",
+      "requiresWordIds": ["word-north", "word-i", "word-route", "word-follow", "word-south"],
+      "options": [
+        {
+          "id": "unit-destination-choice-day-choose-2-north",
+          "english": "I will follow the north route.",
+          "translation": "我会沿北路前进。",
+          "wordIds": ["word-north", "word-i", "word-route", "word-follow"],
+          "acceptable": true,
+          "feedback": "本次计划沿北路前进。接下来沿用这一项。",
+          "effects": { "route-direction": "north" }
+        },
+        {
+          "id": "unit-destination-choice-day-choose-2-south",
+          "english": "I will follow the south route.",
+          "translation": "我会沿南路前进。",
+          "wordIds": ["word-south", "word-i", "word-route", "word-follow"],
+          "acceptable": true,
+          "feedback": "本次计划沿南路前进。接下来沿用这一项。",
+          "effects": { "route-direction": "south" }
+        }
+      ]
+    },
+    {
+      "id": "unit-destination-choice-day-choice-3",
+      "kind": "choice",
+      "title": "本次参观意向",
+      "prompt": "所选地点的动物园与水族馆都在广场旁且可参观。只表达意向。",
+      "requiresWordIds": ["word-zoo", "word-i", "word-visit", "word-aquarium"],
+      "options": [
+        {
+          "id": "unit-destination-choice-day-choose-3-zoo",
+          "english": "I would like to visit the zoo.",
+          "translation": "我想参观动物园。",
+          "wordIds": ["word-zoo", "word-i", "word-visit"],
+          "acceptable": true,
+          "feedback": "本次表达动物园参观意向。接下来沿用这一项。",
+          "effects": { "visitor-place": "zoo" }
+        },
+        {
+          "id": "unit-destination-choice-day-choose-3-aquarium",
+          "english": "I would like to visit the aquarium.",
+          "translation": "我想参观水族馆。",
+          "wordIds": ["word-aquarium", "word-i", "word-visit"],
+          "acceptable": true,
+          "feedback": "本次表达水族馆参观意向。接下来沿用这一项。",
+          "effects": { "visitor-place": "aquarium" }
+        }
+      ]
+    },
+    {
+      "id": "unit-destination-choice-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-capital",
+        "word-north",
+        "word-zoo",
+        "word-i",
+        "word-please",
+        "word-map",
+        "word-route",
+        "word-visit",
+        "word-follow",
+        "word-aquarium",
+        "word-south",
+        "word-town"
+      ],
+      "speaker": "虚构游客资料员 Jo",
+      "line": "Which map, route, and attraction would you like?",
+      "lineTranslation": "你想要哪张地图，计划走哪条路，想参观哪处景点？",
+      "cases": [
+        {
+          "when": { "place-map": "capital", "route-direction": "north", "visitor-place": "zoo" },
+          "prompt": "这次选了首都Luma地图、北路、动物园。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-1",
+              "english": "Could I have a map of the capital, please? I will follow the north route. I would like to visit the zoo.",
+              "translation": "我请求首都Luma地图，计划沿当地北路前进，并想参观动物园。",
+              "wordIds": [
+                "word-capital",
+                "word-north",
+                "word-zoo",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求首都Luma地图，计划沿该地点北路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the capital, please? I will follow the north route. I would like to visit the zoo.",
+                "I would like a map of the capital, please. I am going to follow the north route. I'd like to visit the zoo.",
+                "Please give me a map of the capital. I plan to follow the north route. I want to visit the zoo."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "capital", "route-direction": "north", "visitor-place": "aquarium" },
+          "prompt": "这次选了首都Luma地图、北路、水族馆。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-2",
+              "english": "Could I have a map of the capital, please? I will follow the north route. I would like to visit the aquarium.",
+              "translation": "我请求首都Luma地图，计划沿当地北路前进，并想参观水族馆。",
+              "wordIds": [
+                "word-capital",
+                "word-north",
+                "word-aquarium",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求首都Luma地图，计划沿该地点北路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the capital, please? I will follow the north route. I would like to visit the aquarium.",
+                "I would like a map of the capital, please. I am going to follow the north route. I'd like to visit the aquarium.",
+                "Please give me a map of the capital. I plan to follow the north route. I want to visit the aquarium."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "capital", "route-direction": "south", "visitor-place": "zoo" },
+          "prompt": "这次选了首都Luma地图、南路、动物园。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-3",
+              "english": "Could I have a map of the capital, please? I will follow the south route. I would like to visit the zoo.",
+              "translation": "我请求首都Luma地图，计划沿当地南路前进，并想参观动物园。",
+              "wordIds": [
+                "word-capital",
+                "word-south",
+                "word-zoo",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求首都Luma地图，计划沿该地点南路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the capital, please? I will follow the south route. I would like to visit the zoo.",
+                "I would like a map of the capital, please. I am going to follow the south route. I'd like to visit the zoo.",
+                "Please give me a map of the capital. I plan to follow the south route. I want to visit the zoo."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "capital", "route-direction": "south", "visitor-place": "aquarium" },
+          "prompt": "这次选了首都Luma地图、南路、水族馆。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-4",
+              "english": "Could I have a map of the capital, please? I will follow the south route. I would like to visit the aquarium.",
+              "translation": "我请求首都Luma地图，计划沿当地南路前进，并想参观水族馆。",
+              "wordIds": [
+                "word-capital",
+                "word-south",
+                "word-aquarium",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求首都Luma地图，计划沿该地点南路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the capital, please? I will follow the south route. I would like to visit the aquarium.",
+                "I would like a map of the capital, please. I am going to follow the south route. I'd like to visit the aquarium.",
+                "Please give me a map of the capital. I plan to follow the south route. I want to visit the aquarium."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "north", "visitor-place": "zoo" },
+          "prompt": "这次选了小镇Pavo地图、北路、动物园。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-5",
+              "english": "Could I have a map of the town, please? I will follow the north route. I would like to visit the zoo.",
+              "translation": "我请求小镇Pavo地图，计划沿当地北路前进，并想参观动物园。",
+              "wordIds": [
+                "word-town",
+                "word-north",
+                "word-zoo",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求小镇Pavo地图，计划沿该地点北路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the town, please? I will follow the north route. I would like to visit the zoo.",
+                "I would like a map of the town, please. I am going to follow the north route. I'd like to visit the zoo.",
+                "Please give me a map of the town. I plan to follow the north route. I want to visit the zoo."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "north", "visitor-place": "aquarium" },
+          "prompt": "这次选了小镇Pavo地图、北路、水族馆。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-6",
+              "english": "Could I have a map of the town, please? I will follow the north route. I would like to visit the aquarium.",
+              "translation": "我请求小镇Pavo地图，计划沿当地北路前进，并想参观水族馆。",
+              "wordIds": [
+                "word-town",
+                "word-north",
+                "word-aquarium",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求小镇Pavo地图，计划沿该地点北路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the town, please? I will follow the north route. I would like to visit the aquarium.",
+                "I would like a map of the town, please. I am going to follow the north route. I'd like to visit the aquarium.",
+                "Please give me a map of the town. I plan to follow the north route. I want to visit the aquarium."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "south", "visitor-place": "zoo" },
+          "prompt": "这次选了小镇Pavo地图、南路、动物园。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-7",
+              "english": "Could I have a map of the town, please? I will follow the south route. I would like to visit the zoo.",
+              "translation": "我请求小镇Pavo地图，计划沿当地南路前进，并想参观动物园。",
+              "wordIds": [
+                "word-town",
+                "word-south",
+                "word-zoo",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求小镇Pavo地图，计划沿该地点南路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the town, please? I will follow the south route. I would like to visit the zoo.",
+                "I would like a map of the town, please. I am going to follow the south route. I'd like to visit the zoo.",
+                "Please give me a map of the town. I plan to follow the south route. I want to visit the zoo."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "south", "visitor-place": "aquarium" },
+          "prompt": "这次选了小镇Pavo地图、南路、水族馆。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-final-8",
+              "english": "Could I have a map of the town, please? I will follow the south route. I would like to visit the aquarium.",
+              "translation": "我请求小镇Pavo地图，计划沿当地南路前进，并想参观水族馆。",
+              "wordIds": [
+                "word-town",
+                "word-south",
+                "word-aquarium",
+                "word-i",
+                "word-please",
+                "word-map",
+                "word-route",
+                "word-visit",
+                "word-follow"
+              ],
+              "acceptable": true,
+              "feedback": "你请求小镇Pavo地图，计划沿该地点南路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。",
+              "accepted": [
+                "Could I have a map of the town, please? I will follow the south route. I would like to visit the aquarium.",
+                "I would like a map of the town, please. I am going to follow the south route. I'd like to visit the aquarium.",
+                "Please give me a map of the town. I plan to follow the south route. I want to visit the aquarium."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Have I already received the map or completed the visit?",
+        "translation": "我已经收到地图或完成参观了吗？",
+        "reply": "No. You are requesting a map and stating a route plan and a visit preference.",
+        "replyTranslation": "没有，你正在请求地图，并表达路线计划和参观意向。"
+      }
+    },
+    {
+      "id": "unit-destination-choice-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "place-map": "capital", "route-direction": "north", "visitor-place": "zoo" },
+          "prompt": "你请求首都Luma地图，计划沿该地点北路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "capital", "route-direction": "north", "visitor-place": "aquarium" },
+          "prompt": "你请求首都Luma地图，计划沿该地点北路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "capital", "route-direction": "south", "visitor-place": "zoo" },
+          "prompt": "你请求首都Luma地图，计划沿该地点南路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "capital", "route-direction": "south", "visitor-place": "aquarium" },
+          "prompt": "你请求首都Luma地图，计划沿该地点南路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "north", "visitor-place": "zoo" },
+          "prompt": "你请求小镇Pavo地图，计划沿该地点北路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "north", "visitor-place": "aquarium" },
+          "prompt": "你请求小镇Pavo地图，计划沿该地点北路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "south", "visitor-place": "zoo" },
+          "prompt": "你请求小镇Pavo地图，计划沿该地点南路前进，并表达动物园参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town", "route-direction": "south", "visitor-place": "aquarium" },
+          "prompt": "你请求小镇Pavo地图，计划沿该地点南路前进，并表达水族馆参观意向。八组合都有图卡依据；没有交图、出发、到达或参观完成回复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-destination-choice-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-destination-choice-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "请求首都或小镇地图，选北路或南路，再表达动物园或水族馆参观意向。",
+    "icon": "compass",
+    "minutes": 16,
+    "order": 187,
+    "theme": "travel"
+  }
+}

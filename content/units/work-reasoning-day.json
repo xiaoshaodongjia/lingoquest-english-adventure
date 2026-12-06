@@ -1,0 +1,853 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-reasoning-day",
+  "type": "application",
+  "title": "综合：理解计划理由，说明判断和投入安排",
+  "description": "把三段词句连成一次工作沟通，读懂回应，选择下一步，再沿用自己的选择表达。",
+  "contextDefaults": {
+    "focus": null,
+    "method": null,
+    "followup": null
+  },
+  "words": [
+    {
+      "id": "word-viable",
+      "english": "viable",
+      "translation": "可行的；能持续运作的",
+      "example": "A viability study can show whether the plan is viable.",
+      "exampleTranslation": "可行性研究可以表明计划是否可行。"
+    },
+    {
+      "id": "word-viability",
+      "english": "viability",
+      "translation": "可行性；持续运作能力",
+      "example": "A viability study can show whether the plan is viable. I will check the viability. I am going to check the viability. I plan to check the viability.",
+      "exampleTranslation": "可行性研究可以表明计划是否可行。 我会检查可行性。 我打算检查可行性。 我计划检查可行性。"
+    },
+    {
+      "id": "word-plausible",
+      "english": "plausible",
+      "translation": "看似合理的；可信的",
+      "example": "The plausibility of the explanation depends on whether its details are plausible.",
+      "exampleTranslation": "这个解释的可信程度取决于细节是否合理。"
+    },
+    {
+      "id": "word-plausibility",
+      "english": "plausibility",
+      "translation": "表面合理性；可信程度",
+      "example": "The plausibility of the explanation depends on whether its details are plausible.",
+      "exampleTranslation": "这个解释的可信程度取决于细节是否合理。"
+    },
+    {
+      "id": "word-nuance",
+      "english": "nuance",
+      "translation": "细微差别；细微含义",
+      "example": "A different perspective may reveal a nuance.",
+      "exampleTranslation": "换一个观察角度可能发现细微差别。"
+    },
+    {
+      "id": "word-perspective",
+      "english": "perspective",
+      "translation": "观察角度；观点",
+      "example": "A different perspective may reveal a nuance.",
+      "exampleTranslation": "换一个观察角度可能发现细微差别。"
+    },
+    {
+      "id": "word-viewpoint",
+      "english": "viewpoint",
+      "translation": "观点；看法",
+      "example": "Explain the rationale behind your viewpoint.",
+      "exampleTranslation": "解释一下你的观点背后的理由。"
+    },
+    {
+      "id": "word-rationale",
+      "english": "rationale",
+      "translation": "理由；依据",
+      "example": "Explain the rationale behind your viewpoint. I will read the rationale. I am going to read the rationale. I plan to read the rationale.",
+      "exampleTranslation": "解释一下你的观点背后的理由。 我会阅读理由说明。 我打算阅读理由说明。 我计划阅读理由说明。"
+    },
+    {
+      "id": "word-rational",
+      "english": "rational",
+      "translation": "理性的；有合理依据的",
+      "example": "The report compares rational choices with an irrational reaction.",
+      "exampleTranslation": "报告比较了理性选择与一次非理性反应。"
+    },
+    {
+      "id": "word-irrational",
+      "english": "irrational",
+      "translation": "非理性的；不合情理的",
+      "example": "The report compares rational choices with an irrational reaction.",
+      "exampleTranslation": "报告比较了理性选择与一次非理性反应。"
+    },
+    {
+      "id": "word-pragmatic",
+      "english": "pragmatic",
+      "translation": "务实的；注重实际的",
+      "example": "A pragmatic approach shows pragmatism.",
+      "exampleTranslation": "务实的方法体现了注重实际的态度。"
+    },
+    {
+      "id": "word-pragmatism",
+      "english": "pragmatism",
+      "translation": "务实态度；实用主义",
+      "example": "A pragmatic approach shows pragmatism.",
+      "exampleTranslation": "务实的方法体现了注重实际的态度。"
+    },
+    {
+      "id": "word-strategic",
+      "english": "strategic",
+      "translation": "战略的；全局计划的",
+      "example": "Each tactic supports the strategic plan. I will read the strategic plan. I am going to read the strategic plan. I plan to read the strategic plan.",
+      "exampleTranslation": "每项具体策略都支持全局计划。 我会阅读全局计划。 我打算阅读全局计划。 我计划阅读全局计划。"
+    },
+    {
+      "id": "word-tactic",
+      "english": "tactic",
+      "translation": "具体策略；手段",
+      "example": "Each tactic supports the strategic plan.",
+      "exampleTranslation": "每项具体策略都支持全局计划。"
+    },
+    {
+      "id": "word-tactical",
+      "english": "tactical",
+      "translation": "战术的；具体策略的",
+      "example": "The initiative includes a tactical change.",
+      "exampleTranslation": "这项新举措包含一项具体策略调整。"
+    },
+    {
+      "id": "word-initiative",
+      "english": "initiative",
+      "translation": "新举措；主动性",
+      "example": "The initiative includes a tactical change. I will check the initiative. I am going to check the initiative. I plan to check the initiative.",
+      "exampleTranslation": "这项新举措包含一项具体策略调整。 我会核对新举措。 我打算核对新举措。 我计划核对新举措。"
+    },
+    {
+      "id": "word-initiate",
+      "english": "initiate",
+      "translation": "发起；开始实施",
+      "example": "We will initiate a discussion about the role of intuition.",
+      "exampleTranslation": "我们会发起一场关于直觉作用的讨论。"
+    },
+    {
+      "id": "word-intuition",
+      "english": "intuition",
+      "translation": "直觉",
+      "example": "We will initiate a discussion about the role of intuition.",
+      "exampleTranslation": "我们会发起一场关于直觉作用的讨论。"
+    },
+    {
+      "id": "word-intuitive",
+      "english": "intuitive",
+      "translation": "直观易懂的；凭直觉的",
+      "example": "An intuitive system helps a proactive team act early.",
+      "exampleTranslation": "直观易懂的系统有助于主动的团队及早行动。"
+    },
+    {
+      "id": "word-proactive",
+      "english": "proactive",
+      "translation": "主动预先行动的",
+      "example": "An intuitive system helps a proactive team act early.",
+      "exampleTranslation": "直观易懂的系统有助于主动的团队及早行动。"
+    },
+    {
+      "id": "word-reactive",
+      "english": "reactive",
+      "translation": "被动回应的；反应性的",
+      "example": "A reactive reply can become impulsive if we do not pause.",
+      "exampleTranslation": "如果我们不稍作停顿，被动回应可能变得冲动。"
+    },
+    {
+      "id": "word-impulsive",
+      "english": "impulsive",
+      "translation": "冲动的",
+      "example": "A reactive reply can become impulsive if we do not pause.",
+      "exampleTranslation": "如果我们不稍作停顿，被动回应可能变得冲动。"
+    },
+    {
+      "id": "word-diligent",
+      "english": "diligent",
+      "translation": "勤勉的；认真细致的",
+      "example": "A diligent worker may dedicate time to checking details.",
+      "exampleTranslation": "认真细致的员工可能会专门花时间核对细节。"
+    },
+    {
+      "id": "word-dedicate",
+      "english": "dedicate",
+      "translation": "投入；专门用于",
+      "example": "A diligent worker may dedicate time to checking details.",
+      "exampleTranslation": "认真细致的员工可能会专门花时间核对细节。"
+    },
+    {
+      "id": "word-devote",
+      "english": "devote",
+      "translation": "投入；致力于",
+      "example": "We will devote time to this commitment.",
+      "exampleTranslation": "我们会投入时间履行这项承诺。"
+    },
+    {
+      "id": "word-commitment",
+      "english": "commitment",
+      "translation": "承诺；投入",
+      "example": "We will devote time to this commitment. I will check the commitment. I am going to check the commitment. I plan to check the commitment.",
+      "exampleTranslation": "我们会投入时间履行这项承诺。 我会核对承诺内容。 我打算核对承诺内容。 我计划核对承诺内容。"
+    },
+    {
+      "id": "word-commit",
+      "english": "commit",
+      "translation": "承诺；投入；做出",
+      "example": "We will commit to regular practice and show perseverance. I will commit to regular practice. I am going to commit to regular practice. I plan to commit to regular practice.",
+      "exampleTranslation": "我们会承诺定期练习，并坚持不懈。 我会承诺定期练习。 我打算承诺定期练习。 我计划承诺定期练习。"
+    },
+    {
+      "id": "word-perseverance",
+      "english": "perseverance",
+      "translation": "坚持不懈",
+      "example": "We will commit to regular practice and show perseverance.",
+      "exampleTranslation": "我们会承诺定期练习，并坚持不懈。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will read the rationale. I will check the viability.",
+      "exampleTranslation": "我会阅读理由说明。 我会检查可行性。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the rationale. I will read the strategic plan.",
+      "exampleTranslation": "我会阅读理由说明。 我会阅读全局计划。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the viability. I will check the initiative.",
+      "exampleTranslation": "我会检查可行性。 我会核对新举措。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-reasoning-day-1",
+      "title": "词卡 1",
+      "wordIds": ["word-viable", "word-viability", "word-plausible", "word-plausibility", "word-nuance"]
+    },
+    {
+      "id": "group-work-reasoning-day-2",
+      "title": "词卡 2",
+      "wordIds": ["word-perspective", "word-viewpoint", "word-rationale", "word-rational", "word-irrational"]
+    },
+    {
+      "id": "group-work-reasoning-day-3",
+      "title": "词卡 3",
+      "wordIds": ["word-pragmatic", "word-pragmatism", "word-strategic", "word-tactic", "word-tactical"]
+    },
+    {
+      "id": "group-work-reasoning-day-4",
+      "title": "词卡 4",
+      "wordIds": ["word-initiative", "word-initiate", "word-intuition", "word-intuitive", "word-proactive"]
+    },
+    {
+      "id": "group-work-reasoning-day-5",
+      "title": "词卡 5",
+      "wordIds": ["word-reactive", "word-impulsive", "word-diligent", "word-dedicate", "word-devote"]
+    },
+    {
+      "id": "group-work-reasoning-day-6",
+      "title": "词卡 6",
+      "wordIds": ["word-commitment", "word-commit", "word-perseverance"]
+    },
+    {
+      "id": "group-work-reasoning-day-7",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会阅读理由说明。",
+        "b": "我会检查可行性。"
+      }
+    },
+    {
+      "key": "method",
+      "title": "第 2 项计划",
+      "values": {
+        "a": "我会阅读全局计划。",
+        "b": "我会核对新举措。"
+      }
+    },
+    {
+      "key": "followup",
+      "title": "第 3 项计划",
+      "values": {
+        "a": "我会核对承诺内容。",
+        "b": "我会承诺定期练习。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-reasoning-day-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reasoning-day-1"
+    },
+    {
+      "id": "unit-work-reasoning-day-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reasoning-day-2"
+    },
+    {
+      "id": "unit-work-reasoning-day-teach-3",
+      "kind": "teach",
+      "title": "词卡 3",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reasoning-day-3"
+    },
+    {
+      "id": "unit-work-reasoning-day-teach-4",
+      "kind": "teach",
+      "title": "词卡 4",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reasoning-day-4"
+    },
+    {
+      "id": "unit-work-reasoning-day-teach-5",
+      "kind": "teach",
+      "title": "词卡 5",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reasoning-day-5"
+    },
+    {
+      "id": "unit-work-reasoning-day-teach-6",
+      "kind": "teach",
+      "title": "词卡 6",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reasoning-day-6"
+    },
+    {
+      "id": "unit-work-reasoning-day-teach-7",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reasoning-day-7"
+    },
+    {
+      "id": "unit-work-reasoning-day-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-viable", "word-viability", "word-rational", "word-irrational"],
+      "speaker": "同事 Jo",
+      "line": "A viability study can show whether the plan is viable.",
+      "lineTranslation": "可行性研究可以表明计划是否可行。",
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-recognize-1-yes",
+          "english": "A viability study can show whether the plan is viable.",
+          "translation": "可行性研究可以表明计划是否可行。",
+          "wordIds": ["word-viable", "word-viability"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-reasoning-day-recognize-1-other",
+          "english": "The report compares rational choices with an irrational reaction.",
+          "translation": "报告比较了理性选择与一次非理性反应。",
+          "wordIds": ["word-rational", "word-irrational"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reasoning-day-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-rational", "word-irrational", "word-intuitive", "word-proactive"],
+      "speaker": "同事 Jo",
+      "line": "The report compares rational choices with an irrational reaction.",
+      "lineTranslation": "报告比较了理性选择与一次非理性反应。",
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-recognize-2-yes",
+          "english": "The report compares rational choices with an irrational reaction.",
+          "translation": "报告比较了理性选择与一次非理性反应。",
+          "wordIds": ["word-rational", "word-irrational"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-reasoning-day-recognize-2-other",
+          "english": "An intuitive system helps a proactive team act early.",
+          "translation": "直观易懂的系统有助于主动的团队及早行动。",
+          "wordIds": ["word-intuitive", "word-proactive"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reasoning-day-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-intuitive", "word-proactive", "word-viable", "word-viability"],
+      "speaker": "同事 Jo",
+      "line": "An intuitive system helps a proactive team act early.",
+      "lineTranslation": "直观易懂的系统有助于主动的团队及早行动。",
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-recognize-3-yes",
+          "english": "An intuitive system helps a proactive team act early.",
+          "translation": "直观易懂的系统有助于主动的团队及早行动。",
+          "wordIds": ["word-intuitive", "word-proactive"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-reasoning-day-recognize-3-other",
+          "english": "A viability study can show whether the plan is viable.",
+          "translation": "可行性研究可以表明计划是否可行。",
+          "wordIds": ["word-viable", "word-viability"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reasoning-day-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-rationale", "word-i"],
+      "tokens": ["read", "the", "rationale.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-order-plan",
+          "english": "I will read the rationale.",
+          "translation": "我会阅读理由说明。",
+          "wordIds": ["word-rationale", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will read the rationale.",
+            "I am going to read the rationale.",
+            "I plan to read the rationale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reasoning-day-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-rationale",
+        "word-viability",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-choose-focus-a",
+          "english": "I will read the rationale.",
+          "translation": "我会阅读理由说明。",
+          "wordIds": ["word-rationale", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will read the rationale.",
+            "I am going to read the rationale.",
+            "I plan to read the rationale."
+          ]
+        },
+        {
+          "id": "unit-work-reasoning-day-choose-focus-b",
+          "english": "I will check the viability.",
+          "translation": "我会检查可行性。",
+          "wordIds": ["word-viability", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will check the viability.",
+            "I am going to check the viability.",
+            "I plan to check the viability."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reasoning-day-choose-method",
+      "kind": "choice",
+      "title": "选第 2 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-strategic",
+        "word-initiative",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-choose-method-a",
+          "english": "I will read the strategic plan.",
+          "translation": "我会阅读全局计划。",
+          "wordIds": ["word-strategic", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "a"
+          },
+          "accepted": [
+            "I will read the strategic plan.",
+            "I am going to read the strategic plan.",
+            "I plan to read the strategic plan."
+          ]
+        },
+        {
+          "id": "unit-work-reasoning-day-choose-method-b",
+          "english": "I will check the initiative.",
+          "translation": "我会核对新举措。",
+          "wordIds": ["word-initiative", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "b"
+          },
+          "accepted": [
+            "I will check the initiative.",
+            "I am going to check the initiative.",
+            "I plan to check the initiative."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reasoning-day-choose-followup",
+      "kind": "choice",
+      "title": "选第 3 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-commitment",
+        "word-commit",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-choose-followup-a",
+          "english": "I will check the commitment.",
+          "translation": "我会核对承诺内容。",
+          "wordIds": ["word-commitment", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "a"
+          },
+          "accepted": [
+            "I will check the commitment.",
+            "I am going to check the commitment.",
+            "I plan to check the commitment."
+          ]
+        },
+        {
+          "id": "unit-work-reasoning-day-choose-followup-b",
+          "english": "I will commit to regular practice.",
+          "translation": "我会承诺定期练习。",
+          "wordIds": ["word-commit", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "b"
+          },
+          "accepted": [
+            "I will commit to regular practice.",
+            "I am going to commit to regular practice.",
+            "I plan to commit to regular practice."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reasoning-day-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-rationale",
+        "word-viability",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-reasoning-day-express-focus-a",
+              "english": "I will read the rationale.",
+              "translation": "我会阅读理由说明。",
+              "wordIds": ["word-rationale", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the rationale.",
+                "I am going to read the rationale.",
+                "I plan to read the rationale."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-reasoning-day-express-focus-b",
+              "english": "I will check the viability.",
+              "translation": "我会检查可行性。",
+              "wordIds": ["word-viability", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the viability.",
+                "I am going to check the viability.",
+                "I plan to check the viability."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-reasoning-day-express-method",
+      "kind": "express",
+      "title": "自己说清第 2 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-strategic",
+        "word-initiative",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "method": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-reasoning-day-express-method-a",
+              "english": "I will read the strategic plan.",
+              "translation": "我会阅读全局计划。",
+              "wordIds": ["word-strategic", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the strategic plan.",
+                "I am going to read the strategic plan.",
+                "I plan to read the strategic plan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "method": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-reasoning-day-express-method-b",
+              "english": "I will check the initiative.",
+              "translation": "我会核对新举措。",
+              "wordIds": ["word-initiative", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the initiative.",
+                "I am going to check the initiative.",
+                "I plan to check the initiative."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-reasoning-day-express-followup",
+      "kind": "express",
+      "title": "自己说清第 3 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-commitment",
+        "word-commit",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "followup": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-reasoning-day-express-followup-a",
+              "english": "I will check the commitment.",
+              "translation": "我会核对承诺内容。",
+              "wordIds": ["word-commitment", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the commitment.",
+                "I am going to check the commitment.",
+                "I plan to check the commitment."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "followup": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-reasoning-day-express-followup-b",
+              "english": "I will commit to regular practice.",
+              "translation": "我会承诺定期练习。",
+              "wordIds": ["word-commit", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will commit to regular practice.",
+                "I am going to commit to regular practice.",
+                "I plan to commit to regular practice."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-reasoning-day-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-reasoning-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 267,
+    "theme": "work",
+    "summary": "读可行性与判断依据；理解策略并主动提出安排；说明行动、承诺和坚持"
+  }
+}

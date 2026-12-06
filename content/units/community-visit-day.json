@@ -1,0 +1,951 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-community-visit-day",
+  "type": "application",
+  "title": "综合：介绍社区身份，选活动并礼貌问清计划",
+  "description": "在虚构社区欢迎点选邻居或访客身份、选生日聚会或安静聊天，再选择请解释计划或没听清时请重说时间。身份不决定活动能力，三项选择形成八种合理沟通情境。",
+  "contextDefaults": { "identity": null, "activity": null, "request": null },
+  "words": [
+    {
+      "id": "word-neighbor",
+      "english": "neighbor",
+      "translation": "邻居",
+      "example": "My neighbor is part of this community. I'm your neighbor. I'd like to join the party. Could you explain the plan, please? Hello, I'm your neighbor. I would like to join the party. Please explain the plan. I'm your neighbor, and I want to join the party. Could you tell me more about the plan? I'm your neighbor. I'd like to join the party. Pardon? Could you repeat the times, please? Hello, I'm your neighbor. I would like to join the party. Please say the times again. I'm your neighbor, and I want to join the party. Could you repeat when the activities start? I'm your neighbor. I'd like to have a quiet conversation. Could you explain the plan, please? Hello, I'm your neighbor. I would like to have a quiet conversation. Please explain the plan. I'm your neighbor, and I want to have a quiet conversation. Could you tell me more about the plan? I'm your neighbor. I'd like to have a quiet conversation. Pardon? Could you repeat the times, please? Hello, I'm your neighbor. I would like to have a quiet conversation. Please say the times again. I'm your neighbor, and I want to have a quiet conversation. Could you repeat when the activities start?",
+      "exampleTranslation": "我的邻居是这个社区的一员。 我是隔壁邻居。我想参加14:00生日聚会。可以请你解释活动计划吗？ 我是隔壁邻居。我想参加14:00生日聚会。可以请你解释活动计划吗？ 我是隔壁邻居。我想参加14:00生日聚会。可以请你解释活动计划吗？ 我是隔壁邻居。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？ 我是隔壁邻居。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？ 我是隔壁邻居。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？ 我是隔壁邻居。我想参加15:00安静聊天。可以请你解释活动计划吗？ 我是隔壁邻居。我想参加15:00安静聊天。可以请你解释活动计划吗？ 我是隔壁邻居。我想参加15:00安静聊天。可以请你解释活动计划吗？ 我是隔壁邻居。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？ 我是隔壁邻居。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？ 我是隔壁邻居。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？"
+    },
+    {
+      "id": "word-community",
+      "english": "community",
+      "translation": "社区",
+      "example": "My neighbor is part of this community.",
+      "exampleTranslation": "我的邻居是这个社区的一员。"
+    },
+    {
+      "id": "word-local",
+      "english": "local",
+      "translation": "当地的；本地的",
+      "example": "A local person welcomes a visitor.",
+      "exampleTranslation": "一位本地人欢迎一位访客。"
+    },
+    {
+      "id": "word-visitor",
+      "english": "visitor",
+      "translation": "访客；来访者",
+      "example": "A local person welcomes a visitor. I'm a visitor. I'd like to join the party. Could you explain the plan, please? Hello, I'm a visitor. I would like to join the party. Please explain the plan. I'm a visitor, and I want to join the party. Could you tell me more about the plan? I'm a visitor. I'd like to join the party. Pardon? Could you repeat the times, please? Hello, I'm a visitor. I would like to join the party. Please say the times again. I'm a visitor, and I want to join the party. Could you repeat when the activities start? I'm a visitor. I'd like to have a quiet conversation. Could you explain the plan, please? Hello, I'm a visitor. I would like to have a quiet conversation. Please explain the plan. I'm a visitor, and I want to have a quiet conversation. Could you tell me more about the plan? I'm a visitor. I'd like to have a quiet conversation. Pardon? Could you repeat the times, please? Hello, I'm a visitor. I would like to have a quiet conversation. Please say the times again. I'm a visitor, and I want to have a quiet conversation. Could you repeat when the activities start?",
+      "exampleTranslation": "一位本地人欢迎一位访客。 我是来访者。我想参加14:00生日聚会。可以请你解释活动计划吗？ 我是来访者。我想参加14:00生日聚会。可以请你解释活动计划吗？ 我是来访者。我想参加14:00生日聚会。可以请你解释活动计划吗？ 我是来访者。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？ 我是来访者。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？ 我是来访者。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？ 我是来访者。我想参加15:00安静聊天。可以请你解释活动计划吗？ 我是来访者。我想参加15:00安静聊天。可以请你解释活动计划吗？ 我是来访者。我想参加15:00安静聊天。可以请你解释活动计划吗？ 我是来访者。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？ 我是来访者。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？ 我是来访者。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？"
+    },
+    {
+      "id": "word-resident",
+      "english": "resident",
+      "translation": "居民",
+      "example": "This resident is also a volunteer.",
+      "exampleTranslation": "这位居民也是一位志愿者。"
+    },
+    {
+      "id": "word-volunteer",
+      "english": "volunteer",
+      "translation": "志愿者",
+      "example": "This resident is also a volunteer.",
+      "exampleTranslation": "这位居民也是一位志愿者。"
+    },
+    {
+      "id": "word-group",
+      "english": "group",
+      "translation": "组；团体",
+      "example": "This group has a welcome team.",
+      "exampleTranslation": "这个团体有一个欢迎团队。"
+    },
+    {
+      "id": "word-team",
+      "english": "team",
+      "translation": "团队",
+      "example": "This group has a welcome team.",
+      "exampleTranslation": "这个团体有一个欢迎团队。"
+    },
+    {
+      "id": "word-member",
+      "english": "member",
+      "translation": "成员",
+      "example": "One person is a new member.",
+      "exampleTranslation": "一个人是新成员。"
+    },
+    {
+      "id": "word-person",
+      "english": "person",
+      "translation": "人；一个人",
+      "example": "One person is a new member.",
+      "exampleTranslation": "一个人是新成员。"
+    },
+    {
+      "id": "word-party",
+      "english": "party",
+      "translation": "聚会；派对",
+      "example": "This party is for Jo's birthday.",
+      "exampleTranslation": "这场聚会为Jo的生日而办。"
+    },
+    {
+      "id": "word-birthday",
+      "english": "birthday",
+      "translation": "生日",
+      "example": "This party is for Jo's birthday.",
+      "exampleTranslation": "这场聚会为Jo的生日而办。"
+    },
+    {
+      "id": "word-gift",
+      "english": "gift",
+      "translation": "礼物",
+      "example": "I have a gift, a birthday present for Jo.",
+      "exampleTranslation": "我有一份礼物，是送给Jo的生日礼物。"
+    },
+    {
+      "id": "word-present",
+      "english": "present",
+      "translation": "礼物",
+      "example": "I have a gift, a birthday present for Jo.",
+      "exampleTranslation": "我有一份礼物，是送给Jo的生日礼物。"
+    },
+    {
+      "id": "word-invite",
+      "english": "invite",
+      "translation": "邀请",
+      "example": "I invite Lin with this invitation.",
+      "exampleTranslation": "我用这份邀请函邀请Lin。"
+    },
+    {
+      "id": "word-invitation",
+      "english": "invitation",
+      "translation": "邀请；邀请函",
+      "example": "I invite Lin with this invitation.",
+      "exampleTranslation": "我用这份邀请函邀请Lin。"
+    },
+    {
+      "id": "word-celebrate",
+      "english": "celebrate",
+      "translation": "庆祝",
+      "example": "Please join us to celebrate Jo's birthday.",
+      "exampleTranslation": "请加入我们，一起庆祝Jo的生日。"
+    },
+    {
+      "id": "word-join",
+      "english": "join",
+      "translation": "参加；加入",
+      "example": "Please join us to celebrate Jo's birthday.",
+      "exampleTranslation": "请加入我们，一起庆祝Jo的生日。"
+    },
+    {
+      "id": "word-chat",
+      "english": "chat",
+      "translation": "聊天；闲聊",
+      "example": "Let's chat and have a short conversation.",
+      "exampleTranslation": "我们聊聊，作一次简短交谈吧。"
+    },
+    {
+      "id": "word-conversation",
+      "english": "conversation",
+      "translation": "交谈；谈话",
+      "example": "Let's chat and have a short conversation.",
+      "exampleTranslation": "我们聊聊，作一次简短交谈吧。"
+    },
+    {
+      "id": "word-sorry",
+      "english": "sorry",
+      "translation": "对不起；抱歉",
+      "example": "I'm sorry about the spill. Excuse me, may I pass?",
+      "exampleTranslation": "洒到东西我很抱歉。劳驾，我可以借过吗？"
+    },
+    {
+      "id": "word-excuse",
+      "english": "excuse",
+      "translation": "原谅；excuse me 用于礼貌引起注意或借过",
+      "example": "I'm sorry about the spill. Excuse me, may I pass?",
+      "exampleTranslation": "洒到东西我很抱歉。劳驾，我可以借过吗？"
+    },
+    {
+      "id": "word-pardon",
+      "english": "pardon",
+      "translation": "请再说一遍；pardon 用于没听清时",
+      "example": "Pardon? Could you explain the plan again?",
+      "exampleTranslation": "请再说一遍？可以再解释一下计划吗？"
+    },
+    {
+      "id": "word-agree",
+      "english": "agree",
+      "translation": "同意",
+      "example": "I agree to the morning meeting, but I refuse the late invitation.",
+      "exampleTranslation": "我同意早上的会面，但谢绝晚场邀请。"
+    },
+    {
+      "id": "word-refuse",
+      "english": "refuse",
+      "translation": "拒绝；谢绝",
+      "example": "I agree to the morning meeting, but I refuse the late invitation.",
+      "exampleTranslation": "我同意早上的会面，但谢绝晚场邀请。"
+    },
+    {
+      "id": "word-explain",
+      "english": "explain",
+      "translation": "解释；说明",
+      "example": "Pardon? Could you explain the plan again? Please explain the plan again.",
+      "exampleTranslation": "请再说一遍？可以再解释一下计划吗？ 请再解释一下计划。"
+    },
+    {
+      "id": "word-suggest",
+      "english": "suggest",
+      "translation": "建议；提议",
+      "example": "I suggest ten o'clock; we decide to meet then.",
+      "exampleTranslation": "我建议十点；我们决定那时会面。"
+    },
+    {
+      "id": "word-decide",
+      "english": "decide",
+      "translation": "决定",
+      "example": "I suggest ten o'clock; we decide to meet then.",
+      "exampleTranslation": "我建议十点；我们决定那时会面。"
+    },
+    {
+      "id": "word-share",
+      "english": "share",
+      "translation": "分享；共用",
+      "example": "I will share the table and support the plan.",
+      "exampleTranslation": "我会共用桌子，并支持这个计划。"
+    },
+    {
+      "id": "word-support",
+      "english": "support",
+      "translation": "支持；帮助支持",
+      "example": "I will share the table and support the plan.",
+      "exampleTranslation": "我会共用桌子，并支持这个计划。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain the plan.",
+      "exampleTranslation": "请解释这个计划。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "My friend is a visitor at this community event.",
+      "exampleTranslation": "我的朋友是这次社区活动的来访者。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "Could you repeat the time, please?",
+      "exampleTranslation": "可以请你重复时间吗？"
+    },
+    {
+      "id": "word-afternoon",
+      "english": "afternoon",
+      "translation": "下午",
+      "example": "The party is this afternoon.",
+      "exampleTranslation": "聚会在今天下午。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks for the invitation.",
+      "exampleTranslation": "谢谢你的邀请。"
+    },
+    {
+      "id": "word-repeat",
+      "english": "repeat",
+      "translation": "重复；再说一遍",
+      "example": "Could you repeat the times, please?",
+      "exampleTranslation": "可以请你重复这些时间吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-community-visit-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-neighbor",
+        "word-community",
+        "word-local",
+        "word-visitor",
+        "word-resident",
+        "word-volunteer",
+        "word-group",
+        "word-team",
+        "word-member",
+        "word-person",
+        "word-please",
+        "word-friend"
+      ]
+    },
+    {
+      "id": "group-community-visit-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-party",
+        "word-birthday",
+        "word-gift",
+        "word-present",
+        "word-invite",
+        "word-invitation",
+        "word-celebrate",
+        "word-join",
+        "word-chat",
+        "word-conversation",
+        "word-time",
+        "word-afternoon"
+      ]
+    },
+    {
+      "id": "group-community-visit-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-sorry",
+        "word-excuse",
+        "word-pardon",
+        "word-agree",
+        "word-refuse",
+        "word-explain",
+        "word-suggest",
+        "word-decide",
+        "word-share",
+        "word-support",
+        "word-thanks",
+        "word-repeat"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "identity",
+      "title": "本次虚构社区身份",
+      "values": { "neighbor": "隔壁邻居", "visitor": "来访者" }
+    },
+    {
+      "key": "activity",
+      "title": "本次自愿活动意向",
+      "values": { "party": "14:00生日聚会", "chat": "15:00安静聊天" }
+    },
+    {
+      "key": "request",
+      "title": "本次礼貌询问方式",
+      "values": { "explain": "请解释活动计划", "repeat": "没听清，请再说时间" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-community-visit-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "虚构欢迎点对邻居和访客同样开放，不按身份判断能力。今天生日聚会14:00开始，安静聊天15:00开始，两项都自愿且有座位。你可选任一身份和活动；最后欢迎员会明确说出两项时间，你可以请解释计划，也可以用pardon表示没听清后请重说时间。只表达意愿与请求， 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-community-visit-day-1"
+    },
+    {
+      "id": "unit-community-visit-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-community-visit-day-2"
+    },
+    {
+      "id": "unit-community-visit-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-community-visit-day-3"
+    },
+    {
+      "id": "unit-community-visit-day-recognize-1",
+      "kind": "recognize",
+      "title": "读邻居与社区关系",
+      "prompt": "A人物卡说明我的邻居住在这个社区，不说明活动能力。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-neighbor", "word-community", "word-party", "word-birthday"],
+      "speaker": "模拟居民 Lin",
+      "line": "My neighbor is part of this community.",
+      "lineTranslation": "我的邻居是这个社区的一员。",
+      "options": [
+        {
+          "id": "unit-community-visit-day-recognize-1-yes",
+          "english": "My neighbor is part of this community.",
+          "translation": "我的邻居是这个社区的一员。",
+          "wordIds": ["word-neighbor", "word-community"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-visit-day-recognize-1-other",
+          "english": "This party is for Jo's birthday.",
+          "translation": "这场聚会为Jo的生日而办。",
+          "wordIds": ["word-party", "word-birthday"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-visit-day-recognize-2",
+      "kind": "recognize",
+      "title": "读生日聚会用途",
+      "prompt": "A卡明确聚会是庆祝Jo的生日。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-party", "word-birthday", "word-sorry", "word-excuse"],
+      "speaker": "模拟聚会主人 Jo",
+      "line": "This party is for Jo's birthday.",
+      "lineTranslation": "这场聚会为Jo的生日而办。",
+      "options": [
+        {
+          "id": "unit-community-visit-day-recognize-2-yes",
+          "english": "This party is for Jo's birthday.",
+          "translation": "这场聚会为Jo的生日而办。",
+          "wordIds": ["word-party", "word-birthday"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-visit-day-recognize-2-other",
+          "english": "I'm sorry about the spill. Excuse me, may I pass?",
+          "translation": "洒到东西我很抱歉。劳驾，我可以借过吗？",
+          "wordIds": ["word-sorry", "word-excuse"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-visit-day-recognize-3",
+      "kind": "recognize",
+      "title": "区分道歉与借过",
+      "prompt": "A卡有两个情境：为洒到东西道歉，用excuse me借过。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sorry", "word-excuse", "word-neighbor", "word-community"],
+      "speaker": "模拟社区访客 Lin",
+      "line": "I'm sorry about the spill. Excuse me, may I pass?",
+      "lineTranslation": "洒到东西我很抱歉。劳驾，我可以借过吗？",
+      "options": [
+        {
+          "id": "unit-community-visit-day-recognize-3-yes",
+          "english": "I'm sorry about the spill. Excuse me, may I pass?",
+          "translation": "洒到东西我很抱歉。劳驾，我可以借过吗？",
+          "wordIds": ["word-sorry", "word-excuse"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-visit-day-recognize-3-other",
+          "english": "My neighbor is part of this community.",
+          "translation": "我的邻居是这个社区的一员。",
+          "wordIds": ["word-neighbor", "word-community"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-visit-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“请再解释一下计划。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-explain", "word-please"],
+      "tokens": ["Please", "explain", "the", "plan", "again."],
+      "options": [
+        {
+          "id": "unit-community-visit-day-order-answer",
+          "english": "Please explain the plan again.",
+          "translation": "请再解释一下计划。",
+          "wordIds": ["word-explain", "word-please"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Please explain the plan again."]
+        }
+      ]
+    },
+    {
+      "id": "unit-community-visit-day-choice-1",
+      "kind": "choice",
+      "title": "本次虚构社区身份",
+      "prompt": "邻居与访客都受到欢迎。选一个角色介绍身份，不给身份附加活动限制。",
+      "requiresWordIds": ["word-neighbor", "word-visitor"],
+      "options": [
+        {
+          "id": "unit-community-visit-day-choose-1-neighbor",
+          "english": "I'm your neighbor.",
+          "translation": "我是你的邻居。",
+          "wordIds": ["word-neighbor"],
+          "acceptable": true,
+          "feedback": "本次扮演隔壁邻居。接下来沿用这一项。",
+          "effects": { "identity": "neighbor" }
+        },
+        {
+          "id": "unit-community-visit-day-choose-1-visitor",
+          "english": "I'm a visitor.",
+          "translation": "我是一位访客。",
+          "wordIds": ["word-visitor"],
+          "acceptable": true,
+          "feedback": "本次扮演来访者。接下来沿用这一项。",
+          "effects": { "identity": "visitor" }
+        }
+      ]
+    },
+    {
+      "id": "unit-community-visit-day-choice-2",
+      "kind": "choice",
+      "title": "本次自愿活动意向",
+      "prompt": "两种角色都可自由选今天14:00的生日聚会或15:00的安静聊天。选择意向，不表示已参加。",
+      "requiresWordIds": ["word-party", "word-join", "word-conversation"],
+      "options": [
+        {
+          "id": "unit-community-visit-day-choose-2-party",
+          "english": "I would like to join the party.",
+          "translation": "我想参加聚会。",
+          "wordIds": ["word-party", "word-join"],
+          "acceptable": true,
+          "feedback": "本次计划参加14:00生日聚会。接下来沿用这一项。",
+          "effects": { "activity": "party" }
+        },
+        {
+          "id": "unit-community-visit-day-choose-2-chat",
+          "english": "I would like a quiet conversation.",
+          "translation": "我想作一次安静交谈。",
+          "wordIds": ["word-conversation"],
+          "acceptable": true,
+          "feedback": "本次计划参加15:00安静聊天。接下来沿用这一项。",
+          "effects": { "activity": "chat" }
+        }
+      ]
+    },
+    {
+      "id": "unit-community-visit-day-choice-3",
+      "kind": "choice",
+      "title": "本次礼貌询问方式",
+      "prompt": "欢迎员刚说“两点聚会、三点安静聊天”。你可请解释活动计划，或扮演没听清的角色，用pardon请再说时间。两种礼貌请求均可选择。",
+      "requiresWordIds": ["word-explain", "word-please", "word-pardon", "word-time", "word-repeat"],
+      "speaker": "模拟社区欢迎员 Jo",
+      "line": "The party starts at two. The quiet conversation starts at three.",
+      "lineTranslation": "生日聚会两点开始。安静聊天三点开始。",
+      "options": [
+        {
+          "id": "unit-community-visit-day-choose-3-explain",
+          "english": "Could you explain the plan, please?",
+          "translation": "可以请你解释这个计划吗？",
+          "wordIds": ["word-explain", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求解释活动计划。接下来沿用这一项。",
+          "effects": { "request": "explain" }
+        },
+        {
+          "id": "unit-community-visit-day-choose-3-repeat",
+          "english": "Pardon? Could you repeat the times, please?",
+          "translation": "请再说一遍？可以请你重复这些时间吗？",
+          "wordIds": ["word-pardon", "word-please", "word-time", "word-repeat"],
+          "acceptable": true,
+          "feedback": "本次扮演没听清的角色，请再说时间。接下来沿用这一项。",
+          "effects": { "request": "repeat" }
+        }
+      ]
+    },
+    {
+      "id": "unit-community-visit-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-neighbor",
+        "word-party",
+        "word-join",
+        "word-explain",
+        "word-please",
+        "word-pardon",
+        "word-time",
+        "word-repeat",
+        "word-conversation",
+        "word-visitor"
+      ],
+      "speaker": "模拟社区欢迎员 Jo",
+      "line": "The party starts at two. The quiet conversation starts at three.",
+      "lineTranslation": "生日聚会两点开始。安静聊天三点开始。",
+      "cases": [
+        {
+          "when": { "identity": "neighbor", "activity": "party", "request": "explain" },
+          "prompt": "这次选了隔壁邻居、14:00生日聚会、请解释活动计划。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-1",
+              "english": "I'm your neighbor. I'd like to join the party. Could you explain the plan, please?",
+              "translation": "我是隔壁邻居。我想参加14:00生日聚会。可以请你解释活动计划吗？",
+              "wordIds": ["word-neighbor", "word-party", "word-join", "word-explain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演隔壁邻居，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。",
+              "accepted": [
+                "I'm your neighbor. I'd like to join the party. Could you explain the plan, please?",
+                "Hello, I'm your neighbor. I would like to join the party. Please explain the plan.",
+                "I'm your neighbor, and I want to join the party. Could you tell me more about the plan?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "identity": "neighbor", "activity": "party", "request": "repeat" },
+          "prompt": "这次选了隔壁邻居、14:00生日聚会、没听清，请再说时间。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-2",
+              "english": "I'm your neighbor. I'd like to join the party. Pardon? Could you repeat the times, please?",
+              "translation": "我是隔壁邻居。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？",
+              "wordIds": [
+                "word-neighbor",
+                "word-party",
+                "word-join",
+                "word-pardon",
+                "word-please",
+                "word-time",
+                "word-repeat"
+              ],
+              "acceptable": true,
+              "feedback": "你扮演隔壁邻居，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。",
+              "accepted": [
+                "I'm your neighbor. I'd like to join the party. Pardon? Could you repeat the times, please?",
+                "Hello, I'm your neighbor. I would like to join the party. Please say the times again.",
+                "I'm your neighbor, and I want to join the party. Could you repeat when the activities start?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "identity": "neighbor", "activity": "chat", "request": "explain" },
+          "prompt": "这次选了隔壁邻居、15:00安静聊天、请解释活动计划。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-3",
+              "english": "I'm your neighbor. I'd like to have a quiet conversation. Could you explain the plan, please?",
+              "translation": "我是隔壁邻居。我想参加15:00安静聊天。可以请你解释活动计划吗？",
+              "wordIds": ["word-neighbor", "word-conversation", "word-explain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演隔壁邻居，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。",
+              "accepted": [
+                "I'm your neighbor. I'd like to have a quiet conversation. Could you explain the plan, please?",
+                "Hello, I'm your neighbor. I would like to have a quiet conversation. Please explain the plan.",
+                "I'm your neighbor, and I want to have a quiet conversation. Could you tell me more about the plan?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "identity": "neighbor", "activity": "chat", "request": "repeat" },
+          "prompt": "这次选了隔壁邻居、15:00安静聊天、没听清，请再说时间。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-4",
+              "english": "I'm your neighbor. I'd like to have a quiet conversation. Pardon? Could you repeat the times, please?",
+              "translation": "我是隔壁邻居。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？",
+              "wordIds": [
+                "word-neighbor",
+                "word-conversation",
+                "word-pardon",
+                "word-please",
+                "word-time",
+                "word-repeat"
+              ],
+              "acceptable": true,
+              "feedback": "你扮演隔壁邻居，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。",
+              "accepted": [
+                "I'm your neighbor. I'd like to have a quiet conversation. Pardon? Could you repeat the times, please?",
+                "Hello, I'm your neighbor. I would like to have a quiet conversation. Please say the times again.",
+                "I'm your neighbor, and I want to have a quiet conversation. Could you repeat when the activities start?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "party", "request": "explain" },
+          "prompt": "这次选了来访者、14:00生日聚会、请解释活动计划。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-5",
+              "english": "I'm a visitor. I'd like to join the party. Could you explain the plan, please?",
+              "translation": "我是来访者。我想参加14:00生日聚会。可以请你解释活动计划吗？",
+              "wordIds": ["word-visitor", "word-party", "word-join", "word-explain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演来访者，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。",
+              "accepted": [
+                "I'm a visitor. I'd like to join the party. Could you explain the plan, please?",
+                "Hello, I'm a visitor. I would like to join the party. Please explain the plan.",
+                "I'm a visitor, and I want to join the party. Could you tell me more about the plan?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "party", "request": "repeat" },
+          "prompt": "这次选了来访者、14:00生日聚会、没听清，请再说时间。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-6",
+              "english": "I'm a visitor. I'd like to join the party. Pardon? Could you repeat the times, please?",
+              "translation": "我是来访者。我想参加14:00生日聚会。可以请你重复已说的活动时间吗？",
+              "wordIds": [
+                "word-visitor",
+                "word-party",
+                "word-join",
+                "word-pardon",
+                "word-please",
+                "word-time",
+                "word-repeat"
+              ],
+              "acceptable": true,
+              "feedback": "你扮演来访者，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。",
+              "accepted": [
+                "I'm a visitor. I'd like to join the party. Pardon? Could you repeat the times, please?",
+                "Hello, I'm a visitor. I would like to join the party. Please say the times again.",
+                "I'm a visitor, and I want to join the party. Could you repeat when the activities start?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "chat", "request": "explain" },
+          "prompt": "这次选了来访者、15:00安静聊天、请解释活动计划。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-7",
+              "english": "I'm a visitor. I'd like to have a quiet conversation. Could you explain the plan, please?",
+              "translation": "我是来访者。我想参加15:00安静聊天。可以请你解释活动计划吗？",
+              "wordIds": ["word-visitor", "word-conversation", "word-explain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演来访者，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。",
+              "accepted": [
+                "I'm a visitor. I'd like to have a quiet conversation. Could you explain the plan, please?",
+                "Hello, I'm a visitor. I would like to have a quiet conversation. Please explain the plan.",
+                "I'm a visitor, and I want to have a quiet conversation. Could you tell me more about the plan?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "chat", "request": "repeat" },
+          "prompt": "这次选了来访者、15:00安静聊天、没听清，请再说时间。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-community-visit-day-final-8",
+              "english": "I'm a visitor. I'd like to have a quiet conversation. Pardon? Could you repeat the times, please?",
+              "translation": "我是来访者。我想参加15:00安静聊天。可以请你重复已说的活动时间吗？",
+              "wordIds": [
+                "word-visitor",
+                "word-conversation",
+                "word-pardon",
+                "word-please",
+                "word-time",
+                "word-repeat"
+              ],
+              "acceptable": true,
+              "feedback": "你扮演来访者，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。",
+              "accepted": [
+                "I'm a visitor. I'd like to have a quiet conversation. Pardon? Could you repeat the times, please?",
+                "Hello, I'm a visitor. I would like to have a quiet conversation. Please say the times again.",
+                "I'm a visitor, and I want to have a quiet conversation. Could you repeat when the activities start?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "The party starts at two, and the quiet conversation starts at three.",
+        "replyTranslation": "生日聚会两点开始，安静聊天三点开始。"
+      }
+    },
+    {
+      "id": "unit-community-visit-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "identity": "neighbor", "activity": "party", "request": "explain" },
+          "prompt": "你扮演隔壁邻居，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "identity": "neighbor", "activity": "party", "request": "repeat" },
+          "prompt": "你扮演隔壁邻居，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "identity": "neighbor", "activity": "chat", "request": "explain" },
+          "prompt": "你扮演隔壁邻居，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "identity": "neighbor", "activity": "chat", "request": "repeat" },
+          "prompt": "你扮演隔壁邻居，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "party", "request": "explain" },
+          "prompt": "你扮演来访者，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "party", "request": "repeat" },
+          "prompt": "你扮演来访者，意向为14:00生日聚会；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "chat", "request": "explain" },
+          "prompt": "你扮演来访者，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求解释活动计划。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "identity": "visitor", "activity": "chat", "request": "repeat" },
+          "prompt": "你扮演来访者，意向为15:00安静聊天；欢迎员明确给出了两点聚会、三点聊天的回复，你最后请求重复已说的活动时间。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构社区欢迎点选邻居或访客身份、选生日聚会或安静聊天，再选择请解释计划或没听清时请重说时间。身份不决定活动能力，三项选择形成八种合理沟通情境。",
+    "icon": "hello",
+    "minutes": 16,
+    "order": 99,
+    "theme": "social"
+  }
+}

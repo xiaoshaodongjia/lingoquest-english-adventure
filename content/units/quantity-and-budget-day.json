@@ -1,0 +1,911 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-quantity-and-budget-day",
+  "type": "application",
+  "title": "综合：选物品、检查动作和金额表询问",
+  "description": "在虚构测量台选袋子或行李箱，计划称重或量指定长度，再询问空白借款栏或账户栏。",
+  "contextDefaults": { "object": null, "action": null, "field": null },
+  "words": [
+    {
+      "id": "word-quantity",
+      "english": "quantity",
+      "translation": "数量；份量",
+      "example": "The quantity is one ounce.",
+      "exampleTranslation": "份量是一盎司。"
+    },
+    {
+      "id": "word-ounce",
+      "english": "ounce",
+      "translation": "盎司（重量单位）",
+      "example": "The quantity is one ounce.",
+      "exampleTranslation": "份量是一盎司。"
+    },
+    {
+      "id": "word-pound",
+      "english": "pound",
+      "translation": "磅（重量单位）",
+      "example": "This card labels one pound as 454 grams.",
+      "exampleTranslation": "这张卡把一磅标为454克。"
+    },
+    {
+      "id": "word-gram",
+      "english": "gram",
+      "translation": "克（重量单位）",
+      "example": "This card labels one pound as 454 grams.",
+      "exampleTranslation": "这张卡把一磅标为454克。"
+    },
+    {
+      "id": "word-liter",
+      "english": "liter",
+      "translation": "升（容量单位）",
+      "example": "The bottle holds one liter; its height is 20 centimeters.",
+      "exampleTranslation": "这个瓶子容量一升；高20厘米。"
+    },
+    {
+      "id": "word-centimeter",
+      "english": "centimeter",
+      "translation": "厘米",
+      "example": "The bottle holds one liter; its height is 20 centimeters.",
+      "exampleTranslation": "这个瓶子容量一升；高20厘米。"
+    },
+    {
+      "id": "word-inch",
+      "english": "inch",
+      "translation": "英寸",
+      "example": "One inch is 2.54 centimeters; 25 percent is marked here.",
+      "exampleTranslation": "一英寸是2.54厘米；这里标着百分之25。"
+    },
+    {
+      "id": "word-percent",
+      "english": "percent",
+      "translation": "百分比；百分之",
+      "example": "One inch is 2.54 centimeters; 25 percent is marked here.",
+      "exampleTranslation": "一英寸是2.54厘米；这里标着百分之25。"
+    },
+    {
+      "id": "word-fraction",
+      "english": "fraction",
+      "translation": "分数；部分",
+      "example": "This fraction is one quarter.",
+      "exampleTranslation": "这个分数是四分之一。"
+    },
+    {
+      "id": "word-quarter",
+      "english": "quarter",
+      "translation": "四分之一",
+      "example": "This fraction is one quarter.",
+      "exampleTranslation": "这个分数是四分之一。"
+    },
+    {
+      "id": "word-dollar",
+      "english": "dollar",
+      "translation": "美元",
+      "example": "The dollar card shows two dollars; the euro card shows one euro.",
+      "exampleTranslation": "美元卡写两美元；欧元卡写一欧元。"
+    },
+    {
+      "id": "word-euro",
+      "english": "euro",
+      "translation": "欧元",
+      "example": "The dollar card shows two dollars; the euro card shows one euro.",
+      "exampleTranslation": "美元卡写两美元；欧元卡写一欧元。"
+    },
+    {
+      "id": "word-cent",
+      "english": "cent",
+      "translation": "分（货币单位）",
+      "example": "The practice rate is two dollars per euro; the coin is worth ten cents.",
+      "exampleTranslation": "练习汇率是每欧元两美元；这枚硬币价值十美分。"
+    },
+    {
+      "id": "word-rate",
+      "english": "rate",
+      "translation": "比率；汇率",
+      "example": "The practice rate is two dollars per euro; the coin is worth ten cents.",
+      "exampleTranslation": "练习汇率是每欧元两美元；这枚硬币价值十美分。"
+    },
+    {
+      "id": "word-value",
+      "english": "value",
+      "translation": "价值；数值",
+      "example": "This coin has a value of ten cents. Count the coins, then calculate their value.",
+      "exampleTranslation": "这枚硬币价值十美分。 数硬币，再计算它们的价值。"
+    },
+    {
+      "id": "word-coin",
+      "english": "coin",
+      "translation": "硬币",
+      "example": "This coin has a value of ten cents.",
+      "exampleTranslation": "这枚硬币价值十美分。"
+    },
+    {
+      "id": "word-income",
+      "english": "income",
+      "translation": "收入",
+      "example": "The income is 20 dollars; the loan field is blank.",
+      "exampleTranslation": "收入是20美元；借款栏是空的。"
+    },
+    {
+      "id": "word-loan",
+      "english": "loan",
+      "translation": "贷款；借款",
+      "example": "The income is 20 dollars; the loan field is blank. I'm going to measure the bag's length. Please explain what the loan field means on this form. I will measure the suitcase's height. Could you explain the loan field on this form, please?",
+      "exampleTranslation": "收入是20美元；借款栏是空的。 我会量袋子的长度。可以请你解释这张表上的空白借款栏吗？ 我会量行李箱的高度。可以请你解释这张表上的空白借款栏吗？"
+    },
+    {
+      "id": "word-debt",
+      "english": "debt",
+      "translation": "债务；欠款",
+      "example": "The debt is four dollars on account K01.",
+      "exampleTranslation": "虚构账户K01上的欠款是四美元。"
+    },
+    {
+      "id": "word-account",
+      "english": "account",
+      "translation": "账户",
+      "example": "The debt is four dollars on account K01. I will weigh the bag. Could you explain the account field on this form, please? I will measure the bag's length. Could you explain the account field on this form, please? I'm going to weigh the suitcase. Please explain what the account field means on this form. I plan to measure the suitcase's height. I'd like an explanation of this form's account field, please.",
+      "exampleTranslation": "虚构账户K01上的欠款是四美元。 我会称袋子的重量。可以请你解释这张表上的账户栏吗？ 我会量袋子的长度。可以请你解释这张表上的账户栏吗？ 我会称行李箱的重量。可以请你解释这张表上的账户栏吗？ 我会量行李箱的高度。可以请你解释这张表上的账户栏吗？"
+    },
+    {
+      "id": "word-weigh",
+      "english": "weigh",
+      "translation": "称重；称……的重量",
+      "example": "Weigh the bag, then measure its length. I plan to weigh the bag. I'd like an explanation of this form's loan field, please. I plan to weigh the suitcase. I'd like an explanation of this form's loan field, please. I plan to weigh the suitcase. I'd like an explanation of this form's account field, please.",
+      "exampleTranslation": "称这袋物品的重量，再量它的长度。 我会称袋子的重量。可以请你解释这张表上的空白借款栏吗？ 我会称行李箱的重量。可以请你解释这张表上的空白借款栏吗？ 我会称行李箱的重量。可以请你解释这张表上的账户栏吗？"
+    },
+    {
+      "id": "word-measure",
+      "english": "measure",
+      "translation": "测量；量尺寸",
+      "example": "Weigh the bag, then measure its length. I will measure the bag's length. Could you explain the loan field on this form, please? I'm going to measure the bag's length. Please explain what the account field means on this form. I plan to measure the suitcase's height. I'd like an explanation of this form's loan field, please.",
+      "exampleTranslation": "称这袋物品的重量，再量它的长度。 我会量袋子的长度。可以请你解释这张表上的空白借款栏吗？ 我会量袋子的长度。可以请你解释这张表上的账户栏吗？ 我会量行李箱的高度。可以请你解释这张表上的空白借款栏吗？"
+    },
+    {
+      "id": "word-compare",
+      "english": "compare",
+      "translation": "比较",
+      "example": "Compare the two prices, then estimate the total.",
+      "exampleTranslation": "比较两个价格，再估计合计金额。"
+    },
+    {
+      "id": "word-estimate",
+      "english": "estimate",
+      "translation": "估计；估算",
+      "example": "Compare the two prices, then estimate the total.",
+      "exampleTranslation": "比较两个价格，再估计合计金额。"
+    },
+    {
+      "id": "word-count",
+      "english": "count",
+      "translation": "数；计数",
+      "example": "Count the coins, then calculate their value.",
+      "exampleTranslation": "数硬币，再计算它们的价值。"
+    },
+    {
+      "id": "word-calculate",
+      "english": "calculate",
+      "translation": "计算",
+      "example": "Count the coins, then calculate their value.",
+      "exampleTranslation": "数硬币，再计算它们的价值。"
+    },
+    {
+      "id": "word-earn",
+      "english": "earn",
+      "translation": "赚得；挣钱",
+      "example": "The role card says I earn 20 dollars and owe four dollars.",
+      "exampleTranslation": "角色卡写着我赚20美元，欠四美元。"
+    },
+    {
+      "id": "word-owe",
+      "english": "owe",
+      "translation": "欠；欠款",
+      "example": "The role card says I earn 20 dollars and owe four dollars.",
+      "exampleTranslation": "角色卡写着我赚20美元，欠四美元。"
+    },
+    {
+      "id": "word-lend",
+      "english": "lend",
+      "translation": "借出；借给",
+      "example": "I can lend this map, and I can afford the five-dollar fee.",
+      "exampleTranslation": "我可以借出这张地图，也付得起五美元费用。"
+    },
+    {
+      "id": "word-afford",
+      "english": "afford",
+      "translation": "负担得起；付得起",
+      "example": "I can lend this map, and I can afford the five-dollar fee.",
+      "exampleTranslation": "我可以借出这张地图，也付得起五美元费用。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "The bag is 30 centimeters long. I will weigh the bag. Could you explain the loan field on this form, please? I plan to weigh the bag. I'd like an explanation of this form's account field, please.",
+      "exampleTranslation": "袋子长30厘米。 我会称袋子的重量。可以请你解释这张表上的空白借款栏吗？ 我会称袋子的重量。可以请你解释这张表上的账户栏吗？"
+    },
+    {
+      "id": "word-suitcase",
+      "english": "suitcase",
+      "translation": "行李箱",
+      "example": "The suitcase is 60 centimeters high. I will weigh the suitcase. Could you explain the loan field on this form, please? I'm going to weigh the suitcase. Please explain what the loan field means on this form. I will weigh the suitcase. Could you explain the account field on this form, please? I'm going to measure the suitcase's height. Please explain what the account field means on this form.",
+      "exampleTranslation": "行李箱高60厘米。 我会称行李箱的重量。可以请你解释这张表上的空白借款栏吗？ 我会称行李箱的重量。可以请你解释这张表上的空白借款栏吗？ 我会称行李箱的重量。可以请你解释这张表上的账户栏吗？ 我会量行李箱的高度。可以请你解释这张表上的账户栏吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain the account field on this form. I'm going to weigh the bag. Please explain what the account field means on this form. I plan to measure the bag's length. I'd like an explanation of this form's account field, please. I will measure the suitcase's height. Could you explain the account field on this form, please?",
+      "exampleTranslation": "请解释这张表上的账户栏。 我会称袋子的重量。可以请你解释这张表上的账户栏吗？ 我会量袋子的长度。可以请你解释这张表上的账户栏吗？ 我会量行李箱的高度。可以请你解释这张表上的账户栏吗？"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "The loan field on this form is blank. I'm going to weigh the bag. Please explain what the loan field means on this form. I plan to measure the bag's length. I'd like an explanation of this form's loan field, please. I'm going to measure the suitcase's height. Please explain what the loan field means on this form.",
+      "exampleTranslation": "这张表上的借款栏为空。 我会称袋子的重量。可以请你解释这张表上的空白借款栏吗？ 我会量袋子的长度。可以请你解释这张表上的空白借款栏吗？ 我会量行李箱的高度。可以请你解释这张表上的空白借款栏吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I need help reading the amount labels.",
+      "exampleTranslation": "我需要帮助阅读金额标签。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "One suitcase is on the measurement card.",
+      "exampleTranslation": "测量卡上有一个行李箱。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-quantity-and-budget-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-quantity",
+        "word-ounce",
+        "word-pound",
+        "word-gram",
+        "word-liter",
+        "word-centimeter",
+        "word-inch",
+        "word-percent",
+        "word-fraction",
+        "word-quarter",
+        "word-bag",
+        "word-suitcase"
+      ]
+    },
+    {
+      "id": "group-quantity-and-budget-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-dollar",
+        "word-euro",
+        "word-cent",
+        "word-rate",
+        "word-value",
+        "word-coin",
+        "word-income",
+        "word-loan",
+        "word-debt",
+        "word-account",
+        "word-please",
+        "word-form"
+      ]
+    },
+    {
+      "id": "group-quantity-and-budget-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-weigh",
+        "word-measure",
+        "word-compare",
+        "word-estimate",
+        "word-count",
+        "word-calculate",
+        "word-earn",
+        "word-owe",
+        "word-lend",
+        "word-afford",
+        "word-help",
+        "word-one"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "object", "title": "本次检查的物品", "values": { "bag": "袋子", "suitcase": "行李箱" } },
+    { "key": "action", "title": "本次检查动作", "values": { "weigh": "称重量", "measure": "袋长或箱高" } },
+    { "key": "field", "title": "金额表词义询问", "values": { "loan": "空白借款栏", "account": "账户栏" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-quantity-and-budget-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "虚构测量台的袋子质量454克、长30厘米；行李箱质量2000克、高60厘米。任一物品都可称重，或量卡片指定长度（袋长、箱高）。另有金额练习表：收入20美元、欠款4美元、空白借款栏、虚构账户K01。最后只计划检查物品并询问表格词义，不做借贷或银行操作。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-quantity-and-budget-day-1"
+    },
+    {
+      "id": "unit-quantity-and-budget-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-quantity-and-budget-day-2"
+    },
+    {
+      "id": "unit-quantity-and-budget-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-quantity-and-budget-day-3"
+    },
+    {
+      "id": "unit-quantity-and-budget-day-recognize-1",
+      "kind": "recognize",
+      "title": "读重量份量",
+      "prompt": "独立的一盎司复习卡给出份量；它不是后面454克的袋子测量卡。请选择与这张复习卡相同的英文。",
+      "requiresWordIds": ["word-quantity", "word-ounce", "word-one", "word-dollar", "word-euro"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The quantity is one ounce.",
+      "lineTranslation": "份量是一盎司。",
+      "options": [
+        {
+          "id": "unit-quantity-and-budget-day-recognize-1-yes",
+          "english": "The quantity is one ounce.",
+          "translation": "份量是一盎司。",
+          "wordIds": ["word-quantity", "word-ounce", "word-one"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-quantity-and-budget-day-recognize-1-other",
+          "english": "The dollar card shows two dollars; the euro card shows one euro.",
+          "translation": "美元卡写两美元；欧元卡写一欧元。",
+          "wordIds": ["word-dollar", "word-euro", "word-one"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-and-budget-day-recognize-2",
+      "kind": "recognize",
+      "title": "读两种货币金额",
+      "prompt": "独立的金额卡分别列2美元和1欧元。请选择与这张金额卡相同的英文。",
+      "requiresWordIds": ["word-dollar", "word-euro", "word-one", "word-weigh", "word-measure", "word-bag"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The dollar card shows two dollars; the euro card shows one euro.",
+      "lineTranslation": "美元卡写两美元；欧元卡写一欧元。",
+      "options": [
+        {
+          "id": "unit-quantity-and-budget-day-recognize-2-yes",
+          "english": "The dollar card shows two dollars; the euro card shows one euro.",
+          "translation": "美元卡写两美元；欧元卡写一欧元。",
+          "wordIds": ["word-dollar", "word-euro", "word-one"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-quantity-and-budget-day-recognize-2-other",
+          "english": "Weigh the bag, then measure its length.",
+          "translation": "称这袋物品的重量，再量它的长度。",
+          "wordIds": ["word-weigh", "word-measure", "word-bag"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-and-budget-day-recognize-3",
+      "kind": "recognize",
+      "title": "区分称重与量长度",
+      "prompt": "本课袋子测量卡给出重量454克、长度30厘米；称重和量长度检查不同维度。请选择与这张测量卡相同的英文。",
+      "requiresWordIds": [
+        "word-weigh",
+        "word-measure",
+        "word-bag",
+        "word-quantity",
+        "word-ounce",
+        "word-one"
+      ],
+      "speaker": "模拟演示员 Mei",
+      "line": "Weigh the bag, then measure its length.",
+      "lineTranslation": "称这袋物品的重量，再量它的长度。",
+      "options": [
+        {
+          "id": "unit-quantity-and-budget-day-recognize-3-yes",
+          "english": "Weigh the bag, then measure its length.",
+          "translation": "称这袋物品的重量，再量它的长度。",
+          "wordIds": ["word-weigh", "word-measure", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-quantity-and-budget-day-recognize-3-other",
+          "english": "The quantity is one ounce.",
+          "translation": "份量是一盎司。",
+          "wordIds": ["word-quantity", "word-ounce", "word-one"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-and-budget-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“数硬币，再计算它们的价值。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-value", "word-coin", "word-count", "word-calculate"],
+      "tokens": ["Count", "the", "coins,", "then", "calculate", "their", "value."],
+      "options": [
+        {
+          "id": "unit-quantity-and-budget-day-order-answer",
+          "english": "Count the coins, then calculate their value.",
+          "translation": "数硬币，再计算它们的价值。",
+          "wordIds": ["word-value", "word-coin", "word-count", "word-calculate"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Count the coins, then calculate their value."]
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-and-budget-day-choice-1",
+      "kind": "choice",
+      "title": "本次检查的物品",
+      "prompt": "袋子与行李箱的质量、尺寸都在卡上。选择一件物品。",
+      "requiresWordIds": ["word-bag", "word-suitcase"],
+      "options": [
+        {
+          "id": "unit-quantity-and-budget-day-choose-1-bag",
+          "english": "I will check the bag.",
+          "translation": "我会检查袋子。",
+          "wordIds": ["word-bag"],
+          "acceptable": true,
+          "feedback": "本次选择袋子。接下来沿用这一项。",
+          "effects": { "object": "bag" }
+        },
+        {
+          "id": "unit-quantity-and-budget-day-choose-1-suitcase",
+          "english": "I will check the suitcase.",
+          "translation": "我会检查行李箱。",
+          "wordIds": ["word-suitcase"],
+          "acceptable": true,
+          "feedback": "本次选择行李箱。接下来沿用这一项。",
+          "effects": { "object": "suitcase" }
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-and-budget-day-choice-2",
+      "kind": "choice",
+      "title": "本次检查动作",
+      "prompt": "两物品都可称重；测量时袋子量长、行李箱量高，按卡片指定维度。",
+      "requiresWordIds": ["word-weigh", "word-measure"],
+      "options": [
+        {
+          "id": "unit-quantity-and-budget-day-choose-2-weigh",
+          "english": "I will weigh it.",
+          "translation": "我会称它的重量。",
+          "wordIds": ["word-weigh"],
+          "acceptable": true,
+          "feedback": "本次计划称所选物品重量。接下来沿用这一项。",
+          "effects": { "action": "weigh" }
+        },
+        {
+          "id": "unit-quantity-and-budget-day-choose-2-measure",
+          "english": "I will measure it.",
+          "translation": "我会测量它的尺寸。",
+          "wordIds": ["word-measure"],
+          "acceptable": true,
+          "feedback": "本次计划量卡片指定尺寸。接下来沿用这一项。",
+          "effects": { "action": "measure" }
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-and-budget-day-choice-3",
+      "kind": "choice",
+      "title": "金额表词义询问",
+      "prompt": "选择询问空白借款栏或账户栏含义，不申请借款。",
+      "requiresWordIds": ["word-loan", "word-please", "word-account"],
+      "options": [
+        {
+          "id": "unit-quantity-and-budget-day-choose-3-loan",
+          "english": "Please explain the loan field.",
+          "translation": "请解释借款栏。",
+          "wordIds": ["word-loan", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求解释空白借款栏。接下来沿用这一项。",
+          "effects": { "field": "loan" }
+        },
+        {
+          "id": "unit-quantity-and-budget-day-choose-3-account",
+          "english": "Please explain the account field.",
+          "translation": "请解释账户栏。",
+          "wordIds": ["word-account", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求解释虚构账户栏。接下来沿用这一项。",
+          "effects": { "field": "account" }
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-and-budget-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-loan",
+        "word-weigh",
+        "word-bag",
+        "word-please",
+        "word-form",
+        "word-account",
+        "word-measure",
+        "word-suitcase"
+      ],
+      "speaker": "模拟测量资料员 Jo",
+      "line": "Tell me your measurement plan and your question about the form.",
+      "lineTranslation": "请说测量计划，以及你对表格的询问。",
+      "cases": [
+        {
+          "when": { "object": "bag", "action": "weigh", "field": "loan" },
+          "prompt": "这次选了袋子、称重量、空白借款栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-1",
+              "english": "I will weigh the bag. Could you explain the loan field on this form, please?",
+              "translation": "我会称袋子的重量。可以请你解释这张表上的空白借款栏吗？",
+              "wordIds": ["word-loan", "word-weigh", "word-bag", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划称袋子的重量，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will weigh the bag. Could you explain the loan field on this form, please?",
+                "I'm going to weigh the bag. Please explain what the loan field means on this form.",
+                "I plan to weigh the bag. I'd like an explanation of this form's loan field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "object": "bag", "action": "weigh", "field": "account" },
+          "prompt": "这次选了袋子、称重量、账户栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-2",
+              "english": "I will weigh the bag. Could you explain the account field on this form, please?",
+              "translation": "我会称袋子的重量。可以请你解释这张表上的账户栏吗？",
+              "wordIds": ["word-account", "word-weigh", "word-bag", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划称袋子的重量，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will weigh the bag. Could you explain the account field on this form, please?",
+                "I'm going to weigh the bag. Please explain what the account field means on this form.",
+                "I plan to weigh the bag. I'd like an explanation of this form's account field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "object": "bag", "action": "measure", "field": "loan" },
+          "prompt": "这次选了袋子、袋长或箱高、空白借款栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-3",
+              "english": "I will measure the bag's length. Could you explain the loan field on this form, please?",
+              "translation": "我会量袋子的长度。可以请你解释这张表上的空白借款栏吗？",
+              "wordIds": ["word-loan", "word-measure", "word-bag", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划量袋子的长度，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will measure the bag's length. Could you explain the loan field on this form, please?",
+                "I'm going to measure the bag's length. Please explain what the loan field means on this form.",
+                "I plan to measure the bag's length. I'd like an explanation of this form's loan field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "object": "bag", "action": "measure", "field": "account" },
+          "prompt": "这次选了袋子、袋长或箱高、账户栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-4",
+              "english": "I will measure the bag's length. Could you explain the account field on this form, please?",
+              "translation": "我会量袋子的长度。可以请你解释这张表上的账户栏吗？",
+              "wordIds": ["word-account", "word-measure", "word-bag", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划量袋子的长度，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will measure the bag's length. Could you explain the account field on this form, please?",
+                "I'm going to measure the bag's length. Please explain what the account field means on this form.",
+                "I plan to measure the bag's length. I'd like an explanation of this form's account field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "weigh", "field": "loan" },
+          "prompt": "这次选了行李箱、称重量、空白借款栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-5",
+              "english": "I will weigh the suitcase. Could you explain the loan field on this form, please?",
+              "translation": "我会称行李箱的重量。可以请你解释这张表上的空白借款栏吗？",
+              "wordIds": ["word-loan", "word-weigh", "word-suitcase", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划称行李箱的重量，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will weigh the suitcase. Could you explain the loan field on this form, please?",
+                "I'm going to weigh the suitcase. Please explain what the loan field means on this form.",
+                "I plan to weigh the suitcase. I'd like an explanation of this form's loan field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "weigh", "field": "account" },
+          "prompt": "这次选了行李箱、称重量、账户栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-6",
+              "english": "I will weigh the suitcase. Could you explain the account field on this form, please?",
+              "translation": "我会称行李箱的重量。可以请你解释这张表上的账户栏吗？",
+              "wordIds": ["word-account", "word-weigh", "word-suitcase", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划称行李箱的重量，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will weigh the suitcase. Could you explain the account field on this form, please?",
+                "I'm going to weigh the suitcase. Please explain what the account field means on this form.",
+                "I plan to weigh the suitcase. I'd like an explanation of this form's account field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "measure", "field": "loan" },
+          "prompt": "这次选了行李箱、袋长或箱高、空白借款栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-7",
+              "english": "I will measure the suitcase's height. Could you explain the loan field on this form, please?",
+              "translation": "我会量行李箱的高度。可以请你解释这张表上的空白借款栏吗？",
+              "wordIds": ["word-loan", "word-measure", "word-suitcase", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划量行李箱的高度，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will measure the suitcase's height. Could you explain the loan field on this form, please?",
+                "I'm going to measure the suitcase's height. Please explain what the loan field means on this form.",
+                "I plan to measure the suitcase's height. I'd like an explanation of this form's loan field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "measure", "field": "account" },
+          "prompt": "这次选了行李箱、袋长或箱高、账户栏。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-final-8",
+              "english": "I will measure the suitcase's height. Could you explain the account field on this form, please?",
+              "translation": "我会量行李箱的高度。可以请你解释这张表上的账户栏吗？",
+              "wordIds": ["word-account", "word-measure", "word-suitcase", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你计划量行李箱的高度，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。",
+              "accepted": [
+                "I will measure the suitcase's height. Could you explain the account field on this form, please?",
+                "I'm going to measure the suitcase's height. Please explain what the account field means on this form.",
+                "I plan to measure the suitcase's height. I'd like an explanation of this form's account field, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Tell me your measurement plan and your question about the form.",
+        "replyTranslation": "请说测量计划，以及你对表格的询问。"
+      }
+    },
+    {
+      "id": "unit-quantity-and-budget-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "object": "bag", "action": "weigh", "field": "loan" },
+          "prompt": "你计划称袋子的重量，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "object": "bag", "action": "weigh", "field": "account" },
+          "prompt": "你计划称袋子的重量，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "object": "bag", "action": "measure", "field": "loan" },
+          "prompt": "你计划量袋子的长度，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "object": "bag", "action": "measure", "field": "account" },
+          "prompt": "你计划量袋子的长度，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "weigh", "field": "loan" },
+          "prompt": "你计划称行李箱的重量，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "weigh", "field": "account" },
+          "prompt": "你计划称行李箱的重量，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "measure", "field": "loan" },
+          "prompt": "你计划量行李箱的高度，并请求解释空白借款栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "object": "suitcase", "action": "measure", "field": "account" },
+          "prompt": "你计划量行李箱的高度，并请求解释账户栏。尚未实际完成检查，也没有借款或账户操作。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-quantity-and-budget-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-quantity-and-budget-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构测量台选袋子或行李箱，计划称重或量指定长度，再询问空白借款栏或账户栏。",
+    "icon": "book",
+    "minutes": 16,
+    "order": 147,
+    "theme": "money"
+  }
+}

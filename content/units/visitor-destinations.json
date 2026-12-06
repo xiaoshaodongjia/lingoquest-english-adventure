@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-visitor-destinations",
+  "type": "teaching",
+  "title": "读游客图，表达动物园或水族馆参观意向",
+  "description": "识别地标、景点、游客设施与港口资料，再说想参观哪一处。",
+  "contextDefaults": { "visitor-place": null },
+  "words": [
+    {
+      "id": "word-sight",
+      "english": "sight",
+      "translation": "景点；值得一看的事物",
+      "example": "The old tower is a sight and a landmark.",
+      "exampleTranslation": "这座旧塔是一处景点和地标。"
+    },
+    {
+      "id": "word-landmark",
+      "english": "landmark",
+      "translation": "地标；标志性建筑",
+      "example": "The old tower is a sight and a landmark.",
+      "exampleTranslation": "这座旧塔是一处景点和地标。"
+    },
+    {
+      "id": "word-attraction",
+      "english": "attraction",
+      "translation": "景点；有吸引力的地方",
+      "example": "The zoo is an attraction on this visitor map.",
+      "exampleTranslation": "动物园是这张游客图上的景点。"
+    },
+    {
+      "id": "word-zoo",
+      "english": "zoo",
+      "translation": "动物园",
+      "example": "The zoo is an attraction on this visitor map.",
+      "exampleTranslation": "动物园是这张游客图上的景点。"
+    },
+    {
+      "id": "word-aquarium",
+      "english": "aquarium",
+      "translation": "水族馆",
+      "example": "The aquarium is west of the stadium. I would like to visit the aquarium.",
+      "exampleTranslation": "水族馆在体育场西边。 我想参观水族馆。"
+    },
+    {
+      "id": "word-stadium",
+      "english": "stadium",
+      "translation": "体育场",
+      "example": "The aquarium is west of the stadium.",
+      "exampleTranslation": "水族馆在体育场西边。"
+    },
+    {
+      "id": "word-campus",
+      "english": "campus",
+      "translation": "校园",
+      "example": "The campus is north of the harbor.",
+      "exampleTranslation": "校园在港口北边。"
+    },
+    {
+      "id": "word-harbor",
+      "english": "harbor",
+      "translation": "港口；海港",
+      "example": "The campus is north of the harbor.",
+      "exampleTranslation": "校园在港口北边。"
+    },
+    {
+      "id": "word-dock",
+      "english": "dock",
+      "translation": "码头",
+      "example": "The dock is beside the tunnel entrance.",
+      "exampleTranslation": "码头在隧道入口旁。"
+    },
+    {
+      "id": "word-tunnel",
+      "english": "tunnel",
+      "translation": "隧道",
+      "example": "The dock is beside the tunnel entrance.",
+      "exampleTranslation": "码头在隧道入口旁。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like to visit the zoo. I'd like to visit the zoo. I'd like to visit the aquarium.",
+      "exampleTranslation": "我想参观动物园。 我想参观动物园。 我想参观水族馆。"
+    },
+    {
+      "id": "word-visit",
+      "english": "visit",
+      "translation": "参观；访问；一次参观",
+      "example": "I would like to visit the aquarium. I want to visit the zoo. I want to visit the aquarium.",
+      "exampleTranslation": "我想参观水族馆。 我想参观动物园。 我想参观水族馆。"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to visit the zoo.",
+      "exampleTranslation": "我想参观动物园。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map marks both visitor attractions.",
+      "exampleTranslation": "地图标出两处游客景点。"
+    },
+    {
+      "id": "word-west",
+      "english": "west",
+      "translation": "西；西方",
+      "example": "The aquarium is west of the stadium.",
+      "exampleTranslation": "水族馆在体育场西边。"
+    },
+    {
+      "id": "word-north",
+      "english": "north",
+      "translation": "北；北方",
+      "example": "The campus is north of the harbor.",
+      "exampleTranslation": "校园在港口北边。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-visitor-destinations-first",
+      "title": "地标、景点与游客设施",
+      "wordIds": ["word-sight", "word-landmark", "word-attraction", "word-zoo", "word-aquarium"]
+    },
+    {
+      "id": "group-visitor-destinations-second",
+      "title": "校园、港口和通道",
+      "wordIds": ["word-stadium", "word-campus", "word-harbor", "word-dock", "word-tunnel"]
+    },
+    {
+      "id": "group-visitor-destinations-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-visit", "word-want", "word-map", "word-west", "word-north"]
+    }
+  ],
+  "resultFields": [
+    { "key": "visitor-place", "title": "选参观意向", "values": { "zoo": "动物园", "aquarium": "水族馆" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-visitor-destinations-teach-1",
+      "kind": "teach",
+      "title": "地标、景点与游客设施",
+      "prompt": "虚构游客图V明确：旧塔是地标和景点，动物园是景点；水族馆在体育场西边，校园在港口北边，码头在隧道入口旁。北箭头仍朝上。动物园与水族馆在游客广场旁，均可作为参观意向；选择不表示已经参观。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-visitor-destinations-first"
+    },
+    {
+      "id": "unit-visitor-destinations-teach-2",
+      "kind": "teach",
+      "title": "校园、港口和通道",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-visitor-destinations-second"
+    },
+    {
+      "id": "unit-visitor-destinations-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-visitor-destinations-support"
+    },
+    {
+      "id": "unit-visitor-destinations-recognize-1",
+      "kind": "recognize",
+      "title": "读塔的两个标签",
+      "prompt": "卡A直接把塔标为景点和地标，不从外观猜是否著名。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sight", "word-landmark", "word-attraction", "word-zoo", "word-map"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The old tower is a sight and a landmark.",
+      "lineTranslation": "这座旧塔是一处景点和地标。",
+      "options": [
+        {
+          "id": "unit-visitor-destinations-recognize-1-yes",
+          "english": "The old tower is a sight and a landmark.",
+          "translation": "这座旧塔是一处景点和地标。",
+          "wordIds": ["word-sight", "word-landmark"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-visitor-destinations-recognize-1-other",
+          "english": "The zoo is an attraction on this visitor map.",
+          "translation": "动物园是这张游客图上的景点。",
+          "wordIds": ["word-attraction", "word-zoo", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-destinations-recognize-2",
+      "kind": "recognize",
+      "title": "读动物园景点标签",
+      "prompt": "卡B明确标动物园为可参观景点。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-attraction",
+        "word-zoo",
+        "word-map",
+        "word-aquarium",
+        "word-stadium",
+        "word-west"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The zoo is an attraction on this visitor map.",
+      "lineTranslation": "动物园是这张游客图上的景点。",
+      "options": [
+        {
+          "id": "unit-visitor-destinations-recognize-2-yes",
+          "english": "The zoo is an attraction on this visitor map.",
+          "translation": "动物园是这张游客图上的景点。",
+          "wordIds": ["word-attraction", "word-zoo", "word-map"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-visitor-destinations-recognize-2-other",
+          "english": "The aquarium is west of the stadium.",
+          "translation": "水族馆在体育场西边。",
+          "wordIds": ["word-aquarium", "word-stadium", "word-west"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-destinations-recognize-3",
+      "kind": "recognize",
+      "title": "读两处设施的方位",
+      "prompt": "卡C有北箭头，直接标水族馆在体育场西边。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-aquarium",
+        "word-stadium",
+        "word-west",
+        "word-campus",
+        "word-harbor",
+        "word-north"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The aquarium is west of the stadium.",
+      "lineTranslation": "水族馆在体育场西边。",
+      "options": [
+        {
+          "id": "unit-visitor-destinations-recognize-3-yes",
+          "english": "The aquarium is west of the stadium.",
+          "translation": "水族馆在体育场西边。",
+          "wordIds": ["word-aquarium", "word-stadium", "word-west"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-visitor-destinations-recognize-3-other",
+          "english": "The campus is north of the harbor.",
+          "translation": "校园在港口北边。",
+          "wordIds": ["word-campus", "word-harbor", "word-north"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-destinations-recognize-4",
+      "kind": "recognize",
+      "title": "读校园与港口位置",
+      "prompt": "卡D直接给相对位置，不要求真实城市知识。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-campus", "word-harbor", "word-north", "word-dock", "word-tunnel"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The campus is north of the harbor.",
+      "lineTranslation": "校园在港口北边。",
+      "options": [
+        {
+          "id": "unit-visitor-destinations-recognize-4-yes",
+          "english": "The campus is north of the harbor.",
+          "translation": "校园在港口北边。",
+          "wordIds": ["word-campus", "word-harbor", "word-north"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-visitor-destinations-recognize-4-other",
+          "english": "The dock is beside the tunnel entrance.",
+          "translation": "码头在隧道入口旁。",
+          "wordIds": ["word-dock", "word-tunnel"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-destinations-recognize-5",
+      "kind": "recognize",
+      "title": "分清码头与隧道",
+      "prompt": "卡E给的是两个相邻设施，并不说船驶入隧道。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-dock", "word-tunnel", "word-sight", "word-landmark"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The dock is beside the tunnel entrance.",
+      "lineTranslation": "码头在隧道入口旁。",
+      "options": [
+        {
+          "id": "unit-visitor-destinations-recognize-5-yes",
+          "english": "The dock is beside the tunnel entrance.",
+          "translation": "码头在隧道入口旁。",
+          "wordIds": ["word-dock", "word-tunnel"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-visitor-destinations-recognize-5-other",
+          "english": "The old tower is a sight and a landmark.",
+          "translation": "这座旧塔是一处景点和地标。",
+          "wordIds": ["word-sight", "word-landmark"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-destinations-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我想参观动物园。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-zoo", "word-i", "word-visit"],
+      "tokens": ["I", "would", "like", "to", "visit", "the", "zoo."],
+      "options": [
+        {
+          "id": "unit-visitor-destinations-order-answer",
+          "english": "I would like to visit the zoo.",
+          "translation": "我想参观动物园。",
+          "wordIds": ["word-zoo", "word-i", "word-visit"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I would like to visit the zoo."]
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-destinations-choice",
+      "kind": "choice",
+      "title": "选参观意向",
+      "prompt": "动物园与水族馆都在游客广场旁且可参观；选一处，只表达意向。",
+      "requiresWordIds": ["word-zoo", "word-i", "word-visit", "word-aquarium"],
+      "options": [
+        {
+          "id": "unit-visitor-destinations-choose-zoo",
+          "english": "I would like to visit the zoo.",
+          "translation": "我想参观动物园。",
+          "wordIds": ["word-zoo", "word-i", "word-visit"],
+          "acceptable": true,
+          "feedback": "你选择了动物园。接下来用这一项做完整表达。",
+          "effects": { "visitor-place": "zoo" }
+        },
+        {
+          "id": "unit-visitor-destinations-choose-aquarium",
+          "english": "I would like to visit the aquarium.",
+          "translation": "我想参观水族馆。",
+          "wordIds": ["word-aquarium", "word-i", "word-visit"],
+          "acceptable": true,
+          "feedback": "你选择了水族馆。接下来用这一项做完整表达。",
+          "effects": { "visitor-place": "aquarium" }
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-destinations-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按刚选的景点表达参观意向。",
+      "requiresWordIds": ["word-zoo", "word-i", "word-visit", "word-aquarium"],
+      "speaker": "虚构游客接待员 Lin",
+      "line": "Which attraction would you like to visit?",
+      "lineTranslation": "你想参观哪一处景点？",
+      "cases": [
+        {
+          "when": { "visitor-place": "zoo" },
+          "prompt": "按刚选的景点表达参观意向。",
+          "options": [
+            {
+              "id": "unit-visitor-destinations-express-zoo",
+              "english": "I would like to visit the zoo.",
+              "translation": "我想参观动物园。",
+              "wordIds": ["word-zoo", "word-i", "word-visit"],
+              "acceptable": true,
+              "feedback": "你表达参观动物园的意向，没有完成参观或出票结果。",
+              "accepted": [
+                "I would like to visit the zoo.",
+                "I'd like to visit the zoo.",
+                "I want to visit the zoo."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "visitor-place": "aquarium" },
+          "prompt": "按刚选的景点表达参观意向。",
+          "options": [
+            {
+              "id": "unit-visitor-destinations-express-aquarium",
+              "english": "I would like to visit the aquarium.",
+              "translation": "我想参观水族馆。",
+              "wordIds": ["word-aquarium", "word-i", "word-visit"],
+              "acceptable": true,
+              "feedback": "你表达参观水族馆的意向，没有完成参观或出票结果。",
+              "accepted": [
+                "I would like to visit the aquarium.",
+                "I'd like to visit the aquarium.",
+                "I want to visit the aquarium."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which attraction would you like to visit?",
+        "replyTranslation": "你想参观哪一处景点？"
+      }
+    },
+    {
+      "id": "unit-visitor-destinations-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "visitor-place": "zoo" },
+          "prompt": "你表达参观动物园的意向，没有完成参观或出票结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-visitor-destinations-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-visitor-destinations-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "visitor-place": "aquarium" },
+          "prompt": "你表达参观水族馆的意向，没有完成参观或出票结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-visitor-destinations-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-visitor-destinations-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "识别地标、景点、游客设施与港口资料，再说想参观哪一处。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 186,
+    "theme": "travel"
+  }
+}

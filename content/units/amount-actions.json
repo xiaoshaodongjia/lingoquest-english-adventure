@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-amount-actions",
+  "type": "teaching",
+  "title": "区分称重、测量与计数，再选一项检查计划",
+  "description": "按具体物品卡分清重量、长度、价格估算和硬币计数，最后说称重或量长度的计划。",
+  "contextDefaults": { "action": null },
+  "words": [
+    {
+      "id": "word-weigh",
+      "english": "weigh",
+      "translation": "称重；称……的重量",
+      "example": "Weigh the bag, then measure its length. I'm going to weigh the bag.",
+      "exampleTranslation": "称这袋物品的重量，再量它的长度。 我会称这袋物品的重量。"
+    },
+    {
+      "id": "word-measure",
+      "english": "measure",
+      "translation": "测量；量尺寸",
+      "example": "Weigh the bag, then measure its length. I will measure the bag's length. I'm going to measure the bag's length.",
+      "exampleTranslation": "称这袋物品的重量，再量它的长度。 我会量这袋物品的长度。 我会量这袋物品的长度。"
+    },
+    {
+      "id": "word-compare",
+      "english": "compare",
+      "translation": "比较",
+      "example": "Compare the two prices, then estimate the total.",
+      "exampleTranslation": "比较两个价格，再估计合计金额。"
+    },
+    {
+      "id": "word-estimate",
+      "english": "estimate",
+      "translation": "估计；估算",
+      "example": "Compare the two prices, then estimate the total.",
+      "exampleTranslation": "比较两个价格，再估计合计金额。"
+    },
+    {
+      "id": "word-count",
+      "english": "count",
+      "translation": "数；计数",
+      "example": "Count the coins, then calculate their value.",
+      "exampleTranslation": "数硬币，再计算它们的价值。"
+    },
+    {
+      "id": "word-calculate",
+      "english": "calculate",
+      "translation": "计算",
+      "example": "Count the coins, then calculate their value.",
+      "exampleTranslation": "数硬币，再计算它们的价值。"
+    },
+    {
+      "id": "word-earn",
+      "english": "earn",
+      "translation": "赚得；挣钱",
+      "example": "The role card says I earn 20 dollars and owe four dollars.",
+      "exampleTranslation": "角色卡写着我赚20美元，欠四美元。"
+    },
+    {
+      "id": "word-owe",
+      "english": "owe",
+      "translation": "欠；欠款",
+      "example": "The role card says I earn 20 dollars and owe four dollars.",
+      "exampleTranslation": "角色卡写着我赚20美元，欠四美元。"
+    },
+    {
+      "id": "word-lend",
+      "english": "lend",
+      "translation": "借出；借给",
+      "example": "I can lend this map, and I can afford the five-dollar fee.",
+      "exampleTranslation": "我可以借出这张地图，也付得起五美元费用。"
+    },
+    {
+      "id": "word-afford",
+      "english": "afford",
+      "translation": "负担得起；付得起",
+      "example": "I can lend this map, and I can afford the five-dollar fee.",
+      "exampleTranslation": "我可以借出这张地图，也付得起五美元费用。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please weigh this bag.",
+      "exampleTranslation": "请称这袋物品的重量。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "This bag is 30 centimeters long. I will weigh the bag. I plan to weigh the bag. I plan to measure the bag's length.",
+      "exampleTranslation": "这袋物品长30厘米。 我会称这袋物品的重量。 我会称这袋物品的重量。 我会量这袋物品的长度。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "Lin can lend this map in the story.",
+      "exampleTranslation": "故事里的Lin可以借出这张地图。"
+    },
+    {
+      "id": "word-dollar",
+      "english": "dollar",
+      "translation": "美元",
+      "example": "The two prices are two dollars and three dollars.",
+      "exampleTranslation": "两个价格分别为两美元和三美元。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-amount-actions-first",
+      "title": "称重、测量与比较",
+      "wordIds": ["word-weigh", "word-measure", "word-compare", "word-estimate", "word-count"]
+    },
+    {
+      "id": "group-amount-actions-second",
+      "title": "计算、收入与借出",
+      "wordIds": ["word-calculate", "word-earn", "word-owe", "word-lend", "word-afford"]
+    },
+    {
+      "id": "group-amount-actions-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-bag", "word-map", "word-dollar"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "action",
+      "title": "本次物品检查计划",
+      "values": { "weigh": "称物品重量", "measure": "量物品长度" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-amount-actions-teach-1",
+      "kind": "teach",
+      "title": "称重、测量与比较",
+      "prompt": "虚构演示台有一袋物品，质量454克、长30厘米；另一价格卡写2美元和3美元；硬币卡有4枚，每枚10美分。角色Lin的收入20美元、欠款4美元，另有自己的地图与10美元预算、5美元费用。数硬币是count，计算币值是calculate，称重是weigh，量长度是measure。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-amount-actions-first"
+    },
+    {
+      "id": "unit-amount-actions-teach-2",
+      "kind": "teach",
+      "title": "计算、收入与借出",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-amount-actions-second"
+    },
+    {
+      "id": "unit-amount-actions-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-amount-actions-support"
+    },
+    {
+      "id": "unit-amount-actions-recognize-1",
+      "kind": "recognize",
+      "title": "区分称重与量长度",
+      "prompt": "A卡物品既有重量也有长度，两个动作检查不同维度。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-weigh", "word-measure", "word-bag", "word-compare", "word-estimate"],
+      "speaker": "模拟演示员 Mei",
+      "line": "Weigh the bag, then measure its length.",
+      "lineTranslation": "称这袋物品的重量，再量它的长度。",
+      "options": [
+        {
+          "id": "unit-amount-actions-recognize-1-yes",
+          "english": "Weigh the bag, then measure its length.",
+          "translation": "称这袋物品的重量，再量它的长度。",
+          "wordIds": ["word-weigh", "word-measure", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-amount-actions-recognize-1-other",
+          "english": "Compare the two prices, then estimate the total.",
+          "translation": "比较两个价格，再估计合计金额。",
+          "wordIds": ["word-compare", "word-estimate"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-amount-actions-recognize-2",
+      "kind": "recognize",
+      "title": "区分比较与估算",
+      "prompt": "B卡价格是2美元和3美元，估算的是这两项合计。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-compare", "word-estimate", "word-count", "word-calculate"],
+      "speaker": "模拟演示员 Mei",
+      "line": "Compare the two prices, then estimate the total.",
+      "lineTranslation": "比较两个价格，再估计合计金额。",
+      "options": [
+        {
+          "id": "unit-amount-actions-recognize-2-yes",
+          "english": "Compare the two prices, then estimate the total.",
+          "translation": "比较两个价格，再估计合计金额。",
+          "wordIds": ["word-compare", "word-estimate"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-amount-actions-recognize-2-other",
+          "english": "Count the coins, then calculate their value.",
+          "translation": "数硬币，再计算它们的价值。",
+          "wordIds": ["word-count", "word-calculate"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-amount-actions-recognize-3",
+      "kind": "recognize",
+      "title": "区分个数与币值",
+      "prompt": "C卡4枚硬币每枚10美分，个数4和币值40美分不同。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-count", "word-calculate", "word-earn", "word-owe", "word-dollar"],
+      "speaker": "模拟演示员 Mei",
+      "line": "Count the coins, then calculate their value.",
+      "lineTranslation": "数硬币，再计算它们的价值。",
+      "options": [
+        {
+          "id": "unit-amount-actions-recognize-3-yes",
+          "english": "Count the coins, then calculate their value.",
+          "translation": "数硬币，再计算它们的价值。",
+          "wordIds": ["word-count", "word-calculate"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-amount-actions-recognize-3-other",
+          "english": "The role card says I earn 20 dollars and owe four dollars.",
+          "translation": "角色卡写着我赚20美元，欠四美元。",
+          "wordIds": ["word-earn", "word-owe", "word-dollar"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-amount-actions-recognize-4",
+      "kind": "recognize",
+      "title": "读给定收入与欠款",
+      "prompt": "这两项金额只属于虚构Lin角色卡。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-earn", "word-owe", "word-dollar", "word-lend", "word-afford", "word-map"],
+      "speaker": "卡上的虚构 Lin",
+      "line": "The role card says I earn 20 dollars and owe four dollars.",
+      "lineTranslation": "角色卡写着我赚20美元，欠四美元。",
+      "options": [
+        {
+          "id": "unit-amount-actions-recognize-4-yes",
+          "english": "The role card says I earn 20 dollars and owe four dollars.",
+          "translation": "角色卡写着我赚20美元，欠四美元。",
+          "wordIds": ["word-earn", "word-owe", "word-dollar"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-amount-actions-recognize-4-other",
+          "english": "I can lend this map, and I can afford the five-dollar fee.",
+          "translation": "我可以借出这张地图，也付得起五美元费用。",
+          "wordIds": ["word-lend", "word-afford", "word-map", "word-dollar"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-amount-actions-recognize-5",
+      "kind": "recognize",
+      "title": "分清借出与付得起",
+      "prompt": "Lin拥有这张地图；卡上预算10美元、费用5美元。此句没有实际借出或付款。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-lend",
+        "word-afford",
+        "word-map",
+        "word-dollar",
+        "word-weigh",
+        "word-measure",
+        "word-bag"
+      ],
+      "speaker": "卡上的虚构 Lin",
+      "line": "I can lend this map, and I can afford the five-dollar fee.",
+      "lineTranslation": "我可以借出这张地图，也付得起五美元费用。",
+      "options": [
+        {
+          "id": "unit-amount-actions-recognize-5-yes",
+          "english": "I can lend this map, and I can afford the five-dollar fee.",
+          "translation": "我可以借出这张地图，也付得起五美元费用。",
+          "wordIds": ["word-lend", "word-afford", "word-map", "word-dollar"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-amount-actions-recognize-5-other",
+          "english": "Weigh the bag, then measure its length.",
+          "translation": "称这袋物品的重量，再量它的长度。",
+          "wordIds": ["word-weigh", "word-measure", "word-bag"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-amount-actions-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“数硬币，再计算它们的价值。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-count", "word-calculate"],
+      "tokens": ["Count", "the", "coins,", "then", "calculate", "their", "value."],
+      "options": [
+        {
+          "id": "unit-amount-actions-order-answer",
+          "english": "Count the coins, then calculate their value.",
+          "translation": "数硬币，再计算它们的价值。",
+          "wordIds": ["word-count", "word-calculate"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Count the coins, then calculate their value."]
+        }
+      ]
+    },
+    {
+      "id": "unit-amount-actions-choice",
+      "kind": "choice",
+      "title": "本次物品检查计划",
+      "prompt": "选称这袋物品的重量，或量它的长度。对象始终是A卡的同一袋物品。",
+      "requiresWordIds": ["word-weigh", "word-bag", "word-measure"],
+      "options": [
+        {
+          "id": "unit-amount-actions-choose-weigh",
+          "english": "I will weigh the bag.",
+          "translation": "我会称这袋物品的重量。",
+          "wordIds": ["word-weigh", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了称物品重量。接下来用这一项做完整表达。",
+          "effects": { "action": "weigh" }
+        },
+        {
+          "id": "unit-amount-actions-choose-measure",
+          "english": "I will measure the bag's length.",
+          "translation": "我会量这袋物品的长度。",
+          "wordIds": ["word-measure", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了量物品长度。接下来用这一项做完整表达。",
+          "effects": { "action": "measure" }
+        }
+      ]
+    },
+    {
+      "id": "unit-amount-actions-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按选择说同一袋物品的检查计划。",
+      "requiresWordIds": ["word-weigh", "word-bag", "word-measure"],
+      "speaker": "模拟演示员 Mei",
+      "line": "What will you check next?",
+      "lineTranslation": "你接下来准备检查什么？",
+      "cases": [
+        {
+          "when": { "action": "weigh" },
+          "prompt": "按选择说同一袋物品的检查计划。",
+          "options": [
+            {
+              "id": "unit-amount-actions-express-weigh",
+              "english": "I will weigh the bag.",
+              "translation": "我会称这袋物品的重量。",
+              "wordIds": ["word-weigh", "word-bag"],
+              "acceptable": true,
+              "feedback": "你计划称A卡这袋物品的重量。",
+              "accepted": ["I will weigh the bag.", "I'm going to weigh the bag.", "I plan to weigh the bag."]
+            }
+          ]
+        },
+        {
+          "when": { "action": "measure" },
+          "prompt": "按选择说同一袋物品的检查计划。",
+          "options": [
+            {
+              "id": "unit-amount-actions-express-measure",
+              "english": "I will measure the bag's length.",
+              "translation": "我会量这袋物品的长度。",
+              "wordIds": ["word-measure", "word-bag"],
+              "acceptable": true,
+              "feedback": "你计划量A卡这袋物品的长度，不是称重或计数。",
+              "accepted": [
+                "I will measure the bag's length.",
+                "I'm going to measure the bag's length.",
+                "I plan to measure the bag's length."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you check next?",
+        "replyTranslation": "你接下来准备检查什么？"
+      }
+    },
+    {
+      "id": "unit-amount-actions-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "action": "weigh" },
+          "prompt": "你计划称A卡这袋物品的重量。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-amount-actions-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-amount-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "action": "measure" },
+          "prompt": "你计划量A卡这袋物品的长度，不是称重或计数。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-amount-actions-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-amount-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按具体物品卡分清重量、长度、价格估算和硬币计数，最后说称重或量长度的计划。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 146,
+    "theme": "money"
+  }
+}

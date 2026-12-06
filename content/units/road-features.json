@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-road-features",
+  "type": "teaching",
+  "title": "读交通图，选公园步道或人行道计划",
+  "description": "按北箭头分辨道路、轨道与交汇点，并把所选步行路线保留为计划。",
+  "contextDefaults": { "walking-route": null },
+  "words": [
+    {
+      "id": "word-railway",
+      "english": "railway",
+      "translation": "铁路",
+      "example": "The railway is west of the highway on this map.",
+      "exampleTranslation": "本图铁路在公路西边。"
+    },
+    {
+      "id": "word-highway",
+      "english": "highway",
+      "translation": "公路；干道",
+      "example": "The railway is west of the highway on this map.",
+      "exampleTranslation": "本图铁路在公路西边。"
+    },
+    {
+      "id": "word-motorway",
+      "english": "motorway",
+      "translation": "高速公路（英式用词）",
+      "example": "The motorway is separate from the pavement in this diagram.",
+      "exampleTranslation": "本图高速路与人行道分开。"
+    },
+    {
+      "id": "word-pavement",
+      "english": "pavement",
+      "translation": "人行道（英式用法；也可指铺装路面）",
+      "example": "The motorway is separate from the pavement in this diagram.",
+      "exampleTranslation": "本图高速路与人行道分开。"
+    },
+    {
+      "id": "word-sidewalk",
+      "english": "sidewalk",
+      "translation": "人行道（美式用词）",
+      "example": "The sidewalk joins the park path. I will use the sidewalk. I plan to use the sidewalk.",
+      "exampleTranslation": "人行道与公园步道相连。 我会走人行道。 我会走人行道。"
+    },
+    {
+      "id": "word-path",
+      "english": "path",
+      "translation": "小路；步道",
+      "example": "The sidewalk joins the park path. I plan to use the park path.",
+      "exampleTranslation": "人行道与公园步道相连。 我会走公园步道。"
+    },
+    {
+      "id": "word-track",
+      "english": "track",
+      "translation": "轨道；小道",
+      "example": "The track reaches a railway junction.",
+      "exampleTranslation": "轨道通向一个铁路交汇点。"
+    },
+    {
+      "id": "word-junction",
+      "english": "junction",
+      "translation": "交汇处；连接点",
+      "example": "The track reaches a railway junction.",
+      "exampleTranslation": "轨道通向一个铁路交汇点。"
+    },
+    {
+      "id": "word-roundabout",
+      "english": "roundabout",
+      "translation": "环岛；环形交叉路口",
+      "example": "The roundabout is north of the intersection.",
+      "exampleTranslation": "环岛在十字路口北边。"
+    },
+    {
+      "id": "word-intersection",
+      "english": "intersection",
+      "translation": "十字路口；交叉路口",
+      "example": "The roundabout is north of the intersection.",
+      "exampleTranslation": "环岛在十字路口北边。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will use the park path. I am going to use the park path.",
+      "exampleTranslation": "我会走公园步道。 我会走公园步道。"
+    },
+    {
+      "id": "word-use",
+      "english": "use",
+      "translation": "使用；利用",
+      "example": "I will use the sidewalk. I will use the park path. I am going to use the sidewalk.",
+      "exampleTranslation": "我会走人行道。 我会走公园步道。 我会走人行道。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "The park path leads to the information point.",
+      "exampleTranslation": "公园步道通往资料点。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I plan to use the sidewalk.",
+      "exampleTranslation": "我计划走人行道。"
+    },
+    {
+      "id": "word-west",
+      "english": "west",
+      "translation": "西；西方",
+      "example": "The railway is west of the highway.",
+      "exampleTranslation": "铁路在公路西边。"
+    },
+    {
+      "id": "word-north",
+      "english": "north",
+      "translation": "北；北方",
+      "example": "The roundabout is north of the intersection.",
+      "exampleTranslation": "环岛在十字路口北边。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-road-features-first",
+      "title": "道路和步行空间",
+      "wordIds": ["word-railway", "word-highway", "word-motorway", "word-pavement", "word-sidewalk"]
+    },
+    {
+      "id": "group-road-features-second",
+      "title": "轨道与交叉点",
+      "wordIds": ["word-path", "word-track", "word-junction", "word-roundabout", "word-intersection"]
+    },
+    {
+      "id": "group-road-features-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-use", "word-park", "word-plan", "word-west", "word-north"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "walking-route",
+      "title": "选步行路线计划",
+      "values": { "path": "公园步道", "sidewalk": "人行道" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-road-features-teach-1",
+      "kind": "teach",
+      "title": "道路和步行空间",
+      "prompt": "虚构交通图北箭头朝上，铁路在公路西边，高速路与标为pavement的行人便道分开。sidewalk与公园步道相连；轨道通向铁路交汇点；环岛在十字路口北边。本课pavement用英式人行道义，sidewalk是另一词的美式称呼。所选两条步行路线都通往资料站，只读图作计划。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-road-features-first"
+    },
+    {
+      "id": "unit-road-features-teach-2",
+      "kind": "teach",
+      "title": "轨道与交叉点",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-road-features-second"
+    },
+    {
+      "id": "unit-road-features-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-road-features-support"
+    },
+    {
+      "id": "unit-road-features-recognize-1",
+      "kind": "recognize",
+      "title": "读铁路与公路方位",
+      "prompt": "卡A北箭头朝上，铁路与公路位置直接给定。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-railway", "word-highway", "word-west", "word-motorway", "word-pavement"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The railway is west of the highway on this map.",
+      "lineTranslation": "本图铁路在公路西边。",
+      "options": [
+        {
+          "id": "unit-road-features-recognize-1-yes",
+          "english": "The railway is west of the highway on this map.",
+          "translation": "本图铁路在公路西边。",
+          "wordIds": ["word-railway", "word-highway", "word-west"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-road-features-recognize-1-other",
+          "english": "The motorway is separate from the pavement in this diagram.",
+          "translation": "本图高速路与人行道分开。",
+          "wordIds": ["word-motorway", "word-pavement"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-road-features-recognize-2",
+      "kind": "recognize",
+      "title": "分清行车路和行人便道",
+      "prompt": "卡B的pavement用英式人行道义，不表示要走上高速路。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-motorway", "word-pavement", "word-sidewalk", "word-path", "word-park"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The motorway is separate from the pavement in this diagram.",
+      "lineTranslation": "本图高速路与人行道分开。",
+      "options": [
+        {
+          "id": "unit-road-features-recognize-2-yes",
+          "english": "The motorway is separate from the pavement in this diagram.",
+          "translation": "本图高速路与人行道分开。",
+          "wordIds": ["word-motorway", "word-pavement"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-road-features-recognize-2-other",
+          "english": "The sidewalk joins the park path.",
+          "translation": "人行道与公园步道相连。",
+          "wordIds": ["word-sidewalk", "word-path", "word-park"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-road-features-recognize-3",
+      "kind": "recognize",
+      "title": "读两个步行空间",
+      "prompt": "卡C给相连的两条行人路线，sidewalk是美式人行道词。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-sidewalk",
+        "word-path",
+        "word-park",
+        "word-railway",
+        "word-track",
+        "word-junction"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The sidewalk joins the park path.",
+      "lineTranslation": "人行道与公园步道相连。",
+      "options": [
+        {
+          "id": "unit-road-features-recognize-3-yes",
+          "english": "The sidewalk joins the park path.",
+          "translation": "人行道与公园步道相连。",
+          "wordIds": ["word-sidewalk", "word-path", "word-park"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-road-features-recognize-3-other",
+          "english": "The track reaches a railway junction.",
+          "translation": "轨道通向一个铁路交汇点。",
+          "wordIds": ["word-railway", "word-track", "word-junction"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-road-features-recognize-4",
+      "kind": "recognize",
+      "title": "读轨道与交汇点",
+      "prompt": "卡D直接画出轨道与铁路交汇点，不把它当作步行路线。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-railway",
+        "word-track",
+        "word-junction",
+        "word-roundabout",
+        "word-intersection",
+        "word-north"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The track reaches a railway junction.",
+      "lineTranslation": "轨道通向一个铁路交汇点。",
+      "options": [
+        {
+          "id": "unit-road-features-recognize-4-yes",
+          "english": "The track reaches a railway junction.",
+          "translation": "轨道通向一个铁路交汇点。",
+          "wordIds": ["word-railway", "word-track", "word-junction"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-road-features-recognize-4-other",
+          "english": "The roundabout is north of the intersection.",
+          "translation": "环岛在十字路口北边。",
+          "wordIds": ["word-roundabout", "word-intersection", "word-north"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-road-features-recognize-5",
+      "kind": "recognize",
+      "title": "分清环岛与十字路口",
+      "prompt": "卡E仍用朝上的北箭头，只读相对位置。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-roundabout",
+        "word-intersection",
+        "word-north",
+        "word-railway",
+        "word-highway",
+        "word-west"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The roundabout is north of the intersection.",
+      "lineTranslation": "环岛在十字路口北边。",
+      "options": [
+        {
+          "id": "unit-road-features-recognize-5-yes",
+          "english": "The roundabout is north of the intersection.",
+          "translation": "环岛在十字路口北边。",
+          "wordIds": ["word-roundabout", "word-intersection", "word-north"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-road-features-recognize-5-other",
+          "english": "The railway is west of the highway on this map.",
+          "translation": "本图铁路在公路西边。",
+          "wordIds": ["word-railway", "word-highway", "word-west"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-road-features-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我会走公园步道。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-path", "word-i", "word-use", "word-park"],
+      "tokens": ["I", "will", "use", "the", "park", "path."],
+      "options": [
+        {
+          "id": "unit-road-features-order-answer",
+          "english": "I will use the park path.",
+          "translation": "我会走公园步道。",
+          "wordIds": ["word-path", "word-i", "word-use", "word-park"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I will use the park path."]
+        }
+      ]
+    },
+    {
+      "id": "unit-road-features-choice",
+      "kind": "choice",
+      "title": "选步行路线计划",
+      "prompt": "公园步道与人行道都在虚构图中通往资料点；只选步行计划，不走轨道或高速路。",
+      "requiresWordIds": ["word-path", "word-i", "word-use", "word-park", "word-sidewalk"],
+      "options": [
+        {
+          "id": "unit-road-features-choose-path",
+          "english": "I will use the park path.",
+          "translation": "我会走公园步道。",
+          "wordIds": ["word-path", "word-i", "word-use", "word-park"],
+          "acceptable": true,
+          "feedback": "你选择了公园步道。接下来用这一项做完整表达。",
+          "effects": { "walking-route": "path" }
+        },
+        {
+          "id": "unit-road-features-choose-sidewalk",
+          "english": "I will use the sidewalk.",
+          "translation": "我会走人行道。",
+          "wordIds": ["word-sidewalk", "word-i", "word-use"],
+          "acceptable": true,
+          "feedback": "你选择了人行道。接下来用这一项做完整表达。",
+          "effects": { "walking-route": "sidewalk" }
+        }
+      ]
+    },
+    {
+      "id": "unit-road-features-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "保留刚选的步行路线计划。",
+      "requiresWordIds": ["word-path", "word-i", "word-use", "word-park", "word-sidewalk"],
+      "speaker": "虚构路线资料员 Mei",
+      "line": "Which walking route will you use?",
+      "lineTranslation": "你计划走哪条步行路线？",
+      "cases": [
+        {
+          "when": { "walking-route": "path" },
+          "prompt": "保留刚选的步行路线计划。",
+          "options": [
+            {
+              "id": "unit-road-features-express-path",
+              "english": "I will use the park path.",
+              "translation": "我会走公园步道。",
+              "wordIds": ["word-path", "word-i", "word-use", "word-park"],
+              "acceptable": true,
+              "feedback": "你计划走给定公园步道，尚未出发或到达资料点。",
+              "accepted": [
+                "I will use the park path.",
+                "I am going to use the park path.",
+                "I plan to use the park path."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "walking-route": "sidewalk" },
+          "prompt": "保留刚选的步行路线计划。",
+          "options": [
+            {
+              "id": "unit-road-features-express-sidewalk",
+              "english": "I will use the sidewalk.",
+              "translation": "我会走人行道。",
+              "wordIds": ["word-sidewalk", "word-i", "word-use"],
+              "acceptable": true,
+              "feedback": "你计划走给定人行道，尚未出发或到达资料点。",
+              "accepted": [
+                "I will use the sidewalk.",
+                "I am going to use the sidewalk.",
+                "I plan to use the sidewalk."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which walking route will you use?",
+        "replyTranslation": "你计划走哪条步行路线？"
+      }
+    },
+    {
+      "id": "unit-road-features-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "walking-route": "path" },
+          "prompt": "你计划走给定公园步道，尚未出发或到达资料点。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-road-features-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-road-features-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "walking-route": "sidewalk" },
+          "prompt": "你计划走给定人行道，尚未出发或到达资料点。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-road-features-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-road-features-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按北箭头分辨道路、轨道与交汇点，并把所选步行路线保留为计划。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 193,
+    "theme": "travel"
+  }
+}

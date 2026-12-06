@@ -1,0 +1,1068 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-activity-plan-day",
+  "type": "application",
+  "title": "综合：读运动与角色战绩，再说乐器计划",
+  "description": "选择足球或国际象棋记录、Amber胜利或Blue败北视角，再表达吉他或钢琴练习计划。",
+  "contextDefaults": { "sport": null, "result": null, "instrument": null },
+  "words": [
+    {
+      "id": "word-football",
+      "english": "football",
+      "translation": "足球（英式用法）；美式橄榄球（美式用法）",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess. Amber wins the football match 3–1. I will read the football card. The football card shows Amber's 3–1 win. I plan to play the guitar. The football card shows Amber's 3–1 win. I plan to play the piano. The football card shows Blue's 1–3 defeat. I plan to play the guitar. The football card shows Blue's 1–3 defeat. I plan to play the piano. This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels. The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum. Which result card and later instrument plan have you chosen? Are these results already on the cards? Yes. The results are given; the instrument practice is a later plan.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。 Amber以3比1赢得这场足球比赛。 我会读足球记录卡。 足球卡显示Amber的3–1胜利。我计划弹吉他。 足球卡显示Amber的3–1胜利。我计划弹钢琴。 足球卡显示Blue的1–3败北。我计划弹吉他。 足球卡显示Blue的1–3败北。我计划弹钢琴。 清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。 清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。 你选了哪张结果卡和之后的乐器计划？ 这些结果已经写在卡上了吗？ 是的，结果已经给定；乐器练习是后续计划。"
+    },
+    {
+      "id": "word-basketball",
+      "english": "basketball",
+      "translation": "篮球",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-tennis",
+      "english": "tennis",
+      "translation": "网球",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-golf",
+      "english": "golf",
+      "translation": "高尔夫球",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-volleyball",
+      "english": "volleyball",
+      "translation": "排球",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-baseball",
+      "english": "baseball",
+      "translation": "棒球",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-badminton",
+      "english": "badminton",
+      "translation": "羽毛球",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-rugby",
+      "english": "rugby",
+      "translation": "英式橄榄球",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-hockey",
+      "english": "hockey",
+      "translation": "曲棍球；冰球（本课指草地曲棍球）",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-chess",
+      "english": "chess",
+      "translation": "国际象棋",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess. I will read the chess card. The chess card shows Amber's 1–0 win. I plan to play the guitar. The chess card shows Amber's 1–0 win. I plan to play the piano. The chess card shows Blue's 0–1 defeat. I plan to play the guitar. The chess card shows Blue's 0–1 defeat. I plan to play the piano.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。 我会读国际象棋记录卡。 国际象棋卡显示Amber的1–0胜利。我计划弹吉他。 国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。 国际象棋卡显示Blue的0–1败北。我计划弹吉他。 国际象棋卡显示Blue的0–1败北。我计划弹钢琴。"
+    },
+    {
+      "id": "word-list",
+      "english": "list",
+      "translation": "清单；列表",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess. This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels. The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。 清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。 清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess. This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels. The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。 清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。 清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-ball",
+      "english": "ball",
+      "translation": "球",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+    },
+    {
+      "id": "word-bat",
+      "english": "bat",
+      "translation": "球棒；球拍（如乒乓球拍）",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+    },
+    {
+      "id": "word-racket",
+      "english": "racket",
+      "translation": "球拍（如网球拍）",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+    },
+    {
+      "id": "word-goal",
+      "english": "goal",
+      "translation": "目标；球门；进球",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+    },
+    {
+      "id": "word-match",
+      "english": "match",
+      "translation": "比赛；场次",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels. Amber wins the football match 3–1.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。 Amber以3比1赢得这场足球比赛。"
+    },
+    {
+      "id": "word-win",
+      "english": "win",
+      "translation": "获胜；赢得；胜利（名词）",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels. Amber wins the football match 3–1. I will read Amber's win. The football card shows Amber's 3–1 win. I plan to play the guitar. The football card shows Amber's 3–1 win. I plan to play the piano. The chess card shows Amber's 1–0 win. I plan to play the guitar. The chess card shows Amber's 1–0 win. I plan to play the piano.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。 Amber以3比1赢得这场足球比赛。 我会读Amber的胜利记录。 足球卡显示Amber的3–1胜利。我计划弹吉他。 足球卡显示Amber的3–1胜利。我计划弹钢琴。 国际象棋卡显示Amber的1–0胜利。我计划弹吉他。 国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。"
+    },
+    {
+      "id": "word-defeat",
+      "english": "defeat",
+      "translation": "击败；战胜；败北（名词）",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels. I will read Blue's defeat. The football card shows Blue's 1–3 defeat. I plan to play the guitar. The football card shows Blue's 1–3 defeat. I plan to play the piano. The chess card shows Blue's 0–1 defeat. I plan to play the guitar. The chess card shows Blue's 0–1 defeat. I plan to play the piano.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。 我会读Blue的败北记录。 足球卡显示Blue的1–3败北。我计划弹吉他。 足球卡显示Blue的1–3败北。我计划弹钢琴。 国际象棋卡显示Blue的0–1败北。我计划弹吉他。 国际象棋卡显示Blue的0–1败北。我计划弹钢琴。"
+    },
+    {
+      "id": "word-score",
+      "english": "score",
+      "translation": "得分；比分；得分（动词）",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+    },
+    {
+      "id": "word-race",
+      "english": "race",
+      "translation": "赛跑；竞速比赛",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+    },
+    {
+      "id": "word-competition",
+      "english": "competition",
+      "translation": "比赛；竞赛",
+      "example": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "exampleTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+    },
+    {
+      "id": "word-paint",
+      "english": "paint",
+      "translation": "绘画；涂颜料",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-draw",
+      "english": "draw",
+      "translation": "画；绘制",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-craft",
+      "english": "craft",
+      "translation": "手工艺；手工制作（活动）",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-puzzle",
+      "english": "puzzle",
+      "translation": "拼图；谜题",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-toy",
+      "english": "toy",
+      "translation": "玩具",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-collect",
+      "english": "collect",
+      "translation": "收集",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-instrument",
+      "english": "instrument",
+      "translation": "乐器；仪器",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-guitar",
+      "english": "guitar",
+      "translation": "吉他",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum. I will play the guitar. The football card shows Amber's 3–1 win. I plan to play the guitar. The card says Amber wins 3–1 in football. I'm going to play the guitar. The card records a 3–1 win for Amber in football. I will play the guitar. The football card shows Blue's 1–3 defeat. I plan to play the guitar. The card says Blue is defeated 1–3 in football. I'm going to play the guitar. The card records a 1–3 defeat for Blue in football. I will play the guitar. The chess card shows Amber's 1–0 win. I plan to play the guitar. The card says Amber wins 1–0 in chess. I'm going to play the guitar. The card records a 1–0 win for Amber in chess. I will play the guitar. The chess card shows Blue's 0–1 defeat. I plan to play the guitar. The card says Blue is defeated 0–1 in chess. I'm going to play the guitar. The card records a 0–1 defeat for Blue in chess. I will play the guitar.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。 我会弹吉他。 足球卡显示Amber的3–1胜利。我计划弹吉他。 足球卡显示Amber的3–1胜利。我计划弹吉他。 足球卡显示Amber的3–1胜利。我计划弹吉他。 足球卡显示Blue的1–3败北。我计划弹吉他。 足球卡显示Blue的1–3败北。我计划弹吉他。 足球卡显示Blue的1–3败北。我计划弹吉他。 国际象棋卡显示Amber的1–0胜利。我计划弹吉他。 国际象棋卡显示Amber的1–0胜利。我计划弹吉他。 国际象棋卡显示Amber的1–0胜利。我计划弹吉他。 国际象棋卡显示Blue的0–1败北。我计划弹吉他。 国际象棋卡显示Blue的0–1败北。我计划弹吉他。 国际象棋卡显示Blue的0–1败北。我计划弹吉他。"
+    },
+    {
+      "id": "word-piano",
+      "english": "piano",
+      "translation": "钢琴",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum. I will play the piano. The football card shows Amber's 3–1 win. I plan to play the piano. The card says Amber wins 3–1 in football. I'm going to play the piano. The card records a 3–1 win for Amber in football. I will play the piano. The football card shows Blue's 1–3 defeat. I plan to play the piano. The card says Blue is defeated 1–3 in football. I'm going to play the piano. The card records a 1–3 defeat for Blue in football. I will play the piano. The chess card shows Amber's 1–0 win. I plan to play the piano. The card says Amber wins 1–0 in chess. I'm going to play the piano. The card records a 1–0 win for Amber in chess. I will play the piano. The chess card shows Blue's 0–1 defeat. I plan to play the piano. The card says Blue is defeated 0–1 in chess. I'm going to play the piano. The card records a 0–1 defeat for Blue in chess. I will play the piano.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。 我会弹钢琴。 足球卡显示Amber的3–1胜利。我计划弹钢琴。 足球卡显示Amber的3–1胜利。我计划弹钢琴。 足球卡显示Amber的3–1胜利。我计划弹钢琴。 足球卡显示Blue的1–3败北。我计划弹钢琴。 足球卡显示Blue的1–3败北。我计划弹钢琴。 足球卡显示Blue的1–3败北。我计划弹钢琴。 国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。 国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。 国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。 国际象棋卡显示Blue的0–1败北。我计划弹钢琴。 国际象棋卡显示Blue的0–1败北。我计划弹钢琴。 国际象棋卡显示Blue的0–1败北。我计划弹钢琴。"
+    },
+    {
+      "id": "word-drum",
+      "english": "drum",
+      "translation": "鼓（乐器）",
+      "example": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "exampleTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+    },
+    {
+      "id": "word-will",
+      "english": "will",
+      "translation": "将；愿意",
+      "example": "I will read the football card. I will read the chess card. I will read Amber's win. I will read Blue's defeat. I will play the guitar. I will play the piano.",
+      "exampleTranslation": "我会读足球记录卡。 我会读国际象棋记录卡。 我会读Amber的胜利记录。 我会读Blue的败北记录。 我会弹吉他。 我会弹钢琴。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the football card. I will read the chess card. I will read Amber's win. I will read Blue's defeat.",
+      "exampleTranslation": "我会读足球记录卡。 我会读国际象棋记录卡。 我会读Amber的胜利记录。 我会读Blue的败北记录。"
+    },
+    {
+      "id": "word-play",
+      "english": "play",
+      "translation": "玩；参加（游戏或运动）；演奏",
+      "example": "I will play the guitar. I will play the piano. The football card shows Amber's 3–1 win. I plan to play the guitar. The football card shows Amber's 3–1 win. I plan to play the piano. The football card shows Blue's 1–3 defeat. I plan to play the guitar. The football card shows Blue's 1–3 defeat. I plan to play the piano. The chess card shows Amber's 1–0 win. I plan to play the guitar. The chess card shows Amber's 1–0 win. I plan to play the piano. The chess card shows Blue's 0–1 defeat. I plan to play the guitar. The chess card shows Blue's 0–1 defeat. I plan to play the piano.",
+      "exampleTranslation": "我会弹吉他。 我会弹钢琴。 足球卡显示Amber的3–1胜利。我计划弹吉他。 足球卡显示Amber的3–1胜利。我计划弹钢琴。 足球卡显示Blue的1–3败北。我计划弹吉他。 足球卡显示Blue的1–3败北。我计划弹钢琴。 国际象棋卡显示Amber的1–0胜利。我计划弹吉他。 国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。 国际象棋卡显示Blue的0–1败北。我计划弹吉他。 国际象棋卡显示Blue的0–1败北。我计划弹钢琴。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "The football card shows Amber's 3–1 win. I plan to play the guitar. The football card shows Amber's 3–1 win. I plan to play the piano. The football card shows Blue's 1–3 defeat. I plan to play the guitar. The football card shows Blue's 1–3 defeat. I plan to play the piano. The chess card shows Amber's 1–0 win. I plan to play the guitar. The chess card shows Amber's 1–0 win. I plan to play the piano. The chess card shows Blue's 0–1 defeat. I plan to play the guitar. The chess card shows Blue's 0–1 defeat. I plan to play the piano.",
+      "exampleTranslation": "足球卡显示Amber的3–1胜利。我计划弹吉他。 足球卡显示Amber的3–1胜利。我计划弹钢琴。 足球卡显示Blue的1–3败北。我计划弹吉他。 足球卡显示Blue的1–3败北。我计划弹钢琴。 国际象棋卡显示Amber的1–0胜利。我计划弹吉他。 国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。 国际象棋卡显示Blue的0–1败北。我计划弹吉他。 国际象棋卡显示Blue的0–1败北。我计划弹钢琴。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-activity-plan-day-1",
+      "title": "运动与棋类记录",
+      "wordIds": [
+        "word-football",
+        "word-basketball",
+        "word-tennis",
+        "word-golf",
+        "word-volleyball",
+        "word-baseball",
+        "word-badminton",
+        "word-rugby",
+        "word-hockey",
+        "word-chess",
+        "word-list",
+        "word-have"
+      ]
+    },
+    {
+      "id": "group-activity-plan-day-2",
+      "title": "装备和给定战绩",
+      "wordIds": [
+        "word-ball",
+        "word-bat",
+        "word-racket",
+        "word-goal",
+        "word-match",
+        "word-win",
+        "word-defeat",
+        "word-score",
+        "word-race",
+        "word-competition",
+        "word-paint",
+        "word-draw"
+      ]
+    },
+    {
+      "id": "group-activity-plan-day-3",
+      "title": "兴趣乐器及事实加计划",
+      "wordIds": [
+        "word-craft",
+        "word-puzzle",
+        "word-toy",
+        "word-collect",
+        "word-instrument",
+        "word-guitar",
+        "word-piano",
+        "word-drum",
+        "word-will",
+        "word-read",
+        "word-play",
+        "word-plan"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "sport",
+      "title": "本次运动或棋类记录",
+      "values": { "football": "英式足球记录", "chess": "国际象棋记录" }
+    },
+    { "key": "result", "title": "本次角色记录", "values": { "win": "Amber胜利", "defeat": "Blue败北" } },
+    { "key": "instrument", "title": "后续练习乐器", "values": { "guitar": "吉他", "piano": "钢琴" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-activity-plan-day-teach-1",
+      "kind": "teach",
+      "title": "运动与棋类记录",
+      "prompt": "全部为虚构活动资料。英式足球已结束，总比分Amber3比Blue1；国际象棋已结束，结果分Amber1比Blue0，不是进球数。Amber角色卡为3比1或1比0胜利；Blue角色卡将自己放前，为1比3或0比1败北。三项分别选项目、角色和后续乐器计划，八种组合均可。",
+      "requiresWordIds": [],
+      "groupId": "group-activity-plan-day-1"
+    },
+    {
+      "id": "unit-activity-plan-day-teach-2",
+      "kind": "teach",
+      "title": "装备和给定战绩",
+      "prompt": "S项目页、R装备结果标签页和H兴趣页是独立复习资料；标签页没有产生新赛果。win与defeat表示卡上的既定结果。",
+      "requiresWordIds": [],
+      "groupId": "group-activity-plan-day-2"
+    },
+    {
+      "id": "unit-activity-plan-day-teach-3",
+      "kind": "teach",
+      "title": "兴趣乐器及事实加计划",
+      "prompt": "吉他与钢琴练习时段均给定可选，最后先报告所选角色卡，再说计划；计划不代表已经演奏。先读完整表达。",
+      "requiresWordIds": [],
+      "groupId": "group-activity-plan-day-3"
+    },
+    {
+      "id": "unit-activity-plan-day-recognize-1",
+      "kind": "recognize",
+      "title": "复习运动与棋类清单",
+      "prompt": "独立S项目卡列九种运动与国际象棋。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-football",
+        "word-basketball",
+        "word-tennis",
+        "word-golf",
+        "word-volleyball",
+        "word-baseball",
+        "word-badminton",
+        "word-rugby",
+        "word-hockey",
+        "word-chess",
+        "word-list",
+        "word-have",
+        "word-ball",
+        "word-bat",
+        "word-racket",
+        "word-goal",
+        "word-match",
+        "word-win",
+        "word-defeat",
+        "word-score",
+        "word-race",
+        "word-competition"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+      "lineTranslation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。",
+      "options": [
+        {
+          "id": "activity-plan-day-recognize-1-match",
+          "english": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+          "translation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。",
+          "wordIds": [
+            "word-football",
+            "word-basketball",
+            "word-tennis",
+            "word-golf",
+            "word-volleyball",
+            "word-baseball",
+            "word-badminton",
+            "word-rugby",
+            "word-hockey",
+            "word-chess",
+            "word-list",
+            "word-have"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。"
+        },
+        {
+          "id": "activity-plan-day-recognize-1-other",
+          "english": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+          "translation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。",
+          "wordIds": [
+            "word-ball",
+            "word-bat",
+            "word-racket",
+            "word-goal",
+            "word-match",
+            "word-win",
+            "word-defeat",
+            "word-score",
+            "word-race",
+            "word-competition",
+            "word-list",
+            "word-have"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-recognize-2",
+      "kind": "recognize",
+      "title": "复习装备与结果标签",
+      "prompt": "独立R标签页列装备、比赛与结果词，不把一张标签表当新赛果。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-ball",
+        "word-bat",
+        "word-racket",
+        "word-goal",
+        "word-match",
+        "word-win",
+        "word-defeat",
+        "word-score",
+        "word-race",
+        "word-competition",
+        "word-list",
+        "word-have",
+        "word-paint",
+        "word-draw",
+        "word-craft",
+        "word-puzzle",
+        "word-toy",
+        "word-collect",
+        "word-instrument",
+        "word-guitar",
+        "word-piano",
+        "word-drum"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+      "lineTranslation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。",
+      "options": [
+        {
+          "id": "activity-plan-day-recognize-2-match",
+          "english": "This list has ball, bat, racket, goal, match, win, defeat, score, race, and competition labels.",
+          "translation": "清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。",
+          "wordIds": [
+            "word-ball",
+            "word-bat",
+            "word-racket",
+            "word-goal",
+            "word-match",
+            "word-win",
+            "word-defeat",
+            "word-score",
+            "word-race",
+            "word-competition",
+            "word-list",
+            "word-have"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。"
+        },
+        {
+          "id": "activity-plan-day-recognize-2-other",
+          "english": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+          "translation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。",
+          "wordIds": [
+            "word-paint",
+            "word-draw",
+            "word-craft",
+            "word-puzzle",
+            "word-toy",
+            "word-collect",
+            "word-instrument",
+            "word-guitar",
+            "word-piano",
+            "word-drum",
+            "word-list",
+            "word-have"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单列球、球棒、球拍、球门、比赛、胜利、败北、比分、赛跑和竞赛标签。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-recognize-3",
+      "kind": "recognize",
+      "title": "复习兴趣活动标签",
+      "prompt": "独立H兴趣页列画画、手工、玩具收集和乐器。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-paint",
+        "word-draw",
+        "word-craft",
+        "word-puzzle",
+        "word-toy",
+        "word-collect",
+        "word-instrument",
+        "word-guitar",
+        "word-piano",
+        "word-drum",
+        "word-list",
+        "word-have",
+        "word-football",
+        "word-basketball",
+        "word-tennis",
+        "word-golf",
+        "word-volleyball",
+        "word-baseball",
+        "word-badminton",
+        "word-rugby",
+        "word-hockey",
+        "word-chess"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+      "lineTranslation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。",
+      "options": [
+        {
+          "id": "activity-plan-day-recognize-3-match",
+          "english": "The list has painting, drawing, crafts, puzzles, toys, collecting, instruments, a guitar, a piano, and a drum.",
+          "translation": "清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。",
+          "wordIds": [
+            "word-paint",
+            "word-draw",
+            "word-craft",
+            "word-puzzle",
+            "word-toy",
+            "word-collect",
+            "word-instrument",
+            "word-guitar",
+            "word-piano",
+            "word-drum",
+            "word-list",
+            "word-have"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。"
+        },
+        {
+          "id": "activity-plan-day-recognize-3-other",
+          "english": "The list has football, basketball, tennis, golf, volleyball, baseball, badminton, rugby, hockey, and chess.",
+          "translation": "清单有足球、篮球、网球、高尔夫球、排球、棒球、羽毛球、英式橄榄球、曲棍球和国际象棋。",
+          "wordIds": [
+            "word-football",
+            "word-basketball",
+            "word-tennis",
+            "word-golf",
+            "word-volleyball",
+            "word-baseball",
+            "word-badminton",
+            "word-rugby",
+            "word-hockey",
+            "word-chess",
+            "word-list",
+            "word-have"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单有颜料绘画、线条画、手工、拼图、玩具、收集、乐器、吉他、钢琴和鼓。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-order",
+      "kind": "order",
+      "title": "拼出已给足球记录",
+      "prompt": "按已教记录拼句，先区分记录事实和后续计划。",
+      "requiresWordIds": ["word-win", "word-football", "word-match"],
+      "tokens": ["Amber", "wins", "the football match", "3–1."],
+      "options": [
+        {
+          "id": "activity-plan-day-order-sentence",
+          "english": "Amber wins the football match 3–1.",
+          "translation": "Amber以3比1赢得这场足球比赛。",
+          "wordIds": ["word-win", "word-football", "word-match"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：Amber以3比1赢得这场足球比赛。"
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-choose-sport",
+      "kind": "choice",
+      "title": "选择已给赛果资料",
+      "prompt": "足球是Amber3比Blue1；国际象棋是Amber1比Blue0结果分。任选记录。",
+      "requiresWordIds": ["word-will", "word-read", "word-football", "word-chess"],
+      "options": [
+        {
+          "id": "activity-plan-day-choose-sport-football",
+          "english": "I will read the football card.",
+          "translation": "我会读足球记录卡。",
+          "wordIds": ["word-will", "word-read", "word-football"],
+          "acceptable": true,
+          "feedback": "你选择了“英式足球记录”，后续沿用本次选择表达。",
+          "effects": { "sport": "football" }
+        },
+        {
+          "id": "activity-plan-day-choose-sport-chess",
+          "english": "I will read the chess card.",
+          "translation": "我会读国际象棋记录卡。",
+          "wordIds": ["word-will", "word-read", "word-chess"],
+          "acceptable": true,
+          "feedback": "你选择了“国际象棋记录”，后续沿用本次选择表达。",
+          "effects": { "sport": "chess" }
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-choose-result",
+      "kind": "choice",
+      "title": "选择角色视角",
+      "prompt": "Amber是胜利方，Blue是败北方；角色卡将本角色比分放在前面。",
+      "requiresWordIds": ["word-will", "word-read", "word-win", "word-defeat"],
+      "options": [
+        {
+          "id": "activity-plan-day-choose-result-win",
+          "english": "I will read Amber's win.",
+          "translation": "我会读Amber的胜利记录。",
+          "wordIds": ["word-will", "word-read", "word-win"],
+          "acceptable": true,
+          "feedback": "你选择了“Amber胜利视角”，后续沿用本次选择表达。",
+          "effects": { "result": "win" }
+        },
+        {
+          "id": "activity-plan-day-choose-result-defeat",
+          "english": "I will read Blue's defeat.",
+          "translation": "我会读Blue的败北记录。",
+          "wordIds": ["word-will", "word-read", "word-defeat"],
+          "acceptable": true,
+          "feedback": "你选择了“Blue败北视角”，后续沿用本次选择表达。",
+          "effects": { "result": "defeat" }
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-choose-instrument",
+      "kind": "choice",
+      "title": "选择后续乐器练习",
+      "prompt": "乐器练习是记录之后的计划，选吉他或钢琴。",
+      "requiresWordIds": ["word-will", "word-play", "word-guitar", "word-piano"],
+      "options": [
+        {
+          "id": "activity-plan-day-choose-instrument-guitar",
+          "english": "I will play the guitar.",
+          "translation": "我会弹吉他。",
+          "wordIds": ["word-will", "word-play", "word-guitar"],
+          "acceptable": true,
+          "feedback": "你选择了“吉他练习”，后续沿用本次选择表达。",
+          "effects": { "instrument": "guitar" }
+        },
+        {
+          "id": "activity-plan-day-choose-instrument-piano",
+          "english": "I will play the piano.",
+          "translation": "我会弹钢琴。",
+          "wordIds": ["word-will", "word-play", "word-piano"],
+          "acceptable": true,
+          "feedback": "你选择了“钢琴练习”，后续沿用本次选择表达。",
+          "effects": { "instrument": "piano" }
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-express-final",
+      "kind": "express",
+      "title": "确认记录、角色与乐器后表达",
+      "prompt": "三项均已选择；先报告卡上结果，再说后续乐器计划。",
+      "requiresWordIds": [
+        "word-football",
+        "word-win",
+        "word-plan",
+        "word-play",
+        "word-guitar",
+        "word-piano",
+        "word-defeat",
+        "word-chess"
+      ],
+      "speaker": "模拟活动台 Jo",
+      "clarification": {
+        "english": "Are these results already on the cards?",
+        "translation": "这些结果已经写在卡上了吗？",
+        "reply": "Yes. The results are given; the instrument practice is a later plan.",
+        "replyTranslation": "是的，结果已经给定；乐器练习是后续计划。"
+      },
+      "cases": [
+        {
+          "when": { "sport": "football", "result": "win", "instrument": "guitar" },
+          "prompt": "本次：足球卡、Amber的3–1胜利、后续吉他练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-football-win-guitar",
+              "english": "The football card shows Amber's 3–1 win. I plan to play the guitar.",
+              "translation": "足球卡显示Amber的3–1胜利。我计划弹吉他。",
+              "wordIds": ["word-football", "word-win", "word-plan", "word-play", "word-guitar"],
+              "acceptable": true,
+              "feedback": "你按卡报告Amber的足球3–1胜利，并说出后续吉他练习计划。",
+              "accepted": [
+                "The football card shows Amber's 3–1 win. I plan to play the guitar.",
+                "The card says Amber wins 3–1 in football. I'm going to play the guitar.",
+                "The card records a 3–1 win for Amber in football. I will play the guitar."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "football", "result": "win", "instrument": "piano" },
+          "prompt": "本次：足球卡、Amber的3–1胜利、后续钢琴练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-football-win-piano",
+              "english": "The football card shows Amber's 3–1 win. I plan to play the piano.",
+              "translation": "足球卡显示Amber的3–1胜利。我计划弹钢琴。",
+              "wordIds": ["word-football", "word-win", "word-plan", "word-play", "word-piano"],
+              "acceptable": true,
+              "feedback": "你按卡报告Amber的足球3–1胜利，并说出后续钢琴练习计划。",
+              "accepted": [
+                "The football card shows Amber's 3–1 win. I plan to play the piano.",
+                "The card says Amber wins 3–1 in football. I'm going to play the piano.",
+                "The card records a 3–1 win for Amber in football. I will play the piano."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "football", "result": "defeat", "instrument": "guitar" },
+          "prompt": "本次：足球卡、Blue的1–3败北、后续吉他练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-football-defeat-guitar",
+              "english": "The football card shows Blue's 1–3 defeat. I plan to play the guitar.",
+              "translation": "足球卡显示Blue的1–3败北。我计划弹吉他。",
+              "wordIds": ["word-football", "word-defeat", "word-plan", "word-play", "word-guitar"],
+              "acceptable": true,
+              "feedback": "你按卡报告Blue的足球1–3败北，并说出后续吉他练习计划。",
+              "accepted": [
+                "The football card shows Blue's 1–3 defeat. I plan to play the guitar.",
+                "The card says Blue is defeated 1–3 in football. I'm going to play the guitar.",
+                "The card records a 1–3 defeat for Blue in football. I will play the guitar."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "football", "result": "defeat", "instrument": "piano" },
+          "prompt": "本次：足球卡、Blue的1–3败北、后续钢琴练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-football-defeat-piano",
+              "english": "The football card shows Blue's 1–3 defeat. I plan to play the piano.",
+              "translation": "足球卡显示Blue的1–3败北。我计划弹钢琴。",
+              "wordIds": ["word-football", "word-defeat", "word-plan", "word-play", "word-piano"],
+              "acceptable": true,
+              "feedback": "你按卡报告Blue的足球1–3败北，并说出后续钢琴练习计划。",
+              "accepted": [
+                "The football card shows Blue's 1–3 defeat. I plan to play the piano.",
+                "The card says Blue is defeated 1–3 in football. I'm going to play the piano.",
+                "The card records a 1–3 defeat for Blue in football. I will play the piano."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "win", "instrument": "guitar" },
+          "prompt": "本次：国际象棋卡、Amber的1–0胜利、后续吉他练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-chess-win-guitar",
+              "english": "The chess card shows Amber's 1–0 win. I plan to play the guitar.",
+              "translation": "国际象棋卡显示Amber的1–0胜利。我计划弹吉他。",
+              "wordIds": ["word-chess", "word-win", "word-plan", "word-play", "word-guitar"],
+              "acceptable": true,
+              "feedback": "你按卡报告Amber的国际象棋1–0胜利，并说出后续吉他练习计划。",
+              "accepted": [
+                "The chess card shows Amber's 1–0 win. I plan to play the guitar.",
+                "The card says Amber wins 1–0 in chess. I'm going to play the guitar.",
+                "The card records a 1–0 win for Amber in chess. I will play the guitar."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "win", "instrument": "piano" },
+          "prompt": "本次：国际象棋卡、Amber的1–0胜利、后续钢琴练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-chess-win-piano",
+              "english": "The chess card shows Amber's 1–0 win. I plan to play the piano.",
+              "translation": "国际象棋卡显示Amber的1–0胜利。我计划弹钢琴。",
+              "wordIds": ["word-chess", "word-win", "word-plan", "word-play", "word-piano"],
+              "acceptable": true,
+              "feedback": "你按卡报告Amber的国际象棋1–0胜利，并说出后续钢琴练习计划。",
+              "accepted": [
+                "The chess card shows Amber's 1–0 win. I plan to play the piano.",
+                "The card says Amber wins 1–0 in chess. I'm going to play the piano.",
+                "The card records a 1–0 win for Amber in chess. I will play the piano."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "defeat", "instrument": "guitar" },
+          "prompt": "本次：国际象棋卡、Blue的0–1败北、后续吉他练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-chess-defeat-guitar",
+              "english": "The chess card shows Blue's 0–1 defeat. I plan to play the guitar.",
+              "translation": "国际象棋卡显示Blue的0–1败北。我计划弹吉他。",
+              "wordIds": ["word-chess", "word-defeat", "word-plan", "word-play", "word-guitar"],
+              "acceptable": true,
+              "feedback": "你按卡报告Blue的国际象棋0–1败北，并说出后续吉他练习计划。",
+              "accepted": [
+                "The chess card shows Blue's 0–1 defeat. I plan to play the guitar.",
+                "The card says Blue is defeated 0–1 in chess. I'm going to play the guitar.",
+                "The card records a 0–1 defeat for Blue in chess. I will play the guitar."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "defeat", "instrument": "piano" },
+          "prompt": "本次：国际象棋卡、Blue的0–1败北、后续钢琴练习。请先读事实，再说计划。",
+          "line": "Which result card and later instrument plan have you chosen?",
+          "lineTranslation": "你选了哪张结果卡和之后的乐器计划？",
+          "options": [
+            {
+              "id": "activity-plan-day-express-final-chess-defeat-piano",
+              "english": "The chess card shows Blue's 0–1 defeat. I plan to play the piano.",
+              "translation": "国际象棋卡显示Blue的0–1败北。我计划弹钢琴。",
+              "wordIds": ["word-chess", "word-defeat", "word-plan", "word-play", "word-piano"],
+              "acceptable": true,
+              "feedback": "你按卡报告Blue的国际象棋0–1败北，并说出后续钢琴练习计划。",
+              "accepted": [
+                "The chess card shows Blue's 0–1 defeat. I plan to play the piano.",
+                "The card says Blue is defeated 0–1 in chess. I'm going to play the piano.",
+                "The card records a 0–1 defeat for Blue in chess. I will play the piano."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-activity-plan-day-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "sport": "football", "result": "win", "instrument": "guitar" },
+          "prompt": "你读的是Amber的足球3–1胜利记录，随后计划练习吉他。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "football", "result": "win", "instrument": "piano" },
+          "prompt": "你读的是Amber的足球3–1胜利记录，随后计划练习钢琴。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "football", "result": "defeat", "instrument": "guitar" },
+          "prompt": "你读的是Blue的足球1–3败北记录，随后计划练习吉他。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "football", "result": "defeat", "instrument": "piano" },
+          "prompt": "你读的是Blue的足球1–3败北记录，随后计划练习钢琴。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "win", "instrument": "guitar" },
+          "prompt": "你读的是Amber的国际象棋1–0胜利记录，随后计划练习吉他。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "win", "instrument": "piano" },
+          "prompt": "你读的是Amber的国际象棋1–0胜利记录，随后计划练习钢琴。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "defeat", "instrument": "guitar" },
+          "prompt": "你读的是Blue的国际象棋0–1败北记录，随后计划练习吉他。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess", "result": "defeat", "instrument": "piano" },
+          "prompt": "你读的是Blue的国际象棋0–1败北记录，随后计划练习钢琴。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "activity-plan-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "activity-plan-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "选择足球或国际象棋记录、Amber胜利或Blue败北视角，再表达吉他或钢琴练习计划。",
+    "icon": "book",
+    "minutes": 15,
+    "order": 179,
+    "theme": "leisure"
+  }
+}

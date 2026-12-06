@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-precise-directions-day",
+  "type": "application",
+  "title": "综合：说当前方向、明日条件与天气估计",
+  "description": "按虚构图选现在朝公园或下楼的计划，选明天除非下雨否则步行或除非公园开放否则室内等，再选可能或很可能下雨的估计；八种组合保留时间与不确定性。",
+  "contextDefaults": { "direction-plan": null, "condition-plan": null, "forecast-card": null },
+  "words": [
+    {
+      "id": "word-toward",
+      "english": "toward",
+      "translation": "朝着；向着",
+      "example": "I will walk toward the park now.",
+      "exampleTranslation": "我现在会朝公园走。"
+    },
+    {
+      "id": "word-down",
+      "english": "down",
+      "translation": "向下；沿着往下",
+      "example": "I will walk down the stairs now.",
+      "exampleTranslation": "我现在会沿楼梯往下走。"
+    },
+    {
+      "id": "word-unless",
+      "english": "unless",
+      "translation": "除非；如果不",
+      "example": "I will walk tomorrow unless it rains.",
+      "exampleTranslation": "我明天会步行，除非下雨。"
+    },
+    {
+      "id": "word-perhaps",
+      "english": "perhaps",
+      "translation": "也许；可能",
+      "example": "I will walk toward the park now. I will walk tomorrow unless it rains. Perhaps it will rain tomorrow. I am going to walk toward the park now. Unless it rains, I will walk tomorrow. Maybe it will rain tomorrow. I plan to walk toward the park now. I plan to walk tomorrow unless it rains. It is possible that it will rain tomorrow. I will walk toward the park now. I will wait inside tomorrow unless the park opens. Perhaps it will rain tomorrow. I am going to walk toward the park now. Unless the park opens, I will wait inside tomorrow. Maybe it will rain tomorrow. I plan to walk toward the park now. I plan to wait inside tomorrow unless the park opens. It is possible that it will rain tomorrow. I will walk down the stairs now. I will walk tomorrow unless it rains. Perhaps it will rain tomorrow. I am going to walk down the stairs now. Unless it rains, I will walk tomorrow. Maybe it will rain tomorrow. I plan to walk down the stairs now. I plan to walk tomorrow unless it rains. It is possible that it will rain tomorrow. I will walk down the stairs now. I will wait inside tomorrow unless the park opens. Perhaps it will rain tomorrow. I am going to walk down the stairs now. Unless the park opens, I will wait inside tomorrow. Maybe it will rain tomorrow. I plan to walk down the stairs now. I plan to wait inside tomorrow unless the park opens. It is possible that it will rain tomorrow.",
+      "exampleTranslation": "我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天可能下雨。 我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天可能下雨。 我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天可能下雨。 我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。 我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。 我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。 我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天可能下雨。 我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天可能下雨。 我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天可能下雨。 我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。 我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。 我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。"
+    },
+    {
+      "id": "word-maybe",
+      "english": "maybe",
+      "translation": "也许；可能",
+      "example": "Maybe it will rain tomorrow.",
+      "exampleTranslation": "明天可能下雨。"
+    },
+    {
+      "id": "word-probably",
+      "english": "probably",
+      "translation": "很可能；大概",
+      "example": "I will walk toward the park now. I will walk tomorrow unless it rains. It will probably rain tomorrow. I am going to walk toward the park now. Unless it rains, I will walk tomorrow. It is likely to rain tomorrow. I plan to walk toward the park now. I plan to walk tomorrow unless it rains. Rain is likely tomorrow. I will walk toward the park now. I will wait inside tomorrow unless the park opens. It will probably rain tomorrow. I am going to walk toward the park now. Unless the park opens, I will wait inside tomorrow. It is likely to rain tomorrow. I plan to walk toward the park now. I plan to wait inside tomorrow unless the park opens. Rain is likely tomorrow. I will walk down the stairs now. I will walk tomorrow unless it rains. It will probably rain tomorrow. I am going to walk down the stairs now. Unless it rains, I will walk tomorrow. It is likely to rain tomorrow. I plan to walk down the stairs now. I plan to walk tomorrow unless it rains. Rain is likely tomorrow. I will walk down the stairs now. I will wait inside tomorrow unless the park opens. It will probably rain tomorrow. I am going to walk down the stairs now. Unless the park opens, I will wait inside tomorrow. It is likely to rain tomorrow. I plan to walk down the stairs now. I plan to wait inside tomorrow unless the park opens. Rain is likely tomorrow.",
+      "exampleTranslation": "我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。 我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。 我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。 我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。 我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。 我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。 我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。 我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。 我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。 我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。 我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。 我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。"
+    },
+    {
+      "id": "word-than",
+      "english": "than",
+      "translation": "比；用于比较对象",
+      "example": "Route A is shorter than route B.",
+      "exampleTranslation": "本课比较卡直接标路线A比B短。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will walk toward the park now.",
+      "exampleTranslation": "我现在会朝公园走。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I will walk toward the park now.",
+      "exampleTranslation": "我现在会朝公园走。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I will walk toward the park now.",
+      "exampleTranslation": "我现在会朝公园走。"
+    },
+    {
+      "id": "word-now",
+      "english": "now",
+      "translation": "现在",
+      "example": "I will walk toward the park now.",
+      "exampleTranslation": "我现在会朝公园走。"
+    },
+    {
+      "id": "word-stairs",
+      "english": "stairs",
+      "translation": "楼梯（常用复数形式）",
+      "example": "I will walk down the stairs now.",
+      "exampleTranslation": "我现在会沿楼梯往下走。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "Maybe it will rain tomorrow.",
+      "exampleTranslation": "明天可能下雨。"
+    },
+    {
+      "id": "word-rain",
+      "english": "rain",
+      "translation": "雨；下雨",
+      "example": "Maybe it will rain tomorrow.",
+      "exampleTranslation": "明天可能下雨。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I will wait inside tomorrow unless the park opens.",
+      "exampleTranslation": "我明天会在室内等，除非公园开放。"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "I will wait inside tomorrow unless the park opens.",
+      "exampleTranslation": "我明天会在室内等，除非公园开放。"
+    },
+    {
+      "id": "word-open",
+      "english": "open",
+      "translation": "开放的；打开；开始营业",
+      "example": "I will wait inside tomorrow unless the park opens.",
+      "exampleTranslation": "我明天会在室内等，除非公园开放。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "Route A is shorter than route B.",
+      "exampleTranslation": "路线A比B短。"
+    },
+    {
+      "id": "word-short",
+      "english": "short",
+      "translation": "短的；矮的",
+      "example": "Route A is shorter than route B.",
+      "exampleTranslation": "路线A比B短。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map shows a path toward the park.",
+      "exampleTranslation": "地图画出一条朝公园方向的路。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "precise-directions-day-group-set-1",
+      "title": "当前方向与路线比较都是给定图",
+      "wordIds": [
+        "word-toward",
+        "word-down",
+        "word-unless",
+        "word-perhaps",
+        "word-maybe",
+        "word-probably",
+        "word-than"
+      ]
+    },
+    {
+      "id": "precise-directions-day-group-set-2",
+      "title": "明天的两张条件策略都可选",
+      "wordIds": ["word-i", "word-walk", "word-park", "word-now", "word-stairs", "word-tomorrow", "word-rain"]
+    },
+    {
+      "id": "precise-directions-day-group-set-3",
+      "title": "估计程度与条件策略一起保留",
+      "wordIds": ["word-wait", "word-inside", "word-open", "word-route", "word-short", "word-map"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "direction-plan",
+      "title": "选现在的方向计划",
+      "values": { "park": "现在计划朝公园走", "stairs": "现在计划沿楼梯往下" }
+    },
+    {
+      "key": "condition-plan",
+      "title": "选明日条件策略",
+      "values": { "rain": "明天步行，除非下雨", "opening": "明天室内等，除非公园开放" }
+    },
+    {
+      "key": "forecast-card",
+      "title": "选天气估计程度",
+      "values": { "possible": "P卡：明天可能下雨", "likely": "Q卡：明天很可能下雨" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-precise-directions-day-teach-set-1",
+      "kind": "teach",
+      "title": "当前方向与路线比较都是给定图",
+      "prompt": "服务点图可选现在朝公园方向走或沿楼梯往下；都是下一步计划，朝向不等于到达。独立比较卡直接写A比B短，不改变最后所选方向。",
+      "requiresWordIds": [],
+      "groupId": "precise-directions-day-group-set-1"
+    },
+    {
+      "id": "unit-precise-directions-day-teach-set-2",
+      "kind": "teach",
+      "title": "明天的两张条件策略都可选",
+      "prompt": "明日天气与公园是否开放尚未知。策略一为除非下雨，否则步行；策略二为除非公园开放，否则在室内等。当前方向与明日条件分别选择，不能互相推断。",
+      "requiresWordIds": [],
+      "groupId": "precise-directions-day-group-set-2"
+    },
+    {
+      "id": "unit-precise-directions-day-teach-set-3",
+      "kind": "teach",
+      "title": "估计程度与条件策略一起保留",
+      "prompt": "天气P卡说可能下雨，Q卡说很可能下雨；两者都未给实际天气。最终把现在方向、明日条件、估计程度合起来，不提前决定是否发生下雨或步行。",
+      "requiresWordIds": [],
+      "groupId": "precise-directions-day-group-set-3"
+    },
+    {
+      "id": "unit-precise-directions-day-recognize-comparison",
+      "kind": "recognize",
+      "title": "复习明确比较对象",
+      "prompt": "独立比较卡直接写A比B短；它不改变已选方向。",
+      "requiresWordIds": ["word-route", "word-short", "word-than"],
+      "speaker": "情境卡",
+      "line": "Route A is shorter than route B.",
+      "lineTranslation": "路线A比B短。",
+      "options": [
+        {
+          "id": "precise-directions-day-recognize-comparison-right",
+          "english": "Route A is shorter than route B.",
+          "translation": "路线A比B短。",
+          "wordIds": ["word-route", "word-short", "word-than"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "precise-directions-day-recognize-comparison-other",
+          "english": "Route B is shorter than route A.",
+          "translation": "路线B比A短。",
+          "wordIds": ["word-route", "word-short", "word-than"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-precise-directions-day-recognize-uncertainty",
+      "kind": "recognize",
+      "title": "未知天气不能改成确定下雨",
+      "prompt": "P卡只说明天可能下雨，没有实际天气结果。",
+      "requiresWordIds": ["word-maybe", "word-rain", "word-tomorrow"],
+      "speaker": "情境卡",
+      "line": "Maybe it will rain tomorrow.",
+      "lineTranslation": "明天可能下雨。",
+      "options": [
+        {
+          "id": "precise-directions-day-recognize-uncertainty-right",
+          "english": "Maybe it will rain tomorrow.",
+          "translation": "明天可能下雨。",
+          "wordIds": ["word-maybe", "word-rain", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "precise-directions-day-recognize-uncertainty-other",
+          "english": "It will rain tomorrow.",
+          "translation": "明天会下雨。",
+          "wordIds": ["word-rain", "word-tomorrow"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-precise-directions-day-choose-direction",
+      "kind": "choice",
+      "title": "选现在的方向计划",
+      "prompt": "可选朝公园方向或沿楼梯往下；均尚未执行。",
+      "requiresWordIds": [
+        "word-i",
+        "word-walk",
+        "word-toward",
+        "word-park",
+        "word-now",
+        "word-down",
+        "word-stairs"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "precise-directions-day-choose-direction-park",
+          "english": "I will walk toward the park now.",
+          "translation": "我现在会朝公园走。",
+          "wordIds": ["word-i", "word-walk", "word-toward", "word-park", "word-now"],
+          "acceptable": true,
+          "feedback": "你选择了现在计划朝公园走，后面会沿用这个选择。",
+          "effects": { "direction-plan": "park" }
+        },
+        {
+          "id": "precise-directions-day-choose-direction-stairs",
+          "english": "I will walk down the stairs now.",
+          "translation": "我现在会沿楼梯往下走。",
+          "wordIds": ["word-i", "word-walk", "word-down", "word-stairs", "word-now"],
+          "acceptable": true,
+          "feedback": "你选择了现在计划沿楼梯往下，后面会沿用这个选择。",
+          "effects": { "direction-plan": "stairs" }
+        }
+      ]
+    },
+    {
+      "id": "unit-precise-directions-day-choose-condition",
+      "kind": "choice",
+      "title": "选明日条件策略",
+      "prompt": "明日实际天气和开放状态都未给定。",
+      "requiresWordIds": [
+        "word-i",
+        "word-walk",
+        "word-tomorrow",
+        "word-unless",
+        "word-rain",
+        "word-wait",
+        "word-inside",
+        "word-park",
+        "word-open"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "precise-directions-day-choose-condition-rain",
+          "english": "I will walk tomorrow unless it rains.",
+          "translation": "我明天会步行，除非下雨。",
+          "wordIds": ["word-i", "word-walk", "word-tomorrow", "word-unless", "word-rain"],
+          "acceptable": true,
+          "feedback": "你选择了明天步行，除非下雨，后面会沿用这个选择。",
+          "effects": { "condition-plan": "rain" }
+        },
+        {
+          "id": "precise-directions-day-choose-condition-opening",
+          "english": "I will wait inside tomorrow unless the park opens.",
+          "translation": "我明天会在室内等，除非公园开放。",
+          "wordIds": [
+            "word-i",
+            "word-wait",
+            "word-inside",
+            "word-tomorrow",
+            "word-unless",
+            "word-park",
+            "word-open"
+          ],
+          "acceptable": true,
+          "feedback": "你选择了明天室内等，除非公园开放，后面会沿用这个选择。",
+          "effects": { "condition-plan": "opening" }
+        }
+      ]
+    },
+    {
+      "id": "unit-precise-directions-day-choose-forecast",
+      "kind": "choice",
+      "title": "选天气估计程度",
+      "prompt": "可能与很可能都不保证明天下雨。",
+      "requiresWordIds": ["word-perhaps", "word-rain", "word-tomorrow", "word-probably"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "precise-directions-day-choose-forecast-possible",
+          "english": "Perhaps it will rain tomorrow.",
+          "translation": "明天可能下雨。",
+          "wordIds": ["word-perhaps", "word-rain", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "你选择了P卡：明天可能下雨，后面会沿用这个选择。",
+          "effects": { "forecast-card": "possible" }
+        },
+        {
+          "id": "precise-directions-day-choose-forecast-likely",
+          "english": "It will probably rain tomorrow.",
+          "translation": "明天很可能下雨。",
+          "wordIds": ["word-probably", "word-rain", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "你选择了Q卡：明天很可能下雨，后面会沿用这个选择。",
+          "effects": { "forecast-card": "likely" }
+        }
+      ]
+    },
+    {
+      "id": "unit-precise-directions-day-order-unless",
+      "kind": "order",
+      "title": "复习除非下雨的明日计划",
+      "prompt": "固定句型练习不覆盖已经选定的条件策略。",
+      "requiresWordIds": ["word-i", "word-walk", "word-tomorrow", "word-unless", "word-rain"],
+      "speaker": "你",
+      "tokens": ["I", "will", "walk", "tomorrow", "unless", "it", "rains."],
+      "options": [
+        {
+          "id": "precise-directions-day-order-unless-right",
+          "english": "I will walk tomorrow unless it rains.",
+          "translation": "我明天会步行，除非下雨。",
+          "wordIds": ["word-i", "word-walk", "word-tomorrow", "word-unless", "word-rain"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-precise-directions-day-express-final",
+      "kind": "express",
+      "title": "合说方向、明日条件和估计程度",
+      "prompt": "保留now与tomorrow、下雨或开放例外、可能或很可能；不给到达、下雨、步行完成结果。",
+      "requiresWordIds": [
+        "word-i",
+        "word-walk",
+        "word-toward",
+        "word-park",
+        "word-now",
+        "word-tomorrow",
+        "word-unless",
+        "word-rain",
+        "word-perhaps",
+        "word-probably",
+        "word-wait",
+        "word-inside",
+        "word-open",
+        "word-down",
+        "word-stairs"
+      ],
+      "speaker": "虚拟服务点工作人员",
+      "cases": [
+        {
+          "when": { "direction-plan": "park", "condition-plan": "rain", "forecast-card": "possible" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-park-rain-possible",
+              "english": "I will walk toward the park now. I will walk tomorrow unless it rains. Perhaps it will rain tomorrow.",
+              "translation": "我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-toward",
+                "word-park",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-perhaps"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk toward the park now. I will walk tomorrow unless it rains. Perhaps it will rain tomorrow.",
+                "I am going to walk toward the park now. Unless it rains, I will walk tomorrow. Maybe it will rain tomorrow.",
+                "I plan to walk toward the park now. I plan to walk tomorrow unless it rains. It is possible that it will rain tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "park", "condition-plan": "rain", "forecast-card": "likely" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-park-rain-likely",
+              "english": "I will walk toward the park now. I will walk tomorrow unless it rains. It will probably rain tomorrow.",
+              "translation": "我现在计划朝公园方向走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-toward",
+                "word-park",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-probably"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk toward the park now. I will walk tomorrow unless it rains. It will probably rain tomorrow.",
+                "I am going to walk toward the park now. Unless it rains, I will walk tomorrow. It is likely to rain tomorrow.",
+                "I plan to walk toward the park now. I plan to walk tomorrow unless it rains. Rain is likely tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "park", "condition-plan": "opening", "forecast-card": "possible" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-park-opening-possible",
+              "english": "I will walk toward the park now. I will wait inside tomorrow unless the park opens. Perhaps it will rain tomorrow.",
+              "translation": "我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-toward",
+                "word-park",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-wait",
+                "word-inside",
+                "word-open",
+                "word-perhaps"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk toward the park now. I will wait inside tomorrow unless the park opens. Perhaps it will rain tomorrow.",
+                "I am going to walk toward the park now. Unless the park opens, I will wait inside tomorrow. Maybe it will rain tomorrow.",
+                "I plan to walk toward the park now. I plan to wait inside tomorrow unless the park opens. It is possible that it will rain tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "park", "condition-plan": "opening", "forecast-card": "likely" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-park-opening-likely",
+              "english": "I will walk toward the park now. I will wait inside tomorrow unless the park opens. It will probably rain tomorrow.",
+              "translation": "我现在计划朝公园方向走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-toward",
+                "word-park",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-wait",
+                "word-inside",
+                "word-open",
+                "word-probably"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk toward the park now. I will wait inside tomorrow unless the park opens. It will probably rain tomorrow.",
+                "I am going to walk toward the park now. Unless the park opens, I will wait inside tomorrow. It is likely to rain tomorrow.",
+                "I plan to walk toward the park now. I plan to wait inside tomorrow unless the park opens. Rain is likely tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "rain", "forecast-card": "possible" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-stairs-rain-possible",
+              "english": "I will walk down the stairs now. I will walk tomorrow unless it rains. Perhaps it will rain tomorrow.",
+              "translation": "我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-down",
+                "word-stairs",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-perhaps"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk down the stairs now. I will walk tomorrow unless it rains. Perhaps it will rain tomorrow.",
+                "I am going to walk down the stairs now. Unless it rains, I will walk tomorrow. Maybe it will rain tomorrow.",
+                "I plan to walk down the stairs now. I plan to walk tomorrow unless it rains. It is possible that it will rain tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "rain", "forecast-card": "likely" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-stairs-rain-likely",
+              "english": "I will walk down the stairs now. I will walk tomorrow unless it rains. It will probably rain tomorrow.",
+              "translation": "我现在计划沿楼梯往下走。我明天会步行，除非下雨。天气卡估计明天很可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-down",
+                "word-stairs",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-probably"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk down the stairs now. I will walk tomorrow unless it rains. It will probably rain tomorrow.",
+                "I am going to walk down the stairs now. Unless it rains, I will walk tomorrow. It is likely to rain tomorrow.",
+                "I plan to walk down the stairs now. I plan to walk tomorrow unless it rains. Rain is likely tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "opening", "forecast-card": "possible" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-stairs-opening-possible",
+              "english": "I will walk down the stairs now. I will wait inside tomorrow unless the park opens. Perhaps it will rain tomorrow.",
+              "translation": "我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-down",
+                "word-stairs",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-wait",
+                "word-inside",
+                "word-park",
+                "word-open",
+                "word-perhaps"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk down the stairs now. I will wait inside tomorrow unless the park opens. Perhaps it will rain tomorrow.",
+                "I am going to walk down the stairs now. Unless the park opens, I will wait inside tomorrow. Maybe it will rain tomorrow.",
+                "I plan to walk down the stairs now. I plan to wait inside tomorrow unless the park opens. It is possible that it will rain tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "opening", "forecast-card": "likely" },
+          "options": [
+            {
+              "id": "precise-directions-day-final-stairs-opening-likely",
+              "english": "I will walk down the stairs now. I will wait inside tomorrow unless the park opens. It will probably rain tomorrow.",
+              "translation": "我现在计划沿楼梯往下走。我明天会在室内等，除非公园开放。天气卡估计明天很可能下雨。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-down",
+                "word-stairs",
+                "word-now",
+                "word-tomorrow",
+                "word-unless",
+                "word-rain",
+                "word-wait",
+                "word-inside",
+                "word-park",
+                "word-open",
+                "word-probably"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择保留当前方向、明日例外与估计程度，未推断计划或天气结果。",
+              "accepted": [
+                "I will walk down the stairs now. I will wait inside tomorrow unless the park opens. It will probably rain tomorrow.",
+                "I am going to walk down the stairs now. Unless the park opens, I will wait inside tomorrow. It is likely to rain tomorrow.",
+                "I plan to walk down the stairs now. I plan to wait inside tomorrow unless the park opens. Rain is likely tomorrow."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "What is your direction now, your plan for tomorrow, and the weather estimate?",
+      "lineTranslation": "你现在选什么方向，明天有什么条件计划，天气卡怎样估计？",
+      "clarification": {
+        "english": "Does probably mean the rain is certain?",
+        "translation": "probably表示一定会下雨吗？",
+        "reply": "No. The card says rain is likely; it does not say rain is certain.",
+        "replyTranslation": "不是，卡片说很可能下雨，没有说一定下雨。"
+      }
+    },
+    {
+      "id": "unit-precise-directions-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "direction-plan": "park", "condition-plan": "rain", "forecast-card": "possible" },
+          "prompt": "这次现在计划朝公园走；明天除非下雨，否则步行；天气估计为可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "park", "condition-plan": "rain", "forecast-card": "likely" },
+          "prompt": "这次现在计划朝公园走；明天除非下雨，否则步行；天气估计为很可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "park", "condition-plan": "opening", "forecast-card": "possible" },
+          "prompt": "这次现在计划朝公园走；明天除非公园开放，否则在室内等；天气估计为可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "park", "condition-plan": "opening", "forecast-card": "likely" },
+          "prompt": "这次现在计划朝公园走；明天除非公园开放，否则在室内等；天气估计为很可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "rain", "forecast-card": "possible" },
+          "prompt": "这次现在计划沿楼梯往下；明天除非下雨，否则步行；天气估计为可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "rain", "forecast-card": "likely" },
+          "prompt": "这次现在计划沿楼梯往下；明天除非下雨，否则步行；天气估计为很可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "opening", "forecast-card": "possible" },
+          "prompt": "这次现在计划沿楼梯往下；明天除非公园开放，否则在室内等；天气估计为可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "condition-plan": "opening", "forecast-card": "likely" },
+          "prompt": "这次现在计划沿楼梯往下；明天除非公园开放，否则在室内等；天气估计为很可能下雨。没有到达或天气确定结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precise-directions-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precise-directions-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构图选现在朝公园或下楼的计划，选明天除非下雨否则步行或除非公园开放否则室内等，再选可能或很可能下雨的估计；八种组合保留时间与不确定性。",
+    "icon": "hello",
+    "minutes": 18,
+    "order": 167,
+    "theme": "communication"
+  }
+}

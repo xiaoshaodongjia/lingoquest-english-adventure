@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-shopping-day",
+  "type": "application",
+  "title": "网上购物与售后：综合应用",
+  "description": "在网上购物与售后的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-checkout",
+      "english": "checkout",
+      "translation": "付款结账处；结账流程",
+      "example": "Please check the price at checkout.",
+      "exampleTranslation": "请在结账时核对价格。"
+    },
+    {
+      "id": "word-basket",
+      "english": "basket",
+      "translation": "篮子；购物篮",
+      "example": "There are three items in my basket.",
+      "exampleTranslation": "我的购物篮里有三件商品。"
+    },
+    {
+      "id": "word-coupon",
+      "english": "coupon",
+      "translation": "优惠券",
+      "example": "This coupon gives a discount on the jacket. I will check the coupon. I am going to check the coupon. I plan to check the coupon.",
+      "exampleTranslation": "这张优惠券可以给这件夹克打折。 我会核对优惠券。 我打算核对优惠券。 我计划核对优惠券。"
+    },
+    {
+      "id": "word-promo",
+      "english": "promo",
+      "translation": "促销活动；推广",
+      "example": "The website shows a weekend promo.",
+      "exampleTranslation": "网站上显示了一项周末促销活动。"
+    },
+    {
+      "id": "word-subscription",
+      "english": "subscription",
+      "translation": "订阅；定期服务",
+      "example": "My subscription renews next month. I will cancel the subscription. I am going to cancel the subscription. I plan to cancel the subscription.",
+      "exampleTranslation": "我的订阅下个月续期。 我会取消订阅。 我打算取消订阅。 我计划取消订阅。"
+    },
+    {
+      "id": "word-unsubscribe",
+      "english": "unsubscribe",
+      "translation": "取消订阅",
+      "example": "I would like to unsubscribe from these emails.",
+      "exampleTranslation": "我想取消订阅这些电子邮件。"
+    },
+    {
+      "id": "word-stock",
+      "english": "stock",
+      "translation": "库存；存货",
+      "example": "The store has no stock of this size.",
+      "exampleTranslation": "店里没有这个尺码的库存。"
+    },
+    {
+      "id": "word-restock",
+      "english": "restock",
+      "translation": "补货",
+      "example": "The shop will restock these shoes on Friday.",
+      "exampleTranslation": "商店星期五会补充这些鞋的库存。"
+    },
+    {
+      "id": "word-defective",
+      "english": "defective",
+      "translation": "有缺陷的",
+      "example": "The seller replaced the defective charger.",
+      "exampleTranslation": "卖家更换了有缺陷的充电器。"
+    },
+    {
+      "id": "word-faulty",
+      "english": "faulty",
+      "translation": "有故障的",
+      "example": "The customer returned a faulty printer. I will report the faulty charger. I am going to report the faulty charger. I plan to report the faulty charger.",
+      "exampleTranslation": "顾客退回了一台有故障的打印机。 我会报告充电器故障。 我打算报告充电器故障。 我计划报告充电器故障。"
+    },
+    {
+      "id": "word-counterfeit",
+      "english": "counterfeit",
+      "translation": "伪造的；假货",
+      "example": "The inspector found a counterfeit product.",
+      "exampleTranslation": "检查员发现了一件假冒产品。"
+    },
+    {
+      "id": "word-genuine",
+      "english": "genuine",
+      "translation": "真正的；真品的",
+      "example": "The seller says this is genuine leather.",
+      "exampleTranslation": "卖家说这是真皮。"
+    },
+    {
+      "id": "word-expiry",
+      "english": "expiry",
+      "translation": "到期；有效期届满",
+      "example": "Check the coupon's expiry date.",
+      "exampleTranslation": "检查优惠券的到期日。"
+    },
+    {
+      "id": "word-barcode",
+      "english": "barcode",
+      "translation": "条形码",
+      "example": "The cashier scanned the barcode. I will scan the barcode. I am going to scan the barcode. I plan to scan the barcode.",
+      "exampleTranslation": "收银员扫描了条形码。 我会扫描条形码。 我打算扫描条形码。 我计划扫描条形码。"
+    },
+    {
+      "id": "word-scan",
+      "english": "scan",
+      "translation": "扫描；浏览",
+      "example": "Please scan the code on the label.",
+      "exampleTranslation": "请扫描标签上的代码。"
+    },
+    {
+      "id": "word-merchandise",
+      "english": "merchandise",
+      "translation": "商品；货物",
+      "example": "The receipt lists the merchandise you bought.",
+      "exampleTranslation": "收据列出了你买的商品。"
+    },
+    {
+      "id": "word-auction",
+      "english": "auction",
+      "translation": "拍卖",
+      "example": "The bicycle will be sold at an auction.",
+      "exampleTranslation": "这辆自行车将在拍卖会上出售。"
+    },
+    {
+      "id": "word-auctioneer",
+      "english": "auctioneer",
+      "translation": "拍卖师",
+      "example": "The auctioneer announced the next item.",
+      "exampleTranslation": "拍卖师宣布了下一件拍品。"
+    },
+    {
+      "id": "word-trace",
+      "english": "trace",
+      "translation": "追踪；查明；痕迹",
+      "example": "The courier will trace this parcel.",
+      "exampleTranslation": "快递员会追踪这个包裹。"
+    },
+    {
+      "id": "word-secure",
+      "english": "secure",
+      "translation": "安全的；保护",
+      "example": "Use a secure connection when you pay.",
+      "exampleTranslation": "付款时使用安全连接。"
+    },
+    {
+      "id": "word-browse",
+      "english": "browse",
+      "translation": "浏览",
+      "example": "I would like to browse before choosing.",
+      "exampleTranslation": "我想先浏览一下再选择。"
+    },
+    {
+      "id": "word-wishlist",
+      "english": "wishlist",
+      "translation": "心愿单；想买物品清单",
+      "example": "I saved the coat to my wishlist.",
+      "exampleTranslation": "我把那件外套加入了心愿单。"
+    },
+    {
+      "id": "word-cart",
+      "english": "cart",
+      "translation": "购物车；手推车",
+      "example": "Please remove this item from my cart. I will remove the item from the cart. I am going to remove the item from the cart. I plan to remove the item from the cart.",
+      "exampleTranslation": "请把这件商品从我的购物车里移除。 我会从购物车移除商品。 我打算从购物车移除商品。 我计划从购物车移除商品。"
+    },
+    {
+      "id": "word-storefront",
+      "english": "storefront",
+      "translation": "店面；网上店铺页面",
+      "example": "The storefront shows the seller's contact details. I will browse the storefront. I am going to browse the storefront. I plan to browse the storefront.",
+      "exampleTranslation": "店铺页面显示了卖家的联系方式。 我会浏览店铺页面。 我打算浏览店铺页面。 我计划浏览店铺页面。"
+    },
+    {
+      "id": "word-outlet",
+      "english": "outlet",
+      "translation": "折扣店；销售点；插口",
+      "example": "This outlet sells last season's clothes.",
+      "exampleTranslation": "这家折扣店出售上一季的衣服。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-shopping-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-checkout",
+        "word-basket",
+        "word-coupon",
+        "word-promo",
+        "word-subscription",
+        "word-unsubscribe",
+        "word-stock",
+        "word-restock"
+      ]
+    },
+    {
+      "id": "group-scenario-shopping-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-defective",
+        "word-faulty",
+        "word-counterfeit",
+        "word-genuine",
+        "word-expiry",
+        "word-barcode",
+        "word-scan",
+        "word-merchandise"
+      ]
+    },
+    {
+      "id": "group-scenario-shopping-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-auction",
+        "word-auctioneer",
+        "word-trace",
+        "word-secure",
+        "word-browse",
+        "word-wishlist",
+        "word-cart",
+        "word-storefront"
+      ]
+    },
+    { "id": "group-scenario-shopping-day-4", "title": "回看本场景词句 4", "wordIds": ["word-outlet"] },
+    {
+      "id": "group-scenario-shopping-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会核对优惠券。", "b": "我会取消订阅。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会报告充电器故障。", "b": "我会扫描条形码。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会浏览店铺页面。", "b": "我会从购物车移除商品。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-shopping-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-shopping-day-1"
+    },
+    {
+      "id": "unit-scenario-shopping-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-shopping-day-2"
+    },
+    {
+      "id": "unit-scenario-shopping-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-shopping-day-3"
+    },
+    {
+      "id": "unit-scenario-shopping-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-shopping-day-4"
+    },
+    {
+      "id": "unit-scenario-shopping-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-shopping-day-expressions"
+    },
+    {
+      "id": "unit-scenario-shopping-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 checkout 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please check the price at checkout.",
+      "lineTranslation": "请在结账时核对价格。",
+      "requiresWordIds": ["word-checkout", "word-basket"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-recognize-1-target",
+          "english": "checkout",
+          "translation": "付款结账处；结账流程",
+          "wordIds": ["word-checkout"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-day-recognize-1-other",
+          "english": "basket",
+          "translation": "篮子；购物篮",
+          "wordIds": ["word-basket"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 unsubscribe 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I would like to unsubscribe from these emails.",
+      "lineTranslation": "我想取消订阅这些电子邮件。",
+      "requiresWordIds": ["word-unsubscribe", "word-stock"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-recognize-2-target",
+          "english": "unsubscribe",
+          "translation": "取消订阅",
+          "wordIds": ["word-unsubscribe"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-day-recognize-2-other",
+          "english": "stock",
+          "translation": "库存；存货",
+          "wordIds": ["word-stock"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 defective 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The seller replaced the defective charger.",
+      "lineTranslation": "卖家更换了有缺陷的充电器。",
+      "requiresWordIds": ["word-defective", "word-faulty"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-recognize-3-target",
+          "english": "defective",
+          "translation": "有缺陷的",
+          "wordIds": ["word-defective"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-day-recognize-3-other",
+          "english": "faulty",
+          "translation": "有故障的",
+          "wordIds": ["word-faulty"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 barcode 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The cashier scanned the barcode.",
+      "lineTranslation": "收银员扫描了条形码。",
+      "requiresWordIds": ["word-barcode", "word-scan"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-recognize-4-target",
+          "english": "barcode",
+          "translation": "条形码",
+          "wordIds": ["word-barcode"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-day-recognize-4-other",
+          "english": "scan",
+          "translation": "扫描；浏览",
+          "wordIds": ["word-scan"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 auction 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The bicycle will be sold at an auction.",
+      "lineTranslation": "这辆自行车将在拍卖会上出售。",
+      "requiresWordIds": ["word-auction", "word-auctioneer"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-recognize-5-target",
+          "english": "auction",
+          "translation": "拍卖",
+          "wordIds": ["word-auction"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-day-recognize-5-other",
+          "english": "auctioneer",
+          "translation": "拍卖师",
+          "wordIds": ["word-auctioneer"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 cart 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please remove this item from my cart.",
+      "lineTranslation": "请把这件商品从我的购物车里移除。",
+      "requiresWordIds": ["word-cart", "word-storefront"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-recognize-6-target",
+          "english": "cart",
+          "translation": "购物车；手推车",
+          "wordIds": ["word-cart"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-day-recognize-6-other",
+          "english": "storefront",
+          "translation": "店面；网上店铺页面",
+          "wordIds": ["word-storefront"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会核对优惠券。",
+      "requiresWordIds": ["word-coupon", "word-i"],
+      "tokens": ["I", "will", "check", "the", "coupon."],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-order-plan",
+          "english": "I will check the coupon.",
+          "translation": "我会核对优惠券。",
+          "wordIds": ["word-coupon", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the coupon.",
+            "I am going to check the coupon.",
+            "I plan to check the coupon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-coupon",
+        "word-subscription",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-choose-choice1-a",
+          "english": "I will check the coupon.",
+          "translation": "我会核对优惠券。",
+          "wordIds": ["word-coupon", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the coupon.",
+            "I am going to check the coupon.",
+            "I plan to check the coupon."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-shopping-day-choose-choice1-b",
+          "english": "I will cancel the subscription.",
+          "translation": "我会取消订阅。",
+          "wordIds": ["word-subscription", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will cancel the subscription.",
+            "I am going to cancel the subscription.",
+            "I plan to cancel the subscription."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-coupon",
+        "word-subscription",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-day-express-choice1-a",
+              "english": "I will check the coupon.",
+              "translation": "我会核对优惠券。",
+              "wordIds": ["word-coupon", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the coupon.",
+                "I am going to check the coupon.",
+                "I plan to check the coupon."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-day-express-choice1-b",
+              "english": "I will cancel the subscription.",
+              "translation": "我会取消订阅。",
+              "wordIds": ["word-subscription", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will cancel the subscription.",
+                "I am going to cancel the subscription.",
+                "I plan to cancel the subscription."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-shopping-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-faulty",
+        "word-barcode",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-choose-choice2-a",
+          "english": "I will report the faulty charger.",
+          "translation": "我会报告充电器故障。",
+          "wordIds": ["word-faulty", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will report the faulty charger.",
+            "I am going to report the faulty charger.",
+            "I plan to report the faulty charger."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-shopping-day-choose-choice2-b",
+          "english": "I will scan the barcode.",
+          "translation": "我会扫描条形码。",
+          "wordIds": ["word-barcode", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will scan the barcode.",
+            "I am going to scan the barcode.",
+            "I plan to scan the barcode."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-faulty",
+        "word-barcode",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-day-express-choice2-a",
+              "english": "I will report the faulty charger.",
+              "translation": "我会报告充电器故障。",
+              "wordIds": ["word-faulty", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will report the faulty charger.",
+                "I am going to report the faulty charger.",
+                "I plan to report the faulty charger."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-day-express-choice2-b",
+              "english": "I will scan the barcode.",
+              "translation": "我会扫描条形码。",
+              "wordIds": ["word-barcode", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will scan the barcode.",
+                "I am going to scan the barcode.",
+                "I plan to scan the barcode."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-shopping-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-storefront",
+        "word-cart",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-choose-choice3-a",
+          "english": "I will browse the storefront.",
+          "translation": "我会浏览店铺页面。",
+          "wordIds": ["word-storefront", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will browse the storefront.",
+            "I am going to browse the storefront.",
+            "I plan to browse the storefront."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-shopping-day-choose-choice3-b",
+          "english": "I will remove the item from the cart.",
+          "translation": "我会从购物车移除商品。",
+          "wordIds": ["word-cart", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will remove the item from the cart.",
+            "I am going to remove the item from the cart.",
+            "I plan to remove the item from the cart."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-storefront",
+        "word-cart",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-day-express-choice3-a",
+              "english": "I will browse the storefront.",
+              "translation": "我会浏览店铺页面。",
+              "wordIds": ["word-storefront", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will browse the storefront.",
+                "I am going to browse the storefront.",
+                "I plan to browse the storefront."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-day-express-choice3-b",
+              "english": "I will remove the item from the cart.",
+              "translation": "我会从购物车移除商品。",
+              "wordIds": ["word-cart", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will remove the item from the cart.",
+                "I am going to remove the item from the cart.",
+                "I plan to remove the item from the cart."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-shopping-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 291,
+    "theme": "shopping",
+    "summary": "2500词进阶场景 · 网上购物与售后",
+    "minutes": 15
+  }
+}

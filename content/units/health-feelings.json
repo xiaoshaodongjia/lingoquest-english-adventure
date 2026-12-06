@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-health-feelings",
+  "type": "teaching",
+  "title": "读虚构健康角色卡，说不适或身体良好",
+  "description": "用虚构角色卡分清咳嗽、打喷嚏、流感、头痛、头晕、疲倦、虚弱、健康、身体好和生病。flu来自已给的虚构标签，不由咳嗽或头痛推断流感。",
+  "contextDefaults": { "feeling": null },
+  "words": [
+    {
+      "id": "word-cough",
+      "english": "cough",
+      "translation": "咳嗽",
+      "example": "I have a cough, and I sneeze.",
+      "exampleTranslation": "我咳嗽，而且打喷嚏。"
+    },
+    {
+      "id": "word-sneeze",
+      "english": "sneeze",
+      "translation": "打喷嚏",
+      "example": "I have a cough, and I sneeze.",
+      "exampleTranslation": "我咳嗽，而且打喷嚏。"
+    },
+    {
+      "id": "word-flu",
+      "english": "flu",
+      "translation": "流感",
+      "example": "The card says I have the flu and a headache.",
+      "exampleTranslation": "卡片写着我患流感并头痛。"
+    },
+    {
+      "id": "word-headache",
+      "english": "headache",
+      "translation": "头痛",
+      "example": "The card says I have the flu and a headache.",
+      "exampleTranslation": "卡片写着我患流感并头痛。"
+    },
+    {
+      "id": "word-dizzy",
+      "english": "dizzy",
+      "translation": "头晕的",
+      "example": "In this role, I feel dizzy and tired. I feel dizzy and tired today. I'm feeling dizzy and tired today. Today, I feel both dizzy and tired.",
+      "exampleTranslation": "在这个角色中，我感觉头晕和疲倦。 我今天感觉头晕和疲倦。 我今天感觉头晕和疲倦。 我今天感觉头晕和疲倦。"
+    },
+    {
+      "id": "word-tired",
+      "english": "tired",
+      "translation": "疲倦的",
+      "example": "In this role, I feel dizzy and tired.",
+      "exampleTranslation": "在这个角色中，我感觉头晕和疲倦。"
+    },
+    {
+      "id": "word-weak",
+      "english": "weak",
+      "translation": "虚弱的",
+      "example": "Card A says weak; card B says healthy.",
+      "exampleTranslation": "A卡写虚弱；B卡写健康。"
+    },
+    {
+      "id": "word-healthy",
+      "english": "healthy",
+      "translation": "健康的",
+      "example": "Card A says weak; card B says healthy.",
+      "exampleTranslation": "A卡写虚弱；B卡写健康。"
+    },
+    {
+      "id": "word-well",
+      "english": "well",
+      "translation": "身体好的；健康的",
+      "example": "Lin feels well; Jo is ill on these cards. I feel well today. I'm feeling well today. Today, I am well.",
+      "exampleTranslation": "这些卡上Lin身体好；Jo生病。 我今天身体好。 我今天身体好。 我今天身体好。"
+    },
+    {
+      "id": "word-ill",
+      "english": "ill",
+      "translation": "生病的",
+      "example": "Lin feels well; Jo is ill on these cards.",
+      "exampleTranslation": "这些卡上Lin身体好；Jo生病。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please read this health role card.",
+      "exampleTranslation": "请读这张健康角色卡。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "Lin feels well today on this card.",
+      "exampleTranslation": "这张卡写着Lin今天身体好。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-health-feelings-first",
+      "title": "咳嗽、流感标签与头晕",
+      "wordIds": ["word-cough", "word-sneeze", "word-flu", "word-headache", "word-dizzy"]
+    },
+    {
+      "id": "group-health-feelings-second",
+      "title": "疲倦、虚弱与身体状态",
+      "wordIds": ["word-tired", "word-weak", "word-healthy", "word-well", "word-ill"]
+    },
+    {
+      "id": "group-health-feelings-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-today"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "feeling",
+      "title": "本次虚构角色状态",
+      "values": { "dizzy": "角色C：头晕且疲倦", "well": "角色Lin：身体良好" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-health-feelings-teach-1",
+      "kind": "teach",
+      "title": "咳嗽、流感标签与头晕",
+      "prompt": "全部资料是虚构语言练习。A卡写咳嗽与打喷嚏；B卡由故事医生预先标注flu并写头痛；C卡写头晕与疲倦；D卡分别标一位虚弱的角色和一位健康的角色；E卡写Lin身体好、Jo生病。well在这里指身体好，ill指生病。选C卡不适角色或E卡中身体良好的Lin进行表达，不推断原因。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-health-feelings-first"
+    },
+    {
+      "id": "unit-health-feelings-teach-2",
+      "kind": "teach",
+      "title": "疲倦、虚弱与身体状态",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-health-feelings-second"
+    },
+    {
+      "id": "unit-health-feelings-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-health-feelings-support"
+    },
+    {
+      "id": "unit-health-feelings-recognize-1",
+      "kind": "recognize",
+      "title": "读两项症状词",
+      "prompt": "A卡明确列出咳嗽与打喷嚏。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-cough", "word-sneeze", "word-flu", "word-headache"],
+      "speaker": "卡上的虚构患者 A",
+      "line": "I have a cough, and I sneeze.",
+      "lineTranslation": "我咳嗽，而且打喷嚏。",
+      "options": [
+        {
+          "id": "unit-health-feelings-recognize-1-yes",
+          "english": "I have a cough, and I sneeze.",
+          "translation": "我咳嗽，而且打喷嚏。",
+          "wordIds": ["word-cough", "word-sneeze"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-feelings-recognize-1-other",
+          "english": "The card says I have the flu and a headache.",
+          "translation": "卡片写着我患流感并头痛。",
+          "wordIds": ["word-flu", "word-headache"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-feelings-recognize-2",
+      "kind": "recognize",
+      "title": "读给定流感标签",
+      "prompt": "B卡的flu是故事医生预先标注的信息，不从其他表现推断。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-flu", "word-headache", "word-dizzy", "word-tired"],
+      "speaker": "卡上的虚构患者 B",
+      "line": "The card says I have the flu and a headache.",
+      "lineTranslation": "卡片写着我患流感并头痛。",
+      "options": [
+        {
+          "id": "unit-health-feelings-recognize-2-yes",
+          "english": "The card says I have the flu and a headache.",
+          "translation": "卡片写着我患流感并头痛。",
+          "wordIds": ["word-flu", "word-headache"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-feelings-recognize-2-other",
+          "english": "In this role, I feel dizzy and tired.",
+          "translation": "在这个角色中，我感觉头晕和疲倦。",
+          "wordIds": ["word-dizzy", "word-tired"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-feelings-recognize-3",
+      "kind": "recognize",
+      "title": "分清头晕与疲倦",
+      "prompt": "C卡给出头晕与疲倦两项信息。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-dizzy", "word-tired", "word-weak", "word-healthy"],
+      "speaker": "卡上的虚构角色 C",
+      "line": "In this role, I feel dizzy and tired.",
+      "lineTranslation": "在这个角色中，我感觉头晕和疲倦。",
+      "options": [
+        {
+          "id": "unit-health-feelings-recognize-3-yes",
+          "english": "In this role, I feel dizzy and tired.",
+          "translation": "在这个角色中，我感觉头晕和疲倦。",
+          "wordIds": ["word-dizzy", "word-tired"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-feelings-recognize-3-other",
+          "english": "Card A says weak; card B says healthy.",
+          "translation": "A卡写虚弱；B卡写健康。",
+          "wordIds": ["word-weak", "word-healthy"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-feelings-recognize-4",
+      "kind": "recognize",
+      "title": "分清两个人物状态",
+      "prompt": "本页两张人物状态卡分别写虚弱和健康，不能混写同一人。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-weak", "word-healthy", "word-well", "word-ill"],
+      "speaker": "模拟健康资料员 Mei",
+      "line": "Card A says weak; card B says healthy.",
+      "lineTranslation": "A卡写虚弱；B卡写健康。",
+      "options": [
+        {
+          "id": "unit-health-feelings-recognize-4-yes",
+          "english": "Card A says weak; card B says healthy.",
+          "translation": "A卡写虚弱；B卡写健康。",
+          "wordIds": ["word-weak", "word-healthy"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-feelings-recognize-4-other",
+          "english": "Lin feels well; Jo is ill on these cards.",
+          "translation": "这些卡上Lin身体好；Jo生病。",
+          "wordIds": ["word-well", "word-ill"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-feelings-recognize-5",
+      "kind": "recognize",
+      "title": "分清身体好与生病",
+      "prompt": "E卡两个角色的状态不同，well不是好坏评价而是身体状态。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-well", "word-ill", "word-cough", "word-sneeze"],
+      "speaker": "模拟健康资料员 Mei",
+      "line": "Lin feels well; Jo is ill on these cards.",
+      "lineTranslation": "这些卡上Lin身体好；Jo生病。",
+      "options": [
+        {
+          "id": "unit-health-feelings-recognize-5-yes",
+          "english": "Lin feels well; Jo is ill on these cards.",
+          "translation": "这些卡上Lin身体好；Jo生病。",
+          "wordIds": ["word-well", "word-ill"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-feelings-recognize-5-other",
+          "english": "I have a cough, and I sneeze.",
+          "translation": "我咳嗽，而且打喷嚏。",
+          "wordIds": ["word-cough", "word-sneeze"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-feelings-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我感觉头晕和疲倦。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-dizzy", "word-tired"],
+      "tokens": ["I", "feel", "dizzy", "and", "tired."],
+      "options": [
+        {
+          "id": "unit-health-feelings-order-answer",
+          "english": "I feel dizzy and tired.",
+          "translation": "我感觉头晕和疲倦。",
+          "wordIds": ["word-dizzy", "word-tired"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I feel dizzy and tired."]
+        }
+      ]
+    },
+    {
+      "id": "unit-health-feelings-choice",
+      "kind": "choice",
+      "title": "本次虚构角色状态",
+      "prompt": "选择头晕且疲倦的C卡角色，或今天身体良好的Lin。两种角色只用于练习表达，不收集你的健康情况。",
+      "requiresWordIds": ["word-dizzy", "word-tired", "word-today", "word-well"],
+      "options": [
+        {
+          "id": "unit-health-feelings-choose-dizzy",
+          "english": "I feel dizzy and tired today.",
+          "translation": "我今天感觉头晕和疲倦。",
+          "wordIds": ["word-dizzy", "word-tired", "word-today"],
+          "acceptable": true,
+          "feedback": "你选择了角色C：头晕且疲倦。接下来用这一项做完整表达。",
+          "effects": { "feeling": "dizzy" }
+        },
+        {
+          "id": "unit-health-feelings-choose-well",
+          "english": "I feel well today.",
+          "translation": "我今天身体好。",
+          "wordIds": ["word-well", "word-today"],
+          "acceptable": true,
+          "feedback": "你选择了角色Lin：身体良好。接下来用这一项做完整表达。",
+          "effects": { "feeling": "well" }
+        }
+      ]
+    },
+    {
+      "id": "unit-health-feelings-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只按刚选的角色资料说身体状态，不诊断不适原因。",
+      "requiresWordIds": ["word-dizzy", "word-tired", "word-today", "word-well"],
+      "speaker": "模拟角色对话搭档 Mei",
+      "line": "How do you feel in this role today?",
+      "lineTranslation": "在这个角色中，你今天感觉怎么样？",
+      "cases": [
+        {
+          "when": { "feeling": "dizzy" },
+          "prompt": "只按刚选的角色资料说身体状态，不诊断不适原因。",
+          "options": [
+            {
+              "id": "unit-health-feelings-express-dizzy",
+              "english": "I feel dizzy and tired today.",
+              "translation": "我今天感觉头晕和疲倦。",
+              "wordIds": ["word-dizzy", "word-tired", "word-today"],
+              "acceptable": true,
+              "feedback": "你按C卡说头晕且疲倦，没有推断病因或治疗。",
+              "accepted": [
+                "I feel dizzy and tired today.",
+                "I'm feeling dizzy and tired today.",
+                "Today, I feel both dizzy and tired."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "well" },
+          "prompt": "只按刚选的角色资料说身体状态，不诊断不适原因。",
+          "options": [
+            {
+              "id": "unit-health-feelings-express-well",
+              "english": "I feel well today.",
+              "translation": "我今天身体好。",
+              "wordIds": ["word-well", "word-today"],
+              "acceptable": true,
+              "feedback": "你按Lin卡说今天身体好，well在这里表示健康状态。",
+              "accepted": ["I feel well today.", "I'm feeling well today.", "Today, I am well."]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "How do you feel in this role today?",
+        "replyTranslation": "在这个角色中，你今天感觉怎么样？"
+      }
+    },
+    {
+      "id": "unit-health-feelings-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "feeling": "dizzy" },
+          "prompt": "你按C卡说头晕且疲倦，没有推断病因或治疗。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-feelings-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-feelings-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "well" },
+          "prompt": "你按Lin卡说今天身体好，well在这里表示健康状态。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-feelings-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-feelings-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构角色卡分清咳嗽、打喷嚏、流感、头痛、头晕、疲倦、虚弱、健康、身体好和生病。flu来自已给的虚构标签，不由咳嗽或头痛推断流感。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 92,
+    "theme": "health"
+  }
+}

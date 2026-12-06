@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-cooking-actions",
+  "type": "teaching",
+  "title": "读厨房动作卡，再说一项备餐计划",
+  "description": "用明确的虚构厨房动作卡分清切开、切片、切碎以及煮、煎、烘焙、烤制、混合、倒入和搅拌。按卡片选择一项备餐计划，练习说下一步，不把计划写成已做完。",
+  "contextDefaults": { "cooking": null },
+  "words": [
+    {
+      "id": "word-cut",
+      "english": "cut",
+      "translation": "切；切开",
+      "example": "Cut the melon, then slice the pears. I will cut the melon and slice the pears. I'm going to cut the melon and slice the pears. I plan to cut the melon and slice the pears.",
+      "exampleTranslation": "切开甜瓜，再把梨切成薄片。 我会切开甜瓜并把梨切成薄片。 我会切开甜瓜并把梨切成薄片。 我会切开甜瓜并把梨切成薄片。"
+    },
+    {
+      "id": "word-slice",
+      "english": "slice",
+      "translation": "切成薄片",
+      "example": "Cut the melon, then slice the pears.",
+      "exampleTranslation": "切开甜瓜，再把梨切成薄片。"
+    },
+    {
+      "id": "word-chop",
+      "english": "chop",
+      "translation": "切碎",
+      "example": "Chop the onions, then boil the potatoes. I will chop the onions and boil the potatoes. I'm going to chop the onions and boil the potatoes. I plan to chop the onions and boil the potatoes.",
+      "exampleTranslation": "把洋葱切碎，再水煮土豆。 我会切碎洋葱并水煮土豆。 我会切碎洋葱并水煮土豆。 我会切碎洋葱并水煮土豆。"
+    },
+    {
+      "id": "word-boil",
+      "english": "boil",
+      "translation": "煮沸；水煮",
+      "example": "Chop the onions, then boil the potatoes.",
+      "exampleTranslation": "把洋葱切碎，再水煮土豆。"
+    },
+    {
+      "id": "word-fry",
+      "english": "fry",
+      "translation": "煎；炸",
+      "example": "Fry the beans, then bake the bread.",
+      "exampleTranslation": "煎豆子，再烘焙面包。"
+    },
+    {
+      "id": "word-bake",
+      "english": "bake",
+      "translation": "烘焙；烤（面包等）",
+      "example": "Fry the beans, then bake the bread.",
+      "exampleTranslation": "煎豆子，再烘焙面包。"
+    },
+    {
+      "id": "word-roast",
+      "english": "roast",
+      "translation": "烤；烘烤（肉或蔬菜等）",
+      "example": "Roast the carrots, then mix the beans and peas.",
+      "exampleTranslation": "烤胡萝卜，再把豆子与豌豆混合。"
+    },
+    {
+      "id": "word-mix",
+      "english": "mix",
+      "translation": "混合",
+      "example": "Roast the carrots, then mix the beans and peas.",
+      "exampleTranslation": "烤胡萝卜，再把豆子与豌豆混合。"
+    },
+    {
+      "id": "word-pour",
+      "english": "pour",
+      "translation": "倒；倾倒",
+      "example": "Pour the oil into the bowl, then stir the beans.",
+      "exampleTranslation": "把食用油倒进碗里，再搅拌豆子。"
+    },
+    {
+      "id": "word-stir",
+      "english": "stir",
+      "translation": "搅拌",
+      "example": "Pour the oil into the bowl, then stir the beans.",
+      "exampleTranslation": "把食用油倒进碗里，再搅拌豆子。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please slice the pears.",
+      "exampleTranslation": "请把梨切成薄片。"
+    },
+    {
+      "id": "word-onion",
+      "english": "onion",
+      "translation": "洋葱",
+      "example": "The onions are for card B.",
+      "exampleTranslation": "洋葱用于B卡。"
+    },
+    {
+      "id": "word-potato",
+      "english": "potato",
+      "translation": "土豆",
+      "example": "The potatoes are for boiling.",
+      "exampleTranslation": "这些土豆用于水煮。"
+    },
+    {
+      "id": "word-carrot",
+      "english": "carrot",
+      "translation": "胡萝卜",
+      "example": "The carrots are for roasting.",
+      "exampleTranslation": "这些胡萝卜用于烤制。"
+    },
+    {
+      "id": "word-oil",
+      "english": "oil",
+      "translation": "食用油",
+      "example": "Pour the oil into the bowl.",
+      "exampleTranslation": "把食用油倒进碗里。"
+    },
+    {
+      "id": "word-bean",
+      "english": "bean",
+      "translation": "豆；豆子",
+      "example": "Stir the beans in this bowl.",
+      "exampleTranslation": "搅拌这个碗里的豆子。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-cooking-actions-first",
+      "title": "切法、煮与煎",
+      "wordIds": ["word-cut", "word-slice", "word-chop", "word-boil", "word-fry"]
+    },
+    {
+      "id": "group-cooking-actions-second",
+      "title": "烘焙、混合与搅拌",
+      "wordIds": ["word-bake", "word-roast", "word-mix", "word-pour", "word-stir"]
+    },
+    {
+      "id": "group-cooking-actions-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-onion", "word-potato", "word-carrot", "word-oil", "word-bean"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "cooking",
+      "title": "本次备餐计划",
+      "values": { "fruit": "切开甜瓜并把梨切片", "vegetables": "切碎洋葱并水煮土豆" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-cooking-actions-teach-1",
+      "kind": "teach",
+      "title": "切法、煮与煎",
+      "prompt": "虚构演示厨房给出五张动作卡：A切开甜瓜再把梨切片，B把洋葱切碎再水煮土豆，C煎豆子再烘焙面包，D烤胡萝卜再混合豆子和豌豆，E把油倒进演示碗再搅拌豆子。动作卡是本课语言材料，没有时间、温度或食品安全通用规则。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-cooking-actions-first"
+    },
+    {
+      "id": "unit-cooking-actions-teach-2",
+      "kind": "teach",
+      "title": "烘焙、混合与搅拌",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-cooking-actions-second"
+    },
+    {
+      "id": "unit-cooking-actions-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-cooking-actions-support"
+    },
+    {
+      "id": "unit-cooking-actions-recognize-1",
+      "kind": "recognize",
+      "title": "区分切开与切片",
+      "prompt": "A卡先切开一个甜瓜，再把几个梨切成薄片。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-cut", "word-slice", "word-chop", "word-boil", "word-onion", "word-potato"],
+      "speaker": "模拟厨房演示员 Mei",
+      "line": "Cut the melon, then slice the pears.",
+      "lineTranslation": "切开甜瓜，再把梨切成薄片。",
+      "options": [
+        {
+          "id": "unit-cooking-actions-recognize-1-yes",
+          "english": "Cut the melon, then slice the pears.",
+          "translation": "切开甜瓜，再把梨切成薄片。",
+          "wordIds": ["word-cut", "word-slice"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cooking-actions-recognize-1-other",
+          "english": "Chop the onions, then boil the potatoes.",
+          "translation": "把洋葱切碎，再水煮土豆。",
+          "wordIds": ["word-chop", "word-boil", "word-onion", "word-potato"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cooking-actions-recognize-2",
+      "kind": "recognize",
+      "title": "区分切碎与水煮",
+      "prompt": "B卡要求洋葱切碎、土豆水煮。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-chop",
+        "word-boil",
+        "word-onion",
+        "word-potato",
+        "word-fry",
+        "word-bake",
+        "word-bean"
+      ],
+      "speaker": "模拟厨房演示员 Mei",
+      "line": "Chop the onions, then boil the potatoes.",
+      "lineTranslation": "把洋葱切碎，再水煮土豆。",
+      "options": [
+        {
+          "id": "unit-cooking-actions-recognize-2-yes",
+          "english": "Chop the onions, then boil the potatoes.",
+          "translation": "把洋葱切碎，再水煮土豆。",
+          "wordIds": ["word-chop", "word-boil", "word-onion", "word-potato"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cooking-actions-recognize-2-other",
+          "english": "Fry the beans, then bake the bread.",
+          "translation": "煎豆子，再烘焙面包。",
+          "wordIds": ["word-fry", "word-bake", "word-bean"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cooking-actions-recognize-3",
+      "kind": "recognize",
+      "title": "区分煎与烘焙",
+      "prompt": "C卡的两个动作分别用于豆子和面包。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-fry", "word-bake", "word-bean", "word-roast", "word-mix", "word-carrot"],
+      "speaker": "模拟厨房演示员 Mei",
+      "line": "Fry the beans, then bake the bread.",
+      "lineTranslation": "煎豆子，再烘焙面包。",
+      "options": [
+        {
+          "id": "unit-cooking-actions-recognize-3-yes",
+          "english": "Fry the beans, then bake the bread.",
+          "translation": "煎豆子，再烘焙面包。",
+          "wordIds": ["word-fry", "word-bake", "word-bean"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cooking-actions-recognize-3-other",
+          "english": "Roast the carrots, then mix the beans and peas.",
+          "translation": "烤胡萝卜，再把豆子与豌豆混合。",
+          "wordIds": ["word-roast", "word-mix", "word-carrot", "word-bean"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cooking-actions-recognize-4",
+      "kind": "recognize",
+      "title": "区分烤制与混合",
+      "prompt": "D卡先烤胡萝卜，再混合已备好的豆子与豌豆。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-roast",
+        "word-mix",
+        "word-carrot",
+        "word-bean",
+        "word-pour",
+        "word-stir",
+        "word-oil"
+      ],
+      "speaker": "模拟厨房演示员 Mei",
+      "line": "Roast the carrots, then mix the beans and peas.",
+      "lineTranslation": "烤胡萝卜，再把豆子与豌豆混合。",
+      "options": [
+        {
+          "id": "unit-cooking-actions-recognize-4-yes",
+          "english": "Roast the carrots, then mix the beans and peas.",
+          "translation": "烤胡萝卜，再把豆子与豌豆混合。",
+          "wordIds": ["word-roast", "word-mix", "word-carrot", "word-bean"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cooking-actions-recognize-4-other",
+          "english": "Pour the oil into the bowl, then stir the beans.",
+          "translation": "把食用油倒进碗里，再搅拌豆子。",
+          "wordIds": ["word-pour", "word-stir", "word-oil", "word-bean"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cooking-actions-recognize-5",
+      "kind": "recognize",
+      "title": "区分倒入与搅拌",
+      "prompt": "E卡的演示碗已在资料图中标明，先倒油再搅拌。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-pour", "word-stir", "word-oil", "word-bean", "word-cut", "word-slice"],
+      "speaker": "模拟厨房演示员 Mei",
+      "line": "Pour the oil into the bowl, then stir the beans.",
+      "lineTranslation": "把食用油倒进碗里，再搅拌豆子。",
+      "options": [
+        {
+          "id": "unit-cooking-actions-recognize-5-yes",
+          "english": "Pour the oil into the bowl, then stir the beans.",
+          "translation": "把食用油倒进碗里，再搅拌豆子。",
+          "wordIds": ["word-pour", "word-stir", "word-oil", "word-bean"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cooking-actions-recognize-5-other",
+          "english": "Cut the melon, then slice the pears.",
+          "translation": "切开甜瓜，再把梨切成薄片。",
+          "wordIds": ["word-cut", "word-slice"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cooking-actions-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“把洋葱切碎，再水煮土豆。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-chop", "word-boil", "word-onion", "word-potato"],
+      "tokens": ["Chop", "the", "onions,", "then", "boil", "the", "potatoes."],
+      "options": [
+        {
+          "id": "unit-cooking-actions-order-answer",
+          "english": "Chop the onions, then boil the potatoes.",
+          "translation": "把洋葱切碎，再水煮土豆。",
+          "wordIds": ["word-chop", "word-boil", "word-onion", "word-potato"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Chop the onions, then boil the potatoes."]
+        }
+      ]
+    },
+    {
+      "id": "unit-cooking-actions-choice",
+      "kind": "choice",
+      "title": "本次备餐计划",
+      "prompt": "本次演示台已提供两份可用材料。选切开甜瓜再把梨切片，或切碎洋葱再水煮土豆。两项都是计划。",
+      "requiresWordIds": ["word-cut", "word-slice", "word-chop", "word-boil", "word-onion", "word-potato"],
+      "options": [
+        {
+          "id": "unit-cooking-actions-choose-fruit",
+          "english": "I will cut the melon and slice the pears.",
+          "translation": "我会切开甜瓜并把梨切成薄片。",
+          "wordIds": ["word-cut", "word-slice"],
+          "acceptable": true,
+          "feedback": "你选择了切开甜瓜并把梨切片。接下来用这一项做完整表达。",
+          "effects": { "cooking": "fruit" }
+        },
+        {
+          "id": "unit-cooking-actions-choose-vegetables",
+          "english": "I will chop the onions and boil the potatoes.",
+          "translation": "我会切碎洋葱并水煮土豆。",
+          "wordIds": ["word-chop", "word-boil", "word-onion", "word-potato"],
+          "acceptable": true,
+          "feedback": "你选择了切碎洋葱并水煮土豆。接下来用这一项做完整表达。",
+          "effects": { "cooking": "vegetables" }
+        }
+      ]
+    },
+    {
+      "id": "unit-cooking-actions-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按选择说下一步备餐计划，不表示你已经完成烹饪。",
+      "requiresWordIds": ["word-cut", "word-slice", "word-chop", "word-boil", "word-onion", "word-potato"],
+      "speaker": "模拟厨房搭档 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "你接下来准备做什么？",
+      "cases": [
+        {
+          "when": { "cooking": "fruit" },
+          "prompt": "按选择说下一步备餐计划，不表示你已经完成烹饪。",
+          "options": [
+            {
+              "id": "unit-cooking-actions-express-fruit",
+              "english": "I will cut the melon and slice the pears.",
+              "translation": "我会切开甜瓜并把梨切成薄片。",
+              "wordIds": ["word-cut", "word-slice"],
+              "acceptable": true,
+              "feedback": "你计划切开甜瓜并把梨切片。",
+              "accepted": [
+                "I will cut the melon and slice the pears.",
+                "I'm going to cut the melon and slice the pears.",
+                "I plan to cut the melon and slice the pears."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "cooking": "vegetables" },
+          "prompt": "按选择说下一步备餐计划，不表示你已经完成烹饪。",
+          "options": [
+            {
+              "id": "unit-cooking-actions-express-vegetables",
+              "english": "I will chop the onions and boil the potatoes.",
+              "translation": "我会切碎洋葱并水煮土豆。",
+              "wordIds": ["word-chop", "word-boil", "word-onion", "word-potato"],
+              "acceptable": true,
+              "feedback": "你计划切碎洋葱并水煮土豆。",
+              "accepted": [
+                "I will chop the onions and boil the potatoes.",
+                "I'm going to chop the onions and boil the potatoes.",
+                "I plan to chop the onions and boil the potatoes."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "你接下来准备做什么？"
+      }
+    },
+    {
+      "id": "unit-cooking-actions-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "cooking": "fruit" },
+          "prompt": "你计划切开甜瓜并把梨切片， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cooking-actions-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cooking-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "cooking": "vegetables" },
+          "prompt": "你计划切碎洋葱并水煮土豆， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cooking-actions-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cooking-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用明确的虚构厨房动作卡分清切开、切片、切碎以及煮、煎、烘焙、烤制、混合、倒入和搅拌。按卡片选择一项备餐计划，练习说下一步，不把计划写成已做完。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 82,
+    "theme": "food"
+  }
+}

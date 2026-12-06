@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-negotiation-day",
+  "type": "application",
+  "title": "综合：听清协商意见，说明理由和后续咨询",
+  "description": "把三段词句连成一次工作沟通，读懂回应，选择下一步，再沿用自己的选择表达。",
+  "contextDefaults": {
+    "focus": null,
+    "method": null,
+    "followup": null
+  },
+  "words": [
+    {
+      "id": "word-negotiate",
+      "english": "negotiate",
+      "translation": "协商；谈判",
+      "example": "We will negotiate the price during the negotiation. I will negotiate the price. I am going to negotiate the price. I plan to negotiate the price.",
+      "exampleTranslation": "我们会在谈判中协商价格。 我会协商价格。 我打算协商价格。 我计划协商价格。"
+    },
+    {
+      "id": "word-negotiation",
+      "english": "negotiation",
+      "translation": "协商；谈判",
+      "example": "We will negotiate the price during the negotiation.",
+      "exampleTranslation": "我们会在谈判中协商价格。"
+    },
+    {
+      "id": "word-compromise",
+      "english": "compromise",
+      "translation": "折中；妥协",
+      "example": "We hope to persuade both teams to accept a compromise. I will read the compromise plan. I am going to read the compromise plan. I plan to read the compromise plan.",
+      "exampleTranslation": "我们希望说服两个团队接受折中方案。 我会阅读折中方案。 我打算阅读折中方案。 我计划阅读折中方案。"
+    },
+    {
+      "id": "word-persuade",
+      "english": "persuade",
+      "translation": "说服；劝说",
+      "example": "We hope to persuade both teams to accept a compromise.",
+      "exampleTranslation": "我们希望说服两个团队接受折中方案。"
+    },
+    {
+      "id": "word-persuasion",
+      "english": "persuasion",
+      "translation": "说服；劝说过程",
+      "example": "Careful persuasion may convince them to try the plan.",
+      "exampleTranslation": "耐心劝说可能使他们愿意尝试这个计划。"
+    },
+    {
+      "id": "word-convince",
+      "english": "convince",
+      "translation": "使信服；说服",
+      "example": "Careful persuasion may convince them to try the plan.",
+      "exampleTranslation": "耐心劝说可能使他们愿意尝试这个计划。"
+    },
+    {
+      "id": "word-conviction",
+      "english": "conviction",
+      "translation": "坚定信念；确信",
+      "example": "She will assert her view with conviction.",
+      "exampleTranslation": "她会坚定地表明自己的观点。"
+    },
+    {
+      "id": "word-assert",
+      "english": "assert",
+      "translation": "明确主张；断言",
+      "example": "She will assert her view with conviction.",
+      "exampleTranslation": "她会坚定地表明自己的观点。"
+    },
+    {
+      "id": "word-assertion",
+      "english": "assertion",
+      "translation": "明确主张；断言",
+      "example": "Please emphasize the evidence behind this assertion.",
+      "exampleTranslation": "请强调支持这项主张的证据。"
+    },
+    {
+      "id": "word-emphasize",
+      "english": "emphasize",
+      "translation": "强调",
+      "example": "Please emphasize the evidence behind this assertion.",
+      "exampleTranslation": "请强调支持这项主张的证据。"
+    },
+    {
+      "id": "word-emphasis",
+      "english": "emphasis",
+      "translation": "强调；重点",
+      "example": "Please clarify which point needs emphasis.",
+      "exampleTranslation": "请说明清楚哪一点需要重点强调。"
+    },
+    {
+      "id": "word-clarify",
+      "english": "clarify",
+      "translation": "澄清；说明清楚",
+      "example": "Please clarify which point needs emphasis.",
+      "exampleTranslation": "请说明清楚哪一点需要重点强调。"
+    },
+    {
+      "id": "word-clarification",
+      "english": "clarification",
+      "translation": "澄清；说明",
+      "example": "Could you elaborate on this clarification?",
+      "exampleTranslation": "你能详细解释一下这项说明吗？"
+    },
+    {
+      "id": "word-elaborate",
+      "english": "elaborate",
+      "translation": "详细说明；精心制作的",
+      "example": "Could you elaborate on this clarification?",
+      "exampleTranslation": "你能详细解释一下这项说明吗？"
+    },
+    {
+      "id": "word-elaboration",
+      "english": "elaboration",
+      "translation": "详细说明；展开说明",
+      "example": "Your elaboration should justify the extra cost.",
+      "exampleTranslation": "你的详细说明应当解释额外费用的合理性。"
+    },
+    {
+      "id": "word-justify",
+      "english": "justify",
+      "translation": "说明理由；证明合理",
+      "example": "Your elaboration should justify the extra cost.",
+      "exampleTranslation": "你的详细说明应当解释额外费用的合理性。"
+    },
+    {
+      "id": "word-justification",
+      "english": "justification",
+      "translation": "理由；合理性说明",
+      "example": "Give a justification when you propose a change.",
+      "exampleTranslation": "提出改动时，请说明理由。"
+    },
+    {
+      "id": "word-propose",
+      "english": "propose",
+      "translation": "提议；提出",
+      "example": "Give a justification when you propose a change.",
+      "exampleTranslation": "提出改动时，请说明理由。"
+    },
+    {
+      "id": "word-proposal",
+      "english": "proposal",
+      "translation": "提议；方案",
+      "example": "The objection concerns the cost of the proposal. I will read the proposal. I am going to read the proposal. I plan to read the proposal.",
+      "exampleTranslation": "这项异议涉及提议的费用。 我会阅读提议。 我打算阅读提议。 我计划阅读提议。"
+    },
+    {
+      "id": "word-objection",
+      "english": "objection",
+      "translation": "反对意见；异议",
+      "example": "The objection concerns the cost of the proposal. I will check the objection. I am going to check the objection. I plan to check the objection.",
+      "exampleTranslation": "这项异议涉及提议的费用。 我会核对异议内容。 我打算核对异议内容。 我计划核对异议内容。"
+    },
+    {
+      "id": "word-rebuttal",
+      "english": "rebuttal",
+      "translation": "反驳；反驳意见",
+      "example": "The rebuttal addresses the main point of the dispute.",
+      "exampleTranslation": "反驳意见回应了争议的主要问题。"
+    },
+    {
+      "id": "word-dispute",
+      "english": "dispute",
+      "translation": "争议；争论",
+      "example": "The rebuttal addresses the main point of the dispute.",
+      "exampleTranslation": "反驳意见回应了争议的主要问题。"
+    },
+    {
+      "id": "word-contradict",
+      "english": "contradict",
+      "translation": "反驳；与……矛盾",
+      "example": "These two statements contradict each other, so we must resolve the contradiction.",
+      "exampleTranslation": "这两种说法相互矛盾，因此我们必须消除这一矛盾。"
+    },
+    {
+      "id": "word-contradiction",
+      "english": "contradiction",
+      "translation": "矛盾；相互冲突的说法",
+      "example": "These two statements contradict each other, so we must resolve the contradiction.",
+      "exampleTranslation": "这两种说法相互矛盾，因此我们必须消除这一矛盾。"
+    },
+    {
+      "id": "word-concession",
+      "english": "concession",
+      "translation": "让步；承认",
+      "example": "We will concede one point as a small concession.",
+      "exampleTranslation": "我们会在一点上作出小幅让步。"
+    },
+    {
+      "id": "word-concede",
+      "english": "concede",
+      "translation": "让步；承认",
+      "example": "We will concede one point as a small concession.",
+      "exampleTranslation": "我们会在一点上作出小幅让步。"
+    },
+    {
+      "id": "word-consult",
+      "english": "consult",
+      "translation": "咨询；征求意见",
+      "example": "We will consult the team during the consultation. I will consult the team. I am going to consult the team. I plan to consult the team.",
+      "exampleTranslation": "我们会在磋商中征求团队的意见。 我会征求团队意见。 我打算征求团队意见。 我计划征求团队意见。"
+    },
+    {
+      "id": "word-consultation",
+      "english": "consultation",
+      "translation": "咨询；磋商",
+      "example": "We will consult the team during the consultation.",
+      "exampleTranslation": "我们会在磋商中征求团队的意见。"
+    },
+    {
+      "id": "word-recommend",
+      "english": "recommend",
+      "translation": "推荐；建议",
+      "example": "The recommendation explains which option we recommend.",
+      "exampleTranslation": "这份建议说明了我们推荐哪个选项。"
+    },
+    {
+      "id": "word-recommendation",
+      "english": "recommendation",
+      "translation": "推荐；建议",
+      "example": "The recommendation explains which option we recommend. I will read the recommendation. I am going to read the recommendation. I plan to read the recommendation.",
+      "exampleTranslation": "这份建议说明了我们推荐哪个选项。 我会阅读建议。 我打算阅读建议。 我计划阅读建议。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will negotiate the price. I will read the compromise plan.",
+      "exampleTranslation": "我会协商价格。 我会阅读折中方案。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the compromise plan. I will read the proposal.",
+      "exampleTranslation": "我会阅读折中方案。 我会阅读提议。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the objection.",
+      "exampleTranslation": "我会核对异议内容。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-negotiation-day-1",
+      "title": "词卡 1",
+      "wordIds": ["word-negotiate", "word-negotiation", "word-compromise", "word-persuade", "word-persuasion"]
+    },
+    {
+      "id": "group-work-negotiation-day-2",
+      "title": "词卡 2",
+      "wordIds": ["word-convince", "word-conviction", "word-assert", "word-assertion", "word-emphasize"]
+    },
+    {
+      "id": "group-work-negotiation-day-3",
+      "title": "词卡 3",
+      "wordIds": ["word-emphasis", "word-clarify", "word-clarification", "word-elaborate", "word-elaboration"]
+    },
+    {
+      "id": "group-work-negotiation-day-4",
+      "title": "词卡 4",
+      "wordIds": ["word-justify", "word-justification", "word-propose", "word-proposal", "word-objection"]
+    },
+    {
+      "id": "group-work-negotiation-day-5",
+      "title": "词卡 5",
+      "wordIds": ["word-rebuttal", "word-dispute", "word-contradict", "word-contradiction", "word-concession"]
+    },
+    {
+      "id": "group-work-negotiation-day-6",
+      "title": "词卡 6",
+      "wordIds": [
+        "word-concede",
+        "word-consult",
+        "word-consultation",
+        "word-recommend",
+        "word-recommendation"
+      ]
+    },
+    {
+      "id": "group-work-negotiation-day-7",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会协商价格。",
+        "b": "我会阅读折中方案。"
+      }
+    },
+    {
+      "key": "method",
+      "title": "第 2 项计划",
+      "values": {
+        "a": "我会阅读提议。",
+        "b": "我会核对异议内容。"
+      }
+    },
+    {
+      "key": "followup",
+      "title": "第 3 项计划",
+      "values": {
+        "a": "我会征求团队意见。",
+        "b": "我会阅读建议。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-negotiation-day-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-day-1"
+    },
+    {
+      "id": "unit-work-negotiation-day-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-day-2"
+    },
+    {
+      "id": "unit-work-negotiation-day-teach-3",
+      "kind": "teach",
+      "title": "词卡 3",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-day-3"
+    },
+    {
+      "id": "unit-work-negotiation-day-teach-4",
+      "kind": "teach",
+      "title": "词卡 4",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-day-4"
+    },
+    {
+      "id": "unit-work-negotiation-day-teach-5",
+      "kind": "teach",
+      "title": "词卡 5",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-day-5"
+    },
+    {
+      "id": "unit-work-negotiation-day-teach-6",
+      "kind": "teach",
+      "title": "词卡 6",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-day-6"
+    },
+    {
+      "id": "unit-work-negotiation-day-teach-7",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-day-7"
+    },
+    {
+      "id": "unit-work-negotiation-day-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-negotiate", "word-negotiation", "word-emphasis", "word-clarify"],
+      "speaker": "同事 Jo",
+      "line": "We will negotiate the price during the negotiation.",
+      "lineTranslation": "我们会在谈判中协商价格。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-recognize-1-yes",
+          "english": "We will negotiate the price during the negotiation.",
+          "translation": "我们会在谈判中协商价格。",
+          "wordIds": ["word-negotiate", "word-negotiation"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-day-recognize-1-other",
+          "english": "Please clarify which point needs emphasis.",
+          "translation": "请说明清楚哪一点需要重点强调。",
+          "wordIds": ["word-emphasis", "word-clarify"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-day-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-emphasis", "word-clarify", "word-rebuttal", "word-dispute"],
+      "speaker": "同事 Jo",
+      "line": "Please clarify which point needs emphasis.",
+      "lineTranslation": "请说明清楚哪一点需要重点强调。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-recognize-2-yes",
+          "english": "Please clarify which point needs emphasis.",
+          "translation": "请说明清楚哪一点需要重点强调。",
+          "wordIds": ["word-emphasis", "word-clarify"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-day-recognize-2-other",
+          "english": "The rebuttal addresses the main point of the dispute.",
+          "translation": "反驳意见回应了争议的主要问题。",
+          "wordIds": ["word-rebuttal", "word-dispute"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-day-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-rebuttal", "word-dispute", "word-negotiate", "word-negotiation"],
+      "speaker": "同事 Jo",
+      "line": "The rebuttal addresses the main point of the dispute.",
+      "lineTranslation": "反驳意见回应了争议的主要问题。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-recognize-3-yes",
+          "english": "The rebuttal addresses the main point of the dispute.",
+          "translation": "反驳意见回应了争议的主要问题。",
+          "wordIds": ["word-rebuttal", "word-dispute"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-day-recognize-3-other",
+          "english": "We will negotiate the price during the negotiation.",
+          "translation": "我们会在谈判中协商价格。",
+          "wordIds": ["word-negotiate", "word-negotiation"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-day-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-negotiate", "word-i"],
+      "tokens": ["negotiate", "the", "price.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-order-plan",
+          "english": "I will negotiate the price.",
+          "translation": "我会协商价格。",
+          "wordIds": ["word-negotiate", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will negotiate the price.",
+            "I am going to negotiate the price.",
+            "I plan to negotiate the price."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-day-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-negotiate",
+        "word-compromise",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-choose-focus-a",
+          "english": "I will negotiate the price.",
+          "translation": "我会协商价格。",
+          "wordIds": ["word-negotiate", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will negotiate the price.",
+            "I am going to negotiate the price.",
+            "I plan to negotiate the price."
+          ]
+        },
+        {
+          "id": "unit-work-negotiation-day-choose-focus-b",
+          "english": "I will read the compromise plan.",
+          "translation": "我会阅读折中方案。",
+          "wordIds": ["word-compromise", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will read the compromise plan.",
+            "I am going to read the compromise plan.",
+            "I plan to read the compromise plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-day-choose-method",
+      "kind": "choice",
+      "title": "选第 2 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-proposal",
+        "word-objection",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-choose-method-a",
+          "english": "I will read the proposal.",
+          "translation": "我会阅读提议。",
+          "wordIds": ["word-proposal", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "a"
+          },
+          "accepted": [
+            "I will read the proposal.",
+            "I am going to read the proposal.",
+            "I plan to read the proposal."
+          ]
+        },
+        {
+          "id": "unit-work-negotiation-day-choose-method-b",
+          "english": "I will check the objection.",
+          "translation": "我会核对异议内容。",
+          "wordIds": ["word-objection", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "b"
+          },
+          "accepted": [
+            "I will check the objection.",
+            "I am going to check the objection.",
+            "I plan to check the objection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-day-choose-followup",
+      "kind": "choice",
+      "title": "选第 3 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-consult",
+        "word-recommendation",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-choose-followup-a",
+          "english": "I will consult the team.",
+          "translation": "我会征求团队意见。",
+          "wordIds": ["word-consult", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "a"
+          },
+          "accepted": [
+            "I will consult the team.",
+            "I am going to consult the team.",
+            "I plan to consult the team."
+          ]
+        },
+        {
+          "id": "unit-work-negotiation-day-choose-followup-b",
+          "english": "I will read the recommendation.",
+          "translation": "我会阅读建议。",
+          "wordIds": ["word-recommendation", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "b"
+          },
+          "accepted": [
+            "I will read the recommendation.",
+            "I am going to read the recommendation.",
+            "I plan to read the recommendation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-day-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-negotiate",
+        "word-compromise",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-day-express-focus-a",
+              "english": "I will negotiate the price.",
+              "translation": "我会协商价格。",
+              "wordIds": ["word-negotiate", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will negotiate the price.",
+                "I am going to negotiate the price.",
+                "I plan to negotiate the price."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-day-express-focus-b",
+              "english": "I will read the compromise plan.",
+              "translation": "我会阅读折中方案。",
+              "wordIds": ["word-compromise", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the compromise plan.",
+                "I am going to read the compromise plan.",
+                "I plan to read the compromise plan."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-negotiation-day-express-method",
+      "kind": "express",
+      "title": "自己说清第 2 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-proposal",
+        "word-objection",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "method": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-day-express-method-a",
+              "english": "I will read the proposal.",
+              "translation": "我会阅读提议。",
+              "wordIds": ["word-proposal", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the proposal.",
+                "I am going to read the proposal.",
+                "I plan to read the proposal."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "method": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-day-express-method-b",
+              "english": "I will check the objection.",
+              "translation": "我会核对异议内容。",
+              "wordIds": ["word-objection", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the objection.",
+                "I am going to check the objection.",
+                "I plan to check the objection."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-negotiation-day-express-followup",
+      "kind": "express",
+      "title": "自己说清第 3 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-consult",
+        "word-recommendation",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "followup": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-day-express-followup-a",
+              "english": "I will consult the team.",
+              "translation": "我会征求团队意见。",
+              "wordIds": ["word-consult", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will consult the team.",
+                "I am going to consult the team.",
+                "I plan to consult the team."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "followup": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-day-express-followup-b",
+              "english": "I will read the recommendation.",
+              "translation": "我会阅读建议。",
+              "wordIds": ["word-recommendation", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the recommendation.",
+                "I am going to read the recommendation.",
+                "I plan to read the recommendation."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-negotiation-day-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-negotiation-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 239,
+    "theme": "work",
+    "summary": "提出观点并协商安排；澄清理由并回应提议；处理不同意见并寻求建议"
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-materials-and-colors",
+  "type": "teaching",
+  "title": "看材质和颜色，再请求一条样品围巾",
+  "description": "读给定服饰材质卡，分清棉、羊毛、丝、皮革、塑料、金属、金和银，再选择粉色棉围巾或紫色羊毛围巾。",
+  "contextDefaults": { "material": null },
+  "words": [
+    {
+      "id": "word-cotton",
+      "english": "cotton",
+      "translation": "棉；棉布",
+      "example": "The cotton shirt is soft. The wool scarf is warm. The cotton scarf is pink. The wool scarf is purple. The pink cotton scarf, please. Can I have the pink cotton scarf, please?",
+      "exampleTranslation": "棉衬衫柔软；羊毛围巾暖和。 棉围巾是粉红色的；羊毛围巾是紫色的。 请给我那条粉红色棉围巾。 可以请你给我那条粉红色棉围巾吗？"
+    },
+    {
+      "id": "word-wool",
+      "english": "wool",
+      "translation": "羊毛",
+      "example": "The cotton shirt is soft. The wool scarf is warm. The cotton scarf is pink. The wool scarf is purple. The purple wool scarf, please. Can I have the purple wool scarf, please?",
+      "exampleTranslation": "棉衬衫柔软；羊毛围巾暖和。 棉围巾是粉红色的；羊毛围巾是紫色的。 请给我那条紫色羊毛围巾。 可以请你给我那条紫色羊毛围巾吗？"
+    },
+    {
+      "id": "word-silk",
+      "english": "silk",
+      "translation": "丝；丝绸",
+      "example": "The tie is made of silk. The wallet is made of leather.",
+      "exampleTranslation": "领带是丝的；钱夹是皮革的。"
+    },
+    {
+      "id": "word-leather",
+      "english": "leather",
+      "translation": "皮革",
+      "example": "The tie is made of silk. The wallet is made of leather.",
+      "exampleTranslation": "领带是丝的；钱夹是皮革的。"
+    },
+    {
+      "id": "word-plastic",
+      "english": "plastic",
+      "translation": "塑料",
+      "example": "The button is plastic. The zip is metal.",
+      "exampleTranslation": "纽扣是塑料的；拉链是金属的。"
+    },
+    {
+      "id": "word-metal",
+      "english": "metal",
+      "translation": "金属",
+      "example": "The button is plastic. The zip is metal. The zip is made of metal.",
+      "exampleTranslation": "纽扣是塑料的；拉链是金属的。 拉链是金属制成的。"
+    },
+    {
+      "id": "word-gold",
+      "english": "gold",
+      "translation": "金；黄金",
+      "example": "The ring is made of gold. The bracelet is made of silver.",
+      "exampleTranslation": "戒指是金的；手链是银的。"
+    },
+    {
+      "id": "word-silver",
+      "english": "silver",
+      "translation": "银",
+      "example": "The ring is made of gold. The bracelet is made of silver.",
+      "exampleTranslation": "戒指是金的；手链是银的。"
+    },
+    {
+      "id": "word-pink",
+      "english": "pink",
+      "translation": "粉红色；粉红色的",
+      "example": "The cotton scarf is pink. The wool scarf is purple. The pink cotton scarf, please. Can I have the pink cotton scarf, please?",
+      "exampleTranslation": "棉围巾是粉红色的；羊毛围巾是紫色的。 请给我那条粉红色棉围巾。 可以请你给我那条粉红色棉围巾吗？"
+    },
+    {
+      "id": "word-purple",
+      "english": "purple",
+      "translation": "紫色；紫色的",
+      "example": "The cotton scarf is pink. The wool scarf is purple. The purple wool scarf, please. Can I have the purple wool scarf, please?",
+      "exampleTranslation": "棉围巾是粉红色的；羊毛围巾是紫色的。 请给我那条紫色羊毛围巾。 可以请你给我那条紫色羊毛围巾吗？"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "The cotton shirt is soft. The wool scarf is warm.",
+      "exampleTranslation": "棉衬衫柔软；羊毛围巾暖和。"
+    },
+    {
+      "id": "word-soft",
+      "english": "soft",
+      "translation": "柔软的；轻柔的",
+      "example": "The cotton shirt is soft. The wool scarf is warm.",
+      "exampleTranslation": "棉衬衫柔软；羊毛围巾暖和。"
+    },
+    {
+      "id": "word-scarf",
+      "english": "scarf",
+      "translation": "围巾",
+      "example": "The cotton shirt is soft. The wool scarf is warm. The cotton scarf is pink. The wool scarf is purple. The pink cotton scarf, please. The purple wool scarf, please. Can I have the pink cotton scarf, please? Could I have the pink cotton scarf, please? I'd like the pink cotton scarf, please. May I have the pink cotton scarf, please? Can I have the purple wool scarf, please? Could I have the purple wool scarf, please? I'd like the purple wool scarf, please. May I have the purple wool scarf, please?",
+      "exampleTranslation": "棉衬衫柔软；羊毛围巾暖和。 棉围巾是粉红色的；羊毛围巾是紫色的。 请给我那条粉红色棉围巾。 请给我那条紫色羊毛围巾。 可以请你给我那条粉红色棉围巾吗？ 可以请你给我那条粉红色棉围巾吗？ 可以请你给我那条粉红色棉围巾吗？ 可以请你给我那条粉红色棉围巾吗？ 可以请你给我那条紫色羊毛围巾吗？ 可以请你给我那条紫色羊毛围巾吗？ 可以请你给我那条紫色羊毛围巾吗？ 可以请你给我那条紫色羊毛围巾吗？"
+    },
+    {
+      "id": "word-warm",
+      "english": "warm",
+      "translation": "暖和的",
+      "example": "The cotton shirt is soft. The wool scarf is warm.",
+      "exampleTranslation": "棉衬衫柔软；羊毛围巾暖和。"
+    },
+    {
+      "id": "word-tie",
+      "english": "tie",
+      "translation": "领带",
+      "example": "The tie is made of silk. The wallet is made of leather.",
+      "exampleTranslation": "领带是丝的；钱夹是皮革的。"
+    },
+    {
+      "id": "word-wallet",
+      "english": "wallet",
+      "translation": "钱包；钱夹",
+      "example": "The tie is made of silk. The wallet is made of leather.",
+      "exampleTranslation": "领带是丝的；钱夹是皮革的。"
+    },
+    {
+      "id": "word-button",
+      "english": "button",
+      "translation": "纽扣；按钮",
+      "example": "The button is plastic. The zip is metal.",
+      "exampleTranslation": "纽扣是塑料的；拉链是金属的。"
+    },
+    {
+      "id": "word-zip",
+      "english": "zip",
+      "translation": "拉链（英式常用）",
+      "example": "The button is plastic. The zip is metal. The zip is made of metal.",
+      "exampleTranslation": "纽扣是塑料的；拉链是金属的。 拉链是金属制成的。"
+    },
+    {
+      "id": "word-ring",
+      "english": "ring",
+      "translation": "戒指",
+      "example": "The ring is made of gold. The bracelet is made of silver.",
+      "exampleTranslation": "戒指是金的；手链是银的。"
+    },
+    {
+      "id": "word-bracelet",
+      "english": "bracelet",
+      "translation": "手镯；手链",
+      "example": "The ring is made of gold. The bracelet is made of silver.",
+      "exampleTranslation": "戒指是金的；手链是银的。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The pink cotton scarf, please. The purple wool scarf, please. Can I have the pink cotton scarf, please? Can I have the purple wool scarf, please?",
+      "exampleTranslation": "请给我那条粉红色棉围巾。 请给我那条紫色羊毛围巾。 可以请你给我那条粉红色棉围巾吗？ 可以请你给我那条紫色羊毛围巾吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have the pink cotton scarf, please? Can I have the purple wool scarf, please?",
+      "exampleTranslation": "可以请你给我那条粉红色棉围巾吗？ 可以请你给我那条紫色羊毛围巾吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have the pink cotton scarf, please? Can I have the purple wool scarf, please?",
+      "exampleTranslation": "可以请你给我那条粉红色棉围巾吗？ 可以请你给我那条紫色羊毛围巾吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-materials-and-colors-1",
+      "title": "棉、羊毛、丝与皮革",
+      "wordIds": [
+        "word-cotton",
+        "word-wool",
+        "word-silk",
+        "word-leather",
+        "word-plastic",
+        "word-metal",
+        "word-gold",
+        "word-silver"
+      ]
+    },
+    {
+      "id": "group-materials-and-colors-2",
+      "title": "塑料金属与首饰材质",
+      "wordIds": [
+        "word-pink",
+        "word-purple",
+        "word-shirt",
+        "word-soft",
+        "word-scarf",
+        "word-warm",
+        "word-tie",
+        "word-wallet"
+      ]
+    },
+    {
+      "id": "group-materials-and-colors-3",
+      "title": "粉红紫色与完整样品请求",
+      "wordIds": [
+        "word-button",
+        "word-zip",
+        "word-ring",
+        "word-bracelet",
+        "word-please",
+        "word-can",
+        "word-have"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "material",
+      "title": "本次请求并收到的模拟围巾",
+      "values": { "cotton": "粉红色棉围巾", "wool": "紫色羊毛围巾" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-materials-and-colors-teach-1",
+      "kind": "teach",
+      "title": "棉、羊毛、丝与皮革",
+      "prompt": "材料词在本课按物质使用；cotton shirt / wool scarf 的材料由样品标签给定。",
+      "requiresWordIds": [],
+      "groupId": "group-materials-and-colors-1"
+    },
+    {
+      "id": "unit-materials-and-colors-teach-2",
+      "kind": "teach",
+      "title": "塑料金属与首饰材质",
+      "prompt": "button 本样品是纽扣；gold / silver 是金/银材质，plastic / metal 是塑料/金属。",
+      "requiresWordIds": [],
+      "groupId": "group-materials-and-colors-2"
+    },
+    {
+      "id": "unit-materials-and-colors-teach-3",
+      "kind": "teach",
+      "title": "粉红紫色与完整样品请求",
+      "prompt": "两条围巾分别固定为 pink cotton / purple wool；先看完整请求再选择。",
+      "requiresWordIds": [],
+      "groupId": "group-materials-and-colors-3"
+    },
+    {
+      "id": "unit-materials-and-colors-cotton-wool",
+      "kind": "recognize",
+      "title": "读棉和羊毛的样品卡",
+      "prompt": "本课样品标签给定棉衬衫柔软、羊毛围巾暖和。这是两件样品的具体描述。",
+      "requiresWordIds": ["word-cotton", "word-shirt", "word-soft", "word-wool", "word-scarf", "word-warm"],
+      "speaker": "模拟资料卡",
+      "line": "The cotton shirt is soft. The wool scarf is warm.",
+      "lineTranslation": "棉衬衫柔软；羊毛围巾暖和。",
+      "options": [
+        {
+          "id": "materials-and-colors-cotton-wool-match",
+          "english": "The cotton shirt is soft. The wool scarf is warm.",
+          "translation": "棉衬衫柔软；羊毛围巾暖和。",
+          "wordIds": ["word-cotton", "word-shirt", "word-soft", "word-wool", "word-scarf", "word-warm"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：棉衬衫柔软；羊毛围巾暖和。"
+        },
+        {
+          "id": "materials-and-colors-cotton-wool-other",
+          "english": "The cotton scarf is warm. The wool shirt is soft.",
+          "translation": "棉围巾暖和；羊毛衬衫柔软。",
+          "wordIds": ["word-cotton", "word-scarf", "word-warm", "word-wool", "word-shirt", "word-soft"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“棉衬衫柔软；羊毛围巾暖和。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-silk-leather",
+      "kind": "recognize",
+      "title": "读丝领带与皮革钱夹",
+      "prompt": "两件样品的材质由标签直接给定；不推测真实商品。",
+      "requiresWordIds": ["word-tie", "word-silk", "word-wallet", "word-leather"],
+      "speaker": "模拟资料卡",
+      "line": "The tie is made of silk. The wallet is made of leather.",
+      "lineTranslation": "领带是丝的；钱夹是皮革的。",
+      "options": [
+        {
+          "id": "materials-and-colors-silk-leather-match",
+          "english": "The tie is made of silk. The wallet is made of leather.",
+          "translation": "领带是丝的；钱夹是皮革的。",
+          "wordIds": ["word-tie", "word-silk", "word-wallet", "word-leather"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：领带是丝的；钱夹是皮革的。"
+        },
+        {
+          "id": "materials-and-colors-silk-leather-other",
+          "english": "The tie is made of leather. The wallet is made of silk.",
+          "translation": "领带是皮革的；钱夹是丝的。",
+          "wordIds": ["word-tie", "word-leather", "word-wallet", "word-silk"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“领带是丝的；钱夹是皮革的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-plastic-metal",
+      "kind": "recognize",
+      "title": "读纽扣和拉链的材质",
+      "prompt": "本样品衬衫纽扣是塑料，夹克拉链是金属。button 在这里仍指衣物纽扣。",
+      "requiresWordIds": ["word-button", "word-plastic", "word-zip", "word-metal"],
+      "speaker": "模拟资料卡",
+      "line": "The button is plastic. The zip is metal.",
+      "lineTranslation": "纽扣是塑料的；拉链是金属的。",
+      "options": [
+        {
+          "id": "materials-and-colors-plastic-metal-match",
+          "english": "The button is plastic. The zip is metal.",
+          "translation": "纽扣是塑料的；拉链是金属的。",
+          "wordIds": ["word-button", "word-plastic", "word-zip", "word-metal"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：纽扣是塑料的；拉链是金属的。"
+        },
+        {
+          "id": "materials-and-colors-plastic-metal-other",
+          "english": "The button is metal. The zip is plastic.",
+          "translation": "纽扣是金属的；拉链是塑料的。",
+          "wordIds": ["word-button", "word-metal", "word-zip", "word-plastic"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“纽扣是塑料的；拉链是金属的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-gold-silver",
+      "kind": "recognize",
+      "title": "读金与银的材质标签",
+      "prompt": "首饰样例卡直接标明金戒指与银手链，不是仅描述它们的颜色。",
+      "requiresWordIds": ["word-ring", "word-gold", "word-bracelet", "word-silver"],
+      "speaker": "模拟资料卡",
+      "line": "The ring is made of gold. The bracelet is made of silver.",
+      "lineTranslation": "戒指是金的；手链是银的。",
+      "options": [
+        {
+          "id": "materials-and-colors-gold-silver-match",
+          "english": "The ring is made of gold. The bracelet is made of silver.",
+          "translation": "戒指是金的；手链是银的。",
+          "wordIds": ["word-ring", "word-gold", "word-bracelet", "word-silver"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：戒指是金的；手链是银的。"
+        },
+        {
+          "id": "materials-and-colors-gold-silver-other",
+          "english": "The ring is made of silver. The bracelet is made of gold.",
+          "translation": "戒指是银的；手链是金的。",
+          "wordIds": ["word-ring", "word-silver", "word-bracelet", "word-gold"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“戒指是金的；手链是银的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-pink-purple",
+      "kind": "recognize",
+      "title": "读两条围巾的颜色和材料",
+      "prompt": "本模拟台提供粉红色棉围巾与紫色羊毛围巾，颜色和材料都固定给定。",
+      "requiresWordIds": ["word-cotton", "word-scarf", "word-pink", "word-wool", "word-purple"],
+      "speaker": "模拟资料卡",
+      "line": "The cotton scarf is pink. The wool scarf is purple.",
+      "lineTranslation": "棉围巾是粉红色的；羊毛围巾是紫色的。",
+      "options": [
+        {
+          "id": "materials-and-colors-pink-purple-match",
+          "english": "The cotton scarf is pink. The wool scarf is purple.",
+          "translation": "棉围巾是粉红色的；羊毛围巾是紫色的。",
+          "wordIds": ["word-cotton", "word-scarf", "word-pink", "word-wool", "word-purple"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：棉围巾是粉红色的；羊毛围巾是紫色的。"
+        },
+        {
+          "id": "materials-and-colors-pink-purple-other",
+          "english": "The cotton scarf is purple. The wool scarf is pink.",
+          "translation": "棉围巾是紫色的；羊毛围巾是粉红色的。",
+          "wordIds": ["word-cotton", "word-scarf", "word-purple", "word-wool", "word-pink"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“棉围巾是粉红色的；羊毛围巾是紫色的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-order-metal",
+      "kind": "order",
+      "title": "拼出金属拉链的整句",
+      "prompt": "按独立拉链样品卡的材质拼句。",
+      "requiresWordIds": ["word-zip", "word-metal"],
+      "tokens": ["The zip", "is made of", "metal"],
+      "options": [
+        {
+          "id": "materials-and-colors-order-metal-sentence",
+          "english": "The zip is made of metal.",
+          "translation": "拉链是金属制成的。",
+          "wordIds": ["word-zip", "word-metal"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：拉链是金属制成的。"
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-choose-material",
+      "kind": "choice",
+      "title": "选本次想要的样品围巾",
+      "prompt": "选粉红色棉围巾或紫色羊毛围巾，后面沿用给定材料和颜色。",
+      "requiresWordIds": [
+        "word-pink",
+        "word-cotton",
+        "word-scarf",
+        "word-please",
+        "word-purple",
+        "word-wool"
+      ],
+      "speaker": "模拟服饰台店员",
+      "line": "Would you like the pink cotton scarf or the purple wool scarf?",
+      "lineTranslation": "你想要粉红色棉围巾还是紫色羊毛围巾？",
+      "clarification": {
+        "english": "Is the pink scarf cotton?",
+        "translation": "粉红色围巾是棉的吗？",
+        "reply": "Yes. The pink sample scarf is cotton.",
+        "replyTranslation": "是的，粉红色样品围巾是棉的。"
+      },
+      "options": [
+        {
+          "id": "materials-and-colors-choose-material-cotton",
+          "english": "The pink cotton scarf, please.",
+          "translation": "请给我那条粉红色棉围巾。",
+          "wordIds": ["word-pink", "word-cotton", "word-scarf", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“粉色棉围巾”，后续按这个真实选择表达。",
+          "effects": { "material": "cotton" }
+        },
+        {
+          "id": "materials-and-colors-choose-material-wool",
+          "english": "The purple wool scarf, please.",
+          "translation": "请给我那条紫色羊毛围巾。",
+          "wordIds": ["word-purple", "word-wool", "word-scarf", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“紫色羊毛围巾”，后续按这个真实选择表达。",
+          "effects": { "material": "wool" }
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-express-scarf",
+      "kind": "express",
+      "title": "请求实际所选颜色和材质的围巾",
+      "prompt": "向店员请求刚才选的样品围巾，随后读明确给样品回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-pink",
+        "word-cotton",
+        "word-scarf",
+        "word-please",
+        "word-purple",
+        "word-wool"
+      ],
+      "speaker": "模拟服饰台店员",
+      "cases": [
+        {
+          "when": { "material": "cotton" },
+          "prompt": "你选择粉红色棉围巾。请完整请求这件样品。",
+          "line": "Which sample scarf would you like?",
+          "lineTranslation": "你想要哪条样品围巾？",
+          "options": [
+            {
+              "id": "materials-and-colors-express-scarf-cotton",
+              "english": "Can I have the pink cotton scarf, please?",
+              "translation": "可以请你给我那条粉红色棉围巾吗？",
+              "wordIds": ["word-can", "word-have", "word-pink", "word-cotton", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the pink cotton scarf.”——这是那条粉红色棉围巾。本练习到这里才确认给出了你实际所选的样品。",
+              "accepted": [
+                "Could I have the pink cotton scarf, please?",
+                "I'd like the pink cotton scarf, please.",
+                "May I have the pink cotton scarf, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "wool" },
+          "prompt": "你选择紫色羊毛围巾。请完整请求这件样品。",
+          "line": "Which sample scarf would you like?",
+          "lineTranslation": "你想要哪条样品围巾？",
+          "options": [
+            {
+              "id": "materials-and-colors-express-scarf-wool",
+              "english": "Can I have the purple wool scarf, please?",
+              "translation": "可以请你给我那条紫色羊毛围巾吗？",
+              "wordIds": ["word-can", "word-have", "word-purple", "word-wool", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the purple wool scarf.”——这是那条紫色羊毛围巾。本练习到这里才确认给出了你实际所选的样品。",
+              "accepted": [
+                "Could I have the purple wool scarf, please?",
+                "I'd like the purple wool scarf, please.",
+                "May I have the purple wool scarf, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-materials-and-colors-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "material": "cotton" },
+          "prompt": "你读了材质和颜色标签。本次实际请求粉红色棉围巾，店员明确给出该样品；没有真实购买或鉴定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "materials-and-colors-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "materials-and-colors-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "wool" },
+          "prompt": "你读了材质和颜色标签。本次实际请求紫色羊毛围巾，店员明确给出该样品；没有真实购买或鉴定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "materials-and-colors-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "materials-and-colors-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读给定服饰材质卡，分清棉、羊毛、丝、皮革、塑料、金属、金和银，再选择粉色棉围巾或紫色羊毛围巾。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 126,
+    "theme": "shopping"
+  }
+}

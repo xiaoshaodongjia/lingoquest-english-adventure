@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-everyday-gestures",
+  "type": "teaching",
+  "title": "认吃喝与表情动作，计划怎样表达回应",
+  "description": "在虚构动作和表情卡中认识吃、喝、笑、哭、喊与低声说，再选择吃蛋糕或喝水的计划，以及本练习点头说是或摇头说不的计划。",
+  "contextDefaults": { "refreshment-plan": null, "response-plan": null },
+  "words": [
+    {
+      "id": "word-eat",
+      "english": "eat",
+      "translation": "吃",
+      "example": "I will eat the cake. I am going to eat the cake. I plan to eat the cake.",
+      "exampleTranslation": "我会吃这块蛋糕。 我打算吃这块蛋糕。 我计划吃这块蛋糕。"
+    },
+    {
+      "id": "word-drink",
+      "english": "drink",
+      "translation": "喝",
+      "example": "I will drink water. I am going to drink water. I plan to drink water.",
+      "exampleTranslation": "我会喝水。 我打算喝水。 我计划喝水。"
+    },
+    {
+      "id": "word-smile",
+      "english": "smile",
+      "translation": "微笑",
+      "example": "Jo is smiling.",
+      "exampleTranslation": "Jo正在微笑。"
+    },
+    {
+      "id": "word-laugh",
+      "english": "laugh",
+      "translation": "笑；大笑",
+      "example": "Mei is laughing.",
+      "exampleTranslation": "Mei正在笑。"
+    },
+    {
+      "id": "word-cry",
+      "english": "cry",
+      "translation": "哭",
+      "example": "A child is crying.",
+      "exampleTranslation": "一个孩子正在哭。"
+    },
+    {
+      "id": "word-shout",
+      "english": "shout",
+      "translation": "喊；大声叫",
+      "example": "A man is shouting.",
+      "exampleTranslation": "一个男人正在大声喊。"
+    },
+    {
+      "id": "word-whisper",
+      "english": "whisper",
+      "translation": "低声说；耳语",
+      "example": "I will whisper the name.",
+      "exampleTranslation": "我会低声说名字。"
+    },
+    {
+      "id": "word-nod",
+      "english": "nod",
+      "translation": "点头",
+      "example": "I will nod to say yes. I am going to nod to say yes. I plan to nod to say yes.",
+      "exampleTranslation": "我会点头表示“是”。这是本次角色练习的含义。 我打算点头表示“是”。 我计划点头表示“是”。"
+    },
+    {
+      "id": "word-shake",
+      "english": "shake",
+      "translation": "摇动；摇头",
+      "example": "I will shake my head to say no. I am going to shake my head to say no. I plan to shake my head to say no.",
+      "exampleTranslation": "我会摇头表示“不”。这是本次角色练习的含义。 我打算摇头表示“不”。 我计划摇头表示“不”。"
+    },
+    {
+      "id": "word-touch",
+      "english": "touch",
+      "translation": "触摸；碰",
+      "example": "I will touch the sample map.",
+      "exampleTranslation": "我会触摸这张样品地图。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will eat the cake. I will drink water.",
+      "exampleTranslation": "我会吃蛋糕。我会喝水。"
+    },
+    {
+      "id": "word-cake",
+      "english": "cake",
+      "translation": "蛋糕",
+      "example": "I will eat the cake. I will drink water.",
+      "exampleTranslation": "我会吃蛋糕。我会喝水。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "I will eat the cake. I will drink water.",
+      "exampleTranslation": "我会吃蛋糕。我会喝水。"
+    },
+    {
+      "id": "word-child",
+      "english": "child",
+      "translation": "儿童；孩子",
+      "example": "A child is crying. A man is shouting.",
+      "exampleTranslation": "一个孩子正在哭。一个男人正在喊。"
+    },
+    {
+      "id": "word-man",
+      "english": "man",
+      "translation": "成年男子；男人",
+      "example": "A child is crying. A man is shouting.",
+      "exampleTranslation": "一个孩子正在哭。一个男人正在喊。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "I will whisper the name. I will nod to say yes.",
+      "exampleTranslation": "我会低声说名字。我会点头说“是”。"
+    },
+    {
+      "id": "word-yes",
+      "english": "yes",
+      "translation": "是；好的",
+      "example": "I will whisper the name. I will nod to say yes.",
+      "exampleTranslation": "我会低声说名字。我会点头说“是”。"
+    },
+    {
+      "id": "word-no",
+      "english": "no",
+      "translation": "不；不要",
+      "example": "I will shake my head to say no. I will touch the sample map.",
+      "exampleTranslation": "我会摇头表示“不”，并触摸样品地图。"
+    },
+    {
+      "id": "word-head",
+      "english": "head",
+      "translation": "头",
+      "example": "I will shake my head to say no. I will touch the sample map.",
+      "exampleTranslation": "我会摇头表示“不”，并触摸样品地图。"
+    },
+    {
+      "id": "word-sample",
+      "english": "sample",
+      "translation": "样品；样本",
+      "example": "I will shake my head to say no. I will touch the sample map.",
+      "exampleTranslation": "我会摇头表示“不”，并触摸样品地图。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will shake my head to say no. I will touch the sample map.",
+      "exampleTranslation": "我会摇头表示“不”，并触摸样品地图。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "everyday-gestures-group-set-1",
+      "title": "吃喝是计划，表情图给正在发生的动作",
+      "wordIds": [
+        "word-eat",
+        "word-drink",
+        "word-smile",
+        "word-laugh",
+        "word-cry",
+        "word-shout",
+        "word-whisper"
+      ]
+    },
+    {
+      "id": "everyday-gestures-group-set-2",
+      "title": "哭、喊、低声说与点头分别看动作",
+      "wordIds": ["word-nod", "word-shake", "word-touch", "word-i", "word-cake", "word-water", "word-child"]
+    },
+    {
+      "id": "everyday-gestures-group-set-3",
+      "title": "选择吃喝和回应方式，动作仍待执行",
+      "wordIds": ["word-man", "word-name", "word-yes", "word-no", "word-head", "word-sample", "word-map"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "refreshment-plan",
+      "title": "选点心角色的下一步计划",
+      "values": { "eat": "计划吃蛋糕", "drink": "计划喝水" }
+    },
+    {
+      "key": "response-plan",
+      "title": "选独立地图问题的回应计划",
+      "values": { "yes": "计划点头说是", "no": "计划摇头说不" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-everyday-gestures-teach-set-1",
+      "kind": "teach",
+      "title": "吃喝是计划，表情图给正在发生的动作",
+      "prompt": "点心角色卡桌上明确有蛋糕和水，可选准备吃或喝。表情图分别明确Jo正在微笑、Mei正在笑；不从表情猜人物原因或长期性格。",
+      "requiresWordIds": [],
+      "groupId": "everyday-gestures-group-set-1"
+    },
+    {
+      "id": "unit-everyday-gestures-teach-set-2",
+      "kind": "teach",
+      "title": "哭、喊、低声说与点头分别看动作",
+      "prompt": "独立图卡明确孩子正在哭、男人正在喊。另一动作练习准备低声说名字；本角色回应卡约定点头说“是”、摇头说“不”，不把手势含义泛化到所有文化场景。",
+      "requiresWordIds": [],
+      "groupId": "everyday-gestures-group-set-2"
+    },
+    {
+      "id": "unit-everyday-gestures-teach-set-3",
+      "kind": "teach",
+      "title": "选择吃喝和回应方式，动作仍待执行",
+      "prompt": "可计划吃蛋糕或喝水；另一个独立地图询问可计划用点头说是或摇头说不。样品地图也可触摸练习，但所有下一步动作都尚未发生。完整计划句先展示。",
+      "requiresWordIds": [],
+      "groupId": "everyday-gestures-group-set-3"
+    },
+    {
+      "id": "unit-everyday-gestures-recognize-eat-drink",
+      "kind": "recognize",
+      "title": "读准备吃蛋糕与喝水",
+      "prompt": "示范卡分别给将来吃蛋糕和喝水的计划。",
+      "requiresWordIds": ["word-i", "word-eat", "word-cake", "word-drink", "word-water"],
+      "speaker": "虚拟动作计划者",
+      "line": "I will eat the cake. I will drink water.",
+      "lineTranslation": "我会吃蛋糕。我会喝水。",
+      "options": [
+        {
+          "id": "everyday-gestures-recognize-eat-drink-right",
+          "english": "I will eat the cake. I will drink water.",
+          "translation": "我会吃蛋糕。我会喝水。",
+          "wordIds": ["word-i", "word-eat", "word-cake", "word-drink", "word-water"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-gestures-recognize-eat-drink-other",
+          "english": "I ate the cake. I drank water.",
+          "translation": "我吃过蛋糕。我喝过水。",
+          "wordIds": ["word-i", "word-eat", "word-cake", "word-drink", "word-water"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-recognize-smile-laugh",
+      "kind": "recognize",
+      "title": "微笑与正在笑各有明确图",
+      "prompt": "图A是Jo正在微笑，图B是Mei正在笑。",
+      "requiresWordIds": ["word-smile", "word-laugh"],
+      "speaker": "情境卡",
+      "line": "Jo is smiling. Mei is laughing.",
+      "lineTranslation": "Jo正在微笑。Mei正在笑。",
+      "options": [
+        {
+          "id": "everyday-gestures-recognize-smile-laugh-right",
+          "english": "Jo is smiling. Mei is laughing.",
+          "translation": "Jo正在微笑。Mei正在笑。",
+          "wordIds": ["word-smile", "word-laugh"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-gestures-recognize-smile-laugh-other",
+          "english": "Jo is laughing. Mei is smiling.",
+          "translation": "Jo正在笑。Mei正在微笑。",
+          "wordIds": ["word-laugh", "word-smile"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-recognize-cry-shout",
+      "kind": "recognize",
+      "title": "按文字标签读哭与喊",
+      "prompt": "独立图明确孩子正在哭，男人正在喊；没有给他们的原因。",
+      "requiresWordIds": ["word-child", "word-cry", "word-man", "word-shout"],
+      "speaker": "情境卡",
+      "line": "A child is crying. A man is shouting.",
+      "lineTranslation": "一个孩子正在哭。一个男人正在喊。",
+      "options": [
+        {
+          "id": "everyday-gestures-recognize-cry-shout-right",
+          "english": "A child is crying. A man is shouting.",
+          "translation": "一个孩子正在哭。一个男人正在喊。",
+          "wordIds": ["word-child", "word-cry", "word-man", "word-shout"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-gestures-recognize-cry-shout-other",
+          "english": "A child is shouting. A man is crying.",
+          "translation": "一个孩子正在喊。一个男人正在哭。",
+          "wordIds": ["word-child", "word-shout", "word-man", "word-cry"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-recognize-whisper-nod",
+      "kind": "recognize",
+      "title": "低声说名字，点头表示是",
+      "prompt": "角色动作卡准备低声说名字，并点头表达“是”。",
+      "requiresWordIds": [
+        "word-i",
+        "word-whisper",
+        "word-name",
+        "word-nod",
+        "word-yes",
+        "word-shout",
+        "word-no"
+      ],
+      "speaker": "虚拟动作计划者",
+      "line": "I will whisper the name. I will nod to say yes.",
+      "lineTranslation": "我会低声说名字。我会点头说“是”。",
+      "options": [
+        {
+          "id": "everyday-gestures-recognize-whisper-nod-right",
+          "english": "I will whisper the name. I will nod to say yes.",
+          "translation": "我会低声说名字。我会点头说“是”。",
+          "wordIds": ["word-i", "word-whisper", "word-name", "word-nod", "word-yes"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-gestures-recognize-whisper-nod-other",
+          "english": "I will shout the name. I will nod to say no.",
+          "translation": "我会大声喊名字。我会点头说“不”。",
+          "wordIds": ["word-i", "word-shout", "word-name", "word-nod", "word-no"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-recognize-shake-touch",
+      "kind": "recognize",
+      "title": "保留摇头说不和触摸样品图",
+      "prompt": "本角色卡约定摇头说“不”，并准备触摸样品地图。",
+      "requiresWordIds": [
+        "word-i",
+        "word-shake",
+        "word-head",
+        "word-no",
+        "word-touch",
+        "word-sample",
+        "word-map",
+        "word-yes"
+      ],
+      "speaker": "虚拟动作计划者",
+      "line": "I will shake my head to say no. I will touch the sample map.",
+      "lineTranslation": "我会摇头表示“不”，并触摸样品地图。",
+      "options": [
+        {
+          "id": "everyday-gestures-recognize-shake-touch-right",
+          "english": "I will shake my head to say no. I will touch the sample map.",
+          "translation": "我会摇头表示“不”，并触摸样品地图。",
+          "wordIds": [
+            "word-i",
+            "word-shake",
+            "word-head",
+            "word-no",
+            "word-touch",
+            "word-sample",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-gestures-recognize-shake-touch-other",
+          "english": "I will shake my head to say yes. I will touch the sample map.",
+          "translation": "我会摇头表示“是”，并触摸样品地图。",
+          "wordIds": [
+            "word-i",
+            "word-shake",
+            "word-head",
+            "word-yes",
+            "word-touch",
+            "word-sample",
+            "word-map"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-order-whisper",
+      "kind": "order",
+      "title": "拼出低声说名字的计划",
+      "prompt": "这句保留低声，不改成喊出；尚未执行。",
+      "requiresWordIds": ["word-i", "word-whisper", "word-name"],
+      "speaker": "你",
+      "tokens": ["I", "will", "whisper", "the", "name."],
+      "options": [
+        {
+          "id": "everyday-gestures-order-whisper-right",
+          "english": "I will whisper the name.",
+          "translation": "我会低声说名字。",
+          "wordIds": ["word-i", "word-whisper", "word-name"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-choose-refreshment",
+      "kind": "choice",
+      "title": "选点心角色的下一步计划",
+      "prompt": "桌上已有给定蛋糕与水，选计划吃蛋糕或喝水。",
+      "requiresWordIds": ["word-i", "word-eat", "word-cake", "word-drink", "word-water"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-gestures-choose-refreshment-eat",
+          "english": "I will eat the cake.",
+          "translation": "我会吃这块蛋糕。",
+          "wordIds": ["word-i", "word-eat", "word-cake"],
+          "acceptable": true,
+          "feedback": "你选择了计划吃蛋糕，后面会沿用这个选择。",
+          "effects": { "refreshment-plan": "eat" }
+        },
+        {
+          "id": "everyday-gestures-choose-refreshment-drink",
+          "english": "I will drink water.",
+          "translation": "我会喝水。",
+          "wordIds": ["word-i", "word-drink", "word-water"],
+          "acceptable": true,
+          "feedback": "你选择了计划喝水，后面会沿用这个选择。",
+          "effects": { "refreshment-plan": "drink" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-express-refreshment",
+      "kind": "express",
+      "title": "把吃或喝保留为计划",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": ["word-i", "word-eat", "word-cake", "word-drink", "word-water"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "refreshment-plan": "eat" },
+          "options": [
+            {
+              "id": "everyday-gestures-refreshment-eat",
+              "english": "I will eat the cake.",
+              "translation": "我会吃这块蛋糕。",
+              "wordIds": ["word-i", "word-eat", "word-cake"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I will eat the cake.", "I am going to eat the cake.", "I plan to eat the cake."]
+            }
+          ]
+        },
+        {
+          "when": { "refreshment-plan": "drink" },
+          "options": [
+            {
+              "id": "everyday-gestures-refreshment-drink",
+              "english": "I will drink water.",
+              "translation": "我会喝水。",
+              "wordIds": ["word-i", "word-drink", "word-water"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I will drink water.", "I am going to drink water.", "I plan to drink water."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-choose-response",
+      "kind": "choice",
+      "title": "选独立地图问题的回应计划",
+      "prompt": "虚拟朋友问是否想要地图。本角色约定点头说是，摇头说不，两种回应都可选择。",
+      "requiresWordIds": ["word-i", "word-nod", "word-yes", "word-shake", "word-head", "word-no"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-gestures-choose-response-yes",
+          "english": "I will nod to say yes.",
+          "translation": "我会点头表示“是”。",
+          "wordIds": ["word-i", "word-nod", "word-yes"],
+          "acceptable": true,
+          "feedback": "你选择了计划点头说是，后面会沿用这个选择。",
+          "effects": { "response-plan": "yes" }
+        },
+        {
+          "id": "everyday-gestures-choose-response-no",
+          "english": "I will shake my head to say no.",
+          "translation": "我会摇头表示“不”。",
+          "wordIds": ["word-i", "word-shake", "word-head", "word-no"],
+          "acceptable": true,
+          "feedback": "你选择了计划摇头说不，后面会沿用这个选择。",
+          "effects": { "response-plan": "no" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-express-response",
+      "kind": "express",
+      "title": "保留头部动作与是或不的本次含义",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": ["word-i", "word-nod", "word-yes", "word-shake", "word-head", "word-no"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "response-plan": "yes" },
+          "options": [
+            {
+              "id": "everyday-gestures-response-yes",
+              "english": "I will nod to say yes.",
+              "translation": "我会点头表示“是”。",
+              "wordIds": ["word-i", "word-nod", "word-yes"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will nod to say yes.",
+                "I am going to nod to say yes.",
+                "I plan to nod to say yes."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "response-plan": "no" },
+          "options": [
+            {
+              "id": "everyday-gestures-response-no",
+              "english": "I will shake my head to say no.",
+              "translation": "我会摇头表示“不”。",
+              "wordIds": ["word-i", "word-shake", "word-head", "word-no"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will shake my head to say no.",
+                "I am going to shake my head to say no.",
+                "I plan to shake my head to say no."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-gestures-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "refreshment-plan": "eat", "response-plan": "yes" },
+          "prompt": "这次你计划吃给定蛋糕，对独立地图问题计划点头说是。动作和回应都尚未执行，没有点心服务或拿到地图的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-gestures-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-gestures-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "refreshment-plan": "eat", "response-plan": "no" },
+          "prompt": "这次你计划吃给定蛋糕，对独立地图问题计划摇头说不。动作和回应都尚未执行，没有点心服务或拿到地图的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-gestures-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-gestures-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "refreshment-plan": "drink", "response-plan": "yes" },
+          "prompt": "这次你计划喝水，对独立地图问题计划点头说是。动作和回应都尚未执行，没有点心服务或拿到地图的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-gestures-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-gestures-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "refreshment-plan": "drink", "response-plan": "no" },
+          "prompt": "这次你计划喝水，对独立地图问题计划摇头说不。动作和回应都尚未执行，没有点心服务或拿到地图的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-gestures-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-gestures-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构动作和表情卡中认识吃、喝、笑、哭、喊与低声说，再选择吃蛋糕或喝水的计划，以及本练习点头说是或摇头说不的计划。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 168,
+    "theme": "communication"
+  }
+}

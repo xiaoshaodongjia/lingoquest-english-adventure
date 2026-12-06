@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-communication-help",
+  "type": "teaching",
+  "title": "请对方再说一遍，接着问答",
+  "description": "在模拟信息中心请对方重复或说慢一点，再问一个问题或回答地点。请求后给出短句文字回复，方便接着沟通。",
+  "contextDefaults": { "request": null, "next": null },
+  "words": [
+    {
+      "id": "word-say",
+      "english": "say",
+      "translation": "说；说出",
+      "example": "Please say that again.",
+      "exampleTranslation": "请再说一遍。"
+    },
+    {
+      "id": "word-speak",
+      "english": "speak",
+      "translation": "说话；讲（语言）",
+      "example": "Could you speak slowly, please? Please speak more slowly. Would you mind speaking a little slower?",
+      "exampleTranslation": "可以请你说慢一点吗？ 请说得更慢一点。 可以说得稍慢一点吗？"
+    },
+    {
+      "id": "word-tell",
+      "english": "tell",
+      "translation": "告诉；讲述",
+      "example": "Please tell me where the information center is.",
+      "exampleTranslation": "请告诉我信息中心在哪里。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-answer",
+      "english": "answer",
+      "translation": "回答；答案",
+      "example": "They answer the question. The information center is near the entrance. It's near the entrance. You can find the information center near the entrance.",
+      "exampleTranslation": "他们回答这个问题。 信息中心在入口附近。 它在入口附近。 你可以在入口附近找到信息中心。"
+    },
+    {
+      "id": "word-repeat",
+      "english": "repeat",
+      "translation": "重复；再说一遍",
+      "example": "Please repeat that. Could you say that again, please? Would you mind saying that again?",
+      "exampleTranslation": "请重复一下。 可以请你再说一遍吗？ 可以再说一遍吗？"
+    },
+    {
+      "id": "word-slow",
+      "english": "slow",
+      "translation": "慢的；slowly 表示慢慢地",
+      "example": "Speak slowly, not fast.",
+      "exampleTranslation": "慢慢说，不要说得快。slow 是形容词，本课说话请求用 slowly。"
+    },
+    {
+      "id": "word-fast",
+      "english": "fast",
+      "translation": "快的；快速地",
+      "example": "Speak slowly, not fast.",
+      "exampleTranslation": "慢慢说，不要说得快。fast 可描述说话速度。"
+    },
+    {
+      "id": "word-again",
+      "english": "again",
+      "translation": "再一次；又",
+      "example": "Please say that again.",
+      "exampleTranslation": "请再说一遍。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Please help me with this question.",
+      "exampleTranslation": "请帮我解决这个问题。"
+    },
+    {
+      "id": "word-information",
+      "english": "information",
+      "translation": "信息",
+      "example": "The information center is near the entrance.",
+      "exampleTranslation": "信息中心在入口附近。"
+    },
+    {
+      "id": "word-center",
+      "english": "center",
+      "translation": "中心",
+      "example": "The information center is near the entrance.",
+      "exampleTranslation": "信息中心在入口附近。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the information center?",
+      "exampleTranslation": "信息中心在哪里？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please say that again.",
+      "exampleTranslation": "请再说一遍。"
+    },
+    {
+      "id": "word-understand",
+      "english": "understand",
+      "translation": "理解；明白",
+      "example": "I understand the answer now.",
+      "exampleTranslation": "现在我明白这个回答了。"
+    },
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The information center is near the entrance.",
+      "exampleTranslation": "信息中心在入口附近。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The information center is near the entrance.",
+      "exampleTranslation": "信息中心在入口附近。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "communication-help-group-request",
+      "title": "重复和速度请求",
+      "wordIds": [
+        "word-say",
+        "word-speak",
+        "word-repeat",
+        "word-slow",
+        "word-fast",
+        "word-again",
+        "word-please",
+        "word-information",
+        "word-center",
+        "word-entrance",
+        "word-near"
+      ]
+    },
+    {
+      "id": "communication-help-group-exchange",
+      "title": "接住短句回复，再问或答",
+      "wordIds": ["word-tell", "word-ask", "word-answer", "word-help", "word-where", "word-understand"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "request",
+      "title": "沟通请求",
+      "values": { "repeat": "请求再说一遍", "slower": "请求说慢一点" }
+    },
+    {
+      "key": "next",
+      "title": "接着沟通",
+      "values": { "ask": "询问信息中心的位置", "answer": "回答信息中心的位置" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-communication-help-teach-request",
+      "kind": "teach",
+      "title": "重复和速度请求",
+      "prompt": "对方刚说了信息中心的位置。say that again 和 repeat that 都是请再说一遍；speak slowly 是请说慢一点。slow 是形容词，slowly 修饰说话；fast 也可以修饰速度。先读完整请求和给定地点。",
+      "requiresWordIds": [],
+      "groupId": "communication-help-group-request"
+    },
+    {
+      "id": "unit-communication-help-recognize-speed",
+      "kind": "recognize",
+      "title": "听懂速度请求",
+      "prompt": "对方需要慢慢说，选择对应请求。",
+      "requiresWordIds": ["word-speak", "word-slow", "word-fast", "word-say", "word-again", "word-please"],
+      "speaker": "游客",
+      "line": "Speak slowly, not fast.",
+      "lineTranslation": "慢慢说，不要说得快。",
+      "options": [
+        {
+          "id": "communication-help-speed-slow",
+          "english": "Speak slowly, not fast.",
+          "translation": "慢慢说，不要说得快。",
+          "wordIds": ["word-speak", "word-slow", "word-fast"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "communication-help-speed-repeat",
+          "english": "Please say that again.",
+          "translation": "请再说一遍。",
+          "wordIds": ["word-say", "word-again", "word-please"],
+          "acceptable": false,
+          "feedback": "再说一遍是另一种请求，本页说的是速度。"
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-help-choose-request",
+      "kind": "choice",
+      "title": "选择这次沟通请求",
+      "prompt": "可以请求重复，也可以请求慢一点，后续会沿用本次选择。",
+      "requiresWordIds": ["word-say", "word-again", "word-repeat", "word-speak", "word-slow"],
+      "options": [
+        {
+          "id": "communication-help-request-repeat",
+          "english": "Please say that again.",
+          "translation": "请再说一遍。",
+          "wordIds": ["word-say", "word-again", "word-repeat"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "request": "repeat" }
+        },
+        {
+          "id": "communication-help-request-slower",
+          "english": "Please speak slowly.",
+          "translation": "请说慢一点。",
+          "wordIds": ["word-speak", "word-slow"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "request": "slower" }
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-help-express-request",
+      "kind": "express",
+      "title": "礼貌地提出请求",
+      "prompt": "按你选的方式请对方继续。",
+      "requiresWordIds": ["word-say", "word-repeat", "word-again", "word-please", "word-speak", "word-slow"],
+      "cases": [
+        {
+          "when": { "request": "repeat" },
+          "line": "The information center is near the entrance.",
+          "lineTranslation": "信息中心在入口附近。",
+          "prompt": "你选了重复，请对方再说一遍。",
+          "options": [
+            {
+              "id": "communication-help-request-repeat",
+              "english": "Could you say that again, please?",
+              "translation": "可以请你再说一遍吗？",
+              "wordIds": ["word-say", "word-repeat", "word-again", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了本次沟通请求，下一页会给出文字回复。",
+              "accepted": [
+                "Could you say that again, please?",
+                "Please repeat that.",
+                "Would you mind saying that again?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "request": "slower" },
+          "line": "The information center is near the entrance.",
+          "lineTranslation": "信息中心在入口附近。",
+          "prompt": "你选了速度请求，请对方说慢一点。",
+          "options": [
+            {
+              "id": "communication-help-request-slower",
+              "english": "Could you speak slowly, please?",
+              "translation": "可以请你说慢一点吗？",
+              "wordIds": ["word-speak", "word-slow", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了本次沟通请求，下一页会给出文字回复。",
+              "accepted": [
+                "Could you speak slowly, please?",
+                "Please speak more slowly.",
+                "Would you mind speaking a little slower?"
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "工作人员",
+      "clarification": {
+        "english": "Do you mean the information center?",
+        "translation": "你指的是信息中心吗？",
+        "reply": "Yes, the information center.",
+        "replyTranslation": "是的，信息中心。"
+      }
+    },
+    {
+      "id": "unit-communication-help-teach-exchange",
+      "kind": "teach",
+      "title": "接住短句回复，再问或答",
+      "prompt": "模拟工作人员回复：The information center is near the entrance. 信息中心在入口附近。回复也按短句展示，可以逐句确认。tell 是告诉；ask 是问；answer 是回答。",
+      "requiresWordIds": [],
+      "groupId": "communication-help-group-exchange"
+    },
+    {
+      "id": "unit-communication-help-order-tell",
+      "kind": "order",
+      "title": "请对方告诉你地点",
+      "prompt": "拼出前面已经读过的地点请求。",
+      "requiresWordIds": ["word-tell", "word-where", "word-information", "word-center"],
+      "tokens": ["Please", "tell", "me", "where", "the", "information", "center", "is."],
+      "options": [
+        {
+          "id": "communication-help-order-tell-right",
+          "english": "Please tell me where the information center is.",
+          "translation": "请告诉我信息中心在哪里。",
+          "wordIds": ["word-tell", "word-where", "word-information", "word-center"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-communication-help-recognize-question",
+      "kind": "recognize",
+      "title": "分清问和答：问题",
+      "prompt": "Where is the information center? 是问题，选择本次说话人的行动。",
+      "requiresWordIds": ["word-ask", "word-answer"],
+      "speaker": "游客",
+      "line": "Where is the information center?",
+      "lineTranslation": "信息中心在哪里？",
+      "options": [
+        {
+          "id": "communication-help-action-ask",
+          "english": "They ask a question.",
+          "translation": "他们问一个问题。",
+          "wordIds": ["word-ask"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "communication-help-action-answer-wrong",
+          "english": "They answer the question.",
+          "translation": "他们回答这个问题。",
+          "wordIds": ["word-answer"],
+          "acceptable": false,
+          "feedback": "这一页提出问题，还没有回答地点。"
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-help-recognize-answer",
+      "kind": "recognize",
+      "title": "分清问和答：回答",
+      "prompt": "工作人员已经给出地点，选择本次行动。",
+      "requiresWordIds": ["word-answer", "word-ask"],
+      "speaker": "工作人员",
+      "line": "The information center is near the entrance.",
+      "lineTranslation": "信息中心在入口附近。",
+      "options": [
+        {
+          "id": "communication-help-action-answer",
+          "english": "They answer the question.",
+          "translation": "他们回答这个问题。",
+          "wordIds": ["word-answer"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "communication-help-action-ask-wrong",
+          "english": "They ask a question.",
+          "translation": "他们问一个问题。",
+          "wordIds": ["word-ask"],
+          "acceptable": false,
+          "feedback": "这一页给出了地点，是回答。"
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-help-choose-next",
+      "kind": "choice",
+      "title": "选一次问答练习",
+      "prompt": "先前工作人员已给出地点；现在练习自己再问一次，或把地点告诉同伴。",
+      "requiresWordIds": ["word-ask", "word-answer"],
+      "options": [
+        {
+          "id": "communication-help-next-ask",
+          "english": "I'd like to ask a question.",
+          "translation": "我想问一个问题。",
+          "wordIds": ["word-ask"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "next": "ask" }
+        },
+        {
+          "id": "communication-help-next-answer",
+          "english": "I'd like to answer.",
+          "translation": "我想回答。",
+          "wordIds": ["word-answer"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "next": "answer" }
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-help-express-next",
+      "kind": "express",
+      "title": "继续这次问答",
+      "prompt": "按刚才选择询问，或把给定地点告诉同伴。",
+      "requiresWordIds": [
+        "word-ask",
+        "word-tell",
+        "word-where",
+        "word-information",
+        "word-center",
+        "word-answer",
+        "word-near",
+        "word-entrance"
+      ],
+      "cases": [
+        {
+          "when": { "next": "ask" },
+          "prompt": "你选了询问，请问信息中心在哪里。",
+          "options": [
+            {
+              "id": "communication-help-next-ask",
+              "english": "I'd like to ask a question. Where is the information center?",
+              "translation": "我想问一个问题。信息中心在哪里？",
+              "wordIds": ["word-ask", "word-tell", "word-where", "word-information", "word-center"],
+              "acceptable": true,
+              "feedback": "你提出了地点问题。",
+              "accepted": [
+                "I'd like to ask a question. Where is the information center?",
+                "Could you tell me where the information center is?",
+                "Where can I find the information center, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "next": "answer" },
+          "prompt": "你选了回答，请把给定的位置告诉同伴。",
+          "options": [
+            {
+              "id": "communication-help-next-answer",
+              "english": "The information center is near the entrance.",
+              "translation": "信息中心在入口附近。",
+              "wordIds": ["word-answer", "word-information", "word-center", "word-near", "word-entrance"],
+              "acceptable": true,
+              "feedback": "你用给定信息回答了地点。",
+              "accepted": [
+                "The information center is near the entrance.",
+                "It's near the entrance.",
+                "You can find the information center near the entrance."
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-communication-help-review",
+      "kind": "review",
+      "title": "回顾本次沟通",
+      "prompt": "按本次实际选择回顾词句。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "request": "repeat", "next": "ask" },
+          "prompt": "这次你请求再说一遍，读到信息中心在入口附近的文字回复；接着练习了地点询问。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-help-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-help-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "request": "repeat", "next": "answer" },
+          "prompt": "这次你请求再说一遍，读到信息中心在入口附近的文字回复；接着把给定地点告诉了同伴。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-help-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-help-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "request": "slower", "next": "ask" },
+          "prompt": "这次你请求说慢一点，读到信息中心在入口附近的文字回复；接着练习了地点询问。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-help-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-help-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "request": "slower", "next": "answer" },
+          "prompt": "这次你请求说慢一点，读到信息中心在入口附近的文字回复；接着把给定地点告诉了同伴。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-help-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-help-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟信息中心请对方重复或说慢一点，再问一个问题或回答地点。请求后给出短句文字回复，方便接着沟通。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 37,
+    "theme": "communication"
+  }
+}

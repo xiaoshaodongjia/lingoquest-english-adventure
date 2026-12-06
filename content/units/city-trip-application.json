@@ -1,0 +1,960 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-city-trip-application",
+  "type": "application",
+  "title": "去城市里看看，再带回一件东西",
+  "description": "在练习城市中选择公园或博物馆、公交或火车，核对票务与方向。小店的大码衬衫缺货，你按模拟价牌与预算选择袋子或小码衬衫，核对价格并选择付款方式，最后换到车站小店表达同一需求。",
+  "contextDefaults": {
+    "destination": null,
+    "vehicle": null,
+    "route": null,
+    "product": null,
+    "price": null,
+    "payment": null
+  },
+  "words": [
+    {
+      "id": "word-station",
+      "english": "station",
+      "translation": "车站",
+      "example": "Where is the station?",
+      "exampleTranslation": "车站在哪里？"
+    },
+    {
+      "id": "word-left",
+      "english": "left",
+      "translation": "左边；向左",
+      "example": "Turn left.",
+      "exampleTranslation": "向左转。"
+    },
+    {
+      "id": "word-right",
+      "english": "right",
+      "translation": "右边；正确的",
+      "example": "Turn right.",
+      "exampleTranslation": "向右转。"
+    },
+    {
+      "id": "word-straight",
+      "english": "straight",
+      "translation": "笔直的；径直地",
+      "example": "Go straight.",
+      "exampleTranslation": "一直往前走。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The station is near the hotel.",
+      "exampleTranslation": "车站在酒店附近。"
+    },
+    {
+      "id": "word-street",
+      "english": "street",
+      "translation": "街道",
+      "example": "The hotel is on this street.",
+      "exampleTranslation": "酒店在这条街上。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "Where is the park?",
+      "exampleTranslation": "公园在哪里？"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "Where is the museum?",
+      "exampleTranslation": "博物馆在哪里？"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "A ticket, please.",
+      "exampleTranslation": "请给我一张票。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "Where is the bus stop?",
+      "exampleTranslation": "公交车站在哪里？"
+    },
+    {
+      "id": "word-train",
+      "english": "train",
+      "translation": "火车",
+      "example": "Where is the train station?",
+      "exampleTranslation": "火车站在哪里？"
+    },
+    {
+      "id": "word-stop",
+      "english": "stop",
+      "translation": "站点；停下",
+      "example": "The bus stop is near the hotel.",
+      "exampleTranslation": "公交车站在酒店附近。"
+    },
+    {
+      "id": "word-platform",
+      "english": "platform",
+      "translation": "站台",
+      "example": "The train is at platform two.",
+      "exampleTranslation": "火车在二号站台。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "One ticket, please.",
+      "exampleTranslation": "请给我一张票。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Two tickets, please.",
+      "exampleTranslation": "请给我两张票。"
+    },
+    {
+      "id": "word-return",
+      "english": "return",
+      "translation": "返回；往返（return ticket）",
+      "example": "A return ticket, please.",
+      "exampleTranslation": "请给我一张往返票。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "The ticket is ten yuan.",
+      "exampleTranslation": "车票是十元。"
+    },
+    {
+      "id": "word-leave",
+      "english": "leave",
+      "translation": "离开；出发",
+      "example": "What time does the train leave?",
+      "exampleTranslation": "火车几点出发？"
+    },
+    {
+      "id": "word-shop",
+      "english": "shop",
+      "translation": "商店",
+      "example": "Where is the shop?",
+      "exampleTranslation": "商店在哪里？"
+    },
+    {
+      "id": "word-price",
+      "english": "price",
+      "translation": "价格",
+      "example": "What is the price?",
+      "exampleTranslation": "价格是多少？"
+    },
+    {
+      "id": "word-money",
+      "english": "money",
+      "translation": "钱",
+      "example": "I have enough money.",
+      "exampleTranslation": "我的钱够用。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "Can I have a bag, please?",
+      "exampleTranslation": "可以请你给我一个袋子吗？"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "I would like this shirt.",
+      "exampleTranslation": "我想要这件衬衫。"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "Breakfast starts at eight.",
+      "exampleTranslation": "早餐八点开始。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "Can I pay by card?",
+      "exampleTranslation": "我可以刷卡付款吗？"
+    },
+    {
+      "id": "word-cash",
+      "english": "cash",
+      "translation": "现金",
+      "example": "Can I pay in cash?",
+      "exampleTranslation": "我可以用现金付款吗？"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "A small shirt, please.",
+      "exampleTranslation": "请给我一件小码衬衫。"
+    },
+    {
+      "id": "word-large",
+      "english": "large",
+      "translation": "大的；大码的",
+      "example": "A large shirt, please.",
+      "exampleTranslation": "请给我一件大码衬衫。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks!",
+      "exampleTranslation": "谢谢！"
+    },
+    {
+      "id": "word-yes",
+      "english": "yes",
+      "translation": "是；好的",
+      "example": "Yes, that is right.",
+      "exampleTranslation": "是的，没错。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "trip-directions",
+      "title": "街道与方向",
+      "wordIds": [
+        "word-station",
+        "word-left",
+        "word-right",
+        "word-straight",
+        "word-near",
+        "word-street",
+        "word-yes"
+      ]
+    },
+    {
+      "id": "trip-destination",
+      "title": "目的地与交通",
+      "wordIds": ["word-park", "word-museum", "word-ticket", "word-bus", "word-train", "word-stop"]
+    },
+    {
+      "id": "trip-boarding",
+      "title": "票务与出发",
+      "wordIds": ["word-platform", "word-one", "word-two", "word-return", "word-ten", "word-leave"]
+    },
+    {
+      "id": "trip-shopping",
+      "title": "购物和价牌",
+      "wordIds": ["word-shop", "word-price", "word-money", "word-bag", "word-shirt", "word-eight"]
+    },
+    {
+      "id": "trip-payment",
+      "title": "尺寸与付款方式",
+      "wordIds": ["word-card", "word-cash", "word-small", "word-large", "word-please", "word-thanks"]
+    }
+  ],
+  "catalogue": {
+    "summary": "选交通、问清方向，再应对缺货与不同价牌。",
+    "icon": "compass",
+    "minutes": 15,
+    "order": 11,
+    "theme": "travel"
+  },
+  "resultFields": [
+    {
+      "key": "destination",
+      "title": "本次目的地",
+      "values": {
+        "park": "公园",
+        "museum": "博物馆"
+      }
+    },
+    {
+      "key": "vehicle",
+      "title": "选择的交通",
+      "values": {
+        "bus": "公交",
+        "train": "火车"
+      }
+    },
+    {
+      "key": "route",
+      "title": "问清后的方向",
+      "values": {
+        "left": "向左",
+        "right": "向右"
+      }
+    },
+    {
+      "key": "product",
+      "title": "本次选择的商品",
+      "values": {
+        "bag": "袋子",
+        "shirt": "小码衬衫"
+      }
+    },
+    {
+      "key": "price",
+      "title": "练习价牌",
+      "values": {
+        "8": "八元",
+        "10": "十元"
+      }
+    },
+    {
+      "key": "payment",
+      "title": "故事中的付款方式",
+      "values": {
+        "card": "刷卡",
+        "cash": "现金"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-city-trip-application-teach-1",
+      "kind": "teach",
+      "title": "街道与方向",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "trip-directions"
+    },
+    {
+      "id": "unit-city-trip-application-teach-2",
+      "kind": "teach",
+      "title": "目的地与交通",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "trip-destination"
+    },
+    {
+      "id": "unit-city-trip-application-teach-3",
+      "kind": "teach",
+      "title": "票务与出发",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "trip-boarding"
+    },
+    {
+      "id": "unit-city-trip-application-teach-4",
+      "kind": "teach",
+      "title": "购物和价牌",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "trip-shopping"
+    },
+    {
+      "id": "unit-city-trip-application-teach-5",
+      "kind": "teach",
+      "title": "尺寸与付款方式",
+      "prompt": "这是前面教学单元里出现过的词句。按小组回看，文字和例句一直可用；需要时可以点朗读。",
+      "requiresWordIds": [],
+      "groupId": "trip-payment"
+    },
+    {
+      "id": "unit-city-trip-application-destination",
+      "kind": "choice",
+      "title": "今天想去哪一个地方",
+      "prompt": "公园和博物馆都可以从这座练习城市的车站前往。选择今天想去的地方，后面的票务与方向会跟着变化。",
+      "requiresWordIds": ["word-park", "word-museum", "word-station", "word-please"],
+      "speaker": "城市向导丹",
+      "line": "Would you like to visit the park or the museum?",
+      "lineTranslation": "你想去公园还是博物馆？",
+      "options": [
+        {
+          "id": "trip-park",
+          "english": "The park, please.",
+          "translation": "请去公园。",
+          "wordIds": ["word-park", "word-please"],
+          "acceptable": true,
+          "feedback": "这次目的地选为公园。",
+          "effects": {
+            "destination": "park"
+          }
+        },
+        {
+          "id": "trip-museum",
+          "english": "The museum, please.",
+          "translation": "请去博物馆。",
+          "wordIds": ["word-museum", "word-please"],
+          "acceptable": true,
+          "feedback": "这次目的地选为博物馆。",
+          "effects": {
+            "destination": "museum"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-trip-application-vehicle",
+      "kind": "choice",
+      "title": "选择公交或火车",
+      "prompt": "这座练习城市的两种交通都能去刚选的目的地。选择自己想用的方式。",
+      "requiresWordIds": ["word-bus", "word-train", "word-please"],
+      "speaker": "城市向导丹",
+      "line": "You can go by bus or by train. Which would you like?",
+      "lineTranslation": "你可以坐公交或火车去。你想选哪一种？",
+      "options": [
+        {
+          "id": "trip-bus",
+          "english": "By bus, please.",
+          "translation": "请安排公交。",
+          "wordIds": ["word-bus", "word-please"],
+          "acceptable": true,
+          "feedback": "这次选择了公交；随后会核对相应的车票和站点。",
+          "effects": {
+            "vehicle": "bus"
+          }
+        },
+        {
+          "id": "trip-train",
+          "english": "By train, please.",
+          "translation": "请安排火车。",
+          "wordIds": ["word-train", "word-please"],
+          "acceptable": true,
+          "feedback": "这次选择了火车；随后会核对相应的车票和站台。",
+          "effects": {
+            "vehicle": "train"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-trip-application-ticket",
+      "kind": "express",
+      "title": "核对自己要的票",
+      "prompt": "用自己的说法核对与刚才目的地、交通方式一致的往返票。",
+      "requiresWordIds": [
+        "word-return",
+        "word-bus",
+        "word-train",
+        "word-ticket",
+        "word-park",
+        "word-museum",
+        "word-one",
+        "word-please",
+        "word-yes"
+      ],
+      "speaker": "售票员乔",
+      "cases": [
+        {
+          "when": {
+            "vehicle": "bus",
+            "destination": "park"
+          },
+          "prompt": "向售票员确认一张去公园的公交往返票。",
+          "line": "One return bus ticket to the park. Is that right?",
+          "lineTranslation": "一张去公园的公交往返票，对吗？",
+          "options": [
+            {
+              "id": "trip-ticket-bus-park",
+              "english": "Yes, a return bus ticket to the park, please.",
+              "translation": "是的，请给我一张去公园的公交往返票。",
+              "wordIds": ["word-return", "word-bus", "word-ticket", "word-park", "word-please", "word-yes"],
+              "acceptable": true,
+              "feedback": "你核对过这次选择的公交和公园票务表达。",
+              "accepted": [
+                "Yes, a return bus ticket to the park, please.",
+                "Yes, that's right.",
+                "Yes, that is right.",
+                "Yes, please.",
+                "A return bus ticket to the park, please.",
+                "One return bus ticket to the park, please.",
+                "Can I have a return bus ticket to the park, please?",
+                "I would like a return bus ticket to the park, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "bus",
+            "destination": "museum"
+          },
+          "prompt": "向售票员确认一张去博物馆的公交往返票。",
+          "line": "One return bus ticket to the museum. Is that right?",
+          "lineTranslation": "一张去博物馆的公交往返票，对吗？",
+          "options": [
+            {
+              "id": "trip-ticket-bus-museum",
+              "english": "Yes, a return bus ticket to the museum, please.",
+              "translation": "是的，请给我一张去博物馆的公交往返票。",
+              "wordIds": ["word-return", "word-bus", "word-ticket", "word-museum", "word-please", "word-yes"],
+              "acceptable": true,
+              "feedback": "你核对过这次选择的公交和博物馆票务表达。",
+              "accepted": [
+                "Yes, a return bus ticket to the museum, please.",
+                "Yes, that's right.",
+                "Yes, that is right.",
+                "Yes, please.",
+                "A return bus ticket to the museum, please.",
+                "One return bus ticket to the museum, please.",
+                "Can I have a return bus ticket to the museum, please?",
+                "I would like a return bus ticket to the museum, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "train",
+            "destination": "park"
+          },
+          "prompt": "向售票员确认一张去公园的火车往返票。",
+          "line": "One return train ticket to the park. Is that right?",
+          "lineTranslation": "一张去公园的火车往返票，对吗？",
+          "options": [
+            {
+              "id": "trip-ticket-train-park",
+              "english": "Yes, a return train ticket to the park, please.",
+              "translation": "是的，请给我一张去公园的火车往返票。",
+              "wordIds": ["word-return", "word-train", "word-ticket", "word-park", "word-please", "word-yes"],
+              "acceptable": true,
+              "feedback": "你核对过这次选择的火车和公园票务表达。",
+              "accepted": [
+                "Yes, a return train ticket to the park, please.",
+                "Yes, that's right.",
+                "Yes, that is right.",
+                "Yes, please.",
+                "A return train ticket to the park, please.",
+                "One return train ticket to the park, please.",
+                "Can I have a return train ticket to the park, please?",
+                "I would like a return train ticket to the park, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "train",
+            "destination": "museum"
+          },
+          "prompt": "向售票员确认一张去博物馆的火车往返票。",
+          "line": "One return train ticket to the museum. Is that right?",
+          "lineTranslation": "一张去博物馆的火车往返票，对吗？",
+          "options": [
+            {
+              "id": "trip-ticket-train-museum",
+              "english": "Yes, a return train ticket to the museum, please.",
+              "translation": "是的，请给我一张去博物馆的火车往返票。",
+              "wordIds": [
+                "word-return",
+                "word-train",
+                "word-ticket",
+                "word-museum",
+                "word-please",
+                "word-yes"
+              ],
+              "acceptable": true,
+              "feedback": "你核对过这次选择的火车和博物馆票务表达。",
+              "accepted": [
+                "Yes, a return train ticket to the museum, please.",
+                "Yes, that's right.",
+                "Yes, that is right.",
+                "Yes, please.",
+                "A return train ticket to the museum, please.",
+                "One return train ticket to the museum, please.",
+                "Can I have a return train ticket to the museum, please?",
+                "I would like a return train ticket to the museum, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "return ticket 是往返票。ticket 和 tickets 只按一个基本词登记；这次故事只要一张票。 核对信息时，Yes, that is right 表示“是的，没错”；这里的 right 表示正确。"
+    },
+    {
+      "id": "unit-city-trip-application-route",
+      "kind": "choice",
+      "title": "问清楚，再到相应站点",
+      "prompt": "路线跟着你选的目的地与交通变化。需要时可以请求再说一遍。",
+      "requiresWordIds": [
+        "word-park",
+        "word-museum",
+        "word-platform",
+        "word-bus",
+        "word-stop",
+        "word-one",
+        "word-two",
+        "word-left",
+        "word-right"
+      ],
+      "speaker": "城市向导丹",
+      "cases": [
+        {
+          "when": {
+            "vehicle": "bus",
+            "destination": "park"
+          },
+          "prompt": "接住站台或站点与方向信息，选出这次正确的下一步。",
+          "line": "For the park, use bus stop one. Turn left.",
+          "lineTranslation": "去公园，到一号公交站点，向左转。",
+          "options": [
+            {
+              "id": "trip-route-bus-park",
+              "english": "Stop one. Turn left.",
+              "translation": "一号站点。向左转。",
+              "wordIds": ["word-stop", "word-one", "word-left"],
+              "acceptable": true,
+              "feedback": "你问清了这次的站点与向左的路线。",
+              "effects": {
+                "route": "left"
+              }
+            },
+            {
+              "id": "trip-wrong-route-bus-park",
+              "english": "Turn right.",
+              "translation": "向右转。",
+              "wordIds": ["word-right"],
+              "acceptable": false,
+              "feedback": "这次对方说的是另一侧。可以用英语再问一遍，对照目标回应后继续。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "bus",
+            "destination": "museum"
+          },
+          "prompt": "接住站台或站点与方向信息，选出这次正确的下一步。",
+          "line": "For the museum, use bus stop two. Turn right.",
+          "lineTranslation": "去博物馆，到二号公交站点，向右转。",
+          "options": [
+            {
+              "id": "trip-route-bus-museum",
+              "english": "Stop two. Turn right.",
+              "translation": "二号站点。向右转。",
+              "wordIds": ["word-stop", "word-two", "word-right"],
+              "acceptable": true,
+              "feedback": "你问清了这次的站点与向右的路线。",
+              "effects": {
+                "route": "right"
+              }
+            },
+            {
+              "id": "trip-wrong-route-bus-museum",
+              "english": "Turn left.",
+              "translation": "向左转。",
+              "wordIds": ["word-left"],
+              "acceptable": false,
+              "feedback": "这次对方说的是另一侧。可以用英语再问一遍，对照目标回应后继续。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "train",
+            "destination": "park"
+          },
+          "prompt": "接住站台或站点与方向信息，选出这次正确的下一步。",
+          "line": "For the park, use platform one. Turn left.",
+          "lineTranslation": "去公园，到一号站台，向左转。",
+          "options": [
+            {
+              "id": "trip-route-train-park",
+              "english": "Platform one. Turn left.",
+              "translation": "一号站台。向左转。",
+              "wordIds": ["word-platform", "word-one", "word-left"],
+              "acceptable": true,
+              "feedback": "你问清了这次的站台与向左的路线。",
+              "effects": {
+                "route": "left"
+              }
+            },
+            {
+              "id": "trip-wrong-route-train-park",
+              "english": "Turn right.",
+              "translation": "向右转。",
+              "wordIds": ["word-right"],
+              "acceptable": false,
+              "feedback": "这次对方说的是另一侧。可以用英语再问一遍，对照目标回应后继续。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "train",
+            "destination": "museum"
+          },
+          "prompt": "接住站台或站点与方向信息，选出这次正确的下一步。",
+          "line": "For the museum, use platform two. Turn right.",
+          "lineTranslation": "去博物馆，到二号站台，向右转。",
+          "options": [
+            {
+              "id": "trip-route-train-museum",
+              "english": "Platform two. Turn right.",
+              "translation": "二号站台。向右转。",
+              "wordIds": ["word-platform", "word-two", "word-right"],
+              "acceptable": true,
+              "feedback": "你问清了这次的站台与向右的路线。",
+              "effects": {
+                "route": "right"
+              }
+            },
+            {
+              "id": "trip-wrong-route-train-museum",
+              "english": "Turn left.",
+              "translation": "向左转。",
+              "wordIds": ["word-left"],
+              "acceptable": false,
+              "feedback": "这次对方说的是另一侧。可以用英语再问一遍，对照目标回应后继续。"
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "For the park, turn left: bus stop one or train platform one. For the museum, turn right: bus stop two or train platform two.",
+        "replyTranslation": "去公园向左：一号公交站点或一号火车站台。去博物馆向右：二号公交站点或二号火车站台。"
+      }
+    },
+    {
+      "id": "unit-city-trip-application-product",
+      "kind": "choice",
+      "title": "大码衬衫缺货，换一个可用选择",
+      "prompt": "练习价牌为袋子八元、小码衬衫十元，模拟预算是十元。大码衬衫已卖完；两件可提供商品都在预算内，不需要计算。",
+      "requiresWordIds": [
+        "word-large",
+        "word-small",
+        "word-shirt",
+        "word-bag",
+        "word-eight",
+        "word-ten",
+        "word-price",
+        "word-money",
+        "word-please"
+      ],
+      "speaker": "店主本",
+      "line": "Large shirts are sold out. A small shirt is ten yuan. A bag is eight yuan.",
+      "lineTranslation": "大码衬衫卖完了。小码衬衫十元，袋子八元。",
+      "clarification": {
+        "english": "Can I have a small shirt?",
+        "translation": "我可以要小码衬衫吗？",
+        "reply": "Yes. Small shirts are available. The price is ten yuan.",
+        "replyTranslation": "可以。小码衬衫有货，价格是十元。"
+      },
+      "options": [
+        {
+          "id": "trip-buy-bag",
+          "english": "A bag, please.",
+          "translation": "请给我一个袋子。",
+          "wordIds": ["word-bag", "word-please"],
+          "acceptable": true,
+          "feedback": "本次商品选为袋子，对应练习价牌八元。",
+          "effects": {
+            "product": "bag",
+            "price": 8
+          }
+        },
+        {
+          "id": "trip-buy-shirt",
+          "english": "A small shirt, please.",
+          "translation": "请给我一件小码衬衫。",
+          "wordIds": ["word-small", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "本次商品选为小码衬衫，对应练习价牌十元。",
+          "effects": {
+            "product": "shirt",
+            "price": 10
+          }
+        },
+        {
+          "id": "trip-buy-large",
+          "english": "A large shirt, please.",
+          "translation": "请给我一件大码衬衫。",
+          "wordIds": ["word-large", "word-shirt", "word-please"],
+          "acceptable": false,
+          "feedback": "这家故事小店的大码衬衫已经卖完，可以换小码衬衫或袋子，也可以先问清楚。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-trip-application-price",
+      "kind": "express",
+      "title": "核对刚选商品的价格",
+      "prompt": "用一句自己的英语核对价牌。只根据已经显示的八元或十元，不安排算术题。",
+      "requiresWordIds": ["word-price", "word-eight", "word-ten", "word-bag", "word-shirt"],
+      "speaker": "店主本",
+      "cases": [
+        {
+          "when": {
+            "product": "bag"
+          },
+          "prompt": "你选了袋子。用一句自己的英语核对八元的价牌。",
+          "line": "The bag is eight yuan.",
+          "lineTranslation": "袋子八元。",
+          "options": [
+            {
+              "id": "trip-price-eight",
+              "english": "Is it eight yuan?",
+              "translation": "是八元吗？",
+              "wordIds": ["word-eight", "word-price"],
+              "acceptable": true,
+              "feedback": "你核对过这次袋子的八元价牌。",
+              "accepted": [
+                "Is it eight yuan?",
+                "Eight yuan, right?",
+                "Is the price eight yuan?",
+                "The bag is eight yuan, right?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "product": "shirt"
+          },
+          "prompt": "你选了小码衬衫。用一句自己的英语核对十元的价牌。",
+          "line": "The small shirt is ten yuan.",
+          "lineTranslation": "小码衬衫十元。",
+          "options": [
+            {
+              "id": "trip-price-ten",
+              "english": "Is it ten yuan?",
+              "translation": "是十元吗？",
+              "wordIds": ["word-ten", "word-price"],
+              "acceptable": true,
+              "feedback": "你核对过这次小码衬衫的十元价牌。",
+              "accepted": [
+                "Is it ten yuan?",
+                "Ten yuan, right?",
+                "Is the price ten yuan?",
+                "The shirt is ten yuan, right?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-trip-application-payment",
+      "kind": "choice",
+      "title": "选择故事中的付款方式",
+      "prompt": "小店在练习情境中支持刷卡和现金。选择一种方式即可，不需要任何真实银行卡或付款信息。",
+      "requiresWordIds": ["word-card", "word-cash", "word-money"],
+      "speaker": "店主本",
+      "line": "Would you like to pay by card or in cash?",
+      "lineTranslation": "你想刷卡还是用现金付款？",
+      "options": [
+        {
+          "id": "trip-pay-card",
+          "english": "By card, please.",
+          "translation": "请刷卡。",
+          "wordIds": ["word-card"],
+          "acceptable": true,
+          "feedback": "故事中的付款方式选择了刷卡。",
+          "effects": {
+            "payment": "card"
+          }
+        },
+        {
+          "id": "trip-pay-cash",
+          "english": "In cash, please.",
+          "translation": "请用现金。",
+          "wordIds": ["word-cash"],
+          "acceptable": true,
+          "feedback": "故事中的付款方式选择了现金。",
+          "effects": {
+            "payment": "cash"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-trip-application-transfer",
+      "kind": "express",
+      "title": "回到车站小店，再表达同一需求",
+      "prompt": "换到车站的小店，这里也提供相同商品。试着用另一种自然说法表达刚才的商品需求。",
+      "requiresWordIds": ["word-bag", "word-shirt", "word-small", "word-please"],
+      "speaker": "车站店员诺拉",
+      "line": "What would you like?",
+      "lineTranslation": "你想要什么？",
+      "cases": [
+        {
+          "when": {
+            "product": "bag"
+          },
+          "prompt": "你刚才选了袋子。在车站小店礼貌地请求一个袋子。",
+          "options": [
+            {
+              "id": "trip-transfer-bag",
+              "english": "Can I have a bag, please?",
+              "translation": "可以请你给我一个袋子吗？",
+              "wordIds": ["word-bag", "word-please"],
+              "acceptable": true,
+              "feedback": "你把袋子的请求用到了车站小店。",
+              "accepted": [
+                "Can I have a bag, please?",
+                "Could I have a bag, please?",
+                "A bag, please.",
+                "I would like a bag, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "product": "shirt"
+          },
+          "prompt": "你刚才选了小码衬衫。在车站小店礼貌地请求同样的尺码。",
+          "options": [
+            {
+              "id": "trip-transfer-shirt",
+              "english": "A small shirt, please.",
+              "translation": "请给我一件小码衬衫。",
+              "wordIds": ["word-small", "word-shirt", "word-please"],
+              "acceptable": true,
+              "feedback": "你把小码衬衫的请求用到了车站小店。",
+              "accepted": [
+                "A small shirt, please.",
+                "Can I have a small shirt, please?",
+                "Could I have a small shirt, please?",
+                "I would like a small shirt, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "表达同一个需求可以换说法。这里记录本次实际选择和表达路径，不把自查确认为语言能力分数。"
+    },
+    {
+      "id": "unit-city-trip-application-review",
+      "kind": "review",
+      "title": "带走这次城市小旅程",
+      "prompt": "回顾目的地、交通、问清的方向、商品、价牌和故事中的付款方式。选择你接下来想怎么练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "trip-review-ready",
+          "english": "愿意换条路线再试",
+          "translation": "自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你愿意再试一条不同路线。"
+        },
+        {
+          "id": "trip-review-again",
+          "english": "想回看方向或价牌表达",
+          "translation": "自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你想先回看表达；完成页可以重新打开。"
+        }
+      ]
+    }
+  ]
+}

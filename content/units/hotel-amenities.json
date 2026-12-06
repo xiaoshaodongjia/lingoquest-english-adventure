@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-hotel-amenities",
+  "type": "teaching",
+  "title": "认识房间用品，再请求毯子或枕头",
+  "description": "读虚构酒店用品卡，辨认温控、床上用品和洗漱用品，再请求毯子或枕头，并读明确给出的模拟送达回复。",
+  "contextDefaults": {
+    "item": null
+  },
+  "words": [
+    {
+      "id": "word-fan",
+      "english": "fan",
+      "translation": "风扇",
+      "example": "The room has a fan and heating.",
+      "exampleTranslation": "房间有风扇和供暖。"
+    },
+    {
+      "id": "word-heating",
+      "english": "heating",
+      "translation": "供暖；暖气",
+      "example": "The room has a fan and heating.",
+      "exampleTranslation": "房间有风扇和供暖。"
+    },
+    {
+      "id": "word-blanket",
+      "english": "blanket",
+      "translation": "毯子",
+      "example": "A blanket and a pillow are on the bed. I need a blanket. Can I have a blanket, please? Could I have a blanket, please? I'd like a blanket, please. May I have a blanket, please?",
+      "exampleTranslation": "床上有一条毯子和一个枕头。 我需要一条毯子。 可以请你给我一条毯子吗？ 可以请你给我一条毯子吗？ 可以请你给我一条毯子吗？ 可以请你给我一条毯子吗？"
+    },
+    {
+      "id": "word-pillow",
+      "english": "pillow",
+      "translation": "枕头",
+      "example": "A blanket and a pillow are on the bed. I need a pillow. Can I have a pillow, please? Could I have a pillow, please? I'd like a pillow, please. May I have a pillow, please?",
+      "exampleTranslation": "床上有一条毯子和一个枕头。 我需要一个枕头。 可以请你给我一个枕头吗？ 可以请你给我一个枕头吗？ 可以请你给我一个枕头吗？ 可以请你给我一个枕头吗？"
+    },
+    {
+      "id": "word-sheet",
+      "english": "sheet",
+      "translation": "床单",
+      "example": "The sheet covers the mattress. The sheet is on the mattress.",
+      "exampleTranslation": "床单盖在床垫上。 床单铺在床垫上。"
+    },
+    {
+      "id": "word-mattress",
+      "english": "mattress",
+      "translation": "床垫",
+      "example": "The sheet covers the mattress. The sheet is on the mattress.",
+      "exampleTranslation": "床单盖在床垫上。 床单铺在床垫上。"
+    },
+    {
+      "id": "word-soap",
+      "english": "soap",
+      "translation": "肥皂",
+      "example": "The bathroom has soap and shampoo.",
+      "exampleTranslation": "浴室有肥皂和洗发水。"
+    },
+    {
+      "id": "word-shampoo",
+      "english": "shampoo",
+      "translation": "洗发水",
+      "example": "The bathroom has soap and shampoo.",
+      "exampleTranslation": "浴室有肥皂和洗发水。"
+    },
+    {
+      "id": "word-toothpaste",
+      "english": "toothpaste",
+      "translation": "牙膏",
+      "example": "The toothpaste is on the toothbrush.",
+      "exampleTranslation": "牙膏在牙刷上。"
+    },
+    {
+      "id": "word-toothbrush",
+      "english": "toothbrush",
+      "translation": "牙刷",
+      "example": "The toothpaste is on the toothbrush.",
+      "exampleTranslation": "牙膏在牙刷上。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "The room has a fan and heating.",
+      "exampleTranslation": "房间有风扇和供暖。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The room has a fan and heating. The bathroom has soap and shampoo. Can I have a blanket, please? Can I have a pillow, please?",
+      "exampleTranslation": "房间有风扇和供暖。 浴室有肥皂和洗发水。 可以请你给我一条毯子吗？ 可以请你给我一个枕头吗？"
+    },
+    {
+      "id": "word-bed",
+      "english": "bed",
+      "translation": "床",
+      "example": "A blanket and a pillow are on the bed.",
+      "exampleTranslation": "床上有一条毯子和一个枕头。"
+    },
+    {
+      "id": "word-bathroom",
+      "english": "bathroom",
+      "translation": "浴室；卫生间",
+      "example": "The bathroom has soap and shampoo.",
+      "exampleTranslation": "浴室有肥皂和洗发水。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need a blanket. I need a pillow.",
+      "exampleTranslation": "我需要一条毯子。 我需要一个枕头。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a blanket, please? Can I have a pillow, please?",
+      "exampleTranslation": "可以请你给我一条毯子吗？ 可以请你给我一个枕头吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can I have a blanket, please? Can I have a pillow, please?",
+      "exampleTranslation": "可以请你给我一条毯子吗？ 可以请你给我一个枕头吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-hotel-amenities-1",
+      "title": "温控和床上用品",
+      "wordIds": ["word-fan", "word-heating", "word-blanket", "word-pillow", "word-sheet", "word-mattress"]
+    },
+    {
+      "id": "group-hotel-amenities-2",
+      "title": "床单床垫与洗漱用品",
+      "wordIds": ["word-soap", "word-shampoo", "word-toothpaste", "word-toothbrush", "word-room", "word-have"]
+    },
+    {
+      "id": "group-hotel-amenities-3",
+      "title": "请求并收到所选用品",
+      "wordIds": ["word-bed", "word-bathroom", "word-need", "word-can", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "item",
+      "title": "本次请求并收到的模拟用品",
+      "values": {
+        "blanket": "一条毯子",
+        "pillow": "一个枕头"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-hotel-amenities-teach-1",
+      "kind": "teach",
+      "title": "温控和床上用品",
+      "prompt": "用品名称来自虚构照片和清单；heating 是供暖，不用 a heating 来数一件用品。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-amenities-1"
+    },
+    {
+      "id": "unit-hotel-amenities-teach-2",
+      "kind": "teach",
+      "title": "床单床垫与洗漱用品",
+      "prompt": "sheet 指床单，mattress 指床垫；soap/shampoo/toothpaste 按用品物质义项使用。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-amenities-2"
+    },
+    {
+      "id": "unit-hotel-amenities-teach-3",
+      "kind": "teach",
+      "title": "请求并收到所选用品",
+      "prompt": "先看两种完整用品请求，只有明确给出用品回复后才写成收到。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-amenities-3"
+    },
+    {
+      "id": "unit-hotel-amenities-fan-heating",
+      "kind": "recognize",
+      "title": "读温控设施清单",
+      "prompt": "独立设备卡列明 Fan / Heating。请选择温控设施，不套用浴室用品卡。",
+      "requiresWordIds": ["word-room", "word-have", "word-fan", "word-heating", "word-soap", "word-shampoo"],
+      "speaker": "模拟资料卡",
+      "line": "The room has a fan and heating.",
+      "lineTranslation": "房间有风扇和供暖。",
+      "options": [
+        {
+          "id": "hotel-amenities-fan-heating-match",
+          "english": "The room has a fan and heating.",
+          "translation": "房间有风扇和供暖。",
+          "wordIds": ["word-room", "word-have", "word-fan", "word-heating"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：房间有风扇和供暖。"
+        },
+        {
+          "id": "hotel-amenities-fan-heating-other",
+          "english": "The room has soap and shampoo.",
+          "translation": "房间有肥皂和洗发水。",
+          "wordIds": ["word-room", "word-have", "word-soap", "word-shampoo"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“房间有风扇和供暖。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-blanket-pillow",
+      "kind": "recognize",
+      "title": "读床上的毯子与枕头",
+      "prompt": "图片给定床上放着一条毯子和一个枕头，选这两个用品。",
+      "requiresWordIds": [
+        "word-blanket",
+        "word-pillow",
+        "word-bed",
+        "word-soap",
+        "word-shampoo",
+        "word-bathroom"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "A blanket and a pillow are on the bed.",
+      "lineTranslation": "床上有一条毯子和一个枕头。",
+      "options": [
+        {
+          "id": "hotel-amenities-blanket-pillow-match",
+          "english": "A blanket and a pillow are on the bed.",
+          "translation": "床上有一条毯子和一个枕头。",
+          "wordIds": ["word-blanket", "word-pillow", "word-bed"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：床上有一条毯子和一个枕头。"
+        },
+        {
+          "id": "hotel-amenities-blanket-pillow-other",
+          "english": "Soap and shampoo are in the bathroom.",
+          "translation": "肥皂和洗发水在浴室里。",
+          "wordIds": ["word-soap", "word-shampoo", "word-bathroom"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“床上有一条毯子和一个枕头。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-sheet-mattress",
+      "kind": "recognize",
+      "title": "分清床单和床垫",
+      "prompt": "示意图直接把 Sheet 标在铺于 Mattress 上的床单处；二者不是同一个用品。",
+      "requiresWordIds": ["word-sheet", "word-mattress", "word-pillow"],
+      "speaker": "模拟资料卡",
+      "line": "The sheet covers the mattress.",
+      "lineTranslation": "床单盖在床垫上。",
+      "options": [
+        {
+          "id": "hotel-amenities-sheet-mattress-match",
+          "english": "The sheet covers the mattress.",
+          "translation": "床单盖在床垫上。",
+          "wordIds": ["word-sheet", "word-mattress"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：床单盖在床垫上。"
+        },
+        {
+          "id": "hotel-amenities-sheet-mattress-other",
+          "english": "The pillow covers the mattress.",
+          "translation": "枕头盖在床垫上。",
+          "wordIds": ["word-pillow", "word-mattress"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“床单盖在床垫上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-soap-shampoo",
+      "kind": "recognize",
+      "title": "读浴室的两种用品",
+      "prompt": "浴室清单给定 Soap / Shampoo。选择清单内容。",
+      "requiresWordIds": [
+        "word-bathroom",
+        "word-have",
+        "word-soap",
+        "word-shampoo",
+        "word-blanket",
+        "word-pillow"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The bathroom has soap and shampoo.",
+      "lineTranslation": "浴室有肥皂和洗发水。",
+      "options": [
+        {
+          "id": "hotel-amenities-soap-shampoo-match",
+          "english": "The bathroom has soap and shampoo.",
+          "translation": "浴室有肥皂和洗发水。",
+          "wordIds": ["word-bathroom", "word-have", "word-soap", "word-shampoo"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：浴室有肥皂和洗发水。"
+        },
+        {
+          "id": "hotel-amenities-soap-shampoo-other",
+          "english": "The bathroom has a blanket and a pillow.",
+          "translation": "浴室有毯子和枕头。",
+          "wordIds": ["word-bathroom", "word-have", "word-blanket", "word-pillow"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“浴室有肥皂和洗发水。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-toothpaste",
+      "kind": "recognize",
+      "title": "辨认牙膏和牙刷",
+      "prompt": "用品示例图画着牙膏挤在牙刷上。这里只读用品名称。",
+      "requiresWordIds": ["word-toothpaste", "word-toothbrush", "word-shampoo"],
+      "speaker": "模拟资料卡",
+      "line": "The toothpaste is on the toothbrush.",
+      "lineTranslation": "牙膏在牙刷上。",
+      "options": [
+        {
+          "id": "hotel-amenities-toothpaste-match",
+          "english": "The toothpaste is on the toothbrush.",
+          "translation": "牙膏在牙刷上。",
+          "wordIds": ["word-toothpaste", "word-toothbrush"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：牙膏在牙刷上。"
+        },
+        {
+          "id": "hotel-amenities-toothpaste-other",
+          "english": "The shampoo is on the toothbrush.",
+          "translation": "洗发水在牙刷上。",
+          "wordIds": ["word-shampoo", "word-toothbrush"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“牙膏在牙刷上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-order-sheet",
+      "kind": "order",
+      "title": "拼出床单与床垫的关系",
+      "prompt": "按先前示意图拼出完整句子。",
+      "requiresWordIds": ["word-sheet", "word-mattress"],
+      "tokens": ["The sheet", "is", "on the mattress"],
+      "options": [
+        {
+          "id": "hotel-amenities-order-sheet-sentence",
+          "english": "The sheet is on the mattress.",
+          "translation": "床单铺在床垫上。",
+          "wordIds": ["word-sheet", "word-mattress"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：床单铺在床垫上。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-choose-item",
+      "kind": "choice",
+      "title": "选择本次需要的床上用品",
+      "prompt": "模拟前台明确有一条备用毯子和一个备用枕头。选择一种需求；下一步自己请求后才读送达回复。",
+      "requiresWordIds": ["word-need", "word-blanket", "word-pillow"],
+      "speaker": "前台接待员",
+      "line": "Would you like a blanket or a pillow?",
+      "lineTranslation": "你想要一条毯子还是一个枕头？",
+      "clarification": {
+        "english": "Do you have a blanket and a pillow?",
+        "translation": "你们有毯子和枕头吗？",
+        "reply": "Yes. We have a spare blanket and a spare pillow for this exercise.",
+        "replyTranslation": "有，本练习有一条备用毯子和一个备用枕头。"
+      },
+      "options": [
+        {
+          "id": "hotel-amenities-choose-item-blanket",
+          "english": "I need a blanket.",
+          "translation": "我需要一条毯子。",
+          "wordIds": ["word-need", "word-blanket"],
+          "acceptable": true,
+          "feedback": "你选择了“毯子”，后续按这个真实选择表达。",
+          "effects": {
+            "item": "blanket"
+          }
+        },
+        {
+          "id": "hotel-amenities-choose-item-pillow",
+          "english": "I need a pillow.",
+          "translation": "我需要一个枕头。",
+          "wordIds": ["word-need", "word-pillow"],
+          "acceptable": true,
+          "feedback": "你选择了“枕头”，后续按这个真实选择表达。",
+          "effects": {
+            "item": "pillow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-express-item",
+      "kind": "express",
+      "title": "请求实际所选的用品",
+      "prompt": "按刚才实际选择向前台提出请求，反馈给明确模拟送达回复。",
+      "requiresWordIds": ["word-can", "word-have", "word-blanket", "word-please", "word-pillow"],
+      "speaker": "前台接待员",
+      "cases": [
+        {
+          "when": {
+            "item": "blanket"
+          },
+          "prompt": "你实际选择毯子。请礼貌请求这个用品。",
+          "line": "What would you like for your room?",
+          "lineTranslation": "你的房间需要什么？",
+          "options": [
+            {
+              "id": "hotel-amenities-express-item-blanket",
+              "english": "Can I have a blanket, please?",
+              "translation": "可以请你给我一条毯子吗？",
+              "wordIds": ["word-can", "word-have", "word-blanket", "word-please"],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“Here is a blanket for your room.”——这是给你房间的一条毯子。现在本模拟才确认给出你所选的用品。",
+              "accepted": [
+                "Could I have a blanket, please?",
+                "I'd like a blanket, please.",
+                "May I have a blanket, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "item": "pillow"
+          },
+          "prompt": "你实际选择枕头。请礼貌请求这个用品。",
+          "line": "What would you like for your room?",
+          "lineTranslation": "你的房间需要什么？",
+          "options": [
+            {
+              "id": "hotel-amenities-express-item-pillow",
+              "english": "Can I have a pillow, please?",
+              "translation": "可以请你给我一个枕头吗？",
+              "wordIds": ["word-can", "word-have", "word-pillow", "word-please"],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“Here is a pillow for your room.”——这是给你房间的一个枕头。现在本模拟才确认给出你所选的用品。",
+              "accepted": [
+                "Could I have a pillow, please?",
+                "I'd like a pillow, please.",
+                "May I have a pillow, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-amenities-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "item": "blanket"
+          },
+          "prompt": "你读了风扇、供暖、床上用品和洗漱用品。本次实际请求一条毯子；前台明确给出该用品。其他词卡只是独立示例，没有替你提出其他用品请求。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-amenities-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-amenities-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "item": "pillow"
+          },
+          "prompt": "你读了风扇、供暖、床上用品和洗漱用品。本次实际请求一个枕头；前台明确给出该用品。其他词卡只是独立示例，没有替你提出其他用品请求。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-amenities-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-amenities-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读虚构酒店用品卡，辨认温控、床上用品和洗漱用品，再请求毯子或枕头，并读明确给出的模拟送达回复。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 69,
+    "theme": "hotel"
+  }
+}

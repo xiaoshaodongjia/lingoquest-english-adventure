@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-arts-events",
+  "type": "teaching",
+  "title": "读文化场所和演出信息，再请求活动票",
+  "description": "用虚构文化活动卡认识展品、美术馆、剧院、影院、图书馆、音乐会、演出和节庆，再选择音乐会或节庆并请求模拟票。",
+  "contextDefaults": {
+    "event": null
+  },
+  "words": [
+    {
+      "id": "word-exhibit",
+      "english": "exhibit",
+      "translation": "展品",
+      "example": "The gallery has an exhibit.",
+      "exampleTranslation": "美术馆里有一件展品。"
+    },
+    {
+      "id": "word-theater",
+      "english": "theater",
+      "translation": "剧院",
+      "example": "The performance is at the theater.",
+      "exampleTranslation": "表演在剧院进行。"
+    },
+    {
+      "id": "word-cinema",
+      "english": "cinema",
+      "translation": "电影院",
+      "example": "The cinema is next to the library.",
+      "exampleTranslation": "电影院在图书馆旁。"
+    },
+    {
+      "id": "word-library",
+      "english": "library",
+      "translation": "图书馆",
+      "example": "The cinema is next to the library.",
+      "exampleTranslation": "电影院在图书馆旁。"
+    },
+    {
+      "id": "word-gallery",
+      "english": "gallery",
+      "translation": "美术馆；画廊",
+      "example": "The gallery has an exhibit.",
+      "exampleTranslation": "美术馆里有一件展品。"
+    },
+    {
+      "id": "word-concert",
+      "english": "concert",
+      "translation": "音乐会",
+      "example": "The concert is today's event. A concert ticket, please. Can I have a ticket for the concert, please? Could I have a ticket for the concert, please? I'd like a ticket for the concert, please. May I have a ticket for the concert, please?",
+      "exampleTranslation": "音乐会是今天的活动。 请给我一张音乐会票。 可以请你给我一张音乐会票吗？ 可以请你给我一张音乐会票吗？ 可以请你给我一张音乐会票吗？ 可以请你给我一张音乐会票吗？"
+    },
+    {
+      "id": "word-event",
+      "english": "event",
+      "translation": "活动",
+      "example": "The concert is today's event.",
+      "exampleTranslation": "音乐会是今天的活动。"
+    },
+    {
+      "id": "word-show",
+      "english": "show",
+      "translation": "演出；节目",
+      "example": "The show is part of the festival.",
+      "exampleTranslation": "这场演出是节庆活动的一部分。"
+    },
+    {
+      "id": "word-performance",
+      "english": "performance",
+      "translation": "表演",
+      "example": "The performance is at the theater.",
+      "exampleTranslation": "表演在剧院进行。"
+    },
+    {
+      "id": "word-festival",
+      "english": "festival",
+      "translation": "节庆活动；节日庆典",
+      "example": "The show is part of the festival. A festival ticket, please. Can I have a ticket for the festival, please? Could I have a ticket for the festival, please? I'd like a ticket for the festival, please. May I have a ticket for the festival, please?",
+      "exampleTranslation": "这场演出是节庆活动的一部分。 请给我一张节庆活动票。 可以请你给我一张节庆活动票吗？ 可以请你给我一张节庆活动票吗？ 可以请你给我一张节庆活动票吗？ 可以请你给我一张节庆活动票吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The gallery has an exhibit. Can I have a ticket for the concert, please? Can I have a ticket for the festival, please?",
+      "exampleTranslation": "美术馆里有一件展品。 可以请你给我一张音乐会票吗？ 可以请你给我一张节庆活动票吗？"
+    },
+    {
+      "id": "word-next",
+      "english": "next",
+      "translation": "接下来的；next to 表示在旁边",
+      "example": "The cinema is next to the library.",
+      "exampleTranslation": "电影院在图书馆旁。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "The concert is today's event.",
+      "exampleTranslation": "音乐会是今天的活动。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "A concert ticket, please. A festival ticket, please. Can I have a ticket for the concert, please? Can I have a ticket for the festival, please?",
+      "exampleTranslation": "请给我一张音乐会票。 请给我一张节庆活动票。 可以请你给我一张音乐会票吗？ 可以请你给我一张节庆活动票吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A concert ticket, please. A festival ticket, please. Can I have a ticket for the concert, please? Can I have a ticket for the festival, please?",
+      "exampleTranslation": "请给我一张音乐会票。 请给我一张节庆活动票。 可以请你给我一张音乐会票吗？ 可以请你给我一张节庆活动票吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a ticket for the concert, please? Can I have a ticket for the festival, please?",
+      "exampleTranslation": "可以请你给我一张音乐会票吗？ 可以请你给我一张节庆活动票吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-arts-events-1",
+      "title": "展品和文化场所",
+      "wordIds": [
+        "word-exhibit",
+        "word-theater",
+        "word-cinema",
+        "word-library",
+        "word-gallery",
+        "word-concert"
+      ]
+    },
+    {
+      "id": "group-arts-events-2",
+      "title": "音乐会、活动与表演",
+      "wordIds": ["word-event", "word-show", "word-performance", "word-festival", "word-have", "word-next"]
+    },
+    {
+      "id": "group-arts-events-3",
+      "title": "演出节庆与活动票请求",
+      "wordIds": ["word-today", "word-ticket", "word-please", "word-can"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "event",
+      "title": "本次请求并收到的模拟活动票",
+      "values": {
+        "concert": "音乐会票卡",
+        "festival": "节庆活动票卡"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-arts-events-teach-1",
+      "kind": "teach",
+      "title": "展品和文化场所",
+      "prompt": "先看虚构文化场所词卡；exhibit 是展品，gallery 是美术馆，theater 是剧院。",
+      "requiresWordIds": [],
+      "groupId": "group-arts-events-1"
+    },
+    {
+      "id": "unit-arts-events-teach-2",
+      "kind": "teach",
+      "title": "音乐会、活动与表演",
+      "prompt": "concert/event/show/performance/festival 按本卡不同信息使用；先看完整活动票请求。",
+      "requiresWordIds": [],
+      "groupId": "group-arts-events-2"
+    },
+    {
+      "id": "unit-arts-events-teach-3",
+      "kind": "teach",
+      "title": "演出节庆与活动票请求",
+      "prompt": "每个场所和活动安排都明确给定；表达后才读模拟给票回复。",
+      "requiresWordIds": [],
+      "groupId": "group-arts-events-3"
+    },
+    {
+      "id": "unit-arts-events-exhibit-gallery",
+      "kind": "recognize",
+      "title": "找到美术馆的展品",
+      "prompt": "卡A给定美术馆有一件展品；这是馆内作品，不是剧院表演。",
+      "requiresWordIds": ["word-gallery", "word-have", "word-exhibit", "word-theater", "word-performance"],
+      "speaker": "模拟资料卡",
+      "line": "The gallery has an exhibit.",
+      "lineTranslation": "美术馆里有一件展品。",
+      "options": [
+        {
+          "id": "arts-events-exhibit-gallery-match",
+          "english": "The gallery has an exhibit.",
+          "translation": "美术馆里有一件展品。",
+          "wordIds": ["word-gallery", "word-have", "word-exhibit"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：美术馆里有一件展品。"
+        },
+        {
+          "id": "arts-events-exhibit-gallery-other",
+          "english": "The theater has a performance.",
+          "translation": "剧院有一场表演。",
+          "wordIds": ["word-theater", "word-have", "word-performance"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“美术馆里有一件展品。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-theater-performance",
+      "kind": "recognize",
+      "title": "读剧院里的表演",
+      "prompt": "卡B明确把本次表演安排在剧院，不在美术馆。",
+      "requiresWordIds": ["word-performance", "word-theater", "word-gallery"],
+      "speaker": "模拟资料卡",
+      "line": "The performance is at the theater.",
+      "lineTranslation": "表演在剧院进行。",
+      "options": [
+        {
+          "id": "arts-events-theater-performance-match",
+          "english": "The performance is at the theater.",
+          "translation": "表演在剧院进行。",
+          "wordIds": ["word-performance", "word-theater"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：表演在剧院进行。"
+        },
+        {
+          "id": "arts-events-theater-performance-other",
+          "english": "The performance is at the gallery.",
+          "translation": "表演在美术馆进行。",
+          "wordIds": ["word-performance", "word-gallery"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“表演在剧院进行。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-cinema-library",
+      "kind": "recognize",
+      "title": "读影院与图书馆的位置",
+      "prompt": "地图C给定电影院在图书馆旁，剧院在别处。",
+      "requiresWordIds": ["word-cinema", "word-next", "word-library", "word-theater"],
+      "speaker": "模拟资料卡",
+      "line": "The cinema is next to the library.",
+      "lineTranslation": "电影院在图书馆旁。",
+      "options": [
+        {
+          "id": "arts-events-cinema-library-match",
+          "english": "The cinema is next to the library.",
+          "translation": "电影院在图书馆旁。",
+          "wordIds": ["word-cinema", "word-next", "word-library"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：电影院在图书馆旁。"
+        },
+        {
+          "id": "arts-events-cinema-library-other",
+          "english": "The theater is next to the library.",
+          "translation": "剧院在图书馆旁。",
+          "wordIds": ["word-theater", "word-next", "word-library"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“电影院在图书馆旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-concert-event",
+      "kind": "recognize",
+      "title": "读今天的音乐会活动",
+      "prompt": "活动卡D明确把今天的 event 标成 concert。只读这一天的给定活动。",
+      "requiresWordIds": ["word-concert", "word-today", "word-event", "word-festival"],
+      "speaker": "模拟资料卡",
+      "line": "The concert is today's event.",
+      "lineTranslation": "音乐会是今天的活动。",
+      "options": [
+        {
+          "id": "arts-events-concert-event-match",
+          "english": "The concert is today's event.",
+          "translation": "音乐会是今天的活动。",
+          "wordIds": ["word-concert", "word-today", "word-event"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：音乐会是今天的活动。"
+        },
+        {
+          "id": "arts-events-concert-event-other",
+          "english": "The festival is today's event.",
+          "translation": "节庆是今天的活动。",
+          "wordIds": ["word-festival", "word-today", "word-event"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“音乐会是今天的活动。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-show-festival",
+      "kind": "recognize",
+      "title": "读节庆中的演出",
+      "prompt": "卡E把 show 列为 festival 的一个节目；show 在本课取名词“演出”。",
+      "requiresWordIds": ["word-show", "word-festival", "word-cinema"],
+      "speaker": "模拟资料卡",
+      "line": "The show is part of the festival.",
+      "lineTranslation": "这场演出是节庆活动的一部分。",
+      "options": [
+        {
+          "id": "arts-events-show-festival-match",
+          "english": "The show is part of the festival.",
+          "translation": "这场演出是节庆活动的一部分。",
+          "wordIds": ["word-show", "word-festival"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这场演出是节庆活动的一部分。"
+        },
+        {
+          "id": "arts-events-show-festival-other",
+          "english": "The show is at the cinema.",
+          "translation": "这场演出在电影院。",
+          "wordIds": ["word-show", "word-cinema"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这场演出是节庆活动的一部分。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-order-performance",
+      "kind": "order",
+      "title": "拼出表演场所的整句",
+      "prompt": "沿用卡B给定的剧院场所拼句。",
+      "requiresWordIds": ["word-performance", "word-theater"],
+      "tokens": ["The performance", "is", "at the theater"],
+      "options": [
+        {
+          "id": "arts-events-order-performance-sentence",
+          "english": "The performance is at the theater.",
+          "translation": "表演在剧院进行。",
+          "wordIds": ["word-performance", "word-theater"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：表演在剧院进行。"
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-choose-event",
+      "kind": "choice",
+      "title": "选本次想了解的活动",
+      "prompt": "模拟票台明确提供音乐会与节庆演示票；两种活动的练习资料都给定可参与，没有真实订票。",
+      "requiresWordIds": ["word-concert", "word-ticket", "word-please", "word-festival"],
+      "speaker": "模拟活动票台接待员",
+      "line": "Would you like a concert ticket or a festival ticket?",
+      "lineTranslation": "你想要音乐会票还是节庆活动票？",
+      "clarification": {
+        "english": "Is the performance at the theater?",
+        "translation": "表演在剧院进行吗？",
+        "reply": "Yes. This performance is at the theater.",
+        "replyTranslation": "是的，本次表演在剧院进行。"
+      },
+      "options": [
+        {
+          "id": "arts-events-choose-event-concert",
+          "english": "A concert ticket, please.",
+          "translation": "请给我一张音乐会票。",
+          "wordIds": ["word-concert", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“音乐会”，后续按这个真实选择表达。",
+          "effects": {
+            "event": "concert"
+          }
+        },
+        {
+          "id": "arts-events-choose-event-festival",
+          "english": "A festival ticket, please.",
+          "translation": "请给我一张节庆活动票。",
+          "wordIds": ["word-festival", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“节庆活动”，后续按这个真实选择表达。",
+          "effects": {
+            "event": "festival"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-express-ticket",
+      "kind": "express",
+      "title": "请求实际所选活动的票",
+      "prompt": "自己请求刚才选的演示活动票，反馈给明确模拟给票回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-ticket",
+        "word-concert",
+        "word-please",
+        "word-festival"
+      ],
+      "speaker": "模拟活动票台接待员",
+      "cases": [
+        {
+          "when": {
+            "event": "concert"
+          },
+          "prompt": "你实际选择音乐会。请请求该演示票。",
+          "line": "Which event ticket would you like?",
+          "lineTranslation": "你想要哪种活动票？",
+          "options": [
+            {
+              "id": "arts-events-express-ticket-concert",
+              "english": "Can I have a ticket for the concert, please?",
+              "translation": "可以请你给我一张音乐会票吗？",
+              "wordIds": ["word-can", "word-have", "word-ticket", "word-concert", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is your sample ticket for the concert.”——这是你的音乐会演示票。现在模拟给票已确认，没有真实预订或入场。",
+              "accepted": [
+                "Could I have a ticket for the concert, please?",
+                "I'd like a ticket for the concert, please.",
+                "May I have a ticket for the concert, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "event": "festival"
+          },
+          "prompt": "你实际选择节庆活动。请请求该演示票。",
+          "line": "Which event ticket would you like?",
+          "lineTranslation": "你想要哪种活动票？",
+          "options": [
+            {
+              "id": "arts-events-express-ticket-festival",
+              "english": "Can I have a ticket for the festival, please?",
+              "translation": "可以请你给我一张节庆活动票吗？",
+              "wordIds": ["word-can", "word-have", "word-ticket", "word-festival", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is your sample ticket for the festival.”——这是你的节庆活动演示票。现在模拟给票已确认，没有真实预订或入场。",
+              "accepted": [
+                "Could I have a ticket for the festival, please?",
+                "I'd like a ticket for the festival, please.",
+                "May I have a ticket for the festival, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-arts-events-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "event": "concert"
+          },
+          "prompt": "你读了文化场所、展品、表演和活动卡。本次实际请求音乐会演示票，接待员明确给出对应票卡。show 在此是演出名词，各场所和活动只按给定资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "arts-events-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "arts-events-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "event": "festival"
+          },
+          "prompt": "你读了文化场所、展品、表演和活动卡。本次实际请求节庆活动演示票，接待员明确给出对应票卡。show 在此是演出名词，各场所和活动只按给定资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "arts-events-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "arts-events-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构文化活动卡认识展品、美术馆、剧院、影院、图书馆、音乐会、演出和节庆，再选择音乐会或节庆并请求模拟票。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 78,
+    "theme": "travel"
+  }
+}

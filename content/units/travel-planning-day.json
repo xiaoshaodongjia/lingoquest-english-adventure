@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-travel-planning-day",
+  "type": "application",
+  "title": "综合：选上午活动、下午目的地和预算",
+  "description": "用宣传册与费用卡选择上午河上乘船或花园观光、下午博物馆或公园，再说20 C或30 C的计划预算。",
+  "contextDefaults": { "tour": null, "destination": null, "budget": null },
+  "words": [
+    {
+      "id": "word-journey",
+      "english": "journey",
+      "translation": "旅程；旅途",
+      "example": "The train journey is part of our weekend trip.",
+      "exampleTranslation": "火车旅程是我们这次周末旅行的一部分。"
+    },
+    {
+      "id": "word-trip",
+      "english": "trip",
+      "translation": "一次旅行；出游",
+      "example": "The train journey is part of our weekend trip.",
+      "exampleTranslation": "火车旅程是我们这次周末旅行的一部分。"
+    },
+    {
+      "id": "word-travel",
+      "english": "travel",
+      "translation": "旅行；出行",
+      "example": "We travel to the city and visit the museum.",
+      "exampleTranslation": "我们去这座城市旅行，并参观博物馆。"
+    },
+    {
+      "id": "word-visit",
+      "english": "visit",
+      "translation": "参观；访问；一次参观",
+      "example": "We travel to the city and visit the museum. I want a river cruise in the morning and an afternoon visit to the museum, with a budget of 30 C. I would like to take a river cruise in the morning and visit the park in the afternoon. I have a budget of 30 C. I would like to take a garden tour in the morning and visit the park in the afternoon. I have a budget of 30 C.",
+      "exampleTranslation": "我们去这座城市旅行，并参观博物馆。 我想上午参加河上乘船游览，下午去博物馆参观。我的预算是30 C。 我想上午参加河上乘船游览，下午去公园参观。我的预算是30 C。 我想上午参加花园观光，下午去公园参观。我的预算是30 C。"
+    },
+    {
+      "id": "word-vacation",
+      "english": "vacation",
+      "translation": "假期；度假",
+      "example": "This vacation is a one-week holiday.",
+      "exampleTranslation": "这次度假是一周的假期。"
+    },
+    {
+      "id": "word-holiday",
+      "english": "holiday",
+      "translation": "假期；节假日",
+      "example": "This vacation is a one-week holiday.",
+      "exampleTranslation": "这次度假是一周的假期。"
+    },
+    {
+      "id": "word-tourism",
+      "english": "tourism",
+      "translation": "旅游业；旅游",
+      "example": "Tourism brings tourists to this town.",
+      "exampleTranslation": "旅游业使游客来到这个小镇。"
+    },
+    {
+      "id": "word-tourist",
+      "english": "tourist",
+      "translation": "游客",
+      "example": "Tourism brings tourists to this town.",
+      "exampleTranslation": "旅游业使游客来到这个小镇。"
+    },
+    {
+      "id": "word-destination",
+      "english": "destination",
+      "translation": "目的地",
+      "example": "The museum is our destination; its location is on this map.",
+      "exampleTranslation": "博物馆是我们的目的地；它的位置在这张地图上。"
+    },
+    {
+      "id": "word-location",
+      "english": "location",
+      "translation": "地点；位置",
+      "example": "The museum is our destination; its location is on this map.",
+      "exampleTranslation": "博物馆是我们的目的地；它的位置在这张地图上。"
+    },
+    {
+      "id": "word-tour",
+      "english": "tour",
+      "translation": "游览行程；观光游",
+      "example": "This tour includes a cruise. I'd like a garden tour in the morning and a visit to the museum in the afternoon. My budget is 20 C. I want a garden tour in the morning and an afternoon visit to the museum, with a budget of 20 C. I'd like a garden tour in the morning and a visit to the park in the afternoon. My budget is 20 C.",
+      "exampleTranslation": "这个游览行程包括一次乘船游览。 我想上午参加花园观光，下午去博物馆参观。我的预算是20 C。 我想上午参加花园观光，下午去博物馆参观。我的预算是20 C。 我想上午参加花园观光，下午去公园参观。我的预算是20 C。"
+    },
+    {
+      "id": "word-cruise",
+      "english": "cruise",
+      "translation": "乘船游览；邮轮旅行",
+      "example": "This tour includes a cruise. I'd like a river cruise in the morning and a visit to the museum in the afternoon. My budget is 20 C. I would like to take a river cruise in the morning and visit the park in the afternoon. I have a budget of 20 C.",
+      "exampleTranslation": "这个游览行程包括一次乘船游览。 我想上午参加河上乘船游览，下午去博物馆参观。我的预算是20 C。 我想上午参加河上乘船游览，下午去公园参观。我的预算是20 C。"
+    },
+    {
+      "id": "word-excursion",
+      "english": "excursion",
+      "translation": "短途游览；短途旅行",
+      "example": "This excursion is a small adventure.",
+      "exampleTranslation": "这次短途游览是一次小小的冒险经历。"
+    },
+    {
+      "id": "word-adventure",
+      "english": "adventure",
+      "translation": "冒险经历；探险",
+      "example": "This excursion is a small adventure.",
+      "exampleTranslation": "这次短途游览是一次小小的冒险经历。"
+    },
+    {
+      "id": "word-leader",
+      "english": "leader",
+      "translation": "领队；领导者",
+      "example": "The leader shows us a souvenir.",
+      "exampleTranslation": "领队给我们看一件纪念品。"
+    },
+    {
+      "id": "word-souvenir",
+      "english": "souvenir",
+      "translation": "纪念品",
+      "example": "The leader shows us a souvenir.",
+      "exampleTranslation": "领队给我们看一件纪念品。"
+    },
+    {
+      "id": "word-sightseeing",
+      "english": "sightseeing",
+      "translation": "观光；游览",
+      "example": "Sightseeing is on this itinerary.",
+      "exampleTranslation": "这个行程安排上有观光活动。"
+    },
+    {
+      "id": "word-itinerary",
+      "english": "itinerary",
+      "translation": "行程安排；旅行路线",
+      "example": "Sightseeing is on this itinerary.",
+      "exampleTranslation": "这个行程安排上有观光活动。"
+    },
+    {
+      "id": "word-brochure",
+      "english": "brochure",
+      "translation": "宣传册",
+      "example": "The brochure shows the river scenery.",
+      "exampleTranslation": "宣传册展示河流的风景。"
+    },
+    {
+      "id": "word-scenery",
+      "english": "scenery",
+      "translation": "风景；景色",
+      "example": "The brochure shows the river scenery.",
+      "exampleTranslation": "宣传册展示河流的风景。"
+    },
+    {
+      "id": "word-budget",
+      "english": "budget",
+      "translation": "预算",
+      "example": "The expense is 10 C within a 20 C budget. I would like to take a river cruise in the morning and visit the museum in the afternoon. I have a budget of 30 C. I want a garden tour in the morning and an afternoon visit to the museum, with a budget of 30 C. I'd like a garden tour in the morning and a visit to the park in the afternoon. My budget is 30 C.",
+      "exampleTranslation": "这笔支出为10 C，在20 C预算以内。 我想上午参加河上乘船游览，下午去博物馆参观。我的预算是30 C。 我想上午参加花园观光，下午去博物馆参观。我的预算是30 C。 我想上午参加花园观光，下午去公园参观。我的预算是30 C。"
+    },
+    {
+      "id": "word-expense",
+      "english": "expense",
+      "translation": "支出；费用",
+      "example": "The expense is 10 C within a 20 C budget.",
+      "exampleTranslation": "这笔支出为10 C，在20 C预算以内。"
+    },
+    {
+      "id": "word-fee",
+      "english": "fee",
+      "translation": "费用；服务费",
+      "example": "The fee is 8 C, and the tax is 2 C.",
+      "exampleTranslation": "费用是8 C，税额是2 C。"
+    },
+    {
+      "id": "word-tax",
+      "english": "tax",
+      "translation": "税；税费",
+      "example": "The fee is 8 C, and the tax is 2 C.",
+      "exampleTranslation": "费用是8 C，税额是2 C。"
+    },
+    {
+      "id": "word-charge",
+      "english": "charge",
+      "translation": "收费；费用",
+      "example": "The charge is 10 C, and the sample bill says 10 C.",
+      "exampleTranslation": "收费是10 C，样例账单也写10 C。"
+    },
+    {
+      "id": "word-bill",
+      "english": "bill",
+      "translation": "账单",
+      "example": "The charge is 10 C, and the sample bill says 10 C.",
+      "exampleTranslation": "收费是10 C，样例账单也写10 C。"
+    },
+    {
+      "id": "word-tip",
+      "english": "tip",
+      "translation": "小费",
+      "example": "The tip label says 1 C; the deposit label says 5 C.",
+      "exampleTranslation": "小费标签写1 C；订金标签写5 C。"
+    },
+    {
+      "id": "word-deposit",
+      "english": "deposit",
+      "translation": "订金；押金",
+      "example": "The tip label says 1 C; the deposit label says 5 C.",
+      "exampleTranslation": "小费标签写1 C；订金标签写5 C。"
+    },
+    {
+      "id": "word-balance",
+      "english": "balance",
+      "translation": "待付余款；余额",
+      "example": "The balance is 5 C in the currency on this card.",
+      "exampleTranslation": "这张卡用所标货币表示待付余款5 C。"
+    },
+    {
+      "id": "word-currency",
+      "english": "currency",
+      "translation": "货币",
+      "example": "The balance is 5 C in the currency on this card.",
+      "exampleTranslation": "这张卡用所标货币表示待付余款5 C。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please show me the travel plan.",
+      "exampleTranslation": "请给我看出游计划。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The museum is an afternoon destination. I'd like a river cruise in the morning and a visit to the museum in the afternoon. My budget is 30 C. I'd like a garden tour in the morning and a visit to the museum in the afternoon. My budget is 30 C.",
+      "exampleTranslation": "博物馆是一个下午目的地。 我想上午参加河上乘船游览，下午去博物馆参观。我的预算是30 C。 我想上午参加花园观光，下午去博物馆参观。我的预算是30 C。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "The park is an afternoon destination. I'd like a river cruise in the morning and a visit to the park in the afternoon. My budget is 20 C. I'd like a river cruise in the morning and a visit to the park in the afternoon. My budget is 30 C. I would like to take a garden tour in the morning and visit the park in the afternoon. I have a budget of 20 C.",
+      "exampleTranslation": "公园是一个下午目的地。 我想上午参加河上乘船游览，下午去公园参观。我的预算是20 C。 我想上午参加河上乘船游览，下午去公园参观。我的预算是30 C。 我想上午参加花园观光，下午去公园参观。我的预算是20 C。"
+    },
+    {
+      "id": "word-river",
+      "english": "river",
+      "translation": "河流",
+      "example": "The river cruise is in the morning. I want a river cruise in the morning and an afternoon visit to the museum, with a budget of 20 C. I want a river cruise in the morning and an afternoon visit to the park, with a budget of 20 C.",
+      "exampleTranslation": "河上乘船游览在上午。 我想上午参加河上乘船游览，下午去博物馆参观。我的预算是20 C。 我想上午参加河上乘船游览，下午去公园参观。我的预算是20 C。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The garden tour is in the morning. I would like to take a garden tour in the morning and visit the museum in the afternoon. I have a budget of 20 C. I would like to take a garden tour in the morning and visit the museum in the afternoon. I have a budget of 30 C. I want a garden tour in the morning and an afternoon visit to the park, with a budget of 30 C.",
+      "exampleTranslation": "花园观光在上午。 我想上午参加花园观光，下午去博物馆参观。我的预算是20 C。 我想上午参加花园观光，下午去博物馆参观。我的预算是30 C。 我想上午参加花园观光，下午去公园参观。我的预算是30 C。"
+    },
+    {
+      "id": "word-afternoon",
+      "english": "afternoon",
+      "translation": "下午",
+      "example": "The visit is in the afternoon. I would like to take a river cruise in the morning and visit the museum in the afternoon. I have a budget of 20 C. I want a river cruise in the morning and an afternoon visit to the park, with a budget of 30 C. I want a garden tour in the morning and an afternoon visit to the park, with a budget of 20 C.",
+      "exampleTranslation": "参观在下午。 我想上午参加河上乘船游览，下午去博物馆参观。我的预算是20 C。 我想上午参加河上乘船游览，下午去公园参观。我的预算是30 C。 我想上午参加花园观光，下午去公园参观。我的预算是20 C。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-travel-planning-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-journey",
+        "word-trip",
+        "word-travel",
+        "word-visit",
+        "word-vacation",
+        "word-holiday",
+        "word-tourism",
+        "word-tourist",
+        "word-destination",
+        "word-location",
+        "word-please",
+        "word-museum"
+      ]
+    },
+    {
+      "id": "group-travel-planning-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-tour",
+        "word-cruise",
+        "word-excursion",
+        "word-adventure",
+        "word-leader",
+        "word-souvenir",
+        "word-sightseeing",
+        "word-itinerary",
+        "word-brochure",
+        "word-scenery",
+        "word-park",
+        "word-river"
+      ]
+    },
+    {
+      "id": "group-travel-planning-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-budget",
+        "word-expense",
+        "word-fee",
+        "word-tax",
+        "word-charge",
+        "word-bill",
+        "word-tip",
+        "word-deposit",
+        "word-balance",
+        "word-currency",
+        "word-garden",
+        "word-afternoon"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "tour",
+      "title": "上午活动意向",
+      "values": { "cruise": "上午河上乘船", "garden": "上午花园观光" }
+    },
+    {
+      "key": "destination",
+      "title": "下午参观地点",
+      "values": { "museum": "下午博物馆", "park": "下午公园" }
+    },
+    { "key": "budget", "title": "本次计划预算", "values": { "20": "预算20 C", "30": "预算30 C" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-travel-planning-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "虚构整日出游卡给出上午河上乘船或花园观光，下午博物馆或公园，任一上午活动均可接任一下午地点。上午活动基础总费10 C（费用8 C加税2 C），下午两处免费；20 C与30 C两张预算卡都够本次基础金额。只表达计划，费用样例的订金5 C与余款5 C是10 C的分拆，不是预算余额。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-planning-day-1"
+    },
+    {
+      "id": "unit-travel-planning-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-planning-day-2"
+    },
+    {
+      "id": "unit-travel-planning-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-planning-day-3"
+    },
+    {
+      "id": "unit-travel-planning-day-recognize-1",
+      "kind": "recognize",
+      "title": "区分旅途与一次旅行",
+      "prompt": "卡A把火车这一段旅途放在整次周末旅行中。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-journey", "word-trip", "word-tour", "word-cruise"],
+      "speaker": "模拟出游搭档 Jo",
+      "line": "The train journey is part of our weekend trip.",
+      "lineTranslation": "火车旅程是我们这次周末旅行的一部分。",
+      "options": [
+        {
+          "id": "unit-travel-planning-day-recognize-1-yes",
+          "english": "The train journey is part of our weekend trip.",
+          "translation": "火车旅程是我们这次周末旅行的一部分。",
+          "wordIds": ["word-journey", "word-trip"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-planning-day-recognize-1-other",
+          "english": "This tour includes a cruise.",
+          "translation": "这个游览行程包括一次乘船游览。",
+          "wordIds": ["word-tour", "word-cruise"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-planning-day-recognize-2",
+      "kind": "recognize",
+      "title": "区分行程与乘船活动",
+      "prompt": "A行程把乘船游览作为其中一个活动。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-tour", "word-cruise", "word-budget", "word-expense"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This tour includes a cruise.",
+      "lineTranslation": "这个游览行程包括一次乘船游览。",
+      "options": [
+        {
+          "id": "unit-travel-planning-day-recognize-2-yes",
+          "english": "This tour includes a cruise.",
+          "translation": "这个游览行程包括一次乘船游览。",
+          "wordIds": ["word-tour", "word-cruise"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-planning-day-recognize-2-other",
+          "english": "The expense is 10 C within a 20 C budget.",
+          "translation": "这笔支出为10 C，在20 C预算以内。",
+          "wordIds": ["word-budget", "word-expense"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-planning-day-recognize-3",
+      "kind": "recognize",
+      "title": "读预算与一笔支出",
+      "prompt": "A卡预算20 C，一笔基础支出10 C。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-budget", "word-expense", "word-journey", "word-trip"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The expense is 10 C within a 20 C budget.",
+      "lineTranslation": "这笔支出为10 C，在20 C预算以内。",
+      "options": [
+        {
+          "id": "unit-travel-planning-day-recognize-3-yes",
+          "english": "The expense is 10 C within a 20 C budget.",
+          "translation": "这笔支出为10 C，在20 C预算以内。",
+          "wordIds": ["word-budget", "word-expense"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-planning-day-recognize-3-other",
+          "english": "The train journey is part of our weekend trip.",
+          "translation": "火车旅程是我们这次周末旅行的一部分。",
+          "wordIds": ["word-journey", "word-trip"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-planning-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“费用是8 C，税额是2 C。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-fee", "word-tax"],
+      "tokens": ["The", "fee", "is", "8", "C,", "and", "the", "tax", "is", "2", "C."],
+      "options": [
+        {
+          "id": "unit-travel-planning-day-order-answer",
+          "english": "The fee is 8 C, and the tax is 2 C.",
+          "translation": "费用是8 C，税额是2 C。",
+          "wordIds": ["word-fee", "word-tax"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["The fee is 8 C, and the tax is 2 C."]
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-planning-day-choice-1",
+      "kind": "choice",
+      "title": "上午活动意向",
+      "prompt": "两项上午活动基础总费都为10 C。选择河上乘船或花园观光。",
+      "requiresWordIds": ["word-cruise", "word-river", "word-tour", "word-garden"],
+      "options": [
+        {
+          "id": "unit-travel-planning-day-choose-1-cruise",
+          "english": "I would like a river cruise.",
+          "translation": "我想参加河上乘船游览。",
+          "wordIds": ["word-cruise", "word-river"],
+          "acceptable": true,
+          "feedback": "本次选择上午河上乘船游览。接下来沿用这一项。",
+          "effects": { "tour": "cruise" }
+        },
+        {
+          "id": "unit-travel-planning-day-choose-1-garden",
+          "english": "I would like a garden tour.",
+          "translation": "我想参加花园观光。",
+          "wordIds": ["word-tour", "word-garden"],
+          "acceptable": true,
+          "feedback": "本次选择上午花园观光。接下来沿用这一项。",
+          "effects": { "tour": "garden" }
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-planning-day-choice-2",
+      "kind": "choice",
+      "title": "下午参观地点",
+      "prompt": "下午两处均免费，并可接任一上午活动。选择博物馆或公园。",
+      "requiresWordIds": ["word-visit", "word-museum", "word-park"],
+      "options": [
+        {
+          "id": "unit-travel-planning-day-choose-2-museum",
+          "english": "I would like to visit the museum.",
+          "translation": "我想参观博物馆。",
+          "wordIds": ["word-visit", "word-museum"],
+          "acceptable": true,
+          "feedback": "本次选择下午参观博物馆。接下来沿用这一项。",
+          "effects": { "destination": "museum" }
+        },
+        {
+          "id": "unit-travel-planning-day-choose-2-park",
+          "english": "I would like to visit the park.",
+          "translation": "我想游览公园。",
+          "wordIds": ["word-visit", "word-park"],
+          "acceptable": true,
+          "feedback": "本次选择下午游览公园。接下来沿用这一项。",
+          "effects": { "destination": "park" }
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-planning-day-choice-3",
+      "kind": "choice",
+      "title": "本次计划预算",
+      "prompt": "基础总金额10 C。选择20 C或30 C预算卡；这只是练习计划金额。",
+      "requiresWordIds": ["word-budget"],
+      "options": [
+        {
+          "id": "unit-travel-planning-day-choose-3-20",
+          "english": "My budget is 20 C.",
+          "translation": "我的预算是20 C。",
+          "wordIds": ["word-budget"],
+          "acceptable": true,
+          "feedback": "本次采用20 C预算卡。接下来沿用这一项。",
+          "effects": { "budget": "20" }
+        },
+        {
+          "id": "unit-travel-planning-day-choose-3-30",
+          "english": "My budget is 30 C.",
+          "translation": "我的预算是30 C。",
+          "wordIds": ["word-budget"],
+          "acceptable": true,
+          "feedback": "本次采用30 C预算卡。接下来沿用这一项。",
+          "effects": { "budget": "30" }
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-planning-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-visit",
+        "word-cruise",
+        "word-budget",
+        "word-museum",
+        "word-river",
+        "word-afternoon",
+        "word-park",
+        "word-tour",
+        "word-garden"
+      ],
+      "speaker": "模拟出游接待员 Mei",
+      "line": "Tell me your morning activity, afternoon destination, and budget.",
+      "lineTranslation": "请说你的上午活动、下午目的地和预算。",
+      "cases": [
+        {
+          "when": { "tour": "cruise", "destination": "museum", "budget": "20" },
+          "prompt": "这次选了上午河上乘船、下午博物馆、预算20 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-1",
+              "english": "I'd like a river cruise in the morning and a visit to the museum in the afternoon. My budget is 20 C.",
+              "translation": "我想上午参加河上乘船游览，下午去博物馆参观。我的预算是20 C。",
+              "wordIds": [
+                "word-visit",
+                "word-cruise",
+                "word-budget",
+                "word-museum",
+                "word-river",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午河上乘船游览、下午博物馆，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a river cruise in the morning and a visit to the museum in the afternoon. My budget is 20 C.",
+                "I would like to take a river cruise in the morning and visit the museum in the afternoon. I have a budget of 20 C.",
+                "I want a river cruise in the morning and an afternoon visit to the museum, with a budget of 20 C."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "cruise", "destination": "museum", "budget": "30" },
+          "prompt": "这次选了上午河上乘船、下午博物馆、预算30 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-2",
+              "english": "I'd like a river cruise in the morning and a visit to the museum in the afternoon. My budget is 30 C.",
+              "translation": "我想上午参加河上乘船游览，下午去博物馆参观。我的预算是30 C。",
+              "wordIds": [
+                "word-visit",
+                "word-cruise",
+                "word-budget",
+                "word-museum",
+                "word-river",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午河上乘船游览、下午博物馆，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a river cruise in the morning and a visit to the museum in the afternoon. My budget is 30 C.",
+                "I would like to take a river cruise in the morning and visit the museum in the afternoon. I have a budget of 30 C.",
+                "I want a river cruise in the morning and an afternoon visit to the museum, with a budget of 30 C."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "cruise", "destination": "park", "budget": "20" },
+          "prompt": "这次选了上午河上乘船、下午公园、预算20 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-3",
+              "english": "I'd like a river cruise in the morning and a visit to the park in the afternoon. My budget is 20 C.",
+              "translation": "我想上午参加河上乘船游览，下午去公园参观。我的预算是20 C。",
+              "wordIds": [
+                "word-visit",
+                "word-cruise",
+                "word-budget",
+                "word-park",
+                "word-river",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午河上乘船游览、下午公园，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a river cruise in the morning and a visit to the park in the afternoon. My budget is 20 C.",
+                "I would like to take a river cruise in the morning and visit the park in the afternoon. I have a budget of 20 C.",
+                "I want a river cruise in the morning and an afternoon visit to the park, with a budget of 20 C."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "cruise", "destination": "park", "budget": "30" },
+          "prompt": "这次选了上午河上乘船、下午公园、预算30 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-4",
+              "english": "I'd like a river cruise in the morning and a visit to the park in the afternoon. My budget is 30 C.",
+              "translation": "我想上午参加河上乘船游览，下午去公园参观。我的预算是30 C。",
+              "wordIds": [
+                "word-visit",
+                "word-cruise",
+                "word-budget",
+                "word-park",
+                "word-river",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午河上乘船游览、下午公园，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a river cruise in the morning and a visit to the park in the afternoon. My budget is 30 C.",
+                "I would like to take a river cruise in the morning and visit the park in the afternoon. I have a budget of 30 C.",
+                "I want a river cruise in the morning and an afternoon visit to the park, with a budget of 30 C."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "museum", "budget": "20" },
+          "prompt": "这次选了上午花园观光、下午博物馆、预算20 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-5",
+              "english": "I'd like a garden tour in the morning and a visit to the museum in the afternoon. My budget is 20 C.",
+              "translation": "我想上午参加花园观光，下午去博物馆参观。我的预算是20 C。",
+              "wordIds": [
+                "word-visit",
+                "word-tour",
+                "word-budget",
+                "word-museum",
+                "word-garden",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午花园观光、下午博物馆，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a garden tour in the morning and a visit to the museum in the afternoon. My budget is 20 C.",
+                "I would like to take a garden tour in the morning and visit the museum in the afternoon. I have a budget of 20 C.",
+                "I want a garden tour in the morning and an afternoon visit to the museum, with a budget of 20 C."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "museum", "budget": "30" },
+          "prompt": "这次选了上午花园观光、下午博物馆、预算30 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-6",
+              "english": "I'd like a garden tour in the morning and a visit to the museum in the afternoon. My budget is 30 C.",
+              "translation": "我想上午参加花园观光，下午去博物馆参观。我的预算是30 C。",
+              "wordIds": [
+                "word-visit",
+                "word-tour",
+                "word-budget",
+                "word-museum",
+                "word-garden",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午花园观光、下午博物馆，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a garden tour in the morning and a visit to the museum in the afternoon. My budget is 30 C.",
+                "I would like to take a garden tour in the morning and visit the museum in the afternoon. I have a budget of 30 C.",
+                "I want a garden tour in the morning and an afternoon visit to the museum, with a budget of 30 C."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "park", "budget": "20" },
+          "prompt": "这次选了上午花园观光、下午公园、预算20 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-7",
+              "english": "I'd like a garden tour in the morning and a visit to the park in the afternoon. My budget is 20 C.",
+              "translation": "我想上午参加花园观光，下午去公园参观。我的预算是20 C。",
+              "wordIds": [
+                "word-visit",
+                "word-tour",
+                "word-budget",
+                "word-park",
+                "word-garden",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午花园观光、下午公园，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a garden tour in the morning and a visit to the park in the afternoon. My budget is 20 C.",
+                "I would like to take a garden tour in the morning and visit the park in the afternoon. I have a budget of 20 C.",
+                "I want a garden tour in the morning and an afternoon visit to the park, with a budget of 20 C."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "park", "budget": "30" },
+          "prompt": "这次选了上午花园观光、下午公园、预算30 C。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-final-8",
+              "english": "I'd like a garden tour in the morning and a visit to the park in the afternoon. My budget is 30 C.",
+              "translation": "我想上午参加花园观光，下午去公园参观。我的预算是30 C。",
+              "wordIds": [
+                "word-visit",
+                "word-tour",
+                "word-budget",
+                "word-park",
+                "word-garden",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "你计划上午花园观光、下午公园，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。",
+              "accepted": [
+                "I'd like a garden tour in the morning and a visit to the park in the afternoon. My budget is 30 C.",
+                "I would like to take a garden tour in the morning and visit the park in the afternoon. I have a budget of 30 C.",
+                "I want a garden tour in the morning and an afternoon visit to the park, with a budget of 30 C."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Tell me your morning activity, afternoon destination, and budget.",
+        "replyTranslation": "请说你的上午活动、下午目的地和预算。"
+      }
+    },
+    {
+      "id": "unit-travel-planning-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "tour": "cruise", "destination": "museum", "budget": "20" },
+          "prompt": "你计划上午河上乘船游览、下午博物馆，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "cruise", "destination": "museum", "budget": "30" },
+          "prompt": "你计划上午河上乘船游览、下午博物馆，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "cruise", "destination": "park", "budget": "20" },
+          "prompt": "你计划上午河上乘船游览、下午公园，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "cruise", "destination": "park", "budget": "30" },
+          "prompt": "你计划上午河上乘船游览、下午公园，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "museum", "budget": "20" },
+          "prompt": "你计划上午花园观光、下午博物馆，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "museum", "budget": "30" },
+          "prompt": "你计划上午花园观光、下午博物馆，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "park", "budget": "20" },
+          "prompt": "你计划上午花园观光、下午公园，使用20 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden", "destination": "park", "budget": "30" },
+          "prompt": "你计划上午花园观光、下午公园，使用30 C预算卡。基础金额为10 C，这次表达尚未实际预订或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-planning-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-planning-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用宣传册与费用卡选择上午河上乘船或花园观光、下午博物馆或公园，再说20 C或30 C的计划预算。",
+    "icon": "compass",
+    "minutes": 16,
+    "order": 143,
+    "theme": "travel"
+  }
+}

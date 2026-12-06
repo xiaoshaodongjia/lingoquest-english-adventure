@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-people-in-service",
+  "type": "teaching",
+  "title": "读服务人员卡，询问服务费用或公司名称",
+  "description": "认识顾客、客户、卖方、买方、工作人员、雇员与企业，再问本次服务费用或公司名称。",
+  "contextDefaults": { "question": null },
+  "words": [
+    {
+      "id": "word-service",
+      "english": "service",
+      "translation": "服务",
+      "example": "The customer asks about the service. What is the fee for this service?",
+      "exampleTranslation": "顾客询问这项服务。 可以请你告诉我这项服务的费用吗？"
+    },
+    {
+      "id": "word-customer",
+      "english": "customer",
+      "translation": "顾客",
+      "example": "The customer asks about the service.",
+      "exampleTranslation": "顾客询问这项服务。"
+    },
+    {
+      "id": "word-client",
+      "english": "client",
+      "translation": "客户；委托人",
+      "example": "The client speaks to the seller.",
+      "exampleTranslation": "客户与卖方交谈。"
+    },
+    {
+      "id": "word-seller",
+      "english": "seller",
+      "translation": "卖方；卖家",
+      "example": "The client speaks to the seller.",
+      "exampleTranslation": "客户与卖方交谈。"
+    },
+    {
+      "id": "word-buyer",
+      "english": "buyer",
+      "translation": "买方；买家",
+      "example": "The buyer asks the staff for a brochure.",
+      "exampleTranslation": "买方向工作人员请求宣传册。"
+    },
+    {
+      "id": "word-staff",
+      "english": "staff",
+      "translation": "工作人员（集合）",
+      "example": "The buyer asks the staff for a brochure.",
+      "exampleTranslation": "买方向工作人员请求宣传册。"
+    },
+    {
+      "id": "word-employee",
+      "english": "employee",
+      "translation": "雇员；员工",
+      "example": "The employee works for the employer.",
+      "exampleTranslation": "雇员为雇主工作。"
+    },
+    {
+      "id": "word-employer",
+      "english": "employer",
+      "translation": "雇主",
+      "example": "The employee works for the employer.",
+      "exampleTranslation": "雇员为雇主工作。"
+    },
+    {
+      "id": "word-business",
+      "english": "business",
+      "translation": "企业；商业",
+      "example": "This business is a small company.",
+      "exampleTranslation": "这家企业是一家小公司。"
+    },
+    {
+      "id": "word-company",
+      "english": "company",
+      "translation": "公司",
+      "example": "This business is a small company. Could you tell me the name of this company, please?",
+      "exampleTranslation": "这家企业是一家小公司。 可以请你告诉我这家公司的名称吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please tell me the fee for this service. I'd like to know the fee for this service, please.",
+      "exampleTranslation": "请告诉我这项服务的费用。 可以请你告诉我这项服务的费用吗？"
+    },
+    {
+      "id": "word-fee",
+      "english": "fee",
+      "translation": "费用；服务费",
+      "example": "The fee for this service is 5 C. Could you tell me the fee for this service, please?",
+      "exampleTranslation": "这项服务费用是5 C。 可以请你告诉我这项服务的费用吗？"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "The name of this company is Lin Maps. What is the name of this company? I'd like to know the name of this company, please.",
+      "exampleTranslation": "这家公司的名称是Lin Maps。 可以请你告诉我这家公司的名称吗？ 可以请你告诉我这家公司的名称吗？"
+    },
+    {
+      "id": "word-brochure",
+      "english": "brochure",
+      "translation": "宣传册",
+      "example": "The staff can show the sample brochure.",
+      "exampleTranslation": "本台工作人员可展示样例宣传册。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-people-in-service-first",
+      "title": "服务与交易角色",
+      "wordIds": ["word-service", "word-customer", "word-client", "word-seller", "word-buyer"]
+    },
+    {
+      "id": "group-people-in-service-second",
+      "title": "工作人员、雇佣与企业",
+      "wordIds": ["word-staff", "word-employee", "word-employer", "word-business", "word-company"]
+    },
+    {
+      "id": "group-people-in-service-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-fee", "word-name", "word-brochure"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "question",
+      "title": "本次服务询问",
+      "values": { "fee": "询问本项服务费用", "company": "询问公司名称" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-people-in-service-teach-1",
+      "kind": "teach",
+      "title": "服务与交易角色",
+      "prompt": "虚构Lin Maps公司提供地图资料服务，费用卡标5 C。人物卡有顾客、委托客户、卖方与买方，staff指本台工作人员这个集合，其中一位employee为一位employer工作。角色信息来自本卡，不从身份推断业务权限。最后问费用或公司名，尚未购买服务。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-people-in-service-first"
+    },
+    {
+      "id": "unit-people-in-service-teach-2",
+      "kind": "teach",
+      "title": "工作人员、雇佣与企业",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-people-in-service-second"
+    },
+    {
+      "id": "unit-people-in-service-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-people-in-service-support"
+    },
+    {
+      "id": "unit-people-in-service-recognize-1",
+      "kind": "recognize",
+      "title": "区分顾客与服务",
+      "prompt": "A图显示顾客问地图资料服务，还没有成交。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-service", "word-customer", "word-client", "word-seller"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The customer asks about the service.",
+      "lineTranslation": "顾客询问这项服务。",
+      "options": [
+        {
+          "id": "unit-people-in-service-recognize-1-yes",
+          "english": "The customer asks about the service.",
+          "translation": "顾客询问这项服务。",
+          "wordIds": ["word-service", "word-customer"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-in-service-recognize-1-other",
+          "english": "The client speaks to the seller.",
+          "translation": "客户与卖方交谈。",
+          "wordIds": ["word-client", "word-seller"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-in-service-recognize-2",
+      "kind": "recognize",
+      "title": "读客户与卖方角色",
+      "prompt": "B图一位委托客户向卖方咨询服务。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-client", "word-seller", "word-buyer", "word-staff", "word-brochure"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The client speaks to the seller.",
+      "lineTranslation": "客户与卖方交谈。",
+      "options": [
+        {
+          "id": "unit-people-in-service-recognize-2-yes",
+          "english": "The client speaks to the seller.",
+          "translation": "客户与卖方交谈。",
+          "wordIds": ["word-client", "word-seller"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-in-service-recognize-2-other",
+          "english": "The buyer asks the staff for a brochure.",
+          "translation": "买方向工作人员请求宣传册。",
+          "wordIds": ["word-buyer", "word-staff", "word-brochure"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-in-service-recognize-3",
+      "kind": "recognize",
+      "title": "分清买方和工作人员",
+      "prompt": "C图买方角色请求宣传册，staff在这里指工作人员集合。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-buyer", "word-staff", "word-brochure", "word-employee", "word-employer"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The buyer asks the staff for a brochure.",
+      "lineTranslation": "买方向工作人员请求宣传册。",
+      "options": [
+        {
+          "id": "unit-people-in-service-recognize-3-yes",
+          "english": "The buyer asks the staff for a brochure.",
+          "translation": "买方向工作人员请求宣传册。",
+          "wordIds": ["word-buyer", "word-staff", "word-brochure"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-in-service-recognize-3-other",
+          "english": "The employee works for the employer.",
+          "translation": "雇员为雇主工作。",
+          "wordIds": ["word-employee", "word-employer"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-in-service-recognize-4",
+      "kind": "recognize",
+      "title": "区分雇员与雇主",
+      "prompt": "D人物卡明确给出这两人的雇佣关系。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-employee", "word-employer", "word-business", "word-company"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The employee works for the employer.",
+      "lineTranslation": "雇员为雇主工作。",
+      "options": [
+        {
+          "id": "unit-people-in-service-recognize-4-yes",
+          "english": "The employee works for the employer.",
+          "translation": "雇员为雇主工作。",
+          "wordIds": ["word-employee", "word-employer"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-in-service-recognize-4-other",
+          "english": "This business is a small company.",
+          "translation": "这家企业是一家小公司。",
+          "wordIds": ["word-business", "word-company"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-in-service-recognize-5",
+      "kind": "recognize",
+      "title": "读企业与公司标签",
+      "prompt": "E卡把虚构Lin Maps标为一家小公司。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-business", "word-company", "word-service", "word-customer"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This business is a small company.",
+      "lineTranslation": "这家企业是一家小公司。",
+      "options": [
+        {
+          "id": "unit-people-in-service-recognize-5-yes",
+          "english": "This business is a small company.",
+          "translation": "这家企业是一家小公司。",
+          "wordIds": ["word-business", "word-company"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-in-service-recognize-5-other",
+          "english": "The customer asks about the service.",
+          "translation": "顾客询问这项服务。",
+          "wordIds": ["word-service", "word-customer"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-in-service-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“雇员为雇主工作。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-employee", "word-employer"],
+      "tokens": ["The", "employee", "works", "for", "the", "employer."],
+      "options": [
+        {
+          "id": "unit-people-in-service-order-answer",
+          "english": "The employee works for the employer.",
+          "translation": "雇员为雇主工作。",
+          "wordIds": ["word-employee", "word-employer"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["The employee works for the employer."]
+        }
+      ]
+    },
+    {
+      "id": "unit-people-in-service-choice",
+      "kind": "choice",
+      "title": "本次服务询问",
+      "prompt": "费用卡与公司名卡都已展示，可再询问服务费用或公司名称。",
+      "requiresWordIds": ["word-service", "word-please", "word-fee", "word-company", "word-name"],
+      "options": [
+        {
+          "id": "unit-people-in-service-choose-fee",
+          "english": "Could you tell me the fee for this service, please?",
+          "translation": "可以请你告诉我这项服务的费用吗？",
+          "wordIds": ["word-service", "word-please", "word-fee"],
+          "acceptable": true,
+          "feedback": "你选择了询问本项服务费用。接下来用这一项做完整表达。",
+          "effects": { "question": "fee" }
+        },
+        {
+          "id": "unit-people-in-service-choose-company",
+          "english": "Could you tell me the name of this company, please?",
+          "translation": "可以请你告诉我这家公司的名称吗？",
+          "wordIds": ["word-company", "word-please", "word-name"],
+          "acceptable": true,
+          "feedback": "你选择了询问公司名称。接下来用这一项做完整表达。",
+          "effects": { "question": "company" }
+        }
+      ]
+    },
+    {
+      "id": "unit-people-in-service-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只问所选信息，范围始终是本次服务或这家公司。",
+      "requiresWordIds": ["word-service", "word-please", "word-fee", "word-company", "word-name"],
+      "speaker": "模拟服务台接待员 Mei",
+      "line": "Which information would you like to ask for?",
+      "lineTranslation": "你想询问哪项信息？",
+      "cases": [
+        {
+          "when": { "question": "fee" },
+          "prompt": "只问所选信息，范围始终是本次服务或这家公司。",
+          "options": [
+            {
+              "id": "unit-people-in-service-express-fee",
+              "english": "Could you tell me the fee for this service, please?",
+              "translation": "可以请你告诉我这项服务的费用吗？",
+              "wordIds": ["word-service", "word-please", "word-fee"],
+              "acceptable": true,
+              "feedback": "你询问本项服务的费用，没有购买或付款。",
+              "accepted": [
+                "Could you tell me the fee for this service, please?",
+                "What is the fee for this service?",
+                "I'd like to know the fee for this service, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "question": "company" },
+          "prompt": "只问所选信息，范围始终是本次服务或这家公司。",
+          "options": [
+            {
+              "id": "unit-people-in-service-express-company",
+              "english": "Could you tell me the name of this company, please?",
+              "translation": "可以请你告诉我这家公司的名称吗？",
+              "wordIds": ["word-company", "word-please", "word-name"],
+              "acceptable": true,
+              "feedback": "你询问这家虚构公司的名称。",
+              "accepted": [
+                "Could you tell me the name of this company, please?",
+                "What is the name of this company?",
+                "I'd like to know the name of this company, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which information would you like to ask for?",
+        "replyTranslation": "你想询问哪项信息？"
+      }
+    },
+    {
+      "id": "unit-people-in-service-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "question": "fee" },
+          "prompt": "你询问本项服务的费用，没有购买或付款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-people-in-service-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-people-in-service-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "question": "company" },
+          "prompt": "你询问这家虚构公司的名称。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-people-in-service-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-people-in-service-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识顾客、客户、卖方、买方、工作人员、雇员与企业，再问本次服务费用或公司名称。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 154,
+    "theme": "communication"
+  }
+}

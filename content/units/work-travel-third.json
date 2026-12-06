@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-travel-third",
+  "type": "teaching",
+  "title": "核对用车费用与可达条件",
+  "description": "在核对用车费用与可达条件的情境里学习新词，听懂例句，并练习说清下一步计划。",
+  "contextDefaults": {
+    "focus": null
+  },
+  "words": [
+    {
+      "id": "word-mileage",
+      "english": "mileage",
+      "translation": "行驶里程",
+      "example": "The mileage record includes the toll for this trip. I will check the mileage. I am going to check the mileage. I plan to check the mileage.",
+      "exampleTranslation": "这份行程里程记录包含本次出行的通行费。 我会核对行驶里程。 我打算核对行驶里程。 我计划核对行驶里程。"
+    },
+    {
+      "id": "word-toll",
+      "english": "toll",
+      "translation": "道路或桥梁通行费",
+      "example": "The mileage record includes the toll for this trip.",
+      "exampleTranslation": "这份行程里程记录包含本次出行的通行费。"
+    },
+    {
+      "id": "word-detour",
+      "english": "detour",
+      "translation": "绕行；绕行路线",
+      "example": "Check the lease before taking the rental car on a detour.",
+      "exampleTranslation": "开租来的车绕行前，先核对租赁合同。"
+    },
+    {
+      "id": "word-lease",
+      "english": "lease",
+      "translation": "租赁合同；租赁",
+      "example": "Check the lease before taking the rental car on a detour.",
+      "exampleTranslation": "开租来的车绕行前，先核对租赁合同。"
+    },
+    {
+      "id": "word-chauffeur",
+      "english": "chauffeur",
+      "translation": "专职司机",
+      "example": "The chauffeur can drive the team, or we can arrange a carpool.",
+      "exampleTranslation": "专职司机可以接送团队，也可以安排合乘。"
+    },
+    {
+      "id": "word-carpool",
+      "english": "carpool",
+      "translation": "拼车；合乘安排",
+      "example": "The chauffeur can drive the team, or we can arrange a carpool.",
+      "exampleTranslation": "专职司机可以接送团队，也可以安排合乘。"
+    },
+    {
+      "id": "word-rideshare",
+      "english": "rideshare",
+      "translation": "共享乘车；网约合乘",
+      "example": "Check the accessibility of the rideshare vehicle before booking.",
+      "exampleTranslation": "预订前先核对合乘车辆的无障碍使用条件。"
+    },
+    {
+      "id": "word-accessibility",
+      "english": "accessibility",
+      "translation": "可进入性；无障碍使用条件",
+      "example": "Check the accessibility of the rideshare vehicle before booking. I will check the accessibility. I am going to check the accessibility. I plan to check the accessibility.",
+      "exampleTranslation": "预订前先核对合乘车辆的无障碍使用条件。 我会核对无障碍使用条件。 我打算核对无障碍使用条件。 我计划核对无障碍使用条件。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will check the mileage. I will check the accessibility.",
+      "exampleTranslation": "我会核对行驶里程。 我会核对无障碍使用条件。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the plan.",
+      "exampleTranslation": "我会阅读计划。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the mileage. I will check the accessibility.",
+      "exampleTranslation": "我会核对行驶里程。 我会核对无障碍使用条件。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-travel-third-1",
+      "title": "词卡 1",
+      "wordIds": ["word-mileage", "word-toll", "word-detour", "word-lease", "word-chauffeur"]
+    },
+    {
+      "id": "group-work-travel-third-2",
+      "title": "词卡 2",
+      "wordIds": ["word-carpool", "word-rideshare", "word-accessibility"]
+    },
+    {
+      "id": "group-work-travel-third-3",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会核对行驶里程。",
+        "b": "我会核对无障碍使用条件。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-travel-third-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-travel-third-1"
+    },
+    {
+      "id": "unit-work-travel-third-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-travel-third-2"
+    },
+    {
+      "id": "unit-work-travel-third-teach-3",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-travel-third-3"
+    },
+    {
+      "id": "unit-work-travel-third-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-mileage", "word-toll", "word-detour", "word-lease"],
+      "speaker": "同事 Jo",
+      "line": "The mileage record includes the toll for this trip.",
+      "lineTranslation": "这份行程里程记录包含本次出行的通行费。",
+      "options": [
+        {
+          "id": "unit-work-travel-third-recognize-1-yes",
+          "english": "The mileage record includes the toll for this trip.",
+          "translation": "这份行程里程记录包含本次出行的通行费。",
+          "wordIds": ["word-mileage", "word-toll"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-travel-third-recognize-1-other",
+          "english": "Check the lease before taking the rental car on a detour.",
+          "translation": "开租来的车绕行前，先核对租赁合同。",
+          "wordIds": ["word-detour", "word-lease"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-travel-third-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-detour", "word-lease", "word-chauffeur", "word-carpool"],
+      "speaker": "同事 Jo",
+      "line": "Check the lease before taking the rental car on a detour.",
+      "lineTranslation": "开租来的车绕行前，先核对租赁合同。",
+      "options": [
+        {
+          "id": "unit-work-travel-third-recognize-2-yes",
+          "english": "Check the lease before taking the rental car on a detour.",
+          "translation": "开租来的车绕行前，先核对租赁合同。",
+          "wordIds": ["word-detour", "word-lease"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-travel-third-recognize-2-other",
+          "english": "The chauffeur can drive the team, or we can arrange a carpool.",
+          "translation": "专职司机可以接送团队，也可以安排合乘。",
+          "wordIds": ["word-chauffeur", "word-carpool"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-travel-third-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-chauffeur", "word-carpool", "word-rideshare", "word-accessibility"],
+      "speaker": "同事 Jo",
+      "line": "The chauffeur can drive the team, or we can arrange a carpool.",
+      "lineTranslation": "专职司机可以接送团队，也可以安排合乘。",
+      "options": [
+        {
+          "id": "unit-work-travel-third-recognize-3-yes",
+          "english": "The chauffeur can drive the team, or we can arrange a carpool.",
+          "translation": "专职司机可以接送团队，也可以安排合乘。",
+          "wordIds": ["word-chauffeur", "word-carpool"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-travel-third-recognize-3-other",
+          "english": "Check the accessibility of the rideshare vehicle before booking.",
+          "translation": "预订前先核对合乘车辆的无障碍使用条件。",
+          "wordIds": ["word-rideshare", "word-accessibility"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-travel-third-recognize-4",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-rideshare", "word-accessibility", "word-mileage", "word-toll"],
+      "speaker": "同事 Jo",
+      "line": "Check the accessibility of the rideshare vehicle before booking.",
+      "lineTranslation": "预订前先核对合乘车辆的无障碍使用条件。",
+      "options": [
+        {
+          "id": "unit-work-travel-third-recognize-4-yes",
+          "english": "Check the accessibility of the rideshare vehicle before booking.",
+          "translation": "预订前先核对合乘车辆的无障碍使用条件。",
+          "wordIds": ["word-rideshare", "word-accessibility"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-travel-third-recognize-4-other",
+          "english": "The mileage record includes the toll for this trip.",
+          "translation": "这份行程里程记录包含本次出行的通行费。",
+          "wordIds": ["word-mileage", "word-toll"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-travel-third-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-mileage", "word-i"],
+      "tokens": ["check", "the", "mileage.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-travel-third-order-plan",
+          "english": "I will check the mileage.",
+          "translation": "我会核对行驶里程。",
+          "wordIds": ["word-mileage", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will check the mileage.",
+            "I am going to check the mileage.",
+            "I plan to check the mileage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-travel-third-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-mileage",
+        "word-accessibility",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-travel-third-choose-focus-a",
+          "english": "I will check the mileage.",
+          "translation": "我会核对行驶里程。",
+          "wordIds": ["word-mileage", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will check the mileage.",
+            "I am going to check the mileage.",
+            "I plan to check the mileage."
+          ]
+        },
+        {
+          "id": "unit-work-travel-third-choose-focus-b",
+          "english": "I will check the accessibility.",
+          "translation": "我会核对无障碍使用条件。",
+          "wordIds": ["word-accessibility", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will check the accessibility.",
+            "I am going to check the accessibility.",
+            "I plan to check the accessibility."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-travel-third-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-mileage",
+        "word-accessibility",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-travel-third-express-focus-a",
+              "english": "I will check the mileage.",
+              "translation": "我会核对行驶里程。",
+              "wordIds": ["word-mileage", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the mileage.",
+                "I am going to check the mileage.",
+                "I plan to check the mileage."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-travel-third-express-focus-b",
+              "english": "I will check the accessibility.",
+              "translation": "我会核对无障碍使用条件。",
+              "wordIds": ["word-accessibility", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the accessibility.",
+                "I am going to check the accessibility.",
+                "I plan to check the accessibility."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-travel-third-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-travel-third-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 254,
+    "theme": "travel",
+    "summary": "读中转、场所与领事资料；协调会议接待与餐饮；核对用车费用与可达条件"
+  }
+}

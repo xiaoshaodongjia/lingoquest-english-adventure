@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-scheduling-first",
+  "type": "teaching",
+  "title": "读清相邻、连续和待定安排",
+  "description": "在读清相邻、连续和待定安排的情境里学习新词，听懂例句，并练习说清下一步计划。",
+  "contextDefaults": {
+    "focus": null
+  },
+  "words": [
+    {
+      "id": "word-adjacent",
+      "english": "adjacent",
+      "translation": "相邻的",
+      "example": "Concurrent workshops will use adjacent rooms.",
+      "exampleTranslation": "同时进行的工作坊会使用相邻的房间。"
+    },
+    {
+      "id": "word-concurrent",
+      "english": "concurrent",
+      "translation": "同时发生的；并行的",
+      "example": "Concurrent workshops will use adjacent rooms.",
+      "exampleTranslation": "同时进行的工作坊会使用相邻的房间。"
+    },
+    {
+      "id": "word-consecutive",
+      "english": "consecutive",
+      "translation": "连续的；接连的",
+      "example": "The two interviews are consecutive, not simultaneous.",
+      "exampleTranslation": "这两场面试接连进行，并不是同时进行。"
+    },
+    {
+      "id": "word-simultaneous",
+      "english": "simultaneous",
+      "translation": "同时进行的",
+      "example": "The two interviews are consecutive, not simultaneous.",
+      "exampleTranslation": "这两场面试接连进行，并不是同时进行。"
+    },
+    {
+      "id": "word-sequential",
+      "english": "sequential",
+      "translation": "按顺序的；依次的",
+      "example": "These sequential tasks begin after the pending request is approved.",
+      "exampleTranslation": "这些按顺序进行的任务会在待定申请获批后开始。"
+    },
+    {
+      "id": "word-pending",
+      "english": "pending",
+      "translation": "待定的；等待处理的",
+      "example": "These sequential tasks begin after the pending request is approved.",
+      "exampleTranslation": "这些按顺序进行的任务会在待定申请获批后开始。"
+    },
+    {
+      "id": "word-suspend",
+      "english": "suspend",
+      "translation": "暂停；暂时停止",
+      "example": "We may suspend the service during the upcoming inspection.",
+      "exampleTranslation": "即将开展检查时，我们可能暂停服务。"
+    },
+    {
+      "id": "word-upcoming",
+      "english": "upcoming",
+      "translation": "即将到来的",
+      "example": "We may suspend the service during the upcoming inspection. I will check the upcoming inspection. I am going to check the upcoming inspection. I plan to check the upcoming inspection.",
+      "exampleTranslation": "即将开展检查时，我们可能暂停服务。 我会核对即将进行的检查。 我打算核对即将进行的检查。 我计划核对即将进行的检查。"
+    },
+    {
+      "id": "word-forthcoming",
+      "english": "forthcoming",
+      "translation": "即将发生的；愿意提供信息的",
+      "example": "The preliminary report describes the forthcoming changes.",
+      "exampleTranslation": "初步报告介绍了即将发生的变化。"
+    },
+    {
+      "id": "word-preliminary",
+      "english": "preliminary",
+      "translation": "初步的；预备的",
+      "example": "The preliminary report describes the forthcoming changes. I will read the preliminary report. I am going to read the preliminary report. I plan to read the preliminary report.",
+      "exampleTranslation": "初步报告介绍了即将发生的变化。 我会阅读初步报告。 我打算阅读初步报告。 我计划阅读初步报告。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will read the preliminary report. I will check the upcoming inspection.",
+      "exampleTranslation": "我会阅读初步报告。 我会核对即将进行的检查。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the preliminary report.",
+      "exampleTranslation": "我会阅读初步报告。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the upcoming inspection.",
+      "exampleTranslation": "我会核对即将进行的检查。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-scheduling-first-1",
+      "title": "词卡 1",
+      "wordIds": [
+        "word-adjacent",
+        "word-concurrent",
+        "word-consecutive",
+        "word-simultaneous",
+        "word-sequential"
+      ]
+    },
+    {
+      "id": "group-work-scheduling-first-2",
+      "title": "词卡 2",
+      "wordIds": ["word-pending", "word-suspend", "word-upcoming", "word-forthcoming", "word-preliminary"]
+    },
+    {
+      "id": "group-work-scheduling-first-3",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会阅读初步报告。",
+        "b": "我会核对即将进行的检查。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-scheduling-first-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-scheduling-first-1"
+    },
+    {
+      "id": "unit-work-scheduling-first-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-scheduling-first-2"
+    },
+    {
+      "id": "unit-work-scheduling-first-teach-3",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-scheduling-first-3"
+    },
+    {
+      "id": "unit-work-scheduling-first-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-adjacent", "word-concurrent", "word-consecutive", "word-simultaneous"],
+      "speaker": "同事 Jo",
+      "line": "Concurrent workshops will use adjacent rooms.",
+      "lineTranslation": "同时进行的工作坊会使用相邻的房间。",
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-recognize-1-yes",
+          "english": "Concurrent workshops will use adjacent rooms.",
+          "translation": "同时进行的工作坊会使用相邻的房间。",
+          "wordIds": ["word-adjacent", "word-concurrent"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-scheduling-first-recognize-1-other",
+          "english": "The two interviews are consecutive, not simultaneous.",
+          "translation": "这两场面试接连进行，并不是同时进行。",
+          "wordIds": ["word-consecutive", "word-simultaneous"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-scheduling-first-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-consecutive", "word-simultaneous", "word-sequential", "word-pending"],
+      "speaker": "同事 Jo",
+      "line": "The two interviews are consecutive, not simultaneous.",
+      "lineTranslation": "这两场面试接连进行，并不是同时进行。",
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-recognize-2-yes",
+          "english": "The two interviews are consecutive, not simultaneous.",
+          "translation": "这两场面试接连进行，并不是同时进行。",
+          "wordIds": ["word-consecutive", "word-simultaneous"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-scheduling-first-recognize-2-other",
+          "english": "These sequential tasks begin after the pending request is approved.",
+          "translation": "这些按顺序进行的任务会在待定申请获批后开始。",
+          "wordIds": ["word-sequential", "word-pending"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-scheduling-first-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-sequential", "word-pending", "word-suspend", "word-upcoming"],
+      "speaker": "同事 Jo",
+      "line": "These sequential tasks begin after the pending request is approved.",
+      "lineTranslation": "这些按顺序进行的任务会在待定申请获批后开始。",
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-recognize-3-yes",
+          "english": "These sequential tasks begin after the pending request is approved.",
+          "translation": "这些按顺序进行的任务会在待定申请获批后开始。",
+          "wordIds": ["word-sequential", "word-pending"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-scheduling-first-recognize-3-other",
+          "english": "We may suspend the service during the upcoming inspection.",
+          "translation": "即将开展检查时，我们可能暂停服务。",
+          "wordIds": ["word-suspend", "word-upcoming"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-scheduling-first-recognize-4",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-suspend", "word-upcoming", "word-forthcoming", "word-preliminary"],
+      "speaker": "同事 Jo",
+      "line": "We may suspend the service during the upcoming inspection.",
+      "lineTranslation": "即将开展检查时，我们可能暂停服务。",
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-recognize-4-yes",
+          "english": "We may suspend the service during the upcoming inspection.",
+          "translation": "即将开展检查时，我们可能暂停服务。",
+          "wordIds": ["word-suspend", "word-upcoming"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-scheduling-first-recognize-4-other",
+          "english": "The preliminary report describes the forthcoming changes.",
+          "translation": "初步报告介绍了即将发生的变化。",
+          "wordIds": ["word-forthcoming", "word-preliminary"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-scheduling-first-recognize-5",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-forthcoming", "word-preliminary", "word-adjacent", "word-concurrent"],
+      "speaker": "同事 Jo",
+      "line": "The preliminary report describes the forthcoming changes.",
+      "lineTranslation": "初步报告介绍了即将发生的变化。",
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-recognize-5-yes",
+          "english": "The preliminary report describes the forthcoming changes.",
+          "translation": "初步报告介绍了即将发生的变化。",
+          "wordIds": ["word-forthcoming", "word-preliminary"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-scheduling-first-recognize-5-other",
+          "english": "Concurrent workshops will use adjacent rooms.",
+          "translation": "同时进行的工作坊会使用相邻的房间。",
+          "wordIds": ["word-adjacent", "word-concurrent"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-scheduling-first-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-preliminary", "word-i"],
+      "tokens": ["read", "the", "preliminary", "report.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-order-plan",
+          "english": "I will read the preliminary report.",
+          "translation": "我会阅读初步报告。",
+          "wordIds": ["word-preliminary", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will read the preliminary report.",
+            "I am going to read the preliminary report.",
+            "I plan to read the preliminary report."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-scheduling-first-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-preliminary",
+        "word-upcoming",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-choose-focus-a",
+          "english": "I will read the preliminary report.",
+          "translation": "我会阅读初步报告。",
+          "wordIds": ["word-preliminary", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will read the preliminary report.",
+            "I am going to read the preliminary report.",
+            "I plan to read the preliminary report."
+          ]
+        },
+        {
+          "id": "unit-work-scheduling-first-choose-focus-b",
+          "english": "I will check the upcoming inspection.",
+          "translation": "我会核对即将进行的检查。",
+          "wordIds": ["word-upcoming", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will check the upcoming inspection.",
+            "I am going to check the upcoming inspection.",
+            "I plan to check the upcoming inspection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-scheduling-first-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-preliminary",
+        "word-upcoming",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-scheduling-first-express-focus-a",
+              "english": "I will read the preliminary report.",
+              "translation": "我会阅读初步报告。",
+              "wordIds": ["word-preliminary", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the preliminary report.",
+                "I am going to read the preliminary report.",
+                "I plan to read the preliminary report."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-scheduling-first-express-focus-b",
+              "english": "I will check the upcoming inspection.",
+              "translation": "我会核对即将进行的检查。",
+              "wordIds": ["word-upcoming", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the upcoming inspection.",
+                "I am going to check the upcoming inspection.",
+                "I plan to check the upcoming inspection."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-scheduling-first-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-scheduling-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 244,
+    "theme": "work",
+    "summary": "读清相邻、连续和待定安排；协调临时计划与重复任务；调整顺序并判断工作效率"
+  }
+}

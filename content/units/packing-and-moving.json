@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-packing-and-moving",
+  "type": "teaching",
+  "title": "认推拉、球类动作与收包计划",
+  "description": "按虚构练习门、软球、按钮和两个包的角色卡，认识推拉、跳、扔、接、击、按、装包、拆包和锁门；只选择下一步计划，不执行真实操作。",
+  "contextDefaults": { "door-plan": null, "bag-plan": null },
+  "words": [
+    {
+      "id": "word-push",
+      "english": "push",
+      "translation": "推",
+      "example": "I will push door A. I am going to push door A. I plan to push door A.",
+      "exampleTranslation": "我会推练习门A。 我打算推A门。 我计划推A门。"
+    },
+    {
+      "id": "word-pull",
+      "english": "pull",
+      "translation": "拉",
+      "example": "I will pull door B. I am going to pull door B. I plan to pull door B.",
+      "exampleTranslation": "我会拉练习门B。 我打算拉B门。 我计划拉B门。"
+    },
+    {
+      "id": "word-jump",
+      "english": "jump",
+      "translation": "跳",
+      "example": "I will jump at the marked spot.",
+      "exampleTranslation": "我会在标示位置跳。"
+    },
+    {
+      "id": "word-throw",
+      "english": "throw",
+      "translation": "扔；投",
+      "example": "I will throw the soft ball.",
+      "exampleTranslation": "我会扔这个软球。"
+    },
+    {
+      "id": "word-catch",
+      "english": "catch",
+      "translation": "接住；抓住",
+      "example": "I will catch the soft ball.",
+      "exampleTranslation": "我会接住这个软球。"
+    },
+    {
+      "id": "word-hit",
+      "english": "hit",
+      "translation": "击打；打中",
+      "example": "I will hit the soft ball with my hand.",
+      "exampleTranslation": "我会用手击打这个软球。"
+    },
+    {
+      "id": "word-press",
+      "english": "press",
+      "translation": "按；压",
+      "example": "I will press the practice button.",
+      "exampleTranslation": "我会按练习按钮。"
+    },
+    {
+      "id": "word-pack",
+      "english": "pack",
+      "translation": "装包；打包",
+      "example": "I will pack bag A. I am going to pack bag A. I plan to pack bag A.",
+      "exampleTranslation": "我会装好A包。A包当前尚未装物。 我打算装A包。 我计划装A包。"
+    },
+    {
+      "id": "word-unpack",
+      "english": "unpack",
+      "translation": "打开并取出；拆包",
+      "example": "I will unpack bag B. I am going to unpack bag B. I plan to unpack bag B.",
+      "exampleTranslation": "我会从已装好的B包取出物品。 我打算拆B包。 我计划拆B包。"
+    },
+    {
+      "id": "word-lock",
+      "english": "lock",
+      "translation": "锁上",
+      "example": "I will lock the sample door.",
+      "exampleTranslation": "我会锁上样例门。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will push door A. I will pull door B.",
+      "exampleTranslation": "我会推A门。我会拉B门。"
+    },
+    {
+      "id": "word-door",
+      "english": "door",
+      "translation": "门",
+      "example": "I will push door A. I will pull door B.",
+      "exampleTranslation": "我会推A门。我会拉B门。"
+    },
+    {
+      "id": "word-soft",
+      "english": "soft",
+      "translation": "柔软的；轻柔的",
+      "example": "I will jump at the marked spot. I will throw the soft ball.",
+      "exampleTranslation": "我会在标示位置跳，并扔软球。"
+    },
+    {
+      "id": "word-hand",
+      "english": "hand",
+      "translation": "手",
+      "example": "I will catch the soft ball. I will hit the soft ball with my hand.",
+      "exampleTranslation": "我会接住软球，也会用手击打软球。"
+    },
+    {
+      "id": "word-button",
+      "english": "button",
+      "translation": "纽扣；按钮",
+      "example": "I will press the practice button. I will pack bag A.",
+      "exampleTranslation": "我会按练习按钮。我会装A包。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I will press the practice button. I will pack bag A.",
+      "exampleTranslation": "我会按练习按钮。我会装A包。"
+    },
+    {
+      "id": "word-sample",
+      "english": "sample",
+      "translation": "样品；样本",
+      "example": "I will unpack bag B. I will lock the sample door.",
+      "exampleTranslation": "我会拆B包。我会锁上样例门。"
+    },
+    {
+      "id": "word-key",
+      "english": "key",
+      "translation": "钥匙；房间钥匙",
+      "example": "The sample key is beside door A.",
+      "exampleTranslation": "样例钥匙在A门旁。"
+    },
+    {
+      "id": "word-beside",
+      "english": "beside",
+      "translation": "在……旁边",
+      "example": "The sample key is beside door A.",
+      "exampleTranslation": "样例钥匙在A门旁。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "packing-and-moving-group-set-1",
+      "title": "门的标示与软球动作都是虚构练习",
+      "wordIds": ["word-push", "word-pull", "word-jump", "word-throw", "word-catch", "word-hit", "word-press"]
+    },
+    {
+      "id": "packing-and-moving-group-set-2",
+      "title": "练习按钮与两个包的初始状态明确",
+      "wordIds": ["word-pack", "word-unpack", "word-lock", "word-i", "word-door", "word-soft", "word-hand"]
+    },
+    {
+      "id": "packing-and-moving-group-set-3",
+      "title": "推拉与装拆各选下一步",
+      "wordIds": ["word-button", "word-bag", "word-sample", "word-key", "word-beside"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "door-plan",
+      "title": "选一张练习门动作卡",
+      "values": { "push": "计划推门A", "pull": "计划拉门B" }
+    },
+    {
+      "key": "bag-plan",
+      "title": "选一张包的初始角色卡",
+      "values": { "pack": "计划装空A包", "unpack": "计划拆已装好的B包" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-packing-and-moving-teach-set-1",
+      "kind": "teach",
+      "title": "门的标示与软球动作都是虚构练习",
+      "prompt": "练习门A标Push，门B标Pull，动作按各自标签计划。独立软球动作卡分别准备在标示点跳、扔软球、接软球、用手击软球；没有比赛成绩或实际动作结果。",
+      "requiresWordIds": [],
+      "groupId": "packing-and-moving-group-set-1"
+    },
+    {
+      "id": "unit-packing-and-moving-teach-set-2",
+      "kind": "teach",
+      "title": "练习按钮与两个包的初始状态明确",
+      "prompt": "按钮是离线练习按钮，不触发设备或发消息。A包当前空、准备装物；B包当前已装好、准备取物。两包是不同角色卡，不把同一包同时当空包和装好包。",
+      "requiresWordIds": [],
+      "groupId": "packing-and-moving-group-set-2"
+    },
+    {
+      "id": "unit-packing-and-moving-teach-set-3",
+      "kind": "teach",
+      "title": "推拉与装拆各选下一步",
+      "prompt": "可选门A的推计划或门B的拉计划，再选A包装包或B包拆包。样例钥匙在门A旁，锁门也只是计划；所有完整表达先提供，未操作真实门、包或按钮。",
+      "requiresWordIds": [],
+      "groupId": "packing-and-moving-group-set-3"
+    },
+    {
+      "id": "unit-packing-and-moving-recognize-push-pull",
+      "kind": "recognize",
+      "title": "按不同练习门保留推和拉",
+      "prompt": "门A标Push，门B标Pull。",
+      "requiresWordIds": ["word-i", "word-push", "word-door", "word-pull"],
+      "speaker": "虚拟门动作计划者",
+      "line": "I will push door A. I will pull door B.",
+      "lineTranslation": "我会推A门。我会拉B门。",
+      "options": [
+        {
+          "id": "packing-and-moving-recognize-push-pull-right",
+          "english": "I will push door A. I will pull door B.",
+          "translation": "我会推A门。我会拉B门。",
+          "wordIds": ["word-i", "word-push", "word-door", "word-pull"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "packing-and-moving-recognize-push-pull-other",
+          "english": "I will pull door A. I will push door B.",
+          "translation": "我会拉A门。我会推B门。",
+          "wordIds": ["word-i", "word-pull", "word-door", "word-push"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-recognize-jump-throw",
+      "kind": "recognize",
+      "title": "跳与扔软球仍是计划",
+      "prompt": "独立动作卡准备在标示点跳，并扔软球。",
+      "requiresWordIds": ["word-i", "word-jump", "word-throw", "word-soft"],
+      "speaker": "虚拟球类动作计划者",
+      "line": "I will jump at the marked spot. I will throw the soft ball.",
+      "lineTranslation": "我会在标示位置跳，并扔软球。",
+      "options": [
+        {
+          "id": "packing-and-moving-recognize-jump-throw-right",
+          "english": "I will jump at the marked spot. I will throw the soft ball.",
+          "translation": "我会在标示位置跳，并扔软球。",
+          "wordIds": ["word-i", "word-jump", "word-throw", "word-soft"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "packing-and-moving-recognize-jump-throw-other",
+          "english": "I jumped at the marked spot. I threw the soft ball.",
+          "translation": "我在标示位置跳过，也扔过软球。",
+          "wordIds": ["word-i", "word-jump", "word-throw", "word-soft"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-recognize-catch-hit",
+      "kind": "recognize",
+      "title": "接住与用手击打两个动作分别给定",
+      "prompt": "动作卡分别准备接软球、用手击软球，没有实际完成。",
+      "requiresWordIds": ["word-i", "word-catch", "word-soft", "word-hit", "word-hand"],
+      "speaker": "虚拟球类动作计划者",
+      "line": "I will catch the soft ball. I will hit the soft ball with my hand.",
+      "lineTranslation": "我会接住软球，也会用手击打软球。",
+      "options": [
+        {
+          "id": "packing-and-moving-recognize-catch-hit-right",
+          "english": "I will catch the soft ball. I will hit the soft ball with my hand.",
+          "translation": "我会接住软球，也会用手击打软球。",
+          "wordIds": ["word-i", "word-catch", "word-soft", "word-hit", "word-hand"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "packing-and-moving-recognize-catch-hit-other",
+          "english": "I caught the soft ball. I hit the soft ball with my hand.",
+          "translation": "我接过软球，也用手击过软球。",
+          "wordIds": ["word-i", "word-catch", "word-soft", "word-hit", "word-hand"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-recognize-press-pack",
+      "kind": "recognize",
+      "title": "练习按钮与A包未执行计划",
+      "prompt": "离线按钮准备按，空A包准备装物。",
+      "requiresWordIds": ["word-i", "word-press", "word-button", "word-pack", "word-bag"],
+      "speaker": "虚拟准备者",
+      "line": "I will press the practice button. I will pack bag A.",
+      "lineTranslation": "我会按练习按钮。我会装A包。",
+      "options": [
+        {
+          "id": "packing-and-moving-recognize-press-pack-right",
+          "english": "I will press the practice button. I will pack bag A.",
+          "translation": "我会按练习按钮。我会装A包。",
+          "wordIds": ["word-i", "word-press", "word-button", "word-pack", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "packing-and-moving-recognize-press-pack-other",
+          "english": "I pressed the practice button. I packed bag A.",
+          "translation": "我按过练习按钮，装好了A包。",
+          "wordIds": ["word-i", "word-press", "word-button", "word-pack", "word-bag"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-recognize-unpack-lock",
+      "kind": "recognize",
+      "title": "B包已装好，拆包和锁门待执行",
+      "prompt": "B包现在装好，角色准备取物并锁样例门。",
+      "requiresWordIds": ["word-i", "word-unpack", "word-bag", "word-lock", "word-sample", "word-door"],
+      "speaker": "虚拟准备者",
+      "line": "I will unpack bag B. I will lock the sample door.",
+      "lineTranslation": "我会拆B包。我会锁上样例门。",
+      "options": [
+        {
+          "id": "packing-and-moving-recognize-unpack-lock-right",
+          "english": "I will unpack bag B. I will lock the sample door.",
+          "translation": "我会拆B包。我会锁上样例门。",
+          "wordIds": ["word-i", "word-unpack", "word-bag", "word-lock", "word-sample", "word-door"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "packing-and-moving-recognize-unpack-lock-other",
+          "english": "I will unpack bag A. I will lock the sample door.",
+          "translation": "我会拆A包。我会锁上样例门。",
+          "wordIds": ["word-i", "word-unpack", "word-bag", "word-lock", "word-sample", "word-door"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-order-lock",
+      "kind": "order",
+      "title": "拼出锁样例门的计划",
+      "prompt": "这句只说接下来要锁门，没有锁好结果。",
+      "requiresWordIds": ["word-i", "word-lock", "word-sample", "word-door"],
+      "speaker": "你",
+      "tokens": ["I", "will", "lock", "the", "sample", "door."],
+      "options": [
+        {
+          "id": "packing-and-moving-order-lock-right",
+          "english": "I will lock the sample door.",
+          "translation": "我会锁上样例门。",
+          "wordIds": ["word-i", "word-lock", "word-sample", "word-door"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-choose-door",
+      "kind": "choice",
+      "title": "选一张练习门动作卡",
+      "prompt": "门A标签要求推；门B标签要求拉。选择对应的门和动作。",
+      "requiresWordIds": ["word-i", "word-push", "word-door", "word-pull"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "packing-and-moving-choose-door-push",
+          "english": "I will push door A.",
+          "translation": "我会推A门。",
+          "wordIds": ["word-i", "word-push", "word-door"],
+          "acceptable": true,
+          "feedback": "你选择了计划推门A，后面会沿用这个选择。",
+          "effects": { "door-plan": "push" }
+        },
+        {
+          "id": "packing-and-moving-choose-door-pull",
+          "english": "I will pull door B.",
+          "translation": "我会拉B门。",
+          "wordIds": ["word-i", "word-pull", "word-door"],
+          "acceptable": true,
+          "feedback": "你选择了计划拉门B，后面会沿用这个选择。",
+          "effects": { "door-plan": "pull" }
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-express-door",
+      "kind": "express",
+      "title": "把推拉与对应门号一起保留",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": ["word-i", "word-push", "word-door", "word-pull"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "door-plan": "push" },
+          "options": [
+            {
+              "id": "packing-and-moving-door-push",
+              "english": "I will push door A.",
+              "translation": "我会推A门。",
+              "wordIds": ["word-i", "word-push", "word-door"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I will push door A.", "I am going to push door A.", "I plan to push door A."]
+            }
+          ]
+        },
+        {
+          "when": { "door-plan": "pull" },
+          "options": [
+            {
+              "id": "packing-and-moving-door-pull",
+              "english": "I will pull door B.",
+              "translation": "我会拉B门。",
+              "wordIds": ["word-i", "word-pull", "word-door"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I will pull door B.", "I am going to pull door B.", "I plan to pull door B."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-choose-bag",
+      "kind": "choice",
+      "title": "选一张包的初始角色卡",
+      "prompt": "空A包可计划装物；已装好的B包可计划取物，不是同一个包。",
+      "requiresWordIds": ["word-i", "word-pack", "word-bag", "word-unpack"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "packing-and-moving-choose-bag-pack",
+          "english": "I will pack bag A.",
+          "translation": "我会装A包。",
+          "wordIds": ["word-i", "word-pack", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划装空A包，后面会沿用这个选择。",
+          "effects": { "bag-plan": "pack" }
+        },
+        {
+          "id": "packing-and-moving-choose-bag-unpack",
+          "english": "I will unpack bag B.",
+          "translation": "我会拆B包。",
+          "wordIds": ["word-i", "word-unpack", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划拆已装好的B包，后面会沿用这个选择。",
+          "effects": { "bag-plan": "unpack" }
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-express-bag",
+      "kind": "express",
+      "title": "保持不同包的初始状态与下一步",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": ["word-i", "word-pack", "word-bag", "word-unpack"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "bag-plan": "pack" },
+          "options": [
+            {
+              "id": "packing-and-moving-bag-pack",
+              "english": "I will pack bag A.",
+              "translation": "我会装A包。",
+              "wordIds": ["word-i", "word-pack", "word-bag"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I will pack bag A.", "I am going to pack bag A.", "I plan to pack bag A."]
+            }
+          ]
+        },
+        {
+          "when": { "bag-plan": "unpack" },
+          "options": [
+            {
+              "id": "packing-and-moving-bag-unpack",
+              "english": "I will unpack bag B.",
+              "translation": "我会拆B包。",
+              "wordIds": ["word-i", "word-unpack", "word-bag"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I will unpack bag B.", "I am going to unpack bag B.", "I plan to unpack bag B."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-packing-and-moving-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "door-plan": "push", "bag-plan": "pack" },
+          "prompt": "这次你计划按A门标签推A门，并计划给空A包装物。没有开门、装好、取完或锁好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "packing-and-moving-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "packing-and-moving-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "door-plan": "push", "bag-plan": "unpack" },
+          "prompt": "这次你计划按A门标签推A门，并计划从已装好B包取物。没有开门、装好、取完或锁好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "packing-and-moving-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "packing-and-moving-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "door-plan": "pull", "bag-plan": "pack" },
+          "prompt": "这次你计划按B门标签拉B门，并计划给空A包装物。没有开门、装好、取完或锁好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "packing-and-moving-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "packing-and-moving-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "door-plan": "pull", "bag-plan": "unpack" },
+          "prompt": "这次你计划按B门标签拉B门，并计划从已装好B包取物。没有开门、装好、取完或锁好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "packing-and-moving-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "packing-and-moving-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构练习门、软球、按钮和两个包的角色卡，认识推拉、跳、扔、接、击、按、装包、拆包和锁门；只选择下一步计划，不执行真实操作。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 170,
+    "theme": "communication"
+  }
+}

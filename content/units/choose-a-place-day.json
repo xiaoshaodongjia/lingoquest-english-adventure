@@ -1,0 +1,1000 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-choose-a-place-day",
+  "type": "application",
+  "title": "综合：选房型、城乡位置和地毯，再请求照片",
+  "description": "在虚构住宅目录中选择公寓或住宅、城市或乡村、整铺地毯或小地毯。八种模型均给定，最后请求实际组合的样例照片。",
+  "contextDefaults": { "home": null, "setting": null, "cover": null },
+  "words": [
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "The room has furniture and a yellow curtain. The table is brown. The ceiling is inside the room. The roof is above the walls.",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。 天花板在房间内部；屋顶在墙上方。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The room has furniture and a yellow curtain. The table is brown. The urban area has a public garden. The rural area has a village. Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。 城市区域有公共花园；乡村区域有村庄。 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-furniture",
+      "english": "furniture",
+      "translation": "家具（不可数）",
+      "example": "The room has furniture and a yellow curtain. The table is brown.",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "The room has furniture and a yellow curtain. The table is brown. The urban area has a public garden. The rural area has a village. A rug, please.",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。 城市区域有公共花园；乡村区域有村庄。 请给我有一块小地毯的。"
+    },
+    {
+      "id": "word-yellow",
+      "english": "yellow",
+      "translation": "黄色；黄色的",
+      "example": "The room has furniture and a yellow curtain. The table is brown. The curtain is yellow.",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。 窗帘是黄色的。"
+    },
+    {
+      "id": "word-curtain",
+      "english": "curtain",
+      "translation": "窗帘",
+      "example": "The room has furniture and a yellow curtain. The table is brown. The curtain is yellow.",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。 窗帘是黄色的。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The room has furniture and a yellow curtain. The table is brown.",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。"
+    },
+    {
+      "id": "word-brown",
+      "english": "brown",
+      "translation": "棕色；棕色的",
+      "example": "The room has furniture and a yellow curtain. The table is brown.",
+      "exampleTranslation": "房间有家具和黄色窗帘，桌子是棕色的。"
+    },
+    {
+      "id": "word-ceiling",
+      "english": "ceiling",
+      "translation": "天花板",
+      "example": "The ceiling is inside the room. The roof is above the walls.",
+      "exampleTranslation": "天花板在房间内部；屋顶在墙上方。"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "The ceiling is inside the room. The roof is above the walls.",
+      "exampleTranslation": "天花板在房间内部；屋顶在墙上方。"
+    },
+    {
+      "id": "word-roof",
+      "english": "roof",
+      "translation": "屋顶",
+      "example": "The ceiling is inside the room. The roof is above the walls.",
+      "exampleTranslation": "天花板在房间内部；屋顶在墙上方。"
+    },
+    {
+      "id": "word-above",
+      "english": "above",
+      "translation": "在……上方（通常不接触）",
+      "example": "The ceiling is inside the room. The roof is above the walls.",
+      "exampleTranslation": "天花板在房间内部；屋顶在墙上方。"
+    },
+    {
+      "id": "word-wall",
+      "english": "wall",
+      "translation": "墙",
+      "example": "The ceiling is inside the room. The roof is above the walls.",
+      "exampleTranslation": "天花板在房间内部；屋顶在墙上方。"
+    },
+    {
+      "id": "word-urban",
+      "english": "urban",
+      "translation": "城市的；城镇的",
+      "example": "The urban area has a public garden. The rural area has a village. The urban area, please. Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please?",
+      "exampleTranslation": "城市区域有公共花园；乡村区域有村庄。 请给我城市区域的。 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-area",
+      "english": "area",
+      "translation": "区域",
+      "example": "The urban area has a public garden. The rural area has a village. The urban area, please. The rural area, please. Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "城市区域有公共花园；乡村区域有村庄。 请给我城市区域的。 请给我乡村区域的。 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-public",
+      "english": "public",
+      "translation": "公共的",
+      "example": "The urban area has a public garden. The rural area has a village.",
+      "exampleTranslation": "城市区域有公共花园；乡村区域有村庄。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The urban area has a public garden. The rural area has a village.",
+      "exampleTranslation": "城市区域有公共花园；乡村区域有村庄。"
+    },
+    {
+      "id": "word-rural",
+      "english": "rural",
+      "translation": "乡村的",
+      "example": "The urban area has a public garden. The rural area has a village. The rural area, please. Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "城市区域有公共花园；乡村区域有村庄。 请给我乡村区域的。 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-village",
+      "english": "village",
+      "translation": "村庄",
+      "example": "The urban area has a public garden. The rural area has a village.",
+      "exampleTranslation": "城市区域有公共花园；乡村区域有村庄。"
+    },
+    {
+      "id": "word-flat",
+      "english": "flat",
+      "translation": "公寓（英式常用）",
+      "example": "The flat, please. Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please?",
+      "exampleTranslation": "请给我公寓模型。 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The flat, please. The house, please. The urban area, please. The rural area, please. Carpet, please. A rug, please. Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "请给我公寓模型。 请给我住宅模型。 请给我城市区域的。 请给我乡村区域的。 请给我有整铺地毯的。 请给我有一块小地毯的。 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-house",
+      "english": "house",
+      "translation": "房子；住宅",
+      "example": "The house, please. Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "请给我住宅模型。 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-carpet",
+      "english": "carpet",
+      "translation": "地毯（常指整铺地毯）",
+      "example": "Carpet, please. Can I have a photo of the flat in the urban area with carpet, please? Could I have a photo of the flat in the urban area with carpet, please? I'd like a photo of the flat in the urban area with carpet, please. May I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the rural area with carpet, please? Could I have a photo of the flat in the rural area with carpet, please? I'd like a photo of the flat in the rural area with carpet, please. May I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the house in the urban area with carpet, please? Could I have a photo of the house in the urban area with carpet, please? I'd like a photo of the house in the urban area with carpet, please. May I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the rural area with carpet, please? Could I have a photo of the house in the rural area with carpet, please? I'd like a photo of the house in the rural area with carpet, please. May I have a photo of the house in the rural area with carpet, please?",
+      "exampleTranslation": "请给我有整铺地毯的。 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-rug",
+      "english": "rug",
+      "translation": "小地毯；块毯",
+      "example": "A rug, please. Can I have a photo of the flat in the urban area with a rug, please? Could I have a photo of the flat in the urban area with a rug, please? I'd like a photo of the flat in the urban area with a rug, please. May I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with a rug, please? Could I have a photo of the flat in the rural area with a rug, please? I'd like a photo of the flat in the rural area with a rug, please. May I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with a rug, please? Could I have a photo of the house in the urban area with a rug, please? I'd like a photo of the house in the urban area with a rug, please. May I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with a rug, please? Could I have a photo of the house in the rural area with a rug, please? I'd like a photo of the house in the rural area with a rug, please. May I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "请给我有一块小地毯的。 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    },
+    {
+      "id": "word-with",
+      "english": "with",
+      "translation": "和……一起；带有",
+      "example": "Can I have a photo of the flat in the urban area with carpet, please? Can I have a photo of the flat in the urban area with a rug, please? Can I have a photo of the flat in the rural area with carpet, please? Can I have a photo of the flat in the rural area with a rug, please? Can I have a photo of the house in the urban area with carpet, please? Can I have a photo of the house in the urban area with a rug, please? Can I have a photo of the house in the rural area with carpet, please? Can I have a photo of the house in the rural area with a rug, please?",
+      "exampleTranslation": "可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？ 可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？ 可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-choose-a-place-day-1",
+      "title": "家具、颜色与建筑部位",
+      "wordIds": [
+        "word-room",
+        "word-have",
+        "word-furniture",
+        "word-a",
+        "word-yellow",
+        "word-curtain",
+        "word-table",
+        "word-brown",
+        "word-ceiling",
+        "word-inside"
+      ]
+    },
+    {
+      "id": "group-choose-a-place-day-2",
+      "title": "城乡区域和模型选择",
+      "wordIds": [
+        "word-roof",
+        "word-above",
+        "word-wall",
+        "word-urban",
+        "word-area",
+        "word-public",
+        "word-garden",
+        "word-rural",
+        "word-village",
+        "word-flat"
+      ]
+    },
+    {
+      "id": "group-choose-a-place-day-3",
+      "title": "结合三项选择完整请求照片",
+      "wordIds": [
+        "word-please",
+        "word-house",
+        "word-carpet",
+        "word-rug",
+        "word-can",
+        "word-photo",
+        "word-in",
+        "word-with"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "home", "title": "本次所选住宅模型", "values": { "flat": "公寓", "house": "住宅" } },
+    { "key": "setting", "title": "本次所选区域", "values": { "urban": "城市区域", "rural": "乡村区域" } },
+    { "key": "cover", "title": "本次所选地毯样式", "values": { "carpet": "整铺地毯", "rug": "一块小地毯" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-choose-a-place-day-teach-1",
+      "kind": "teach",
+      "title": "家具、颜色与建筑部位",
+      "prompt": "住宅资料全部虚构。家具 furniture 不可数；天花板与屋顶在建筑图中分开。",
+      "requiresWordIds": [],
+      "groupId": "group-choose-a-place-day-1"
+    },
+    {
+      "id": "unit-choose-a-place-day-teach-2",
+      "kind": "teach",
+      "title": "城乡区域和模型选择",
+      "prompt": "主目录明确两类住宅在两种区域均有两种地毯样式，共八种可行模型。",
+      "requiresWordIds": [],
+      "groupId": "group-choose-a-place-day-2"
+    },
+    {
+      "id": "unit-choose-a-place-day-teach-3",
+      "kind": "teach",
+      "title": "结合三项选择完整请求照片",
+      "prompt": "with carpet / with a rug 的份量用法先看全句；最后只沿用实际选择。",
+      "requiresWordIds": [],
+      "groupId": "group-choose-a-place-day-3"
+    },
+    {
+      "id": "unit-choose-a-place-day-furnishing",
+      "kind": "recognize",
+      "title": "读独立房间的家具与窗帘",
+      "prompt": "独立房间卡明确有家具、黄色窗帘和棕色桌子；furniture 不可数。主目录的地毯样式稍后选择。",
+      "requiresWordIds": [
+        "word-room",
+        "word-have",
+        "word-furniture",
+        "word-a",
+        "word-yellow",
+        "word-curtain",
+        "word-table",
+        "word-brown"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The room has furniture and a yellow curtain.",
+      "lineTranslation": "房间有家具和黄色窗帘。",
+      "options": [
+        {
+          "id": "choose-a-place-day-furnishing-match",
+          "english": "The room has furniture and a yellow curtain. The table is brown.",
+          "translation": "房间有家具和黄色窗帘，桌子是棕色的。",
+          "wordIds": [
+            "word-room",
+            "word-have",
+            "word-furniture",
+            "word-a",
+            "word-yellow",
+            "word-curtain",
+            "word-table",
+            "word-brown"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：房间有家具和黄色窗帘，桌子是棕色的。"
+        },
+        {
+          "id": "choose-a-place-day-furnishing-other",
+          "english": "The room has furniture and a brown curtain.",
+          "translation": "房间有家具和棕色窗帘。",
+          "wordIds": ["word-room", "word-have", "word-furniture", "word-a", "word-brown", "word-curtain"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“房间有家具和黄色窗帘，桌子是棕色的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-structure",
+      "kind": "recognize",
+      "title": "分清内天花板与屋顶",
+      "prompt": "独立建筑图给定天花板在房间内部、屋顶在墙上方，不把二者当同一部位。",
+      "requiresWordIds": ["word-ceiling", "word-inside", "word-room", "word-roof", "word-above", "word-wall"],
+      "speaker": "模拟资料卡",
+      "line": "The ceiling is inside the room. The roof is above the walls.",
+      "lineTranslation": "天花板在房间内部；屋顶在墙上方。",
+      "options": [
+        {
+          "id": "choose-a-place-day-structure-match",
+          "english": "The ceiling is inside the room. The roof is above the walls.",
+          "translation": "天花板在房间内部；屋顶在墙上方。",
+          "wordIds": ["word-ceiling", "word-inside", "word-room", "word-roof", "word-above", "word-wall"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：天花板在房间内部；屋顶在墙上方。"
+        },
+        {
+          "id": "choose-a-place-day-structure-other",
+          "english": "The roof is inside the room.",
+          "translation": "屋顶在房间内部。",
+          "wordIds": ["word-roof", "word-inside", "word-room"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“天花板在房间内部；屋顶在墙上方。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-areas",
+      "kind": "recognize",
+      "title": "读城市与乡村两张区域卡",
+      "prompt": "城市卡有公共花园；乡村卡有村庄。主目录在两种区域都明确提供公寓与住宅模型。",
+      "requiresWordIds": [
+        "word-urban",
+        "word-area",
+        "word-have",
+        "word-a",
+        "word-public",
+        "word-garden",
+        "word-rural",
+        "word-village"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The urban area has a public garden. The rural area has a village.",
+      "lineTranslation": "城市区域有公共花园；乡村区域有村庄。",
+      "options": [
+        {
+          "id": "choose-a-place-day-areas-match",
+          "english": "The urban area has a public garden. The rural area has a village.",
+          "translation": "城市区域有公共花园；乡村区域有村庄。",
+          "wordIds": [
+            "word-urban",
+            "word-area",
+            "word-have",
+            "word-a",
+            "word-public",
+            "word-garden",
+            "word-rural",
+            "word-village"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：城市区域有公共花园；乡村区域有村庄。"
+        },
+        {
+          "id": "choose-a-place-day-areas-other",
+          "english": "The rural area has a public garden. The urban area has a village.",
+          "translation": "乡村区域有公共花园；城市区域有村庄。",
+          "wordIds": [
+            "word-rural",
+            "word-area",
+            "word-have",
+            "word-a",
+            "word-public",
+            "word-garden",
+            "word-urban",
+            "word-village"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“城市区域有公共花园；乡村区域有村庄。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-order-curtain",
+      "kind": "order",
+      "title": "拼出独立房间的窗帘颜色",
+      "prompt": "沿用黄色窗帘卡拼句。",
+      "requiresWordIds": ["word-curtain", "word-yellow"],
+      "tokens": ["The curtain", "is", "yellow"],
+      "options": [
+        {
+          "id": "choose-a-place-day-order-curtain-sentence",
+          "english": "The curtain is yellow.",
+          "translation": "窗帘是黄色的。",
+          "wordIds": ["word-curtain", "word-yellow"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：窗帘是黄色的。"
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-choose-home",
+      "kind": "choice",
+      "title": "选择本次的住宅模型",
+      "prompt": "主目录提供公寓和住宅两类，各有城市与乡村区域版本。flat 在这里指公寓。",
+      "requiresWordIds": ["word-flat", "word-please", "word-house"],
+      "speaker": "模拟住宅展示员",
+      "line": "Would you like the flat or the house model?",
+      "lineTranslation": "你想要公寓模型还是住宅模型？",
+      "options": [
+        {
+          "id": "choose-a-place-day-choose-home-flat",
+          "english": "The flat, please.",
+          "translation": "请给我公寓模型。",
+          "wordIds": ["word-flat", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“公寓”，后续按这个真实选择表达。",
+          "effects": { "home": "flat" }
+        },
+        {
+          "id": "choose-a-place-day-choose-home-house",
+          "english": "The house, please.",
+          "translation": "请给我住宅模型。",
+          "wordIds": ["word-house", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“住宅”，后续按这个真实选择表达。",
+          "effects": { "home": "house" }
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-choose-setting",
+      "kind": "choice",
+      "title": "选择模型所在区域",
+      "prompt": "两类住宅在城市和乡村均有给定模型，不推测真实地址。",
+      "requiresWordIds": ["word-urban", "word-area", "word-please", "word-rural"],
+      "speaker": "模拟住宅展示员",
+      "line": "Would you like an urban or a rural area?",
+      "lineTranslation": "你想要城市区域还是乡村区域？",
+      "options": [
+        {
+          "id": "choose-a-place-day-choose-setting-urban",
+          "english": "The urban area, please.",
+          "translation": "请给我城市区域的。",
+          "wordIds": ["word-urban", "word-area", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“城市区域”，后续按这个真实选择表达。",
+          "effects": { "setting": "urban" }
+        },
+        {
+          "id": "choose-a-place-day-choose-setting-rural",
+          "english": "The rural area, please.",
+          "translation": "请给我乡村区域的。",
+          "wordIds": ["word-rural", "word-area", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“乡村区域”，后续按这个真实选择表达。",
+          "effects": { "setting": "rural" }
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-choose-cover",
+      "kind": "choice",
+      "title": "选择模型中的地毯样式",
+      "prompt": "各模型都可选整铺地毯或一块小地毯；只选样例资料，不实际装修。",
+      "requiresWordIds": ["word-carpet", "word-please", "word-a", "word-rug"],
+      "speaker": "模拟住宅展示员",
+      "line": "Would you like carpet or a rug in the sample room?",
+      "lineTranslation": "样例房间你想选整铺地毯还是小地毯？",
+      "clarification": {
+        "english": "Are all combinations in this sample catalogue?",
+        "translation": "这个样例目录有全部组合吗？",
+        "reply": "Yes. Either home in either area can have carpet or a rug in this exercise.",
+        "replyTranslation": "有，本练习任一房型在任一区域都可选整铺地毯或小地毯。"
+      },
+      "options": [
+        {
+          "id": "choose-a-place-day-choose-cover-carpet",
+          "english": "Carpet, please.",
+          "translation": "请给我有整铺地毯的。",
+          "wordIds": ["word-carpet", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“整铺地毯”，后续按这个真实选择表达。",
+          "effects": { "cover": "carpet" }
+        },
+        {
+          "id": "choose-a-place-day-choose-cover-rug",
+          "english": "A rug, please.",
+          "translation": "请给我有一块小地毯的。",
+          "wordIds": ["word-a", "word-rug", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一块小地毯”，后续按这个真实选择表达。",
+          "effects": { "cover": "rug" }
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-express-final",
+      "kind": "express",
+      "title": "请求三个实际选择组成的住宅照片",
+      "prompt": "房型、区域和地毯样式都已选好。只请求这份虚构模型的照片，随后读明确给图回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-photo",
+        "word-flat",
+        "word-in",
+        "word-urban",
+        "word-area",
+        "word-with",
+        "word-carpet",
+        "word-please",
+        "word-rug",
+        "word-rural",
+        "word-house"
+      ],
+      "speaker": "模拟住宅展示员",
+      "cases": [
+        {
+          "when": { "home": "flat", "setting": "urban", "cover": "carpet" },
+          "prompt": "你选择位于城市区域、铺有整铺地毯的公寓。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-flat-urban-carpet",
+              "english": "Can I have a photo of the flat in the urban area with carpet, please?",
+              "translation": "可以请你给我位于城市区域、铺有整铺地毯的公寓的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-flat",
+                "word-in",
+                "word-urban",
+                "word-area",
+                "word-with",
+                "word-carpet",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a flat in the urban area with carpet.”——这是你的样例照片：位于城市区域、铺有整铺地毯的公寓。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the flat in the urban area with carpet, please?",
+                "I'd like a photo of the flat in the urban area with carpet, please.",
+                "May I have a photo of the flat in the urban area with carpet, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "flat", "setting": "urban", "cover": "rug" },
+          "prompt": "你选择位于城市区域、放有一块小地毯的公寓。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-flat-urban-rug",
+              "english": "Can I have a photo of the flat in the urban area with a rug, please?",
+              "translation": "可以请你给我位于城市区域、放有一块小地毯的公寓的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-flat",
+                "word-in",
+                "word-urban",
+                "word-area",
+                "word-with",
+                "word-rug",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a flat in the urban area with a rug.”——这是你的样例照片：位于城市区域、放有一块小地毯的公寓。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the flat in the urban area with a rug, please?",
+                "I'd like a photo of the flat in the urban area with a rug, please.",
+                "May I have a photo of the flat in the urban area with a rug, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "flat", "setting": "rural", "cover": "carpet" },
+          "prompt": "你选择位于乡村区域、铺有整铺地毯的公寓。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-flat-rural-carpet",
+              "english": "Can I have a photo of the flat in the rural area with carpet, please?",
+              "translation": "可以请你给我位于乡村区域、铺有整铺地毯的公寓的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-flat",
+                "word-in",
+                "word-rural",
+                "word-area",
+                "word-with",
+                "word-carpet",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a flat in the rural area with carpet.”——这是你的样例照片：位于乡村区域、铺有整铺地毯的公寓。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the flat in the rural area with carpet, please?",
+                "I'd like a photo of the flat in the rural area with carpet, please.",
+                "May I have a photo of the flat in the rural area with carpet, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "flat", "setting": "rural", "cover": "rug" },
+          "prompt": "你选择位于乡村区域、放有一块小地毯的公寓。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-flat-rural-rug",
+              "english": "Can I have a photo of the flat in the rural area with a rug, please?",
+              "translation": "可以请你给我位于乡村区域、放有一块小地毯的公寓的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-flat",
+                "word-in",
+                "word-rural",
+                "word-area",
+                "word-with",
+                "word-rug",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a flat in the rural area with a rug.”——这是你的样例照片：位于乡村区域、放有一块小地毯的公寓。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the flat in the rural area with a rug, please?",
+                "I'd like a photo of the flat in the rural area with a rug, please.",
+                "May I have a photo of the flat in the rural area with a rug, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "urban", "cover": "carpet" },
+          "prompt": "你选择位于城市区域、铺有整铺地毯的住宅。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-house-urban-carpet",
+              "english": "Can I have a photo of the house in the urban area with carpet, please?",
+              "translation": "可以请你给我位于城市区域、铺有整铺地毯的住宅的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-house",
+                "word-in",
+                "word-urban",
+                "word-area",
+                "word-with",
+                "word-carpet",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a house in the urban area with carpet.”——这是你的样例照片：位于城市区域、铺有整铺地毯的住宅。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the house in the urban area with carpet, please?",
+                "I'd like a photo of the house in the urban area with carpet, please.",
+                "May I have a photo of the house in the urban area with carpet, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "urban", "cover": "rug" },
+          "prompt": "你选择位于城市区域、放有一块小地毯的住宅。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-house-urban-rug",
+              "english": "Can I have a photo of the house in the urban area with a rug, please?",
+              "translation": "可以请你给我位于城市区域、放有一块小地毯的住宅的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-house",
+                "word-in",
+                "word-urban",
+                "word-area",
+                "word-with",
+                "word-rug",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a house in the urban area with a rug.”——这是你的样例照片：位于城市区域、放有一块小地毯的住宅。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the house in the urban area with a rug, please?",
+                "I'd like a photo of the house in the urban area with a rug, please.",
+                "May I have a photo of the house in the urban area with a rug, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "rural", "cover": "carpet" },
+          "prompt": "你选择位于乡村区域、铺有整铺地毯的住宅。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-house-rural-carpet",
+              "english": "Can I have a photo of the house in the rural area with carpet, please?",
+              "translation": "可以请你给我位于乡村区域、铺有整铺地毯的住宅的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-house",
+                "word-in",
+                "word-rural",
+                "word-area",
+                "word-with",
+                "word-carpet",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a house in the rural area with carpet.”——这是你的样例照片：位于乡村区域、铺有整铺地毯的住宅。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the house in the rural area with carpet, please?",
+                "I'd like a photo of the house in the rural area with carpet, please.",
+                "May I have a photo of the house in the rural area with carpet, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "rural", "cover": "rug" },
+          "prompt": "你选择位于乡村区域、放有一块小地毯的住宅。请按三个实际选择请求该样例照片。",
+          "line": "Which home, area and carpet style would you like a photo of?",
+          "lineTranslation": "你想要哪种房型、区域和地毯样式的照片？",
+          "options": [
+            {
+              "id": "choose-a-place-day-express-final-house-rural-rug",
+              "english": "Can I have a photo of the house in the rural area with a rug, please?",
+              "translation": "可以请你给我位于乡村区域、放有一块小地毯的住宅的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-photo",
+                "word-house",
+                "word-in",
+                "word-rural",
+                "word-area",
+                "word-with",
+                "word-rug",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: a house in the rural area with a rug.”——这是你的样例照片：位于乡村区域、放有一块小地毯的住宅。到这条回复才确认给出对应资料，没有租房或实际装修。",
+              "accepted": [
+                "Could I have a photo of the house in the rural area with a rug, please?",
+                "I'd like a photo of the house in the rural area with a rug, please.",
+                "May I have a photo of the house in the rural area with a rug, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-choose-a-place-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "home": "flat", "setting": "urban", "cover": "carpet" },
+          "prompt": "你本次实际请求城市区域的公寓，地毯样式是整铺地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "flat", "setting": "urban", "cover": "rug" },
+          "prompt": "你本次实际请求城市区域的公寓，地毯样式是一块小地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "flat", "setting": "rural", "cover": "carpet" },
+          "prompt": "你本次实际请求乡村区域的公寓，地毯样式是整铺地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "flat", "setting": "rural", "cover": "rug" },
+          "prompt": "你本次实际请求乡村区域的公寓，地毯样式是一块小地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "urban", "cover": "carpet" },
+          "prompt": "你本次实际请求城市区域的住宅，地毯样式是整铺地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "urban", "cover": "rug" },
+          "prompt": "你本次实际请求城市区域的住宅，地毯样式是一块小地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "rural", "cover": "carpet" },
+          "prompt": "你本次实际请求乡村区域的住宅，地毯样式是整铺地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "house", "setting": "rural", "cover": "rug" },
+          "prompt": "你本次实际请求乡村区域的住宅，地毯样式是一块小地毯。展示员明确给出了这个组合的样例照片；其他建筑和家具图是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "choose-a-place-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "choose-a-place-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构住宅目录中选择公寓或住宅、城市或乡村、整铺地毯或小地毯。八种模型均给定，最后请求实际组合的样例照片。",
+    "icon": "book",
+    "minutes": 15,
+    "order": 131,
+    "theme": "home"
+  }
+}

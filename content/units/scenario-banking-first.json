@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-banking-first",
+  "type": "teaching",
+  "title": "询问取款和贷款安排",
+  "description": "询问取款和贷款安排，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-withdraw",
+      "english": "withdraw",
+      "translation": "取款；撤回",
+      "example": "I need to withdraw some cash. I will withdraw some cash. I am going to withdraw some cash. I plan to withdraw some cash.",
+      "exampleTranslation": "我需要取一些现金。 我会取一些现金。 我打算取一些现金。 我计划取一些现金。"
+    },
+    {
+      "id": "word-withdrawal",
+      "english": "withdrawal",
+      "translation": "取款；撤回",
+      "example": "The statement shows a cash withdrawal.",
+      "exampleTranslation": "对账单显示了一笔现金取款。"
+    },
+    {
+      "id": "word-overdraft",
+      "english": "overdraft",
+      "translation": "透支；透支额度",
+      "example": "Ask the bank about the overdraft fee.",
+      "exampleTranslation": "向银行询问透支费用。"
+    },
+    {
+      "id": "word-mortgage",
+      "english": "mortgage",
+      "translation": "房屋抵押贷款",
+      "example": "The bank sent details about the mortgage.",
+      "exampleTranslation": "银行寄来了房屋抵押贷款的说明。"
+    },
+    {
+      "id": "word-credit",
+      "english": "credit",
+      "translation": "信用；贷记款项",
+      "example": "The refund appears as a credit on the statement.",
+      "exampleTranslation": "退款在对账单上显示为一笔贷记款项。"
+    },
+    {
+      "id": "word-collateral",
+      "english": "collateral",
+      "translation": "抵押物；担保品",
+      "example": "The agreement lists the collateral for the loan.",
+      "exampleTranslation": "协议列明了贷款的抵押物。"
+    },
+    {
+      "id": "word-repayment",
+      "english": "repayment",
+      "translation": "偿还；还款",
+      "example": "The first repayment is due next month. I will check the repayment date. I am going to check the repayment date. I plan to check the repayment date.",
+      "exampleTranslation": "第一笔还款下个月到期。 我会核对还款日期。 我打算核对还款日期。 我计划核对还款日期。"
+    },
+    {
+      "id": "word-repay",
+      "english": "repay",
+      "translation": "偿还",
+      "example": "I plan to repay the loan on time.",
+      "exampleTranslation": "我计划按时偿还贷款。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-banking-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-withdraw",
+        "word-withdrawal",
+        "word-overdraft",
+        "word-mortgage",
+        "word-credit",
+        "word-collateral",
+        "word-repayment",
+        "word-repay"
+      ]
+    },
+    {
+      "id": "group-scenario-banking-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会取一些现金。", "b": "我会核对还款日期。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-banking-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-banking-first-1"
+    },
+    {
+      "id": "unit-scenario-banking-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-banking-first-expressions"
+    },
+    {
+      "id": "unit-scenario-banking-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 withdraw 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I need to withdraw some cash.",
+      "lineTranslation": "我需要取一些现金。",
+      "requiresWordIds": ["word-withdraw", "word-withdrawal"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-first-recognize-1-target",
+          "english": "withdraw",
+          "translation": "取款；撤回",
+          "wordIds": ["word-withdraw"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-first-recognize-1-other",
+          "english": "withdrawal",
+          "translation": "取款；撤回",
+          "wordIds": ["word-withdrawal"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 overdraft 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Ask the bank about the overdraft fee.",
+      "lineTranslation": "向银行询问透支费用。",
+      "requiresWordIds": ["word-overdraft", "word-mortgage"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-first-recognize-2-target",
+          "english": "overdraft",
+          "translation": "透支；透支额度",
+          "wordIds": ["word-overdraft"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-first-recognize-2-other",
+          "english": "mortgage",
+          "translation": "房屋抵押贷款",
+          "wordIds": ["word-mortgage"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 credit 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The refund appears as a credit on the statement.",
+      "lineTranslation": "退款在对账单上显示为一笔贷记款项。",
+      "requiresWordIds": ["word-credit", "word-collateral"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-first-recognize-3-target",
+          "english": "credit",
+          "translation": "信用；贷记款项",
+          "wordIds": ["word-credit"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-first-recognize-3-other",
+          "english": "collateral",
+          "translation": "抵押物；担保品",
+          "wordIds": ["word-collateral"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 repayment 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The first repayment is due next month.",
+      "lineTranslation": "第一笔还款下个月到期。",
+      "requiresWordIds": ["word-repayment", "word-repay"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-first-recognize-4-target",
+          "english": "repayment",
+          "translation": "偿还；还款",
+          "wordIds": ["word-repayment"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-first-recognize-4-other",
+          "english": "repay",
+          "translation": "偿还",
+          "wordIds": ["word-repay"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会取一些现金。",
+      "requiresWordIds": ["word-withdraw", "word-i"],
+      "tokens": ["I", "will", "withdraw", "some", "cash."],
+      "options": [
+        {
+          "id": "unit-scenario-banking-first-order-plan",
+          "english": "I will withdraw some cash.",
+          "translation": "我会取一些现金。",
+          "wordIds": ["word-withdraw", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will withdraw some cash.",
+            "I am going to withdraw some cash.",
+            "I plan to withdraw some cash."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-withdraw",
+        "word-repayment",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-banking-first-choose-choice1-a",
+          "english": "I will withdraw some cash.",
+          "translation": "我会取一些现金。",
+          "wordIds": ["word-withdraw", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will withdraw some cash.",
+            "I am going to withdraw some cash.",
+            "I plan to withdraw some cash."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-banking-first-choose-choice1-b",
+          "english": "I will check the repayment date.",
+          "translation": "我会核对还款日期。",
+          "wordIds": ["word-repayment", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the repayment date.",
+            "I am going to check the repayment date.",
+            "I plan to check the repayment date."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-withdraw",
+        "word-repayment",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-first-express-choice1-a",
+              "english": "I will withdraw some cash.",
+              "translation": "我会取一些现金。",
+              "wordIds": ["word-withdraw", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will withdraw some cash.",
+                "I am going to withdraw some cash.",
+                "I plan to withdraw some cash."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-first-express-choice1-b",
+              "english": "I will check the repayment date.",
+              "translation": "我会核对还款日期。",
+              "wordIds": ["word-repayment", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the repayment date.",
+                "I am going to check the repayment date.",
+                "I plan to check the repayment date."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-banking-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-banking-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 292,
+    "theme": "money",
+    "summary": "2500词进阶场景 · 银行业务与账户安全",
+    "minutes": 10
+  }
+}

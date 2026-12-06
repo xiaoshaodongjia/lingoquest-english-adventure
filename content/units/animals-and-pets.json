@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-animals-and-pets",
+  "type": "teaching",
+  "title": "认动物和宠物，再问图上的狗或兔子",
+  "description": "用虚构动物观察和家庭宠物卡认识十种常用动物词，读两只羊的写法，再选择狗或宠物兔并询问图上的位置。",
+  "contextDefaults": { "animal": null },
+  "words": [
+    {
+      "id": "word-dog",
+      "english": "dog",
+      "translation": "狗",
+      "example": "The dog is near the cat. I want to find the dog. Where is the dog? Where can I find the dog? Could you tell me where the dog is? Can you tell me where the dog is?",
+      "exampleTranslation": "狗在猫旁。 我想找到图上的狗。 狗在哪里？ 狗在哪里？ 狗在哪里？ 狗在哪里？"
+    },
+    {
+      "id": "word-cat",
+      "english": "cat",
+      "translation": "猫",
+      "example": "The dog is near the cat.",
+      "exampleTranslation": "狗在猫旁。"
+    },
+    {
+      "id": "word-bird",
+      "english": "bird",
+      "translation": "鸟",
+      "example": "The bird is above the horse. The horse is below the bird.",
+      "exampleTranslation": "鸟在马的上方，马在鸟的下方。"
+    },
+    {
+      "id": "word-horse",
+      "english": "horse",
+      "translation": "马",
+      "example": "The bird is above the horse. The horse is below the bird.",
+      "exampleTranslation": "鸟在马的上方，马在鸟的下方。"
+    },
+    {
+      "id": "word-cow",
+      "english": "cow",
+      "translation": "奶牛；牛",
+      "example": "The two sheep are near the cow.",
+      "exampleTranslation": "两只绵羊在牛旁。"
+    },
+    {
+      "id": "word-sheep",
+      "english": "sheep",
+      "translation": "绵羊（单复数同形）",
+      "example": "The two sheep are near the cow.",
+      "exampleTranslation": "两只绵羊在牛旁。"
+    },
+    {
+      "id": "word-pig",
+      "english": "pig",
+      "translation": "猪",
+      "example": "The pig is near the duck.",
+      "exampleTranslation": "猪在鸭子旁。"
+    },
+    {
+      "id": "word-duck",
+      "english": "duck",
+      "translation": "鸭子",
+      "example": "The pig is near the duck.",
+      "exampleTranslation": "猪在鸭子旁。"
+    },
+    {
+      "id": "word-rabbit",
+      "english": "rabbit",
+      "translation": "兔子",
+      "example": "The rabbit is a pet. I want to find the rabbit. Where is the rabbit? Where can I find the rabbit? Could you tell me where the rabbit is? Can you tell me where the rabbit is?",
+      "exampleTranslation": "这只兔子是宠物。 我想找到图上的宠物兔。 兔子在哪里？ 兔子在哪里？ 兔子在哪里？ 兔子在哪里？"
+    },
+    {
+      "id": "word-pet",
+      "english": "pet",
+      "translation": "宠物",
+      "example": "The rabbit is a pet.",
+      "exampleTranslation": "这只兔子是宠物。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The dog is near the cat. The two sheep are near the cow. The pig is near the duck.",
+      "exampleTranslation": "狗在猫旁。 两只绵羊在牛旁。 猪在鸭子旁。"
+    },
+    {
+      "id": "word-above",
+      "english": "above",
+      "translation": "在……上方（通常不接触）",
+      "example": "The bird is above the horse. The horse is below the bird.",
+      "exampleTranslation": "鸟在马的上方，马在鸟的下方。"
+    },
+    {
+      "id": "word-below",
+      "english": "below",
+      "translation": "在……下方",
+      "example": "The bird is above the horse. The horse is below the bird.",
+      "exampleTranslation": "鸟在马的上方，马在鸟的下方。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "The two sheep are near the cow.",
+      "exampleTranslation": "两只绵羊在牛旁。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "The rabbit is a pet.",
+      "exampleTranslation": "这只兔子是宠物。"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to find the dog. I want to find the rabbit.",
+      "exampleTranslation": "我想找到图上的狗。 我想找到图上的宠物兔。"
+    },
+    {
+      "id": "word-find",
+      "english": "find",
+      "translation": "找到",
+      "example": "I want to find the dog. I want to find the rabbit.",
+      "exampleTranslation": "我想找到图上的狗。 我想找到图上的宠物兔。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the dog? Where is the rabbit?",
+      "exampleTranslation": "狗在哪里？ 兔子在哪里？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-animals-and-pets-1",
+      "title": "狗、猫、鸟与马",
+      "wordIds": ["word-dog", "word-cat", "word-bird", "word-horse", "word-cow", "word-sheep"]
+    },
+    {
+      "id": "group-animals-and-pets-2",
+      "title": "牛、羊、猪与鸭",
+      "wordIds": ["word-pig", "word-duck", "word-rabbit", "word-pet", "word-near", "word-above"]
+    },
+    {
+      "id": "group-animals-and-pets-3",
+      "title": "宠物兔和完整位置询问",
+      "wordIds": ["word-below", "word-two", "word-a", "word-want", "word-find", "word-where"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "animal",
+      "title": "本次询问的模拟动物",
+      "values": { "dog": "询问狗的位置", "rabbit": "询问宠物兔的位置" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-animals-and-pets-teach-1",
+      "kind": "teach",
+      "title": "狗、猫、鸟与马",
+      "prompt": "全部动物和家庭资料都是虚构图卡。先看每个动物名与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-animals-and-pets-1"
+    },
+    {
+      "id": "unit-animals-and-pets-teach-2",
+      "kind": "teach",
+      "title": "牛、羊、猪与鸭",
+      "prompt": "sheep 单复数同形；cow / cows 是常规复数。pig 是猪，既有 pork 是猪肉，按不同信息理解。",
+      "requiresWordIds": [],
+      "groupId": "group-animals-and-pets-2"
+    },
+    {
+      "id": "unit-animals-and-pets-teach-3",
+      "kind": "teach",
+      "title": "宠物兔和完整位置询问",
+      "prompt": "pet 是有人饲养的宠物，本图已明确兔子身份。先看完整位置问句再表达。",
+      "requiresWordIds": [],
+      "groupId": "group-animals-and-pets-3"
+    },
+    {
+      "id": "unit-animals-and-pets-dog-cat",
+      "kind": "recognize",
+      "title": "找到图上的狗与猫",
+      "prompt": "动物图A给定狗在猫旁，兔子在另一张家庭宠物图。",
+      "requiresWordIds": ["word-dog", "word-near", "word-cat", "word-rabbit"],
+      "speaker": "模拟资料卡",
+      "line": "The dog is near the cat.",
+      "lineTranslation": "狗在猫旁。",
+      "options": [
+        {
+          "id": "animals-and-pets-dog-cat-match",
+          "english": "The dog is near the cat.",
+          "translation": "狗在猫旁。",
+          "wordIds": ["word-dog", "word-near", "word-cat"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：狗在猫旁。"
+        },
+        {
+          "id": "animals-and-pets-dog-cat-other",
+          "english": "The dog is near the rabbit.",
+          "translation": "狗在兔子旁。",
+          "wordIds": ["word-dog", "word-near", "word-rabbit"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“狗在猫旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-bird-horse",
+      "kind": "recognize",
+      "title": "读鸟和马的位置",
+      "prompt": "图B给定鸟停在马的上方，两者不接触。",
+      "requiresWordIds": ["word-bird", "word-above", "word-horse", "word-below"],
+      "speaker": "模拟资料卡",
+      "line": "The bird is above the horse.",
+      "lineTranslation": "鸟在马的上方。",
+      "options": [
+        {
+          "id": "animals-and-pets-bird-horse-match",
+          "english": "The bird is above the horse. The horse is below the bird.",
+          "translation": "鸟在马的上方，马在鸟的下方。",
+          "wordIds": ["word-bird", "word-above", "word-horse", "word-below"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：鸟在马的上方，马在鸟的下方。"
+        },
+        {
+          "id": "animals-and-pets-bird-horse-other",
+          "english": "The bird is below the horse.",
+          "translation": "鸟在马的下方。",
+          "wordIds": ["word-bird", "word-below", "word-horse"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“鸟在马的上方，马在鸟的下方。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-cow-sheep",
+      "kind": "recognize",
+      "title": "读一头牛旁的两只羊",
+      "prompt": "图C明确有两只绵羊和一头牛。sheep 单数复数同形；two sheep 不加 s。",
+      "requiresWordIds": ["word-two", "word-sheep", "word-near", "word-cow"],
+      "speaker": "模拟资料卡",
+      "line": "The two sheep are near the cow.",
+      "lineTranslation": "两只绵羊在牛旁。",
+      "options": [
+        {
+          "id": "animals-and-pets-cow-sheep-match",
+          "english": "The two sheep are near the cow.",
+          "translation": "两只绵羊在牛旁。",
+          "wordIds": ["word-two", "word-sheep", "word-near", "word-cow"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：两只绵羊在牛旁。"
+        },
+        {
+          "id": "animals-and-pets-cow-sheep-other",
+          "english": "The two cows are near the sheep.",
+          "translation": "两头牛在绵羊旁。",
+          "wordIds": ["word-two", "word-cow", "word-near", "word-sheep"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“两只绵羊在牛旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-pig-duck",
+      "kind": "recognize",
+      "title": "区分动物猪与鸭子",
+      "prompt": "图D标明猪在鸭子旁；这里 pig 指动物，不是肉类食物名。",
+      "requiresWordIds": ["word-pig", "word-near", "word-duck", "word-cat"],
+      "speaker": "模拟资料卡",
+      "line": "The pig is near the duck.",
+      "lineTranslation": "猪在鸭子旁。",
+      "options": [
+        {
+          "id": "animals-and-pets-pig-duck-match",
+          "english": "The pig is near the duck.",
+          "translation": "猪在鸭子旁。",
+          "wordIds": ["word-pig", "word-near", "word-duck"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：猪在鸭子旁。"
+        },
+        {
+          "id": "animals-and-pets-pig-duck-other",
+          "english": "The pig is near the cat.",
+          "translation": "猪在猫旁。",
+          "wordIds": ["word-pig", "word-near", "word-cat"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“猪在鸭子旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-rabbit-pet",
+      "kind": "recognize",
+      "title": "读家庭宠物兔的身份",
+      "prompt": "家庭卡明确给定这只兔子是宠物；没有把所有野兔说成宠物。",
+      "requiresWordIds": ["word-rabbit", "word-a", "word-pet", "word-horse"],
+      "speaker": "模拟资料卡",
+      "line": "The rabbit is a pet.",
+      "lineTranslation": "这只兔子是宠物。",
+      "options": [
+        {
+          "id": "animals-and-pets-rabbit-pet-match",
+          "english": "The rabbit is a pet.",
+          "translation": "这只兔子是宠物。",
+          "wordIds": ["word-rabbit", "word-a", "word-pet"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这只兔子是宠物。"
+        },
+        {
+          "id": "animals-and-pets-rabbit-pet-other",
+          "english": "The horse is a pet.",
+          "translation": "这匹马是宠物。",
+          "wordIds": ["word-horse", "word-a", "word-pet"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这只兔子是宠物。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-order-pet",
+      "kind": "order",
+      "title": "拼出宠物兔的整句",
+      "prompt": "沿用家庭卡给定的身份拼句。",
+      "requiresWordIds": ["word-rabbit", "word-a", "word-pet"],
+      "tokens": ["The rabbit", "is", "a pet"],
+      "options": [
+        {
+          "id": "animals-and-pets-order-pet-sentence",
+          "english": "The rabbit is a pet.",
+          "translation": "这只兔子是宠物。",
+          "wordIds": ["word-rabbit", "word-a", "word-pet"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：这只兔子是宠物。"
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-choose-animal",
+      "kind": "choice",
+      "title": "选本次想定位的动物",
+      "prompt": "选择图上的狗或家庭宠物兔，下一页向观察员问位置。",
+      "requiresWordIds": ["word-want", "word-find", "word-dog", "word-rabbit"],
+      "speaker": "模拟观察员",
+      "line": "Would you like to find the dog or the rabbit?",
+      "lineTranslation": "你想找到狗还是兔子？",
+      "clarification": {
+        "english": "Are there two sheep in this picture?",
+        "translation": "这张图里有两只绵羊吗？",
+        "reply": "Yes. Two sheep are near one cow.",
+        "replyTranslation": "有，两只绵羊在一头牛旁。"
+      },
+      "options": [
+        {
+          "id": "animals-and-pets-choose-animal-dog",
+          "english": "I want to find the dog.",
+          "translation": "我想找到图上的狗。",
+          "wordIds": ["word-want", "word-find", "word-dog"],
+          "acceptable": true,
+          "feedback": "你选择了“狗”，后续按这个真实选择表达。",
+          "effects": { "animal": "dog" }
+        },
+        {
+          "id": "animals-and-pets-choose-animal-rabbit",
+          "english": "I want to find the rabbit.",
+          "translation": "我想找到图上的宠物兔。",
+          "wordIds": ["word-want", "word-find", "word-rabbit"],
+          "acceptable": true,
+          "feedback": "你选择了“宠物兔”，后续按这个真实选择表达。",
+          "effects": { "animal": "rabbit" }
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-express-animal",
+      "kind": "express",
+      "title": "问实际所选动物在哪里",
+      "prompt": "请询问刚才所选动物的位置；这只是读给定动物图。",
+      "requiresWordIds": ["word-where", "word-dog", "word-rabbit"],
+      "speaker": "模拟观察员",
+      "cases": [
+        {
+          "when": { "animal": "dog" },
+          "prompt": "你选择了狗。请问图上它在哪里。",
+          "line": "Which animal are you asking about?",
+          "lineTranslation": "你想问哪种动物？",
+          "options": [
+            {
+              "id": "animals-and-pets-express-animal-dog",
+              "english": "Where is the dog?",
+              "translation": "狗在哪里？",
+              "wordIds": ["word-where", "word-dog"],
+              "acceptable": true,
+              "feedback": "观察员明确模拟回复：“The dog is near the cat.”——图上狗在猫旁。回答只属于本课的虚构图卡。",
+              "accepted": [
+                "Where can I find the dog?",
+                "Could you tell me where the dog is?",
+                "Can you tell me where the dog is?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "animal": "rabbit" },
+          "prompt": "你选择了宠物兔。请问图上它在哪里。",
+          "line": "Which animal are you asking about?",
+          "lineTranslation": "你想问哪种动物？",
+          "options": [
+            {
+              "id": "animals-and-pets-express-animal-rabbit",
+              "english": "Where is the rabbit?",
+              "translation": "兔子在哪里？",
+              "wordIds": ["word-where", "word-rabbit"],
+              "acceptable": true,
+              "feedback": "观察员明确模拟回复：“The rabbit is near the duck.”——图上兔子在鸭子旁。回答只属于本课的虚构图卡。",
+              "accepted": [
+                "Where can I find the rabbit?",
+                "Could you tell me where the rabbit is?",
+                "Can you tell me where the rabbit is?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-animals-and-pets-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "animal": "dog" },
+          "prompt": "你辨认了动物与宠物，读了 two sheep 的同形复数。本次实际询问狗，观察员明确回答狗在猫旁。你没有实际找寻或领养动物。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "animals-and-pets-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "animals-and-pets-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "animal": "rabbit" },
+          "prompt": "你辨认了动物与宠物，读了 two sheep 的同形复数。本次实际询问宠物兔，观察员明确回答兔子在鸭子旁。你没有实际找寻或领养动物。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "animals-and-pets-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "animals-and-pets-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构动物观察和家庭宠物卡认识十种常用动物词，读两只羊的写法，再选择狗或宠物兔并询问图上的位置。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 121,
+    "theme": "nature"
+  }
+}

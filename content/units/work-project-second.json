@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-project-second",
+  "type": "teaching",
+  "title": "说明方案、实施与维护",
+  "description": "在说明方案、实施与维护的情境里学习新词，听懂例句，并练习说清下一步计划。",
+  "contextDefaults": {
+    "focus": null
+  },
+  "words": [
+    {
+      "id": "word-blueprint",
+      "english": "blueprint",
+      "translation": "蓝图；详细计划",
+      "example": "We will use the blueprint to build a prototype.",
+      "exampleTranslation": "我们会依据蓝图制作一个原型。"
+    },
+    {
+      "id": "word-prototype",
+      "english": "prototype",
+      "translation": "原型",
+      "example": "We will use the blueprint to build a prototype. I will check the prototype. I am going to check the prototype. I plan to check the prototype.",
+      "exampleTranslation": "我们会依据蓝图制作一个原型。 我会检查原型。 我打算检查原型。 我计划检查原型。"
+    },
+    {
+      "id": "word-implement",
+      "english": "implement",
+      "translation": "实施；实现",
+      "example": "We will implement the plan after reviewing the implementation steps.",
+      "exampleTranslation": "我们会先检查实施步骤，再落实计划。"
+    },
+    {
+      "id": "word-implementation",
+      "english": "implementation",
+      "translation": "实施；实现过程",
+      "example": "We will implement the plan after reviewing the implementation steps.",
+      "exampleTranslation": "我们会先检查实施步骤，再落实计划。"
+    },
+    {
+      "id": "word-integrate",
+      "english": "integrate",
+      "translation": "整合；使结合",
+      "example": "We will integrate the tools and check the integration.",
+      "exampleTranslation": "我们会整合这些工具，并检查整合结果。"
+    },
+    {
+      "id": "word-integration",
+      "english": "integration",
+      "translation": "整合；结合",
+      "example": "We will integrate the tools and check the integration.",
+      "exampleTranslation": "我们会整合这些工具，并检查整合结果。"
+    },
+    {
+      "id": "word-deploy",
+      "english": "deploy",
+      "translation": "部署；投入使用",
+      "example": "We will deploy the system according to the deployment plan.",
+      "exampleTranslation": "我们会按照部署计划将系统投入使用。"
+    },
+    {
+      "id": "word-deployment",
+      "english": "deployment",
+      "translation": "部署；投入使用的安排",
+      "example": "We will deploy the system according to the deployment plan. I will read the deployment plan. I am going to read the deployment plan. I plan to read the deployment plan.",
+      "exampleTranslation": "我们会按照部署计划将系统投入使用。 我会阅读部署计划。 我打算阅读部署计划。 我计划阅读部署计划。"
+    },
+    {
+      "id": "word-maintain",
+      "english": "maintain",
+      "translation": "维护；保持",
+      "example": "Regular maintenance helps us maintain the equipment.",
+      "exampleTranslation": "定期保养有助于我们维护设备。"
+    },
+    {
+      "id": "word-maintenance",
+      "english": "maintenance",
+      "translation": "维护；保养",
+      "example": "Regular maintenance helps us maintain the equipment.",
+      "exampleTranslation": "定期保养有助于我们维护设备。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will check the prototype. I will read the deployment plan.",
+      "exampleTranslation": "我会检查原型。 我会阅读部署计划。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the deployment plan.",
+      "exampleTranslation": "我会阅读部署计划。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the prototype.",
+      "exampleTranslation": "我会检查原型。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-project-second-1",
+      "title": "词卡 1",
+      "wordIds": [
+        "word-blueprint",
+        "word-prototype",
+        "word-implement",
+        "word-implementation",
+        "word-integrate"
+      ]
+    },
+    {
+      "id": "group-work-project-second-2",
+      "title": "词卡 2",
+      "wordIds": ["word-integration", "word-deploy", "word-deployment", "word-maintain", "word-maintenance"]
+    },
+    {
+      "id": "group-work-project-second-3",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会检查原型。",
+        "b": "我会阅读部署计划。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-project-second-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-project-second-1"
+    },
+    {
+      "id": "unit-work-project-second-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-project-second-2"
+    },
+    {
+      "id": "unit-work-project-second-teach-3",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-project-second-3"
+    },
+    {
+      "id": "unit-work-project-second-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-blueprint", "word-prototype", "word-implement", "word-implementation"],
+      "speaker": "同事 Jo",
+      "line": "We will use the blueprint to build a prototype.",
+      "lineTranslation": "我们会依据蓝图制作一个原型。",
+      "options": [
+        {
+          "id": "unit-work-project-second-recognize-1-yes",
+          "english": "We will use the blueprint to build a prototype.",
+          "translation": "我们会依据蓝图制作一个原型。",
+          "wordIds": ["word-blueprint", "word-prototype"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-project-second-recognize-1-other",
+          "english": "We will implement the plan after reviewing the implementation steps.",
+          "translation": "我们会先检查实施步骤，再落实计划。",
+          "wordIds": ["word-implement", "word-implementation"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-project-second-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-implement", "word-implementation", "word-integrate", "word-integration"],
+      "speaker": "同事 Jo",
+      "line": "We will implement the plan after reviewing the implementation steps.",
+      "lineTranslation": "我们会先检查实施步骤，再落实计划。",
+      "options": [
+        {
+          "id": "unit-work-project-second-recognize-2-yes",
+          "english": "We will implement the plan after reviewing the implementation steps.",
+          "translation": "我们会先检查实施步骤，再落实计划。",
+          "wordIds": ["word-implement", "word-implementation"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-project-second-recognize-2-other",
+          "english": "We will integrate the tools and check the integration.",
+          "translation": "我们会整合这些工具，并检查整合结果。",
+          "wordIds": ["word-integrate", "word-integration"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-project-second-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-integrate", "word-integration", "word-deploy", "word-deployment"],
+      "speaker": "同事 Jo",
+      "line": "We will integrate the tools and check the integration.",
+      "lineTranslation": "我们会整合这些工具，并检查整合结果。",
+      "options": [
+        {
+          "id": "unit-work-project-second-recognize-3-yes",
+          "english": "We will integrate the tools and check the integration.",
+          "translation": "我们会整合这些工具，并检查整合结果。",
+          "wordIds": ["word-integrate", "word-integration"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-project-second-recognize-3-other",
+          "english": "We will deploy the system according to the deployment plan.",
+          "translation": "我们会按照部署计划将系统投入使用。",
+          "wordIds": ["word-deploy", "word-deployment"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-project-second-recognize-4",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-deploy", "word-deployment", "word-maintain", "word-maintenance"],
+      "speaker": "同事 Jo",
+      "line": "We will deploy the system according to the deployment plan.",
+      "lineTranslation": "我们会按照部署计划将系统投入使用。",
+      "options": [
+        {
+          "id": "unit-work-project-second-recognize-4-yes",
+          "english": "We will deploy the system according to the deployment plan.",
+          "translation": "我们会按照部署计划将系统投入使用。",
+          "wordIds": ["word-deploy", "word-deployment"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-project-second-recognize-4-other",
+          "english": "Regular maintenance helps us maintain the equipment.",
+          "translation": "定期保养有助于我们维护设备。",
+          "wordIds": ["word-maintain", "word-maintenance"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-project-second-recognize-5",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-maintain", "word-maintenance", "word-blueprint", "word-prototype"],
+      "speaker": "同事 Jo",
+      "line": "Regular maintenance helps us maintain the equipment.",
+      "lineTranslation": "定期保养有助于我们维护设备。",
+      "options": [
+        {
+          "id": "unit-work-project-second-recognize-5-yes",
+          "english": "Regular maintenance helps us maintain the equipment.",
+          "translation": "定期保养有助于我们维护设备。",
+          "wordIds": ["word-maintain", "word-maintenance"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-project-second-recognize-5-other",
+          "english": "We will use the blueprint to build a prototype.",
+          "translation": "我们会依据蓝图制作一个原型。",
+          "wordIds": ["word-blueprint", "word-prototype"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-project-second-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-prototype", "word-i"],
+      "tokens": ["check", "the", "prototype.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-project-second-order-plan",
+          "english": "I will check the prototype.",
+          "translation": "我会检查原型。",
+          "wordIds": ["word-prototype", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will check the prototype.",
+            "I am going to check the prototype.",
+            "I plan to check the prototype."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-project-second-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-prototype",
+        "word-i",
+        "word-deployment",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-project-second-choose-focus-a",
+          "english": "I will check the prototype.",
+          "translation": "我会检查原型。",
+          "wordIds": ["word-prototype", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will check the prototype.",
+            "I am going to check the prototype.",
+            "I plan to check the prototype."
+          ]
+        },
+        {
+          "id": "unit-work-project-second-choose-focus-b",
+          "english": "I will read the deployment plan.",
+          "translation": "我会阅读部署计划。",
+          "wordIds": ["word-deployment", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will read the deployment plan.",
+            "I am going to read the deployment plan.",
+            "I plan to read the deployment plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-project-second-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-prototype",
+        "word-i",
+        "word-deployment",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-project-second-express-focus-a",
+              "english": "I will check the prototype.",
+              "translation": "我会检查原型。",
+              "wordIds": ["word-prototype", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the prototype.",
+                "I am going to check the prototype.",
+                "I plan to check the prototype."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-project-second-express-focus-b",
+              "english": "I will read the deployment plan.",
+              "translation": "我会阅读部署计划。",
+              "wordIds": ["word-deployment", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the deployment plan.",
+                "I am going to read the deployment plan.",
+                "I plan to read the deployment plan."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-project-second-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-project-second-review-done",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 209,
+    "theme": "work",
+    "summary": "读目标、范围和交付时间；说明方案、实施与维护；处理限制并调整计划"
+  }
+}

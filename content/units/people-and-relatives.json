@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-people-and-relatives",
+  "type": "teaching",
+  "title": "读虚构家庭图，以孩子或青少年角色介绍表亲",
+  "description": "分清成年人、男孩、女孩、婴儿、小孩、青少年、父母与亲属，再按角色介绍表亲。",
+  "contextDefaults": { "role": null },
+  "words": [
+    {
+      "id": "word-man",
+      "english": "man",
+      "translation": "成年男子；男人",
+      "example": "Lin is a man, and Mei is a woman. One man, two men.",
+      "exampleTranslation": "Lin是成年男子，Mei是成年女子。 一位成年男子，两位成年男子。"
+    },
+    {
+      "id": "word-woman",
+      "english": "woman",
+      "translation": "成年女子；女人",
+      "example": "Lin is a man, and Mei is a woman. One woman, two women.",
+      "exampleTranslation": "Lin是成年男子，Mei是成年女子。 一位成年女子，两位成年女子。"
+    },
+    {
+      "id": "word-boy",
+      "english": "boy",
+      "translation": "男孩",
+      "example": "Ben is a boy, and Nia is a girl.",
+      "exampleTranslation": "Ben是男孩，Nia是女孩。"
+    },
+    {
+      "id": "word-girl",
+      "english": "girl",
+      "translation": "女孩",
+      "example": "Ben is a boy, and Nia is a girl.",
+      "exampleTranslation": "Ben是男孩，Nia是女孩。"
+    },
+    {
+      "id": "word-baby",
+      "english": "baby",
+      "translation": "婴儿",
+      "example": "Ori is a baby, and Ben is a kid.",
+      "exampleTranslation": "Ori是婴儿，Ben是小孩。"
+    },
+    {
+      "id": "word-kid",
+      "english": "kid",
+      "translation": "孩子；小孩",
+      "example": "Ori is a baby, and Ben is a kid. One kid, two kids. I'm a kid. Ari is my cousin.",
+      "exampleTranslation": "Ori是婴儿，Ben是小孩。 一个小孩，两个小孩。 我是一个小孩，我的表哥是Ari。"
+    },
+    {
+      "id": "word-teenager",
+      "english": "teenager",
+      "translation": "青少年",
+      "example": "Ari is a teenager, and Tao is his parent. I'm a teenager, and my cousin is Ben. I'm a teenager. Ben is my cousin.",
+      "exampleTranslation": "Ari是青少年，Tao是他的家长。 我是青少年，我的表弟是Ben。 我是青少年，我的表弟是Ben。"
+    },
+    {
+      "id": "word-parent",
+      "english": "parent",
+      "translation": "父亲或母亲；家长",
+      "example": "Ari is a teenager, and Tao is his parent.",
+      "exampleTranslation": "Ari是青少年，Tao是他的家长。"
+    },
+    {
+      "id": "word-relative",
+      "english": "relative",
+      "translation": "亲属",
+      "example": "Ari is my relative and my cousin.",
+      "exampleTranslation": "Ari是我的亲属，也是我的表哥。"
+    },
+    {
+      "id": "word-cousin",
+      "english": "cousin",
+      "translation": "堂兄弟姐妹；表兄弟姐妹",
+      "example": "Ari is my relative and my cousin. I'm a kid, and my cousin is Ari. I'm a kid with a cousin called Ari. I'm a teenager with a cousin called Ben.",
+      "exampleTranslation": "Ari是我的亲属，也是我的表哥。 我是一个小孩，我的表哥是Ari。 我是一个小孩，我的表哥是Ari。 我是青少年，我的表弟是Ben。"
+    },
+    {
+      "id": "word-family",
+      "english": "family",
+      "translation": "家人；家庭",
+      "example": "This family card shows Lin, Mei, Ben, and Nia.",
+      "exampleTranslation": "这张家庭卡显示Lin、Mei、Ben和Nia。"
+    },
+    {
+      "id": "word-mother",
+      "english": "mother",
+      "translation": "母亲；妈妈",
+      "example": "Mei is Ben's mother.",
+      "exampleTranslation": "Mei是Ben的母亲。"
+    },
+    {
+      "id": "word-father",
+      "english": "father",
+      "translation": "父亲；爸爸",
+      "example": "Lin is Ben's father.",
+      "exampleTranslation": "Lin是Ben的父亲。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-people-and-relatives-first",
+      "title": "成年人、男孩与婴儿",
+      "wordIds": ["word-man", "word-woman", "word-boy", "word-girl", "word-baby"]
+    },
+    {
+      "id": "group-people-and-relatives-second",
+      "title": "小孩、青少年与亲属",
+      "wordIds": ["word-kid", "word-teenager", "word-parent", "word-relative", "word-cousin"]
+    },
+    {
+      "id": "group-people-and-relatives-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-family", "word-mother", "word-father"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "role",
+      "title": "本次虚构家庭角色",
+      "values": { "ben": "小孩Ben，表哥Ari", "ari": "青少年Ari，表弟Ben" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-people-and-relatives-teach-1",
+      "kind": "teach",
+      "title": "成年人、男孩与婴儿",
+      "prompt": "本课全部人物都是虚构。2026-11-25角色卡：Lin Zhao（36岁）与Mei Chen（34岁）是父母，Ben（8岁）是男孩，Nia（6岁）是女孩，Ori（1岁）是婴儿。Lin的姐姐Tao是Ben的姑妈，Mei的哥哥Kai是Ben的舅舅；Tao的儿子Ari（15岁）是Ben和Nia的表哥。Yun与Jun是Lin的父母、孩子们的祖父母。 两位成年人与孩子们的身份由卡片直接给出，不用年龄或性别推断能力。man复数men，woman复数women；kid复数kids。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-people-and-relatives-first"
+    },
+    {
+      "id": "unit-people-and-relatives-teach-2",
+      "kind": "teach",
+      "title": "小孩、青少年与亲属",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-people-and-relatives-second"
+    },
+    {
+      "id": "unit-people-and-relatives-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-people-and-relatives-support"
+    },
+    {
+      "id": "unit-people-and-relatives-recognize-1",
+      "kind": "recognize",
+      "title": "认出两位成年人",
+      "prompt": "A人物图分别标Lin和Mei是成年男子与成年女子。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-man", "word-woman", "word-boy", "word-girl"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Lin is a man, and Mei is a woman.",
+      "lineTranslation": "Lin是成年男子，Mei是成年女子。",
+      "options": [
+        {
+          "id": "unit-people-and-relatives-recognize-1-yes",
+          "english": "Lin is a man, and Mei is a woman.",
+          "translation": "Lin是成年男子，Mei是成年女子。",
+          "wordIds": ["word-man", "word-woman"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-and-relatives-recognize-1-other",
+          "english": "Ben is a boy, and Nia is a girl.",
+          "translation": "Ben是男孩，Nia是女孩。",
+          "wordIds": ["word-boy", "word-girl"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-and-relatives-recognize-2",
+      "kind": "recognize",
+      "title": "读两个孩子的标签",
+      "prompt": "B卡明给Ben男孩、Nia女孩的标签。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-boy", "word-girl", "word-baby", "word-kid"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Ben is a boy, and Nia is a girl.",
+      "lineTranslation": "Ben是男孩，Nia是女孩。",
+      "options": [
+        {
+          "id": "unit-people-and-relatives-recognize-2-yes",
+          "english": "Ben is a boy, and Nia is a girl.",
+          "translation": "Ben是男孩，Nia是女孩。",
+          "wordIds": ["word-boy", "word-girl"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-and-relatives-recognize-2-other",
+          "english": "Ori is a baby, and Ben is a kid.",
+          "translation": "Ori是婴儿，Ben是小孩。",
+          "wordIds": ["word-baby", "word-kid"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-and-relatives-recognize-3",
+      "kind": "recognize",
+      "title": "分清婴儿与小孩",
+      "prompt": "C卡写Ori一岁、Ben八岁，标签分别是婴儿与小孩。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-baby", "word-kid", "word-teenager", "word-parent"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Ori is a baby, and Ben is a kid.",
+      "lineTranslation": "Ori是婴儿，Ben是小孩。",
+      "options": [
+        {
+          "id": "unit-people-and-relatives-recognize-3-yes",
+          "english": "Ori is a baby, and Ben is a kid.",
+          "translation": "Ori是婴儿，Ben是小孩。",
+          "wordIds": ["word-baby", "word-kid"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-and-relatives-recognize-3-other",
+          "english": "Ari is a teenager, and Tao is his parent.",
+          "translation": "Ari是青少年，Tao是他的家长。",
+          "wordIds": ["word-teenager", "word-parent"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-and-relatives-recognize-4",
+      "kind": "recognize",
+      "title": "读青少年与家长关系",
+      "prompt": "D卡写Ari十五岁，Tao是他的母亲。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-teenager", "word-parent", "word-relative", "word-cousin"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Ari is a teenager, and Tao is his parent.",
+      "lineTranslation": "Ari是青少年，Tao是他的家长。",
+      "options": [
+        {
+          "id": "unit-people-and-relatives-recognize-4-yes",
+          "english": "Ari is a teenager, and Tao is his parent.",
+          "translation": "Ari是青少年，Tao是他的家长。",
+          "wordIds": ["word-teenager", "word-parent"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-and-relatives-recognize-4-other",
+          "english": "Ari is my relative and my cousin.",
+          "translation": "Ari是我的亲属，也是我的表哥。",
+          "wordIds": ["word-relative", "word-cousin"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-and-relatives-recognize-5",
+      "kind": "recognize",
+      "title": "读Ben与Ari的亲属关系",
+      "prompt": "E卡Ben介绍自己的表哥Ari，二人关系已在家庭图明给。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-relative", "word-cousin", "word-man", "word-woman"],
+      "speaker": "虚构孩子 Ben",
+      "line": "Ari is my relative and my cousin.",
+      "lineTranslation": "Ari是我的亲属，也是我的表哥。",
+      "options": [
+        {
+          "id": "unit-people-and-relatives-recognize-5-yes",
+          "english": "Ari is my relative and my cousin.",
+          "translation": "Ari是我的亲属，也是我的表哥。",
+          "wordIds": ["word-relative", "word-cousin"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-people-and-relatives-recognize-5-other",
+          "english": "Lin is a man, and Mei is a woman.",
+          "translation": "Lin是成年男子，Mei是成年女子。",
+          "wordIds": ["word-man", "word-woman"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-and-relatives-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“Ben是男孩，Nia是女孩。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-boy", "word-girl"],
+      "tokens": ["Ben", "is", "a", "boy,", "and", "Nia", "is", "a", "girl."],
+      "options": [
+        {
+          "id": "unit-people-and-relatives-order-answer",
+          "english": "Ben is a boy, and Nia is a girl.",
+          "translation": "Ben是男孩，Nia是女孩。",
+          "wordIds": ["word-boy", "word-girl"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Ben is a boy, and Nia is a girl."]
+        }
+      ]
+    },
+    {
+      "id": "unit-people-and-relatives-choice",
+      "kind": "choice",
+      "title": "本次虚构家庭角色",
+      "prompt": "可扮演八岁小孩Ben介绍表哥Ari，或十五岁青少年Ari介绍表弟Ben。",
+      "requiresWordIds": ["word-kid", "word-cousin", "word-teenager"],
+      "options": [
+        {
+          "id": "unit-people-and-relatives-choose-ben",
+          "english": "I'm a kid, and my cousin is Ari.",
+          "translation": "我是一个小孩，我的表哥是Ari。",
+          "wordIds": ["word-kid", "word-cousin"],
+          "acceptable": true,
+          "feedback": "你选择了小孩Ben，表哥Ari。接下来用这一项做完整表达。",
+          "effects": { "role": "ben" }
+        },
+        {
+          "id": "unit-people-and-relatives-choose-ari",
+          "english": "I'm a teenager, and my cousin is Ben.",
+          "translation": "我是青少年，我的表弟是Ben。",
+          "wordIds": ["word-teenager", "word-cousin"],
+          "acceptable": true,
+          "feedback": "你选择了青少年Ari，表弟Ben。接下来用这一项做完整表达。",
+          "effects": { "role": "ari" }
+        }
+      ]
+    },
+    {
+      "id": "unit-people-and-relatives-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "用本次角色说年龄类别和已给的表亲关系。",
+      "requiresWordIds": ["word-kid", "word-cousin", "word-teenager"],
+      "speaker": "模拟家庭卡讲解员 Jo",
+      "line": "Could you introduce your role and cousin?",
+      "lineTranslation": "你可以介绍本次角色与表亲吗？",
+      "cases": [
+        {
+          "when": { "role": "ben" },
+          "prompt": "用本次角色说年龄类别和已给的表亲关系。",
+          "options": [
+            {
+              "id": "unit-people-and-relatives-express-ben",
+              "english": "I'm a kid, and my cousin is Ari.",
+              "translation": "我是一个小孩，我的表哥是Ari。",
+              "wordIds": ["word-kid", "word-cousin"],
+              "acceptable": true,
+              "feedback": "你扮演Ben，按卡片介绍表哥Ari。",
+              "accepted": [
+                "I'm a kid, and my cousin is Ari.",
+                "I'm a kid. Ari is my cousin.",
+                "I'm a kid with a cousin called Ari."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "role": "ari" },
+          "prompt": "用本次角色说年龄类别和已给的表亲关系。",
+          "options": [
+            {
+              "id": "unit-people-and-relatives-express-ari",
+              "english": "I'm a teenager, and my cousin is Ben.",
+              "translation": "我是青少年，我的表弟是Ben。",
+              "wordIds": ["word-teenager", "word-cousin"],
+              "acceptable": true,
+              "feedback": "你扮演Ari，按卡片介绍表弟Ben。",
+              "accepted": [
+                "I'm a teenager, and my cousin is Ben.",
+                "I'm a teenager. Ben is my cousin.",
+                "I'm a teenager with a cousin called Ben."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Could you introduce your role and cousin?",
+        "replyTranslation": "你可以介绍本次角色与表亲吗？"
+      }
+    },
+    {
+      "id": "unit-people-and-relatives-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "role": "ben" },
+          "prompt": "你扮演Ben，按卡片介绍表哥Ari。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-people-and-relatives-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-people-and-relatives-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "role": "ari" },
+          "prompt": "你扮演Ari，按卡片介绍表弟Ben。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-people-and-relatives-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-people-and-relatives-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "分清成年人、男孩、女孩、婴儿、小孩、青少年、父母与亲属，再按角色介绍表亲。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 156,
+    "theme": "home"
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-pantry-foods",
+  "type": "teaching",
+  "title": "看储物清单，区分粮食、调味品和豆类",
+  "description": "读取虚构厨房的五张储物卡，分清面粉、油、醋、香料、香草、豆类与谷物，再请求一份调味材料或豆类材料。oil在本课指食用油，oat的常用食品形式为oats。",
+  "contextDefaults": { "pantry": null },
+  "words": [
+    {
+      "id": "word-flour",
+      "english": "flour",
+      "translation": "面粉",
+      "example": "We have a bag of flour and a bottle of oil.",
+      "exampleTranslation": "我们有一袋面粉和一瓶食用油。"
+    },
+    {
+      "id": "word-oil",
+      "english": "oil",
+      "translation": "食用油",
+      "example": "We have a bag of flour and a bottle of oil.",
+      "exampleTranslation": "我们有一袋面粉和一瓶食用油。"
+    },
+    {
+      "id": "word-vinegar",
+      "english": "vinegar",
+      "translation": "醋",
+      "example": "We have a bottle of vinegar and a jar of spice. I'd like a bottle of vinegar and a jar of spice, please. Could I have a bottle of vinegar and a jar of spice, please? Please give me a bottle of vinegar and a jar of spice.",
+      "exampleTranslation": "我们有一瓶醋和一罐香料。 我想要一瓶醋和一罐香料，谢谢。 我想要一瓶醋和一罐香料，谢谢。 我想要一瓶醋和一罐香料，谢谢。"
+    },
+    {
+      "id": "word-spice",
+      "english": "spice",
+      "translation": "香料；调味香料",
+      "example": "We have a bottle of vinegar and a jar of spice.",
+      "exampleTranslation": "我们有一瓶醋和一罐香料。"
+    },
+    {
+      "id": "word-herb",
+      "english": "herb",
+      "translation": "香草（调味用）",
+      "example": "These herbs and beans are on card C.",
+      "exampleTranslation": "这些调味香草和豆子在卡C上。"
+    },
+    {
+      "id": "word-bean",
+      "english": "bean",
+      "translation": "豆；豆子",
+      "example": "These herbs and beans are on card C.",
+      "exampleTranslation": "这些调味香草和豆子在卡C上。"
+    },
+    {
+      "id": "word-pea",
+      "english": "pea",
+      "translation": "豌豆",
+      "example": "We have peas and corn. I'd like some peas and corn, please. Could I have some peas and corn, please? Please give me some peas and corn.",
+      "exampleTranslation": "我们有豌豆和玉米。 我想要一些豌豆和玉米，谢谢。 我想要一些豌豆和玉米，谢谢。 我想要一些豌豆和玉米，谢谢。"
+    },
+    {
+      "id": "word-corn",
+      "english": "corn",
+      "translation": "玉米",
+      "example": "We have peas and corn.",
+      "exampleTranslation": "我们有豌豆和玉米。"
+    },
+    {
+      "id": "word-wheat",
+      "english": "wheat",
+      "translation": "小麦",
+      "example": "We have wheat and oats.",
+      "exampleTranslation": "我们有小麦和燕麦。"
+    },
+    {
+      "id": "word-oat",
+      "english": "oat",
+      "translation": "燕麦",
+      "example": "We have wheat and oats.",
+      "exampleTranslation": "我们有小麦和燕麦。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please give me a bottle of vinegar.",
+      "exampleTranslation": "请给我一瓶醋。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "The water is beside the oil.",
+      "exampleTranslation": "水在食用油旁边。"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "This bread contains wheat.",
+      "exampleTranslation": "这份面包含小麦。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-pantry-foods-first",
+      "title": "面粉与调味材料",
+      "wordIds": ["word-flour", "word-oil", "word-vinegar", "word-spice", "word-herb"]
+    },
+    {
+      "id": "group-pantry-foods-second",
+      "title": "豆类、玉米与谷物",
+      "wordIds": ["word-bean", "word-pea", "word-corn", "word-wheat", "word-oat"]
+    },
+    {
+      "id": "group-pantry-foods-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-water", "word-bread"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "pantry",
+      "title": "本次请求的储物材料",
+      "values": { "seasoning": "一瓶醋与一罐香料", "vegetables": "豌豆与玉米" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-pantry-foods-teach-1",
+      "kind": "teach",
+      "title": "面粉与调味材料",
+      "prompt": "虚构厨房的储物卡写A一袋面粉和一瓶食用油，B一瓶醋和一罐香料，C调味香草和豆子，D豌豆和玉米，E小麦和燕麦。spice在这里指按罐装的调味香料；oats是oat表示燕麦食品时的常用形式。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-pantry-foods-first"
+    },
+    {
+      "id": "unit-pantry-foods-teach-2",
+      "kind": "teach",
+      "title": "豆类、玉米与谷物",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-pantry-foods-second"
+    },
+    {
+      "id": "unit-pantry-foods-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-pantry-foods-support"
+    },
+    {
+      "id": "unit-pantry-foods-recognize-1",
+      "kind": "recognize",
+      "title": "读面粉和油的容器",
+      "prompt": "卡A注明面粉按袋、食用油按瓶。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-flour", "word-oil", "word-vinegar", "word-spice"],
+      "speaker": "模拟厨房助手 Lin",
+      "line": "We have a bag of flour and a bottle of oil.",
+      "lineTranslation": "我们有一袋面粉和一瓶食用油。",
+      "options": [
+        {
+          "id": "unit-pantry-foods-recognize-1-yes",
+          "english": "We have a bag of flour and a bottle of oil.",
+          "translation": "我们有一袋面粉和一瓶食用油。",
+          "wordIds": ["word-flour", "word-oil"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pantry-foods-recognize-1-other",
+          "english": "We have a bottle of vinegar and a jar of spice.",
+          "translation": "我们有一瓶醋和一罐香料。",
+          "wordIds": ["word-vinegar", "word-spice"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pantry-foods-recognize-2",
+      "kind": "recognize",
+      "title": "读醋和香料的容器",
+      "prompt": "卡B注明一瓶醋、一罐调味香料。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-vinegar", "word-spice", "word-herb", "word-bean"],
+      "speaker": "模拟厨房助手 Lin",
+      "line": "We have a bottle of vinegar and a jar of spice.",
+      "lineTranslation": "我们有一瓶醋和一罐香料。",
+      "options": [
+        {
+          "id": "unit-pantry-foods-recognize-2-yes",
+          "english": "We have a bottle of vinegar and a jar of spice.",
+          "translation": "我们有一瓶醋和一罐香料。",
+          "wordIds": ["word-vinegar", "word-spice"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pantry-foods-recognize-2-other",
+          "english": "These herbs and beans are on card C.",
+          "translation": "这些调味香草和豆子在卡C上。",
+          "wordIds": ["word-herb", "word-bean"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pantry-foods-recognize-3",
+      "kind": "recognize",
+      "title": "区分香草和豆子",
+      "prompt": "卡C写调味用香草与若干豆子。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-herb", "word-bean", "word-pea", "word-corn"],
+      "speaker": "模拟厨房助手 Lin",
+      "line": "These herbs and beans are on card C.",
+      "lineTranslation": "这些调味香草和豆子在卡C上。",
+      "options": [
+        {
+          "id": "unit-pantry-foods-recognize-3-yes",
+          "english": "These herbs and beans are on card C.",
+          "translation": "这些调味香草和豆子在卡C上。",
+          "wordIds": ["word-herb", "word-bean"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pantry-foods-recognize-3-other",
+          "english": "We have peas and corn.",
+          "translation": "我们有豌豆和玉米。",
+          "wordIds": ["word-pea", "word-corn"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pantry-foods-recognize-4",
+      "kind": "recognize",
+      "title": "读豆类与玉米",
+      "prompt": "卡D写豌豆和玉米食品，corn在这句按食物作不可数名词。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-pea", "word-corn", "word-wheat", "word-oat"],
+      "speaker": "模拟厨房助手 Lin",
+      "line": "We have peas and corn.",
+      "lineTranslation": "我们有豌豆和玉米。",
+      "options": [
+        {
+          "id": "unit-pantry-foods-recognize-4-yes",
+          "english": "We have peas and corn.",
+          "translation": "我们有豌豆和玉米。",
+          "wordIds": ["word-pea", "word-corn"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pantry-foods-recognize-4-other",
+          "english": "We have wheat and oats.",
+          "translation": "我们有小麦和燕麦。",
+          "wordIds": ["word-wheat", "word-oat"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pantry-foods-recognize-5",
+      "kind": "recognize",
+      "title": "读谷物标签",
+      "prompt": "卡E有小麦和燕麦食品。oats是常用形式，不另计一个词。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-wheat", "word-oat", "word-flour", "word-oil"],
+      "speaker": "模拟厨房助手 Lin",
+      "line": "We have wheat and oats.",
+      "lineTranslation": "我们有小麦和燕麦。",
+      "options": [
+        {
+          "id": "unit-pantry-foods-recognize-5-yes",
+          "english": "We have wheat and oats.",
+          "translation": "我们有小麦和燕麦。",
+          "wordIds": ["word-wheat", "word-oat"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pantry-foods-recognize-5-other",
+          "english": "We have a bag of flour and a bottle of oil.",
+          "translation": "我们有一袋面粉和一瓶食用油。",
+          "wordIds": ["word-flour", "word-oil"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pantry-foods-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我们有豌豆和玉米。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-pea", "word-corn"],
+      "tokens": ["We", "have", "peas", "and", "corn."],
+      "options": [
+        {
+          "id": "unit-pantry-foods-order-answer",
+          "english": "We have peas and corn.",
+          "translation": "我们有豌豆和玉米。",
+          "wordIds": ["word-pea", "word-corn"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["We have peas and corn."]
+        }
+      ]
+    },
+    {
+      "id": "unit-pantry-foods-choice",
+      "kind": "choice",
+      "title": "本次请求的储物材料",
+      "prompt": "厨房助手可提供B卡的醋与香料，或D卡的豌豆与玉米。两份都可选，按你选的请求材料。",
+      "requiresWordIds": ["word-vinegar", "word-spice", "word-please", "word-pea", "word-corn"],
+      "options": [
+        {
+          "id": "unit-pantry-foods-choose-seasoning",
+          "english": "I'd like a bottle of vinegar and a jar of spice, please.",
+          "translation": "我想要一瓶醋和一罐香料，谢谢。",
+          "wordIds": ["word-vinegar", "word-spice", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了一瓶醋与一罐香料。接下来用这一项做完整表达。",
+          "effects": { "pantry": "seasoning" }
+        },
+        {
+          "id": "unit-pantry-foods-choose-vegetables",
+          "english": "I'd like some peas and corn, please.",
+          "translation": "我想要一些豌豆和玉米，谢谢。",
+          "wordIds": ["word-pea", "word-corn", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了豌豆与玉米。接下来用这一项做完整表达。",
+          "effects": { "pantry": "vegetables" }
+        }
+      ]
+    },
+    {
+      "id": "unit-pantry-foods-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "沿用材料选择提出请求。尚没有交付材料或开始烹饪的回复。",
+      "requiresWordIds": ["word-vinegar", "word-spice", "word-please", "word-pea", "word-corn"],
+      "speaker": "模拟厨房助手 Lin",
+      "line": "Which pantry items would you like?",
+      "lineTranslation": "你想要哪些储物材料？",
+      "cases": [
+        {
+          "when": { "pantry": "seasoning" },
+          "prompt": "沿用材料选择提出请求。尚没有交付材料或开始烹饪的回复。",
+          "options": [
+            {
+              "id": "unit-pantry-foods-express-seasoning",
+              "english": "I'd like a bottle of vinegar and a jar of spice, please.",
+              "translation": "我想要一瓶醋和一罐香料，谢谢。",
+              "wordIds": ["word-vinegar", "word-spice", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求一瓶醋与一罐香料。",
+              "accepted": [
+                "I'd like a bottle of vinegar and a jar of spice, please.",
+                "Could I have a bottle of vinegar and a jar of spice, please?",
+                "Please give me a bottle of vinegar and a jar of spice."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pantry": "vegetables" },
+          "prompt": "沿用材料选择提出请求。尚没有交付材料或开始烹饪的回复。",
+          "options": [
+            {
+              "id": "unit-pantry-foods-express-vegetables",
+              "english": "I'd like some peas and corn, please.",
+              "translation": "我想要一些豌豆和玉米，谢谢。",
+              "wordIds": ["word-pea", "word-corn", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求豌豆与玉米。",
+              "accepted": [
+                "I'd like some peas and corn, please.",
+                "Could I have some peas and corn, please?",
+                "Please give me some peas and corn."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which pantry items would you like?",
+        "replyTranslation": "你想要哪些储物材料？"
+      }
+    },
+    {
+      "id": "unit-pantry-foods-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "pantry": "seasoning" },
+          "prompt": "你请求一瓶醋与一罐香料， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-pantry-foods-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-pantry-foods-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pantry": "vegetables" },
+          "prompt": "你请求豌豆与玉米， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-pantry-foods-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-pantry-foods-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读取虚构厨房的五张储物卡，分清面粉、油、醋、香料、香草、豆类与谷物，再请求一份调味材料或豆类材料。oil在本课指食用油，oat的常用食品形式为oats。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 81,
+    "theme": "food"
+  }
+}

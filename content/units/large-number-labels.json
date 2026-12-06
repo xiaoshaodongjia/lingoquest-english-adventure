@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-large-number-labels",
+  "type": "teaching",
+  "title": "读四十到十亿的虚构数量与价格卡",
+  "description": "用虚构价目、座位、物品库存和访问计数卡认识四十到十亿；选四十或五十元的价目，再报告一百张地图或一千份指南的库存。",
+  "contextDefaults": { "price": null, "stock": null },
+  "words": [
+    {
+      "id": "word-forty",
+      "english": "forty",
+      "translation": "四十",
+      "example": "The map costs forty yuan. The price of the map is forty yuan. It is forty yuan for the map.",
+      "exampleTranslation": "这张地图价四十元。 地图价四十元。 地图价四十元。"
+    },
+    {
+      "id": "word-fifty",
+      "english": "fifty",
+      "translation": "五十",
+      "example": "The guide costs fifty yuan. The price of the guide is fifty yuan. It is fifty yuan for the guide.",
+      "exampleTranslation": "这份纸质指南价五十元。 指南价五十元。 指南价五十元。"
+    },
+    {
+      "id": "word-sixty",
+      "english": "sixty",
+      "translation": "六十",
+      "example": "There are sixty seats in room A.",
+      "exampleTranslation": "A室有六十个座位。"
+    },
+    {
+      "id": "word-seventy",
+      "english": "seventy",
+      "translation": "七十",
+      "example": "There are seventy seats in room B.",
+      "exampleTranslation": "B室有七十个座位。"
+    },
+    {
+      "id": "word-eighty",
+      "english": "eighty",
+      "translation": "八十",
+      "example": "There are eighty tickets on card C.",
+      "exampleTranslation": "C卡写八十张票。"
+    },
+    {
+      "id": "word-ninety",
+      "english": "ninety",
+      "translation": "九十",
+      "example": "There are ninety tickets on card D.",
+      "exampleTranslation": "D卡写九十张票。"
+    },
+    {
+      "id": "word-hundred",
+      "english": "hundred",
+      "translation": "百；一百",
+      "example": "There are one hundred maps. We have one hundred maps. There are one hundred maps in stock. Our stock includes one hundred maps.",
+      "exampleTranslation": "有一百张地图。数值100已经写在库存卡上。 库存有一百张地图。 库存有一百张地图。 库存有一百张地图。"
+    },
+    {
+      "id": "word-thousand",
+      "english": "thousand",
+      "translation": "千；一千",
+      "example": "There are one thousand guides. We have one thousand guides. There are one thousand guides in stock. Our stock includes one thousand guides.",
+      "exampleTranslation": "有一千份纸质指南。数值1,000已经写在库存卡上。 库存有一千份指南。 库存有一千份指南。 库存有一千份指南。"
+    },
+    {
+      "id": "word-million",
+      "english": "million",
+      "translation": "百万；一百万",
+      "example": "The visit counter shows one million visits.",
+      "exampleTranslation": "访问计数卡显示一百万人次。数值1,000,000直接给定。"
+    },
+    {
+      "id": "word-billion",
+      "english": "billion",
+      "translation": "十亿",
+      "example": "The view counter shows one billion views.",
+      "exampleTranslation": "观看计数卡显示十亿次。数值1,000,000,000直接给定。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map costs forty yuan. The guide costs fifty yuan.",
+      "exampleTranslation": "地图价四十元，指南价五十元。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "The map costs forty yuan. The guide costs fifty yuan.",
+      "exampleTranslation": "地图价四十元，指南价五十元。"
+    },
+    {
+      "id": "word-cost",
+      "english": "cost",
+      "translation": "花费；价钱为",
+      "example": "The map costs forty yuan. The guide costs fifty yuan.",
+      "exampleTranslation": "地图价四十元，指南价五十元。"
+    },
+    {
+      "id": "word-seat",
+      "english": "seat",
+      "translation": "座位",
+      "example": "Room A has sixty seats. Room B has seventy seats.",
+      "exampleTranslation": "A室有六十个座位，B室有七十个座位。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "Room A has sixty seats. Room B has seventy seats.",
+      "exampleTranslation": "A室有六十个座位，B室有七十个座位。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "Card C shows eighty tickets. Card D shows ninety tickets.",
+      "exampleTranslation": "C卡显示八十张票，D卡显示九十张票。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "large-number-labels-group-set-1",
+      "title": "四十到七十，用价目和座位卡读",
+      "wordIds": ["word-forty", "word-fifty", "word-sixty", "word-seventy", "word-eighty", "word-ninety"]
+    },
+    {
+      "id": "large-number-labels-group-set-2",
+      "title": "八十、九十、百与千",
+      "wordIds": ["word-hundred", "word-thousand", "word-million", "word-billion", "word-map", "word-guide"]
+    },
+    {
+      "id": "large-number-labels-group-set-3",
+      "title": "百万和十亿是已给定计数",
+      "wordIds": ["word-cost", "word-seat", "word-room", "word-ticket"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "price",
+      "title": "选这次要报告的价目",
+      "values": { "forty": "报告地图四十元", "fifty": "报告指南五十元" }
+    },
+    {
+      "key": "stock",
+      "title": "选要报告的库存",
+      "values": { "maps": "报告一百张地图", "guides": "报告一千份指南" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-large-number-labels-teach-set-1",
+      "kind": "teach",
+      "title": "四十到七十，用价目和座位卡读",
+      "prompt": "你扮演虚构服务台助手，库存属于这个服务台。展示卡给定：地图四十元，纸质指南五十元；A室六十个座位，B室七十个座位。直接对照数字与英文，不计算差额。",
+      "requiresWordIds": [],
+      "groupId": "large-number-labels-group-set-1"
+    },
+    {
+      "id": "unit-large-number-labels-teach-set-2",
+      "kind": "teach",
+      "title": "八十、九十、百与千",
+      "prompt": "C卡八十张票，D卡九十张票；库存卡一百张地图、一千份指南。one hundred、one thousand 都保留 one，不加多余的复数s。",
+      "requiresWordIds": [],
+      "groupId": "large-number-labels-group-set-2"
+    },
+    {
+      "id": "unit-large-number-labels-teach-set-3",
+      "kind": "teach",
+      "title": "百万和十亿是已给定计数",
+      "prompt": "访问计数卡写1,000,000，观看计数卡写1,000,000,000。只读虚构数值；million是一百万，billion是十亿。最后可选一张价目和一项库存报告。",
+      "requiresWordIds": [],
+      "groupId": "large-number-labels-group-set-3"
+    },
+    {
+      "id": "unit-large-number-labels-recognize-forty-fifty",
+      "kind": "recognize",
+      "title": "读两个资料价格",
+      "prompt": "本课价目地图四十元，指南五十元。",
+      "requiresWordIds": ["word-forty", "word-fifty", "word-map", "word-guide", "word-cost"],
+      "speaker": "情境卡",
+      "line": "The map costs forty yuan. The guide costs fifty yuan.",
+      "lineTranslation": "地图价四十元，指南价五十元。",
+      "options": [
+        {
+          "id": "large-number-labels-recognize-forty-fifty-right",
+          "english": "The map costs forty yuan. The guide costs fifty yuan.",
+          "translation": "地图价四十元，指南价五十元。",
+          "wordIds": ["word-forty", "word-fifty", "word-map", "word-guide", "word-cost"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "large-number-labels-recognize-forty-fifty-other",
+          "english": "The map costs fifty yuan. The guide costs forty yuan.",
+          "translation": "地图价五十元，指南价四十元。",
+          "wordIds": ["word-fifty", "word-forty", "word-map", "word-guide", "word-cost"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-recognize-sixty-seventy",
+      "kind": "recognize",
+      "title": "对照两间房的座位数",
+      "prompt": "A室六十座，B室七十座。",
+      "requiresWordIds": ["word-sixty", "word-seventy", "word-room", "word-seat"],
+      "speaker": "情境卡",
+      "line": "Room A has sixty seats. Room B has seventy seats.",
+      "lineTranslation": "A室有六十个座位，B室有七十个座位。",
+      "options": [
+        {
+          "id": "large-number-labels-recognize-sixty-seventy-right",
+          "english": "Room A has sixty seats. Room B has seventy seats.",
+          "translation": "A室有六十个座位，B室有七十个座位。",
+          "wordIds": ["word-sixty", "word-seventy", "word-room", "word-seat"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "large-number-labels-recognize-sixty-seventy-other",
+          "english": "Room A has seventy seats. Room B has sixty seats.",
+          "translation": "A室有七十个座位，B室有六十个座位。",
+          "wordIds": ["word-seventy", "word-sixty", "word-room", "word-seat"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-recognize-eighty-ninety",
+      "kind": "recognize",
+      "title": "按两张票卡读数量",
+      "prompt": "C卡八十张票，D卡九十张票。",
+      "requiresWordIds": ["word-eighty", "word-ninety", "word-ticket"],
+      "speaker": "情境卡",
+      "line": "Card C shows eighty tickets. Card D shows ninety tickets.",
+      "lineTranslation": "C卡显示八十张票，D卡显示九十张票。",
+      "options": [
+        {
+          "id": "large-number-labels-recognize-eighty-ninety-right",
+          "english": "Card C shows eighty tickets. Card D shows ninety tickets.",
+          "translation": "C卡显示八十张票，D卡显示九十张票。",
+          "wordIds": ["word-eighty", "word-ninety", "word-ticket"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "large-number-labels-recognize-eighty-ninety-other",
+          "english": "Card C shows ninety tickets. Card D shows eighty tickets.",
+          "translation": "C卡显示九十张票，D卡显示八十张票。",
+          "wordIds": ["word-ninety", "word-eighty", "word-ticket"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-recognize-hundred-thousand",
+      "kind": "recognize",
+      "title": "读库存，不自行换算",
+      "prompt": "库存卡直接写100张地图、1,000份指南。",
+      "requiresWordIds": ["word-hundred", "word-thousand", "word-map", "word-guide"],
+      "speaker": "情境卡",
+      "line": "There are one hundred maps and one thousand guides.",
+      "lineTranslation": "有一百张地图和一千份指南。",
+      "options": [
+        {
+          "id": "large-number-labels-recognize-hundred-thousand-right",
+          "english": "There are one hundred maps and one thousand guides.",
+          "translation": "有一百张地图和一千份指南。",
+          "wordIds": ["word-hundred", "word-thousand", "word-map", "word-guide"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "large-number-labels-recognize-hundred-thousand-other",
+          "english": "There are one thousand maps and one hundred guides.",
+          "translation": "有一千张地图和一百份指南。",
+          "wordIds": ["word-thousand", "word-hundred", "word-map", "word-guide"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-recognize-million-billion",
+      "kind": "recognize",
+      "title": "把百万和十亿分清",
+      "prompt": "两张虚构计数卡分别给1,000,000访问与1,000,000,000观看。",
+      "requiresWordIds": ["word-million", "word-billion"],
+      "speaker": "情境卡",
+      "line": "The visit counter shows one million visits. The view counter shows one billion views.",
+      "lineTranslation": "访问计数显示一百万人次，观看计数显示十亿次。",
+      "options": [
+        {
+          "id": "large-number-labels-recognize-million-billion-right",
+          "english": "The visit counter shows one million visits. The view counter shows one billion views.",
+          "translation": "访问计数显示一百万人次，观看计数显示十亿次。",
+          "wordIds": ["word-million", "word-billion"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "large-number-labels-recognize-million-billion-other",
+          "english": "The visit counter shows one billion visits. The view counter shows one million views.",
+          "translation": "访问计数显示十亿人次，观看计数显示一百万次。",
+          "wordIds": ["word-billion", "word-million"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-order-hundred",
+      "kind": "order",
+      "title": "拼出一百张地图",
+      "prompt": "保持给定数量100张地图。",
+      "requiresWordIds": ["word-hundred", "word-map"],
+      "speaker": "你",
+      "tokens": ["There", "are", "one", "hundred", "maps."],
+      "options": [
+        {
+          "id": "large-number-labels-order-hundred-right",
+          "english": "There are one hundred maps.",
+          "translation": "有一百张地图。",
+          "wordIds": ["word-hundred", "word-map"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-choose-price",
+      "kind": "choice",
+      "title": "选这次要报告的价目",
+      "prompt": "可以报告地图四十元，或指南五十元；两项直接给定。",
+      "requiresWordIds": ["word-map", "word-cost", "word-forty", "word-guide", "word-fifty"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "large-number-labels-choose-price-forty",
+          "english": "The map costs forty yuan.",
+          "translation": "地图价四十元。",
+          "wordIds": ["word-map", "word-cost", "word-forty"],
+          "acceptable": true,
+          "feedback": "你选择了报告地图四十元，后面会沿用这个选择。",
+          "effects": { "price": "forty" }
+        },
+        {
+          "id": "large-number-labels-choose-price-fifty",
+          "english": "The guide costs fifty yuan.",
+          "translation": "指南价五十元。",
+          "wordIds": ["word-guide", "word-cost", "word-fifty"],
+          "acceptable": true,
+          "feedback": "你选择了报告指南五十元，后面会沿用这个选择。",
+          "effects": { "price": "fifty" }
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-express-price",
+      "kind": "express",
+      "title": "保留四十或五十的给定价格",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-map", "word-cost", "word-forty", "word-guide", "word-fifty"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "price": "forty" },
+          "options": [
+            {
+              "id": "large-number-labels-price-forty",
+              "english": "The map costs forty yuan.",
+              "translation": "地图价四十元。",
+              "wordIds": ["word-map", "word-cost", "word-forty"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The map costs forty yuan.",
+                "The price of the map is forty yuan.",
+                "It is forty yuan for the map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "price": "fifty" },
+          "options": [
+            {
+              "id": "large-number-labels-price-fifty",
+              "english": "The guide costs fifty yuan.",
+              "translation": "指南价五十元。",
+              "wordIds": ["word-guide", "word-cost", "word-fifty"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The guide costs fifty yuan.",
+                "The price of the guide is fifty yuan.",
+                "It is fifty yuan for the guide."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-choose-stock",
+      "kind": "choice",
+      "title": "选要报告的库存",
+      "prompt": "库存卡两项同时存在，选择报告其中一项。",
+      "requiresWordIds": ["word-hundred", "word-map", "word-thousand", "word-guide"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "large-number-labels-choose-stock-maps",
+          "english": "We have one hundred maps.",
+          "translation": "库存有一百张地图。",
+          "wordIds": ["word-hundred", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了报告一百张地图，后面会沿用这个选择。",
+          "effects": { "stock": "maps" }
+        },
+        {
+          "id": "large-number-labels-choose-stock-guides",
+          "english": "We have one thousand guides.",
+          "translation": "库存有一千份指南。",
+          "wordIds": ["word-thousand", "word-guide"],
+          "acceptable": true,
+          "feedback": "你选择了报告一千份指南，后面会沿用这个选择。",
+          "effects": { "stock": "guides" }
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-express-stock",
+      "kind": "express",
+      "title": "把库存数量说完整",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-hundred", "word-map", "word-thousand", "word-guide"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "stock": "maps" },
+          "options": [
+            {
+              "id": "large-number-labels-stock-maps",
+              "english": "We have one hundred maps.",
+              "translation": "库存有一百张地图。",
+              "wordIds": ["word-hundred", "word-map"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We have one hundred maps.",
+                "There are one hundred maps in stock.",
+                "Our stock includes one hundred maps."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "stock": "guides" },
+          "options": [
+            {
+              "id": "large-number-labels-stock-guides",
+              "english": "We have one thousand guides.",
+              "translation": "库存有一千份指南。",
+              "wordIds": ["word-thousand", "word-guide"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We have one thousand guides.",
+                "There are one thousand guides in stock.",
+                "Our stock includes one thousand guides."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-large-number-labels-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "price": "forty", "stock": "maps" },
+          "prompt": "这次你报告地图四十元的价目，以及一百张地图的库存。数值均来自虚构卡片。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "large-number-labels-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "large-number-labels-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "price": "forty", "stock": "guides" },
+          "prompt": "这次你报告地图四十元的价目，以及一千份指南的库存。数值均来自虚构卡片。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "large-number-labels-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "large-number-labels-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "price": "fifty", "stock": "maps" },
+          "prompt": "这次你报告指南五十元的价目，以及一百张地图的库存。数值均来自虚构卡片。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "large-number-labels-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "large-number-labels-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "price": "fifty", "stock": "guides" },
+          "prompt": "这次你报告指南五十元的价目，以及一千份指南的库存。数值均来自虚构卡片。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "large-number-labels-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "large-number-labels-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构价目、座位、物品库存和访问计数卡认识四十到十亿；选四十或五十元的价目，再报告一百张地图或一千份指南的库存。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 101,
+    "theme": "time"
+  }
+}

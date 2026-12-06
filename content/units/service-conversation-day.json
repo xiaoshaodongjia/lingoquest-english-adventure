@@ -1,0 +1,944 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-service-conversation-day",
+  "type": "application",
+  "title": "综合：选资料副本、询问事项和转达对象",
+  "description": "选择清单或故事副本、地图拍照许可或建议解释，再请接待员向工作人员或卖方转达请求。",
+  "contextDefaults": { "material": null, "request": null, "person": null },
+  "words": [
+    {
+      "id": "word-data",
+      "english": "data",
+      "translation": "数据；资料",
+      "example": "This board shows data and news.",
+      "exampleTranslation": "这块板显示数据与消息。"
+    },
+    {
+      "id": "word-news",
+      "english": "news",
+      "translation": "新闻；消息",
+      "example": "This board shows data and news.",
+      "exampleTranslation": "这块板显示数据与消息。"
+    },
+    {
+      "id": "word-story",
+      "english": "story",
+      "translation": "故事",
+      "example": "This story is about the town's history. Please ask the staff for a copy of the story and permission to take a photo of this map. Could you ask the staff for a copy of the story and permission to take a photo of this map, please? I'd like you to ask the staff for a copy of the story and an explanation of this suggestion.",
+      "exampleTranslation": "这个故事讲小镇的历史。 请向本台工作人员请求故事副本和拍这张地图的许可。 请向本台工作人员请求故事副本和拍这张地图的许可。 请向本台工作人员请求故事副本和这条建议的解释。"
+    },
+    {
+      "id": "word-history",
+      "english": "history",
+      "translation": "历史",
+      "example": "This story is about the town's history.",
+      "exampleTranslation": "这个故事讲小镇的历史。"
+    },
+    {
+      "id": "word-memory",
+      "english": "memory",
+      "translation": "记忆；回忆",
+      "example": "This record describes a travel memory.",
+      "exampleTranslation": "这份记录描述一次旅行回忆。"
+    },
+    {
+      "id": "word-record",
+      "english": "record",
+      "translation": "记录（名词或动词）",
+      "example": "This record describes a travel memory.",
+      "exampleTranslation": "这份记录描述一次旅行回忆。"
+    },
+    {
+      "id": "word-note",
+      "english": "note",
+      "translation": "便条；笔记",
+      "example": "This note contains a short list.",
+      "exampleTranslation": "这张便条含一份简短清单。"
+    },
+    {
+      "id": "word-list",
+      "english": "list",
+      "translation": "清单；列表",
+      "example": "This note contains a short list. Please ask the staff for a copy of the list and permission to take a photo of this map. I'd like you to ask the staff for a copy of the list and an explanation of this suggestion.",
+      "exampleTranslation": "这张便条含一份简短清单。 请向本台工作人员请求清单副本和拍这张地图的许可。 请向本台工作人员请求清单副本和这条建议的解释。"
+    },
+    {
+      "id": "word-instruction",
+      "english": "instruction",
+      "translation": "指示；操作说明",
+      "example": "I use my knowledge to explain this instruction.",
+      "exampleTranslation": "我用已知的知识解释这条指示。"
+    },
+    {
+      "id": "word-knowledge",
+      "english": "knowledge",
+      "translation": "知识",
+      "example": "I use my knowledge to explain this instruction.",
+      "exampleTranslation": "我用已知的知识解释这条指示。"
+    },
+    {
+      "id": "word-permission",
+      "english": "permission",
+      "translation": "许可",
+      "example": "I make a request for permission. Could you ask the staff for a copy of the list and permission to take a photo of this map, please? I'd like you to ask the staff for a copy of the story and permission to take a photo of this map.",
+      "exampleTranslation": "我提出一个许可请求。 请向本台工作人员请求清单副本和拍这张地图的许可。 请向本台工作人员请求故事副本和拍这张地图的许可。"
+    },
+    {
+      "id": "word-request",
+      "english": "request",
+      "translation": "请求",
+      "example": "I make a request for permission.",
+      "exampleTranslation": "我提出一个许可请求。"
+    },
+    {
+      "id": "word-response",
+      "english": "response",
+      "translation": "回应；答复",
+      "example": "This response is a reply to my question.",
+      "exampleTranslation": "这条回应是对我问题的答复。"
+    },
+    {
+      "id": "word-reply",
+      "english": "reply",
+      "translation": "回复；答复",
+      "example": "This response is a reply to my question.",
+      "exampleTranslation": "这条回应是对我问题的答复。"
+    },
+    {
+      "id": "word-feedback",
+      "english": "feedback",
+      "translation": "反馈",
+      "example": "The feedback includes advice about the next step.",
+      "exampleTranslation": "反馈包含关于下一步的建议。"
+    },
+    {
+      "id": "word-advice",
+      "english": "advice",
+      "translation": "建议（不可数名词）",
+      "example": "The feedback includes advice about the next step.",
+      "exampleTranslation": "反馈包含关于下一步的建议。"
+    },
+    {
+      "id": "word-suggestion",
+      "english": "suggestion",
+      "translation": "建议；提议（可数名词）",
+      "example": "The suggestion is a morning visit; the decision is an afternoon visit. Could you ask the staff for a copy of the list and an explanation of this suggestion, please? I'd like you to ask the seller for a copy of the list and an explanation of this suggestion. Could you ask the seller for a copy of the story and an explanation of this suggestion, please?",
+      "exampleTranslation": "建议是上午参观；决定是下午参观。 请向本台工作人员请求清单副本和这条建议的解释。 请向本次卖方请求清单副本和这条建议的解释。 请向本次卖方请求故事副本和这条建议的解释。"
+    },
+    {
+      "id": "word-decision",
+      "english": "decision",
+      "translation": "决定",
+      "example": "The suggestion is a morning visit; the decision is an afternoon visit.",
+      "exampleTranslation": "建议是上午参观；决定是下午参观。"
+    },
+    {
+      "id": "word-agreement",
+      "english": "agreement",
+      "translation": "约定；协议",
+      "example": "The agreement says the visitor's consent is needed.",
+      "exampleTranslation": "约定写着需要访客的同意。"
+    },
+    {
+      "id": "word-consent",
+      "english": "consent",
+      "translation": "同意；允许（本课为名词）",
+      "example": "The agreement says the visitor's consent is needed.",
+      "exampleTranslation": "约定写着需要访客的同意。"
+    },
+    {
+      "id": "word-service",
+      "english": "service",
+      "translation": "服务",
+      "example": "The customer asks about the service.",
+      "exampleTranslation": "顾客询问这项服务。"
+    },
+    {
+      "id": "word-customer",
+      "english": "customer",
+      "translation": "顾客",
+      "example": "The customer asks about the service.",
+      "exampleTranslation": "顾客询问这项服务。"
+    },
+    {
+      "id": "word-client",
+      "english": "client",
+      "translation": "客户；委托人",
+      "example": "The client speaks to the seller.",
+      "exampleTranslation": "客户与卖方交谈。"
+    },
+    {
+      "id": "word-seller",
+      "english": "seller",
+      "translation": "卖方；卖家",
+      "example": "The client speaks to the seller. Please ask the seller for a copy of the list and permission to take a photo of this map. Please ask the seller for a copy of the list and an explanation of this suggestion. I'd like you to ask the seller for a copy of the story and permission to take a photo of this map. I'd like you to ask the seller for a copy of the story and an explanation of this suggestion.",
+      "exampleTranslation": "客户与卖方交谈。 请向本次卖方请求清单副本和拍这张地图的许可。 请向本次卖方请求清单副本和这条建议的解释。 请向本次卖方请求故事副本和拍这张地图的许可。 请向本次卖方请求故事副本和这条建议的解释。"
+    },
+    {
+      "id": "word-buyer",
+      "english": "buyer",
+      "translation": "买方；买家",
+      "example": "The buyer asks the staff for a brochure.",
+      "exampleTranslation": "买方向工作人员请求宣传册。"
+    },
+    {
+      "id": "word-staff",
+      "english": "staff",
+      "translation": "工作人员（集合）",
+      "example": "The buyer asks the staff for a brochure. I'd like you to ask the staff for a copy of the list and permission to take a photo of this map. Please ask the staff for a copy of the story and an explanation of this suggestion. Could you ask the staff for a copy of the story and an explanation of this suggestion, please?",
+      "exampleTranslation": "买方向工作人员请求宣传册。 请向本台工作人员请求清单副本和拍这张地图的许可。 请向本台工作人员请求故事副本和这条建议的解释。 请向本台工作人员请求故事副本和这条建议的解释。"
+    },
+    {
+      "id": "word-employee",
+      "english": "employee",
+      "translation": "雇员；员工",
+      "example": "The employee works for the employer.",
+      "exampleTranslation": "雇员为雇主工作。"
+    },
+    {
+      "id": "word-employer",
+      "english": "employer",
+      "translation": "雇主",
+      "example": "The employee works for the employer.",
+      "exampleTranslation": "雇员为雇主工作。"
+    },
+    {
+      "id": "word-business",
+      "english": "business",
+      "translation": "企业；商业",
+      "example": "This business is a small company.",
+      "exampleTranslation": "这家企业是一家小公司。"
+    },
+    {
+      "id": "word-company",
+      "english": "company",
+      "translation": "公司",
+      "example": "This business is a small company.",
+      "exampleTranslation": "这家企业是一家小公司。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please ask the staff for a copy of the list. Please ask the staff for a copy of the list and an explanation of this suggestion. Could you ask the seller for a copy of the list and an explanation of this suggestion, please? Please ask the seller for a copy of the story and an explanation of this suggestion.",
+      "exampleTranslation": "请向工作人员请求清单副本。 请向本台工作人员请求清单副本和这条建议的解释。 请向本次卖方请求清单副本和这条建议的解释。 请向本次卖方请求故事副本和这条建议的解释。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map may be photographed in this room. Could you ask the seller for a copy of the list and permission to take a photo of this map, please? Please ask the seller for a copy of the story and permission to take a photo of this map.",
+      "exampleTranslation": "地图在这个虚构资料室可拍照。 请向本次卖方请求清单副本和拍这张地图的许可。 请向本次卖方请求故事副本和拍这张地图的许可。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "I request permission to take a photo of this map. I'd like you to ask the seller for a copy of the list and permission to take a photo of this map. Could you ask the seller for a copy of the story and permission to take a photo of this map, please?",
+      "exampleTranslation": "我请求拍这张地图的许可。 请向本次卖方请求清单副本和拍这张地图的许可。 请向本次卖方请求故事副本和拍这张地图的许可。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "The company name on this card is Lin Maps.",
+      "exampleTranslation": "这张卡的公司名称是Lin Maps。"
+    },
+    {
+      "id": "word-fee",
+      "english": "fee",
+      "translation": "费用；服务费",
+      "example": "This service fee is 5 C on the sample card.",
+      "exampleTranslation": "这项服务费在样例卡上是5 C。"
+    },
+    {
+      "id": "word-brochure",
+      "english": "brochure",
+      "translation": "宣传册",
+      "example": "The seller has a sample brochure on the table.",
+      "exampleTranslation": "卖方桌上有一本样例宣传册。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-service-conversation-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-data",
+        "word-news",
+        "word-story",
+        "word-history",
+        "word-memory",
+        "word-record",
+        "word-note",
+        "word-list",
+        "word-instruction",
+        "word-knowledge",
+        "word-please",
+        "word-map"
+      ]
+    },
+    {
+      "id": "group-service-conversation-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-permission",
+        "word-request",
+        "word-response",
+        "word-reply",
+        "word-feedback",
+        "word-advice",
+        "word-suggestion",
+        "word-decision",
+        "word-agreement",
+        "word-consent",
+        "word-photo",
+        "word-name"
+      ]
+    },
+    {
+      "id": "group-service-conversation-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-service",
+        "word-customer",
+        "word-client",
+        "word-seller",
+        "word-buyer",
+        "word-staff",
+        "word-employee",
+        "word-employer",
+        "word-business",
+        "word-company",
+        "word-fee",
+        "word-brochure"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "material", "title": "本次副本材料", "values": { "list": "清单副本", "story": "故事副本" } },
+    {
+      "key": "request",
+      "title": "本次附加询问",
+      "values": { "permission": "地图拍照许可", "suggestion": "给定建议的解释" }
+    },
+    { "key": "person", "title": "本次转达对象", "values": { "staff": "本台工作人员", "seller": "本次卖方" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-service-conversation-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "虚构资料台已展示清单、故事和建议卡，都有纸质副本。本室规则允许拍地图；接待员可向本台工作人员或本次卖方转达副本、许可或建议解释请求。两类人物本次都负责资料询问，权限来自这张模拟规则，不从职业名称推断。这里只提出转达请求，尚未交付或得到许可答复。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-service-conversation-day-1"
+    },
+    {
+      "id": "unit-service-conversation-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-service-conversation-day-2"
+    },
+    {
+      "id": "unit-service-conversation-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-service-conversation-day-3"
+    },
+    {
+      "id": "unit-service-conversation-day-recognize-1",
+      "kind": "recognize",
+      "title": "读消息板两类信息",
+      "prompt": "A板一栏是访问数字，另一栏是本次虚构消息。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-data", "word-news", "word-permission", "word-request"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This board shows data and news.",
+      "lineTranslation": "这块板显示数据与消息。",
+      "options": [
+        {
+          "id": "unit-service-conversation-day-recognize-1-yes",
+          "english": "This board shows data and news.",
+          "translation": "这块板显示数据与消息。",
+          "wordIds": ["word-data", "word-news"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-service-conversation-day-recognize-1-other",
+          "english": "I make a request for permission.",
+          "translation": "我提出一个许可请求。",
+          "wordIds": ["word-permission", "word-request"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-service-conversation-day-recognize-2",
+      "kind": "recognize",
+      "title": "分清请求和许可",
+      "prompt": "A卡显示访客在请求许可，不表示许可已经得到。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-permission", "word-request", "word-service", "word-customer"],
+      "speaker": "模拟访客 Lin",
+      "line": "I make a request for permission.",
+      "lineTranslation": "我提出一个许可请求。",
+      "options": [
+        {
+          "id": "unit-service-conversation-day-recognize-2-yes",
+          "english": "I make a request for permission.",
+          "translation": "我提出一个许可请求。",
+          "wordIds": ["word-permission", "word-request"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-service-conversation-day-recognize-2-other",
+          "english": "The customer asks about the service.",
+          "translation": "顾客询问这项服务。",
+          "wordIds": ["word-service", "word-customer"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-service-conversation-day-recognize-3",
+      "kind": "recognize",
+      "title": "区分顾客与服务",
+      "prompt": "A图显示顾客问地图资料服务，还没有成交。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-service", "word-customer", "word-data", "word-news"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The customer asks about the service.",
+      "lineTranslation": "顾客询问这项服务。",
+      "options": [
+        {
+          "id": "unit-service-conversation-day-recognize-3-yes",
+          "english": "The customer asks about the service.",
+          "translation": "顾客询问这项服务。",
+          "wordIds": ["word-service", "word-customer"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-service-conversation-day-recognize-3-other",
+          "english": "This board shows data and news.",
+          "translation": "这块板显示数据与消息。",
+          "wordIds": ["word-data", "word-news"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-service-conversation-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“雇员为雇主工作。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-employee", "word-employer"],
+      "tokens": ["The", "employee", "works", "for", "the", "employer."],
+      "options": [
+        {
+          "id": "unit-service-conversation-day-order-answer",
+          "english": "The employee works for the employer.",
+          "translation": "雇员为雇主工作。",
+          "wordIds": ["word-employee", "word-employer"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["The employee works for the employer."]
+        }
+      ]
+    },
+    {
+      "id": "unit-service-conversation-day-choice-1",
+      "kind": "choice",
+      "title": "本次副本材料",
+      "prompt": "清单与故事都可请求纸质副本，原件留在台上。",
+      "requiresWordIds": ["word-list", "word-story"],
+      "options": [
+        {
+          "id": "unit-service-conversation-day-choose-1-list",
+          "english": "I would like a copy of the list.",
+          "translation": "我想要清单的副本。",
+          "wordIds": ["word-list"],
+          "acceptable": true,
+          "feedback": "本次请求清单副本。接下来沿用这一项。",
+          "effects": { "material": "list" }
+        },
+        {
+          "id": "unit-service-conversation-day-choose-1-story",
+          "english": "I would like a copy of the story.",
+          "translation": "我想要故事的副本。",
+          "wordIds": ["word-story"],
+          "acceptable": true,
+          "feedback": "本次请求故事副本。接下来沿用这一项。",
+          "effects": { "material": "story" }
+        }
+      ]
+    },
+    {
+      "id": "unit-service-conversation-day-choice-2",
+      "kind": "choice",
+      "title": "本次附加询问",
+      "prompt": "选择地图拍照许可询问，或建议卡的解释请求；都只先提出请求。",
+      "requiresWordIds": [
+        "word-permission",
+        "word-request",
+        "word-map",
+        "word-photo",
+        "word-suggestion",
+        "word-please"
+      ],
+      "options": [
+        {
+          "id": "unit-service-conversation-day-choose-2-permission",
+          "english": "I request permission to take a photo of this map.",
+          "translation": "我请求拍这张地图的许可。",
+          "wordIds": ["word-permission", "word-request", "word-map", "word-photo"],
+          "acceptable": true,
+          "feedback": "本次请求地图拍照许可。接下来沿用这一项。",
+          "effects": { "request": "permission" }
+        },
+        {
+          "id": "unit-service-conversation-day-choose-2-suggestion",
+          "english": "Please explain this suggestion.",
+          "translation": "请解释这条建议。",
+          "wordIds": ["word-suggestion", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求解释建议卡。接下来沿用这一项。",
+          "effects": { "request": "suggestion" }
+        }
+      ]
+    },
+    {
+      "id": "unit-service-conversation-day-choice-3",
+      "kind": "choice",
+      "title": "本次转达对象",
+      "prompt": "本台工作人员与卖方均可接收这两类询问。选择让接待员向谁转达。",
+      "requiresWordIds": ["word-staff", "word-please", "word-seller"],
+      "options": [
+        {
+          "id": "unit-service-conversation-day-choose-3-staff",
+          "english": "Please ask the staff.",
+          "translation": "请询问本台工作人员。",
+          "wordIds": ["word-staff", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请向本台工作人员转达。接下来沿用这一项。",
+          "effects": { "person": "staff" }
+        },
+        {
+          "id": "unit-service-conversation-day-choose-3-seller",
+          "english": "Please ask the seller.",
+          "translation": "请询问本次卖方。",
+          "wordIds": ["word-seller", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请向本次卖方转达。接下来沿用这一项。",
+          "effects": { "person": "seller" }
+        }
+      ]
+    },
+    {
+      "id": "unit-service-conversation-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-list",
+        "word-permission",
+        "word-staff",
+        "word-please",
+        "word-map",
+        "word-photo",
+        "word-seller",
+        "word-suggestion",
+        "word-story"
+      ],
+      "speaker": "模拟资料台接待员 Lin",
+      "line": "Who should I ask, and what should I ask for?",
+      "lineTranslation": "我应该询问谁，并请求什么？",
+      "cases": [
+        {
+          "when": { "material": "list", "request": "permission", "person": "staff" },
+          "prompt": "这次选了清单副本、地图拍照许可、本台工作人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-1",
+              "english": "Please ask the staff for a copy of the list and permission to take a photo of this map.",
+              "translation": "请向本台工作人员请求清单副本和拍这张地图的许可。",
+              "wordIds": [
+                "word-list",
+                "word-permission",
+                "word-staff",
+                "word-please",
+                "word-map",
+                "word-photo"
+              ],
+              "acceptable": true,
+              "feedback": "你请接待员向本台工作人员转达清单副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the staff for a copy of the list and permission to take a photo of this map.",
+                "Could you ask the staff for a copy of the list and permission to take a photo of this map, please?",
+                "I'd like you to ask the staff for a copy of the list and permission to take a photo of this map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "list", "request": "permission", "person": "seller" },
+          "prompt": "这次选了清单副本、地图拍照许可、本次卖方。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-2",
+              "english": "Please ask the seller for a copy of the list and permission to take a photo of this map.",
+              "translation": "请向本次卖方请求清单副本和拍这张地图的许可。",
+              "wordIds": [
+                "word-list",
+                "word-permission",
+                "word-seller",
+                "word-please",
+                "word-map",
+                "word-photo"
+              ],
+              "acceptable": true,
+              "feedback": "你请接待员向本次卖方转达清单副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the seller for a copy of the list and permission to take a photo of this map.",
+                "Could you ask the seller for a copy of the list and permission to take a photo of this map, please?",
+                "I'd like you to ask the seller for a copy of the list and permission to take a photo of this map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "list", "request": "suggestion", "person": "staff" },
+          "prompt": "这次选了清单副本、给定建议的解释、本台工作人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-3",
+              "english": "Please ask the staff for a copy of the list and an explanation of this suggestion.",
+              "translation": "请向本台工作人员请求清单副本和这条建议的解释。",
+              "wordIds": ["word-list", "word-suggestion", "word-staff", "word-please"],
+              "acceptable": true,
+              "feedback": "你请接待员向本台工作人员转达清单副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the staff for a copy of the list and an explanation of this suggestion.",
+                "Could you ask the staff for a copy of the list and an explanation of this suggestion, please?",
+                "I'd like you to ask the staff for a copy of the list and an explanation of this suggestion."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "list", "request": "suggestion", "person": "seller" },
+          "prompt": "这次选了清单副本、给定建议的解释、本次卖方。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-4",
+              "english": "Please ask the seller for a copy of the list and an explanation of this suggestion.",
+              "translation": "请向本次卖方请求清单副本和这条建议的解释。",
+              "wordIds": ["word-list", "word-suggestion", "word-seller", "word-please"],
+              "acceptable": true,
+              "feedback": "你请接待员向本次卖方转达清单副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the seller for a copy of the list and an explanation of this suggestion.",
+                "Could you ask the seller for a copy of the list and an explanation of this suggestion, please?",
+                "I'd like you to ask the seller for a copy of the list and an explanation of this suggestion."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "permission", "person": "staff" },
+          "prompt": "这次选了故事副本、地图拍照许可、本台工作人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-5",
+              "english": "Please ask the staff for a copy of the story and permission to take a photo of this map.",
+              "translation": "请向本台工作人员请求故事副本和拍这张地图的许可。",
+              "wordIds": [
+                "word-story",
+                "word-permission",
+                "word-staff",
+                "word-please",
+                "word-map",
+                "word-photo"
+              ],
+              "acceptable": true,
+              "feedback": "你请接待员向本台工作人员转达故事副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the staff for a copy of the story and permission to take a photo of this map.",
+                "Could you ask the staff for a copy of the story and permission to take a photo of this map, please?",
+                "I'd like you to ask the staff for a copy of the story and permission to take a photo of this map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "permission", "person": "seller" },
+          "prompt": "这次选了故事副本、地图拍照许可、本次卖方。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-6",
+              "english": "Please ask the seller for a copy of the story and permission to take a photo of this map.",
+              "translation": "请向本次卖方请求故事副本和拍这张地图的许可。",
+              "wordIds": [
+                "word-story",
+                "word-permission",
+                "word-seller",
+                "word-please",
+                "word-map",
+                "word-photo"
+              ],
+              "acceptable": true,
+              "feedback": "你请接待员向本次卖方转达故事副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the seller for a copy of the story and permission to take a photo of this map.",
+                "Could you ask the seller for a copy of the story and permission to take a photo of this map, please?",
+                "I'd like you to ask the seller for a copy of the story and permission to take a photo of this map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "suggestion", "person": "staff" },
+          "prompt": "这次选了故事副本、给定建议的解释、本台工作人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-7",
+              "english": "Please ask the staff for a copy of the story and an explanation of this suggestion.",
+              "translation": "请向本台工作人员请求故事副本和这条建议的解释。",
+              "wordIds": ["word-story", "word-suggestion", "word-staff", "word-please"],
+              "acceptable": true,
+              "feedback": "你请接待员向本台工作人员转达故事副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the staff for a copy of the story and an explanation of this suggestion.",
+                "Could you ask the staff for a copy of the story and an explanation of this suggestion, please?",
+                "I'd like you to ask the staff for a copy of the story and an explanation of this suggestion."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "suggestion", "person": "seller" },
+          "prompt": "这次选了故事副本、给定建议的解释、本次卖方。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-final-8",
+              "english": "Please ask the seller for a copy of the story and an explanation of this suggestion.",
+              "translation": "请向本次卖方请求故事副本和这条建议的解释。",
+              "wordIds": ["word-story", "word-suggestion", "word-seller", "word-please"],
+              "acceptable": true,
+              "feedback": "你请接待员向本次卖方转达故事副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。",
+              "accepted": [
+                "Please ask the seller for a copy of the story and an explanation of this suggestion.",
+                "Could you ask the seller for a copy of the story and an explanation of this suggestion, please?",
+                "I'd like you to ask the seller for a copy of the story and an explanation of this suggestion."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Who should I ask, and what should I ask for?",
+        "replyTranslation": "我应该询问谁，并请求什么？"
+      }
+    },
+    {
+      "id": "unit-service-conversation-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "material": "list", "request": "permission", "person": "staff" },
+          "prompt": "你请接待员向本台工作人员转达清单副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "list", "request": "permission", "person": "seller" },
+          "prompt": "你请接待员向本次卖方转达清单副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "list", "request": "suggestion", "person": "staff" },
+          "prompt": "你请接待员向本台工作人员转达清单副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "list", "request": "suggestion", "person": "seller" },
+          "prompt": "你请接待员向本次卖方转达清单副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "permission", "person": "staff" },
+          "prompt": "你请接待员向本台工作人员转达故事副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "permission", "person": "seller" },
+          "prompt": "你请接待员向本次卖方转达故事副本与拍这张地图的许可的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "suggestion", "person": "staff" },
+          "prompt": "你请接待员向本台工作人员转达故事副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "story", "request": "suggestion", "person": "seller" },
+          "prompt": "你请接待员向本次卖方转达故事副本与这条建议的解释的请求。尚未交付副本或给出新的许可、解释答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-service-conversation-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-service-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "选择清单或故事副本、地图拍照许可或建议解释，再请接待员向工作人员或卖方转达请求。",
+    "icon": "book",
+    "minutes": 16,
+    "order": 155,
+    "theme": "communication"
+  }
+}

@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-home-day",
+  "type": "application",
+  "title": "家电与房屋报修：综合应用",
+  "description": "在家电与房屋报修的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-kettle",
+      "english": "kettle",
+      "translation": "水壶；电水壶",
+      "example": "The kettle is on the kitchen counter.",
+      "exampleTranslation": "水壶在厨房台面上。"
+    },
+    {
+      "id": "word-toaster",
+      "english": "toaster",
+      "translation": "烤面包机",
+      "example": "Put two slices of bread in the toaster.",
+      "exampleTranslation": "把两片面包放进烤面包机。"
+    },
+    {
+      "id": "word-blender",
+      "english": "blender",
+      "translation": "搅拌机",
+      "example": "The blender is next to the fridge.",
+      "exampleTranslation": "搅拌机在冰箱旁边。"
+    },
+    {
+      "id": "word-dishwasher",
+      "english": "dishwasher",
+      "translation": "洗碗机",
+      "example": "The dishwasher needs a new part.",
+      "exampleTranslation": "洗碗机需要一个新零件。"
+    },
+    {
+      "id": "word-freezer",
+      "english": "freezer",
+      "translation": "冷冻柜；冷冻室",
+      "example": "The freezer door does not close properly.",
+      "exampleTranslation": "冷冻柜的门关不严。"
+    },
+    {
+      "id": "word-thermostat",
+      "english": "thermostat",
+      "translation": "温控器",
+      "example": "The thermostat shows the room temperature. I will check the thermostat. I am going to check the thermostat. I plan to check the thermostat.",
+      "exampleTranslation": "温控器显示着室温。 我会检查温控器。 我打算检查温控器。 我计划检查温控器。"
+    },
+    {
+      "id": "word-radiator",
+      "english": "radiator",
+      "translation": "暖气片；散热器",
+      "example": "The radiator in this room is cold.",
+      "exampleTranslation": "这个房间的暖气片是冷的。"
+    },
+    {
+      "id": "word-plumbing",
+      "english": "plumbing",
+      "translation": "管道设施；管道工程",
+      "example": "The plumbing needs an inspection. I will report the plumbing problem. I am going to report the plumbing problem. I plan to report the plumbing problem.",
+      "exampleTranslation": "管道设施需要检查。 我会报告管道问题。 我打算报告管道问题。 我计划报告管道问题。"
+    },
+    {
+      "id": "word-plumber",
+      "english": "plumber",
+      "translation": "管道工",
+      "example": "A plumber will check the leak. I will call a plumber. I am going to call a plumber. I plan to call a plumber.",
+      "exampleTranslation": "管道工会检查漏水问题。 我会联系管道工。 我打算联系管道工。 我计划联系管道工。"
+    },
+    {
+      "id": "word-electrician",
+      "english": "electrician",
+      "translation": "电工",
+      "example": "Ask an electrician to inspect the socket.",
+      "exampleTranslation": "请电工检查插座。"
+    },
+    {
+      "id": "word-leak",
+      "english": "leak",
+      "translation": "泄漏；漏水处",
+      "example": "There is a leak under the sink.",
+      "exampleTranslation": "水槽下面有一处漏水。"
+    },
+    {
+      "id": "word-drain",
+      "english": "drain",
+      "translation": "排水管；排水",
+      "example": "The drain is blocked.",
+      "exampleTranslation": "排水管堵住了。"
+    },
+    {
+      "id": "word-gutter",
+      "english": "gutter",
+      "translation": "屋檐排水槽",
+      "example": "Leaves are blocking the gutter.",
+      "exampleTranslation": "树叶堵住了屋檐排水槽。"
+    },
+    {
+      "id": "word-insulation",
+      "english": "insulation",
+      "translation": "隔热材料；隔热",
+      "example": "The roof needs better insulation.",
+      "exampleTranslation": "屋顶需要更好的隔热材料。"
+    },
+    {
+      "id": "word-draught",
+      "english": "draught",
+      "translation": "穿堂风；气流（英式）",
+      "example": "There is a draught around the door.",
+      "exampleTranslation": "门周围有一股穿堂风。"
+    },
+    {
+      "id": "word-switch",
+      "english": "switch",
+      "translation": "开关；切换",
+      "example": "The light switch is beside the door. I will check the light switch. I am going to check the light switch. I plan to check the light switch.",
+      "exampleTranslation": "电灯开关在门旁边。 我会检查电灯开关。 我打算检查电灯开关。 我计划检查电灯开关。"
+    },
+    {
+      "id": "word-fuse",
+      "english": "fuse",
+      "translation": "保险丝",
+      "example": "The electrician checked the fuse.",
+      "exampleTranslation": "电工检查了保险丝。"
+    },
+    {
+      "id": "word-bulb",
+      "english": "bulb",
+      "translation": "灯泡；球茎",
+      "example": "The lamp needs a new bulb. I will replace the bulb. I am going to replace the bulb. I plan to replace the bulb.",
+      "exampleTranslation": "这盏灯需要一个新灯泡。 我会更换灯泡。 我打算更换灯泡。 我计划更换灯泡。"
+    },
+    {
+      "id": "word-hinge",
+      "english": "hinge",
+      "translation": "铰链",
+      "example": "The door hinge makes a noise.",
+      "exampleTranslation": "门铰链会发出声响。"
+    },
+    {
+      "id": "word-latch",
+      "english": "latch",
+      "translation": "门闩；扣住",
+      "example": "The latch on the gate is loose.",
+      "exampleTranslation": "大门上的门闩松了。"
+    },
+    {
+      "id": "word-knob",
+      "english": "knob",
+      "translation": "圆形把手；旋钮",
+      "example": "Turn the knob to open the cupboard.",
+      "exampleTranslation": "转动圆形把手打开橱柜。"
+    },
+    {
+      "id": "word-tile",
+      "english": "tile",
+      "translation": "瓷砖；瓦片",
+      "example": "One bathroom tile is broken.",
+      "exampleTranslation": "浴室里有一块瓷砖坏了。"
+    },
+    {
+      "id": "word-crack",
+      "english": "crack",
+      "translation": "裂缝；裂开",
+      "example": "There is a crack in the wall.",
+      "exampleTranslation": "墙上有一道裂缝。"
+    },
+    {
+      "id": "word-sealant",
+      "english": "sealant",
+      "translation": "密封胶",
+      "example": "The worker used sealant around the window.",
+      "exampleTranslation": "工人在窗户周围用了密封胶。"
+    },
+    {
+      "id": "word-toolbox",
+      "english": "toolbox",
+      "translation": "工具箱",
+      "example": "The screwdriver is in the toolbox. I will get the toolbox. I am going to get the toolbox. I plan to get the toolbox.",
+      "exampleTranslation": "螺丝刀在工具箱里。 我会取工具箱。 我打算取工具箱。 我计划取工具箱。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-home-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-kettle",
+        "word-toaster",
+        "word-blender",
+        "word-dishwasher",
+        "word-freezer",
+        "word-thermostat",
+        "word-radiator",
+        "word-plumbing"
+      ]
+    },
+    {
+      "id": "group-scenario-home-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-plumber",
+        "word-electrician",
+        "word-leak",
+        "word-drain",
+        "word-gutter",
+        "word-insulation",
+        "word-draught",
+        "word-switch"
+      ]
+    },
+    {
+      "id": "group-scenario-home-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-fuse",
+        "word-bulb",
+        "word-hinge",
+        "word-latch",
+        "word-knob",
+        "word-tile",
+        "word-crack",
+        "word-sealant"
+      ]
+    },
+    { "id": "group-scenario-home-day-4", "title": "回看本场景词句 4", "wordIds": ["word-toolbox"] },
+    {
+      "id": "group-scenario-home-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会检查温控器。", "b": "我会报告管道问题。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会联系管道工。", "b": "我会检查电灯开关。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会更换灯泡。", "b": "我会取工具箱。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-home-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-home-day-1"
+    },
+    {
+      "id": "unit-scenario-home-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-home-day-2"
+    },
+    {
+      "id": "unit-scenario-home-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-home-day-3"
+    },
+    {
+      "id": "unit-scenario-home-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-home-day-4"
+    },
+    {
+      "id": "unit-scenario-home-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-home-day-expressions"
+    },
+    {
+      "id": "unit-scenario-home-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 kettle 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The kettle is on the kitchen counter.",
+      "lineTranslation": "水壶在厨房台面上。",
+      "requiresWordIds": ["word-kettle", "word-toaster"],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-recognize-1-target",
+          "english": "kettle",
+          "translation": "水壶；电水壶",
+          "wordIds": ["word-kettle"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-home-day-recognize-1-other",
+          "english": "toaster",
+          "translation": "烤面包机",
+          "wordIds": ["word-toaster"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 thermostat 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The thermostat shows the room temperature.",
+      "lineTranslation": "温控器显示着室温。",
+      "requiresWordIds": ["word-thermostat", "word-radiator"],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-recognize-2-target",
+          "english": "thermostat",
+          "translation": "温控器",
+          "wordIds": ["word-thermostat"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-home-day-recognize-2-other",
+          "english": "radiator",
+          "translation": "暖气片；散热器",
+          "wordIds": ["word-radiator"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 plumber 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "A plumber will check the leak.",
+      "lineTranslation": "管道工会检查漏水问题。",
+      "requiresWordIds": ["word-plumber", "word-electrician"],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-recognize-3-target",
+          "english": "plumber",
+          "translation": "管道工",
+          "wordIds": ["word-plumber"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-home-day-recognize-3-other",
+          "english": "electrician",
+          "translation": "电工",
+          "wordIds": ["word-electrician"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 insulation 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The roof needs better insulation.",
+      "lineTranslation": "屋顶需要更好的隔热材料。",
+      "requiresWordIds": ["word-insulation", "word-draught"],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-recognize-4-target",
+          "english": "insulation",
+          "translation": "隔热材料；隔热",
+          "wordIds": ["word-insulation"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-home-day-recognize-4-other",
+          "english": "draught",
+          "translation": "穿堂风；气流（英式）",
+          "wordIds": ["word-draught"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 fuse 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The electrician checked the fuse.",
+      "lineTranslation": "电工检查了保险丝。",
+      "requiresWordIds": ["word-fuse", "word-bulb"],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-recognize-5-target",
+          "english": "fuse",
+          "translation": "保险丝",
+          "wordIds": ["word-fuse"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-home-day-recognize-5-other",
+          "english": "bulb",
+          "translation": "灯泡；球茎",
+          "wordIds": ["word-bulb"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 crack 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is a crack in the wall.",
+      "lineTranslation": "墙上有一道裂缝。",
+      "requiresWordIds": ["word-crack", "word-sealant"],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-recognize-6-target",
+          "english": "crack",
+          "translation": "裂缝；裂开",
+          "wordIds": ["word-crack"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-home-day-recognize-6-other",
+          "english": "sealant",
+          "translation": "密封胶",
+          "wordIds": ["word-sealant"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会检查温控器。",
+      "requiresWordIds": ["word-thermostat", "word-i"],
+      "tokens": ["I", "will", "check", "the", "thermostat."],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-order-plan",
+          "english": "I will check the thermostat.",
+          "translation": "我会检查温控器。",
+          "wordIds": ["word-thermostat", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the thermostat.",
+            "I am going to check the thermostat.",
+            "I plan to check the thermostat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-thermostat",
+        "word-plumbing",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-choose-choice1-a",
+          "english": "I will check the thermostat.",
+          "translation": "我会检查温控器。",
+          "wordIds": ["word-thermostat", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the thermostat.",
+            "I am going to check the thermostat.",
+            "I plan to check the thermostat."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-home-day-choose-choice1-b",
+          "english": "I will report the plumbing problem.",
+          "translation": "我会报告管道问题。",
+          "wordIds": ["word-plumbing", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will report the plumbing problem.",
+            "I am going to report the plumbing problem.",
+            "I plan to report the plumbing problem."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-thermostat",
+        "word-plumbing",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-home-day-express-choice1-a",
+              "english": "I will check the thermostat.",
+              "translation": "我会检查温控器。",
+              "wordIds": ["word-thermostat", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the thermostat.",
+                "I am going to check the thermostat.",
+                "I plan to check the thermostat."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-home-day-express-choice1-b",
+              "english": "I will report the plumbing problem.",
+              "translation": "我会报告管道问题。",
+              "wordIds": ["word-plumbing", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will report the plumbing problem.",
+                "I am going to report the plumbing problem.",
+                "I plan to report the plumbing problem."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-home-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-plumber",
+        "word-switch",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-choose-choice2-a",
+          "english": "I will call a plumber.",
+          "translation": "我会联系管道工。",
+          "wordIds": ["word-plumber", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will call a plumber.",
+            "I am going to call a plumber.",
+            "I plan to call a plumber."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-home-day-choose-choice2-b",
+          "english": "I will check the light switch.",
+          "translation": "我会检查电灯开关。",
+          "wordIds": ["word-switch", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the light switch.",
+            "I am going to check the light switch.",
+            "I plan to check the light switch."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-plumber",
+        "word-switch",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-home-day-express-choice2-a",
+              "english": "I will call a plumber.",
+              "translation": "我会联系管道工。",
+              "wordIds": ["word-plumber", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will call a plumber.",
+                "I am going to call a plumber.",
+                "I plan to call a plumber."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-home-day-express-choice2-b",
+              "english": "I will check the light switch.",
+              "translation": "我会检查电灯开关。",
+              "wordIds": ["word-switch", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the light switch.",
+                "I am going to check the light switch.",
+                "I plan to check the light switch."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-home-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-bulb",
+        "word-toolbox",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-choose-choice3-a",
+          "english": "I will replace the bulb.",
+          "translation": "我会更换灯泡。",
+          "wordIds": ["word-bulb", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will replace the bulb.",
+            "I am going to replace the bulb.",
+            "I plan to replace the bulb."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-home-day-choose-choice3-b",
+          "english": "I will get the toolbox.",
+          "translation": "我会取工具箱。",
+          "wordIds": ["word-toolbox", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will get the toolbox.",
+            "I am going to get the toolbox.",
+            "I plan to get the toolbox."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-home-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-bulb",
+        "word-toolbox",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-home-day-express-choice3-a",
+              "english": "I will replace the bulb.",
+              "translation": "我会更换灯泡。",
+              "wordIds": ["word-bulb", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will replace the bulb.",
+                "I am going to replace the bulb.",
+                "I plan to replace the bulb."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-home-day-express-choice3-b",
+              "english": "I will get the toolbox.",
+              "translation": "我会取工具箱。",
+              "wordIds": ["word-toolbox", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will get the toolbox.",
+                "I am going to get the toolbox.",
+                "I plan to get the toolbox."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-home-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-home-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": { "order": 279, "theme": "home", "summary": "2500词进阶场景 · 家电与房屋报修", "minutes": 15 }
+}

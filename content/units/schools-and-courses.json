@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-schools-and-courses",
+  "type": "teaching",
+  "title": "读学校与课程资料，请求班级或课程信息",
+  "description": "分清学校、班级、课时、课程和教育机构，只索取给定学习资料。",
+  "contextDefaults": { "learning-info": null },
+  "words": [
+    {
+      "id": "word-school",
+      "english": "school",
+      "translation": "学校",
+      "example": "The school has a morning class.",
+      "exampleTranslation": "学校有一个上午班。"
+    },
+    {
+      "id": "word-class",
+      "english": "class",
+      "translation": "班级；课",
+      "example": "The school has a morning class. Could I have information about the class, please?",
+      "exampleTranslation": "学校有一个上午班。 可以给我这个班级的信息吗？"
+    },
+    {
+      "id": "word-lesson",
+      "english": "lesson",
+      "translation": "一节课；课时",
+      "example": "This lesson is part of the morning course.",
+      "exampleTranslation": "本节课是上午课程的一部分。"
+    },
+    {
+      "id": "word-course",
+      "english": "course",
+      "translation": "课程",
+      "example": "This lesson is part of the morning course. Could I have information about the course, please?",
+      "exampleTranslation": "本节课是上午课程的一部分。 可以给我这门课程的信息吗？"
+    },
+    {
+      "id": "word-teacher",
+      "english": "teacher",
+      "translation": "教师",
+      "example": "The teacher and the pupil are on the class list.",
+      "exampleTranslation": "教师与学童都在班级名单上。"
+    },
+    {
+      "id": "word-pupil",
+      "english": "pupil",
+      "translation": "学生；学童（多指在校儿童）",
+      "example": "The teacher and the pupil are on the class list.",
+      "exampleTranslation": "教师与学童都在班级名单上。"
+    },
+    {
+      "id": "word-university",
+      "english": "university",
+      "translation": "大学",
+      "example": "The university is beside the college on the study map.",
+      "exampleTranslation": "学习地图上大学在学院旁。"
+    },
+    {
+      "id": "word-college",
+      "english": "college",
+      "translation": "学院；高等专科学校",
+      "example": "The university is beside the college on the study map.",
+      "exampleTranslation": "学习地图上大学在学院旁。"
+    },
+    {
+      "id": "word-education",
+      "english": "education",
+      "translation": "教育",
+      "example": "The education leaflet lists art as a subject.",
+      "exampleTranslation": "教育宣传单把艺术列为一门学科。"
+    },
+    {
+      "id": "word-subject",
+      "english": "subject",
+      "translation": "学科；科目",
+      "example": "The education leaflet lists art as a subject.",
+      "exampleTranslation": "教育宣传单把艺术列为一门学科。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like information about the class, please. Please give me information about the class.",
+      "exampleTranslation": "我想要这个班级的信息，谢谢。 可以给我这个班级的信息吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I have information about the course, please? I would like information about the course, please.",
+      "exampleTranslation": "可以给我这门课程的信息吗？ 可以给我这门课程的信息吗？"
+    },
+    {
+      "id": "word-information",
+      "english": "information",
+      "translation": "信息",
+      "example": "The information is on the course leaflet. Could I have information about the class, please? Please give me information about the course.",
+      "exampleTranslation": "信息在课程宣传单上。 可以给我这个班级的信息吗？ 可以给我这门课程的信息吗？"
+    },
+    {
+      "id": "word-give",
+      "english": "give",
+      "translation": "给；交给",
+      "example": "Please give me information about the class.",
+      "exampleTranslation": "请给我这个班级的信息。"
+    },
+    {
+      "id": "word-list",
+      "english": "list",
+      "translation": "清单；列表",
+      "example": "The list names the teacher and pupil.",
+      "exampleTranslation": "名单列出教师与学童。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-schools-and-courses-first",
+      "title": "学校、课程与教师",
+      "wordIds": ["word-school", "word-class", "word-lesson", "word-course", "word-teacher"]
+    },
+    {
+      "id": "group-schools-and-courses-second",
+      "title": "学童、机构与学科资料",
+      "wordIds": ["word-pupil", "word-university", "word-college", "word-education", "word-subject"]
+    },
+    {
+      "id": "group-schools-and-courses-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-please", "word-information", "word-give", "word-list"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "learning-info",
+      "title": "选想询问的学习资料",
+      "values": { "class": "班级资料", "course": "课程资料" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-schools-and-courses-teach-1",
+      "kind": "teach",
+      "title": "学校、课程与教师",
+      "prompt": "虚构学校卡列上午班，本节课属于上午课程，名单上有教师Lin与学童Jo。另有大学和学院两个独立机构的学习地图，教育宣传单列art为一门学科。询问班级或课程只索取资料，不表示录取、报名或获得证书。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-schools-and-courses-first"
+    },
+    {
+      "id": "unit-schools-and-courses-teach-2",
+      "kind": "teach",
+      "title": "学童、机构与学科资料",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-schools-and-courses-second"
+    },
+    {
+      "id": "unit-schools-and-courses-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-schools-and-courses-support"
+    },
+    {
+      "id": "unit-schools-and-courses-recognize-1",
+      "kind": "recognize",
+      "title": "分清学校与班级",
+      "prompt": "卡A直接列虚构学校及上午班，不表示你已报名。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-school", "word-class", "word-lesson", "word-course"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The school has a morning class.",
+      "lineTranslation": "学校有一个上午班。",
+      "options": [
+        {
+          "id": "unit-schools-and-courses-recognize-1-yes",
+          "english": "The school has a morning class.",
+          "translation": "学校有一个上午班。",
+          "wordIds": ["word-school", "word-class"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-schools-and-courses-recognize-1-other",
+          "english": "This lesson is part of the morning course.",
+          "translation": "本节课是上午课程的一部分。",
+          "wordIds": ["word-lesson", "word-course"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-schools-and-courses-recognize-2",
+      "kind": "recognize",
+      "title": "区分课时与课程",
+      "prompt": "卡B把这节课放在一个上午课程中，不把lesson与course当作两个报名项目。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-lesson",
+        "word-course",
+        "word-class",
+        "word-teacher",
+        "word-pupil",
+        "word-list"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "This lesson is part of the morning course.",
+      "lineTranslation": "本节课是上午课程的一部分。",
+      "options": [
+        {
+          "id": "unit-schools-and-courses-recognize-2-yes",
+          "english": "This lesson is part of the morning course.",
+          "translation": "本节课是上午课程的一部分。",
+          "wordIds": ["word-lesson", "word-course"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-schools-and-courses-recognize-2-other",
+          "english": "The teacher and the pupil are on the class list.",
+          "translation": "教师与学童都在班级名单上。",
+          "wordIds": ["word-class", "word-teacher", "word-pupil", "word-list"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-schools-and-courses-recognize-3",
+      "kind": "recognize",
+      "title": "读已给定名单身份",
+      "prompt": "卡C明确教师Lin与学童Jo的称呼，不推断能力、年龄细节或资格。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-class",
+        "word-teacher",
+        "word-pupil",
+        "word-list",
+        "word-university",
+        "word-college"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The teacher and the pupil are on the class list.",
+      "lineTranslation": "教师与学童都在班级名单上。",
+      "options": [
+        {
+          "id": "unit-schools-and-courses-recognize-3-yes",
+          "english": "The teacher and the pupil are on the class list.",
+          "translation": "教师与学童都在班级名单上。",
+          "wordIds": ["word-class", "word-teacher", "word-pupil", "word-list"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-schools-and-courses-recognize-3-other",
+          "english": "The university is beside the college on the study map.",
+          "translation": "学习地图上大学在学院旁。",
+          "wordIds": ["word-university", "word-college"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-schools-and-courses-recognize-4",
+      "kind": "recognize",
+      "title": "读两所虚构机构",
+      "prompt": "卡D是两个独立机构的位置图，不推断学院都属于该大学。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-university", "word-college", "word-education", "word-subject", "word-list"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The university is beside the college on the study map.",
+      "lineTranslation": "学习地图上大学在学院旁。",
+      "options": [
+        {
+          "id": "unit-schools-and-courses-recognize-4-yes",
+          "english": "The university is beside the college on the study map.",
+          "translation": "学习地图上大学在学院旁。",
+          "wordIds": ["word-university", "word-college"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-schools-and-courses-recognize-4-other",
+          "english": "The education leaflet lists art as a subject.",
+          "translation": "教育宣传单把艺术列为一门学科。",
+          "wordIds": ["word-education", "word-subject", "word-list"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-schools-and-courses-recognize-5",
+      "kind": "recognize",
+      "title": "读教育资料与学科",
+      "prompt": "卡E直接列art，不求学校系统常识。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-education", "word-subject", "word-list", "word-school", "word-class"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The education leaflet lists art as a subject.",
+      "lineTranslation": "教育宣传单把艺术列为一门学科。",
+      "options": [
+        {
+          "id": "unit-schools-and-courses-recognize-5-yes",
+          "english": "The education leaflet lists art as a subject.",
+          "translation": "教育宣传单把艺术列为一门学科。",
+          "wordIds": ["word-education", "word-subject", "word-list"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-schools-and-courses-recognize-5-other",
+          "english": "The school has a morning class.",
+          "translation": "学校有一个上午班。",
+          "wordIds": ["word-school", "word-class"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-schools-and-courses-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“可以给我这个班级的信息吗？”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-class", "word-i", "word-please", "word-information"],
+      "tokens": ["Could", "I", "have", "information", "about", "the", "class,", "please?"],
+      "options": [
+        {
+          "id": "unit-schools-and-courses-order-answer",
+          "english": "Could I have information about the class, please?",
+          "translation": "可以给我这个班级的信息吗？",
+          "wordIds": ["word-class", "word-i", "word-please", "word-information"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Could I have information about the class, please?"]
+        }
+      ]
+    },
+    {
+      "id": "unit-schools-and-courses-choice",
+      "kind": "choice",
+      "title": "选想询问的学习资料",
+      "prompt": "班级与课程都有给定宣传单。选一项，只请求信息。",
+      "requiresWordIds": ["word-class", "word-i", "word-please", "word-information", "word-course"],
+      "options": [
+        {
+          "id": "unit-schools-and-courses-choose-class",
+          "english": "Could I have information about the class, please?",
+          "translation": "可以给我这个班级的信息吗？",
+          "wordIds": ["word-class", "word-i", "word-please", "word-information"],
+          "acceptable": true,
+          "feedback": "你选择了班级资料。接下来用这一项做完整表达。",
+          "effects": { "learning-info": "class" }
+        },
+        {
+          "id": "unit-schools-and-courses-choose-course",
+          "english": "Could I have information about the course, please?",
+          "translation": "可以给我这门课程的信息吗？",
+          "wordIds": ["word-course", "word-i", "word-please", "word-information"],
+          "acceptable": true,
+          "feedback": "你选择了课程资料。接下来用这一项做完整表达。",
+          "effects": { "learning-info": "course" }
+        }
+      ]
+    },
+    {
+      "id": "unit-schools-and-courses-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按所选资料提出学习信息请求。",
+      "requiresWordIds": ["word-class", "word-i", "word-please", "word-information", "word-course"],
+      "speaker": "虚构学习资料员 Mei",
+      "line": "Which learning information would you like?",
+      "lineTranslation": "你想要哪种学习资料？",
+      "cases": [
+        {
+          "when": { "learning-info": "class" },
+          "prompt": "按所选资料提出学习信息请求。",
+          "options": [
+            {
+              "id": "unit-schools-and-courses-express-class",
+              "english": "Could I have information about the class, please?",
+              "translation": "可以给我这个班级的信息吗？",
+              "wordIds": ["word-class", "word-i", "word-please", "word-information"],
+              "acceptable": true,
+              "feedback": "你请求班级资料，没有报名、录取或证书结果。",
+              "accepted": [
+                "Could I have information about the class, please?",
+                "I would like information about the class, please.",
+                "Please give me information about the class."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "learning-info": "course" },
+          "prompt": "按所选资料提出学习信息请求。",
+          "options": [
+            {
+              "id": "unit-schools-and-courses-express-course",
+              "english": "Could I have information about the course, please?",
+              "translation": "可以给我这门课程的信息吗？",
+              "wordIds": ["word-course", "word-i", "word-please", "word-information"],
+              "acceptable": true,
+              "feedback": "你请求课程资料，没有报名、录取或证书结果。",
+              "accepted": [
+                "Could I have information about the course, please?",
+                "I would like information about the course, please.",
+                "Please give me information about the course."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which learning information would you like?",
+        "replyTranslation": "你想要哪种学习资料？"
+      }
+    },
+    {
+      "id": "unit-schools-and-courses-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "learning-info": "class" },
+          "prompt": "你请求班级资料，没有报名、录取或证书结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-schools-and-courses-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-schools-and-courses-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "learning-info": "course" },
+          "prompt": "你请求课程资料，没有报名、录取或证书结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-schools-and-courses-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-schools-and-courses-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "分清学校、班级、课时、课程和教育机构，只索取给定学习资料。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 196,
+    "theme": "social"
+  }
+}

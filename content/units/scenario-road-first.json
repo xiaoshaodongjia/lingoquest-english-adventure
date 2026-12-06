@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-road-first",
+  "type": "teaching",
+  "title": "描述车辆部件和轮胎问题",
+  "description": "描述车辆部件和轮胎问题，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-windscreen",
+      "english": "windscreen",
+      "translation": "汽车挡风玻璃（英式）",
+      "example": "Rain is hitting the windscreen.",
+      "exampleTranslation": "雨水正打在挡风玻璃上。"
+    },
+    {
+      "id": "word-wiper",
+      "english": "wiper",
+      "translation": "雨刷；擦拭器",
+      "example": "The left wiper is not working. I will check the wiper. I am going to check the wiper. I plan to check the wiper.",
+      "exampleTranslation": "左侧雨刷不工作了。 我会检查雨刷。 我打算检查雨刷。 我计划检查雨刷。"
+    },
+    {
+      "id": "word-bumper",
+      "english": "bumper",
+      "translation": "汽车保险杠",
+      "example": "There is a dent in the bumper.",
+      "exampleTranslation": "保险杠上有一个凹痕。"
+    },
+    {
+      "id": "word-clutch",
+      "english": "clutch",
+      "translation": "离合器；紧握",
+      "example": "Press the clutch before changing gear.",
+      "exampleTranslation": "换挡之前踩下离合器。"
+    },
+    {
+      "id": "word-gearbox",
+      "english": "gearbox",
+      "translation": "变速箱",
+      "example": "The mechanic is checking the gearbox.",
+      "exampleTranslation": "机械师正在检查变速箱。"
+    },
+    {
+      "id": "word-dashboard",
+      "english": "dashboard",
+      "translation": "仪表盘",
+      "example": "A warning light is on the dashboard.",
+      "exampleTranslation": "仪表盘上亮着一盏警示灯。"
+    },
+    {
+      "id": "word-bonnet",
+      "english": "bonnet",
+      "translation": "汽车引擎盖（英式）",
+      "example": "The mechanic opened the bonnet.",
+      "exampleTranslation": "机械师打开了引擎盖。"
+    },
+    {
+      "id": "word-puncture",
+      "english": "puncture",
+      "translation": "轮胎破口；刺破",
+      "example": "The tyre has a puncture. I will report a puncture. I am going to report a puncture. I plan to report a puncture.",
+      "exampleTranslation": "轮胎上有一个破口。 我会报告轮胎破口。 我打算报告轮胎破口。 我计划报告轮胎破口。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-road-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-windscreen",
+        "word-wiper",
+        "word-bumper",
+        "word-clutch",
+        "word-gearbox",
+        "word-dashboard",
+        "word-bonnet",
+        "word-puncture"
+      ]
+    },
+    {
+      "id": "group-scenario-road-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会报告轮胎破口。", "b": "我会检查雨刷。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-road-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-road-first-1"
+    },
+    {
+      "id": "unit-scenario-road-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-road-first-expressions"
+    },
+    {
+      "id": "unit-scenario-road-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 windscreen 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Rain is hitting the windscreen.",
+      "lineTranslation": "雨水正打在挡风玻璃上。",
+      "requiresWordIds": ["word-windscreen", "word-wiper"],
+      "options": [
+        {
+          "id": "unit-scenario-road-first-recognize-1-target",
+          "english": "windscreen",
+          "translation": "汽车挡风玻璃（英式）",
+          "wordIds": ["word-windscreen"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-first-recognize-1-other",
+          "english": "wiper",
+          "translation": "雨刷；擦拭器",
+          "wordIds": ["word-wiper"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 bumper 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is a dent in the bumper.",
+      "lineTranslation": "保险杠上有一个凹痕。",
+      "requiresWordIds": ["word-bumper", "word-clutch"],
+      "options": [
+        {
+          "id": "unit-scenario-road-first-recognize-2-target",
+          "english": "bumper",
+          "translation": "汽车保险杠",
+          "wordIds": ["word-bumper"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-first-recognize-2-other",
+          "english": "clutch",
+          "translation": "离合器；紧握",
+          "wordIds": ["word-clutch"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 gearbox 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The mechanic is checking the gearbox.",
+      "lineTranslation": "机械师正在检查变速箱。",
+      "requiresWordIds": ["word-gearbox", "word-dashboard"],
+      "options": [
+        {
+          "id": "unit-scenario-road-first-recognize-3-target",
+          "english": "gearbox",
+          "translation": "变速箱",
+          "wordIds": ["word-gearbox"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-first-recognize-3-other",
+          "english": "dashboard",
+          "translation": "仪表盘",
+          "wordIds": ["word-dashboard"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 bonnet 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The mechanic opened the bonnet.",
+      "lineTranslation": "机械师打开了引擎盖。",
+      "requiresWordIds": ["word-bonnet", "word-puncture"],
+      "options": [
+        {
+          "id": "unit-scenario-road-first-recognize-4-target",
+          "english": "bonnet",
+          "translation": "汽车引擎盖（英式）",
+          "wordIds": ["word-bonnet"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-first-recognize-4-other",
+          "english": "puncture",
+          "translation": "轮胎破口；刺破",
+          "wordIds": ["word-puncture"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会报告轮胎破口。",
+      "requiresWordIds": ["word-puncture", "word-i"],
+      "tokens": ["I", "will", "report", "a", "puncture."],
+      "options": [
+        {
+          "id": "unit-scenario-road-first-order-plan",
+          "english": "I will report a puncture.",
+          "translation": "我会报告轮胎破口。",
+          "wordIds": ["word-puncture", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will report a puncture.",
+            "I am going to report a puncture.",
+            "I plan to report a puncture."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-puncture",
+        "word-wiper",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-road-first-choose-choice1-a",
+          "english": "I will report a puncture.",
+          "translation": "我会报告轮胎破口。",
+          "wordIds": ["word-puncture", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will report a puncture.",
+            "I am going to report a puncture.",
+            "I plan to report a puncture."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-road-first-choose-choice1-b",
+          "english": "I will check the wiper.",
+          "translation": "我会检查雨刷。",
+          "wordIds": ["word-wiper", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the wiper.",
+            "I am going to check the wiper.",
+            "I plan to check the wiper."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-puncture",
+        "word-wiper",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-road-first-express-choice1-a",
+              "english": "I will report a puncture.",
+              "translation": "我会报告轮胎破口。",
+              "wordIds": ["word-puncture", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will report a puncture.",
+                "I am going to report a puncture.",
+                "I plan to report a puncture."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-road-first-express-choice1-b",
+              "english": "I will check the wiper.",
+              "translation": "我会检查雨刷。",
+              "wordIds": ["word-wiper", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the wiper.",
+                "I am going to check the wiper.",
+                "I plan to check the wiper."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-road-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-road-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 280,
+    "theme": "travel",
+    "summary": "2500词进阶场景 · 车辆与道路求助",
+    "minutes": 10
+  }
+}

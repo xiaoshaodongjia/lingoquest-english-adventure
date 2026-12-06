@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-relationships-and-life",
+  "type": "teaching",
+  "title": "读虚构人物时间线，报告姓氏并认识出生与一生",
+  "description": "分清关系、结婚、婚礼、出生、姓氏、生活与一生；dead仅用于图中的枯植物。",
+  "contextDefaults": { "person": null },
+  "words": [
+    {
+      "id": "word-relationship",
+      "english": "relationship",
+      "translation": "关系",
+      "example": "Lin married Mei in 2016; their relationship is shown here.",
+      "exampleTranslation": "Lin与Mei在2016年结婚；这里显示他们的关系。"
+    },
+    {
+      "id": "word-marry",
+      "english": "marry",
+      "translation": "结婚；与……结婚",
+      "example": "Lin married Mei in 2016; their relationship is shown here. Marry becomes married in this past event.",
+      "exampleTranslation": "Lin与Mei在2016年结婚；这里显示他们的关系。 marry在这件过去事件中使用married形式。"
+    },
+    {
+      "id": "word-wedding",
+      "english": "wedding",
+      "translation": "婚礼",
+      "example": "The wedding was in 2016; Ben's birth was in 2018.",
+      "exampleTranslation": "婚礼在2016年；Ben在2018年出生。"
+    },
+    {
+      "id": "word-birth",
+      "english": "birth",
+      "translation": "出生（名词）",
+      "example": "The wedding was in 2016; Ben's birth was in 2018.",
+      "exampleTranslation": "婚礼在2016年；Ben在2018年出生。"
+    },
+    {
+      "id": "word-born",
+      "english": "born",
+      "translation": "出生的；be born 表示出生",
+      "example": "Lin was born in 1990, and his surname is Zhao. Lin was born in 1990.",
+      "exampleTranslation": "Lin在1990年出生，他的姓是Zhao。 Lin在1990年出生。"
+    },
+    {
+      "id": "word-dead",
+      "english": "dead",
+      "translation": "死的；枯死的；（电池）没电的",
+      "example": "The plant is dead; the exhibit is about life.",
+      "exampleTranslation": "植物枯死了；展板讲的是生命。"
+    },
+    {
+      "id": "word-life",
+      "english": "life",
+      "translation": "生命；生活",
+      "example": "The plant is dead; the exhibit is about life.",
+      "exampleTranslation": "植物枯死了；展板讲的是生命。"
+    },
+    {
+      "id": "word-lifetime",
+      "english": "lifetime",
+      "translation": "一生；毕生",
+      "example": "This exhibit shows a human lifetime.",
+      "exampleTranslation": "这块展板展示人类一生的阶段。"
+    },
+    {
+      "id": "word-human",
+      "english": "human",
+      "translation": "人类的；人",
+      "example": "This exhibit shows a human lifetime.",
+      "exampleTranslation": "这块展板展示人类一生的阶段。"
+    },
+    {
+      "id": "word-surname",
+      "english": "surname",
+      "translation": "姓；姓氏",
+      "example": "Lin was born in 1990, and his surname is Zhao. Lin's surname is Zhao. Zhao is Lin's surname. The surname on Lin's card is Zhao. Mei's surname is Chen. Chen is Mei's surname. The surname on Mei's card is Chen.",
+      "exampleTranslation": "Lin在1990年出生，他的姓是Zhao。 Lin的姓是Zhao。 Lin的姓是Zhao。 Lin的姓是Zhao。 Mei的姓是Chen。 Mei的姓是Chen。 Mei的姓是Chen。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please read Lin's surname.",
+      "exampleTranslation": "请读Lin的姓。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "The full name on this card is Lin Zhao.",
+      "exampleTranslation": "这张卡上的全名是Lin Zhao。"
+    },
+    {
+      "id": "word-family",
+      "english": "family",
+      "translation": "家人；家庭",
+      "example": "The family timeline gives the 2016 wedding.",
+      "exampleTranslation": "家庭时间线给出2016年的婚礼。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-relationships-and-life-first",
+      "title": "关系、婚礼与出生",
+      "wordIds": ["word-relationship", "word-marry", "word-wedding", "word-birth", "word-born"]
+    },
+    {
+      "id": "group-relationships-and-life-second",
+      "title": "枯植物、生活与姓氏",
+      "wordIds": ["word-dead", "word-life", "word-lifetime", "word-human", "word-surname"]
+    },
+    {
+      "id": "group-relationships-and-life-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-name", "word-family"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "person",
+      "title": "本次读取的角色姓氏",
+      "values": { "lin": "Lin，姓Zhao", "mei": "Mei，姓Chen" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-relationships-and-life-teach-1",
+      "kind": "teach",
+      "title": "关系、婚礼与出生",
+      "prompt": "本课全部人物都是虚构。2026-11-25角色卡：Lin Zhao（36岁）与Mei Chen（34岁）是父母，Ben（8岁）是男孩，Nia（6岁）是女孩，Ori（1岁）是婴儿。Lin的姐姐Tao是Ben的姑妈，Mei的哥哥Kai是Ben的舅舅；Tao的儿子Ari（15岁）是Ben和Nia的表哥。Yun与Jun是Lin的父母、孩子们的祖父母。 时间线给定Lin出生日期1990-01-01、Mei出生日期1992-01-01；二人2016年结婚，Ben2018年出生。两人姓氏分别Zhao与Chen，只读各自卡片，不从婚姻推改姓。展板另有枯植物和人类一生阶段示意，不含任何家庭成员死亡信息。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-relationships-and-life-first"
+    },
+    {
+      "id": "unit-relationships-and-life-teach-2",
+      "kind": "teach",
+      "title": "枯植物、生活与姓氏",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-relationships-and-life-second"
+    },
+    {
+      "id": "unit-relationships-and-life-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-relationships-and-life-support"
+    },
+    {
+      "id": "unit-relationships-and-life-recognize-1",
+      "kind": "recognize",
+      "title": "读已给的婚姻关系",
+      "prompt": "A虚构时间线已写明2016年的结婚事件，married是marry的过去形式。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-relationship", "word-marry", "word-wedding", "word-birth"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Lin married Mei in 2016; their relationship is shown here.",
+      "lineTranslation": "Lin与Mei在2016年结婚；这里显示他们的关系。",
+      "options": [
+        {
+          "id": "unit-relationships-and-life-recognize-1-yes",
+          "english": "Lin married Mei in 2016; their relationship is shown here.",
+          "translation": "Lin与Mei在2016年结婚；这里显示他们的关系。",
+          "wordIds": ["word-relationship", "word-marry"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-relationships-and-life-recognize-1-other",
+          "english": "The wedding was in 2016; Ben's birth was in 2018.",
+          "translation": "婚礼在2016年；Ben在2018年出生。",
+          "wordIds": ["word-wedding", "word-birth"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relationships-and-life-recognize-2",
+      "kind": "recognize",
+      "title": "区分婚礼与出生事件",
+      "prompt": "B时间线两个事件的年份不同。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-wedding", "word-birth", "word-born", "word-surname"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The wedding was in 2016; Ben's birth was in 2018.",
+      "lineTranslation": "婚礼在2016年；Ben在2018年出生。",
+      "options": [
+        {
+          "id": "unit-relationships-and-life-recognize-2-yes",
+          "english": "The wedding was in 2016; Ben's birth was in 2018.",
+          "translation": "婚礼在2016年；Ben在2018年出生。",
+          "wordIds": ["word-wedding", "word-birth"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-relationships-and-life-recognize-2-other",
+          "english": "Lin was born in 1990, and his surname is Zhao.",
+          "translation": "Lin在1990年出生，他的姓是Zhao。",
+          "wordIds": ["word-born", "word-surname"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relationships-and-life-recognize-3",
+      "kind": "recognize",
+      "title": "读出生年份和姓",
+      "prompt": "C卡明给Lin的出生日期1990-01-01与姓Zhao；此句只读年份。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-born", "word-surname", "word-dead", "word-life"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Lin was born in 1990, and his surname is Zhao.",
+      "lineTranslation": "Lin在1990年出生，他的姓是Zhao。",
+      "options": [
+        {
+          "id": "unit-relationships-and-life-recognize-3-yes",
+          "english": "Lin was born in 1990, and his surname is Zhao.",
+          "translation": "Lin在1990年出生，他的姓是Zhao。",
+          "wordIds": ["word-born", "word-surname"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-relationships-and-life-recognize-3-other",
+          "english": "The plant is dead; the exhibit is about life.",
+          "translation": "植物枯死了；展板讲的是生命。",
+          "wordIds": ["word-dead", "word-life"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relationships-and-life-recognize-4",
+      "kind": "recognize",
+      "title": "分清枯植物与生命主题",
+      "prompt": "D图的dead只描述一盆枯植物，不描述家庭中的人。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-dead", "word-life", "word-lifetime", "word-human"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The plant is dead; the exhibit is about life.",
+      "lineTranslation": "植物枯死了；展板讲的是生命。",
+      "options": [
+        {
+          "id": "unit-relationships-and-life-recognize-4-yes",
+          "english": "The plant is dead; the exhibit is about life.",
+          "translation": "植物枯死了；展板讲的是生命。",
+          "wordIds": ["word-dead", "word-life"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-relationships-and-life-recognize-4-other",
+          "english": "This exhibit shows a human lifetime.",
+          "translation": "这块展板展示人类一生的阶段。",
+          "wordIds": ["word-lifetime", "word-human"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relationships-and-life-recognize-5",
+      "kind": "recognize",
+      "title": "读一生与人类",
+      "prompt": "E是从出生到成长和年老的概念示意，不预测个人寿命。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-lifetime", "word-human", "word-relationship", "word-marry"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This exhibit shows a human lifetime.",
+      "lineTranslation": "这块展板展示人类一生的阶段。",
+      "options": [
+        {
+          "id": "unit-relationships-and-life-recognize-5-yes",
+          "english": "This exhibit shows a human lifetime.",
+          "translation": "这块展板展示人类一生的阶段。",
+          "wordIds": ["word-lifetime", "word-human"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-relationships-and-life-recognize-5-other",
+          "english": "Lin married Mei in 2016; their relationship is shown here.",
+          "translation": "Lin与Mei在2016年结婚；这里显示他们的关系。",
+          "wordIds": ["word-relationship", "word-marry"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relationships-and-life-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“Lin在1990年出生。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-born"],
+      "tokens": ["Lin", "was", "born", "in", "1990."],
+      "options": [
+        {
+          "id": "unit-relationships-and-life-order-answer",
+          "english": "Lin was born in 1990.",
+          "translation": "Lin在1990年出生。",
+          "wordIds": ["word-born"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Lin was born in 1990."]
+        }
+      ]
+    },
+    {
+      "id": "unit-relationships-and-life-choice",
+      "kind": "choice",
+      "title": "本次读取的角色姓氏",
+      "prompt": "选择读Lin的姓Zhao，或Mei的姓Chen；信息均在虚构人物卡上。",
+      "requiresWordIds": ["word-surname"],
+      "options": [
+        {
+          "id": "unit-relationships-and-life-choose-lin",
+          "english": "Lin's surname is Zhao.",
+          "translation": "Lin的姓是Zhao。",
+          "wordIds": ["word-surname"],
+          "acceptable": true,
+          "feedback": "你选择了Lin，姓Zhao。接下来用这一项做完整表达。",
+          "effects": { "person": "lin" }
+        },
+        {
+          "id": "unit-relationships-and-life-choose-mei",
+          "english": "Mei's surname is Chen.",
+          "translation": "Mei的姓是Chen。",
+          "wordIds": ["word-surname"],
+          "acceptable": true,
+          "feedback": "你选择了Mei，姓Chen。接下来用这一项做完整表达。",
+          "effects": { "person": "mei" }
+        }
+      ]
+    },
+    {
+      "id": "unit-relationships-and-life-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只读所选人物的姓，不填写你的姓名或家庭信息。",
+      "requiresWordIds": ["word-surname"],
+      "speaker": "模拟家庭卡讲解员 Jo",
+      "line": "Whose surname would you like to read?",
+      "lineTranslation": "你想读谁的姓？",
+      "cases": [
+        {
+          "when": { "person": "lin" },
+          "prompt": "只读所选人物的姓，不填写你的姓名或家庭信息。",
+          "options": [
+            {
+              "id": "unit-relationships-and-life-express-lin",
+              "english": "Lin's surname is Zhao.",
+              "translation": "Lin的姓是Zhao。",
+              "wordIds": ["word-surname"],
+              "acceptable": true,
+              "feedback": "你按Lin的虚构人物卡读出姓Zhao。",
+              "accepted": [
+                "Lin's surname is Zhao.",
+                "Zhao is Lin's surname.",
+                "The surname on Lin's card is Zhao."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "person": "mei" },
+          "prompt": "只读所选人物的姓，不填写你的姓名或家庭信息。",
+          "options": [
+            {
+              "id": "unit-relationships-and-life-express-mei",
+              "english": "Mei's surname is Chen.",
+              "translation": "Mei的姓是Chen。",
+              "wordIds": ["word-surname"],
+              "acceptable": true,
+              "feedback": "你按Mei的虚构人物卡读出姓Chen。",
+              "accepted": [
+                "Mei's surname is Chen.",
+                "Chen is Mei's surname.",
+                "The surname on Mei's card is Chen."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Whose surname would you like to read?",
+        "replyTranslation": "你想读谁的姓？"
+      }
+    },
+    {
+      "id": "unit-relationships-and-life-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "person": "lin" },
+          "prompt": "你按Lin的虚构人物卡读出姓Zhao。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-relationships-and-life-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-relationships-and-life-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "person": "mei" },
+          "prompt": "你按Mei的虚构人物卡读出姓Chen。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-relationships-and-life-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-relationships-and-life-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "分清关系、结婚、婚礼、出生、姓氏、生活与一生；dead仅用于图中的枯植物。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 158,
+    "theme": "home"
+  }
+}

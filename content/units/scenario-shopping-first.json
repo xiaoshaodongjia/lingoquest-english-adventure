@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-shopping-first",
+  "type": "teaching",
+  "title": "核对优惠、订阅和库存",
+  "description": "核对优惠、订阅和库存，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-checkout",
+      "english": "checkout",
+      "translation": "付款结账处；结账流程",
+      "example": "Please check the price at checkout.",
+      "exampleTranslation": "请在结账时核对价格。"
+    },
+    {
+      "id": "word-basket",
+      "english": "basket",
+      "translation": "篮子；购物篮",
+      "example": "There are three items in my basket.",
+      "exampleTranslation": "我的购物篮里有三件商品。"
+    },
+    {
+      "id": "word-coupon",
+      "english": "coupon",
+      "translation": "优惠券",
+      "example": "This coupon gives a discount on the jacket. I will check the coupon. I am going to check the coupon. I plan to check the coupon.",
+      "exampleTranslation": "这张优惠券可以给这件夹克打折。 我会核对优惠券。 我打算核对优惠券。 我计划核对优惠券。"
+    },
+    {
+      "id": "word-promo",
+      "english": "promo",
+      "translation": "促销活动；推广",
+      "example": "The website shows a weekend promo.",
+      "exampleTranslation": "网站上显示了一项周末促销活动。"
+    },
+    {
+      "id": "word-subscription",
+      "english": "subscription",
+      "translation": "订阅；定期服务",
+      "example": "My subscription renews next month. I will cancel the subscription. I am going to cancel the subscription. I plan to cancel the subscription.",
+      "exampleTranslation": "我的订阅下个月续期。 我会取消订阅。 我打算取消订阅。 我计划取消订阅。"
+    },
+    {
+      "id": "word-unsubscribe",
+      "english": "unsubscribe",
+      "translation": "取消订阅",
+      "example": "I would like to unsubscribe from these emails.",
+      "exampleTranslation": "我想取消订阅这些电子邮件。"
+    },
+    {
+      "id": "word-stock",
+      "english": "stock",
+      "translation": "库存；存货",
+      "example": "The store has no stock of this size.",
+      "exampleTranslation": "店里没有这个尺码的库存。"
+    },
+    {
+      "id": "word-restock",
+      "english": "restock",
+      "translation": "补货",
+      "example": "The shop will restock these shoes on Friday.",
+      "exampleTranslation": "商店星期五会补充这些鞋的库存。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-shopping-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-checkout",
+        "word-basket",
+        "word-coupon",
+        "word-promo",
+        "word-subscription",
+        "word-unsubscribe",
+        "word-stock",
+        "word-restock"
+      ]
+    },
+    {
+      "id": "group-scenario-shopping-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会核对优惠券。", "b": "我会取消订阅。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-shopping-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-shopping-first-1"
+    },
+    {
+      "id": "unit-scenario-shopping-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-shopping-first-expressions"
+    },
+    {
+      "id": "unit-scenario-shopping-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 checkout 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please check the price at checkout.",
+      "lineTranslation": "请在结账时核对价格。",
+      "requiresWordIds": ["word-checkout", "word-basket"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-first-recognize-1-target",
+          "english": "checkout",
+          "translation": "付款结账处；结账流程",
+          "wordIds": ["word-checkout"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-first-recognize-1-other",
+          "english": "basket",
+          "translation": "篮子；购物篮",
+          "wordIds": ["word-basket"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 coupon 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "This coupon gives a discount on the jacket.",
+      "lineTranslation": "这张优惠券可以给这件夹克打折。",
+      "requiresWordIds": ["word-coupon", "word-promo"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-first-recognize-2-target",
+          "english": "coupon",
+          "translation": "优惠券",
+          "wordIds": ["word-coupon"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-first-recognize-2-other",
+          "english": "promo",
+          "translation": "促销活动；推广",
+          "wordIds": ["word-promo"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 subscription 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "My subscription renews next month.",
+      "lineTranslation": "我的订阅下个月续期。",
+      "requiresWordIds": ["word-subscription", "word-unsubscribe"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-first-recognize-3-target",
+          "english": "subscription",
+          "translation": "订阅；定期服务",
+          "wordIds": ["word-subscription"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-first-recognize-3-other",
+          "english": "unsubscribe",
+          "translation": "取消订阅",
+          "wordIds": ["word-unsubscribe"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 stock 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The store has no stock of this size.",
+      "lineTranslation": "店里没有这个尺码的库存。",
+      "requiresWordIds": ["word-stock", "word-restock"],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-first-recognize-4-target",
+          "english": "stock",
+          "translation": "库存；存货",
+          "wordIds": ["word-stock"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-shopping-first-recognize-4-other",
+          "english": "restock",
+          "translation": "补货",
+          "wordIds": ["word-restock"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会核对优惠券。",
+      "requiresWordIds": ["word-coupon", "word-i"],
+      "tokens": ["I", "will", "check", "the", "coupon."],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-first-order-plan",
+          "english": "I will check the coupon.",
+          "translation": "我会核对优惠券。",
+          "wordIds": ["word-coupon", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the coupon.",
+            "I am going to check the coupon.",
+            "I plan to check the coupon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-coupon",
+        "word-subscription",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-first-choose-choice1-a",
+          "english": "I will check the coupon.",
+          "translation": "我会核对优惠券。",
+          "wordIds": ["word-coupon", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the coupon.",
+            "I am going to check the coupon.",
+            "I plan to check the coupon."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-shopping-first-choose-choice1-b",
+          "english": "I will cancel the subscription.",
+          "translation": "我会取消订阅。",
+          "wordIds": ["word-subscription", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will cancel the subscription.",
+            "I am going to cancel the subscription.",
+            "I plan to cancel the subscription."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-shopping-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-coupon",
+        "word-subscription",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-first-express-choice1-a",
+              "english": "I will check the coupon.",
+              "translation": "我会核对优惠券。",
+              "wordIds": ["word-coupon", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the coupon.",
+                "I am going to check the coupon.",
+                "I plan to check the coupon."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-shopping-first-express-choice1-b",
+              "english": "I will cancel the subscription.",
+              "translation": "我会取消订阅。",
+              "wordIds": ["word-subscription", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will cancel the subscription.",
+                "I am going to cancel the subscription.",
+                "I plan to cancel the subscription."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-shopping-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-shopping-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 288,
+    "theme": "shopping",
+    "summary": "2500词进阶场景 · 网上购物与售后",
+    "minutes": 10
+  }
+}

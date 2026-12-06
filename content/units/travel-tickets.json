@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-travel-tickets",
+  "type": "teaching",
+  "title": "买一张票，找对上车地点",
+  "description": "认识交通工具、票和站点，练一张或两张票的请求。真正出发时选公交或火车去机场，并换到上车处问出发时间。",
+  "contextDefaults": {
+    "vehicle": null,
+    "boarding": null
+  },
+  "words": [
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "A ticket, please.",
+      "exampleTranslation": "请给我一张票。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "Where is the bus stop?",
+      "exampleTranslation": "公交车站在哪里？"
+    },
+    {
+      "id": "word-train",
+      "english": "train",
+      "translation": "火车",
+      "example": "Where is the train station?",
+      "exampleTranslation": "火车站在哪里？"
+    },
+    {
+      "id": "word-airport",
+      "english": "airport",
+      "translation": "机场",
+      "example": "A ticket to the airport, please.",
+      "exampleTranslation": "请给我一张去机场的票。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "One ticket, please.",
+      "exampleTranslation": "请给我一张票。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Two tickets, please.",
+      "exampleTranslation": "请给我两张票。"
+    },
+    {
+      "id": "word-stop",
+      "english": "stop",
+      "translation": "站点；停下",
+      "example": "The bus stop is near the hotel.",
+      "exampleTranslation": "公交车站在酒店附近。"
+    },
+    {
+      "id": "word-platform",
+      "english": "platform",
+      "translation": "站台",
+      "example": "The train is at platform two.",
+      "exampleTranslation": "火车在二号站台。"
+    },
+    {
+      "id": "word-return",
+      "english": "return",
+      "translation": "返回；往返（return ticket）",
+      "example": "A return ticket, please.",
+      "exampleTranslation": "请给我一张往返票。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "The ticket is ten yuan.",
+      "exampleTranslation": "车票是十元。"
+    },
+    {
+      "id": "word-leave",
+      "english": "leave",
+      "translation": "离开；出发",
+      "example": "What time does the train leave?",
+      "exampleTranslation": "火车几点出发？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-tickets-trip",
+      "title": "票和交通工具",
+      "wordIds": ["word-ticket", "word-bus", "word-train", "word-airport", "word-one", "word-two"]
+    },
+    {
+      "id": "group-tickets-boarding",
+      "title": "上车地点与出发",
+      "wordIds": ["word-stop", "word-platform", "word-return", "word-ten", "word-leave", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "vehicle",
+      "title": "本次选择的交通工具",
+      "values": {
+        "bus": "公共汽车",
+        "train": "火车"
+      }
+    },
+    {
+      "key": "boarding",
+      "title": "本次上车地点",
+      "values": {
+        "stop-two": "二号公交站点",
+        "platform-one": "一号火车站台"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-travel-tickets-teach-trip",
+      "kind": "teach",
+      "title": "先认票和交通工具",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-tickets-trip"
+    },
+    {
+      "id": "unit-travel-tickets-find-train",
+      "kind": "recognize",
+      "title": "认出火车",
+      "prompt": "想坐火车去机场。找到表示“火车”的词。",
+      "requiresWordIds": ["word-train", "word-bus", "word-airport"],
+      "line": "A train ticket to the airport.",
+      "lineTranslation": "一张去机场的火车票。",
+      "speaker": "旅行伙伴丹",
+      "options": [
+        {
+          "id": "tickets-train",
+          "english": "train",
+          "translation": "火车",
+          "wordIds": ["word-train"],
+          "acceptable": true,
+          "feedback": "train 表示火车，这次交通工具认到了。"
+        },
+        {
+          "id": "tickets-bus",
+          "english": "bus",
+          "translation": "公共汽车",
+          "wordIds": ["word-bus"],
+          "acceptable": false,
+          "feedback": "bus 是公共汽车；这次先认火车。"
+        },
+        {
+          "id": "tickets-airport",
+          "english": "airport",
+          "translation": "机场",
+          "wordIds": ["word-airport"],
+          "acceptable": false,
+          "feedback": "airport 是目的地机场，不是交通工具。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-tickets-teach-boarding",
+      "kind": "teach",
+      "title": "再认站点和出发词句",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-tickets-boarding"
+    },
+    {
+      "id": "unit-travel-tickets-find-platform",
+      "kind": "recognize",
+      "title": "分清站台和公交站点",
+      "prompt": "售票员说去站台等火车。找到表示“站台”的词。",
+      "requiresWordIds": ["word-platform", "word-stop", "word-ticket", "word-train", "word-two"],
+      "line": "The train is at platform two.",
+      "lineTranslation": "火车在二号站台。",
+      "speaker": "售票员艾玛",
+      "options": [
+        {
+          "id": "tickets-platform",
+          "english": "platform",
+          "translation": "站台",
+          "wordIds": ["word-platform"],
+          "acceptable": true,
+          "feedback": "platform 表示火车等交通工具使用的站台。"
+        },
+        {
+          "id": "tickets-stop",
+          "english": "stop",
+          "translation": "站点；停下",
+          "wordIds": ["word-stop"],
+          "acceptable": false,
+          "feedback": "bus stop 是公交站点；这里要找火车站台。"
+        },
+        {
+          "id": "tickets-ticket",
+          "english": "ticket",
+          "translation": "车票",
+          "wordIds": ["word-ticket"],
+          "acceptable": false,
+          "feedback": "ticket 是票，不是等车的地点。"
+        }
+      ],
+      "pitfall": "bus stop 是公交站点；train platform 是火车站台。票和上车地点要分别问清。"
+    },
+    {
+      "id": "unit-travel-tickets-order-two-tickets",
+      "kind": "order",
+      "title": "把两张票的请求拼出来",
+      "prompt": "这一步单独练习给自己和伙伴要两张票。用三个词块说：请给我两张票。",
+      "requiresWordIds": ["word-two", "word-ticket", "word-please"],
+      "tokens": ["please", "Two", "tickets"],
+      "options": [
+        {
+          "id": "tickets-two-pattern",
+          "english": "Two tickets, please.",
+          "translation": "请给我两张票。",
+          "wordIds": ["word-two", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "你在这一步练过了两张票的请求；下一步实际出发只需自己一张票。",
+          "accepted": [
+            "Two tickets, please.",
+            "Can I have two tickets, please?",
+            "I would like two tickets, please."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-tickets-choose-vehicle",
+      "kind": "choice",
+      "title": "这次只买自己的一张票",
+      "prompt": "真正出发时只需自己一张票。公交和火车都去机场，游戏价牌均为十元。选择一种交通工具，不需要计算。",
+      "requiresWordIds": [
+        "word-one",
+        "word-ticket",
+        "word-bus",
+        "word-train",
+        "word-airport",
+        "word-stop",
+        "word-platform",
+        "word-two",
+        "word-ten",
+        "word-please"
+      ],
+      "line": "One ticket is ten yuan. Bus: stop two. Train: platform one.",
+      "lineTranslation": "一张票十元。公交去二号站点，火车去一号站台。",
+      "speaker": "售票员艾玛",
+      "options": [
+        {
+          "id": "tickets-choose-bus",
+          "english": "One bus ticket to the airport, please.",
+          "translation": "请给我一张去机场的公交车票。",
+          "wordIds": ["word-one", "word-bus", "word-ticket", "word-airport", "word-please"],
+          "acceptable": true,
+          "feedback": "本次公交票记下了，上车地点是二号公交站点。",
+          "effects": {
+            "vehicle": "bus",
+            "boarding": "stop-two"
+          }
+        },
+        {
+          "id": "tickets-choose-train",
+          "english": "One train ticket to the airport, please.",
+          "translation": "请给我一张去机场的火车票。",
+          "wordIds": ["word-one", "word-train", "word-ticket", "word-airport", "word-please"],
+          "acceptable": true,
+          "feedback": "本次火车票记下了，上车地点是一号火车站台。",
+          "effects": {
+            "vehicle": "train",
+            "boarding": "platform-one"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "Where do I get on?",
+        "translation": "我在哪里上车？",
+        "reply": "The bus is at stop two. The train is at platform one.",
+        "replyTranslation": "公交在二号站点，火车在一号站台。"
+      }
+    },
+    {
+      "id": "unit-travel-tickets-express-ticket",
+      "kind": "express",
+      "title": "自己说明这张票",
+      "prompt": "向售票员说明你刚才选的交通工具、目的地和一张票的需求。",
+      "requiresWordIds": ["word-one", "word-ticket", "word-bus", "word-train", "word-airport", "word-please"],
+      "speaker": "售票员艾玛",
+      "line": "What ticket would you like?",
+      "lineTranslation": "你想要什么票？",
+      "cases": [
+        {
+          "when": {
+            "vehicle": "bus"
+          },
+          "prompt": "你选了公交去机场，只需要一张票。礼貌地说明这个需求。",
+          "options": [
+            {
+              "id": "tickets-request-bus",
+              "english": "One bus ticket to the airport, please.",
+              "translation": "请给我一张去机场的公交票。",
+              "wordIds": ["word-one", "word-bus", "word-ticket", "word-airport", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次去机场的公交票需求，仍是一张票。",
+              "accepted": [
+                "One bus ticket to the airport, please.",
+                "Can I have one bus ticket to the airport, please?",
+                "I would like one bus ticket to the airport.",
+                "A bus ticket to the airport, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "train"
+          },
+          "prompt": "你选了火车去机场，只需要一张票。礼貌地说明这个需求。",
+          "options": [
+            {
+              "id": "tickets-request-train",
+              "english": "One train ticket to the airport, please.",
+              "translation": "请给我一张去机场的火车票。",
+              "wordIds": ["word-one", "word-train", "word-ticket", "word-airport", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次去机场的火车票需求，仍是一张票。",
+              "accepted": [
+                "One train ticket to the airport, please.",
+                "Can I have one train ticket to the airport, please?",
+                "I would like one train ticket to the airport.",
+                "A train ticket to the airport, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-tickets-transfer-departure",
+      "kind": "express",
+      "title": "到上车处，再问出发时间",
+      "prompt": "到了刚才选择的上车地点。换一位工作人员，问这班交通工具几点出发。",
+      "requiresWordIds": [
+        "word-bus",
+        "word-train",
+        "word-leave",
+        "word-stop",
+        "word-platform",
+        "word-one",
+        "word-two"
+      ],
+      "speaker": "上车处工作人员乔",
+      "line": "How can I help?",
+      "lineTranslation": "有什么我可以帮你的吗？",
+      "cases": [
+        {
+          "when": {
+            "vehicle": "bus"
+          },
+          "prompt": "你现在在二号公交站点。问这班公交车几点出发。",
+          "options": [
+            {
+              "id": "tickets-departure-bus",
+              "english": "What time does the bus leave?",
+              "translation": "这班公交车几点出发？",
+              "wordIds": ["word-bus", "word-leave"],
+              "acceptable": true,
+              "feedback": "你在二号公交站点询问了公交车的出发时间；这里记录的是本次询问。",
+              "accepted": [
+                "What time does the bus leave?",
+                "When does the bus leave?",
+                "When will the bus leave?",
+                "What time will the bus leave?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "train"
+          },
+          "prompt": "你现在在一号火车站台。问这班火车几点出发。",
+          "options": [
+            {
+              "id": "tickets-departure-train",
+              "english": "What time does the train leave?",
+              "translation": "这班火车几点出发？",
+              "wordIds": ["word-train", "word-leave"],
+              "acceptable": true,
+              "feedback": "你在一号火车站台询问了火车的出发时间；这里记录的是本次询问。",
+              "accepted": [
+                "What time does the train leave?",
+                "When does the train leave?",
+                "When will the train leave?",
+                "What time will the train leave?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-tickets-review",
+      "kind": "review",
+      "title": "回顾这次真正做的选择",
+      "prompt": "回顾本次的交通工具和上车地点。one ticket 与 two tickets 分别说一张、两张；A return ticket, please. 可以请求往返票。数量、票种和地点分别说明。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-travel-tickets-review-transfer",
+          "english": "想去新的情境再试一句",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你愿意换一个情境再试一句。"
+        },
+        {
+          "id": "unit-travel-tickets-review-revisit",
+          "english": "想先回看词句和示例",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你想先回看。可以在完成页重新打开这组。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "选交通工具，买票后问清上车与出发。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 9,
+    "theme": "travel"
+  }
+}

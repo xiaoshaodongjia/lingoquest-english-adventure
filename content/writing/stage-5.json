@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 5,
+  "tasks": [
+    {
+      "id": "writing-services-1",
+      "title": "向社区服务中心询问店铺",
+      "situation": "你需要配一把钥匙并修改衣服，想向服务中心询问锁匠和裁缝的地址。",
+      "sourceUnitId": "unit-scenario-services-first",
+      "wordIds": ["word-locksmith", "word-tailor"],
+      "checks": [
+        { "id": "purpose", "label": "说明两项服务需求" },
+        { "id": "request", "label": "询问锁匠" },
+        { "id": "detail", "label": "询问裁缝" }
+      ],
+      "examples": [
+        {
+          "english": "Could you recommend a locksmith and a tailor nearby?",
+          "translation": "你能推荐附近的锁匠和裁缝吗？"
+        },
+        {
+          "english": "I need a spare key and a clothing repair. Where can I find a locksmith and a tailor?",
+          "translation": "我需要备用钥匙和衣物修补。在哪里能找到锁匠和裁缝？"
+        }
+      ],
+      "words": [
+        { "id": "word-locksmith", "english": "locksmith", "translation": "锁匠" },
+        { "id": "word-tailor", "english": "tailor", "translation": "裁缝；量身制作" }
+      ],
+      "groupId": "course-group-scenario-services-day",
+      "groupTitle": "社区服务与家庭照护",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-services-2",
+      "title": "预约理发与手部护理",
+      "situation": "你希望在周末预约理发和美甲，需要确认能否安排在同一天。",
+      "sourceUnitId": "unit-scenario-services-second",
+      "wordIds": ["word-haircut", "word-manicure"],
+      "checks": [
+        { "id": "purpose", "label": "说明想预约的服务" },
+        { "id": "request", "label": "交代周末时间" },
+        { "id": "detail", "label": "询问同日安排" }
+      ],
+      "examples": [
+        {
+          "english": "Could I book a haircut and a manicure for Saturday?",
+          "translation": "我可以预约周六理发和美甲吗？"
+        },
+        {
+          "english": "Are a haircut and a manicure available on the same day this weekend?",
+          "translation": "这个周末可以在同一天安排理发和美甲吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-haircut", "english": "haircut", "translation": "理发；发型" },
+        { "id": "word-manicure", "english": "manicure", "translation": "手部及指甲护理" }
+      ],
+      "groupId": "course-group-scenario-services-day",
+      "groupTitle": "社区服务与家庭照护",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-services-3",
+      "title": "为孩子询问照护登记",
+      "situation": "你准备登记儿童照护服务，想确认监护人需要提交哪些信息。",
+      "sourceUnitId": "unit-scenario-services-third",
+      "wordIds": ["word-childcare", "word-guardian"],
+      "checks": [
+        { "id": "purpose", "label": "说明照护需求" },
+        { "id": "request", "label": "询问登记材料" },
+        { "id": "detail", "label": "明确监护人身份" }
+      ],
+      "examples": [
+        {
+          "english": "What information does the guardian need to provide for childcare?",
+          "translation": "办理儿童照护服务时，监护人需要提供哪些信息？"
+        },
+        {
+          "english": "I am the child's guardian. Could you explain the childcare registration process?",
+          "translation": "我是孩子的监护人。你能说明儿童照护的登记流程吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-childcare", "english": "childcare", "translation": "儿童照护" },
+        { "id": "word-guardian", "english": "guardian", "translation": "监护人；保护者" }
+      ],
+      "groupId": "course-group-scenario-services-day",
+      "groupTitle": "社区服务与家庭照护",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-social-1",
+      "title": "感谢同行者的帮助",
+      "situation": "旅途中同行者一直提供帮助，你想真诚表达感谢并说明对方的重要性。",
+      "sourceUnitId": "unit-scenario-social-first",
+      "wordIds": ["word-companion", "word-gratitude"],
+      "checks": [
+        { "id": "purpose", "label": "说明得到的帮助" },
+        { "id": "request", "label": "表达感谢" },
+        { "id": "detail", "label": "提到同行关系" }
+      ],
+      "examples": [
+        {
+          "english": "You have been a wonderful companion. I would like to express my gratitude for your help.",
+          "translation": "你是一位很好的同行者。我想表达对你帮助的感谢。"
+        },
+        {
+          "english": "I am grateful to have you as my companion. Thank you for all your support.",
+          "translation": "我很感激能有你作伴。谢谢你所有的支持。"
+        }
+      ],
+      "words": [
+        { "id": "word-companion", "english": "companion", "translation": "同伴；陪伴者" },
+        { "id": "word-gratitude", "english": "gratitude", "translation": "感激；感谢" }
+      ],
+      "groupId": "course-group-scenario-social-day",
+      "groupTitle": "人际关系与礼貌表达",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-social-2",
+      "title": "化解一次尴尬误会",
+      "situation": "你刚才的话让对方感到不舒服，希望真诚道歉，并说明自己并非有意冒犯。",
+      "sourceUnitId": "unit-scenario-social-second",
+      "wordIds": ["word-sincere", "word-awkward"],
+      "checks": [
+        { "id": "purpose", "label": "承认气氛尴尬" },
+        { "id": "request", "label": "表达真诚歉意" },
+        { "id": "detail", "label": "说明并非有意冒犯" }
+      ],
+      "examples": [
+        {
+          "english": "I am sorry that the conversation became awkward. My apology is sincere.",
+          "translation": "很抱歉，这次谈话变得尴尬了。我的道歉是真诚的。"
+        },
+        {
+          "english": "I feel awkward about what happened, and I want to offer a sincere apology.",
+          "translation": "我对刚才的事情感到尴尬，并想真诚地道歉。"
+        }
+      ],
+      "words": [
+        { "id": "word-sincere", "english": "sincere", "translation": "真诚的" },
+        { "id": "word-awkward", "english": "awkward", "translation": "尴尬的；难处理的" }
+      ],
+      "groupId": "course-group-scenario-social-day",
+      "groupTitle": "人际关系与礼貌表达",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-social-3",
+      "title": "在重聚时修复关系",
+      "situation": "你与朋友很久没有见面，希望在重聚时为以前的不愉快请求谅解。",
+      "sourceUnitId": "unit-scenario-social-third",
+      "wordIds": ["word-reunion", "word-forgive"],
+      "checks": [
+        { "id": "purpose", "label": "交代重聚背景" },
+        { "id": "request", "label": "提到过去的不愉快" },
+        { "id": "detail", "label": "请求谅解" }
+      ],
+      "examples": [
+        {
+          "english": "I am glad we could have this reunion. Can you forgive me for what happened before?",
+          "translation": "我很高兴我们能再次相聚。你能原谅以前发生的事情吗？"
+        },
+        {
+          "english": "Before the reunion, I wanted to ask if you could forgive my mistake.",
+          "translation": "在重聚之前，我想问你能否原谅我的错误。"
+        }
+      ],
+      "words": [
+        { "id": "word-reunion", "english": "reunion", "translation": "团聚；重聚" },
+        { "id": "word-forgive", "english": "forgive", "translation": "原谅" }
+      ],
+      "groupId": "course-group-scenario-social-day",
+      "groupTitle": "人际关系与礼貌表达",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-leisure-1",
+      "title": "向朋友询问书影音推荐",
+      "situation": "你想在通勤时听节目、周末读书，希望朋友推荐播客和小说。",
+      "sourceUnitId": "unit-scenario-leisure-first",
+      "wordIds": ["word-podcast", "word-novel"],
+      "checks": [
+        { "id": "purpose", "label": "说明休闲需求" },
+        { "id": "request", "label": "询问播客" },
+        { "id": "detail", "label": "询问小说推荐" }
+      ],
+      "examples": [
+        {
+          "english": "Could you recommend a podcast for my journey and a novel for the weekend?",
+          "translation": "你能推荐一个旅途中听的播客，以及一本周末读的小说吗？"
+        },
+        {
+          "english": "I am looking for a good podcast and a new novel. Do you have any suggestions?",
+          "translation": "我在找一个好播客和一本新小说。你有什么建议吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-podcast", "english": "podcast", "translation": "播客" },
+        { "id": "word-novel", "english": "novel", "translation": "小说；新颖的" }
+      ],
+      "groupId": "course-group-scenario-leisure-day",
+      "groupTitle": "书影音与音乐活动",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-leisure-2",
+      "title": "观影前询问预告和字幕",
+      "situation": "你想观看一部电影，但需要英文字幕，希望确认预告片是否也提供字幕。",
+      "sourceUnitId": "unit-scenario-leisure-second",
+      "wordIds": ["word-trailer", "word-subtitle"],
+      "checks": [
+        { "id": "purpose", "label": "说明观影需求" },
+        { "id": "request", "label": "询问预告片" },
+        { "id": "detail", "label": "核对字幕" }
+      ],
+      "examples": [
+        {
+          "english": "Does the trailer have an English subtitle option?",
+          "translation": "这段预告片有英文字幕选项吗？"
+        },
+        {
+          "english": "Could you send me the trailer and tell me where to turn on the subtitle option?",
+          "translation": "你能给我发送预告片，并告诉我在哪里打开字幕选项吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-trailer", "english": "trailer", "translation": "预告片；拖车" },
+        { "id": "word-subtitle", "english": "subtitle", "translation": "字幕；副标题" }
+      ],
+      "groupId": "course-group-scenario-leisure-day",
+      "groupTitle": "书影音与音乐活动",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-leisure-3",
+      "title": "为活动准备管弦乐播放列表",
+      "situation": "你要为一个小型活动准备音乐，想请同伴推荐管弦乐曲目。",
+      "sourceUnitId": "unit-scenario-leisure-third",
+      "wordIds": ["word-playlist", "word-orchestra"],
+      "checks": [
+        { "id": "purpose", "label": "说明活动准备" },
+        { "id": "request", "label": "询问音乐选择" },
+        { "id": "detail", "label": "请求播放列表建议" }
+      ],
+      "examples": [
+        {
+          "english": "Could you help me make a playlist of music played by an orchestra?",
+          "translation": "你能帮我制作一份由管弦乐队演奏的音乐播放列表吗？"
+        },
+        {
+          "english": "I would like some orchestra music for our playlist. What would you recommend?",
+          "translation": "我想在播放列表中加入一些管弦乐。你会推荐什么？"
+        }
+      ],
+      "words": [
+        { "id": "word-playlist", "english": "playlist", "translation": "播放列表" },
+        { "id": "word-orchestra", "english": "orchestra", "translation": "管弦乐队" }
+      ],
+      "groupId": "course-group-scenario-leisure-day",
+      "groupTitle": "书影音与音乐活动",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-communication-1",
+      "title": "向工作人员说明咨询目的",
+      "situation": "你到服务台咨询活动，希望清楚说明自己的意图并询问安排。",
+      "sourceUnitId": "unit-scenario-communication-first",
+      "wordIds": ["word-enquire", "word-intention"],
+      "checks": [
+        { "id": "purpose", "label": "说明到访目的" },
+        { "id": "request", "label": "提出具体咨询" },
+        { "id": "detail", "label": "清楚表达意图" }
+      ],
+      "examples": [
+        {
+          "english": "I would like to enquire about the event. My intention is to join as a volunteer.",
+          "translation": "我想咨询这项活动。我的意图是以志愿者身份参加。"
+        },
+        {
+          "english": "May I enquire about the arrangements? My intention is to attend the whole day.",
+          "translation": "我可以咨询安排吗？我打算参加一整天。"
+        }
+      ],
+      "words": [
+        { "id": "word-enquire", "english": "enquire", "translation": "询问；打听（英式）" },
+        { "id": "word-intention", "english": "intention", "translation": "意图；打算" }
+      ],
+      "groupId": "course-group-scenario-communication-day",
+      "groupTitle": "清楚沟通与表达意见",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-communication-2",
+      "title": "打断后澄清误解",
+      "situation": "会议中你发现大家误解了自己的意思，需要礼貌打断并重新说明。",
+      "sourceUnitId": "unit-scenario-communication-second",
+      "wordIds": ["word-interruption", "word-misunderstanding"],
+      "checks": [
+        { "id": "purpose", "label": "礼貌说明打断" },
+        { "id": "request", "label": "指出存在误解" },
+        { "id": "detail", "label": "请求澄清机会" }
+      ],
+      "examples": [
+        {
+          "english": "Sorry for the interruption, but I think there has been a misunderstanding.",
+          "translation": "抱歉打断一下，但我认为这里有一个误解。"
+        },
+        {
+          "english": "Could I clarify one point? I apologise for the interruption and want to avoid a misunderstanding.",
+          "translation": "我可以澄清一点吗？很抱歉打断，我希望避免误解。"
+        }
+      ],
+      "words": [
+        { "id": "word-interruption", "english": "interruption", "translation": "打断；中断" },
+        { "id": "word-misunderstanding", "english": "misunderstanding", "translation": "误解；误会" }
+      ],
+      "groupId": "course-group-scenario-communication-day",
+      "groupTitle": "清楚沟通与表达意见",
+      "stageNumber": 5
+    },
+    {
+      "id": "writing-communication-3",
+      "title": "向负责人确认批准并请求支持",
+      "situation": "你提出了一个活动计划，希望负责人确认是否批准，并给予团队鼓励。",
+      "sourceUnitId": "unit-scenario-communication-third",
+      "wordIds": ["word-approval", "word-encouragement"],
+      "checks": [
+        { "id": "purpose", "label": "说明提出的计划" },
+        { "id": "request", "label": "询问批准结果" },
+        { "id": "detail", "label": "请求团队支持" }
+      ],
+      "examples": [
+        {
+          "english": "Could you confirm your approval of the plan and offer the team some encouragement?",
+          "translation": "你能确认是否批准这个计划，并给团队一些鼓励吗？"
+        },
+        {
+          "english": "We are waiting for approval, and a little encouragement would help the team.",
+          "translation": "我们正在等待批准，一些鼓励也会对团队有帮助。"
+        }
+      ],
+      "words": [
+        { "id": "word-approval", "english": "approval", "translation": "批准；赞同" },
+        { "id": "word-encouragement", "english": "encouragement", "translation": "鼓励；支持" }
+      ],
+      "groupId": "course-group-scenario-communication-day",
+      "groupTitle": "清楚沟通与表达意见",
+      "stageNumber": 5
+    }
+  ]
+}

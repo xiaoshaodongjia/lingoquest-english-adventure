@@ -1,0 +1,862 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-prepare-and-act-day",
+  "type": "application",
+  "title": "综合：说活动计划、吃喝计划与包的动作",
+  "description": "在虚构活动准备台选申请活动或先考虑方案，选吃蛋糕或喝水，再选空A包装物或已装好B包取物；八种组合都只表达计划，不推定提交、获准或动作完成。",
+  "contextDefaults": { "activity-plan": null, "refreshment-plan": null, "bag-plan": null },
+  "words": [
+    {
+      "id": "word-eat",
+      "english": "eat",
+      "translation": "吃",
+      "example": "I will eat the cake.",
+      "exampleTranslation": "我会吃蛋糕。"
+    },
+    {
+      "id": "word-drink",
+      "english": "drink",
+      "translation": "喝",
+      "example": "I will drink water.",
+      "exampleTranslation": "我会喝水。"
+    },
+    {
+      "id": "word-apply",
+      "english": "apply",
+      "translation": "申请",
+      "example": "I will apply for the sample activity. I will eat the cake. I will pack bag A. I am going to apply for the sample activity. I am going to eat the cake. I am going to pack bag A. I plan to apply for the sample activity. I plan to eat the cake. I plan to pack bag A. I will apply for the sample activity. I will eat the cake. I will unpack bag B. I am going to apply for the sample activity. I am going to eat the cake. I am going to unpack bag B. I plan to apply for the sample activity. I plan to eat the cake. I plan to unpack bag B. I will apply for the sample activity. I will drink water. I will pack bag A. I am going to apply for the sample activity. I am going to drink water. I am going to pack bag A. I plan to apply for the sample activity. I plan to drink water. I plan to pack bag A. I will apply for the sample activity. I will drink water. I will unpack bag B. I am going to apply for the sample activity. I am going to drink water. I am going to unpack bag B. I plan to apply for the sample activity. I plan to drink water. I plan to unpack bag B.",
+      "exampleTranslation": "我计划申请样例活动。我还计划吃蛋糕。我会装空A包。 我计划申请样例活动。我还计划吃蛋糕。我会装空A包。 我计划申请样例活动。我还计划吃蛋糕。我会装空A包。 我计划申请样例活动。我还计划吃蛋糕。我会拆已装好的B包。 我计划申请样例活动。我还计划吃蛋糕。我会拆已装好的B包。 我计划申请样例活动。我还计划吃蛋糕。我会拆已装好的B包。 我计划申请样例活动。我还计划喝水。我会装空A包。 我计划申请样例活动。我还计划喝水。我会装空A包。 我计划申请样例活动。我还计划喝水。我会装空A包。 我计划申请样例活动。我还计划喝水。我会拆已装好的B包。 我计划申请样例活动。我还计划喝水。我会拆已装好的B包。 我计划申请样例活动。我还计划喝水。我会拆已装好的B包。"
+    },
+    {
+      "id": "word-consider",
+      "english": "consider",
+      "translation": "考虑",
+      "example": "I will consider the plan. I will eat the cake. I will pack bag A. I am going to consider the plan. I am going to eat the cake. I am going to pack bag A. I plan to consider the plan. I plan to eat the cake. I plan to pack bag A. I will consider the plan. I will eat the cake. I will unpack bag B. I am going to consider the plan. I am going to eat the cake. I am going to unpack bag B. I plan to consider the plan. I plan to eat the cake. I plan to unpack bag B. I will consider the plan. I will drink water. I will pack bag A. I am going to consider the plan. I am going to drink water. I am going to pack bag A. I plan to consider the plan. I plan to drink water. I plan to pack bag A. I will consider the plan. I will drink water. I will unpack bag B. I am going to consider the plan. I am going to drink water. I am going to unpack bag B. I plan to consider the plan. I plan to drink water. I plan to unpack bag B.",
+      "exampleTranslation": "我计划先考虑方案。我还计划吃蛋糕。我会装空A包。 我计划先考虑方案。我还计划吃蛋糕。我会装空A包。 我计划先考虑方案。我还计划吃蛋糕。我会装空A包。 我计划先考虑方案。我还计划吃蛋糕。我会拆已装好的B包。 我计划先考虑方案。我还计划吃蛋糕。我会拆已装好的B包。 我计划先考虑方案。我还计划吃蛋糕。我会拆已装好的B包。 我计划先考虑方案。我还计划喝水。我会装空A包。 我计划先考虑方案。我还计划喝水。我会装空A包。 我计划先考虑方案。我还计划喝水。我会装空A包。 我计划先考虑方案。我还计划喝水。我会拆已装好的B包。 我计划先考虑方案。我还计划喝水。我会拆已装好的B包。 我计划先考虑方案。我还计划喝水。我会拆已装好的B包。"
+    },
+    {
+      "id": "word-pack",
+      "english": "pack",
+      "translation": "装包；打包",
+      "example": "I will pack bag A.",
+      "exampleTranslation": "我会装A包。"
+    },
+    {
+      "id": "word-unpack",
+      "english": "unpack",
+      "translation": "打开并取出；拆包",
+      "example": "I will unpack bag B.",
+      "exampleTranslation": "我会拆B包。"
+    },
+    {
+      "id": "word-accept",
+      "english": "accept",
+      "translation": "接受；接收",
+      "example": "I will accept the sample form.",
+      "exampleTranslation": "我会接受样例表格，目前尚未交付。"
+    },
+    {
+      "id": "word-provide",
+      "english": "provide",
+      "translation": "提供",
+      "example": "The staff can provide a sample form.",
+      "exampleTranslation": "工作人员可以提供样例表格，只说明给定能力。"
+    },
+    {
+      "id": "word-require",
+      "english": "require",
+      "translation": "要求；需要",
+      "example": "This sample form requires a name.",
+      "exampleTranslation": "本张样例表格要求名字。"
+    },
+    {
+      "id": "word-depend",
+      "english": "depend",
+      "translation": "取决于；依赖",
+      "example": "The activity decision will depend on space.",
+      "exampleTranslation": "活动决定将取决于空间，空间尚未知。"
+    },
+    {
+      "id": "word-smile",
+      "english": "smile",
+      "translation": "微笑",
+      "example": "I will smile for the sample photo.",
+      "exampleTranslation": "我会为样例照片微笑，这是独立动作计划。"
+    },
+    {
+      "id": "word-nod",
+      "english": "nod",
+      "translation": "点头",
+      "example": "I will nod to say yes.",
+      "exampleTranslation": "独立回应卡约定我计划点头说“是”。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will apply for the sample activity. The decision will depend on space.",
+      "exampleTranslation": "我会申请样例活动。决定将取决于空间。"
+    },
+    {
+      "id": "word-cake",
+      "english": "cake",
+      "translation": "蛋糕",
+      "example": "I will eat the cake.",
+      "exampleTranslation": "我会吃蛋糕。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "I will drink water.",
+      "exampleTranslation": "我会喝水。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "The staff can provide a sample form. This form requires a name.",
+      "exampleTranslation": "工作人员可以提供表格。这张表格要求名字。"
+    },
+    {
+      "id": "word-staff",
+      "english": "staff",
+      "translation": "工作人员（集合）",
+      "example": "The staff can provide a sample form. This form requires a name.",
+      "exampleTranslation": "工作人员可以提供表格。这张表格要求名字。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "The staff can provide a sample form. This form requires a name.",
+      "exampleTranslation": "工作人员可以提供表格。这张表格要求名字。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I will consider the plan.",
+      "exampleTranslation": "我会考虑这个计划。"
+    },
+    {
+      "id": "word-space",
+      "english": "space",
+      "translation": "空间",
+      "example": "I will apply for the sample activity. The decision will depend on space.",
+      "exampleTranslation": "我会申请样例活动。决定将取决于空间。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I will pack bag A.",
+      "exampleTranslation": "我会装A包。"
+    },
+    {
+      "id": "word-sample",
+      "english": "sample",
+      "translation": "样品；样本",
+      "example": "I will apply for the sample activity. The decision will depend on space.",
+      "exampleTranslation": "我会申请样例活动。决定将取决于空间。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "I will smile for the sample photo.",
+      "exampleTranslation": "我会为样例照片微笑。"
+    },
+    {
+      "id": "word-yes",
+      "english": "yes",
+      "translation": "是；好的",
+      "example": "I will nod to say yes.",
+      "exampleTranslation": "我会点头说“是”。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "prepare-and-act-day-group-set-1",
+      "title": "活动计划与提供能力、姓名要求分开",
+      "wordIds": [
+        "word-eat",
+        "word-drink",
+        "word-apply",
+        "word-consider",
+        "word-pack",
+        "word-unpack",
+        "word-accept",
+        "word-provide"
+      ]
+    },
+    {
+      "id": "prepare-and-act-day-group-set-2",
+      "title": "吃喝与独立动作卡只说明计划",
+      "wordIds": [
+        "word-require",
+        "word-depend",
+        "word-smile",
+        "word-nod",
+        "word-i",
+        "word-cake",
+        "word-water",
+        "word-form"
+      ]
+    },
+    {
+      "id": "prepare-and-act-day-group-set-3",
+      "title": "两个包的状态与三项选择一起保留",
+      "wordIds": [
+        "word-staff",
+        "word-name",
+        "word-plan",
+        "word-space",
+        "word-bag",
+        "word-sample",
+        "word-photo",
+        "word-yes"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "activity-plan",
+      "title": "选活动相关的下一步计划",
+      "values": { "apply": "计划申请样例活动", "consider": "计划先考虑方案" }
+    },
+    {
+      "key": "refreshment-plan",
+      "title": "选下一步吃喝计划",
+      "values": { "eat": "计划吃蛋糕", "drink": "计划喝水" }
+    },
+    {
+      "key": "bag-plan",
+      "title": "选两个不同包的动作计划",
+      "values": { "pack": "计划装空A包", "unpack": "计划拆已装好的B包" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-prepare-and-act-day-teach-set-1",
+      "kind": "teach",
+      "title": "活动计划与提供能力、姓名要求分开",
+      "prompt": "工作人员可以提供表格，角色可计划接收，本张表格要求名字。申请活动与先考虑方案两种下一步都可选；空间未知，决定会取决于空间，没有提交或获准答复。",
+      "requiresWordIds": [],
+      "groupId": "prepare-and-act-day-group-set-1"
+    },
+    {
+      "id": "unit-prepare-and-act-day-teach-set-2",
+      "kind": "teach",
+      "title": "吃喝与独立动作卡只说明计划",
+      "prompt": "角色桌上已有明确蛋糕和水，准备选择吃蛋糕或喝水。独立动作卡可计划对样例照片微笑、点头说是；这些手势不决定活动是否获准。",
+      "requiresWordIds": [],
+      "groupId": "prepare-and-act-day-group-set-2"
+    },
+    {
+      "id": "unit-prepare-and-act-day-teach-set-3",
+      "kind": "teach",
+      "title": "两个包的状态与三项选择一起保留",
+      "prompt": "A包明确为空，B包明确已装好；可计划装A包或拆B包。活动、吃喝、包的动作各选一次。最终所有动词仍为未来计划，没有动作或服务完成结果。",
+      "requiresWordIds": [],
+      "groupId": "prepare-and-act-day-group-set-3"
+    },
+    {
+      "id": "unit-prepare-and-act-day-recognize-application",
+      "kind": "recognize",
+      "title": "申请计划不能读成已获准",
+      "prompt": "角色尚未提交申请，可用空间未知；本页说明计划与决定依据。",
+      "requiresWordIds": ["word-i", "word-apply", "word-sample", "word-depend", "word-space", "word-accept"],
+      "speaker": "虚拟活动准备者",
+      "line": "I will apply for the sample activity. The decision will depend on space.",
+      "lineTranslation": "我会申请样例活动。决定将取决于空间。",
+      "options": [
+        {
+          "id": "prepare-and-act-day-recognize-application-right",
+          "english": "I will apply for the sample activity. The decision will depend on space.",
+          "translation": "我会申请样例活动。决定将取决于空间。",
+          "wordIds": ["word-i", "word-apply", "word-sample", "word-depend", "word-space"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "prepare-and-act-day-recognize-application-other",
+          "english": "I have applied for the sample activity, and I have been accepted.",
+          "translation": "我已申请样例活动并已获准。",
+          "wordIds": ["word-i", "word-apply", "word-sample", "word-accept"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-prepare-and-act-day-recognize-provision",
+      "kind": "recognize",
+      "title": "能提供不等于已交付，要求名字未变",
+      "prompt": "工作人员可以提供样例表格，这张表格要求名字。",
+      "requiresWordIds": [
+        "word-staff",
+        "word-provide",
+        "word-sample",
+        "word-form",
+        "word-require",
+        "word-name"
+      ],
+      "speaker": "情境卡",
+      "line": "The staff can provide a sample form. This form requires a name.",
+      "lineTranslation": "工作人员可以提供表格。这张表格要求名字。",
+      "options": [
+        {
+          "id": "prepare-and-act-day-recognize-provision-right",
+          "english": "The staff can provide a sample form. This form requires a name.",
+          "translation": "工作人员可以提供表格。这张表格要求名字。",
+          "wordIds": ["word-staff", "word-provide", "word-sample", "word-form", "word-require", "word-name"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "prepare-and-act-day-recognize-provision-other",
+          "english": "The staff provided a sample form. This form requires no name.",
+          "translation": "工作人员已提供表格。这张表格不要求名字。",
+          "wordIds": ["word-staff", "word-provide", "word-sample", "word-form", "word-require", "word-name"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-prepare-and-act-day-choose-activity",
+      "kind": "choice",
+      "title": "选活动相关的下一步计划",
+      "prompt": "申请或先考虑都只是下一步，没有接受结果。",
+      "requiresWordIds": ["word-i", "word-apply", "word-sample", "word-consider", "word-plan"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "prepare-and-act-day-choose-activity-apply",
+          "english": "I will apply for the sample activity.",
+          "translation": "我会申请样例活动。",
+          "wordIds": ["word-i", "word-apply", "word-sample"],
+          "acceptable": true,
+          "feedback": "你选择了计划申请样例活动，后面会沿用这个选择。",
+          "effects": { "activity-plan": "apply" }
+        },
+        {
+          "id": "prepare-and-act-day-choose-activity-consider",
+          "english": "I will consider the plan.",
+          "translation": "我会考虑这个计划。",
+          "wordIds": ["word-i", "word-consider", "word-plan"],
+          "acceptable": true,
+          "feedback": "你选择了计划先考虑方案，后面会沿用这个选择。",
+          "effects": { "activity-plan": "consider" }
+        }
+      ]
+    },
+    {
+      "id": "unit-prepare-and-act-day-choose-refreshment",
+      "kind": "choice",
+      "title": "选下一步吃喝计划",
+      "prompt": "桌上已给定蛋糕和水，但尚未吃喝。",
+      "requiresWordIds": ["word-i", "word-eat", "word-cake", "word-drink", "word-water"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "prepare-and-act-day-choose-refreshment-eat",
+          "english": "I will eat the cake.",
+          "translation": "我会吃蛋糕。",
+          "wordIds": ["word-i", "word-eat", "word-cake"],
+          "acceptable": true,
+          "feedback": "你选择了计划吃蛋糕，后面会沿用这个选择。",
+          "effects": { "refreshment-plan": "eat" }
+        },
+        {
+          "id": "prepare-and-act-day-choose-refreshment-drink",
+          "english": "I will drink water.",
+          "translation": "我会喝水。",
+          "wordIds": ["word-i", "word-drink", "word-water"],
+          "acceptable": true,
+          "feedback": "你选择了计划喝水，后面会沿用这个选择。",
+          "effects": { "refreshment-plan": "drink" }
+        }
+      ]
+    },
+    {
+      "id": "unit-prepare-and-act-day-choose-bag",
+      "kind": "choice",
+      "title": "选两个不同包的动作计划",
+      "prompt": "空A包准备装物；已装好的B包准备取物。",
+      "requiresWordIds": ["word-i", "word-pack", "word-bag", "word-unpack"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "prepare-and-act-day-choose-bag-pack",
+          "english": "I will pack bag A.",
+          "translation": "我会装A包。",
+          "wordIds": ["word-i", "word-pack", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划装空A包，后面会沿用这个选择。",
+          "effects": { "bag-plan": "pack" }
+        },
+        {
+          "id": "prepare-and-act-day-choose-bag-unpack",
+          "english": "I will unpack bag B.",
+          "translation": "我会拆B包。",
+          "wordIds": ["word-i", "word-unpack", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划拆已装好的B包，后面会沿用这个选择。",
+          "effects": { "bag-plan": "unpack" }
+        }
+      ]
+    },
+    {
+      "id": "unit-prepare-and-act-day-order-pack",
+      "kind": "order",
+      "title": "复习装A包的未来计划句",
+      "prompt": "固定句型练习不覆盖已经选定的包与动作。",
+      "requiresWordIds": ["word-i", "word-pack", "word-bag"],
+      "speaker": "你",
+      "tokens": ["I", "will", "pack", "bag", "A."],
+      "options": [
+        {
+          "id": "prepare-and-act-day-order-pack-right",
+          "english": "I will pack bag A.",
+          "translation": "我会装A包。",
+          "wordIds": ["word-i", "word-pack", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-prepare-and-act-day-express-final",
+      "kind": "express",
+      "title": "把活动、吃喝与包的计划合起来",
+      "prompt": "三个选择都保留在未来计划中；申请不替换为提交或获准，装拆保留A包或B包的角色。",
+      "requiresWordIds": [
+        "word-i",
+        "word-apply",
+        "word-sample",
+        "word-eat",
+        "word-cake",
+        "word-pack",
+        "word-bag",
+        "word-unpack",
+        "word-drink",
+        "word-water",
+        "word-consider",
+        "word-plan"
+      ],
+      "speaker": "虚拟活动台工作人员",
+      "cases": [
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "eat", "bag-plan": "pack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-apply-eat-pack",
+              "english": "I will apply for the sample activity. I will eat the cake. I will pack bag A.",
+              "translation": "我计划申请样例活动。我还计划吃蛋糕。我会装空A包。",
+              "wordIds": [
+                "word-i",
+                "word-apply",
+                "word-sample",
+                "word-eat",
+                "word-cake",
+                "word-pack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will apply for the sample activity. I will eat the cake. I will pack bag A.",
+                "I am going to apply for the sample activity. I am going to eat the cake. I am going to pack bag A.",
+                "I plan to apply for the sample activity. I plan to eat the cake. I plan to pack bag A."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "eat", "bag-plan": "unpack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-apply-eat-unpack",
+              "english": "I will apply for the sample activity. I will eat the cake. I will unpack bag B.",
+              "translation": "我计划申请样例活动。我还计划吃蛋糕。我会拆已装好的B包。",
+              "wordIds": [
+                "word-i",
+                "word-apply",
+                "word-sample",
+                "word-eat",
+                "word-cake",
+                "word-unpack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will apply for the sample activity. I will eat the cake. I will unpack bag B.",
+                "I am going to apply for the sample activity. I am going to eat the cake. I am going to unpack bag B.",
+                "I plan to apply for the sample activity. I plan to eat the cake. I plan to unpack bag B."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "drink", "bag-plan": "pack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-apply-drink-pack",
+              "english": "I will apply for the sample activity. I will drink water. I will pack bag A.",
+              "translation": "我计划申请样例活动。我还计划喝水。我会装空A包。",
+              "wordIds": [
+                "word-i",
+                "word-apply",
+                "word-sample",
+                "word-drink",
+                "word-water",
+                "word-pack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will apply for the sample activity. I will drink water. I will pack bag A.",
+                "I am going to apply for the sample activity. I am going to drink water. I am going to pack bag A.",
+                "I plan to apply for the sample activity. I plan to drink water. I plan to pack bag A."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "drink", "bag-plan": "unpack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-apply-drink-unpack",
+              "english": "I will apply for the sample activity. I will drink water. I will unpack bag B.",
+              "translation": "我计划申请样例活动。我还计划喝水。我会拆已装好的B包。",
+              "wordIds": [
+                "word-i",
+                "word-apply",
+                "word-sample",
+                "word-drink",
+                "word-water",
+                "word-unpack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will apply for the sample activity. I will drink water. I will unpack bag B.",
+                "I am going to apply for the sample activity. I am going to drink water. I am going to unpack bag B.",
+                "I plan to apply for the sample activity. I plan to drink water. I plan to unpack bag B."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "eat", "bag-plan": "pack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-consider-eat-pack",
+              "english": "I will consider the plan. I will eat the cake. I will pack bag A.",
+              "translation": "我计划先考虑方案。我还计划吃蛋糕。我会装空A包。",
+              "wordIds": [
+                "word-i",
+                "word-consider",
+                "word-plan",
+                "word-eat",
+                "word-cake",
+                "word-pack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will consider the plan. I will eat the cake. I will pack bag A.",
+                "I am going to consider the plan. I am going to eat the cake. I am going to pack bag A.",
+                "I plan to consider the plan. I plan to eat the cake. I plan to pack bag A."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "eat", "bag-plan": "unpack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-consider-eat-unpack",
+              "english": "I will consider the plan. I will eat the cake. I will unpack bag B.",
+              "translation": "我计划先考虑方案。我还计划吃蛋糕。我会拆已装好的B包。",
+              "wordIds": [
+                "word-i",
+                "word-consider",
+                "word-plan",
+                "word-eat",
+                "word-cake",
+                "word-unpack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will consider the plan. I will eat the cake. I will unpack bag B.",
+                "I am going to consider the plan. I am going to eat the cake. I am going to unpack bag B.",
+                "I plan to consider the plan. I plan to eat the cake. I plan to unpack bag B."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "drink", "bag-plan": "pack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-consider-drink-pack",
+              "english": "I will consider the plan. I will drink water. I will pack bag A.",
+              "translation": "我计划先考虑方案。我还计划喝水。我会装空A包。",
+              "wordIds": [
+                "word-i",
+                "word-consider",
+                "word-plan",
+                "word-drink",
+                "word-water",
+                "word-pack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will consider the plan. I will drink water. I will pack bag A.",
+                "I am going to consider the plan. I am going to drink water. I am going to pack bag A.",
+                "I plan to consider the plan. I plan to drink water. I plan to pack bag A."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "drink", "bag-plan": "unpack" },
+          "options": [
+            {
+              "id": "prepare-and-act-day-final-consider-drink-unpack",
+              "english": "I will consider the plan. I will drink water. I will unpack bag B.",
+              "translation": "我计划先考虑方案。我还计划喝水。我会拆已装好的B包。",
+              "wordIds": [
+                "word-i",
+                "word-consider",
+                "word-plan",
+                "word-drink",
+                "word-water",
+                "word-unpack",
+                "word-bag"
+              ],
+              "acceptable": true,
+              "feedback": "你按三个实际选择表达了下一步计划，没有提交、获准、吃喝或装拆完成结果。",
+              "accepted": [
+                "I will consider the plan. I will drink water. I will unpack bag B.",
+                "I am going to consider the plan. I am going to drink water. I am going to unpack bag B.",
+                "I plan to consider the plan. I plan to drink water. I plan to unpack bag B."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "What will you do about the activity, refreshments, and the practice bag?",
+      "lineTranslation": "关于活动、吃喝和练习包，你接下来有什么计划？",
+      "clarification": {
+        "english": "Does applying mean I have already been accepted?",
+        "translation": "申请表示我已经获准了吗？",
+        "reply": "No. Applying does not mean acceptance. A reply is still needed.",
+        "replyTranslation": "不是，申请不等于获准，还需要明确答复。"
+      }
+    },
+    {
+      "id": "unit-prepare-and-act-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "eat", "bag-plan": "pack" },
+          "prompt": "这次你计划申请样例活动，计划吃蛋糕，并计划装空A包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "eat", "bag-plan": "unpack" },
+          "prompt": "这次你计划申请样例活动，计划吃蛋糕，并计划拆已装好的B包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "drink", "bag-plan": "pack" },
+          "prompt": "这次你计划申请样例活动，计划喝水，并计划装空A包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "apply", "refreshment-plan": "drink", "bag-plan": "unpack" },
+          "prompt": "这次你计划申请样例活动，计划喝水，并计划拆已装好的B包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "eat", "bag-plan": "pack" },
+          "prompt": "这次你计划先考虑方案，计划吃蛋糕，并计划装空A包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "eat", "bag-plan": "unpack" },
+          "prompt": "这次你计划先考虑方案，计划吃蛋糕，并计划拆已装好的B包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "drink", "bag-plan": "pack" },
+          "prompt": "这次你计划先考虑方案，计划喝水，并计划装空A包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "refreshment-plan": "drink", "bag-plan": "unpack" },
+          "prompt": "这次你计划先考虑方案，计划喝水，并计划拆已装好的B包。没有提交、接受活动、动作完成或新服务结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "prepare-and-act-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "prepare-and-act-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构活动准备台选申请活动或先考虑方案，选吃蛋糕或喝水，再选空A包装物或已装好B包取物；八种组合都只表达计划，不推定提交、获准或动作完成。",
+    "icon": "hello",
+    "minutes": 18,
+    "order": 171,
+    "theme": "communication"
+  }
+}

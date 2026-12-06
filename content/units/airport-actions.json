@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-airport-actions",
+  "type": "teaching",
+  "title": "拿取样例文件，再报告包的问题",
+  "description": "在虚构机场帮助台练拿、给、取得、带来和保管演示卡，再选择报失或报告包损坏。报告收取不表示包已找到或修好。",
+  "contextDefaults": {
+    "issue": null
+  },
+  "words": [
+    {
+      "id": "word-take",
+      "english": "take",
+      "translation": "拿；带走",
+      "example": "Please take this form and give it to the officer.",
+      "exampleTranslation": "请拿这张表格，并把它交给工作人员。"
+    },
+    {
+      "id": "word-give",
+      "english": "give",
+      "translation": "给；交给",
+      "example": "Please take this form and give it to the officer.",
+      "exampleTranslation": "请拿这张表格，并把它交给工作人员。"
+    },
+    {
+      "id": "word-get",
+      "english": "get",
+      "translation": "得到；取得",
+      "example": "I can get a sample form and bring it here.",
+      "exampleTranslation": "我可以取得一张样例表格，并把它带到这里。"
+    },
+    {
+      "id": "word-bring",
+      "english": "bring",
+      "translation": "带来",
+      "example": "I can get a sample form and bring it here.",
+      "exampleTranslation": "我可以取得一张样例表格，并把它带到这里。"
+    },
+    {
+      "id": "word-put",
+      "english": "put",
+      "translation": "放；放置",
+      "example": "Please put the sample document here and keep it.",
+      "exampleTranslation": "请把样例文件放在这里并保管它。"
+    },
+    {
+      "id": "word-keep",
+      "english": "keep",
+      "translation": "保留；保管",
+      "example": "Please put the sample document here and keep it.",
+      "exampleTranslation": "请把样例文件放在这里并保管它。"
+    },
+    {
+      "id": "word-find",
+      "english": "find",
+      "translation": "找到",
+      "example": "I cannot find my bag. I lost it.",
+      "exampleTranslation": "我找不到我的包。我把它弄丢了。"
+    },
+    {
+      "id": "word-lose",
+      "english": "lose",
+      "translation": "丢失；失去",
+      "example": "I cannot find my bag. I lost it. I lost my bag. I'd like to report my lost bag, please. Can I report my lost bag, please? Could I report my lost bag, please? I would like to report my lost bag, please.",
+      "exampleTranslation": "我找不到我的包。我把它弄丢了。 我丢了我的包。 我想报告我的包丢失的问题，谢谢。 我想报告我的包丢失的问题，谢谢。 我想报告我的包丢失的问题，谢谢。 我想报告我的包丢失的问题，谢谢。"
+    },
+    {
+      "id": "word-break",
+      "english": "break",
+      "translation": "损坏；弄坏",
+      "example": "My bag is broken. I need to report it. Please report the broken bag. My bag is broken. I'd like to report my broken bag, please. Can I report my broken bag, please? Could I report my broken bag, please? I would like to report my broken bag, please.",
+      "exampleTranslation": "我的包坏了。我需要报告这个问题。 请报告包损坏的问题。 我的包坏了。 我想报告我的包损坏的问题，谢谢。 我想报告我的包损坏的问题，谢谢。 我想报告我的包损坏的问题，谢谢。 我想报告我的包损坏的问题，谢谢。"
+    },
+    {
+      "id": "word-report",
+      "english": "report",
+      "translation": "报告；报告问题",
+      "example": "My bag is broken. I need to report it. Please report the broken bag. I'd like to report my lost bag, please. I'd like to report my broken bag, please.",
+      "exampleTranslation": "我的包坏了。我需要报告这个问题。 请报告包损坏的问题。 我想报告我的包丢失的问题，谢谢。 我想报告我的包损坏的问题，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please take this form and give it to the officer. Please put the sample document here and keep it. Please report the broken bag. I'd like to report my lost bag, please. I'd like to report my broken bag, please.",
+      "exampleTranslation": "请拿这张表格，并把它交给工作人员。 请把样例文件放在这里并保管它。 请报告包损坏的问题。 我想报告我的包丢失的问题，谢谢。 我想报告我的包损坏的问题，谢谢。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "Please take this form and give it to the officer. I can get a sample form and bring it here.",
+      "exampleTranslation": "请拿这张表格，并把它交给工作人员。 我可以取得一张样例表格，并把它带到这里。"
+    },
+    {
+      "id": "word-officer",
+      "english": "officer",
+      "translation": "官员；工作人员",
+      "example": "Please take this form and give it to the officer.",
+      "exampleTranslation": "请拿这张表格，并把它交给工作人员。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "I can get a sample form and bring it here. I cannot find my bag. I lost it.",
+      "exampleTranslation": "我可以取得一张样例表格，并把它带到这里。 我找不到我的包。我把它弄丢了。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "I can get a sample form and bring it here. Please put the sample document here and keep it.",
+      "exampleTranslation": "我可以取得一张样例表格，并把它带到这里。 请把样例文件放在这里并保管它。"
+    },
+    {
+      "id": "word-document",
+      "english": "document",
+      "translation": "文件；证件",
+      "example": "Please put the sample document here and keep it.",
+      "exampleTranslation": "请把样例文件放在这里并保管它。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I cannot find my bag. I lost it. My bag is broken. I need to report it. Please report the broken bag. I lost my bag. My bag is broken. I'd like to report my lost bag, please. I'd like to report my broken bag, please.",
+      "exampleTranslation": "我找不到我的包。我把它弄丢了。 我的包坏了。我需要报告这个问题。 请报告包损坏的问题。 我丢了我的包。 我的包坏了。 我想报告我的包丢失的问题，谢谢。 我想报告我的包损坏的问题，谢谢。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "My bag is broken. I need to report it.",
+      "exampleTranslation": "我的包坏了。我需要报告这个问题。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like to report my lost bag, please. I'd like to report my broken bag, please.",
+      "exampleTranslation": "我想报告我的包丢失的问题，谢谢。 我想报告我的包损坏的问题，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-airport-actions-1",
+      "title": "拿取与取得演示卡",
+      "wordIds": ["word-take", "word-give", "word-get", "word-bring", "word-put", "word-keep", "word-find"]
+    },
+    {
+      "id": "group-airport-actions-2",
+      "title": "放好、保管与寻找",
+      "wordIds": [
+        "word-lose",
+        "word-break",
+        "word-report",
+        "word-please",
+        "word-form",
+        "word-officer",
+        "word-can"
+      ]
+    },
+    {
+      "id": "group-airport-actions-3",
+      "title": "丢失、损坏与报告",
+      "wordIds": ["word-here", "word-document", "word-bag", "word-need", "word-like"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "issue",
+      "title": "本次报告的模拟包问题",
+      "values": {
+        "lost": "报告包丢失；没有找到的回复",
+        "broken": "报告包损坏；没有修好的回复"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-airport-actions-teach-1",
+      "kind": "teach",
+      "title": "拿取与取得演示卡",
+      "prompt": "全部动作用公开给定的虚构演示卡练习；先看双语词卡与完整句子。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-actions-1"
+    },
+    {
+      "id": "unit-airport-actions-teach-2",
+      "kind": "teach",
+      "title": "放好、保管与寻找",
+      "prompt": "take、get、bring、put、keep 各表达不同动作，不把它们当成同一个词。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-actions-2"
+    },
+    {
+      "id": "unit-airport-actions-teach-3",
+      "kind": "teach",
+      "title": "丢失、损坏与报告",
+      "prompt": "先读 lost/broken 的词形和完整报告请求；明确记录报告后仍不能说包已找到或修好。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-actions-3"
+    },
+    {
+      "id": "unit-airport-actions-take-give",
+      "kind": "recognize",
+      "title": "读拿取与交给的两步说明",
+      "prompt": "模拟接待员让角色先拿桌上的演示表格，再把它交给工作人员。选这两个动作。",
+      "requiresWordIds": ["word-please", "word-take", "word-form", "word-give", "word-officer", "word-keep"],
+      "speaker": "模拟接待员",
+      "line": "Please take this form and give it to the officer.",
+      "lineTranslation": "请拿这张表格，并把它交给工作人员。",
+      "options": [
+        {
+          "id": "airport-actions-take-give-match",
+          "english": "Please take this form and give it to the officer.",
+          "translation": "请拿这张表格，并把它交给工作人员。",
+          "wordIds": ["word-please", "word-take", "word-form", "word-give", "word-officer"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：请拿这张表格，并把它交给工作人员。"
+        },
+        {
+          "id": "airport-actions-take-give-other",
+          "english": "Please keep this form.",
+          "translation": "请保管这张表格。",
+          "wordIds": ["word-please", "word-keep", "word-form"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“请拿这张表格，并把它交给工作人员。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-get-bring",
+      "kind": "recognize",
+      "title": "取得卡片再带到这里",
+      "prompt": "独立演示卡给定角色可以取得一张样例表格并带到帮助台。选与卡片一致的句子。",
+      "requiresWordIds": ["word-can", "word-get", "word-form", "word-bring", "word-here", "word-keep"],
+      "speaker": "虚构旅客的动作卡",
+      "line": "I can get a sample form and bring it here.",
+      "lineTranslation": "我可以取得一张样例表格，并把它带到这里。",
+      "options": [
+        {
+          "id": "airport-actions-get-bring-match",
+          "english": "I can get a sample form and bring it here.",
+          "translation": "我可以取得一张样例表格，并把它带到这里。",
+          "wordIds": ["word-can", "word-get", "word-form", "word-bring", "word-here"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我可以取得一张样例表格，并把它带到这里。"
+        },
+        {
+          "id": "airport-actions-get-bring-other",
+          "english": "I can keep the form here.",
+          "translation": "我可以在这里保管表格。",
+          "wordIds": ["word-can", "word-keep", "word-form", "word-here"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我可以取得一张样例表格，并把它带到这里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-put-keep",
+      "kind": "recognize",
+      "title": "放好并保管文件",
+      "prompt": "这张演示卡让角色把样例文件放在标示桌面，并保管它。只读模拟动作，不移动私人文件。",
+      "requiresWordIds": [
+        "word-please",
+        "word-put",
+        "word-document",
+        "word-here",
+        "word-keep",
+        "word-give",
+        "word-officer"
+      ],
+      "speaker": "模拟接待员",
+      "line": "Please put the sample document here and keep it.",
+      "lineTranslation": "请把样例文件放在这里并保管它。",
+      "options": [
+        {
+          "id": "airport-actions-put-keep-match",
+          "english": "Please put the sample document here and keep it.",
+          "translation": "请把样例文件放在这里并保管它。",
+          "wordIds": ["word-please", "word-put", "word-document", "word-here", "word-keep"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：请把样例文件放在这里并保管它。"
+        },
+        {
+          "id": "airport-actions-put-keep-other",
+          "english": "Please give the document to the officer.",
+          "translation": "请把文件交给工作人员。",
+          "wordIds": ["word-please", "word-give", "word-document", "word-officer"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“请把样例文件放在这里并保管它。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-find-lose",
+      "kind": "recognize",
+      "title": "读找不到和丢失的情况",
+      "prompt": "虚构旅客卡明确写着包找不到、已经丢失。lose 的过去式 lost 不另算新词。",
+      "requiresWordIds": ["word-can", "word-find", "word-bag", "word-lose"],
+      "speaker": "虚构旅客",
+      "line": "I cannot find my bag. I lost it.",
+      "lineTranslation": "我找不到我的包。我把它弄丢了。",
+      "options": [
+        {
+          "id": "airport-actions-find-lose-match",
+          "english": "I cannot find my bag. I lost it.",
+          "translation": "我找不到我的包。我把它弄丢了。",
+          "wordIds": ["word-can", "word-find", "word-bag", "word-lose"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我找不到我的包。我把它弄丢了。"
+        },
+        {
+          "id": "airport-actions-find-lose-other",
+          "english": "I can find my bag.",
+          "translation": "我能找到我的包。",
+          "wordIds": ["word-can", "word-find", "word-bag"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我找不到我的包。我把它弄丢了。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-break-report",
+      "kind": "recognize",
+      "title": "读包损坏的报告需求",
+      "prompt": "另一张独立旅客卡给定包坏了，需要报告。break 的 broken 是词形，仍是同一个词。",
+      "requiresWordIds": ["word-bag", "word-break", "word-need", "word-report", "word-here"],
+      "speaker": "虚构旅客",
+      "line": "My bag is broken. I need to report it.",
+      "lineTranslation": "我的包坏了。我需要报告这个问题。",
+      "options": [
+        {
+          "id": "airport-actions-break-report-match",
+          "english": "My bag is broken. I need to report it.",
+          "translation": "我的包坏了。我需要报告这个问题。",
+          "wordIds": ["word-bag", "word-break", "word-need", "word-report"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我的包坏了。我需要报告这个问题。"
+        },
+        {
+          "id": "airport-actions-break-report-other",
+          "english": "My bag is here.",
+          "translation": "我的包在这里。",
+          "wordIds": ["word-bag", "word-here"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我的包坏了。我需要报告这个问题。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-order-report",
+      "kind": "order",
+      "title": "拼出报告损坏的整句",
+      "prompt": "这是一张独立损坏样例卡。拼出已教的报告请求，不把它说成修好了。",
+      "requiresWordIds": ["word-please", "word-report", "word-break", "word-bag"],
+      "tokens": ["Please", "report", "the broken bag"],
+      "options": [
+        {
+          "id": "airport-actions-order-report-sentence",
+          "english": "Please report the broken bag.",
+          "translation": "请报告包损坏的问题。",
+          "wordIds": ["word-please", "word-report", "word-break", "word-bag"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：请报告包损坏的问题。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-choose-issue",
+      "kind": "choice",
+      "title": "选择本次模拟报告的问题",
+      "prompt": "两张独立问题卡：包丢失，或包损坏。选一张，下一页按真实选择提出报告。",
+      "requiresWordIds": ["word-lose", "word-bag", "word-break"],
+      "speaker": "机场帮助台接待员",
+      "line": "Is your bag lost or broken?",
+      "lineTranslation": "你的包是丢了，还是坏了？",
+      "clarification": {
+        "english": "Can I report the problem here?",
+        "translation": "我可以在这里报告这个问题吗？",
+        "reply": "Yes. We can record your report here.",
+        "replyTranslation": "可以，我们可以在这里记录你的报告。"
+      },
+      "options": [
+        {
+          "id": "airport-actions-choose-issue-lost",
+          "english": "I lost my bag.",
+          "translation": "我丢了我的包。",
+          "wordIds": ["word-lose", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了“包丢失”，后续按这个真实选择表达。",
+          "effects": {
+            "issue": "lost"
+          }
+        },
+        {
+          "id": "airport-actions-choose-issue-broken",
+          "english": "My bag is broken.",
+          "translation": "我的包坏了。",
+          "wordIds": ["word-bag", "word-break"],
+          "acceptable": true,
+          "feedback": "你选择了“包损坏”，后续按这个真实选择表达。",
+          "effects": {
+            "issue": "broken"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-express-report",
+      "kind": "express",
+      "title": "报告刚才实际选择的问题",
+      "prompt": "自己报告给定问题。接待员随后明确收取报告；这与找回或修好包是不同事实。",
+      "requiresWordIds": ["word-like", "word-report", "word-lose", "word-bag", "word-please", "word-break"],
+      "speaker": "机场帮助台接待员",
+      "cases": [
+        {
+          "when": {
+            "issue": "lost"
+          },
+          "prompt": "你实际选择包丢失。请向接待员请求报告这个问题。",
+          "line": "What would you like to report?",
+          "lineTranslation": "你想报告什么问题？",
+          "options": [
+            {
+              "id": "airport-actions-express-report-lost",
+              "english": "I'd like to report my lost bag, please.",
+              "translation": "我想报告我的包丢失的问题，谢谢。",
+              "wordIds": ["word-like", "word-report", "word-lose", "word-bag", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“I have recorded your lost-bag report.”——我已记录你关于包丢失的报告。此回复只确认报告已记录，没有说包已找到。",
+              "accepted": [
+                "Can I report my lost bag, please?",
+                "Could I report my lost bag, please?",
+                "I would like to report my lost bag, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "issue": "broken"
+          },
+          "prompt": "你实际选择包损坏。请向接待员请求报告这个问题。",
+          "line": "What would you like to report?",
+          "lineTranslation": "你想报告什么问题？",
+          "options": [
+            {
+              "id": "airport-actions-express-report-broken",
+              "english": "I'd like to report my broken bag, please.",
+              "translation": "我想报告我的包损坏的问题，谢谢。",
+              "wordIds": ["word-like", "word-report", "word-break", "word-bag", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“I have recorded your broken-bag report.”——我已记录你关于包损坏的报告。此回复只确认报告已记录，没有说包已修好。",
+              "accepted": [
+                "Can I report my broken bag, please?",
+                "Could I report my broken bag, please?",
+                "I would like to report my broken bag, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-actions-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "issue": "lost"
+          },
+          "prompt": "你读了拿、给、取得、带来、放置与保管演示文件的不同动作，分清 find、lose/lost 与 break/broken。本次实际选择报告包丢失；接待员明确记录了该报告，没有找到包的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-actions-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-actions-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "issue": "broken"
+          },
+          "prompt": "你读了拿、给、取得、带来、放置与保管演示文件的不同动作，分清 find、lose/lost 与 break/broken。本次实际选择报告包损坏；接待员明确记录了该报告，没有修好包的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-actions-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-actions-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构机场帮助台练拿、给、取得、带来和保管演示卡，再选择报失或报告包损坏。报告收取不表示包已找到或修好。",
+    "icon": "plane",
+    "minutes": 12,
+    "order": 62,
+    "theme": "travel"
+  }
+}

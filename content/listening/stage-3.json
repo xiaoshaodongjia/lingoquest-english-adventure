@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 3,
+  "tracks": [
+    {
+      "id": "listening-clinic",
+      "title": "预约两项检查",
+      "groupTitle": "问诊与健康情况描述",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-clinic-day",
+      "lines": [
+        {
+          "speaker": "患者",
+          "english": "I need a dental check and an eyesight test. Can I book both?",
+          "translation": "我需要牙科检查和视力检查。两项都能预约吗？"
+        },
+        {
+          "speaker": "接待员",
+          "english": "The dentist is available on Monday. The optician can see you on Wednesday.",
+          "translation": "牙医周一有空。配镜师周三可以见你。"
+        },
+        {
+          "speaker": "患者",
+          "english": "Can the dental appointment be in the afternoon?",
+          "translation": "牙科预约可以安排在下午吗？"
+        },
+        {
+          "speaker": "接待员",
+          "english": "Yes, at two. The eyesight test will be at ten on Wednesday morning.",
+          "translation": "可以，下午两点。视力检查在周三上午十点。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-clinic-q1",
+          "question": "患者要预约哪些检查？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "皮肤和听力检查"
+            },
+            {
+              "id": "option-2",
+              "label": "疫苗和血液检查"
+            },
+            {
+              "id": "option-3",
+              "label": "牙科和视力检查"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我需要牙科检查和视力检查。两项都能预约吗？"
+        },
+        {
+          "id": "listening-clinic-q2",
+          "question": "牙科检查什么时候？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周一下午两点"
+            },
+            {
+              "id": "option-2",
+              "label": "周三上午十点"
+            },
+            {
+              "id": "option-3",
+              "label": "周一上午十点"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：可以，下午两点。视力检查在周三上午十点。"
+        },
+        {
+          "id": "listening-clinic-q3",
+          "question": "视力检查由谁进行？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "牙医"
+            },
+            {
+              "id": "option-2",
+              "label": "配镜师"
+            },
+            {
+              "id": "option-3",
+              "label": "银行职员"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：牙医周一有空。配镜师周三可以见你。"
+        }
+      ]
+    },
+    {
+      "id": "listening-wellbeing",
+      "title": "读营养产品标签",
+      "groupTitle": "营养标签与身体感受",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-wellbeing-day",
+      "lines": [
+        {
+          "speaker": "顾客",
+          "english": "How much protein is in one serving of this supplement?",
+          "translation": "这种补充剂每份含多少蛋白质？"
+        },
+        {
+          "speaker": "店员",
+          "english": "The label says ten grams per serving.",
+          "translation": "标签上说每份十克。"
+        },
+        {
+          "speaker": "顾客",
+          "english": "Does it contain milk? I need to avoid it.",
+          "translation": "它含牛奶吗？我需要避开牛奶。"
+        },
+        {
+          "speaker": "店员",
+          "english": "Yes, it contains milk. Let us check another product together.",
+          "translation": "含牛奶。我们一起看看另一款产品吧。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-wellbeing-q1",
+          "question": "标签说明每份有多少蛋白质？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "十克"
+            },
+            {
+              "id": "option-2",
+              "label": "二十克"
+            },
+            {
+              "id": "option-3",
+              "label": "一百克"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：标签上说每份十克。"
+        },
+        {
+          "id": "listening-wellbeing-q2",
+          "question": "顾客需要避开什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "糖"
+            },
+            {
+              "id": "option-2",
+              "label": "牛奶"
+            },
+            {
+              "id": "option-3",
+              "label": "盐"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：它含牛奶吗？我需要避开牛奶。"
+        },
+        {
+          "id": "listening-wellbeing-q3",
+          "question": "店员建议下一步做什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "直接买下这款产品"
+            },
+            {
+              "id": "option-2",
+              "label": "忽略配料标签"
+            },
+            {
+              "id": "option-3",
+              "label": "一起查看另一款产品"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：含牛奶。我们一起看看另一款产品吧。"
+        }
+      ]
+    },
+    {
+      "id": "listening-food",
+      "title": "市场里选择新鲜香草",
+      "groupTitle": "新食材与香草调味",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-food-day",
+      "lines": [
+        {
+          "speaker": "顾客",
+          "english": "I need fresh basil for a tomato salad. Do you have any?",
+          "translation": "我需要新鲜罗勒做番茄沙拉。你们有吗？"
+        },
+        {
+          "speaker": "摊主",
+          "english": "Yes. It is beside the parsley, near the entrance.",
+          "translation": "有。在入口附近，欧芹旁边。"
+        },
+        {
+          "speaker": "顾客",
+          "english": "How much is one bunch?",
+          "translation": "一把多少钱？"
+        },
+        {
+          "speaker": "摊主",
+          "english": "Two pounds. Keep it out of direct sunlight when you get home.",
+          "translation": "两英镑。回家后不要让它被阳光直晒。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-food-q1",
+          "question": "顾客要买什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "冷冻番茄"
+            },
+            {
+              "id": "option-2",
+              "label": "新鲜罗勒"
+            },
+            {
+              "id": "option-3",
+              "label": "干欧芹"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我需要新鲜罗勒做番茄沙拉。你们有吗？"
+        },
+        {
+          "id": "listening-food-q2",
+          "question": "香草在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "收银台下方"
+            },
+            {
+              "id": "option-2",
+              "label": "店外停车场"
+            },
+            {
+              "id": "option-3",
+              "label": "入口附近的欧芹旁边"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：有。在入口附近，欧芹旁边。"
+        },
+        {
+          "id": "listening-food-q3",
+          "question": "回家后怎样保存？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "避免阳光直晒"
+            },
+            {
+              "id": "option-2",
+              "label": "放在阳光下晒干"
+            },
+            {
+              "id": "option-3",
+              "label": "泡在热油里"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：两英镑。回家后不要让它被阳光直晒。"
+        }
+      ]
+    },
+    {
+      "id": "listening-cooking",
+      "title": "听清煮汤步骤",
+      "groupTitle": "烹饪动作与厨房工具",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-cooking-day",
+      "lines": [
+        {
+          "speaker": "学员",
+          "english": "Should I fry the onions before I add the tomatoes?",
+          "translation": "加番茄之前，我应该先炒洋葱吗？"
+        },
+        {
+          "speaker": "老师",
+          "english": "Yes. Fry them gently for five minutes, then add the tomatoes.",
+          "translation": "是的。小火炒五分钟，然后加番茄。"
+        },
+        {
+          "speaker": "学员",
+          "english": "Do I need to boil the soup on high heat?",
+          "translation": "我要用大火煮汤吗？"
+        },
+        {
+          "speaker": "老师",
+          "english": "Bring it to the boil, then turn down the heat and simmer for twenty minutes.",
+          "translation": "先煮开，然后调小火，慢炖二十分钟。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-cooking-q1",
+          "question": "番茄之前先处理什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "米饭"
+            },
+            {
+              "id": "option-2",
+              "label": "奶酪"
+            },
+            {
+              "id": "option-3",
+              "label": "洋葱"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：是的。小火炒五分钟，然后加番茄。"
+        },
+        {
+          "id": "listening-cooking-q2",
+          "question": "洋葱要炒多久？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "五分钟"
+            },
+            {
+              "id": "option-2",
+              "label": "二十分钟"
+            },
+            {
+              "id": "option-3",
+              "label": "一小时"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：是的。小火炒五分钟，然后加番茄。"
+        },
+        {
+          "id": "listening-cooking-q3",
+          "question": "汤煮开后怎样做？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "保持大火煮一小时"
+            },
+            {
+              "id": "option-2",
+              "label": "调小火慢炖二十分钟"
+            },
+            {
+              "id": "option-3",
+              "label": "立刻倒掉汤"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：先煮开，然后调小火，慢炖二十分钟。"
+        }
+      ]
+    }
+  ]
+}

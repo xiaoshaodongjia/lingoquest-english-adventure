@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-room-request",
+  "type": "teaching",
+  "title": "房间物品和请求帮助",
+  "description": "分两组认识十二个登记词，辨认钥匙与毛巾、说明淋浴水温，再选择实际需要的物品并向不同工作人员表达。",
+  "contextDefaults": {
+    "item": null
+  },
+  "words": [
+    {
+      "id": "word-key",
+      "english": "key",
+      "translation": "钥匙；房间钥匙",
+      "example": "Can I have the room key, please?",
+      "exampleTranslation": "可以请你给我房间钥匙吗？"
+    },
+    {
+      "id": "word-towel",
+      "english": "towel",
+      "translation": "毛巾",
+      "example": "A towel, please.",
+      "exampleTranslation": "请给我一条毛巾。"
+    },
+    {
+      "id": "word-bed",
+      "english": "bed",
+      "translation": "床",
+      "example": "The bed is near the window.",
+      "exampleTranslation": "床在窗户旁边。"
+    },
+    {
+      "id": "word-shower",
+      "english": "shower",
+      "translation": "淋浴；淋浴设备",
+      "example": "The water in the shower is cold.",
+      "exampleTranslation": "淋浴的水很冷。"
+    },
+    {
+      "id": "word-door",
+      "english": "door",
+      "translation": "门",
+      "example": "The room key is by the door.",
+      "exampleTranslation": "房间钥匙在门旁边。"
+    },
+    {
+      "id": "word-window",
+      "english": "window",
+      "translation": "窗户",
+      "example": "The window is near the bed.",
+      "exampleTranslation": "窗户在床旁边。"
+    },
+    {
+      "id": "word-clean",
+      "english": "clean",
+      "translation": "干净的；清洁",
+      "example": "I would like a clean towel.",
+      "exampleTranslation": "我想要一条干净的毛巾。"
+    },
+    {
+      "id": "word-hot",
+      "english": "hot",
+      "translation": "热的",
+      "example": "The water is hot.",
+      "exampleTranslation": "水是热的。"
+    },
+    {
+      "id": "word-cold",
+      "english": "cold",
+      "translation": "冷的",
+      "example": "The water is cold.",
+      "exampleTranslation": "水是冷的。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could you help me, please?",
+      "exampleTranslation": "可以请你帮我吗？"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "Your room is ready.",
+      "exampleTranslation": "你的房间准备好了。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-room-items",
+      "title": "房间里的物品与位置",
+      "wordIds": ["word-key", "word-towel", "word-bed", "word-door", "word-window", "word-room"]
+    },
+    {
+      "id": "group-room-help",
+      "title": "水温、清洁和求助",
+      "wordIds": ["word-shower", "word-clean", "word-hot", "word-cold", "word-help", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "item",
+      "title": "本次补给请求",
+      "values": {
+        "key": "房间钥匙",
+        "towel": "干净毛巾"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-room-request-teach-items",
+      "kind": "teach",
+      "title": "先认识房间物品",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-room-items"
+    },
+    {
+      "id": "unit-room-request-key",
+      "kind": "recognize",
+      "title": "进房间前找到钥匙",
+      "prompt": "你准备进入房间，找到表示“钥匙”的词。",
+      "requiresWordIds": ["word-key", "word-towel", "word-bed"],
+      "speaker": "接待员米卡",
+      "line": "The room key.",
+      "lineTranslation": "房间钥匙。",
+      "options": [
+        {
+          "id": "room-find-key",
+          "english": "key",
+          "translation": "钥匙",
+          "wordIds": ["word-key"],
+          "acceptable": true,
+          "feedback": "key 是钥匙，能用来进入房间。"
+        },
+        {
+          "id": "room-find-towel",
+          "english": "towel",
+          "translation": "毛巾",
+          "wordIds": ["word-towel"],
+          "acceptable": false,
+          "feedback": "towel 是毛巾；这次要找的是钥匙。"
+        },
+        {
+          "id": "room-find-bed",
+          "english": "bed",
+          "translation": "床",
+          "wordIds": ["word-bed"],
+          "acceptable": false,
+          "feedback": "bed 是床；这次要找的是钥匙。"
+        }
+      ]
+    },
+    {
+      "id": "unit-room-request-teach-help",
+      "kind": "teach",
+      "title": "再认识水温和求助词句",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-room-help"
+    },
+    {
+      "id": "unit-room-request-cold",
+      "kind": "recognize",
+      "title": "向前台说明淋浴水冷",
+      "prompt": "淋浴的水很冷，想请工作人员检查。选择说明这个问题的那句。",
+      "requiresWordIds": ["word-shower", "word-cold", "word-hot", "word-towel", "word-clean"],
+      "speaker": "楼层工作人员艾米",
+      "line": "How can I help?",
+      "lineTranslation": "有什么我可以帮你的吗？",
+      "options": [
+        {
+          "id": "room-shower-cold",
+          "english": "The water in the shower is cold.",
+          "translation": "淋浴的水很冷。",
+          "wordIds": ["word-shower", "word-cold"],
+          "acceptable": true,
+          "feedback": "你说出了这次要处理的水温问题。"
+        },
+        {
+          "id": "room-shower-hot",
+          "english": "The water in the shower is hot.",
+          "translation": "淋浴的水很热。",
+          "wordIds": ["word-shower", "word-hot"],
+          "acceptable": false,
+          "feedback": "hot 是热的；这次需要说明水很冷。"
+        },
+        {
+          "id": "room-towel-clean",
+          "english": "The towel is clean.",
+          "translation": "毛巾是干净的。",
+          "wordIds": ["word-towel", "word-clean"],
+          "acceptable": false,
+          "feedback": "这句说明毛巾，不是这次的淋浴水温问题。"
+        }
+      ]
+    },
+    {
+      "id": "unit-room-request-order",
+      "kind": "order",
+      "title": "拼出干净毛巾的请求",
+      "prompt": "用三个词块说“请给我一条干净毛巾”。",
+      "requiresWordIds": ["word-clean", "word-towel", "word-please"],
+      "tokens": ["please", "towel", "A clean"],
+      "options": [
+        {
+          "id": "room-order-towel",
+          "english": "A clean towel, please.",
+          "translation": "请给我一条干净毛巾。",
+          "wordIds": ["word-clean", "word-towel", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了干净毛巾的请求。",
+          "accepted": [
+            "A clean towel, please.",
+            "Can I have a clean towel, please?",
+            "Could I have a clean towel, please?"
+          ]
+        }
+      ],
+      "pitfall": "clean towel 是“干净毛巾”。说明水温时用 hot 或 cold；物品和问题可以分开说清楚。"
+    },
+    {
+      "id": "unit-room-request-item",
+      "kind": "choice",
+      "title": "选这次需要补给的物品",
+      "prompt": "这次想请工作人员给你一把房间钥匙或一条干净毛巾。两种需求都可以，后续会按你的选择回应。",
+      "requiresWordIds": ["word-key", "word-room", "word-clean", "word-towel", "word-please"],
+      "speaker": "接待员米卡",
+      "line": "Would you like the room key or a clean towel?",
+      "lineTranslation": "你想要房间钥匙，还是一条干净毛巾？",
+      "options": [
+        {
+          "id": "room-item-key",
+          "english": "The room key, please.",
+          "translation": "请给我房间钥匙。",
+          "wordIds": ["word-key", "word-room", "word-please"],
+          "acceptable": true,
+          "feedback": "这次补给请求选了房间钥匙，工作人员会继续核对这个物品。",
+          "effects": {
+            "item": "key"
+          }
+        },
+        {
+          "id": "room-item-towel",
+          "english": "A clean towel, please.",
+          "translation": "请给我一条干净毛巾。",
+          "wordIds": ["word-clean", "word-towel", "word-please"],
+          "acceptable": true,
+          "feedback": "这次补给请求选了一条干净毛巾，工作人员会继续核对这个物品。",
+          "effects": {
+            "item": "towel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-room-request-express",
+      "kind": "express",
+      "title": "把你选的物品请求说出来",
+      "prompt": "向接待员说明刚才选择的物品。可以写一句，也可以先口述后对照。",
+      "requiresWordIds": ["word-key", "word-room", "word-clean", "word-towel", "word-please"],
+      "speaker": "接待员米卡",
+      "line": "What do you need for your room?",
+      "lineTranslation": "你的房间需要什么？",
+      "cases": [
+        {
+          "when": {
+            "item": "key"
+          },
+          "prompt": "你刚才选择了房间钥匙。礼貌地请接待员给你这个物品。",
+          "options": [
+            {
+              "id": "room-express-key",
+              "english": "Can I have the room key, please?",
+              "translation": "可以请你给我房间钥匙吗？",
+              "wordIds": ["word-key", "word-room", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员收到了你这次要房间钥匙的请求。",
+              "accepted": [
+                "Can I have the room key, please?",
+                "Could I have the room key, please?",
+                "The room key, please.",
+                "I'd like the room key, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "item": "towel"
+          },
+          "prompt": "你刚才选择了一条干净毛巾。礼貌地请接待员给你这个物品。",
+          "options": [
+            {
+              "id": "room-express-towel",
+              "english": "Can I have a clean towel, please?",
+              "translation": "可以请你给我一条干净毛巾吗？",
+              "wordIds": ["word-clean", "word-towel", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员收到了你这次要一条干净毛巾的请求。",
+              "accepted": [
+                "Can I have a clean towel, please?",
+                "Could I have a clean towel, please?",
+                "A clean towel, please.",
+                "I'd like a clean towel, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-room-request-transfer",
+      "kind": "express",
+      "title": "换到楼层工作人员，再说明需求",
+      "prompt": "楼层工作人员来核对要带来的物品。换了一位角色，用自己的说法再说明刚才的需求。",
+      "requiresWordIds": ["word-key", "word-room", "word-clean", "word-towel", "word-help", "word-please"],
+      "speaker": "楼层工作人员艾米",
+      "line": "How can I help?",
+      "lineTranslation": "有什么我可以帮你的吗？",
+      "cases": [
+        {
+          "when": {
+            "item": "key"
+          },
+          "prompt": "工作人员可以送毛巾，或陪你到前台拿钥匙。这次你需要房间钥匙，自己向她说明。",
+          "options": [
+            {
+              "id": "room-transfer-key",
+              "english": "I need the room key, please.",
+              "translation": "我需要房间钥匙，谢谢。",
+              "wordIds": ["word-key", "word-room", "word-please"],
+              "acceptable": true,
+              "feedback": "工作人员按你的这次请求准备了房间钥匙。",
+              "accepted": [
+                "I need the room key, please.",
+                "Can I have the room key, please?",
+                "Could I have the room key, please?",
+                "The room key, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "item": "towel"
+          },
+          "prompt": "工作人员可以送毛巾，或陪你到前台拿钥匙。这次你需要一条干净毛巾，自己向她说明。",
+          "options": [
+            {
+              "id": "room-transfer-towel",
+              "english": "I need a clean towel, please.",
+              "translation": "我需要一条干净毛巾，谢谢。",
+              "wordIds": ["word-clean", "word-towel", "word-please"],
+              "acceptable": true,
+              "feedback": "工作人员按你的这次请求准备了一条干净毛巾。",
+              "accepted": [
+                "I need a clean towel, please.",
+                "Can I have a clean towel, please?",
+                "Could I have a clean towel, please?",
+                "A clean towel, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What do you need for your room?",
+        "replyTranslation": "你的房间需要什么？"
+      }
+    },
+    {
+      "id": "unit-room-request-review",
+      "kind": "review",
+      "title": "回顾这次用到的词句",
+      "prompt": "回顾钥匙和毛巾、水温问题、礼貌请求以及楼层核对。完成页只描述这次选了和表达过的物品。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "room-review-new",
+          "english": "想换个情境再试一句",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想在新情境里再用一次。"
+        },
+        {
+          "id": "room-review-cards",
+          "english": "想先回看词句和示例",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想回看材料；完成页可以再完整练一次。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "说明房间问题，选择钥匙或毛巾并请人帮忙。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 5,
+    "theme": "hotel"
+  }
+}

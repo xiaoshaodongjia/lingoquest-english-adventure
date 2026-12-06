@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-breakfast-plan",
+  "type": "teaching",
+  "title": "安排一份自己的早餐",
+  "description": "认识早餐食物、配料和两个时间，再选择一份早餐与用餐时间。最后到另一家咖啡店询问同一时间的早餐。",
+  "contextDefaults": {
+    "food": null,
+    "time": null
+  },
+  "words": [
+    {
+      "id": "word-egg",
+      "english": "egg",
+      "translation": "鸡蛋",
+      "example": "An egg, please.",
+      "exampleTranslation": "请给我一个鸡蛋。"
+    },
+    {
+      "id": "word-fruit",
+      "english": "fruit",
+      "translation": "水果",
+      "example": "Some fruit, please.",
+      "exampleTranslation": "请给我一些水果。"
+    },
+    {
+      "id": "word-apple",
+      "english": "apple",
+      "translation": "苹果",
+      "example": "An apple, please.",
+      "exampleTranslation": "请给我一个苹果。"
+    },
+    {
+      "id": "word-banana",
+      "english": "banana",
+      "translation": "香蕉",
+      "example": "A banana, please.",
+      "exampleTranslation": "请给我一根香蕉。"
+    },
+    {
+      "id": "word-orange",
+      "english": "orange",
+      "translation": "橙子",
+      "example": "An orange, please.",
+      "exampleTranslation": "请给我一个橙子。"
+    },
+    {
+      "id": "word-coffee",
+      "english": "coffee",
+      "translation": "咖啡",
+      "example": "A coffee, please.",
+      "exampleTranslation": "请给我一杯咖啡。"
+    },
+    {
+      "id": "word-sugar",
+      "english": "sugar",
+      "translation": "糖",
+      "example": "No sugar, please.",
+      "exampleTranslation": "请不要加糖。"
+    },
+    {
+      "id": "word-butter",
+      "english": "butter",
+      "translation": "黄油",
+      "example": "Some butter, please.",
+      "exampleTranslation": "请给我一些黄油。"
+    },
+    {
+      "id": "word-seven",
+      "english": "seven",
+      "translation": "七",
+      "example": "Breakfast starts at seven.",
+      "exampleTranslation": "早餐七点开始。"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "Breakfast starts at eight.",
+      "exampleTranslation": "早餐八点开始。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "What time is breakfast?",
+      "exampleTranslation": "早餐是几点？"
+    },
+    {
+      "id": "word-breakfast",
+      "english": "breakfast",
+      "translation": "早餐",
+      "example": "Breakfast is at seven.",
+      "exampleTranslation": "早餐在七点。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-breakfast-food",
+      "title": "早餐食物",
+      "wordIds": ["word-egg", "word-fruit", "word-apple", "word-banana", "word-orange", "word-coffee"]
+    },
+    {
+      "id": "group-breakfast-time",
+      "title": "配料与用餐时间",
+      "wordIds": ["word-sugar", "word-butter", "word-seven", "word-eight", "word-time", "word-breakfast"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "food",
+      "title": "本次选择的早餐",
+      "values": {
+        "egg": "鸡蛋",
+        "fruit": "水果"
+      }
+    },
+    {
+      "key": "time",
+      "title": "本次选择的用餐时间",
+      "values": {
+        "seven": "七点",
+        "eight": "八点"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-breakfast-plan-teach-food",
+      "kind": "teach",
+      "title": "先认早餐食物",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-breakfast-food"
+    },
+    {
+      "id": "unit-breakfast-plan-find-apple",
+      "kind": "recognize",
+      "title": "找一份苹果",
+      "prompt": "伙伴想要一个苹果。找到表示“苹果”的词。",
+      "requiresWordIds": ["word-apple", "word-banana", "word-orange"],
+      "line": "An apple, please.",
+      "lineTranslation": "请给我一个苹果。",
+      "speaker": "早餐伙伴诺拉",
+      "options": [
+        {
+          "id": "breakfast-apple",
+          "english": "apple",
+          "translation": "苹果",
+          "wordIds": ["word-apple"],
+          "acceptable": true,
+          "feedback": "你找到了这次要的苹果。"
+        },
+        {
+          "id": "breakfast-banana",
+          "english": "banana",
+          "translation": "香蕉",
+          "wordIds": ["word-banana"],
+          "acceptable": false,
+          "feedback": "banana 是香蕉，这次伙伴想要苹果。"
+        },
+        {
+          "id": "breakfast-orange",
+          "english": "orange",
+          "translation": "橙子",
+          "wordIds": ["word-orange"],
+          "acceptable": false,
+          "feedback": "orange 是橙子，这次伙伴想要苹果。"
+        }
+      ]
+    },
+    {
+      "id": "unit-breakfast-plan-teach-time",
+      "kind": "teach",
+      "title": "再认配料和时间",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-breakfast-time"
+    },
+    {
+      "id": "unit-breakfast-plan-find-time-question",
+      "kind": "recognize",
+      "title": "问清早餐是几点",
+      "prompt": "你已经选过食物，现在想知道早餐几点开始。选择一个问时间的表达。",
+      "requiresWordIds": ["word-time", "word-breakfast", "word-coffee", "word-sugar"],
+      "options": [
+        {
+          "id": "breakfast-ask-time",
+          "english": "What time is breakfast?",
+          "translation": "早餐是几点？",
+          "wordIds": ["word-time", "word-breakfast"],
+          "acceptable": true,
+          "feedback": "这句话在问早餐的时间。"
+        },
+        {
+          "id": "breakfast-order-coffee",
+          "english": "Coffee, please.",
+          "translation": "请给我咖啡。",
+          "wordIds": ["word-coffee"],
+          "acceptable": false,
+          "feedback": "这句是点咖啡，还没有问用餐时间。"
+        },
+        {
+          "id": "breakfast-no-sugar",
+          "english": "No sugar, please.",
+          "translation": "请不要加糖。",
+          "wordIds": ["word-sugar"],
+          "acceptable": false,
+          "feedback": "这句说明不加糖，还没有问用餐时间。"
+        }
+      ],
+      "pitfall": "What time 用来问几点；点食物、说明配料和问时间是不同的需求。"
+    },
+    {
+      "id": "unit-breakfast-plan-order-time-question",
+      "kind": "order",
+      "title": "把时间问题拼出来",
+      "prompt": "用三个词块问：早餐是几点？",
+      "requiresWordIds": ["word-time", "word-breakfast"],
+      "tokens": ["breakfast", "is", "What time"],
+      "options": [
+        {
+          "id": "breakfast-time-pattern",
+          "english": "What time is breakfast?",
+          "translation": "早餐是几点？",
+          "wordIds": ["word-time", "word-breakfast"],
+          "acceptable": true,
+          "feedback": "你把早餐时间的问题拼出来了。",
+          "accepted": ["What time is breakfast?", "When is breakfast?", "What time does breakfast start?"]
+        }
+      ]
+    },
+    {
+      "id": "unit-breakfast-plan-choose-plan",
+      "kind": "choice",
+      "title": "食物和时间由你安排",
+      "prompt": "这里七点和八点都提供鸡蛋或水果。选一份食物和时间，四种安排都可以。",
+      "requiresWordIds": ["word-egg", "word-fruit", "word-seven", "word-eight", "word-breakfast"],
+      "line": "Breakfast is available at seven or eight. You can have an egg or some fruit.",
+      "lineTranslation": "七点或八点都能用餐。可以选鸡蛋或水果。",
+      "speaker": "早餐台伙伴艾米",
+      "options": [
+        {
+          "id": "breakfast-plan-egg-seven",
+          "english": "An egg at seven, please.",
+          "translation": "七点吃鸡蛋，谢谢。",
+          "wordIds": ["word-egg", "word-seven"],
+          "acceptable": true,
+          "feedback": "本次早餐安排记下了：七点，鸡蛋。",
+          "effects": {
+            "food": "egg",
+            "time": "seven"
+          }
+        },
+        {
+          "id": "breakfast-plan-egg-eight",
+          "english": "An egg at eight, please.",
+          "translation": "八点吃鸡蛋，谢谢。",
+          "wordIds": ["word-egg", "word-eight"],
+          "acceptable": true,
+          "feedback": "本次早餐安排记下了：八点，鸡蛋。",
+          "effects": {
+            "food": "egg",
+            "time": "eight"
+          }
+        },
+        {
+          "id": "breakfast-plan-fruit-seven",
+          "english": "Some fruit at seven, please.",
+          "translation": "七点吃水果，谢谢。",
+          "wordIds": ["word-fruit", "word-seven"],
+          "acceptable": true,
+          "feedback": "本次早餐安排记下了：七点，水果。",
+          "effects": {
+            "food": "fruit",
+            "time": "seven"
+          }
+        },
+        {
+          "id": "breakfast-plan-fruit-eight",
+          "english": "Some fruit at eight, please.",
+          "translation": "八点吃水果，谢谢。",
+          "wordIds": ["word-fruit", "word-eight"],
+          "acceptable": true,
+          "feedback": "本次早餐安排记下了：八点，水果。",
+          "effects": {
+            "food": "fruit",
+            "time": "eight"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "What time can I have breakfast?",
+        "translation": "我可以在几点吃早餐？",
+        "reply": "At seven or eight. Both times are available.",
+        "replyTranslation": "七点或八点，这两个时间都可以。"
+      }
+    },
+    {
+      "id": "unit-breakfast-plan-express-plan",
+      "kind": "express",
+      "title": "自己表达这份早餐安排",
+      "prompt": "向早餐台表达你刚才选择的食物和时间。可以写一句，也可以先说完再自查。",
+      "requiresWordIds": ["word-egg", "word-fruit", "word-seven", "word-eight", "word-breakfast"],
+      "speaker": "早餐台伙伴艾米",
+      "cases": [
+        {
+          "when": {
+            "food": "egg",
+            "time": "seven"
+          },
+          "prompt": "你选了七点吃鸡蛋。向早餐台表达这份安排。",
+          "line": "What would you like for breakfast?",
+          "lineTranslation": "你早餐想吃什么？",
+          "options": [
+            {
+              "id": "breakfast-request-egg-seven",
+              "english": "Can I have an egg at seven, please?",
+              "translation": "可以请你在七点给我鸡蛋吗？",
+              "wordIds": ["word-egg", "word-seven", "word-breakfast"],
+              "acceptable": true,
+              "feedback": "早餐台收到你这次选择的鸡蛋与七点请求。",
+              "accepted": [
+                "Can I have an egg at seven, please?",
+                "An egg at seven, please.",
+                "I'd like an egg at seven.",
+                "I would like an egg at seven."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "food": "egg",
+            "time": "eight"
+          },
+          "prompt": "你选了八点吃鸡蛋。向早餐台表达这份安排。",
+          "line": "What would you like for breakfast?",
+          "lineTranslation": "你早餐想吃什么？",
+          "options": [
+            {
+              "id": "breakfast-request-egg-eight",
+              "english": "Can I have an egg at eight, please?",
+              "translation": "可以请你在八点给我鸡蛋吗？",
+              "wordIds": ["word-egg", "word-eight", "word-breakfast"],
+              "acceptable": true,
+              "feedback": "早餐台收到你这次选择的鸡蛋与八点请求。",
+              "accepted": [
+                "Can I have an egg at eight, please?",
+                "An egg at eight, please.",
+                "I'd like an egg at eight.",
+                "I would like an egg at eight."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "food": "fruit",
+            "time": "seven"
+          },
+          "prompt": "你选了七点吃水果。向早餐台表达这份安排。",
+          "line": "What would you like for breakfast?",
+          "lineTranslation": "你早餐想吃什么？",
+          "options": [
+            {
+              "id": "breakfast-request-fruit-seven",
+              "english": "Can I have some fruit at seven, please?",
+              "translation": "可以请你在七点给我水果吗？",
+              "wordIds": ["word-fruit", "word-seven", "word-breakfast"],
+              "acceptable": true,
+              "feedback": "早餐台收到你这次选择的水果与七点请求。",
+              "accepted": [
+                "Can I have some fruit at seven, please?",
+                "Some fruit at seven, please.",
+                "I'd like some fruit at seven.",
+                "I would like some fruit at seven."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "food": "fruit",
+            "time": "eight"
+          },
+          "prompt": "你选了八点吃水果。向早餐台表达这份安排。",
+          "line": "What would you like for breakfast?",
+          "lineTranslation": "你早餐想吃什么？",
+          "options": [
+            {
+              "id": "breakfast-request-fruit-eight",
+              "english": "Can I have some fruit at eight, please?",
+              "translation": "可以请你在八点给我水果吗？",
+              "wordIds": ["word-fruit", "word-eight", "word-breakfast"],
+              "acceptable": true,
+              "feedback": "早餐台收到你这次选择的水果与八点请求。",
+              "accepted": [
+                "Can I have some fruit at eight, please?",
+                "Some fruit at eight, please.",
+                "I'd like some fruit at eight.",
+                "I would like some fruit at eight."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "egg 是可数名词，可以说 an egg；fruit 在这类请求中可以说 some fruit。示例不要求逐字复制。"
+    },
+    {
+      "id": "unit-breakfast-plan-transfer-time",
+      "kind": "express",
+      "title": "换一家店，再问同一时间",
+      "prompt": "准备下次在另一家咖啡店吃早餐。沿用刚选的时间，问能否在那个时间用餐。",
+      "requiresWordIds": ["word-time", "word-breakfast", "word-seven", "word-eight", "word-coffee"],
+      "speaker": "咖啡店伙伴米卡",
+      "line": "How can I help?",
+      "lineTranslation": "有什么我可以帮你的吗？",
+      "cases": [
+        {
+          "when": {
+            "time": "seven"
+          },
+          "prompt": "在另一家咖啡店问：我可以在七点吃早餐吗？",
+          "options": [
+            {
+              "id": "breakfast-transfer-seven",
+              "english": "Can I have breakfast at seven?",
+              "translation": "我可以在七点吃早餐吗？",
+              "wordIds": ["word-breakfast", "word-seven"],
+              "acceptable": true,
+              "feedback": "你在新店询问了七点的早餐安排；这条记录描述本次询问。",
+              "accepted": [
+                "Can I have breakfast at seven?",
+                "Could I have breakfast at seven?",
+                "Is breakfast available at seven?",
+                "Can I eat breakfast at seven?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "time": "eight"
+          },
+          "prompt": "在另一家咖啡店问：我可以在八点吃早餐吗？",
+          "options": [
+            {
+              "id": "breakfast-transfer-eight",
+              "english": "Can I have breakfast at eight?",
+              "translation": "我可以在八点吃早餐吗？",
+              "wordIds": ["word-breakfast", "word-eight"],
+              "acceptable": true,
+              "feedback": "你在新店询问了八点的早餐安排；这条记录描述本次询问。",
+              "accepted": [
+                "Can I have breakfast at eight?",
+                "Could I have breakfast at eight?",
+                "Is breakfast available at eight?",
+                "Can I eat breakfast at eight?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-breakfast-plan-review",
+      "kind": "review",
+      "title": "回顾这次真正做的选择",
+      "prompt": "回顾你选的食物和时间。配料也可以按需求问清：No sugar, please. / Some butter, please. 下面只记录你自己的下一步想法。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-breakfast-plan-review-transfer",
+          "english": "想去新的情境再试一句",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你愿意换一个情境再试一句。"
+        },
+        {
+          "id": "unit-breakfast-plan-review-revisit",
+          "english": "想先回看词句和示例",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你想先回看。可以在完成页重新打开这组。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认食物、问时间，自己安排一份早餐。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 6,
+    "theme": "food"
+  }
+}

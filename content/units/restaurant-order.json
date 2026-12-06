@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-restaurant-order",
+  "type": "teaching",
+  "title": "到餐厅找座，再点一份饭",
+  "description": "和朋友两人到模拟餐厅用餐，先找餐桌，再向男服务员 Leo 开口点餐。四种菜都可选：牛肉、鱼肉和猪肉菜均配米饭，另一种是意大利面。最后为分享所选的一道菜，请求一个碗和一个盘子。",
+  "contextDefaults": {
+    "dish": null
+  },
+  "words": [
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "A table for two, please.",
+      "exampleTranslation": "请给我们安排一张两人餐桌。"
+    },
+    {
+      "id": "word-waiter",
+      "english": "waiter",
+      "translation": "服务员",
+      "example": "Leo is our waiter.",
+      "exampleTranslation": "Leo 是为我们服务的男服务员。"
+    },
+    {
+      "id": "word-order",
+      "english": "order",
+      "translation": "点餐；订购",
+      "example": "I'd like to order, please.",
+      "exampleTranslation": "我想点餐，谢谢。"
+    },
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "Can I see the menu, please?",
+      "exampleTranslation": "可以给我看菜单吗？"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "A table for two, please.",
+      "exampleTranslation": "请给我们安排一张两人餐桌。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A table for two, please.",
+      "exampleTranslation": "请给我们安排一张两人餐桌。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have a table for two, please?",
+      "exampleTranslation": "可以给我们安排一张两人餐桌吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like a table for two, please.",
+      "exampleTranslation": "我想要一张两人餐桌，谢谢。"
+    },
+    {
+      "id": "word-dish",
+      "english": "dish",
+      "translation": "菜肴（一道菜）",
+      "example": "I'd like the beef dish with rice, please.",
+      "exampleTranslation": "我想要配米饭的那道牛肉菜，谢谢。dish 在本课指一道菜肴。"
+    },
+    {
+      "id": "word-beef",
+      "english": "beef",
+      "translation": "牛肉",
+      "example": "I'd like beef with rice, please. Could I have beef with rice, please?",
+      "exampleTranslation": "我想要牛肉配米饭，谢谢。 可以请你给我牛肉配米饭吗？"
+    },
+    {
+      "id": "word-fish",
+      "english": "fish",
+      "translation": "鱼；鱼肉",
+      "example": "I'd like fish with rice, please. Could I have fish with rice, please?",
+      "exampleTranslation": "我想要鱼肉配米饭，谢谢。fish 在这里指鱼肉。 可以请你给我鱼肉配米饭吗？"
+    },
+    {
+      "id": "word-pork",
+      "english": "pork",
+      "translation": "猪肉",
+      "example": "I'd like pork with rice, please. Could I have pork with rice, please?",
+      "exampleTranslation": "我想要猪肉配米饭，谢谢。 可以请你给我猪肉配米饭吗？"
+    },
+    {
+      "id": "word-pasta",
+      "english": "pasta",
+      "translation": "意大利面（食物）",
+      "example": "I'd like pasta, please. Could I have pasta, please?",
+      "exampleTranslation": "我想要意大利面，谢谢。 可以请你给我意大利面吗？"
+    },
+    {
+      "id": "word-rice",
+      "english": "rice",
+      "translation": "米饭；大米",
+      "example": "The beef, fish and pork dishes come with rice.",
+      "exampleTranslation": "本次模拟菜单的牛肉菜、鱼肉菜和猪肉菜都配米饭。"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "Can I have a bowl and a plate, please?",
+      "exampleTranslation": "可以给我一个碗和一个盘子吗？"
+    },
+    {
+      "id": "word-plate",
+      "english": "plate",
+      "translation": "盘子",
+      "example": "A plate holds food.",
+      "exampleTranslation": "盘子用来盛食物。plate 在本课指盘子，dish 指一道菜。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-restaurant-service",
+      "title": "两人找座与礼貌开口",
+      "wordIds": [
+        "word-table",
+        "word-waiter",
+        "word-order",
+        "word-menu",
+        "word-two",
+        "word-please",
+        "word-have",
+        "word-like"
+      ]
+    },
+    {
+      "id": "group-restaurant-dishes",
+      "title": "模拟菜单的四种菜",
+      "wordIds": ["word-dish", "word-beef", "word-fish", "word-pork", "word-pasta", "word-rice"]
+    },
+    {
+      "id": "group-restaurant-tableware",
+      "title": "分享时要一个碗和盘子",
+      "wordIds": ["word-bowl", "word-plate"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "dish",
+      "title": "本次选择的菜",
+      "values": {
+        "beef": "牛肉配米饭",
+        "fish": "鱼肉配米饭",
+        "pork": "猪肉配米饭",
+        "pasta": "意大利面"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-restaurant-order-teach-service",
+      "kind": "teach",
+      "title": "先认识两人找座的词句",
+      "prompt": "你和朋友两人到这家模拟餐厅用餐。先看词卡和完整句子，也可以点朗读。table 是餐桌，two 在找座请求里表示两个人；Leo 是本次为你们服务的男服务员。",
+      "requiresWordIds": [],
+      "groupId": "group-restaurant-service"
+    },
+    {
+      "id": "unit-restaurant-order-find-table",
+      "kind": "recognize",
+      "title": "找到表示餐桌的词",
+      "prompt": "你和朋友想找一张餐桌，Leo 向你们确认两人餐桌。选出表示“餐桌”的词。",
+      "requiresWordIds": ["word-table", "word-waiter", "word-menu", "word-two", "word-please"],
+      "line": "A table for two?",
+      "lineTranslation": "一张两人餐桌吗？",
+      "speaker": "男服务员 Leo",
+      "options": [
+        {
+          "id": "restaurant-find-table",
+          "english": "table",
+          "translation": "餐桌",
+          "wordIds": ["word-table"],
+          "acceptable": true,
+          "feedback": "table 是餐桌。A table for two 是给两个人安排一张餐桌。"
+        },
+        {
+          "id": "restaurant-find-table-waiter",
+          "english": "waiter",
+          "translation": "服务员",
+          "wordIds": ["word-waiter"],
+          "acceptable": false,
+          "feedback": "waiter 是服务员，不是你们要找的餐桌。"
+        },
+        {
+          "id": "restaurant-find-table-menu",
+          "english": "menu",
+          "translation": "菜单",
+          "wordIds": ["word-menu"],
+          "acceptable": false,
+          "feedback": "menu 是菜单，不是餐桌。"
+        }
+      ]
+    },
+    {
+      "id": "unit-restaurant-order-express-table",
+      "kind": "express",
+      "title": "自己请求一张两人餐桌",
+      "prompt": "你和朋友一共两人。向服务员请求一张两人餐桌，可以用词卡里看过的完整句子。",
+      "requiresWordIds": ["word-table", "word-two", "word-have", "word-like", "word-please"],
+      "line": "How many people are there?",
+      "lineTranslation": "一共几个人？",
+      "speaker": "男服务员 Leo",
+      "options": [
+        {
+          "id": "restaurant-request-table",
+          "english": "Can I have a table for two, please?",
+          "translation": "可以给我们安排一张两人餐桌吗？",
+          "wordIds": ["word-table", "word-two", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "你提出了一张两人餐桌的请求。two 说的是两个人。",
+          "accepted": [
+            "A table for two, please.",
+            "I'd like a table for two, please.",
+            "Could we have a table for two, please?",
+            "Can we have a table for two, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-restaurant-order-order-request",
+      "kind": "order",
+      "title": "拼出开口点餐的请求",
+      "prompt": "先用三个词块练开口点餐：我想点餐，谢谢。后面再看本次模拟菜单，选择想要的菜。",
+      "requiresWordIds": ["word-order", "word-like", "word-please"],
+      "tokens": ["I'd like to", "order", "please"],
+      "options": [
+        {
+          "id": "restaurant-request-order",
+          "english": "I'd like to order, please.",
+          "translation": "我想点餐，谢谢。",
+          "wordIds": ["word-order", "word-like", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了开口点餐的请求，还没有选择具体的菜。",
+          "accepted": ["I would like to order, please.", "Can I order, please?", "Could I order, please?"]
+        }
+      ]
+    },
+    {
+      "id": "unit-restaurant-order-find-waiter",
+      "kind": "recognize",
+      "title": "认出为你们服务的人",
+      "prompt": "Leo 是本次为你们服务的男服务员。选出表示他的角色的词。",
+      "requiresWordIds": ["word-waiter", "word-table", "word-menu"],
+      "line": "I'm Leo, your waiter.",
+      "lineTranslation": "我是 Leo，为你们服务的服务员。",
+      "speaker": "男服务员 Leo",
+      "options": [
+        {
+          "id": "restaurant-find-waiter",
+          "english": "waiter",
+          "translation": "服务员",
+          "wordIds": ["word-waiter"],
+          "acceptable": true,
+          "feedback": "waiter 是服务员；这次是男服务员 Leo 为你们服务。"
+        },
+        {
+          "id": "restaurant-find-waiter-table",
+          "english": "table",
+          "translation": "餐桌",
+          "wordIds": ["word-table"],
+          "acceptable": false,
+          "feedback": "table 是餐桌，不是为你们服务的人。"
+        },
+        {
+          "id": "restaurant-find-waiter-menu",
+          "english": "menu",
+          "translation": "菜单",
+          "wordIds": ["word-menu"],
+          "acceptable": false,
+          "feedback": "menu 是菜单，不是服务员。"
+        }
+      ],
+      "clarification": {
+        "english": "Are you our waiter?",
+        "translation": "你是为我们服务的服务员吗？",
+        "reply": "I'm Leo, your waiter.",
+        "replyTranslation": "我是 Leo，为你们服务的服务员。"
+      }
+    },
+    {
+      "id": "unit-restaurant-order-teach-dishes",
+      "kind": "teach",
+      "title": "再看四种可选的菜",
+      "prompt": "这是本次模拟菜单，四种都可选。牛肉、鱼肉和猪肉菜均配米饭，另一种是意大利面。beef、pork、pasta 和本课表示鱼肉的 fish 都作不可数食物名词；一道菜用 a dish。先看对应的完整点餐句子再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-restaurant-dishes"
+    },
+    {
+      "id": "unit-restaurant-order-choose-dish",
+      "kind": "choice",
+      "title": "这次你和朋友想分享哪一道菜",
+      "prompt": "按本页模拟菜单选一道与朋友分享：牛肉配米饭、鱼肉配米饭、猪肉配米饭，或者意大利面。四种选择都可以继续。",
+      "requiresWordIds": [
+        "word-dish",
+        "word-beef",
+        "word-fish",
+        "word-pork",
+        "word-pasta",
+        "word-rice",
+        "word-menu",
+        "word-please"
+      ],
+      "line": "Our menu: beef with rice, fish with rice, pork with rice, or pasta.",
+      "lineTranslation": "本次菜单：牛肉配米饭、鱼肉配米饭、猪肉配米饭，或意大利面。",
+      "speaker": "男服务员 Leo",
+      "options": [
+        {
+          "id": "restaurant-choose-beef",
+          "english": "The beef dish with rice, please.",
+          "translation": "请给我牛肉配米饭。",
+          "wordIds": ["word-dish", "word-beef", "word-rice", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选了牛肉配米饭。下一步按这个实际选择自己说一次。",
+          "effects": {
+            "dish": "beef"
+          }
+        },
+        {
+          "id": "restaurant-choose-fish",
+          "english": "The fish dish with rice, please.",
+          "translation": "请给我鱼肉配米饭。",
+          "wordIds": ["word-dish", "word-fish", "word-rice", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选了鱼肉配米饭。下一步按这个实际选择自己说一次。",
+          "effects": {
+            "dish": "fish"
+          }
+        },
+        {
+          "id": "restaurant-choose-pork",
+          "english": "The pork dish with rice, please.",
+          "translation": "请给我猪肉配米饭。",
+          "wordIds": ["word-dish", "word-pork", "word-rice", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选了猪肉配米饭。下一步按这个实际选择自己说一次。",
+          "effects": {
+            "dish": "pork"
+          }
+        },
+        {
+          "id": "restaurant-choose-pasta",
+          "english": "The pasta dish, please.",
+          "translation": "请给我意大利面。",
+          "wordIds": ["word-dish", "word-pasta", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选了意大利面。下一步按这个实际选择自己说一次。",
+          "effects": {
+            "dish": "pasta"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "Do the beef, fish and pork dishes come with rice?",
+        "translation": "牛肉菜、鱼肉菜和猪肉菜都配米饭吗？",
+        "reply": "Yes. The beef, fish and pork dishes all come with rice.",
+        "replyTranslation": "是的。本次模拟菜单的牛肉菜、鱼肉菜和猪肉菜都配米饭。"
+      }
+    },
+    {
+      "id": "unit-restaurant-order-express-dish",
+      "kind": "express",
+      "title": "自己点刚才选的菜",
+      "prompt": "按照刚才实际选的菜，礼貌地向 Leo 点餐。可以写一句，也可以先说完再自查。",
+      "requiresWordIds": [
+        "word-dish",
+        "word-beef",
+        "word-fish",
+        "word-pork",
+        "word-pasta",
+        "word-rice",
+        "word-like",
+        "word-have",
+        "word-please"
+      ],
+      "speaker": "男服务员 Leo",
+      "cases": [
+        {
+          "when": {
+            "dish": "beef"
+          },
+          "prompt": "你刚才选了牛肉配米饭。用前面词卡里看过的句型，自己提出这个请求。",
+          "line": "You chose beef with rice. Please confirm your order.",
+          "lineTranslation": "你选了牛肉配米饭。请再确认这次点的菜。",
+          "options": [
+            {
+              "id": "restaurant-express-beef",
+              "english": "I'd like beef with rice, please.",
+              "translation": "我想要牛肉配米饭，谢谢。",
+              "wordIds": ["word-beef", "word-rice", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了这次选的牛肉配米饭，和前面的选择一致。",
+              "accepted": [
+                "Could I have beef with rice, please?",
+                "Beef with rice, please.",
+                "I'd like the beef dish with rice, please.",
+                "Can I have beef and rice, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "fish"
+          },
+          "prompt": "你刚才选了鱼肉配米饭。用前面词卡里看过的句型，自己提出这个请求。",
+          "line": "You chose fish with rice. Please confirm your order.",
+          "lineTranslation": "你选了鱼肉配米饭。请再确认这次点的菜。",
+          "options": [
+            {
+              "id": "restaurant-express-fish",
+              "english": "I'd like fish with rice, please.",
+              "translation": "我想要鱼肉配米饭，谢谢。",
+              "wordIds": ["word-fish", "word-rice", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了这次选的鱼肉配米饭，和前面的选择一致。",
+              "accepted": [
+                "Could I have fish with rice, please?",
+                "Fish with rice, please.",
+                "I'd like the fish dish with rice, please.",
+                "Can I have fish and rice, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "pork"
+          },
+          "prompt": "你刚才选了猪肉配米饭。用前面词卡里看过的句型，自己提出这个请求。",
+          "line": "You chose pork with rice. Please confirm your order.",
+          "lineTranslation": "你选了猪肉配米饭。请再确认这次点的菜。",
+          "options": [
+            {
+              "id": "restaurant-express-pork",
+              "english": "I'd like pork with rice, please.",
+              "translation": "我想要猪肉配米饭，谢谢。",
+              "wordIds": ["word-pork", "word-rice", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了这次选的猪肉配米饭，和前面的选择一致。",
+              "accepted": [
+                "Could I have pork with rice, please?",
+                "Pork with rice, please.",
+                "I'd like the pork dish with rice, please.",
+                "Can I have pork and rice, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "pasta"
+          },
+          "prompt": "你刚才选了意大利面。用前面词卡里看过的句型，自己提出这个请求。",
+          "line": "You chose pasta. Please confirm your order.",
+          "lineTranslation": "你选了意大利面。请再确认这次点的菜。",
+          "options": [
+            {
+              "id": "restaurant-express-pasta",
+              "english": "I'd like pasta, please.",
+              "translation": "我想要意大利面，谢谢。",
+              "wordIds": ["word-pasta", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了这次选的意大利面，和前面的选择一致。",
+              "accepted": [
+                "Could I have pasta, please?",
+                "Pasta, please.",
+                "I'd like the pasta dish, please.",
+                "Can I have some pasta, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-restaurant-order-teach-tableware",
+      "kind": "teach",
+      "title": "最后看碗和盘子的请求",
+      "prompt": "你和朋友要分享刚才点的一道菜，现在需要一个碗和一个盘子。bowl 是碗，plate 是盘子；前面的 dish 在本课指菜肴。先看完整请求再拼句。",
+      "requiresWordIds": [],
+      "groupId": "group-restaurant-tableware"
+    },
+    {
+      "id": "unit-restaurant-order-order-tableware",
+      "kind": "order",
+      "title": "拼出一个碗和一个盘子的请求",
+      "prompt": "为了和朋友分享所选的菜，请 Leo 给你一个碗和一个盘子。用六个词块拼出这句礼貌请求。",
+      "requiresWordIds": ["word-bowl", "word-plate", "word-have", "word-please"],
+      "tokens": ["Can I", "have", "a bowl", "and", "a plate", "please?"],
+      "options": [
+        {
+          "id": "restaurant-request-tableware",
+          "english": "Can I have a bowl and a plate, please?",
+          "translation": "可以给我一个碗和一个盘子吗？",
+          "wordIds": ["word-bowl", "word-plate", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "你请求了一个碗和一个盘子，用于和朋友分享这次选的菜。",
+          "accepted": [
+            "Could I have a bowl and a plate, please?",
+            "A bowl and a plate, please.",
+            "Can we have a bowl and a plate, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-restaurant-order-review",
+      "kind": "review",
+      "title": "回顾这次两人用餐的选择",
+      "prompt": "回顾两人找座、开口点餐、实际选的菜和碗盘请求，再选你愿意怎样继续练。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "dish": "beef"
+          },
+          "prompt": "这次你练了两人找座和向男服务员 Leo 开口点餐，选了牛肉配米饭，并为分享这道菜请求一个碗和一个盘子。想换一道菜再练，还是先回看词句？",
+          "options": [
+            {
+              "id": "restaurant-review-transfer",
+              "english": "想再换一道菜练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一道菜再练找座和点餐。"
+            },
+            {
+              "id": "restaurant-review-revisit",
+              "english": "想先回看词卡和完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句。需要时可以重新打开这一组。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "fish"
+          },
+          "prompt": "这次你练了两人找座和向男服务员 Leo 开口点餐，选了鱼肉配米饭，并为分享这道菜请求一个碗和一个盘子。想换一道菜再练，还是先回看词句？",
+          "options": [
+            {
+              "id": "restaurant-review-transfer",
+              "english": "想再换一道菜练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一道菜再练找座和点餐。"
+            },
+            {
+              "id": "restaurant-review-revisit",
+              "english": "想先回看词卡和完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句。需要时可以重新打开这一组。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "pork"
+          },
+          "prompt": "这次你练了两人找座和向男服务员 Leo 开口点餐，选了猪肉配米饭，并为分享这道菜请求一个碗和一个盘子。想换一道菜再练，还是先回看词句？",
+          "options": [
+            {
+              "id": "restaurant-review-transfer",
+              "english": "想再换一道菜练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一道菜再练找座和点餐。"
+            },
+            {
+              "id": "restaurant-review-revisit",
+              "english": "想先回看词卡和完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句。需要时可以重新打开这一组。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "pasta"
+          },
+          "prompt": "这次你练了两人找座和向男服务员 Leo 开口点餐，选了意大利面，并为分享这道菜请求一个碗和一个盘子。想换一道菜再练，还是先回看词句？",
+          "options": [
+            {
+              "id": "restaurant-review-transfer",
+              "english": "想再换一道菜练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一道菜再练找座和点餐。"
+            },
+            {
+              "id": "restaurant-review-revisit",
+              "english": "想先回看词卡和完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句。需要时可以重新打开这一组。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "两人到餐厅用餐，找座选菜，再为分享请求碗和盘子。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 16,
+    "theme": "food"
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lingoquest.local/schema/unit-v1",
+  "title": "LingoQuest complete unit content v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "type",
+    "title",
+    "description",
+    "contextDefaults",
+    "words",
+    "groups",
+    "resultFields",
+    "steps"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,79}$"
+    },
+    "type": {
+      "enum": ["teaching", "application"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "contextDefaults": {
+      "type": "object",
+      "additionalProperties": {
+        "type": ["string", "number", "boolean", "null"]
+      }
+    },
+    "words": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 36,
+      "items": {
+        "$ref": "#/$defs/word"
+      }
+    },
+    "groups": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/group"
+      }
+    },
+    "resultFields": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "title", "values"],
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,79}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          },
+          "values": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            }
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 30,
+      "items": {
+        "$ref": "#/$defs/step"
+      }
+    },
+    "catalogue": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "icon": {
+          "enum": ["cup", "plane", "hello", "book", "compass"]
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "theme": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "pattern": "^[a-z][a-z-]*$"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "word": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "english", "translation", "example", "exampleTranslation"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,79}$"
+        },
+        "english": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "translation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "example": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "exampleTranslation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      }
+    },
+    "group": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "wordIds"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,79}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "wordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "maxItems": 30
+        }
+      }
+    },
+    "option": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "english", "translation", "wordIds", "acceptable", "feedback"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,79}$"
+        },
+        "english": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "translation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "wordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "maxItems": 30
+        },
+        "acceptable": {
+          "type": "boolean"
+        },
+        "feedback": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "accepted": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 30,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          }
+        },
+        "effects": {
+          "type": "object",
+          "additionalProperties": {
+            "type": ["string", "number", "boolean", "null"]
+          }
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "title", "prompt", "requiresWordIds"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,79}$"
+        },
+        "kind": {
+          "enum": ["teach", "recognize", "order", "choice", "express", "review"]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "requiresWordIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,79}$"
+          },
+          "uniqueItems": true,
+          "maxItems": 30
+        },
+        "groupId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,79}$"
+        },
+        "line": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "lineTranslation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "speaker": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "options": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "tokens": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          }
+        },
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["when", "options"],
+            "properties": {
+              "when": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": ["string", "number", "boolean", "null"]
+                }
+              },
+              "prompt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "line": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "lineTranslation": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "options": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 10,
+                "items": {
+                  "$ref": "#/$defs/option"
+                }
+              }
+            }
+          }
+        },
+        "pitfall": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "clarification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["english", "translation", "reply", "replyTranslation"],
+          "properties": {
+            "english": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            },
+            "translation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            },
+            "reply": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            },
+            "replyTranslation": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "teach"
+              }
+            }
+          },
+          "then": {
+            "required": ["groupId"]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "order"
+              }
+            }
+          },
+          "then": {
+            "required": ["tokens", "options"]
+          }
+        }
+      ]
+    }
+  }
+}

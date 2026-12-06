@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-learn-and-play",
+  "type": "teaching",
+  "title": "看图、听歌、学习，再邀请一起玩",
+  "description": "在虚构活动中心区分 look/see/hear 与 talk/write/learn/teach/play；选泳池游泳或公园跑步，再请求教歌曲或邀请一起玩指定游戏。",
+  "contextDefaults": { "sport": null, "practice": null },
+  "words": [
+    {
+      "id": "word-look",
+      "english": "look",
+      "translation": "看；把视线转向",
+      "example": "Look at the map.",
+      "exampleTranslation": "看这张地图。look 指主动把视线转向地图。"
+    },
+    {
+      "id": "word-see",
+      "english": "see",
+      "translation": "看见；看到",
+      "example": "I can see the lake.",
+      "exampleTranslation": "我能看见湖。see 指看到的结果。"
+    },
+    {
+      "id": "word-hear",
+      "english": "hear",
+      "translation": "听见；听到",
+      "example": "I can hear the song.",
+      "exampleTranslation": "我能听见这首歌。hear 指声音进入耳朵，不等于主动倾听的动作。"
+    },
+    {
+      "id": "word-talk",
+      "english": "talk",
+      "translation": "交谈；谈论",
+      "example": "Let's talk about music.",
+      "exampleTranslation": "我们聊聊音乐吧。"
+    },
+    {
+      "id": "word-write",
+      "english": "write",
+      "translation": "写；写下",
+      "example": "I will write my name.",
+      "exampleTranslation": "我会写下我的名字。"
+    },
+    {
+      "id": "word-learn",
+      "english": "learn",
+      "translation": "学；学习",
+      "example": "I want to learn this song.",
+      "exampleTranslation": "我想学这首歌。"
+    },
+    {
+      "id": "word-teach",
+      "english": "teach",
+      "translation": "教；教授",
+      "example": "Can you teach me this song? Could you teach me this song, please? Please teach me this song. Would you teach me this song?",
+      "exampleTranslation": "你能教我这首歌吗？这是请求，尚未给出回复。 可以教我这首歌吗？ 请教我这首歌。 可以教我这首歌吗？"
+    },
+    {
+      "id": "word-play",
+      "english": "play",
+      "translation": "玩；参加（游戏或运动）；演奏",
+      "example": "We can play this game. Can we play this game? Would you play this game with me? Let's play this game together.",
+      "exampleTranslation": "我们可以玩这个游戏。play 在这里是玩游戏。 我们能一起玩这个游戏吗？ 你愿意和我一起玩这个游戏吗？ 我们一起玩这个游戏吧。"
+    },
+    {
+      "id": "word-swim",
+      "english": "swim",
+      "translation": "游泳",
+      "example": "I want to swim in the pool. I would like to swim in the pool. I'd like to swim in the pool.",
+      "exampleTranslation": "我想在泳池游泳。 我想在泳池游泳。 我想在泳池游泳。"
+    },
+    {
+      "id": "word-run",
+      "english": "run",
+      "translation": "跑；跑步",
+      "example": "I want to run in the park. I would like to run in the park. I'd like to run in the park.",
+      "exampleTranslation": "我想在公园跑步。 我想在公园跑步。 我想在公园跑步。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "Look at the map. I can see the lake.",
+      "exampleTranslation": "看地图。我能看见湖。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "Look at the map. I can see the lake.",
+      "exampleTranslation": "看地图。我能看见湖。"
+    },
+    {
+      "id": "word-lake",
+      "english": "lake",
+      "translation": "湖",
+      "example": "Look at the map. I can see the lake.",
+      "exampleTranslation": "看地图。我能看见湖。"
+    },
+    {
+      "id": "word-song",
+      "english": "song",
+      "translation": "歌曲；歌",
+      "example": "I can hear the song.",
+      "exampleTranslation": "我能听见歌曲。"
+    },
+    {
+      "id": "word-music",
+      "english": "music",
+      "translation": "音乐",
+      "example": "I can hear the song. Let's talk about music.",
+      "exampleTranslation": "我能听见歌曲。我们聊聊音乐吧。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "I will write my name.",
+      "exampleTranslation": "我会写下我的名字。"
+    },
+    {
+      "id": "word-game",
+      "english": "game",
+      "translation": "游戏；比赛",
+      "example": "Can you teach me this song? We can play this game.",
+      "exampleTranslation": "你能教我这首歌吗？我们可以玩这个游戏。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I want to run in the park.",
+      "exampleTranslation": "我想在公园跑步。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "learn-and-play-group-set-1",
+      "title": "看与看见，听见与交谈",
+      "wordIds": ["word-look", "word-see", "word-hear", "word-talk", "word-write", "word-learn"]
+    },
+    {
+      "id": "learn-and-play-group-set-2",
+      "title": "写名字、学歌曲、请求人教",
+      "wordIds": ["word-teach", "word-play", "word-swim", "word-run", "word-i", "word-map"]
+    },
+    {
+      "id": "learn-and-play-group-set-3",
+      "title": "玩游戏与运动意愿",
+      "wordIds": ["word-lake", "word-song", "word-music", "word-name", "word-game", "word-park"]
+    }
+  ],
+  "resultFields": [
+    { "key": "sport", "title": "选想做的运动", "values": { "swim": "想在泳池游泳", "run": "想在公园跑步" } },
+    {
+      "key": "practice",
+      "title": "选学习请求或游戏邀请",
+      "values": { "song": "请求朋友教指定歌曲", "game": "邀请一起玩指定游戏" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-learn-and-play-teach-set-1",
+      "kind": "teach",
+      "title": "看与看见，听见与交谈",
+      "prompt": "look at 是主动看，see 是看到，hear 是听到。本课可看地图上的湖、听到活动中心歌曲，再 talk about music。完整句型分别呈现。",
+      "requiresWordIds": [],
+      "groupId": "learn-and-play-group-set-1"
+    },
+    {
+      "id": "unit-learn-and-play-teach-set-2",
+      "kind": "teach",
+      "title": "写名字、学歌曲、请求人教",
+      "prompt": "write 是写，learn 是自己学习，teach 是教别人。Can you teach me this song? 是请求，不表示对方已经教完。",
+      "requiresWordIds": [],
+      "groupId": "learn-and-play-group-set-2"
+    },
+    {
+      "id": "unit-learn-and-play-teach-set-3",
+      "kind": "teach",
+      "title": "玩游戏与运动意愿",
+      "prompt": "play this game 指活动卡上的指定游戏；swim in the pool 与 run in the park 保留具体活动和地点。后面是计划与邀请，不是活动完成。",
+      "requiresWordIds": [],
+      "groupId": "learn-and-play-group-set-3"
+    },
+    {
+      "id": "unit-learn-and-play-recognize-look-see",
+      "kind": "recognize",
+      "title": "分清主动看与看见",
+      "prompt": "朋友让你看地图，接着说自己看见地图上的湖。",
+      "requiresWordIds": [
+        "word-look",
+        "word-see",
+        "word-map",
+        "word-i",
+        "word-lake",
+        "word-hear",
+        "word-song"
+      ],
+      "speaker": "朋友",
+      "line": "Look at the map. I can see the lake.",
+      "lineTranslation": "看地图。我能看见湖。",
+      "options": [
+        {
+          "id": "learn-and-play-recognize-look-see-right",
+          "english": "Look at the map. I can see the lake.",
+          "translation": "看地图。我能看见湖。",
+          "wordIds": ["word-look", "word-see", "word-map", "word-i", "word-lake"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "learn-and-play-recognize-look-see-other",
+          "english": "I can hear the song.",
+          "translation": "我能听见歌曲。",
+          "wordIds": ["word-i", "word-hear", "word-song"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-recognize-hear-talk",
+      "kind": "recognize",
+      "title": "听见歌，再聊音乐",
+      "prompt": "人物能听见歌曲，并邀请谈论音乐。",
+      "requiresWordIds": [
+        "word-i",
+        "word-hear",
+        "word-talk",
+        "word-song",
+        "word-music",
+        "word-write",
+        "word-name"
+      ],
+      "speaker": "虚构角色",
+      "line": "I can hear the song. Let's talk about music.",
+      "lineTranslation": "我能听见歌曲。我们聊聊音乐吧。",
+      "options": [
+        {
+          "id": "learn-and-play-recognize-hear-talk-right",
+          "english": "I can hear the song. Let's talk about music.",
+          "translation": "我能听见歌曲。我们聊聊音乐吧。",
+          "wordIds": ["word-i", "word-hear", "word-talk", "word-song", "word-music"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "learn-and-play-recognize-hear-talk-other",
+          "english": "I will write my name.",
+          "translation": "我会写下我的名字。",
+          "wordIds": ["word-i", "word-write", "word-name"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-recognize-write-learn",
+      "kind": "recognize",
+      "title": "写名字与学歌曲",
+      "prompt": "人物计划写名字，还想学指定的歌。",
+      "requiresWordIds": [
+        "word-i",
+        "word-write",
+        "word-learn",
+        "word-name",
+        "word-song",
+        "word-run",
+        "word-park"
+      ],
+      "speaker": "虚构角色",
+      "line": "I will write my name. I want to learn this song.",
+      "lineTranslation": "我会写下我的名字。我想学这首歌。",
+      "options": [
+        {
+          "id": "learn-and-play-recognize-write-learn-right",
+          "english": "I will write my name. I want to learn this song.",
+          "translation": "我会写下我的名字。我想学这首歌。",
+          "wordIds": ["word-i", "word-write", "word-learn", "word-name", "word-song"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "learn-and-play-recognize-write-learn-other",
+          "english": "I want to run in the park.",
+          "translation": "我想在公园跑步。",
+          "wordIds": ["word-i", "word-run", "word-park"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-recognize-teach-play",
+      "kind": "recognize",
+      "title": "请别人教与一起玩",
+      "prompt": "人物提出教歌请求，再说明可以玩指定游戏。",
+      "requiresWordIds": ["word-teach", "word-play", "word-song", "word-game", "word-i", "word-learn"],
+      "speaker": "虚构角色",
+      "line": "Can you teach me this song? We can play this game.",
+      "lineTranslation": "你能教我这首歌吗？我们可以玩这个游戏。",
+      "options": [
+        {
+          "id": "learn-and-play-recognize-teach-play-right",
+          "english": "Can you teach me this song? We can play this game.",
+          "translation": "你能教我这首歌吗？我们可以玩这个游戏。",
+          "wordIds": ["word-teach", "word-play", "word-song", "word-game"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "learn-and-play-recognize-teach-play-other",
+          "english": "I want to learn this song.",
+          "translation": "我想学这首歌。",
+          "wordIds": ["word-i", "word-learn", "word-song"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-recognize-swim-run",
+      "kind": "recognize",
+      "title": "两项运动和各自地点",
+      "prompt": "游泳在泳池，跑步在公园；保留活动地点。",
+      "requiresWordIds": ["word-i", "word-swim", "word-run", "word-park", "word-play", "word-game"],
+      "speaker": "虚构角色",
+      "line": "I want to swim in the pool. I want to run in the park.",
+      "lineTranslation": "我想在泳池游泳。我想在公园跑步。",
+      "options": [
+        {
+          "id": "learn-and-play-recognize-swim-run-right",
+          "english": "I want to swim in the pool. I want to run in the park.",
+          "translation": "我想在泳池游泳。我想在公园跑步。",
+          "wordIds": ["word-i", "word-swim", "word-run", "word-park"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "learn-and-play-recognize-swim-run-other",
+          "english": "We can play this game.",
+          "translation": "我们可以玩这个游戏。",
+          "wordIds": ["word-play", "word-game"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-order-teach",
+      "kind": "order",
+      "title": "拼出请人教这首歌",
+      "prompt": "只提出教歌请求，不假定已获答复。",
+      "requiresWordIds": ["word-teach", "word-song"],
+      "speaker": "你",
+      "tokens": ["Can", "you", "teach", "me", "this", "song?"],
+      "options": [
+        {
+          "id": "learn-and-play-order-teach-right",
+          "english": "Can you teach me this song?",
+          "translation": "你能教我这首歌吗？",
+          "wordIds": ["word-teach", "word-song"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-choose-sport",
+      "kind": "choice",
+      "title": "选想做的运动",
+      "prompt": "本课运动卡可选泳池游泳或公园跑步。",
+      "requiresWordIds": ["word-i", "word-swim", "word-run", "word-park"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "learn-and-play-choose-sport-swim",
+          "english": "I would like to swim in the pool.",
+          "translation": "我想在泳池游泳。",
+          "wordIds": ["word-i", "word-swim"],
+          "acceptable": true,
+          "feedback": "你选择了想在泳池游泳，后面会沿用这个选择。",
+          "effects": { "sport": "swim" }
+        },
+        {
+          "id": "learn-and-play-choose-sport-run",
+          "english": "I would like to run in the park.",
+          "translation": "我想在公园跑步。",
+          "wordIds": ["word-i", "word-run", "word-park"],
+          "acceptable": true,
+          "feedback": "你选择了想在公园跑步，后面会沿用这个选择。",
+          "effects": { "sport": "run" }
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-express-sport",
+      "kind": "express",
+      "title": "说清运动和地点",
+      "prompt": "沿用所选运动及其地点。",
+      "requiresWordIds": ["word-i", "word-swim", "word-run", "word-park"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "sport": "swim" },
+          "options": [
+            {
+              "id": "learn-and-play-sport-swim",
+              "english": "I would like to swim in the pool.",
+              "translation": "我想在泳池游泳。",
+              "wordIds": ["word-i", "word-swim"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I would like to swim in the pool.",
+                "I'd like to swim in the pool.",
+                "I want to swim in the pool."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "run" },
+          "options": [
+            {
+              "id": "learn-and-play-sport-run",
+              "english": "I would like to run in the park.",
+              "translation": "我想在公园跑步。",
+              "wordIds": ["word-i", "word-run", "word-park"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I would like to run in the park.",
+                "I'd like to run in the park.",
+                "I want to run in the park."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-choose-practice",
+      "kind": "choice",
+      "title": "选学习请求或游戏邀请",
+      "prompt": "可请朋友教这首歌，或邀请一起玩这张卡上的游戏。",
+      "requiresWordIds": ["word-teach", "word-song", "word-play", "word-game"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "learn-and-play-choose-practice-song",
+          "english": "Can you teach me this song?",
+          "translation": "你能教我这首歌吗？",
+          "wordIds": ["word-teach", "word-song"],
+          "acceptable": true,
+          "feedback": "你选择了请求朋友教指定歌曲，后面会沿用这个选择。",
+          "effects": { "practice": "song" }
+        },
+        {
+          "id": "learn-and-play-choose-practice-game",
+          "english": "Can we play this game?",
+          "translation": "我们能一起玩这个游戏吗？",
+          "wordIds": ["word-play", "word-game"],
+          "acceptable": true,
+          "feedback": "你选择了邀请一起玩指定游戏，后面会沿用这个选择。",
+          "effects": { "practice": "game" }
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-express-practice",
+      "kind": "express",
+      "title": "把请求或邀请说清楚",
+      "prompt": "保留指定歌曲或指定游戏，不推断对方已经答应。",
+      "requiresWordIds": ["word-teach", "word-song", "word-play", "word-game"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "practice": "song" },
+          "options": [
+            {
+              "id": "learn-and-play-practice-song",
+              "english": "Could you teach me this song, please?",
+              "translation": "可以教我这首歌吗？",
+              "wordIds": ["word-teach", "word-song"],
+              "acceptable": true,
+              "feedback": "你提出了教歌请求，尚无同意或教学完成回复。",
+              "accepted": [
+                "Could you teach me this song, please?",
+                "Please teach me this song.",
+                "Would you teach me this song?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game" },
+          "options": [
+            {
+              "id": "learn-and-play-practice-game",
+              "english": "Can we play this game?",
+              "translation": "我们能一起玩这个游戏吗？",
+              "wordIds": ["word-play", "word-game"],
+              "acceptable": true,
+              "feedback": "你提出了指定游戏邀请，尚无同意或游戏完成回复。",
+              "accepted": [
+                "Can we play this game?",
+                "Would you play this game with me?",
+                "Let's play this game together."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-learn-and-play-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "sport": "swim", "practice": "song" },
+          "prompt": "这次你想在泳池游泳，又请求朋友教指定歌曲；运动、学习与游戏都没有完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "learn-and-play-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "learn-and-play-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "swim", "practice": "game" },
+          "prompt": "这次你想在泳池游泳，又邀请一起玩指定游戏；运动、学习与游戏都没有完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "learn-and-play-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "learn-and-play-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "run", "practice": "song" },
+          "prompt": "这次你想在公园跑步，又请求朋友教指定歌曲；运动、学习与游戏都没有完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "learn-and-play-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "learn-and-play-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "run", "practice": "game" },
+          "prompt": "这次你想在公园跑步，又邀请一起玩指定游戏；运动、学习与游戏都没有完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "learn-and-play-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "learn-and-play-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构活动中心区分 look/see/hear 与 talk/write/learn/teach/play；选泳池游泳或公园跑步，再请求教歌曲或邀请一起玩指定游戏。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 57,
+    "theme": "leisure"
+  }
+}

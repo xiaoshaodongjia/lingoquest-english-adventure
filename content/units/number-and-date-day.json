@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-number-and-date-day",
+  "type": "application",
+  "title": "综合：选团体票月份、数量和纸质资料",
+  "description": "按虚构2027年服务卡，选六月或七月、十三或十四张票，再选四十元地图或五十元指南；最后完整提出请求并读给定资料价格。",
+  "contextDefaults": { "month": null, "tickets": null, "item": null },
+  "words": [
+    {
+      "id": "word-thirteen",
+      "english": "thirteen",
+      "translation": "十三",
+      "example": "I would like thirteen tickets.",
+      "exampleTranslation": "我想要十三张票。"
+    },
+    {
+      "id": "word-fourteen",
+      "english": "fourteen",
+      "translation": "十四",
+      "example": "I would like fourteen tickets.",
+      "exampleTranslation": "我想要十四张票。"
+    },
+    {
+      "id": "word-forty",
+      "english": "forty",
+      "translation": "四十",
+      "example": "The map costs forty yuan. The guide costs fifty yuan.",
+      "exampleTranslation": "地图价四十元，指南价五十元。"
+    },
+    {
+      "id": "word-fifty",
+      "english": "fifty",
+      "translation": "五十",
+      "example": "The map costs forty yuan. The guide costs fifty yuan.",
+      "exampleTranslation": "地图价四十元，指南价五十元。"
+    },
+    {
+      "id": "word-hundred",
+      "english": "hundred",
+      "translation": "百；一百",
+      "example": "There are one hundred maps and one thousand guides.",
+      "exampleTranslation": "有一百张地图和一千份指南。"
+    },
+    {
+      "id": "word-thousand",
+      "english": "thousand",
+      "translation": "千；一千",
+      "example": "There are one hundred maps and one thousand guides.",
+      "exampleTranslation": "有一百张地图和一千份指南。"
+    },
+    {
+      "id": "word-january",
+      "english": "January",
+      "translation": "一月",
+      "example": "The calendar has a January 2027 page.",
+      "exampleTranslation": "本课服务台的日历有2027年一月页。"
+    },
+    {
+      "id": "word-february",
+      "english": "February",
+      "translation": "二月",
+      "example": "The calendar has a February 2027 page.",
+      "exampleTranslation": "本课服务台的日历有2027年二月页。"
+    },
+    {
+      "id": "word-june",
+      "english": "June",
+      "translation": "六月",
+      "example": "I would like thirteen tickets for June 2027. I would like the map. The map costs forty yuan. Could I have thirteen tickets for June 2027, please? I would like the map, too. The price of the map is forty yuan. I would like the map, please. I would also like thirteen tickets for June 2027. The map costs forty yuan. I would like thirteen tickets for June 2027. I would like the guide. The guide costs fifty yuan. Could I have thirteen tickets for June 2027, please? I would like the guide, too. The price of the guide is fifty yuan. I would like the guide, please. I would also like thirteen tickets for June 2027. The guide costs fifty yuan. I would like fourteen tickets for June 2027. I would like the map. The map costs forty yuan. Could I have fourteen tickets for June 2027, please? I would like the map, too. The price of the map is forty yuan. I would like the map, please. I would also like fourteen tickets for June 2027. The map costs forty yuan. I would like fourteen tickets for June 2027. I would like the guide. The guide costs fifty yuan. Could I have fourteen tickets for June 2027, please? I would like the guide, too. The price of the guide is fifty yuan. I would like the guide, please. I would also like fourteen tickets for June 2027. The guide costs fifty yuan.",
+      "exampleTranslation": "我想要2027年六月的十三张票，并请求地图。地图价四十元。 我想要2027年六月的十三张票，并请求地图。地图价四十元。 我想要2027年六月的十三张票，并请求地图。地图价四十元。 我想要2027年六月的十三张票，并请求纸质指南。指南价五十元。 我想要2027年六月的十三张票，并请求纸质指南。指南价五十元。 我想要2027年六月的十三张票，并请求纸质指南。指南价五十元。 我想要2027年六月的十四张票，并请求地图。地图价四十元。 我想要2027年六月的十四张票，并请求地图。地图价四十元。 我想要2027年六月的十四张票，并请求地图。地图价四十元。 我想要2027年六月的十四张票，并请求纸质指南。指南价五十元。 我想要2027年六月的十四张票，并请求纸质指南。指南价五十元。 我想要2027年六月的十四张票，并请求纸质指南。指南价五十元。"
+    },
+    {
+      "id": "word-july",
+      "english": "July",
+      "translation": "七月",
+      "example": "I would like thirteen tickets for July 2027. I would like the map. The map costs forty yuan. Could I have thirteen tickets for July 2027, please? I would like the map, too. The price of the map is forty yuan. I would like the map, please. I would also like thirteen tickets for July 2027. The map costs forty yuan. I would like thirteen tickets for July 2027. I would like the guide. The guide costs fifty yuan. Could I have thirteen tickets for July 2027, please? I would like the guide, too. The price of the guide is fifty yuan. I would like the guide, please. I would also like thirteen tickets for July 2027. The guide costs fifty yuan. I would like fourteen tickets for July 2027. I would like the map. The map costs forty yuan. Could I have fourteen tickets for July 2027, please? I would like the map, too. The price of the map is forty yuan. I would like the map, please. I would also like fourteen tickets for July 2027. The map costs forty yuan. I would like fourteen tickets for July 2027. I would like the guide. The guide costs fifty yuan. Could I have fourteen tickets for July 2027, please? I would like the guide, too. The price of the guide is fifty yuan. I would like the guide, please. I would also like fourteen tickets for July 2027. The guide costs fifty yuan.",
+      "exampleTranslation": "我想要2027年七月的十三张票，并请求地图。地图价四十元。 我想要2027年七月的十三张票，并请求地图。地图价四十元。 我想要2027年七月的十三张票，并请求地图。地图价四十元。 我想要2027年七月的十三张票，并请求纸质指南。指南价五十元。 我想要2027年七月的十三张票，并请求纸质指南。指南价五十元。 我想要2027年七月的十三张票，并请求纸质指南。指南价五十元。 我想要2027年七月的十四张票，并请求地图。地图价四十元。 我想要2027年七月的十四张票，并请求地图。地图价四十元。 我想要2027年七月的十四张票，并请求地图。地图价四十元。 我想要2027年七月的十四张票，并请求纸质指南。指南价五十元。 我想要2027年七月的十四张票，并请求纸质指南。指南价五十元。 我想要2027年七月的十四张票，并请求纸质指南。指南价五十元。"
+    },
+    {
+      "id": "word-october",
+      "english": "October",
+      "translation": "十月",
+      "example": "The calendar has an October 2027 page.",
+      "exampleTranslation": "本课服务台的日历有2027年十月页。"
+    },
+    {
+      "id": "word-november",
+      "english": "November",
+      "translation": "十一月",
+      "example": "The calendar has a November 2027 page.",
+      "exampleTranslation": "本课服务台的日历有2027年十一月页。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like tickets for June 2027.",
+      "exampleTranslation": "我想要2027年六月的票。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "I would like tickets for June 2027.",
+      "exampleTranslation": "我想要2027年六月的票。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "There are one hundred maps and one thousand guides.",
+      "exampleTranslation": "有一百张地图和一千份指南。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "There are one hundred maps and one thousand guides.",
+      "exampleTranslation": "有一百张地图和一千份指南。"
+    },
+    {
+      "id": "word-cost",
+      "english": "cost",
+      "translation": "花费；价钱为",
+      "example": "The map costs forty yuan. The guide costs fifty yuan.",
+      "exampleTranslation": "地图价四十元，指南价五十元。"
+    },
+    {
+      "id": "word-price",
+      "english": "price",
+      "translation": "价格",
+      "example": "Could I have thirteen tickets for June 2027, please? I would like the map, too. The price of the map is forty yuan.",
+      "exampleTranslation": "我想要2027年六月的十三张票，并请求地图。地图价四十元。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "number-and-date-day-group-set-1",
+      "title": "日期和票包全部来自虚构卡",
+      "wordIds": [
+        "word-thirteen",
+        "word-fourteen",
+        "word-forty",
+        "word-fifty",
+        "word-hundred",
+        "word-thousand"
+      ]
+    },
+    {
+      "id": "number-and-date-day-group-set-2",
+      "title": "纸质资料的库存与价目",
+      "wordIds": ["word-january", "word-february", "word-june", "word-july", "word-october", "word-november"]
+    },
+    {
+      "id": "number-and-date-day-group-set-3",
+      "title": "先读三项选择的完整请求",
+      "wordIds": ["word-i", "word-ticket", "word-map", "word-guide", "word-cost", "word-price"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "month",
+      "title": "选票包用于哪个月份",
+      "values": { "june": "请求2027年六月的票", "july": "请求2027年七月的票" }
+    },
+    {
+      "key": "tickets",
+      "title": "选团体票包数量",
+      "values": { "thirteen": "请求十三张票", "fourteen": "请求十四张票" }
+    },
+    {
+      "key": "item",
+      "title": "选附带请求的资料",
+      "values": { "map": "请求四十元地图", "guide": "请求五十元纸质指南" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-number-and-date-day-teach-set-1",
+      "kind": "teach",
+      "title": "日期和票包全部来自虚构卡",
+      "prompt": "本课服务卡为2027年六月与七月，两月都可提出十三张或十四张的团体票请求，两种票包都有模拟库存。月份和数量由卡给定，不推真实景点政策。",
+      "requiresWordIds": [],
+      "groupId": "number-and-date-day-group-set-1"
+    },
+    {
+      "id": "unit-number-and-date-day-teach-set-2",
+      "kind": "teach",
+      "title": "纸质资料的库存与价目",
+      "prompt": "模拟库存有一百张地图、一千份指南。地图标价四十元，指南五十元。票包的收费未在本课给出，只报告所选纸质资料价格，不计算总和。",
+      "requiresWordIds": [],
+      "groupId": "number-and-date-day-group-set-2"
+    },
+    {
+      "id": "unit-number-and-date-day-teach-set-3",
+      "kind": "teach",
+      "title": "先读三项选择的完整请求",
+      "prompt": "最终说法保留2027年、月份、票数和资料种类；所有表达只是请求与价目读取，没有给票、给图或付款完成回复。",
+      "requiresWordIds": [],
+      "groupId": "number-and-date-day-group-set-3"
+    },
+    {
+      "id": "unit-number-and-date-day-recognize-stock",
+      "kind": "recognize",
+      "title": "复习百与千的库存卡",
+      "prompt": "本课库存100张地图、1,000份指南，数量已给定。",
+      "requiresWordIds": ["word-hundred", "word-thousand", "word-map", "word-guide"],
+      "speaker": "情境卡",
+      "line": "There are one hundred maps and one thousand guides.",
+      "lineTranslation": "有一百张地图和一千份指南。",
+      "options": [
+        {
+          "id": "number-and-date-day-recognize-stock-right",
+          "english": "There are one hundred maps and one thousand guides.",
+          "translation": "有一百张地图和一千份指南。",
+          "wordIds": ["word-hundred", "word-thousand", "word-map", "word-guide"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "number-and-date-day-recognize-stock-other",
+          "english": "There are one thousand maps and one hundred guides.",
+          "translation": "有一千张地图和一百份指南。",
+          "wordIds": ["word-thousand", "word-hundred", "word-map", "word-guide"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-number-and-date-day-recognize-price",
+      "kind": "recognize",
+      "title": "复习对应的资料价格",
+      "prompt": "地图四十元、指南五十元。",
+      "requiresWordIds": ["word-map", "word-cost", "word-forty", "word-guide", "word-fifty"],
+      "speaker": "情境卡",
+      "line": "The map costs forty yuan. The guide costs fifty yuan.",
+      "lineTranslation": "地图价四十元，指南价五十元。",
+      "options": [
+        {
+          "id": "number-and-date-day-recognize-price-right",
+          "english": "The map costs forty yuan. The guide costs fifty yuan.",
+          "translation": "地图价四十元，指南价五十元。",
+          "wordIds": ["word-map", "word-cost", "word-forty", "word-guide", "word-fifty"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "number-and-date-day-recognize-price-other",
+          "english": "The map costs fifty yuan. The guide costs forty yuan.",
+          "translation": "地图价五十元，指南价四十元。",
+          "wordIds": ["word-map", "word-cost", "word-fifty", "word-guide", "word-forty"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-number-and-date-day-choose-month",
+      "kind": "choice",
+      "title": "选票包用于哪个月份",
+      "prompt": "两月都可提出模拟请求，保留2027年。",
+      "requiresWordIds": ["word-i", "word-ticket", "word-june", "word-july"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "number-and-date-day-choose-month-june",
+          "english": "I would like tickets for June 2027.",
+          "translation": "我想要2027年六月的票。",
+          "wordIds": ["word-i", "word-ticket", "word-june"],
+          "acceptable": true,
+          "feedback": "你选择了请求2027年六月的票，后面会沿用这个选择。",
+          "effects": { "month": "june" }
+        },
+        {
+          "id": "number-and-date-day-choose-month-july",
+          "english": "I would like tickets for July 2027.",
+          "translation": "我想要2027年七月的票。",
+          "wordIds": ["word-i", "word-ticket", "word-july"],
+          "acceptable": true,
+          "feedback": "你选择了请求2027年七月的票，后面会沿用这个选择。",
+          "effects": { "month": "july" }
+        }
+      ]
+    },
+    {
+      "id": "unit-number-and-date-day-choose-tickets",
+      "kind": "choice",
+      "title": "选团体票包数量",
+      "prompt": "两个模拟数量都可请求。",
+      "requiresWordIds": ["word-i", "word-thirteen", "word-ticket", "word-fourteen"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "number-and-date-day-choose-tickets-thirteen",
+          "english": "I would like thirteen tickets.",
+          "translation": "我想要十三张票。",
+          "wordIds": ["word-i", "word-thirteen", "word-ticket"],
+          "acceptable": true,
+          "feedback": "你选择了请求十三张票，后面会沿用这个选择。",
+          "effects": { "tickets": "thirteen" }
+        },
+        {
+          "id": "number-and-date-day-choose-tickets-fourteen",
+          "english": "I would like fourteen tickets.",
+          "translation": "我想要十四张票。",
+          "wordIds": ["word-i", "word-fourteen", "word-ticket"],
+          "acceptable": true,
+          "feedback": "你选择了请求十四张票，后面会沿用这个选择。",
+          "effects": { "tickets": "fourteen" }
+        }
+      ]
+    },
+    {
+      "id": "unit-number-and-date-day-choose-item",
+      "kind": "choice",
+      "title": "选附带请求的资料",
+      "prompt": "地图和纸质指南都有模拟库存，价格分别四十元和五十元。",
+      "requiresWordIds": ["word-i", "word-map", "word-guide"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "number-and-date-day-choose-item-map",
+          "english": "I would like the map.",
+          "translation": "我想要地图。",
+          "wordIds": ["word-i", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了请求四十元地图，后面会沿用这个选择。",
+          "effects": { "item": "map" }
+        },
+        {
+          "id": "number-and-date-day-choose-item-guide",
+          "english": "I would like the guide.",
+          "translation": "我想要纸质指南。",
+          "wordIds": ["word-i", "word-guide"],
+          "acceptable": true,
+          "feedback": "你选择了请求五十元纸质指南，后面会沿用这个选择。",
+          "effects": { "item": "guide" }
+        }
+      ]
+    },
+    {
+      "id": "unit-number-and-date-day-order-count",
+      "kind": "order",
+      "title": "复习十三张票的完整请求",
+      "prompt": "固定句型复习不覆盖实际选择的票数。",
+      "requiresWordIds": ["word-i", "word-thirteen", "word-ticket"],
+      "speaker": "你",
+      "tokens": ["I", "would", "like", "thirteen", "tickets."],
+      "options": [
+        {
+          "id": "number-and-date-day-order-count-right",
+          "english": "I would like thirteen tickets.",
+          "translation": "我想要十三张票。",
+          "wordIds": ["word-i", "word-thirteen", "word-ticket"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-number-and-date-day-express-final",
+      "kind": "express",
+      "title": "保留月份、票数、资料和所列价格",
+      "prompt": "把三项实际选择组成完整请求，只报告卡上的资料价格。",
+      "requiresWordIds": [
+        "word-i",
+        "word-thirteen",
+        "word-ticket",
+        "word-june",
+        "word-map",
+        "word-cost",
+        "word-forty",
+        "word-guide",
+        "word-fifty",
+        "word-fourteen",
+        "word-july"
+      ],
+      "speaker": "模拟服务台接待员",
+      "cases": [
+        {
+          "when": { "month": "june", "tickets": "thirteen", "item": "map" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-june-thirteen-map",
+              "english": "I would like thirteen tickets for June 2027. I would like the map. The map costs forty yuan.",
+              "translation": "我想要2027年六月的十三张票，并请求地图。地图价四十元。",
+              "wordIds": [
+                "word-i",
+                "word-thirteen",
+                "word-ticket",
+                "word-june",
+                "word-map",
+                "word-cost",
+                "word-forty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like thirteen tickets for June 2027. I would like the map. The map costs forty yuan.",
+                "Could I have thirteen tickets for June 2027, please? I would like the map, too. The price of the map is forty yuan.",
+                "I would like the map, please. I would also like thirteen tickets for June 2027. The map costs forty yuan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "month": "june", "tickets": "thirteen", "item": "guide" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-june-thirteen-guide",
+              "english": "I would like thirteen tickets for June 2027. I would like the guide. The guide costs fifty yuan.",
+              "translation": "我想要2027年六月的十三张票，并请求纸质指南。指南价五十元。",
+              "wordIds": [
+                "word-i",
+                "word-thirteen",
+                "word-ticket",
+                "word-june",
+                "word-guide",
+                "word-cost",
+                "word-fifty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like thirteen tickets for June 2027. I would like the guide. The guide costs fifty yuan.",
+                "Could I have thirteen tickets for June 2027, please? I would like the guide, too. The price of the guide is fifty yuan.",
+                "I would like the guide, please. I would also like thirteen tickets for June 2027. The guide costs fifty yuan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "month": "june", "tickets": "fourteen", "item": "map" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-june-fourteen-map",
+              "english": "I would like fourteen tickets for June 2027. I would like the map. The map costs forty yuan.",
+              "translation": "我想要2027年六月的十四张票，并请求地图。地图价四十元。",
+              "wordIds": [
+                "word-i",
+                "word-fourteen",
+                "word-ticket",
+                "word-june",
+                "word-map",
+                "word-cost",
+                "word-forty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like fourteen tickets for June 2027. I would like the map. The map costs forty yuan.",
+                "Could I have fourteen tickets for June 2027, please? I would like the map, too. The price of the map is forty yuan.",
+                "I would like the map, please. I would also like fourteen tickets for June 2027. The map costs forty yuan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "month": "june", "tickets": "fourteen", "item": "guide" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-june-fourteen-guide",
+              "english": "I would like fourteen tickets for June 2027. I would like the guide. The guide costs fifty yuan.",
+              "translation": "我想要2027年六月的十四张票，并请求纸质指南。指南价五十元。",
+              "wordIds": [
+                "word-i",
+                "word-fourteen",
+                "word-ticket",
+                "word-june",
+                "word-guide",
+                "word-cost",
+                "word-fifty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like fourteen tickets for June 2027. I would like the guide. The guide costs fifty yuan.",
+                "Could I have fourteen tickets for June 2027, please? I would like the guide, too. The price of the guide is fifty yuan.",
+                "I would like the guide, please. I would also like fourteen tickets for June 2027. The guide costs fifty yuan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "thirteen", "item": "map" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-july-thirteen-map",
+              "english": "I would like thirteen tickets for July 2027. I would like the map. The map costs forty yuan.",
+              "translation": "我想要2027年七月的十三张票，并请求地图。地图价四十元。",
+              "wordIds": [
+                "word-i",
+                "word-thirteen",
+                "word-ticket",
+                "word-july",
+                "word-map",
+                "word-cost",
+                "word-forty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like thirteen tickets for July 2027. I would like the map. The map costs forty yuan.",
+                "Could I have thirteen tickets for July 2027, please? I would like the map, too. The price of the map is forty yuan.",
+                "I would like the map, please. I would also like thirteen tickets for July 2027. The map costs forty yuan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "thirteen", "item": "guide" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-july-thirteen-guide",
+              "english": "I would like thirteen tickets for July 2027. I would like the guide. The guide costs fifty yuan.",
+              "translation": "我想要2027年七月的十三张票，并请求纸质指南。指南价五十元。",
+              "wordIds": [
+                "word-i",
+                "word-thirteen",
+                "word-ticket",
+                "word-july",
+                "word-guide",
+                "word-cost",
+                "word-fifty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like thirteen tickets for July 2027. I would like the guide. The guide costs fifty yuan.",
+                "Could I have thirteen tickets for July 2027, please? I would like the guide, too. The price of the guide is fifty yuan.",
+                "I would like the guide, please. I would also like thirteen tickets for July 2027. The guide costs fifty yuan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "fourteen", "item": "map" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-july-fourteen-map",
+              "english": "I would like fourteen tickets for July 2027. I would like the map. The map costs forty yuan.",
+              "translation": "我想要2027年七月的十四张票，并请求地图。地图价四十元。",
+              "wordIds": [
+                "word-i",
+                "word-fourteen",
+                "word-ticket",
+                "word-july",
+                "word-map",
+                "word-cost",
+                "word-forty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like fourteen tickets for July 2027. I would like the map. The map costs forty yuan.",
+                "Could I have fourteen tickets for July 2027, please? I would like the map, too. The price of the map is forty yuan.",
+                "I would like the map, please. I would also like fourteen tickets for July 2027. The map costs forty yuan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "fourteen", "item": "guide" },
+          "options": [
+            {
+              "id": "number-and-date-day-final-july-fourteen-guide",
+              "english": "I would like fourteen tickets for July 2027. I would like the guide. The guide costs fifty yuan.",
+              "translation": "我想要2027年七月的十四张票，并请求纸质指南。指南价五十元。",
+              "wordIds": [
+                "word-i",
+                "word-fourteen",
+                "word-ticket",
+                "word-july",
+                "word-guide",
+                "word-cost",
+                "word-fifty"
+              ],
+              "acceptable": true,
+              "feedback": "你提出了实际选择的月份、数量与资料请求，并读了资料价目。",
+              "accepted": [
+                "I would like fourteen tickets for July 2027. I would like the guide. The guide costs fifty yuan.",
+                "Could I have fourteen tickets for July 2027, please? I would like the guide, too. The price of the guide is fifty yuan.",
+                "I would like the guide, please. I would also like fourteen tickets for July 2027. The guide costs fifty yuan."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "Please tell me your month, ticket number and printed material choice.",
+      "lineTranslation": "请告诉我你的月份、票数和纸质资料选择。",
+      "clarification": {
+        "english": "Are the prices only for the map and guide?",
+        "translation": "这些价格只对应地图和指南吗？",
+        "reply": "Yes. The map is forty yuan and the guide is fifty yuan.",
+        "replyTranslation": "是的，地图四十元，指南五十元。"
+      }
+    },
+    {
+      "id": "unit-number-and-date-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "month": "june", "tickets": "thirteen", "item": "map" },
+          "prompt": "这次你请求2027年六月十三张票与地图，资料价四十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "month": "june", "tickets": "thirteen", "item": "guide" },
+          "prompt": "这次你请求2027年六月十三张票与纸质指南，资料价五十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "month": "june", "tickets": "fourteen", "item": "map" },
+          "prompt": "这次你请求2027年六月十四张票与地图，资料价四十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "month": "june", "tickets": "fourteen", "item": "guide" },
+          "prompt": "这次你请求2027年六月十四张票与纸质指南，资料价五十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "thirteen", "item": "map" },
+          "prompt": "这次你请求2027年七月十三张票与地图，资料价四十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "thirteen", "item": "guide" },
+          "prompt": "这次你请求2027年七月十三张票与纸质指南，资料价五十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "fourteen", "item": "map" },
+          "prompt": "这次你请求2027年七月十四张票与地图，资料价四十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "month": "july", "tickets": "fourteen", "item": "guide" },
+          "prompt": "这次你请求2027年七月十四张票与纸质指南，资料价五十元。没有给票、付款或预订完成回复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "number-and-date-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "number-and-date-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构2027年服务卡，选六月或七月、十三或十四张票，再选四十元地图或五十元指南；最后完整提出请求并读给定资料价格。",
+    "icon": "book",
+    "minutes": 18,
+    "order": 103,
+    "theme": "time"
+  }
+}

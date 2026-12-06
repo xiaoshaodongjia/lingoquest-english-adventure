@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-generations-and-age",
+  "type": "teaching",
+  "title": "读虚构分代图，说Ben或Yun的给定年龄",
+  "description": "认识姑姨叔舅、祖父母、孙辈、代际与年龄，按卡片报告一个人的年龄。",
+  "contextDefaults": { "person": null },
+  "words": [
+    {
+      "id": "word-aunt",
+      "english": "aunt",
+      "translation": "姑母；姨母等",
+      "example": "Tao is my aunt, and Kai is my uncle.",
+      "exampleTranslation": "Tao是我的姑妈，Kai是我的舅舅。"
+    },
+    {
+      "id": "word-uncle",
+      "english": "uncle",
+      "translation": "叔父；舅父等",
+      "example": "Tao is my aunt, and Kai is my uncle.",
+      "exampleTranslation": "Tao是我的姑妈，Kai是我的舅舅。"
+    },
+    {
+      "id": "word-grandmother",
+      "english": "grandmother",
+      "translation": "祖母；外祖母",
+      "example": "Yun is my grandmother, and Jun is my grandfather.",
+      "exampleTranslation": "Yun是我的祖母，Jun是我的祖父。"
+    },
+    {
+      "id": "word-grandfather",
+      "english": "grandfather",
+      "translation": "祖父；外祖父",
+      "example": "Yun is my grandmother, and Jun is my grandfather.",
+      "exampleTranslation": "Yun是我的祖母，Jun是我的祖父。"
+    },
+    {
+      "id": "word-grandson",
+      "english": "grandson",
+      "translation": "孙子；外孙",
+      "example": "Ben is my grandson, and Nia is my granddaughter.",
+      "exampleTranslation": "Ben是我的孙子，Nia是我的孙女。"
+    },
+    {
+      "id": "word-granddaughter",
+      "english": "granddaughter",
+      "translation": "孙女；外孙女",
+      "example": "Ben is my grandson, and Nia is my granddaughter.",
+      "exampleTranslation": "Ben是我的孙子，Nia是我的孙女。"
+    },
+    {
+      "id": "word-generation",
+      "english": "generation",
+      "translation": "一代；世代",
+      "example": "The generation chart gives Ben's age as 8.",
+      "exampleTranslation": "分代图给出Ben的年龄是8岁。"
+    },
+    {
+      "id": "word-age",
+      "english": "age",
+      "translation": "年龄",
+      "example": "The generation chart gives Ben's age as 8. Ben's age is 8. Ben is 8 years old. This card gives Ben's age as 8. Yun's age is 66. Yun is 66 years old. This card gives Yun's age as 66.",
+      "exampleTranslation": "分代图给出Ben的年龄是8岁。 Ben的年龄是8岁。 Ben的年龄是8岁。 Ben的年龄是8岁。 Yun的年龄是66岁。 Yun的年龄是66岁。 Yun的年龄是66岁。"
+    },
+    {
+      "id": "word-young",
+      "english": "young",
+      "translation": "年轻的；年幼的",
+      "example": "Ben is young, and Yun is old on these cards.",
+      "exampleTranslation": "在这些卡上，Ben年幼，Yun年老。"
+    },
+    {
+      "id": "word-old",
+      "english": "old",
+      "translation": "年老的；旧的；years old 表示年龄",
+      "example": "Ben is young, and Yun is old on these cards.",
+      "exampleTranslation": "在这些卡上，Ben年幼，Yun年老。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please read Ben's age.",
+      "exampleTranslation": "请读Ben的年龄。"
+    },
+    {
+      "id": "word-family",
+      "english": "family",
+      "translation": "家人；家庭",
+      "example": "This family has three generations on the chart.",
+      "exampleTranslation": "这张图上，这个家庭有三代。"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "Ben's age is eight.",
+      "exampleTranslation": "Ben的年龄是八岁。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-generations-and-age-first",
+      "title": "姑姨叔舅与祖辈",
+      "wordIds": ["word-aunt", "word-uncle", "word-grandmother", "word-grandfather", "word-grandson"]
+    },
+    {
+      "id": "group-generations-and-age-second",
+      "title": "孙辈、代际与年龄",
+      "wordIds": ["word-granddaughter", "word-generation", "word-age", "word-young", "word-old"]
+    },
+    {
+      "id": "group-generations-and-age-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-family", "word-eight"]
+    }
+  ],
+  "resultFields": [
+    { "key": "person", "title": "本次报告的角色年龄", "values": { "ben": "Ben，8岁", "yun": "Yun，66岁" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-generations-and-age-teach-1",
+      "kind": "teach",
+      "title": "姑姨叔舅与祖辈",
+      "prompt": "本课全部人物都是虚构。2026-11-25角色卡：Lin Zhao（36岁）与Mei Chen（34岁）是父母，Ben（8岁）是男孩，Nia（6岁）是女孩，Ori（1岁）是婴儿。Lin的姐姐Tao是Ben的姑妈，Mei的哥哥Kai是Ben的舅舅；Tao的儿子Ari（15岁）是Ben和Nia的表哥。Yun与Jun是Lin的父母、孩子们的祖父母。 年龄卡另给Tao38、Kai35、Yun66、Jun68；分代图三行是祖辈、父母辈和孩子辈。young和old是本次卡对Ben年幼、Yun年老的标签，不定义一般年龄门槛。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-generations-and-age-first"
+    },
+    {
+      "id": "unit-generations-and-age-teach-2",
+      "kind": "teach",
+      "title": "孙辈、代际与年龄",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-generations-and-age-second"
+    },
+    {
+      "id": "unit-generations-and-age-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-generations-and-age-support"
+    },
+    {
+      "id": "unit-generations-and-age-recognize-1",
+      "kind": "recognize",
+      "title": "读Ben的姑妈与舅舅",
+      "prompt": "Lin的姐姐Tao是Ben姑妈；Mei的哥哥Kai是Ben舅舅。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-aunt", "word-uncle", "word-grandmother", "word-grandfather"],
+      "speaker": "虚构孩子 Ben",
+      "line": "Tao is my aunt, and Kai is my uncle.",
+      "lineTranslation": "Tao是我的姑妈，Kai是我的舅舅。",
+      "options": [
+        {
+          "id": "unit-generations-and-age-recognize-1-yes",
+          "english": "Tao is my aunt, and Kai is my uncle.",
+          "translation": "Tao是我的姑妈，Kai是我的舅舅。",
+          "wordIds": ["word-aunt", "word-uncle"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-generations-and-age-recognize-1-other",
+          "english": "Yun is my grandmother, and Jun is my grandfather.",
+          "translation": "Yun是我的祖母，Jun是我的祖父。",
+          "wordIds": ["word-grandmother", "word-grandfather"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-generations-and-age-recognize-2",
+      "kind": "recognize",
+      "title": "读Ben的祖父母",
+      "prompt": "Yun和Jun是Ben父亲Lin的父母。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-grandmother", "word-grandfather", "word-grandson", "word-granddaughter"],
+      "speaker": "虚构孩子 Ben",
+      "line": "Yun is my grandmother, and Jun is my grandfather.",
+      "lineTranslation": "Yun是我的祖母，Jun是我的祖父。",
+      "options": [
+        {
+          "id": "unit-generations-and-age-recognize-2-yes",
+          "english": "Yun is my grandmother, and Jun is my grandfather.",
+          "translation": "Yun是我的祖母，Jun是我的祖父。",
+          "wordIds": ["word-grandmother", "word-grandfather"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-generations-and-age-recognize-2-other",
+          "english": "Ben is my grandson, and Nia is my granddaughter.",
+          "translation": "Ben是我的孙子，Nia是我的孙女。",
+          "wordIds": ["word-grandson", "word-granddaughter"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-generations-and-age-recognize-3",
+      "kind": "recognize",
+      "title": "由祖母介绍孙辈",
+      "prompt": "这张卡由Yun介绍Ben和Nia，不换成孩子说话。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-grandson", "word-granddaughter", "word-generation", "word-age"],
+      "speaker": "虚构祖母 Yun",
+      "line": "Ben is my grandson, and Nia is my granddaughter.",
+      "lineTranslation": "Ben是我的孙子，Nia是我的孙女。",
+      "options": [
+        {
+          "id": "unit-generations-and-age-recognize-3-yes",
+          "english": "Ben is my grandson, and Nia is my granddaughter.",
+          "translation": "Ben是我的孙子，Nia是我的孙女。",
+          "wordIds": ["word-grandson", "word-granddaughter"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-generations-and-age-recognize-3-other",
+          "english": "The generation chart gives Ben's age as 8.",
+          "translation": "分代图给出Ben的年龄是8岁。",
+          "wordIds": ["word-generation", "word-age"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-generations-and-age-recognize-4",
+      "kind": "recognize",
+      "title": "读分代图的年龄",
+      "prompt": "D图在孩子辈一行把Ben年龄写为8。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-generation", "word-age", "word-young", "word-old"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The generation chart gives Ben's age as 8.",
+      "lineTranslation": "分代图给出Ben的年龄是8岁。",
+      "options": [
+        {
+          "id": "unit-generations-and-age-recognize-4-yes",
+          "english": "The generation chart gives Ben's age as 8.",
+          "translation": "分代图给出Ben的年龄是8岁。",
+          "wordIds": ["word-generation", "word-age"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-generations-and-age-recognize-4-other",
+          "english": "Ben is young, and Yun is old on these cards.",
+          "translation": "在这些卡上，Ben年幼，Yun年老。",
+          "wordIds": ["word-young", "word-old"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-generations-and-age-recognize-5",
+      "kind": "recognize",
+      "title": "读两张给定年龄标签",
+      "prompt": "E卡的young与old标签分别属于Ben和Yun。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-young", "word-old", "word-aunt", "word-uncle"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Ben is young, and Yun is old on these cards.",
+      "lineTranslation": "在这些卡上，Ben年幼，Yun年老。",
+      "options": [
+        {
+          "id": "unit-generations-and-age-recognize-5-yes",
+          "english": "Ben is young, and Yun is old on these cards.",
+          "translation": "在这些卡上，Ben年幼，Yun年老。",
+          "wordIds": ["word-young", "word-old"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-generations-and-age-recognize-5-other",
+          "english": "Tao is my aunt, and Kai is my uncle.",
+          "translation": "Tao是我的姑妈，Kai是我的舅舅。",
+          "wordIds": ["word-aunt", "word-uncle"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-generations-and-age-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“Tao是我的姑妈，Kai是我的舅舅。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-aunt", "word-uncle"],
+      "tokens": ["Tao", "is", "my", "aunt,", "and", "Kai", "is", "my", "uncle."],
+      "options": [
+        {
+          "id": "unit-generations-and-age-order-answer",
+          "english": "Tao is my aunt, and Kai is my uncle.",
+          "translation": "Tao是我的姑妈，Kai是我的舅舅。",
+          "wordIds": ["word-aunt", "word-uncle"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Tao is my aunt, and Kai is my uncle."]
+        }
+      ]
+    },
+    {
+      "id": "unit-generations-and-age-choice",
+      "kind": "choice",
+      "title": "本次报告的角色年龄",
+      "prompt": "选读Ben的8岁，或Yun的66岁；两项均按2026-11-25角色卡，不填写你的年龄。",
+      "requiresWordIds": ["word-age"],
+      "options": [
+        {
+          "id": "unit-generations-and-age-choose-ben",
+          "english": "Ben's age is 8.",
+          "translation": "Ben的年龄是8岁。",
+          "wordIds": ["word-age"],
+          "acceptable": true,
+          "feedback": "你选择了Ben，8岁。接下来用这一项做完整表达。",
+          "effects": { "person": "ben" }
+        },
+        {
+          "id": "unit-generations-and-age-choose-yun",
+          "english": "Yun's age is 66.",
+          "translation": "Yun的年龄是66岁。",
+          "wordIds": ["word-age"],
+          "acceptable": true,
+          "feedback": "你选择了Yun，66岁。接下来用这一项做完整表达。",
+          "effects": { "person": "yun" }
+        }
+      ]
+    },
+    {
+      "id": "unit-generations-and-age-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只读所选角色卡上的年龄。",
+      "requiresWordIds": ["word-age"],
+      "speaker": "模拟家庭卡讲解员 Jo",
+      "line": "Whose age would you like to read?",
+      "lineTranslation": "你想读谁的年龄？",
+      "cases": [
+        {
+          "when": { "person": "ben" },
+          "prompt": "只读所选角色卡上的年龄。",
+          "options": [
+            {
+              "id": "unit-generations-and-age-express-ben",
+              "english": "Ben's age is 8.",
+              "translation": "Ben的年龄是8岁。",
+              "wordIds": ["word-age"],
+              "acceptable": true,
+              "feedback": "你按虚构角色卡报告Ben的8岁。",
+              "accepted": ["Ben's age is 8.", "Ben is 8 years old.", "This card gives Ben's age as 8."]
+            }
+          ]
+        },
+        {
+          "when": { "person": "yun" },
+          "prompt": "只读所选角色卡上的年龄。",
+          "options": [
+            {
+              "id": "unit-generations-and-age-express-yun",
+              "english": "Yun's age is 66.",
+              "translation": "Yun的年龄是66岁。",
+              "wordIds": ["word-age"],
+              "acceptable": true,
+              "feedback": "你按虚构角色卡报告Yun的66岁。",
+              "accepted": ["Yun's age is 66.", "Yun is 66 years old.", "This card gives Yun's age as 66."]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Whose age would you like to read?",
+        "replyTranslation": "你想读谁的年龄？"
+      }
+    },
+    {
+      "id": "unit-generations-and-age-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "person": "ben" },
+          "prompt": "你按虚构角色卡报告Ben的8岁。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-generations-and-age-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-generations-and-age-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "person": "yun" },
+          "prompt": "你按虚构角色卡报告Yun的66岁。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-generations-and-age-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-generations-and-age-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识姑姨叔舅、祖父母、孙辈、代际与年龄，按卡片报告一个人的年龄。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 157,
+    "theme": "home"
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-resolve-and-organize",
+  "type": "teaching",
+  "title": "看模拟规则，选处理请求或整理地图的计划",
+  "description": "认识解决、处理、管理、整理、安排及本次规则中的允许、防止、避免与保护。",
+  "contextDefaults": { "plan": null },
+  "words": [
+    {
+      "id": "word-resolve",
+      "english": "resolve",
+      "translation": "解决",
+      "example": "I will resolve this problem and handle this request. I will resolve the problem and handle the request. I plan to resolve the problem and handle the request.",
+      "exampleTranslation": "我会解决这个问题，并处理这个请求。 我会解决问题并处理请求。 我会解决问题并处理请求。"
+    },
+    {
+      "id": "word-handle",
+      "english": "handle",
+      "translation": "处理；应对",
+      "example": "I will resolve this problem and handle this request. I'm going to resolve the problem and handle the request.",
+      "exampleTranslation": "我会解决这个问题，并处理这个请求。 我会解决问题并处理请求。"
+    },
+    {
+      "id": "word-manage",
+      "english": "manage",
+      "translation": "管理；设法处理",
+      "example": "I will manage the task and organize the maps.",
+      "exampleTranslation": "我会管理这项任务，并整理地图。"
+    },
+    {
+      "id": "word-organize",
+      "english": "organize",
+      "translation": "整理；组织",
+      "example": "I will manage the task and organize the maps. I'm going to organize the maps and arrange the meeting.",
+      "exampleTranslation": "我会管理这项任务，并整理地图。 我会整理地图并安排会面。"
+    },
+    {
+      "id": "word-arrange",
+      "english": "arrange",
+      "translation": "安排",
+      "example": "The rules allow me to arrange a meeting here. I plan to organize the maps and arrange the meeting.",
+      "exampleTranslation": "这里的规则允许我在此安排会面。 我会整理地图并安排会面。"
+    },
+    {
+      "id": "word-allow",
+      "english": "allow",
+      "translation": "允许",
+      "example": "The rules allow me to arrange a meeting here.",
+      "exampleTranslation": "这里的规则允许我在此安排会面。"
+    },
+    {
+      "id": "word-permit",
+      "english": "permit",
+      "translation": "允许（动词）",
+      "example": "The rules permit using this cover to help prevent damage.",
+      "exampleTranslation": "规则允许使用这个封套，以帮助防止损坏。"
+    },
+    {
+      "id": "word-prevent",
+      "english": "prevent",
+      "translation": "防止；阻止",
+      "example": "The rules permit using this cover to help prevent damage.",
+      "exampleTranslation": "规则允许使用这个封套，以帮助防止损坏。"
+    },
+    {
+      "id": "word-avoid",
+      "english": "avoid",
+      "translation": "避免",
+      "example": "I avoid touching the display to protect it.",
+      "exampleTranslation": "我避免触摸展品，以保护它。"
+    },
+    {
+      "id": "word-protect",
+      "english": "protect",
+      "translation": "保护",
+      "example": "I avoid touching the display to protect it.",
+      "exampleTranslation": "我避免触摸展品，以保护它。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please read the room rules.",
+      "exampleTranslation": "请读本室规则。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "These maps are ready to organize. I will manage the task and organize the maps.",
+      "exampleTranslation": "这些地图已备好，可作整理对象。 我会管理这项任务，并整理地图。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "The rules allow a meeting here. I will organize the maps and arrange the meeting.",
+      "exampleTranslation": "规则允许在此会面。 我会整理地图并安排会面。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "I will organize the maps tomorrow.",
+      "exampleTranslation": "我明天会整理地图。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-resolve-and-organize-first",
+      "title": "解决、处理与安排",
+      "wordIds": ["word-resolve", "word-handle", "word-manage", "word-organize", "word-arrange"]
+    },
+    {
+      "id": "group-resolve-and-organize-second",
+      "title": "本室许可与保护规则",
+      "wordIds": ["word-allow", "word-permit", "word-prevent", "word-avoid", "word-protect"]
+    },
+    {
+      "id": "group-resolve-and-organize-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-map", "word-meeting", "word-tomorrow"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "plan",
+      "title": "本次资料室计划",
+      "values": { "request": "解决问题并处理请求", "maps": "整理地图并安排会面" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-resolve-and-organize-teach-1",
+      "kind": "teach",
+      "title": "解决、处理与安排",
+      "prompt": "虚构资料室有待处理请求和两张已备好的地图。这里只按本室规则练语言：允许安排会面，允许使用保护封套以帮助防止地图受损；展品不得触摸。两种明天计划都可选，规则和计划不推广到其他场所。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-resolve-and-organize-first"
+    },
+    {
+      "id": "unit-resolve-and-organize-teach-2",
+      "kind": "teach",
+      "title": "本室许可与保护规则",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-resolve-and-organize-second"
+    },
+    {
+      "id": "unit-resolve-and-organize-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-resolve-and-organize-support"
+    },
+    {
+      "id": "unit-resolve-and-organize-recognize-1",
+      "kind": "recognize",
+      "title": "区分解决与处理",
+      "prompt": "A卡要求计划解决资料问题、处理一份请求，尚未完成。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-resolve", "word-handle", "word-manage", "word-organize", "word-map"],
+      "speaker": "模拟资料员 Mei",
+      "line": "I will resolve this problem and handle this request.",
+      "lineTranslation": "我会解决这个问题，并处理这个请求。",
+      "options": [
+        {
+          "id": "unit-resolve-and-organize-recognize-1-yes",
+          "english": "I will resolve this problem and handle this request.",
+          "translation": "我会解决这个问题，并处理这个请求。",
+          "wordIds": ["word-resolve", "word-handle"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-resolve-and-organize-recognize-1-other",
+          "english": "I will manage the task and organize the maps.",
+          "translation": "我会管理这项任务，并整理地图。",
+          "wordIds": ["word-manage", "word-organize", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-resolve-and-organize-recognize-2",
+      "kind": "recognize",
+      "title": "区分管理与整理",
+      "prompt": "B卡桌上已有两张地图，可安排任务和整理材料。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-manage",
+        "word-organize",
+        "word-map",
+        "word-arrange",
+        "word-allow",
+        "word-meeting"
+      ],
+      "speaker": "模拟资料员 Mei",
+      "line": "I will manage the task and organize the maps.",
+      "lineTranslation": "我会管理这项任务，并整理地图。",
+      "options": [
+        {
+          "id": "unit-resolve-and-organize-recognize-2-yes",
+          "english": "I will manage the task and organize the maps.",
+          "translation": "我会管理这项任务，并整理地图。",
+          "wordIds": ["word-manage", "word-organize", "word-map"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-resolve-and-organize-recognize-2-other",
+          "english": "The rules allow me to arrange a meeting here.",
+          "translation": "这里的规则允许我在此安排会面。",
+          "wordIds": ["word-arrange", "word-allow", "word-meeting"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-resolve-and-organize-recognize-3",
+      "kind": "recognize",
+      "title": "读本室的会面许可",
+      "prompt": "C卡仅给本虚构资料室的许可，不代表会面已约定。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-arrange", "word-allow", "word-meeting", "word-permit", "word-prevent"],
+      "speaker": "模拟资料员 Mei",
+      "line": "The rules allow me to arrange a meeting here.",
+      "lineTranslation": "这里的规则允许我在此安排会面。",
+      "options": [
+        {
+          "id": "unit-resolve-and-organize-recognize-3-yes",
+          "english": "The rules allow me to arrange a meeting here.",
+          "translation": "这里的规则允许我在此安排会面。",
+          "wordIds": ["word-arrange", "word-allow", "word-meeting"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-resolve-and-organize-recognize-3-other",
+          "english": "The rules permit using this cover to help prevent damage.",
+          "translation": "规则允许使用这个封套，以帮助防止损坏。",
+          "wordIds": ["word-permit", "word-prevent"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-resolve-and-organize-recognize-4",
+      "kind": "recognize",
+      "title": "读保护材料许可",
+      "prompt": "D卡允许用封套帮助保护本图地图，不保证任何物品永不损坏。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-permit", "word-prevent", "word-avoid", "word-protect"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The rules permit using this cover to help prevent damage.",
+      "lineTranslation": "规则允许使用这个封套，以帮助防止损坏。",
+      "options": [
+        {
+          "id": "unit-resolve-and-organize-recognize-4-yes",
+          "english": "The rules permit using this cover to help prevent damage.",
+          "translation": "规则允许使用这个封套，以帮助防止损坏。",
+          "wordIds": ["word-permit", "word-prevent"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-resolve-and-organize-recognize-4-other",
+          "english": "I avoid touching the display to protect it.",
+          "translation": "我避免触摸展品，以保护它。",
+          "wordIds": ["word-avoid", "word-protect"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-resolve-and-organize-recognize-5",
+      "kind": "recognize",
+      "title": "分清避免与保护目的",
+      "prompt": "E卡的具体规则是不得触摸这件展品。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-avoid", "word-protect", "word-resolve", "word-handle"],
+      "speaker": "模拟资料员 Mei",
+      "line": "I avoid touching the display to protect it.",
+      "lineTranslation": "我避免触摸展品，以保护它。",
+      "options": [
+        {
+          "id": "unit-resolve-and-organize-recognize-5-yes",
+          "english": "I avoid touching the display to protect it.",
+          "translation": "我避免触摸展品，以保护它。",
+          "wordIds": ["word-avoid", "word-protect"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-resolve-and-organize-recognize-5-other",
+          "english": "I will resolve this problem and handle this request.",
+          "translation": "我会解决这个问题，并处理这个请求。",
+          "wordIds": ["word-resolve", "word-handle"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-resolve-and-organize-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我会管理这项任务，并整理地图。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-manage", "word-organize", "word-map"],
+      "tokens": ["I", "will", "manage", "the", "task", "and", "organize", "the", "maps."],
+      "options": [
+        {
+          "id": "unit-resolve-and-organize-order-answer",
+          "english": "I will manage the task and organize the maps.",
+          "translation": "我会管理这项任务，并整理地图。",
+          "wordIds": ["word-manage", "word-organize", "word-map"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I will manage the task and organize the maps."]
+        }
+      ]
+    },
+    {
+      "id": "unit-resolve-and-organize-choice",
+      "kind": "choice",
+      "title": "本次资料室计划",
+      "prompt": "明天可先处理请求，或整理地图并安排会面。两项都符合本室明给规则。",
+      "requiresWordIds": [
+        "word-resolve",
+        "word-handle",
+        "word-organize",
+        "word-arrange",
+        "word-map",
+        "word-meeting"
+      ],
+      "options": [
+        {
+          "id": "unit-resolve-and-organize-choose-request",
+          "english": "I will resolve the problem and handle the request.",
+          "translation": "我会解决问题并处理请求。",
+          "wordIds": ["word-resolve", "word-handle"],
+          "acceptable": true,
+          "feedback": "你选择了解决问题并处理请求。接下来用这一项做完整表达。",
+          "effects": { "plan": "request" }
+        },
+        {
+          "id": "unit-resolve-and-organize-choose-maps",
+          "english": "I will organize the maps and arrange the meeting.",
+          "translation": "我会整理地图并安排会面。",
+          "wordIds": ["word-organize", "word-arrange", "word-map", "word-meeting"],
+          "acceptable": true,
+          "feedback": "你选择了整理地图并安排会面。接下来用这一项做完整表达。",
+          "effects": { "plan": "maps" }
+        }
+      ]
+    },
+    {
+      "id": "unit-resolve-and-organize-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "说所选的未来任务，尚未完成安排。",
+      "requiresWordIds": [
+        "word-resolve",
+        "word-handle",
+        "word-organize",
+        "word-arrange",
+        "word-map",
+        "word-meeting"
+      ],
+      "speaker": "模拟资料室搭档 Jo",
+      "line": "Which task will you plan for tomorrow?",
+      "lineTranslation": "你准备计划明天做哪项任务？",
+      "cases": [
+        {
+          "when": { "plan": "request" },
+          "prompt": "说所选的未来任务，尚未完成安排。",
+          "options": [
+            {
+              "id": "unit-resolve-and-organize-express-request",
+              "english": "I will resolve the problem and handle the request.",
+              "translation": "我会解决问题并处理请求。",
+              "wordIds": ["word-resolve", "word-handle"],
+              "acceptable": true,
+              "feedback": "你计划解决资料问题并处理请求。",
+              "accepted": [
+                "I will resolve the problem and handle the request.",
+                "I'm going to resolve the problem and handle the request.",
+                "I plan to resolve the problem and handle the request."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plan": "maps" },
+          "prompt": "说所选的未来任务，尚未完成安排。",
+          "options": [
+            {
+              "id": "unit-resolve-and-organize-express-maps",
+              "english": "I will organize the maps and arrange the meeting.",
+              "translation": "我会整理地图并安排会面。",
+              "wordIds": ["word-organize", "word-arrange", "word-map", "word-meeting"],
+              "acceptable": true,
+              "feedback": "你计划整理已备好的地图并安排会面。",
+              "accepted": [
+                "I will organize the maps and arrange the meeting.",
+                "I'm going to organize the maps and arrange the meeting.",
+                "I plan to organize the maps and arrange the meeting."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which task will you plan for tomorrow?",
+        "replyTranslation": "你准备计划明天做哪项任务？"
+      }
+    },
+    {
+      "id": "unit-resolve-and-organize-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "plan": "request" },
+          "prompt": "你计划解决资料问题并处理请求。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-resolve-and-organize-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-resolve-and-organize-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "plan": "maps" },
+          "prompt": "你计划整理已备好的地图并安排会面。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-resolve-and-organize-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-resolve-and-organize-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识解决、处理、管理、整理、安排及本次规则中的允许、防止、避免与保护。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 150,
+    "theme": "travel"
+  }
+}

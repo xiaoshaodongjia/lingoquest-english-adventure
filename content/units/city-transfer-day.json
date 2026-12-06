@@ -1,0 +1,825 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-city-transfer-day",
+  "type": "application",
+  "title": "综合：选交通、路线和坐站方式",
+  "description": "按虚构路线卡选地铁或电车、直达或一次换乘、坐或站。票价与换乘次数直接给定，最后表达三个选择形成的模拟安排。",
+  "contextDefaults": { "vehicle": null, "route": null, "position": null },
+  "words": [
+    {
+      "id": "word-subway",
+      "english": "subway",
+      "translation": "地铁",
+      "example": "The subway timetable lists a direct route and a route with one transfer. I'll ride the subway. I'll ride the subway on the direct route and sit. I'll ride the subway on the direct route and stand. I'll ride the subway with one transfer and sit. I'll ride the subway with one transfer and stand.",
+      "exampleTranslation": "地铁时刻表列有直达路线和一次换乘路线。 我会乘坐地铁。 我会乘地铁直达，并坐。 我会乘地铁直达，并站。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并站。"
+    },
+    {
+      "id": "word-timetable",
+      "english": "timetable",
+      "translation": "时刻表",
+      "example": "The subway timetable lists a direct route and a route with one transfer. Can I have the route timetable, please?",
+      "exampleTranslation": "地铁时刻表列有直达路线和一次换乘路线。 可以请你给我路线时刻表吗？"
+    },
+    {
+      "id": "word-direct",
+      "english": "direct",
+      "translation": "直达的",
+      "example": "The subway timetable lists a direct route and a route with one transfer. The direct fare is two yuan. The fare with one transfer is four yuan. I'll use the direct route. I'll ride the subway on the direct route and sit. I'll ride the subway on the direct route and stand. I'll ride the tram on the direct route and sit. I'll ride the tram on the direct route and stand.",
+      "exampleTranslation": "地铁时刻表列有直达路线和一次换乘路线。 直达票价是两元，一次换乘的票价是四元。 我会使用直达路线。 我会乘地铁直达，并坐。 我会乘地铁直达，并站。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并站。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "The subway timetable lists a direct route and a route with one transfer. You can sit or stand on either simulated route. Can I have the route timetable, please? I'll use the direct route. I'll use the route with one transfer. I'll ride the subway on the direct route and sit. I'll ride the subway on the direct route and stand. I'll ride the tram on the direct route and sit. I'll ride the tram on the direct route and stand.",
+      "exampleTranslation": "地铁时刻表列有直达路线和一次换乘路线。 在任一模拟路线上，你都可以坐或站。 可以请你给我路线时刻表吗？ 我会使用直达路线。 我会使用一次换乘路线。 我会乘地铁直达，并坐。 我会乘地铁直达，并站。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并站。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "The subway timetable lists a direct route and a route with one transfer. The direct fare is two yuan. The fare with one transfer is four yuan. I'll use the route with one transfer. I'll ride the subway with one transfer and sit. I'll ride the subway with one transfer and stand. I'll ride the tram with one transfer and sit. I'll ride the tram with one transfer and stand.",
+      "exampleTranslation": "地铁时刻表列有直达路线和一次换乘路线。 直达票价是两元，一次换乘的票价是四元。 我会使用一次换乘路线。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并站。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并站。"
+    },
+    {
+      "id": "word-transfer",
+      "english": "transfer",
+      "translation": "换乘",
+      "example": "The subway timetable lists a direct route and a route with one transfer. The direct fare is two yuan. The fare with one transfer is four yuan. I'll use the route with one transfer. I'll ride the subway with one transfer and sit. I'll ride the subway with one transfer and stand. I'll ride the tram with one transfer and sit. I'll ride the tram with one transfer and stand.",
+      "exampleTranslation": "地铁时刻表列有直达路线和一次换乘路线。 直达票价是两元，一次换乘的票价是四元。 我会使用一次换乘路线。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并站。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并站。"
+    },
+    {
+      "id": "word-tram",
+      "english": "tram",
+      "translation": "有轨电车",
+      "example": "I'll ride the tram. I'll ride the tram on the direct route and sit. I'll ride the tram on the direct route and stand. I'll ride the tram with one transfer and sit. I'll ride the tram with one transfer and stand.",
+      "exampleTranslation": "我会乘坐有轨电车。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并站。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并站。"
+    },
+    {
+      "id": "word-fare",
+      "english": "fare",
+      "translation": "票价；车费",
+      "example": "The direct fare is two yuan. The fare with one transfer is four yuan.",
+      "exampleTranslation": "直达票价是两元，一次换乘的票价是四元。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "The direct fare is two yuan. The fare with one transfer is four yuan.",
+      "exampleTranslation": "直达票价是两元，一次换乘的票价是四元。"
+    },
+    {
+      "id": "word-four",
+      "english": "four",
+      "translation": "四",
+      "example": "The direct fare is two yuan. The fare with one transfer is four yuan.",
+      "exampleTranslation": "直达票价是两元，一次换乘的票价是四元。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "You can sit or stand on either simulated route. Can I have the route timetable, please?",
+      "exampleTranslation": "在任一模拟路线上，你都可以坐或站。 可以请你给我路线时刻表吗？"
+    },
+    {
+      "id": "word-sit",
+      "english": "sit",
+      "translation": "坐；坐下",
+      "example": "You can sit or stand on either simulated route. I'll sit. I'll ride the subway on the direct route and sit. I will sit while I ride the subway on the direct route. My choice is to ride the subway on the direct route and sit. I'll sit as I ride the subway on the direct route. I'll ride the subway with one transfer and sit. I will sit while I ride the subway with one transfer. My choice is to ride the subway with one transfer and sit. I'll sit as I ride the subway with one transfer. I'll ride the tram on the direct route and sit. I will sit while I ride the tram on the direct route. My choice is to ride the tram on the direct route and sit. I'll sit as I ride the tram on the direct route. I'll ride the tram with one transfer and sit. I will sit while I ride the tram with one transfer. My choice is to ride the tram with one transfer and sit. I'll sit as I ride the tram with one transfer.",
+      "exampleTranslation": "在任一模拟路线上，你都可以坐或站。 我会坐。 我会乘地铁直达，并坐。 我会乘地铁直达，并坐。 我会乘地铁直达，并坐。 我会乘地铁直达，并坐。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并坐。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并坐。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并坐。"
+    },
+    {
+      "id": "word-stand",
+      "english": "stand",
+      "translation": "站；站立",
+      "example": "You can sit or stand on either simulated route. I'll stand. I'll ride the subway on the direct route and stand. I will stand while I ride the subway on the direct route. My choice is to ride the subway on the direct route and stand. I'll stand as I ride the subway on the direct route. I'll ride the subway with one transfer and stand. I will stand while I ride the subway with one transfer. My choice is to ride the subway with one transfer and stand. I'll stand as I ride the subway with one transfer. I'll ride the tram on the direct route and stand. I will stand while I ride the tram on the direct route. My choice is to ride the tram on the direct route and stand. I'll stand as I ride the tram on the direct route. I'll ride the tram with one transfer and stand. I will stand while I ride the tram with one transfer. My choice is to ride the tram with one transfer and stand. I'll stand as I ride the tram with one transfer.",
+      "exampleTranslation": "在任一模拟路线上，你都可以坐或站。 我会站。 我会乘地铁直达，并站。 我会乘地铁直达，并站。 我会乘地铁直达，并站。 我会乘地铁直达，并站。 我会乘地铁一次换乘，并站。 我会乘地铁一次换乘，并站。 我会乘地铁一次换乘，并站。 我会乘地铁一次换乘，并站。 我会乘有轨电车直达，并站。 我会乘有轨电车直达，并站。 我会乘有轨电车直达，并站。 我会乘有轨电车直达，并站。 我会乘有轨电车一次换乘，并站。 我会乘有轨电车一次换乘，并站。 我会乘有轨电车一次换乘，并站。 我会乘有轨电车一次换乘，并站。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have the route timetable, please?",
+      "exampleTranslation": "可以请你给我路线时刻表吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can I have the route timetable, please?",
+      "exampleTranslation": "可以请你给我路线时刻表吗？"
+    },
+    {
+      "id": "word-will",
+      "english": "will",
+      "translation": "将；愿意",
+      "example": "I'll ride the subway. I'll ride the tram. I'll use the direct route. I'll use the route with one transfer. I'll sit. I'll stand. I'll ride the subway on the direct route and sit. I'll ride the subway on the direct route and stand. I'll ride the subway with one transfer and sit. I'll ride the subway with one transfer and stand. I'll ride the tram on the direct route and sit. I'll ride the tram on the direct route and stand. I'll ride the tram with one transfer and sit. I'll ride the tram with one transfer and stand.",
+      "exampleTranslation": "我会乘坐地铁。 我会乘坐有轨电车。 我会使用直达路线。 我会使用一次换乘路线。 我会坐。 我会站。 我会乘地铁直达，并坐。 我会乘地铁直达，并站。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并站。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并站。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并站。"
+    },
+    {
+      "id": "word-ride",
+      "english": "ride",
+      "translation": "乘坐；骑",
+      "example": "I'll ride the subway. I'll ride the tram. I'll ride the subway on the direct route and sit. I'll ride the subway on the direct route and stand. I'll ride the subway with one transfer and sit. I'll ride the subway with one transfer and stand. I'll ride the tram on the direct route and sit. I'll ride the tram on the direct route and stand. I'll ride the tram with one transfer and sit. I'll ride the tram with one transfer and stand.",
+      "exampleTranslation": "我会乘坐地铁。 我会乘坐有轨电车。 我会乘地铁直达，并坐。 我会乘地铁直达，并站。 我会乘地铁一次换乘，并坐。 我会乘地铁一次换乘，并站。 我会乘有轨电车直达，并坐。 我会乘有轨电车直达，并站。 我会乘有轨电车一次换乘，并坐。 我会乘有轨电车一次换乘，并站。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-city-transfer-day-1",
+      "title": "交通和时刻表信息",
+      "wordIds": ["word-subway", "word-timetable", "word-direct", "word-route", "word-one", "word-transfer"]
+    },
+    {
+      "id": "group-city-transfer-day-2",
+      "title": "给定票价与坐站整句",
+      "wordIds": ["word-tram", "word-fare", "word-two", "word-four", "word-can", "word-sit"]
+    },
+    {
+      "id": "group-city-transfer-day-3",
+      "title": "表达三项选择的乘车安排",
+      "wordIds": ["word-stand", "word-have", "word-please", "word-will", "word-ride"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "vehicle",
+      "title": "本次模拟交通方式",
+      "values": { "subway": "地铁", "tram": "有轨电车" }
+    },
+    {
+      "key": "route",
+      "title": "本次给定路线与票价",
+      "values": {
+        "direct": "直达；给定票价两元",
+        "transfer": "一次换乘；给定票价四元"
+      }
+    },
+    {
+      "key": "position",
+      "title": "本次选择的乘车姿势",
+      "values": { "sit": "坐在标示座位", "stand": "站在标示乘车区" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-city-transfer-day-teach-1",
+      "kind": "teach",
+      "title": "交通和时刻表信息",
+      "prompt": "先看两种交通和两类路线的完整句子；每个选项所需说法都在词卡里。",
+      "requiresWordIds": [],
+      "groupId": "group-city-transfer-day-1"
+    },
+    {
+      "id": "unit-city-transfer-day-teach-2",
+      "kind": "teach",
+      "title": "给定票价与坐站整句",
+      "prompt": "本模拟票价是直接给定的两元/四元；两种交通的各路线都允许坐或站，不需换算。",
+      "requiresWordIds": [],
+      "groupId": "group-city-transfer-day-2"
+    },
+    {
+      "id": "unit-city-transfer-day-teach-3",
+      "kind": "teach",
+      "title": "表达三项选择的乘车安排",
+      "prompt": "八种完整安排先提供；最后表达只沿用此前三个选择。",
+      "requiresWordIds": [],
+      "groupId": "group-city-transfer-day-3"
+    },
+    {
+      "id": "unit-city-transfer-day-timetable",
+      "kind": "recognize",
+      "title": "读地铁时刻表上的两类路线",
+      "prompt": "本练习的地铁和电车都各有直达及一次同种交通换乘的路线。本页朗读的是地铁卡：直达9:00、换乘10:00，车站与接续点都直接标好。",
+      "requiresWordIds": [
+        "word-subway",
+        "word-timetable",
+        "word-direct",
+        "word-route",
+        "word-one",
+        "word-transfer",
+        "word-tram"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The subway timetable lists a direct route and a route with one transfer.",
+      "lineTranslation": "地铁时刻表列有直达路线和一次换乘路线。",
+      "options": [
+        {
+          "id": "city-transfer-day-timetable-match",
+          "english": "The subway timetable lists a direct route and a route with one transfer.",
+          "translation": "地铁时刻表列有直达路线和一次换乘路线。",
+          "wordIds": [
+            "word-subway",
+            "word-timetable",
+            "word-direct",
+            "word-route",
+            "word-one",
+            "word-transfer"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：地铁时刻表列有直达路线和一次换乘路线。"
+        },
+        {
+          "id": "city-transfer-day-timetable-other",
+          "english": "The tram timetable lists a direct route and a route with one transfer.",
+          "translation": "电车时刻表列有直达路线和一次换乘路线。",
+          "wordIds": [
+            "word-tram",
+            "word-timetable",
+            "word-direct",
+            "word-route",
+            "word-one",
+            "word-transfer"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“地铁时刻表列有直达路线和一次换乘路线。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-fare",
+      "kind": "recognize",
+      "title": "读两类路线直接给定的票价",
+      "prompt": "本模拟卡给定地铁和电车都按同一演示价：直达两元，一次换乘四元。只读数字，不推成真实城市票制，不算差价。",
+      "requiresWordIds": ["word-direct", "word-fare", "word-two", "word-one", "word-transfer", "word-four"],
+      "speaker": "模拟资料卡",
+      "line": "The direct fare is two yuan. The fare with one transfer is four yuan.",
+      "lineTranslation": "直达票价是两元，一次换乘的票价是四元。",
+      "options": [
+        {
+          "id": "city-transfer-day-fare-match",
+          "english": "The direct fare is two yuan. The fare with one transfer is four yuan.",
+          "translation": "直达票价是两元，一次换乘的票价是四元。",
+          "wordIds": ["word-direct", "word-fare", "word-two", "word-one", "word-transfer", "word-four"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：直达票价是两元，一次换乘的票价是四元。"
+        },
+        {
+          "id": "city-transfer-day-fare-other",
+          "english": "The direct fare is four yuan. The fare with one transfer is two yuan.",
+          "translation": "直达票价是四元，一次换乘的票价是两元。",
+          "wordIds": ["word-direct", "word-fare", "word-four", "word-one", "word-transfer", "word-two"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“直达票价是两元，一次换乘的票价是四元。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-sit-stand",
+      "kind": "recognize",
+      "title": "读明确允许的坐站方式",
+      "prompt": "两种演示交通的每条路线都给定有空座位和标示站立区，因此坐或站都可以。",
+      "requiresWordIds": ["word-can", "word-sit", "word-stand", "word-route"],
+      "speaker": "模拟资料卡",
+      "line": "You can sit or stand on either simulated route.",
+      "lineTranslation": "在任一模拟路线上，你都可以坐或站。",
+      "options": [
+        {
+          "id": "city-transfer-day-sit-stand-match",
+          "english": "You can sit or stand on either simulated route.",
+          "translation": "在任一模拟路线上，你都可以坐或站。",
+          "wordIds": ["word-can", "word-sit", "word-stand", "word-route"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：在任一模拟路线上，你都可以坐或站。"
+        },
+        {
+          "id": "city-transfer-day-sit-stand-other",
+          "english": "You cannot sit on either simulated route.",
+          "translation": "在任一模拟路线上，你都不能坐。",
+          "wordIds": ["word-can", "word-sit", "word-route"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“在任一模拟路线上，你都可以坐或站。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-order-timetable",
+      "kind": "order",
+      "title": "拼出请求路线时刻表的整句",
+      "prompt": "先练一次对给定卡片的请求句，后面再安排具体路线。",
+      "requiresWordIds": ["word-can", "word-have", "word-route", "word-timetable", "word-please"],
+      "tokens": ["Can I have", "the route timetable", "please"],
+      "options": [
+        {
+          "id": "city-transfer-day-order-timetable-sentence",
+          "english": "Can I have the route timetable, please?",
+          "translation": "可以请你给我路线时刻表吗？",
+          "wordIds": ["word-can", "word-have", "word-route", "word-timetable", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：可以请你给我路线时刻表吗？"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-choose-vehicle",
+      "kind": "choice",
+      "title": "选择本次模拟交通方式",
+      "prompt": "地铁和电车两套路线都明确给定可用，选择一种。",
+      "requiresWordIds": ["word-will", "word-ride", "word-subway", "word-tram"],
+      "speaker": "路线帮助台接待员",
+      "line": "Would you like the subway or the tram?",
+      "lineTranslation": "你想坐地铁还是有轨电车？",
+      "options": [
+        {
+          "id": "city-transfer-day-choose-vehicle-subway",
+          "english": "I'll ride the subway.",
+          "translation": "我会乘坐地铁。",
+          "wordIds": ["word-will", "word-ride", "word-subway"],
+          "acceptable": true,
+          "feedback": "你选择了“地铁”，后续按这个真实选择表达。",
+          "effects": { "vehicle": "subway" }
+        },
+        {
+          "id": "city-transfer-day-choose-vehicle-tram",
+          "english": "I'll ride the tram.",
+          "translation": "我会乘坐有轨电车。",
+          "wordIds": ["word-will", "word-ride", "word-tram"],
+          "acceptable": true,
+          "feedback": "你选择了“电车”，后续按这个真实选择表达。",
+          "effects": { "vehicle": "tram" }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-choose-route",
+      "kind": "choice",
+      "title": "选择直达或一次换乘",
+      "prompt": "两种交通都给定直达两元、一次换乘四元；站点与接续位置由卡片标好。选择本次路线。",
+      "requiresWordIds": ["word-will", "word-direct", "word-route", "word-one", "word-transfer"],
+      "speaker": "路线帮助台接待员",
+      "line": "Both transport cards offer a direct route and a route with one transfer.",
+      "lineTranslation": "两种交通卡都提供直达路线和一次换乘路线。",
+      "clarification": {
+        "english": "What is the fare with one transfer?",
+        "translation": "一次换乘的票价是多少？",
+        "reply": "The listed fare with one transfer is four yuan for either transport card.",
+        "replyTranslation": "任一交通演示卡列示的一次换乘票价都是四元。"
+      },
+      "options": [
+        {
+          "id": "city-transfer-day-choose-route-direct",
+          "english": "I'll use the direct route.",
+          "translation": "我会使用直达路线。",
+          "wordIds": ["word-will", "word-direct", "word-route"],
+          "acceptable": true,
+          "feedback": "你选择了“直达”，后续按这个真实选择表达。",
+          "effects": { "route": "direct" }
+        },
+        {
+          "id": "city-transfer-day-choose-route-transfer",
+          "english": "I'll use the route with one transfer.",
+          "translation": "我会使用一次换乘路线。",
+          "wordIds": ["word-will", "word-route", "word-one", "word-transfer"],
+          "acceptable": true,
+          "feedback": "你选择了“一次换乘”，后续按这个真实选择表达。",
+          "effects": { "route": "transfer" }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-choose-position",
+      "kind": "choice",
+      "title": "选择坐或站的模拟安排",
+      "prompt": "每条路线都给定有空座位和标示站立区。选择一种，最后把它与交通和路线一起说出。",
+      "requiresWordIds": ["word-will", "word-sit", "word-stand"],
+      "speaker": "路线帮助台接待员",
+      "line": "Would you like to sit or stand?",
+      "lineTranslation": "你想坐还是站？",
+      "options": [
+        {
+          "id": "city-transfer-day-choose-position-sit",
+          "english": "I'll sit.",
+          "translation": "我会坐。",
+          "wordIds": ["word-will", "word-sit"],
+          "acceptable": true,
+          "feedback": "你选择了“坐”，后续按这个真实选择表达。",
+          "effects": { "position": "sit" }
+        },
+        {
+          "id": "city-transfer-day-choose-position-stand",
+          "english": "I'll stand.",
+          "translation": "我会站。",
+          "wordIds": ["word-will", "word-stand"],
+          "acceptable": true,
+          "feedback": "你选择了“站”，后续按这个真实选择表达。",
+          "effects": { "position": "stand" }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-express-final",
+      "kind": "express",
+      "title": "表达三个实际选择组成的乘车安排",
+      "prompt": "交通、路线和坐站方式已选好。请按这三个选择说出模拟安排，票价沿用给定卡片。",
+      "requiresWordIds": [
+        "word-will",
+        "word-ride",
+        "word-subway",
+        "word-direct",
+        "word-route",
+        "word-sit",
+        "word-stand",
+        "word-one",
+        "word-transfer",
+        "word-tram"
+      ],
+      "speaker": "路线帮助台接待员",
+      "cases": [
+        {
+          "when": { "vehicle": "subway", "route": "direct", "position": "sit" },
+          "prompt": "你选了地铁、直达、坐。给定票价两元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-subway-direct-sit",
+              "english": "I'll ride the subway on the direct route and sit.",
+              "translation": "我会乘地铁直达，并坐。",
+              "wordIds": ["word-will", "word-ride", "word-subway", "word-direct", "word-route", "word-sit"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the subway on the direct route. You can sit. The listed fare is two yuan.”——本模拟安排为地铁直达，可坐，列示票价两元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will sit while I ride the subway on the direct route.",
+                "My choice is to ride the subway on the direct route and sit.",
+                "I'll sit as I ride the subway on the direct route."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "subway",
+            "route": "direct",
+            "position": "stand"
+          },
+          "prompt": "你选了地铁、直达、站。给定票价两元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-subway-direct-stand",
+              "english": "I'll ride the subway on the direct route and stand.",
+              "translation": "我会乘地铁直达，并站。",
+              "wordIds": ["word-will", "word-ride", "word-subway", "word-direct", "word-route", "word-stand"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the subway on the direct route. You can stand. The listed fare is two yuan.”——本模拟安排为地铁直达，可站，列示票价两元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will stand while I ride the subway on the direct route.",
+                "My choice is to ride the subway on the direct route and stand.",
+                "I'll stand as I ride the subway on the direct route."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "subway",
+            "route": "transfer",
+            "position": "sit"
+          },
+          "prompt": "你选了地铁、一次换乘、坐。给定票价四元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-subway-transfer-sit",
+              "english": "I'll ride the subway with one transfer and sit.",
+              "translation": "我会乘地铁一次换乘，并坐。",
+              "wordIds": ["word-will", "word-ride", "word-subway", "word-one", "word-transfer", "word-sit"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the subway with one transfer. You can sit. The listed fare is four yuan.”——本模拟安排为地铁一次换乘，可坐，列示票价四元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will sit while I ride the subway with one transfer.",
+                "My choice is to ride the subway with one transfer and sit.",
+                "I'll sit as I ride the subway with one transfer."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "subway",
+            "route": "transfer",
+            "position": "stand"
+          },
+          "prompt": "你选了地铁、一次换乘、站。给定票价四元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-subway-transfer-stand",
+              "english": "I'll ride the subway with one transfer and stand.",
+              "translation": "我会乘地铁一次换乘，并站。",
+              "wordIds": ["word-will", "word-ride", "word-subway", "word-one", "word-transfer", "word-stand"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the subway with one transfer. You can stand. The listed fare is four yuan.”——本模拟安排为地铁一次换乘，可站，列示票价四元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will stand while I ride the subway with one transfer.",
+                "My choice is to ride the subway with one transfer and stand.",
+                "I'll stand as I ride the subway with one transfer."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "vehicle": "tram", "route": "direct", "position": "sit" },
+          "prompt": "你选了有轨电车、直达、坐。给定票价两元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-tram-direct-sit",
+              "english": "I'll ride the tram on the direct route and sit.",
+              "translation": "我会乘有轨电车直达，并坐。",
+              "wordIds": ["word-will", "word-ride", "word-tram", "word-direct", "word-route", "word-sit"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the tram on the direct route. You can sit. The listed fare is two yuan.”——本模拟安排为有轨电车直达，可坐，列示票价两元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will sit while I ride the tram on the direct route.",
+                "My choice is to ride the tram on the direct route and sit.",
+                "I'll sit as I ride the tram on the direct route."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "vehicle": "tram", "route": "direct", "position": "stand" },
+          "prompt": "你选了有轨电车、直达、站。给定票价两元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-tram-direct-stand",
+              "english": "I'll ride the tram on the direct route and stand.",
+              "translation": "我会乘有轨电车直达，并站。",
+              "wordIds": ["word-will", "word-ride", "word-tram", "word-direct", "word-route", "word-stand"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the tram on the direct route. You can stand. The listed fare is two yuan.”——本模拟安排为有轨电车直达，可站，列示票价两元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will stand while I ride the tram on the direct route.",
+                "My choice is to ride the tram on the direct route and stand.",
+                "I'll stand as I ride the tram on the direct route."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "vehicle": "tram", "route": "transfer", "position": "sit" },
+          "prompt": "你选了有轨电车、一次换乘、坐。给定票价四元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-tram-transfer-sit",
+              "english": "I'll ride the tram with one transfer and sit.",
+              "translation": "我会乘有轨电车一次换乘，并坐。",
+              "wordIds": ["word-will", "word-ride", "word-tram", "word-one", "word-transfer", "word-sit"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the tram with one transfer. You can sit. The listed fare is four yuan.”——本模拟安排为有轨电车一次换乘，可坐，列示票价四元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will sit while I ride the tram with one transfer.",
+                "My choice is to ride the tram with one transfer and sit.",
+                "I'll sit as I ride the tram with one transfer."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "tram",
+            "route": "transfer",
+            "position": "stand"
+          },
+          "prompt": "你选了有轨电车、一次换乘、站。给定票价四元。请只按这些选择表达安排，不需要算钱。",
+          "line": "Tell me your transport, route and sitting or standing choice.",
+          "lineTranslation": "请告诉我你的交通、路线以及坐或站的选择。",
+          "options": [
+            {
+              "id": "city-transfer-day-express-final-tram-transfer-stand",
+              "english": "I'll ride the tram with one transfer and stand.",
+              "translation": "我会乘有轨电车一次换乘，并站。",
+              "wordIds": ["word-will", "word-ride", "word-tram", "word-one", "word-transfer", "word-stand"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“You chose the tram with one transfer. You can stand. The listed fare is four yuan.”——本模拟安排为有轨电车一次换乘，可站，列示票价四元。回复核对了所选模拟安排，没有完成付款或实际乘车。",
+              "accepted": [
+                "I will stand while I ride the tram with one transfer.",
+                "My choice is to ride the tram with one transfer and stand.",
+                "I'll stand as I ride the tram with one transfer."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-transfer-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "vehicle": "subway", "route": "direct", "position": "sit" },
+          "prompt": "你本次实际选择地铁、直达、坐在标示座位，并表达了这份模拟安排。接待员按给定卡确认列示票价为两元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "subway",
+            "route": "direct",
+            "position": "stand"
+          },
+          "prompt": "你本次实际选择地铁、直达、站在标示区域，并表达了这份模拟安排。接待员按给定卡确认列示票价为两元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "subway",
+            "route": "transfer",
+            "position": "sit"
+          },
+          "prompt": "你本次实际选择地铁、一次同种交通换乘、坐在标示座位，并表达了这份模拟安排。接待员按给定卡确认列示票价为四元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "subway",
+            "route": "transfer",
+            "position": "stand"
+          },
+          "prompt": "你本次实际选择地铁、一次同种交通换乘、站在标示区域，并表达了这份模拟安排。接待员按给定卡确认列示票价为四元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "vehicle": "tram", "route": "direct", "position": "sit" },
+          "prompt": "你本次实际选择有轨电车、直达、坐在标示座位，并表达了这份模拟安排。接待员按给定卡确认列示票价为两元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "vehicle": "tram", "route": "direct", "position": "stand" },
+          "prompt": "你本次实际选择有轨电车、直达、站在标示区域，并表达了这份模拟安排。接待员按给定卡确认列示票价为两元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "vehicle": "tram", "route": "transfer", "position": "sit" },
+          "prompt": "你本次实际选择有轨电车、一次同种交通换乘、坐在标示座位，并表达了这份模拟安排。接待员按给定卡确认列示票价为四元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "tram",
+            "route": "transfer",
+            "position": "stand"
+          },
+          "prompt": "你本次实际选择有轨电车、一次同种交通换乘、站在标示区域，并表达了这份模拟安排。接待员按给定卡确认列示票价为四元，票价与换乘次数均直接给定。没有换算或真实付款乘车。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-transfer-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-transfer-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构路线卡选地铁或电车、直达或一次换乘、坐或站。票价与换乘次数直接给定，最后表达三个选择形成的模拟安排。",
+    "icon": "compass",
+    "minutes": 15,
+    "order": 67,
+    "theme": "travel"
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-banking-day",
+  "type": "application",
+  "title": "银行业务与账户安全：综合应用",
+  "description": "在银行业务与账户安全的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-withdraw",
+      "english": "withdraw",
+      "translation": "取款；撤回",
+      "example": "I need to withdraw some cash. I will withdraw some cash. I am going to withdraw some cash. I plan to withdraw some cash.",
+      "exampleTranslation": "我需要取一些现金。 我会取一些现金。 我打算取一些现金。 我计划取一些现金。"
+    },
+    {
+      "id": "word-withdrawal",
+      "english": "withdrawal",
+      "translation": "取款；撤回",
+      "example": "The statement shows a cash withdrawal.",
+      "exampleTranslation": "对账单显示了一笔现金取款。"
+    },
+    {
+      "id": "word-overdraft",
+      "english": "overdraft",
+      "translation": "透支；透支额度",
+      "example": "Ask the bank about the overdraft fee.",
+      "exampleTranslation": "向银行询问透支费用。"
+    },
+    {
+      "id": "word-mortgage",
+      "english": "mortgage",
+      "translation": "房屋抵押贷款",
+      "example": "The bank sent details about the mortgage.",
+      "exampleTranslation": "银行寄来了房屋抵押贷款的说明。"
+    },
+    {
+      "id": "word-credit",
+      "english": "credit",
+      "translation": "信用；贷记款项",
+      "example": "The refund appears as a credit on the statement.",
+      "exampleTranslation": "退款在对账单上显示为一笔贷记款项。"
+    },
+    {
+      "id": "word-collateral",
+      "english": "collateral",
+      "translation": "抵押物；担保品",
+      "example": "The agreement lists the collateral for the loan.",
+      "exampleTranslation": "协议列明了贷款的抵押物。"
+    },
+    {
+      "id": "word-repayment",
+      "english": "repayment",
+      "translation": "偿还；还款",
+      "example": "The first repayment is due next month. I will check the repayment date. I am going to check the repayment date. I plan to check the repayment date.",
+      "exampleTranslation": "第一笔还款下个月到期。 我会核对还款日期。 我打算核对还款日期。 我计划核对还款日期。"
+    },
+    {
+      "id": "word-repay",
+      "english": "repay",
+      "translation": "偿还",
+      "example": "I plan to repay the loan on time.",
+      "exampleTranslation": "我计划按时偿还贷款。"
+    },
+    {
+      "id": "word-transaction",
+      "english": "transaction",
+      "translation": "交易；业务办理",
+      "example": "I do not recognize this transaction. I will check the transaction. I am going to check the transaction. I plan to check the transaction.",
+      "exampleTranslation": "我不认识这笔交易。 我会核对这笔交易。 我打算核对这笔交易。 我计划核对这笔交易。"
+    },
+    {
+      "id": "word-beneficiary",
+      "english": "beneficiary",
+      "translation": "收款人；受益人",
+      "example": "Please check the beneficiary's name.",
+      "exampleTranslation": "请核对收款人的姓名。"
+    },
+    {
+      "id": "word-remittance",
+      "english": "remittance",
+      "translation": "汇款；汇款款项",
+      "example": "The remittance arrived yesterday.",
+      "exampleTranslation": "汇款昨天到账了。"
+    },
+    {
+      "id": "word-fraud",
+      "english": "fraud",
+      "translation": "欺诈",
+      "example": "The bank is investigating possible fraud.",
+      "exampleTranslation": "银行正在调查可能存在的欺诈。"
+    },
+    {
+      "id": "word-scam",
+      "english": "scam",
+      "translation": "骗局；诈骗",
+      "example": "That message may be a scam.",
+      "exampleTranslation": "那条消息可能是一个骗局。"
+    },
+    {
+      "id": "word-suspicious",
+      "english": "suspicious",
+      "translation": "可疑的",
+      "example": "I received a suspicious email about my account.",
+      "exampleTranslation": "我收到了一封有关账户的可疑邮件。"
+    },
+    {
+      "id": "word-verification",
+      "english": "verification",
+      "translation": "核实；验证",
+      "example": "The payment needs an extra verification step.",
+      "exampleTranslation": "这笔付款需要额外的验证步骤。"
+    },
+    {
+      "id": "word-contactless",
+      "english": "contactless",
+      "translation": "非接触式的",
+      "example": "Can I make a contactless payment? I will ask about contactless payment. I am going to ask about contactless payment. I plan to ask about contactless payment.",
+      "exampleTranslation": "我可以使用非接触式付款吗？ 我会询问非接触式付款。 我打算询问非接触式付款。 我计划询问非接触式付款。"
+    },
+    {
+      "id": "word-decline",
+      "english": "decline",
+      "translation": "拒绝；下降",
+      "example": "The bank may decline this payment.",
+      "exampleTranslation": "银行可能会拒绝这笔付款。"
+    },
+    {
+      "id": "word-monthly",
+      "english": "monthly",
+      "translation": "每月的；每月一次",
+      "example": "The monthly statement arrived today.",
+      "exampleTranslation": "月度对账单今天到了。"
+    },
+    {
+      "id": "word-annual",
+      "english": "annual",
+      "translation": "每年的；年度的",
+      "example": "There is an annual fee for this service.",
+      "exampleTranslation": "这项服务有一笔年费。"
+    },
+    {
+      "id": "word-lender",
+      "english": "lender",
+      "translation": "贷款人；出借方",
+      "example": "The lender explained the repayment dates. I will contact the lender. I am going to contact the lender. I plan to contact the lender.",
+      "exampleTranslation": "出借方说明了还款日期。 我会联系出借方。 我打算联系出借方。 我计划联系出借方。"
+    },
+    {
+      "id": "word-borrower",
+      "english": "borrower",
+      "translation": "借款人",
+      "example": "The borrower signed the agreement.",
+      "exampleTranslation": "借款人签署了协议。"
+    },
+    {
+      "id": "word-principal",
+      "english": "principal",
+      "translation": "本金；主要的；校长",
+      "example": "The statement separates the principal from interest.",
+      "exampleTranslation": "对账单将本金和利息分开列出。"
+    },
+    {
+      "id": "word-rebate",
+      "english": "rebate",
+      "translation": "返还款；回扣",
+      "example": "The company offered a rebate on this purchase.",
+      "exampleTranslation": "公司为这次购买提供了返还款。"
+    },
+    {
+      "id": "word-exemption",
+      "english": "exemption",
+      "translation": "豁免；免除",
+      "example": "The form asks whether you qualify for an exemption.",
+      "exampleTranslation": "表格询问你是否符合豁免资格。"
+    },
+    {
+      "id": "word-cashpoint",
+      "english": "cashpoint",
+      "translation": "自动取款机（英式）",
+      "example": "There is a cashpoint outside the bank. I will find a cashpoint. I am going to find a cashpoint. I plan to find a cashpoint.",
+      "exampleTranslation": "银行外面有一台自动取款机。 我会寻找自动取款机。 我打算寻找自动取款机。 我计划寻找自动取款机。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-banking-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-withdraw",
+        "word-withdrawal",
+        "word-overdraft",
+        "word-mortgage",
+        "word-credit",
+        "word-collateral",
+        "word-repayment",
+        "word-repay"
+      ]
+    },
+    {
+      "id": "group-scenario-banking-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-transaction",
+        "word-beneficiary",
+        "word-remittance",
+        "word-fraud",
+        "word-scam",
+        "word-suspicious",
+        "word-verification",
+        "word-contactless"
+      ]
+    },
+    {
+      "id": "group-scenario-banking-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-decline",
+        "word-monthly",
+        "word-annual",
+        "word-lender",
+        "word-borrower",
+        "word-principal",
+        "word-rebate",
+        "word-exemption"
+      ]
+    },
+    { "id": "group-scenario-banking-day-4", "title": "回看本场景词句 4", "wordIds": ["word-cashpoint"] },
+    {
+      "id": "group-scenario-banking-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会取一些现金。", "b": "我会核对还款日期。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会核对这笔交易。", "b": "我会询问非接触式付款。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会联系出借方。", "b": "我会寻找自动取款机。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-banking-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-banking-day-1"
+    },
+    {
+      "id": "unit-scenario-banking-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-banking-day-2"
+    },
+    {
+      "id": "unit-scenario-banking-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-banking-day-3"
+    },
+    {
+      "id": "unit-scenario-banking-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-banking-day-4"
+    },
+    {
+      "id": "unit-scenario-banking-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-banking-day-expressions"
+    },
+    {
+      "id": "unit-scenario-banking-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 withdraw 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I need to withdraw some cash.",
+      "lineTranslation": "我需要取一些现金。",
+      "requiresWordIds": ["word-withdraw", "word-withdrawal"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-recognize-1-target",
+          "english": "withdraw",
+          "translation": "取款；撤回",
+          "wordIds": ["word-withdraw"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-day-recognize-1-other",
+          "english": "withdrawal",
+          "translation": "取款；撤回",
+          "wordIds": ["word-withdrawal"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 collateral 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The agreement lists the collateral for the loan.",
+      "lineTranslation": "协议列明了贷款的抵押物。",
+      "requiresWordIds": ["word-collateral", "word-repayment"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-recognize-2-target",
+          "english": "collateral",
+          "translation": "抵押物；担保品",
+          "wordIds": ["word-collateral"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-day-recognize-2-other",
+          "english": "repayment",
+          "translation": "偿还；还款",
+          "wordIds": ["word-repayment"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 transaction 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I do not recognize this transaction.",
+      "lineTranslation": "我不认识这笔交易。",
+      "requiresWordIds": ["word-transaction", "word-beneficiary"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-recognize-3-target",
+          "english": "transaction",
+          "translation": "交易；业务办理",
+          "wordIds": ["word-transaction"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-day-recognize-3-other",
+          "english": "beneficiary",
+          "translation": "收款人；受益人",
+          "wordIds": ["word-beneficiary"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 suspicious 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I received a suspicious email about my account.",
+      "lineTranslation": "我收到了一封有关账户的可疑邮件。",
+      "requiresWordIds": ["word-suspicious", "word-verification"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-recognize-4-target",
+          "english": "suspicious",
+          "translation": "可疑的",
+          "wordIds": ["word-suspicious"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-day-recognize-4-other",
+          "english": "verification",
+          "translation": "核实；验证",
+          "wordIds": ["word-verification"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 decline 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The bank may decline this payment.",
+      "lineTranslation": "银行可能会拒绝这笔付款。",
+      "requiresWordIds": ["word-decline", "word-monthly"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-recognize-5-target",
+          "english": "decline",
+          "translation": "拒绝；下降",
+          "wordIds": ["word-decline"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-day-recognize-5-other",
+          "english": "monthly",
+          "translation": "每月的；每月一次",
+          "wordIds": ["word-monthly"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 rebate 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The company offered a rebate on this purchase.",
+      "lineTranslation": "公司为这次购买提供了返还款。",
+      "requiresWordIds": ["word-rebate", "word-exemption"],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-recognize-6-target",
+          "english": "rebate",
+          "translation": "返还款；回扣",
+          "wordIds": ["word-rebate"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-banking-day-recognize-6-other",
+          "english": "exemption",
+          "translation": "豁免；免除",
+          "wordIds": ["word-exemption"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会取一些现金。",
+      "requiresWordIds": ["word-withdraw", "word-i"],
+      "tokens": ["I", "will", "withdraw", "some", "cash."],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-order-plan",
+          "english": "I will withdraw some cash.",
+          "translation": "我会取一些现金。",
+          "wordIds": ["word-withdraw", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will withdraw some cash.",
+            "I am going to withdraw some cash.",
+            "I plan to withdraw some cash."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-withdraw",
+        "word-repayment",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-choose-choice1-a",
+          "english": "I will withdraw some cash.",
+          "translation": "我会取一些现金。",
+          "wordIds": ["word-withdraw", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will withdraw some cash.",
+            "I am going to withdraw some cash.",
+            "I plan to withdraw some cash."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-banking-day-choose-choice1-b",
+          "english": "I will check the repayment date.",
+          "translation": "我会核对还款日期。",
+          "wordIds": ["word-repayment", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the repayment date.",
+            "I am going to check the repayment date.",
+            "I plan to check the repayment date."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-withdraw",
+        "word-repayment",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-day-express-choice1-a",
+              "english": "I will withdraw some cash.",
+              "translation": "我会取一些现金。",
+              "wordIds": ["word-withdraw", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will withdraw some cash.",
+                "I am going to withdraw some cash.",
+                "I plan to withdraw some cash."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-day-express-choice1-b",
+              "english": "I will check the repayment date.",
+              "translation": "我会核对还款日期。",
+              "wordIds": ["word-repayment", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the repayment date.",
+                "I am going to check the repayment date.",
+                "I plan to check the repayment date."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-banking-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-transaction",
+        "word-contactless",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-choose-choice2-a",
+          "english": "I will check the transaction.",
+          "translation": "我会核对这笔交易。",
+          "wordIds": ["word-transaction", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the transaction.",
+            "I am going to check the transaction.",
+            "I plan to check the transaction."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-banking-day-choose-choice2-b",
+          "english": "I will ask about contactless payment.",
+          "translation": "我会询问非接触式付款。",
+          "wordIds": ["word-contactless", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask about contactless payment.",
+            "I am going to ask about contactless payment.",
+            "I plan to ask about contactless payment."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-transaction",
+        "word-contactless",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-day-express-choice2-a",
+              "english": "I will check the transaction.",
+              "translation": "我会核对这笔交易。",
+              "wordIds": ["word-transaction", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the transaction.",
+                "I am going to check the transaction.",
+                "I plan to check the transaction."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-day-express-choice2-b",
+              "english": "I will ask about contactless payment.",
+              "translation": "我会询问非接触式付款。",
+              "wordIds": ["word-contactless", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask about contactless payment.",
+                "I am going to ask about contactless payment.",
+                "I plan to ask about contactless payment."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-banking-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-lender",
+        "word-cashpoint",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-choose-choice3-a",
+          "english": "I will contact the lender.",
+          "translation": "我会联系出借方。",
+          "wordIds": ["word-lender", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will contact the lender.",
+            "I am going to contact the lender.",
+            "I plan to contact the lender."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-banking-day-choose-choice3-b",
+          "english": "I will find a cashpoint.",
+          "translation": "我会寻找自动取款机。",
+          "wordIds": ["word-cashpoint", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will find a cashpoint.",
+            "I am going to find a cashpoint.",
+            "I plan to find a cashpoint."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-banking-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-lender",
+        "word-cashpoint",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-day-express-choice3-a",
+              "english": "I will contact the lender.",
+              "translation": "我会联系出借方。",
+              "wordIds": ["word-lender", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will contact the lender.",
+                "I am going to contact the lender.",
+                "I plan to contact the lender."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-banking-day-express-choice3-b",
+              "english": "I will find a cashpoint.",
+              "translation": "我会寻找自动取款机。",
+              "wordIds": ["word-cashpoint", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will find a cashpoint.",
+                "I am going to find a cashpoint.",
+                "I plan to find a cashpoint."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-banking-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-banking-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 295,
+    "theme": "money",
+    "summary": "2500词进阶场景 · 银行业务与账户安全",
+    "minutes": 15
+  }
+}

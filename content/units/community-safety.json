@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-community-safety",
+  "type": "teaching",
+  "title": "读岗位与案件卡，请求联络警务人员或保安",
+  "description": "区分联络岗位、规则、法律与案件身份，只按给定卡请求说话。",
+  "contextDefaults": { "contact": null },
+  "words": [
+    {
+      "id": "word-police",
+      "english": "police",
+      "translation": "警察；警方（集合称呼）",
+      "example": "A police officer and a firefighter are on the contact card.",
+      "exampleTranslation": "联络卡上有一位警务工作人员和一位消防员。"
+    },
+    {
+      "id": "word-firefighter",
+      "english": "firefighter",
+      "translation": "消防员",
+      "example": "A police officer and a firefighter are on the contact card.",
+      "exampleTranslation": "联络卡上有一位警务工作人员和一位消防员。"
+    },
+    {
+      "id": "word-guard",
+      "english": "guard",
+      "translation": "守卫；保安",
+      "example": "The guard works for the local authority. Could I speak to the guard, please? May I speak to the guard, please?",
+      "exampleTranslation": "这位保安为本地主管机构工作。 我可以与保安说话吗？ 我可以与保安说话吗？"
+    },
+    {
+      "id": "word-authority",
+      "english": "authority",
+      "translation": "当局；主管机构",
+      "example": "The guard works for the local authority.",
+      "exampleTranslation": "这位保安为本地主管机构工作。"
+    },
+    {
+      "id": "word-rule",
+      "english": "rule",
+      "translation": "规则",
+      "example": "The rule and the law are printed on separate cards.",
+      "exampleTranslation": "规则与法规印在不同卡上。"
+    },
+    {
+      "id": "word-law",
+      "english": "law",
+      "translation": "法律；法规",
+      "example": "The rule and the law are printed on separate cards.",
+      "exampleTranslation": "规则与法规印在不同卡上。"
+    },
+    {
+      "id": "word-crime",
+      "english": "crime",
+      "translation": "犯罪；罪行",
+      "example": "The case record confirms a crime: a theft.",
+      "exampleTranslation": "案件记录确认了一项犯罪：盗窃。"
+    },
+    {
+      "id": "word-theft",
+      "english": "theft",
+      "translation": "盗窃；偷窃",
+      "example": "The case record confirms a crime: a theft.",
+      "exampleTranslation": "案件记录确认了一项犯罪：盗窃。"
+    },
+    {
+      "id": "word-thief",
+      "english": "thief",
+      "translation": "窃贼；小偷",
+      "example": "The thief in the solved story is not the suspect in the pending case.",
+      "exampleTranslation": "结案故事里的盗贼不是待查案件中的嫌疑人。"
+    },
+    {
+      "id": "word-suspect",
+      "english": "suspect",
+      "translation": "嫌疑人；怀疑",
+      "example": "The thief in the solved story is not the suspect in the pending case.",
+      "exampleTranslation": "结案故事里的盗贼不是待查案件中的嫌疑人。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like to speak to the guard, please. Could I speak to the police officer, please?",
+      "exampleTranslation": "我想与保安说话，谢谢。 我可以与警务工作人员说话吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I speak to the police officer, please? I would like to speak to the police officer, please.",
+      "exampleTranslation": "我可以与警务工作人员说话吗？ 我可以与警务工作人员说话吗？"
+    },
+    {
+      "id": "word-speak",
+      "english": "speak",
+      "translation": "说话；讲（语言）",
+      "example": "May I speak to the guard, please? Could I speak to the guard, please? I would like to speak to the guard, please.",
+      "exampleTranslation": "我可以与保安说话吗？ 我可以与保安说话吗？ 我可以与保安说话吗？"
+    },
+    {
+      "id": "word-officer",
+      "english": "officer",
+      "translation": "官员；工作人员",
+      "example": "The police officer is named on the contact card. May I speak to the police officer, please?",
+      "exampleTranslation": "联络卡明确给出警务工作人员。 我可以与警务工作人员说话吗？"
+    },
+    {
+      "id": "word-work",
+      "english": "work",
+      "translation": "工作；从事；致力于",
+      "example": "The guard works for the local authority.",
+      "exampleTranslation": "这位保安为本地主管机构工作。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-community-safety-first",
+      "title": "联络岗位与规则范围",
+      "wordIds": ["word-police", "word-firefighter", "word-guard", "word-authority", "word-rule"]
+    },
+    {
+      "id": "group-community-safety-second",
+      "title": "法规与两张案件身份卡",
+      "wordIds": ["word-law", "word-crime", "word-theft", "word-thief", "word-suspect"]
+    },
+    {
+      "id": "group-community-safety-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-please", "word-speak", "word-officer", "word-work"]
+    }
+  ],
+  "resultFields": [
+    { "key": "contact", "title": "选联络对象", "values": { "police": "警务工作人员", "guard": "保安" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-community-safety-teach-1",
+      "kind": "teach",
+      "title": "联络岗位与规则范围",
+      "prompt": "虚构联络卡列一位警务工作人员和一位消防员，另一张岗位卡列保安及其主管机构。场馆规则与虚构国家法规分别打印。已结案故事确认Rin是盗窃者；独立待查案件只把Sol列为嫌疑人，不能把嫌疑人说成已定罪者。联络练习仅请求说话，没有派遣或处理结果。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-community-safety-first"
+    },
+    {
+      "id": "unit-community-safety-teach-2",
+      "kind": "teach",
+      "title": "法规与两张案件身份卡",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-community-safety-second"
+    },
+    {
+      "id": "unit-community-safety-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-community-safety-support"
+    },
+    {
+      "id": "unit-community-safety-recognize-1",
+      "kind": "recognize",
+      "title": "读两种明示岗位",
+      "prompt": "卡A直接列岗位名称，不能从制服外观推断身份或资格。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-police",
+        "word-firefighter",
+        "word-officer",
+        "word-guard",
+        "word-authority",
+        "word-work"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "A police officer and a firefighter are on the contact card.",
+      "lineTranslation": "联络卡上有一位警务工作人员和一位消防员。",
+      "options": [
+        {
+          "id": "unit-community-safety-recognize-1-yes",
+          "english": "A police officer and a firefighter are on the contact card.",
+          "translation": "联络卡上有一位警务工作人员和一位消防员。",
+          "wordIds": ["word-police", "word-firefighter", "word-officer"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-safety-recognize-1-other",
+          "english": "The guard works for the local authority.",
+          "translation": "这位保安为本地主管机构工作。",
+          "wordIds": ["word-guard", "word-authority", "word-work"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-safety-recognize-2",
+      "kind": "recognize",
+      "title": "读岗位与所属机构",
+      "prompt": "卡B明确写保安的所属机构，不推断其能完成救援。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-guard", "word-authority", "word-work", "word-rule", "word-law"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The guard works for the local authority.",
+      "lineTranslation": "这位保安为本地主管机构工作。",
+      "options": [
+        {
+          "id": "unit-community-safety-recognize-2-yes",
+          "english": "The guard works for the local authority.",
+          "translation": "这位保安为本地主管机构工作。",
+          "wordIds": ["word-guard", "word-authority", "word-work"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-safety-recognize-2-other",
+          "english": "The rule and the law are printed on separate cards.",
+          "translation": "规则与法规印在不同卡上。",
+          "wordIds": ["word-rule", "word-law"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-safety-recognize-3",
+      "kind": "recognize",
+      "title": "分清规则和法规卡",
+      "prompt": "卡C分别标场馆规则与虚构国家法规，只读给定范围。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-rule", "word-law", "word-crime", "word-theft"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The rule and the law are printed on separate cards.",
+      "lineTranslation": "规则与法规印在不同卡上。",
+      "options": [
+        {
+          "id": "unit-community-safety-recognize-3-yes",
+          "english": "The rule and the law are printed on separate cards.",
+          "translation": "规则与法规印在不同卡上。",
+          "wordIds": ["word-rule", "word-law"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-safety-recognize-3-other",
+          "english": "The case record confirms a crime: a theft.",
+          "translation": "案件记录确认了一项犯罪：盗窃。",
+          "wordIds": ["word-crime", "word-theft"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-safety-recognize-4",
+      "kind": "recognize",
+      "title": "按已给定记录读案件类别",
+      "prompt": "卡D是虚构已结案故事，盗窃类别已明确给出。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-crime", "word-theft", "word-thief", "word-suspect"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The case record confirms a crime: a theft.",
+      "lineTranslation": "案件记录确认了一项犯罪：盗窃。",
+      "options": [
+        {
+          "id": "unit-community-safety-recognize-4-yes",
+          "english": "The case record confirms a crime: a theft.",
+          "translation": "案件记录确认了一项犯罪：盗窃。",
+          "wordIds": ["word-crime", "word-theft"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-safety-recognize-4-other",
+          "english": "The thief in the solved story is not the suspect in the pending case.",
+          "translation": "结案故事里的盗贼不是待查案件中的嫌疑人。",
+          "wordIds": ["word-thief", "word-suspect"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-safety-recognize-5",
+      "kind": "recognize",
+      "title": "保留两个案件身份的区别",
+      "prompt": "Rin是已结案故事的盗窃者；Sol只在独立待查卡中列为嫌疑人。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-thief", "word-suspect", "word-police", "word-firefighter", "word-officer"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The thief in the solved story is not the suspect in the pending case.",
+      "lineTranslation": "结案故事里的盗贼不是待查案件中的嫌疑人。",
+      "options": [
+        {
+          "id": "unit-community-safety-recognize-5-yes",
+          "english": "The thief in the solved story is not the suspect in the pending case.",
+          "translation": "结案故事里的盗贼不是待查案件中的嫌疑人。",
+          "wordIds": ["word-thief", "word-suspect"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-community-safety-recognize-5-other",
+          "english": "A police officer and a firefighter are on the contact card.",
+          "translation": "联络卡上有一位警务工作人员和一位消防员。",
+          "wordIds": ["word-police", "word-firefighter", "word-officer"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-community-safety-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我可以与保安说话吗？”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-guard", "word-i", "word-please", "word-speak"],
+      "tokens": ["Could", "I", "speak", "to", "the", "guard,", "please?"],
+      "options": [
+        {
+          "id": "unit-community-safety-order-answer",
+          "english": "Could I speak to the guard, please?",
+          "translation": "我可以与保安说话吗？",
+          "wordIds": ["word-guard", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Could I speak to the guard, please?"]
+        }
+      ]
+    },
+    {
+      "id": "unit-community-safety-choice",
+      "kind": "choice",
+      "title": "选联络对象",
+      "prompt": "资料桌的警务工作人员与保安都可接收练习询问；选一位，只请求联络。",
+      "requiresWordIds": ["word-police", "word-i", "word-please", "word-speak", "word-officer", "word-guard"],
+      "options": [
+        {
+          "id": "unit-community-safety-choose-police",
+          "english": "Could I speak to the police officer, please?",
+          "translation": "我可以与警务工作人员说话吗？",
+          "wordIds": ["word-police", "word-i", "word-please", "word-speak", "word-officer"],
+          "acceptable": true,
+          "feedback": "你选择了警务工作人员。接下来用这一项做完整表达。",
+          "effects": { "contact": "police" }
+        },
+        {
+          "id": "unit-community-safety-choose-guard",
+          "english": "Could I speak to the guard, please?",
+          "translation": "我可以与保安说话吗？",
+          "wordIds": ["word-guard", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "你选择了保安。接下来用这一项做完整表达。",
+          "effects": { "contact": "guard" }
+        }
+      ]
+    },
+    {
+      "id": "unit-community-safety-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "保留所选对象与联络请求。",
+      "requiresWordIds": ["word-police", "word-i", "word-please", "word-speak", "word-officer", "word-guard"],
+      "speaker": "虚构联络台 Jo",
+      "line": "Who would you like to speak to?",
+      "lineTranslation": "你想与谁说话？",
+      "cases": [
+        {
+          "when": { "contact": "police" },
+          "prompt": "保留所选对象与联络请求。",
+          "options": [
+            {
+              "id": "unit-community-safety-express-police",
+              "english": "Could I speak to the police officer, please?",
+              "translation": "我可以与警务工作人员说话吗？",
+              "wordIds": ["word-police", "word-i", "word-please", "word-speak", "word-officer"],
+              "acceptable": true,
+              "feedback": "你请求联络给定警务工作人员，未得到派遣或案件处理结果。",
+              "accepted": [
+                "Could I speak to the police officer, please?",
+                "I would like to speak to the police officer, please.",
+                "May I speak to the police officer, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "contact": "guard" },
+          "prompt": "保留所选对象与联络请求。",
+          "options": [
+            {
+              "id": "unit-community-safety-express-guard",
+              "english": "Could I speak to the guard, please?",
+              "translation": "我可以与保安说话吗？",
+              "wordIds": ["word-guard", "word-i", "word-please", "word-speak"],
+              "acceptable": true,
+              "feedback": "你请求联络给定保安，未得到派遣或案件处理结果。",
+              "accepted": [
+                "Could I speak to the guard, please?",
+                "I would like to speak to the guard, please.",
+                "May I speak to the guard, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Who would you like to speak to?",
+        "replyTranslation": "你想与谁说话？"
+      }
+    },
+    {
+      "id": "unit-community-safety-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "contact": "police" },
+          "prompt": "你请求联络给定警务工作人员，未得到派遣或案件处理结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-safety-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-safety-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "contact": "guard" },
+          "prompt": "你请求联络给定保安，未得到派遣或案件处理结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-community-safety-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-community-safety-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "区分联络岗位、规则、法律与案件身份，只按给定卡请求说话。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 189,
+    "theme": "health"
+  }
+}

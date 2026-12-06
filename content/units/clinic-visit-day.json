@@ -1,0 +1,912 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-clinic-visit-day",
+  "type": "application",
+  "title": "综合：用身体图报告疼痛，选择医疗沟通请求",
+  "description": "在虚构医疗资料台选头部痛或手部痛的角色卡，选咨询诊所或医院，再选请求医生或护士沟通。两处都有可接收请求的医护人员；八种情境",
+  "contextDefaults": { "pain-site": null, "place": null, "staff": null },
+  "words": [
+    {
+      "id": "word-head",
+      "english": "head",
+      "translation": "头",
+      "example": "This picture shows a head and a face. I have pain in my head. Could I speak to a doctor at the clinic, please? There is pain in my head. I'd like to speak to a doctor at the clinic, please. I feel pain in my head. Please let me speak to a doctor at the clinic. I have pain in my head. Could I speak to a nurse at the clinic, please? There is pain in my head. I'd like to speak to a nurse at the clinic, please. I feel pain in my head. Please let me speak to a nurse at the clinic. I have pain in my head. Could I speak to a doctor at the hospital, please? There is pain in my head. I'd like to speak to a doctor at the hospital, please. I feel pain in my head. Please let me speak to a doctor at the hospital. I have pain in my head. Could I speak to a nurse at the hospital, please? There is pain in my head. I'd like to speak to a nurse at the hospital, please. I feel pain in my head. Please let me speak to a nurse at the hospital.",
+      "exampleTranslation": "这张图显示头和脸。 我的头部疼。可以请你让我与虚构诊所A的医生交谈吗？ 我的头部疼。可以请你让我与虚构诊所A的医生交谈吗？ 我的头部疼。可以请你让我与虚构诊所A的医生交谈吗？ 我的头部疼。可以请你让我与虚构诊所A的护士交谈吗？ 我的头部疼。可以请你让我与虚构诊所A的护士交谈吗？ 我的头部疼。可以请你让我与虚构诊所A的护士交谈吗？ 我的头部疼。可以请你让我与虚构医院B的医生交谈吗？ 我的头部疼。可以请你让我与虚构医院B的医生交谈吗？ 我的头部疼。可以请你让我与虚构医院B的医生交谈吗？ 我的头部疼。可以请你让我与虚构医院B的护士交谈吗？ 我的头部疼。可以请你让我与虚构医院B的护士交谈吗？ 我的头部疼。可以请你让我与虚构医院B的护士交谈吗？"
+    },
+    {
+      "id": "word-face",
+      "english": "face",
+      "translation": "脸；面部",
+      "example": "This picture shows a head and a face.",
+      "exampleTranslation": "这张图显示头和脸。"
+    },
+    {
+      "id": "word-eye",
+      "english": "eye",
+      "translation": "眼睛",
+      "example": "This picture shows an eye and an ear.",
+      "exampleTranslation": "这张图显示一只眼睛和一只耳朵。"
+    },
+    {
+      "id": "word-ear",
+      "english": "ear",
+      "translation": "耳朵",
+      "example": "This picture shows an eye and an ear.",
+      "exampleTranslation": "这张图显示一只眼睛和一只耳朵。"
+    },
+    {
+      "id": "word-nose",
+      "english": "nose",
+      "translation": "鼻子",
+      "example": "This picture shows a nose and a mouth.",
+      "exampleTranslation": "这张图显示鼻子和嘴。"
+    },
+    {
+      "id": "word-mouth",
+      "english": "mouth",
+      "translation": "嘴；口",
+      "example": "This picture shows a nose and a mouth.",
+      "exampleTranslation": "这张图显示鼻子和嘴。"
+    },
+    {
+      "id": "word-tooth",
+      "english": "tooth",
+      "translation": "牙齿",
+      "example": "This picture shows a tooth and a tongue. The plural of tooth is teeth.",
+      "exampleTranslation": "这张图显示一颗牙齿和舌头。 tooth表示一颗牙齿，teeth是它的复数形式。"
+    },
+    {
+      "id": "word-tongue",
+      "english": "tongue",
+      "translation": "舌头",
+      "example": "This picture shows a tooth and a tongue.",
+      "exampleTranslation": "这张图显示一颗牙齿和舌头。"
+    },
+    {
+      "id": "word-hair",
+      "english": "hair",
+      "translation": "头发",
+      "example": "The hair is above the neck.",
+      "exampleTranslation": "头发在脖子上方。"
+    },
+    {
+      "id": "word-neck",
+      "english": "neck",
+      "translation": "脖子；颈部",
+      "example": "The hair is above the neck.",
+      "exampleTranslation": "头发在脖子上方。"
+    },
+    {
+      "id": "word-arm",
+      "english": "arm",
+      "translation": "手臂",
+      "example": "The hand is at the end of the arm.",
+      "exampleTranslation": "手在手臂末端。"
+    },
+    {
+      "id": "word-hand",
+      "english": "hand",
+      "translation": "手",
+      "example": "The hand is at the end of the arm. I have pain in my hand. Could I speak to a doctor at the clinic, please? There is pain in my hand. I'd like to speak to a doctor at the clinic, please. I feel pain in my hand. Please let me speak to a doctor at the clinic. I have pain in my hand. Could I speak to a nurse at the clinic, please? There is pain in my hand. I'd like to speak to a nurse at the clinic, please. I feel pain in my hand. Please let me speak to a nurse at the clinic. I have pain in my hand. Could I speak to a doctor at the hospital, please? There is pain in my hand. I'd like to speak to a doctor at the hospital, please. I feel pain in my hand. Please let me speak to a doctor at the hospital. I have pain in my hand. Could I speak to a nurse at the hospital, please? There is pain in my hand. I'd like to speak to a nurse at the hospital, please. I feel pain in my hand. Please let me speak to a nurse at the hospital.",
+      "exampleTranslation": "手在手臂末端。 我的手部疼。可以请你让我与虚构诊所A的医生交谈吗？ 我的手部疼。可以请你让我与虚构诊所A的医生交谈吗？ 我的手部疼。可以请你让我与虚构诊所A的医生交谈吗？ 我的手部疼。可以请你让我与虚构诊所A的护士交谈吗？ 我的手部疼。可以请你让我与虚构诊所A的护士交谈吗？ 我的手部疼。可以请你让我与虚构诊所A的护士交谈吗？ 我的手部疼。可以请你让我与虚构医院B的医生交谈吗？ 我的手部疼。可以请你让我与虚构医院B的医生交谈吗？ 我的手部疼。可以请你让我与虚构医院B的医生交谈吗？ 我的手部疼。可以请你让我与虚构医院B的护士交谈吗？ 我的手部疼。可以请你让我与虚构医院B的护士交谈吗？ 我的手部疼。可以请你让我与虚构医院B的护士交谈吗？"
+    },
+    {
+      "id": "word-finger",
+      "english": "finger",
+      "translation": "手指",
+      "example": "This picture shows a finger and a leg.",
+      "exampleTranslation": "这张图显示一根手指和一条腿。"
+    },
+    {
+      "id": "word-leg",
+      "english": "leg",
+      "translation": "腿",
+      "example": "This picture shows a finger and a leg.",
+      "exampleTranslation": "这张图显示一根手指和一条腿。"
+    },
+    {
+      "id": "word-foot",
+      "english": "foot",
+      "translation": "脚",
+      "example": "This picture shows a foot and a knee. The plural of foot is feet.",
+      "exampleTranslation": "这张图显示一只脚和一个膝盖。 foot表示一只脚，feet是它的复数形式。"
+    },
+    {
+      "id": "word-knee",
+      "english": "knee",
+      "translation": "膝盖",
+      "example": "This picture shows a foot and a knee. My knee hurts.",
+      "exampleTranslation": "这张图显示一只脚和一个膝盖。 我的膝盖疼。"
+    },
+    {
+      "id": "word-back",
+      "english": "back",
+      "translation": "背；背部",
+      "example": "This picture shows the back and a shoulder.",
+      "exampleTranslation": "这张图显示背部和一侧肩膀。"
+    },
+    {
+      "id": "word-shoulder",
+      "english": "shoulder",
+      "translation": "肩膀",
+      "example": "This picture shows the back and a shoulder.",
+      "exampleTranslation": "这张图显示背部和一侧肩膀。"
+    },
+    {
+      "id": "word-stomach",
+      "english": "stomach",
+      "translation": "胃；腹部",
+      "example": "The diagram shows the stomach and the heart.",
+      "exampleTranslation": "这张示意图显示胃和心脏。"
+    },
+    {
+      "id": "word-heart",
+      "english": "heart",
+      "translation": "心脏",
+      "example": "The diagram shows the stomach and the heart.",
+      "exampleTranslation": "这张示意图显示胃和心脏。"
+    },
+    {
+      "id": "word-doctor",
+      "english": "doctor",
+      "translation": "医生",
+      "example": "A doctor and a nurse work at this clinic.",
+      "exampleTranslation": "这间虚构诊所有一位医生和一位护士。"
+    },
+    {
+      "id": "word-nurse",
+      "english": "nurse",
+      "translation": "护士",
+      "example": "A doctor and a nurse work at this clinic.",
+      "exampleTranslation": "这间虚构诊所有一位医生和一位护士。"
+    },
+    {
+      "id": "word-clinic",
+      "english": "clinic",
+      "translation": "诊所",
+      "example": "This card lists a clinic and a hospital.",
+      "exampleTranslation": "这张卡列出一家诊所和一家医院。"
+    },
+    {
+      "id": "word-hospital",
+      "english": "hospital",
+      "translation": "医院",
+      "example": "This card lists a clinic and a hospital.",
+      "exampleTranslation": "这张卡列出一家诊所和一家医院。"
+    },
+    {
+      "id": "word-patient",
+      "english": "patient",
+      "translation": "病人；患者",
+      "example": "The patient asks about the medicine.",
+      "exampleTranslation": "患者询问这份药物。"
+    },
+    {
+      "id": "word-medicine",
+      "english": "medicine",
+      "translation": "药；药物",
+      "example": "The patient asks about the medicine.",
+      "exampleTranslation": "患者询问这份药物。"
+    },
+    {
+      "id": "word-pain",
+      "english": "pain",
+      "translation": "疼痛",
+      "example": "I have pain in my knee. My knee hurts.",
+      "exampleTranslation": "我的膝盖疼。我的膝盖疼。"
+    },
+    {
+      "id": "word-hurt",
+      "english": "hurt",
+      "translation": "疼；使疼痛",
+      "example": "I have pain in my knee. My knee hurts.",
+      "exampleTranslation": "我的膝盖疼。我的膝盖疼。"
+    },
+    {
+      "id": "word-sick",
+      "english": "sick",
+      "translation": "生病的；不舒服的",
+      "example": "I feel sick, and I have a fever.",
+      "exampleTranslation": "我感觉不舒服，而且发烧。"
+    },
+    {
+      "id": "word-fever",
+      "english": "fever",
+      "translation": "发烧；发热",
+      "example": "I feel sick, and I have a fever.",
+      "exampleTranslation": "我感觉不舒服，而且发烧。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I speak to a doctor, please?",
+      "exampleTranslation": "可以请你让我与医生交谈吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I need help reading this patient card.",
+      "exampleTranslation": "我需要帮助阅读这张患者卡。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the clinic on this map?",
+      "exampleTranslation": "这张图上的诊所在哪里？"
+    },
+    {
+      "id": "word-yes",
+      "english": "yes",
+      "translation": "是；好的",
+      "example": "Yes, this is the role card I selected.",
+      "exampleTranslation": "是的，这是我选择的角色卡。"
+    },
+    {
+      "id": "word-no",
+      "english": "no",
+      "translation": "不；不要",
+      "example": "No, this is not the role card I selected.",
+      "exampleTranslation": "不，这不是我选择的角色卡。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks for showing me the body diagram.",
+      "exampleTranslation": "谢谢你给我看身体图。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-clinic-visit-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-head",
+        "word-face",
+        "word-eye",
+        "word-ear",
+        "word-nose",
+        "word-mouth",
+        "word-tooth",
+        "word-tongue",
+        "word-hair",
+        "word-neck",
+        "word-please",
+        "word-help"
+      ]
+    },
+    {
+      "id": "group-clinic-visit-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-arm",
+        "word-hand",
+        "word-finger",
+        "word-leg",
+        "word-foot",
+        "word-knee",
+        "word-back",
+        "word-shoulder",
+        "word-stomach",
+        "word-heart",
+        "word-where",
+        "word-yes"
+      ]
+    },
+    {
+      "id": "group-clinic-visit-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-doctor",
+        "word-nurse",
+        "word-clinic",
+        "word-hospital",
+        "word-patient",
+        "word-medicine",
+        "word-pain",
+        "word-hurt",
+        "word-sick",
+        "word-fever",
+        "word-no",
+        "word-thanks"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "pain-site",
+      "title": "本次虚构患者疼痛部位",
+      "values": { "head": "头部痛角色卡", "hand": "手部痛角色卡" }
+    },
+    {
+      "key": "place",
+      "title": "本次请求联系的虚构场所",
+      "values": { "clinic": "虚构诊所A", "hospital": "虚构医院B" }
+    },
+    { "key": "staff", "title": "本次请求沟通的医护人员", "values": { "doctor": "医生", "nurse": "护士" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-clinic-visit-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "本课使用虚构患者卡和身体图：两张活动角色卡分别预设头部痛或手部痛。资料台介绍诊所A与医院B，两处都有医生与护士可接收沟通请求。词卡中的其他患者句子是独立例子；最后只按所选角色卡报告疼痛，并请求沟通。本次尚未给出医护答复。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-clinic-visit-day-1"
+    },
+    {
+      "id": "unit-clinic-visit-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-clinic-visit-day-2"
+    },
+    {
+      "id": "unit-clinic-visit-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-clinic-visit-day-3"
+    },
+    {
+      "id": "unit-clinic-visit-day-recognize-1",
+      "kind": "recognize",
+      "title": "分清头与脸",
+      "prompt": "A图箭头一个指整个头部，另一个指面部。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-head", "word-face", "word-arm", "word-hand"],
+      "speaker": "模拟图卡讲解员 Mei",
+      "line": "This picture shows a head and a face.",
+      "lineTranslation": "这张图显示头和脸。",
+      "options": [
+        {
+          "id": "unit-clinic-visit-day-recognize-1-yes",
+          "english": "This picture shows a head and a face.",
+          "translation": "这张图显示头和脸。",
+          "wordIds": ["word-head", "word-face"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-clinic-visit-day-recognize-1-other",
+          "english": "The hand is at the end of the arm.",
+          "translation": "手在手臂末端。",
+          "wordIds": ["word-arm", "word-hand"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clinic-visit-day-recognize-2",
+      "kind": "recognize",
+      "title": "分清手臂与手",
+      "prompt": "A图分别标手臂和末端的手。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-arm", "word-hand", "word-doctor", "word-nurse", "word-clinic"],
+      "speaker": "模拟图卡讲解员 Jo",
+      "line": "The hand is at the end of the arm.",
+      "lineTranslation": "手在手臂末端。",
+      "options": [
+        {
+          "id": "unit-clinic-visit-day-recognize-2-yes",
+          "english": "The hand is at the end of the arm.",
+          "translation": "手在手臂末端。",
+          "wordIds": ["word-arm", "word-hand"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-clinic-visit-day-recognize-2-other",
+          "english": "A doctor and a nurse work at this clinic.",
+          "translation": "这间虚构诊所有一位医生和一位护士。",
+          "wordIds": ["word-doctor", "word-nurse", "word-clinic"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clinic-visit-day-recognize-3",
+      "kind": "recognize",
+      "title": "认出两类医护人员",
+      "prompt": "人员卡明确列出这间虚构诊所的医生与护士。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-doctor", "word-nurse", "word-clinic", "word-head", "word-face"],
+      "speaker": "模拟医疗资料员 Lin",
+      "line": "A doctor and a nurse work at this clinic.",
+      "lineTranslation": "这间虚构诊所有一位医生和一位护士。",
+      "options": [
+        {
+          "id": "unit-clinic-visit-day-recognize-3-yes",
+          "english": "A doctor and a nurse work at this clinic.",
+          "translation": "这间虚构诊所有一位医生和一位护士。",
+          "wordIds": ["word-doctor", "word-nurse", "word-clinic"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-clinic-visit-day-recognize-3-other",
+          "english": "This picture shows a head and a face.",
+          "translation": "这张图显示头和脸。",
+          "wordIds": ["word-head", "word-face"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clinic-visit-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我的膝盖疼。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-knee", "word-hurt"],
+      "tokens": ["My", "knee", "hurts."],
+      "options": [
+        {
+          "id": "unit-clinic-visit-day-order-answer",
+          "english": "My knee hurts.",
+          "translation": "我的膝盖疼。",
+          "wordIds": ["word-knee", "word-hurt"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["My knee hurts."]
+        }
+      ]
+    },
+    {
+      "id": "unit-clinic-visit-day-choice-1",
+      "kind": "choice",
+      "title": "本次虚构患者疼痛部位",
+      "prompt": "选择预设的头部痛或手部痛角色卡，不填写你自己的健康资料。",
+      "requiresWordIds": ["word-head", "word-pain", "word-hand"],
+      "options": [
+        {
+          "id": "unit-clinic-visit-day-choose-1-head",
+          "english": "I have pain in my head.",
+          "translation": "我的头部疼。",
+          "wordIds": ["word-head", "word-pain"],
+          "acceptable": true,
+          "feedback": "本次扮演卡片中头部痛的患者。接下来沿用这一项。",
+          "effects": { "pain-site": "head" }
+        },
+        {
+          "id": "unit-clinic-visit-day-choose-1-hand",
+          "english": "I have pain in my hand.",
+          "translation": "我的手疼。",
+          "wordIds": ["word-hand", "word-pain"],
+          "acceptable": true,
+          "feedback": "本次扮演卡片中手部痛的患者。接下来沿用这一项。",
+          "effects": { "pain-site": "hand" }
+        }
+      ]
+    },
+    {
+      "id": "unit-clinic-visit-day-choice-2",
+      "kind": "choice",
+      "title": "本次请求联系的虚构场所",
+      "prompt": "资料台介绍诊所A与医院B，两处都可接收医护沟通请求。选择希望询问的一处。",
+      "requiresWordIds": ["word-clinic", "word-hospital"],
+      "options": [
+        {
+          "id": "unit-clinic-visit-day-choose-2-clinic",
+          "english": "I would like information about the clinic.",
+          "translation": "我想了解这家诊所的资料。",
+          "wordIds": ["word-clinic"],
+          "acceptable": true,
+          "feedback": "本次选择请求诊所A的沟通信息。接下来沿用这一项。",
+          "effects": { "place": "clinic" }
+        },
+        {
+          "id": "unit-clinic-visit-day-choose-2-hospital",
+          "english": "I would like information about the hospital.",
+          "translation": "我想了解这家医院的资料。",
+          "wordIds": ["word-hospital"],
+          "acceptable": true,
+          "feedback": "本次选择请求医院B的沟通信息。接下来沿用这一项。",
+          "effects": { "place": "hospital" }
+        }
+      ]
+    },
+    {
+      "id": "unit-clinic-visit-day-choice-3",
+      "kind": "choice",
+      "title": "本次请求沟通的医护人员",
+      "prompt": "本次两处都设医生与护士资料选项，均可请求沟通。选择一类人员，不表示已获得实际会诊。",
+      "requiresWordIds": ["word-doctor", "word-nurse"],
+      "options": [
+        {
+          "id": "unit-clinic-visit-day-choose-3-doctor",
+          "english": "I would like to speak to a doctor.",
+          "translation": "我想与医生交谈。",
+          "wordIds": ["word-doctor"],
+          "acceptable": true,
+          "feedback": "本次请求与所选场所的医生交谈。接下来沿用这一项。",
+          "effects": { "staff": "doctor" }
+        },
+        {
+          "id": "unit-clinic-visit-day-choose-3-nurse",
+          "english": "I would like to speak to a nurse.",
+          "translation": "我想与护士交谈。",
+          "wordIds": ["word-nurse"],
+          "acceptable": true,
+          "feedback": "本次请求与所选场所的护士交谈。接下来沿用这一项。",
+          "effects": { "staff": "nurse" }
+        }
+      ]
+    },
+    {
+      "id": "unit-clinic-visit-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-head",
+        "word-doctor",
+        "word-clinic",
+        "word-pain",
+        "word-please",
+        "word-nurse",
+        "word-hospital",
+        "word-hand"
+      ],
+      "speaker": "模拟医疗资料台接待员 Lin",
+      "line": "Tell me the pain on your role card and whom you would like to speak to.",
+      "lineTranslation": "说清你角色卡上的疼痛，以及你想与哪处的哪位人员交谈。",
+      "cases": [
+        {
+          "when": { "pain-site": "head", "place": "clinic", "staff": "doctor" },
+          "prompt": "这次选了头部痛角色卡、虚构诊所A、医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-1",
+              "english": "I have pain in my head. Could I speak to a doctor at the clinic, please?",
+              "translation": "我的头部疼。可以请你让我与虚构诊所A的医生交谈吗？",
+              "wordIds": ["word-head", "word-doctor", "word-clinic", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演头部痛的卡片患者，请求与虚构诊所A的医生沟通。",
+              "accepted": [
+                "I have pain in my head. Could I speak to a doctor at the clinic, please?",
+                "There is pain in my head. I'd like to speak to a doctor at the clinic, please.",
+                "I feel pain in my head. Please let me speak to a doctor at the clinic."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "head", "place": "clinic", "staff": "nurse" },
+          "prompt": "这次选了头部痛角色卡、虚构诊所A、护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-2",
+              "english": "I have pain in my head. Could I speak to a nurse at the clinic, please?",
+              "translation": "我的头部疼。可以请你让我与虚构诊所A的护士交谈吗？",
+              "wordIds": ["word-head", "word-nurse", "word-clinic", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演头部痛的卡片患者，请求与虚构诊所A的护士沟通。",
+              "accepted": [
+                "I have pain in my head. Could I speak to a nurse at the clinic, please?",
+                "There is pain in my head. I'd like to speak to a nurse at the clinic, please.",
+                "I feel pain in my head. Please let me speak to a nurse at the clinic."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "head", "place": "hospital", "staff": "doctor" },
+          "prompt": "这次选了头部痛角色卡、虚构医院B、医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-3",
+              "english": "I have pain in my head. Could I speak to a doctor at the hospital, please?",
+              "translation": "我的头部疼。可以请你让我与虚构医院B的医生交谈吗？",
+              "wordIds": ["word-head", "word-doctor", "word-hospital", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演头部痛的卡片患者，请求与虚构医院B的医生沟通。",
+              "accepted": [
+                "I have pain in my head. Could I speak to a doctor at the hospital, please?",
+                "There is pain in my head. I'd like to speak to a doctor at the hospital, please.",
+                "I feel pain in my head. Please let me speak to a doctor at the hospital."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "head", "place": "hospital", "staff": "nurse" },
+          "prompt": "这次选了头部痛角色卡、虚构医院B、护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-4",
+              "english": "I have pain in my head. Could I speak to a nurse at the hospital, please?",
+              "translation": "我的头部疼。可以请你让我与虚构医院B的护士交谈吗？",
+              "wordIds": ["word-head", "word-nurse", "word-hospital", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演头部痛的卡片患者，请求与虚构医院B的护士沟通。",
+              "accepted": [
+                "I have pain in my head. Could I speak to a nurse at the hospital, please?",
+                "There is pain in my head. I'd like to speak to a nurse at the hospital, please.",
+                "I feel pain in my head. Please let me speak to a nurse at the hospital."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "clinic", "staff": "doctor" },
+          "prompt": "这次选了手部痛角色卡、虚构诊所A、医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-5",
+              "english": "I have pain in my hand. Could I speak to a doctor at the clinic, please?",
+              "translation": "我的手部疼。可以请你让我与虚构诊所A的医生交谈吗？",
+              "wordIds": ["word-hand", "word-doctor", "word-clinic", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演手部痛的卡片患者，请求与虚构诊所A的医生沟通。",
+              "accepted": [
+                "I have pain in my hand. Could I speak to a doctor at the clinic, please?",
+                "There is pain in my hand. I'd like to speak to a doctor at the clinic, please.",
+                "I feel pain in my hand. Please let me speak to a doctor at the clinic."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "clinic", "staff": "nurse" },
+          "prompt": "这次选了手部痛角色卡、虚构诊所A、护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-6",
+              "english": "I have pain in my hand. Could I speak to a nurse at the clinic, please?",
+              "translation": "我的手部疼。可以请你让我与虚构诊所A的护士交谈吗？",
+              "wordIds": ["word-hand", "word-nurse", "word-clinic", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演手部痛的卡片患者，请求与虚构诊所A的护士沟通。",
+              "accepted": [
+                "I have pain in my hand. Could I speak to a nurse at the clinic, please?",
+                "There is pain in my hand. I'd like to speak to a nurse at the clinic, please.",
+                "I feel pain in my hand. Please let me speak to a nurse at the clinic."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "hospital", "staff": "doctor" },
+          "prompt": "这次选了手部痛角色卡、虚构医院B、医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-7",
+              "english": "I have pain in my hand. Could I speak to a doctor at the hospital, please?",
+              "translation": "我的手部疼。可以请你让我与虚构医院B的医生交谈吗？",
+              "wordIds": ["word-hand", "word-doctor", "word-hospital", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演手部痛的卡片患者，请求与虚构医院B的医生沟通。",
+              "accepted": [
+                "I have pain in my hand. Could I speak to a doctor at the hospital, please?",
+                "There is pain in my hand. I'd like to speak to a doctor at the hospital, please.",
+                "I feel pain in my hand. Please let me speak to a doctor at the hospital."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "hospital", "staff": "nurse" },
+          "prompt": "这次选了手部痛角色卡、虚构医院B、护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-final-8",
+              "english": "I have pain in my hand. Could I speak to a nurse at the hospital, please?",
+              "translation": "我的手部疼。可以请你让我与虚构医院B的护士交谈吗？",
+              "wordIds": ["word-hand", "word-nurse", "word-hospital", "word-pain", "word-please"],
+              "acceptable": true,
+              "feedback": "你扮演手部痛的卡片患者，请求与虚构医院B的护士沟通。",
+              "accepted": [
+                "I have pain in my hand. Could I speak to a nurse at the hospital, please?",
+                "There is pain in my hand. I'd like to speak to a nurse at the hospital, please.",
+                "I feel pain in my hand. Please let me speak to a nurse at the hospital."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Use the pain shown on your role card, then ask for the person at your selected place.",
+        "replyTranslation": "沿用角色卡上的疼痛，再请求与你所选场所的人员交谈。"
+      }
+    },
+    {
+      "id": "unit-clinic-visit-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "pain-site": "head", "place": "clinic", "staff": "doctor" },
+          "prompt": "你扮演头部痛的卡片患者，请求与虚构诊所A的医生沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "head", "place": "clinic", "staff": "nurse" },
+          "prompt": "你扮演头部痛的卡片患者，请求与虚构诊所A的护士沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "head", "place": "hospital", "staff": "doctor" },
+          "prompt": "你扮演头部痛的卡片患者，请求与虚构医院B的医生沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "head", "place": "hospital", "staff": "nurse" },
+          "prompt": "你扮演头部痛的卡片患者，请求与虚构医院B的护士沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "clinic", "staff": "doctor" },
+          "prompt": "你扮演手部痛的卡片患者，请求与虚构诊所A的医生沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "clinic", "staff": "nurse" },
+          "prompt": "你扮演手部痛的卡片患者，请求与虚构诊所A的护士沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "hospital", "staff": "doctor" },
+          "prompt": "你扮演手部痛的卡片患者，请求与虚构医院B的医生沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "pain-site": "hand", "place": "hospital", "staff": "nurse" },
+          "prompt": "你扮演手部痛的卡片患者，请求与虚构医院B的护士沟通。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-clinic-visit-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-clinic-visit-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构医疗资料台选头部痛或手部痛的角色卡，选咨询诊所或医院，再选请求医生或护士沟通。两处都有可接收请求的医护人员；八种情境",
+    "icon": "book",
+    "minutes": 16,
+    "order": 91,
+    "theme": "health"
+  }
+}

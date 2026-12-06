@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-cooking-day",
+  "type": "application",
+  "title": "烹饪动作与厨房工具：综合应用",
+  "description": "在烹饪动作与厨房工具的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-simmer",
+      "english": "simmer",
+      "translation": "小火慢煮",
+      "example": "Let the soup simmer for a while. I will simmer the soup. I am going to simmer the soup. I plan to simmer the soup.",
+      "exampleTranslation": "让汤小火煮一会儿。 我会小火慢煮汤。 我打算小火慢煮汤。 我计划小火慢煮汤。"
+    },
+    {
+      "id": "word-steam",
+      "english": "steam",
+      "translation": "蒸；蒸汽",
+      "example": "I would like to steam the vegetables.",
+      "exampleTranslation": "我想把蔬菜蒸熟。"
+    },
+    {
+      "id": "word-grill",
+      "english": "grill",
+      "translation": "烧烤；烤架",
+      "example": "We will grill the fish outside.",
+      "exampleTranslation": "我们会在外面烤鱼。"
+    },
+    {
+      "id": "word-knead",
+      "english": "knead",
+      "translation": "揉面；揉捏",
+      "example": "Knead the dough before baking.",
+      "exampleTranslation": "烘烤前先揉面。"
+    },
+    {
+      "id": "word-grate",
+      "english": "grate",
+      "translation": "擦碎；刨成丝",
+      "example": "Please grate some cheese.",
+      "exampleTranslation": "请把一些奶酪擦碎。"
+    },
+    {
+      "id": "word-peel",
+      "english": "peel",
+      "translation": "去皮；果皮",
+      "example": "Peel the carrot before cutting it.",
+      "exampleTranslation": "切胡萝卜之前先去皮。"
+    },
+    {
+      "id": "word-sift",
+      "english": "sift",
+      "translation": "筛；筛选",
+      "example": "Sift the flour into the bowl.",
+      "exampleTranslation": "把面粉筛入碗中。"
+    },
+    {
+      "id": "word-whisk",
+      "english": "whisk",
+      "translation": "搅打；打蛋器",
+      "example": "Whisk the eggs in a large bowl. I will whisk the eggs. I am going to whisk the eggs. I plan to whisk the eggs.",
+      "exampleTranslation": "在一个大碗里搅打鸡蛋。 我会搅打鸡蛋。 我打算搅打鸡蛋。 我计划搅打鸡蛋。"
+    },
+    {
+      "id": "word-mash",
+      "english": "mash",
+      "translation": "捣碎；糊状物",
+      "example": "Mash the potatoes with a fork.",
+      "exampleTranslation": "用叉子把土豆捣碎。"
+    },
+    {
+      "id": "word-garnish",
+      "english": "garnish",
+      "translation": "装饰菜肴；配菜装饰",
+      "example": "Garnish the soup with parsley.",
+      "exampleTranslation": "用欧芹装饰这道汤。"
+    },
+    {
+      "id": "word-season",
+      "english": "season",
+      "translation": "给食物调味；季节",
+      "example": "Season the soup with a little pepper.",
+      "exampleTranslation": "用少量胡椒给汤调味。"
+    },
+    {
+      "id": "word-thaw",
+      "english": "thaw",
+      "translation": "解冻；融化",
+      "example": "The recipe says to let the food thaw first.",
+      "exampleTranslation": "食谱上说先让食物解冻。"
+    },
+    {
+      "id": "word-defrost",
+      "english": "defrost",
+      "translation": "除霜；使解冻",
+      "example": "I need to defrost the freezer.",
+      "exampleTranslation": "我需要给冷冻柜除霜。"
+    },
+    {
+      "id": "word-preheat",
+      "english": "preheat",
+      "translation": "预热",
+      "example": "The recipe asks us to preheat the oven. I will preheat the oven. I am going to preheat the oven. I plan to preheat the oven.",
+      "exampleTranslation": "食谱要求我们预热烤箱。 我会预热烤箱。 我打算预热烤箱。 我计划预热烤箱。"
+    },
+    {
+      "id": "word-recipe",
+      "english": "recipe",
+      "translation": "食谱；配方",
+      "example": "Could you send me the recipe? I will read the recipe. I am going to read the recipe. I plan to read the recipe.",
+      "exampleTranslation": "你能把食谱发给我吗？ 我会阅读食谱。 我打算阅读食谱。 我计划阅读食谱。"
+    },
+    {
+      "id": "word-saucepan",
+      "english": "saucepan",
+      "translation": "带柄深锅",
+      "example": "The saucepan is on the stove.",
+      "exampleTranslation": "带柄深锅放在炉子上。"
+    },
+    {
+      "id": "word-skillet",
+      "english": "skillet",
+      "translation": "平底煎锅",
+      "example": "Use a skillet to cook the egg.",
+      "exampleTranslation": "用平底煎锅煎鸡蛋。"
+    },
+    {
+      "id": "word-colander",
+      "english": "colander",
+      "translation": "滤水篮；漏盆",
+      "example": "Put the pasta in the colander. I will use the colander. I am going to use the colander. I plan to use the colander.",
+      "exampleTranslation": "把意大利面放进滤水篮。 我会使用滤水篮。 我打算使用滤水篮。 我计划使用滤水篮。"
+    },
+    {
+      "id": "word-sieve",
+      "english": "sieve",
+      "translation": "筛子；过滤",
+      "example": "Pass the flour through a sieve.",
+      "exampleTranslation": "把面粉过筛。"
+    },
+    {
+      "id": "word-ladle",
+      "english": "ladle",
+      "translation": "长柄汤勺",
+      "example": "Use a ladle to serve the soup.",
+      "exampleTranslation": "用长柄汤勺盛汤。"
+    },
+    {
+      "id": "word-spatula",
+      "english": "spatula",
+      "translation": "锅铲；刮刀",
+      "example": "Turn the pancake with a spatula.",
+      "exampleTranslation": "用锅铲翻煎饼。"
+    },
+    {
+      "id": "word-tongs",
+      "english": "tongs",
+      "translation": "夹钳；食物夹",
+      "example": "Use the tongs to lift the food.",
+      "exampleTranslation": "用食物夹夹起食物。"
+    },
+    {
+      "id": "word-apron",
+      "english": "apron",
+      "translation": "围裙",
+      "example": "Put on an apron before cooking. I will put on an apron. I am going to put on an apron. I plan to put on an apron.",
+      "exampleTranslation": "做饭之前穿上围裙。 我会穿上围裙。 我打算穿上围裙。 我计划穿上围裙。"
+    },
+    {
+      "id": "word-drizzle",
+      "english": "drizzle",
+      "translation": "淋少量液体；细雨",
+      "example": "Drizzle a little oil over the salad.",
+      "exampleTranslation": "在沙拉上淋少量油。"
+    },
+    {
+      "id": "word-poach",
+      "english": "poach",
+      "translation": "水煮；偷猎",
+      "example": "I would like to poach an egg.",
+      "exampleTranslation": "我想水煮一个鸡蛋。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-cooking-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-simmer",
+        "word-steam",
+        "word-grill",
+        "word-knead",
+        "word-grate",
+        "word-peel",
+        "word-sift",
+        "word-whisk"
+      ]
+    },
+    {
+      "id": "group-scenario-cooking-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-mash",
+        "word-garnish",
+        "word-season",
+        "word-thaw",
+        "word-defrost",
+        "word-preheat",
+        "word-recipe",
+        "word-saucepan"
+      ]
+    },
+    {
+      "id": "group-scenario-cooking-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-skillet",
+        "word-colander",
+        "word-sieve",
+        "word-ladle",
+        "word-spatula",
+        "word-tongs",
+        "word-apron",
+        "word-drizzle"
+      ]
+    },
+    { "id": "group-scenario-cooking-day-4", "title": "回看本场景词句 4", "wordIds": ["word-poach"] },
+    {
+      "id": "group-scenario-cooking-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会小火慢煮汤。", "b": "我会搅打鸡蛋。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会预热烤箱。", "b": "我会阅读食谱。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会使用滤水篮。", "b": "我会穿上围裙。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-cooking-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-cooking-day-1"
+    },
+    {
+      "id": "unit-scenario-cooking-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-cooking-day-2"
+    },
+    {
+      "id": "unit-scenario-cooking-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-cooking-day-3"
+    },
+    {
+      "id": "unit-scenario-cooking-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-cooking-day-4"
+    },
+    {
+      "id": "unit-scenario-cooking-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-cooking-day-expressions"
+    },
+    {
+      "id": "unit-scenario-cooking-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 simmer 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Let the soup simmer for a while.",
+      "lineTranslation": "让汤小火煮一会儿。",
+      "requiresWordIds": ["word-simmer", "word-steam"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-recognize-1-target",
+          "english": "simmer",
+          "translation": "小火慢煮",
+          "wordIds": ["word-simmer"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-day-recognize-1-other",
+          "english": "steam",
+          "translation": "蒸；蒸汽",
+          "wordIds": ["word-steam"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 peel 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Peel the carrot before cutting it.",
+      "lineTranslation": "切胡萝卜之前先去皮。",
+      "requiresWordIds": ["word-peel", "word-sift"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-recognize-2-target",
+          "english": "peel",
+          "translation": "去皮；果皮",
+          "wordIds": ["word-peel"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-day-recognize-2-other",
+          "english": "sift",
+          "translation": "筛；筛选",
+          "wordIds": ["word-sift"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 mash 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Mash the potatoes with a fork.",
+      "lineTranslation": "用叉子把土豆捣碎。",
+      "requiresWordIds": ["word-mash", "word-garnish"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-recognize-3-target",
+          "english": "mash",
+          "translation": "捣碎；糊状物",
+          "wordIds": ["word-mash"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-day-recognize-3-other",
+          "english": "garnish",
+          "translation": "装饰菜肴；配菜装饰",
+          "wordIds": ["word-garnish"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 preheat 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The recipe asks us to preheat the oven.",
+      "lineTranslation": "食谱要求我们预热烤箱。",
+      "requiresWordIds": ["word-preheat", "word-recipe"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-recognize-4-target",
+          "english": "preheat",
+          "translation": "预热",
+          "wordIds": ["word-preheat"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-day-recognize-4-other",
+          "english": "recipe",
+          "translation": "食谱；配方",
+          "wordIds": ["word-recipe"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 skillet 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Use a skillet to cook the egg.",
+      "lineTranslation": "用平底煎锅煎鸡蛋。",
+      "requiresWordIds": ["word-skillet", "word-colander"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-recognize-5-target",
+          "english": "skillet",
+          "translation": "平底煎锅",
+          "wordIds": ["word-skillet"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-day-recognize-5-other",
+          "english": "colander",
+          "translation": "滤水篮；漏盆",
+          "wordIds": ["word-colander"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 apron 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Put on an apron before cooking.",
+      "lineTranslation": "做饭之前穿上围裙。",
+      "requiresWordIds": ["word-apron", "word-drizzle"],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-recognize-6-target",
+          "english": "apron",
+          "translation": "围裙",
+          "wordIds": ["word-apron"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-cooking-day-recognize-6-other",
+          "english": "drizzle",
+          "translation": "淋少量液体；细雨",
+          "wordIds": ["word-drizzle"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会小火慢煮汤。",
+      "requiresWordIds": ["word-simmer", "word-i"],
+      "tokens": ["I", "will", "simmer", "the", "soup."],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-order-plan",
+          "english": "I will simmer the soup.",
+          "translation": "我会小火慢煮汤。",
+          "wordIds": ["word-simmer", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will simmer the soup.",
+            "I am going to simmer the soup.",
+            "I plan to simmer the soup."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-simmer",
+        "word-whisk",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-choose-choice1-a",
+          "english": "I will simmer the soup.",
+          "translation": "我会小火慢煮汤。",
+          "wordIds": ["word-simmer", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will simmer the soup.",
+            "I am going to simmer the soup.",
+            "I plan to simmer the soup."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-cooking-day-choose-choice1-b",
+          "english": "I will whisk the eggs.",
+          "translation": "我会搅打鸡蛋。",
+          "wordIds": ["word-whisk", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will whisk the eggs.",
+            "I am going to whisk the eggs.",
+            "I plan to whisk the eggs."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-simmer",
+        "word-whisk",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-day-express-choice1-a",
+              "english": "I will simmer the soup.",
+              "translation": "我会小火慢煮汤。",
+              "wordIds": ["word-simmer", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will simmer the soup.",
+                "I am going to simmer the soup.",
+                "I plan to simmer the soup."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-day-express-choice1-b",
+              "english": "I will whisk the eggs.",
+              "translation": "我会搅打鸡蛋。",
+              "wordIds": ["word-whisk", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will whisk the eggs.",
+                "I am going to whisk the eggs.",
+                "I plan to whisk the eggs."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-cooking-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-preheat",
+        "word-recipe",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-choose-choice2-a",
+          "english": "I will preheat the oven.",
+          "translation": "我会预热烤箱。",
+          "wordIds": ["word-preheat", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will preheat the oven.",
+            "I am going to preheat the oven.",
+            "I plan to preheat the oven."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-cooking-day-choose-choice2-b",
+          "english": "I will read the recipe.",
+          "translation": "我会阅读食谱。",
+          "wordIds": ["word-recipe", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will read the recipe.",
+            "I am going to read the recipe.",
+            "I plan to read the recipe."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-preheat",
+        "word-recipe",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-day-express-choice2-a",
+              "english": "I will preheat the oven.",
+              "translation": "我会预热烤箱。",
+              "wordIds": ["word-preheat", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will preheat the oven.",
+                "I am going to preheat the oven.",
+                "I plan to preheat the oven."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-day-express-choice2-b",
+              "english": "I will read the recipe.",
+              "translation": "我会阅读食谱。",
+              "wordIds": ["word-recipe", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will read the recipe.",
+                "I am going to read the recipe.",
+                "I plan to read the recipe."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-cooking-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-colander",
+        "word-apron",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-choose-choice3-a",
+          "english": "I will use the colander.",
+          "translation": "我会使用滤水篮。",
+          "wordIds": ["word-colander", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will use the colander.",
+            "I am going to use the colander.",
+            "I plan to use the colander."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-cooking-day-choose-choice3-b",
+          "english": "I will put on an apron.",
+          "translation": "我会穿上围裙。",
+          "wordIds": ["word-apron", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will put on an apron.",
+            "I am going to put on an apron.",
+            "I plan to put on an apron."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-cooking-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-colander",
+        "word-apron",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-day-express-choice3-a",
+              "english": "I will use the colander.",
+              "translation": "我会使用滤水篮。",
+              "wordIds": ["word-colander", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will use the colander.",
+                "I am going to use the colander.",
+                "I plan to use the colander."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-cooking-day-express-choice3-b",
+              "english": "I will put on an apron.",
+              "translation": "我会穿上围裙。",
+              "wordIds": ["word-apron", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will put on an apron.",
+                "I am going to put on an apron.",
+                "I plan to put on an apron."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-cooking-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-cooking-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 315,
+    "theme": "food",
+    "summary": "2500词进阶场景 · 烹饪动作与厨房工具",
+    "minutes": 15
+  }
+}

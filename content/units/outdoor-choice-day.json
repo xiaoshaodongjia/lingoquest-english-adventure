@@ -1,0 +1,1117 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-outdoor-choice-day",
+  "type": "application",
+  "title": "综合：在室内选天气、地形和动物资料",
+  "description": "分别选择一张天气照片、地形地图和独立来源的动物照片，保持三项选择完整请求资料。",
+  "contextDefaults": { "weather": null, "land": null, "animal": null },
+  "words": [
+    {
+      "id": "word-storm",
+      "english": "storm",
+      "translation": "暴风雨；风暴",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate. The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert. The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale. Which weather photo, land map, and animal photo would you like? Does the animal photo come from the place on the land map? No. The bee photo is from Garden G, and the whale photo is from Sea C.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。 地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。 动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。 你想要哪张天气照片、地形图和动物照片？ 动物照片来自所选地形图上的地点吗？ 不是。蜂照片来自花园G，鲸照片来自海区C。"
+    },
+    {
+      "id": "word-thunder",
+      "english": "thunder",
+      "translation": "雷；雷声",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+    },
+    {
+      "id": "word-lightning",
+      "english": "lightning",
+      "translation": "闪电",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+    },
+    {
+      "id": "word-fog",
+      "english": "fog",
+      "translation": "雾",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate. The fog photo, please. I'd like the fog photo, the coast map, and the bee photo from Garden G, please. I'd like the fog photo, the coast map, and the whale photo from Sea C, please. I'd like the fog photo, the desert map, and the bee photo from Garden G, please. I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。 请给我雾照片。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-ice",
+      "english": "ice",
+      "translation": "冰",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+    },
+    {
+      "id": "word-heat",
+      "english": "heat",
+      "translation": "热；热量",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+    },
+    {
+      "id": "word-sunlight",
+      "english": "sunlight",
+      "translation": "阳光；日光",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+    },
+    {
+      "id": "word-shade",
+      "english": "shade",
+      "translation": "阴凉处；阴影",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+    },
+    {
+      "id": "word-rainbow",
+      "english": "rainbow",
+      "translation": "彩虹",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate. The rainbow photo, please. I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。 请给我彩虹照片。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-climate",
+      "english": "climate",
+      "translation": "气候",
+      "example": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "exampleTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+    },
+    {
+      "id": "word-sand",
+      "english": "sand",
+      "translation": "沙；沙子",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-rock",
+      "english": "rock",
+      "translation": "岩石；岩块",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-stone",
+      "english": "stone",
+      "translation": "石头；小石块",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-earth",
+      "english": "earth",
+      "translation": "地球；泥土；大地",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-ground",
+      "english": "ground",
+      "translation": "地面；土地",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-field",
+      "english": "field",
+      "translation": "田野；田地；场地",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-farm",
+      "english": "farm",
+      "translation": "农场",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-coast",
+      "english": "coast",
+      "translation": "海岸；沿海地区",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert. The coast map, please. I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. I'd like the fog photo, the coast map, and the bee photo from Garden G, please. I'd like the fog photo, the coast map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。 请给我海岸地图。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-shore",
+      "english": "shore",
+      "translation": "岸；海滨；湖岸",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+    },
+    {
+      "id": "word-desert",
+      "english": "desert",
+      "translation": "沙漠",
+      "example": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert. The desert map, please. I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please. I'd like the fog photo, the desert map, and the bee photo from Garden G, please. I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。 请给我沙漠地图。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-insect",
+      "english": "insect",
+      "translation": "昆虫",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale. A bee is an insect.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。 蜜蜂是一种昆虫。"
+    },
+    {
+      "id": "word-bee",
+      "english": "bee",
+      "translation": "蜜蜂；蜂",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale. A bee is an insect. The bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. Could I have the rainbow photo, the coast map, and the bee photo from Garden G, please? May I have the rainbow photo, the coast map, and the bee photo from Garden G, please? I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. Could I have the rainbow photo, the desert map, and the bee photo from Garden G, please? May I have the rainbow photo, the desert map, and the bee photo from Garden G, please? I'd like the fog photo, the coast map, and the bee photo from Garden G, please. Could I have the fog photo, the coast map, and the bee photo from Garden G, please? May I have the fog photo, the coast map, and the bee photo from Garden G, please? I'd like the fog photo, the desert map, and the bee photo from Garden G, please. Could I have the fog photo, the desert map, and the bee photo from Garden G, please? May I have the fog photo, the desert map, and the bee photo from Garden G, please?",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。 蜜蜂是一种昆虫。 请给我来自花园G的蜂照片。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。"
+    },
+    {
+      "id": "word-butterfly",
+      "english": "butterfly",
+      "translation": "蝴蝶",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+    },
+    {
+      "id": "word-ant",
+      "english": "ant",
+      "translation": "蚂蚁",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+    },
+    {
+      "id": "word-spider",
+      "english": "spider",
+      "translation": "蜘蛛",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+    },
+    {
+      "id": "word-mosquito",
+      "english": "mosquito",
+      "translation": "蚊子",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+    },
+    {
+      "id": "word-snake",
+      "english": "snake",
+      "translation": "蛇",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+    },
+    {
+      "id": "word-frog",
+      "english": "frog",
+      "translation": "青蛙",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+    },
+    {
+      "id": "word-turtle",
+      "english": "turtle",
+      "translation": "龟；海龟（本课图示为淡水龟）",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+    },
+    {
+      "id": "word-whale",
+      "english": "whale",
+      "translation": "鲸",
+      "example": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale. The whale photo from Sea C, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. Could I have the rainbow photo, the coast map, and the whale photo from Sea C, please? May I have the rainbow photo, the coast map, and the whale photo from Sea C, please? I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please. Could I have the rainbow photo, the desert map, and the whale photo from Sea C, please? May I have the rainbow photo, the desert map, and the whale photo from Sea C, please? I'd like the fog photo, the coast map, and the whale photo from Sea C, please. Could I have the fog photo, the coast map, and the whale photo from Sea C, please? May I have the fog photo, the coast map, and the whale photo from Sea C, please? I'd like the fog photo, the desert map, and the whale photo from Sea C, please. Could I have the fog photo, the desert map, and the whale photo from Sea C, please? May I have the fog photo, the desert map, and the whale photo from Sea C, please?",
+      "exampleTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。 请给我来自海区C的鲸照片。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "The rainbow photo, please. The fog photo, please. The bee photo from Garden G, please. The whale photo from Sea C, please. I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please. I'd like the fog photo, the coast map, and the bee photo from Garden G, please. I'd like the fog photo, the coast map, and the whale photo from Sea C, please. I'd like the fog photo, the desert map, and the bee photo from Garden G, please. I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "请给我彩虹照片。 请给我雾照片。 请给我来自花园G的蜂照片。 请给我来自海区C的鲸照片。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The rainbow photo, please. The fog photo, please. The coast map, please. The desert map, please. The bee photo from Garden G, please. The whale photo from Sea C, please. I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please. I'd like the fog photo, the coast map, and the bee photo from Garden G, please. I'd like the fog photo, the coast map, and the whale photo from Sea C, please. I'd like the fog photo, the desert map, and the bee photo from Garden G, please. I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "请给我彩虹照片。 请给我雾照片。 请给我海岸地图。 请给我沙漠地图。 请给我来自花园G的蜂照片。 请给我来自海区C的鲸照片。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The coast map, please. The desert map, please. I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please. I'd like the fog photo, the coast map, and the bee photo from Garden G, please. I'd like the fog photo, the coast map, and the whale photo from Sea C, please. I'd like the fog photo, the desert map, and the bee photo from Garden G, please. I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "请给我海岸地图。 请给我沙漠地图。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-from",
+      "english": "from",
+      "translation": "来自；从",
+      "example": "The bee photo from Garden G, please. The whale photo from Sea C, please. I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please. I'd like the fog photo, the coast map, and the bee photo from Garden G, please. I'd like the fog photo, the coast map, and the whale photo from Sea C, please. I'd like the fog photo, the desert map, and the bee photo from Garden G, please. I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "请给我来自花园G的蜂照片。 请给我来自海区C的鲸照片。 我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please. I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please. I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please. I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please. I'd like the fog photo, the coast map, and the bee photo from Garden G, please. I'd like the fog photo, the coast map, and the whale photo from Sea C, please. I'd like the fog photo, the desert map, and the bee photo from Garden G, please. I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+      "exampleTranslation": "我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。 我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。 我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。 我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。 我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。 我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-outdoor-choice-day-1",
+      "title": "现象照片与长期气候",
+      "wordIds": [
+        "word-storm",
+        "word-thunder",
+        "word-lightning",
+        "word-fog",
+        "word-ice",
+        "word-heat",
+        "word-sunlight",
+        "word-shade",
+        "word-rainbow",
+        "word-climate",
+        "word-sand",
+        "word-rock"
+      ]
+    },
+    {
+      "id": "group-outdoor-choice-day-2",
+      "title": "地形材料和独立地图",
+      "wordIds": [
+        "word-stone",
+        "word-earth",
+        "word-ground",
+        "word-field",
+        "word-farm",
+        "word-coast",
+        "word-shore",
+        "word-desert",
+        "word-insect",
+        "word-bee",
+        "word-butterfly",
+        "word-ant"
+      ]
+    },
+    {
+      "id": "group-outdoor-choice-day-3",
+      "title": "动物类别来源及三项请求",
+      "wordIds": [
+        "word-spider",
+        "word-mosquito",
+        "word-snake",
+        "word-frog",
+        "word-turtle",
+        "word-whale",
+        "word-photo",
+        "word-please",
+        "word-map",
+        "word-from",
+        "word-like"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "weather",
+      "title": "本次天气照片",
+      "values": { "rainbow": "公园R彩虹照片", "fog": "湖C雾照片" }
+    },
+    { "key": "land", "title": "本次地形地图", "values": { "coast": "海岸A地图", "desert": "沙漠B地图" } },
+    { "key": "animal", "title": "本次动物照片", "values": { "bee": "花园G蜂照片", "whale": "海区C鲸照片" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-outdoor-choice-day-teach-1",
+      "kind": "teach",
+      "title": "现象照片与长期气候",
+      "prompt": "室内虚构自然资料展：R彩虹照片来自公园R，C雾照片来自湖C；独立气候图用1991至2020年30年资料呈现长期特征。海岸A与沙漠B各有地图；蜂照片来自花园G，鲸照片来自海区C，动物来源不与所选地图联动。三类资料各选一张，八种组合均可请求。",
+      "requiresWordIds": [],
+      "groupId": "group-outdoor-choice-day-1"
+    },
+    {
+      "id": "unit-outdoor-choice-day-teach-2",
+      "kind": "teach",
+      "title": "地形材料和独立地图",
+      "prompt": "天气照片和长期气候图区分；earth在地形标签页指泥土，shore可指湖岸。地点全部读给定图注。",
+      "requiresWordIds": [],
+      "groupId": "group-outdoor-choice-day-2"
+    },
+    {
+      "id": "unit-outdoor-choice-day-teach-3",
+      "kind": "teach",
+      "title": "动物类别来源及三项请求",
+      "prompt": "动物种类与来源由图注给定，蜘蛛不是昆虫，鲸不是小型动物。先读三项完整请求；活动始终是室内选资料。",
+      "requiresWordIds": [],
+      "groupId": "group-outdoor-choice-day-3"
+    },
+    {
+      "id": "unit-outdoor-choice-day-recognize-1",
+      "kind": "recognize",
+      "title": "复习现象与气候标签",
+      "prompt": "W展台的九种现象标签与长期气候图分开。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-storm",
+        "word-thunder",
+        "word-lightning",
+        "word-fog",
+        "word-ice",
+        "word-heat",
+        "word-sunlight",
+        "word-shade",
+        "word-rainbow",
+        "word-climate",
+        "word-sand",
+        "word-rock",
+        "word-stone",
+        "word-earth",
+        "word-ground",
+        "word-field",
+        "word-farm",
+        "word-coast",
+        "word-shore",
+        "word-desert"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+      "lineTranslation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。",
+      "options": [
+        {
+          "id": "outdoor-choice-day-recognize-1-match",
+          "english": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+          "translation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。",
+          "wordIds": [
+            "word-storm",
+            "word-thunder",
+            "word-lightning",
+            "word-fog",
+            "word-ice",
+            "word-heat",
+            "word-sunlight",
+            "word-shade",
+            "word-rainbow",
+            "word-climate"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。"
+        },
+        {
+          "id": "outdoor-choice-day-recognize-1-other",
+          "english": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+          "translation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。",
+          "wordIds": [
+            "word-sand",
+            "word-rock",
+            "word-stone",
+            "word-earth",
+            "word-ground",
+            "word-field",
+            "word-farm",
+            "word-coast",
+            "word-shore",
+            "word-desert"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-recognize-2",
+      "kind": "recognize",
+      "title": "复习地形与地面标签",
+      "prompt": "L地形标签页列材料、地面与地点，不推断动物分布。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-sand",
+        "word-rock",
+        "word-stone",
+        "word-earth",
+        "word-ground",
+        "word-field",
+        "word-farm",
+        "word-coast",
+        "word-shore",
+        "word-desert",
+        "word-insect",
+        "word-bee",
+        "word-butterfly",
+        "word-ant",
+        "word-spider",
+        "word-mosquito",
+        "word-snake",
+        "word-frog",
+        "word-turtle",
+        "word-whale"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+      "lineTranslation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。",
+      "options": [
+        {
+          "id": "outdoor-choice-day-recognize-2-match",
+          "english": "The terrain labels are sand, rock, stone, earth, ground, field, farm, coast, shore, and desert.",
+          "translation": "地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。",
+          "wordIds": [
+            "word-sand",
+            "word-rock",
+            "word-stone",
+            "word-earth",
+            "word-ground",
+            "word-field",
+            "word-farm",
+            "word-coast",
+            "word-shore",
+            "word-desert"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。"
+        },
+        {
+          "id": "outdoor-choice-day-recognize-2-other",
+          "english": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+          "translation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。",
+          "wordIds": [
+            "word-insect",
+            "word-bee",
+            "word-butterfly",
+            "word-ant",
+            "word-spider",
+            "word-mosquito",
+            "word-snake",
+            "word-frog",
+            "word-turtle",
+            "word-whale"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“地形标签是沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-recognize-3",
+      "kind": "recognize",
+      "title": "复习动物类别与种类",
+      "prompt": "A动物图注明给类别与种类，来源独立于所选地形图。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-insect",
+        "word-bee",
+        "word-butterfly",
+        "word-ant",
+        "word-spider",
+        "word-mosquito",
+        "word-snake",
+        "word-frog",
+        "word-turtle",
+        "word-whale",
+        "word-storm",
+        "word-thunder",
+        "word-lightning",
+        "word-fog",
+        "word-ice",
+        "word-heat",
+        "word-sunlight",
+        "word-shade",
+        "word-rainbow",
+        "word-climate"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+      "lineTranslation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。",
+      "options": [
+        {
+          "id": "outdoor-choice-day-recognize-3-match",
+          "english": "The animal labels are insect, bee, butterfly, ant, spider, mosquito, snake, frog, turtle, and whale.",
+          "translation": "动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。",
+          "wordIds": [
+            "word-insect",
+            "word-bee",
+            "word-butterfly",
+            "word-ant",
+            "word-spider",
+            "word-mosquito",
+            "word-snake",
+            "word-frog",
+            "word-turtle",
+            "word-whale"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。"
+        },
+        {
+          "id": "outdoor-choice-day-recognize-3-other",
+          "english": "The display labels are storm, thunder, lightning, fog, ice, heat, sunlight, shade, and rainbow. A separate chart describes climate.",
+          "translation": "展台标签是风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹；独立图表描述气候。",
+          "wordIds": [
+            "word-storm",
+            "word-thunder",
+            "word-lightning",
+            "word-fog",
+            "word-ice",
+            "word-heat",
+            "word-sunlight",
+            "word-shade",
+            "word-rainbow",
+            "word-climate"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“动物标签是昆虫、蜜蜂、蝴蝶、蚂蚁、蜘蛛、蚊子、蛇、青蛙、龟和鲸。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-order",
+      "kind": "order",
+      "title": "拼出蜂的已给类别",
+      "prompt": "按此前图注拼出昆虫类别句。",
+      "requiresWordIds": ["word-bee", "word-insect"],
+      "tokens": ["A bee", "is", "an insect."],
+      "options": [
+        {
+          "id": "outdoor-choice-day-order-sentence",
+          "english": "A bee is an insect.",
+          "translation": "蜜蜂是一种昆虫。",
+          "wordIds": ["word-bee", "word-insect"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：蜜蜂是一种昆虫。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-choose-weather",
+      "kind": "choice",
+      "title": "选择天气照片",
+      "prompt": "选公园R彩虹照片或湖C雾照片；都是展台给定资料。",
+      "requiresWordIds": ["word-rainbow", "word-photo", "word-please", "word-fog"],
+      "options": [
+        {
+          "id": "outdoor-choice-day-choose-weather-rainbow",
+          "english": "The rainbow photo, please.",
+          "translation": "请给我彩虹照片。",
+          "wordIds": ["word-rainbow", "word-photo", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“公园R彩虹照片”，后续沿用本次选择表达。",
+          "effects": { "weather": "rainbow" }
+        },
+        {
+          "id": "outdoor-choice-day-choose-weather-fog",
+          "english": "The fog photo, please.",
+          "translation": "请给我雾照片。",
+          "wordIds": ["word-fog", "word-photo", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“湖C雾照片”，后续沿用本次选择表达。",
+          "effects": { "weather": "fog" }
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-choose-land",
+      "kind": "choice",
+      "title": "选择独立地形地图",
+      "prompt": "选海岸A或沙漠B地图；与天气照片来源分别给定。",
+      "requiresWordIds": ["word-coast", "word-map", "word-please", "word-desert"],
+      "options": [
+        {
+          "id": "outdoor-choice-day-choose-land-coast",
+          "english": "The coast map, please.",
+          "translation": "请给我海岸地图。",
+          "wordIds": ["word-coast", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“海岸A地图”，后续沿用本次选择表达。",
+          "effects": { "land": "coast" }
+        },
+        {
+          "id": "outdoor-choice-day-choose-land-desert",
+          "english": "The desert map, please.",
+          "translation": "请给我沙漠地图。",
+          "wordIds": ["word-desert", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“沙漠B地图”，后续沿用本次选择表达。",
+          "effects": { "land": "desert" }
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-choose-animal",
+      "kind": "choice",
+      "title": "选择指定来源的动物照片",
+      "prompt": "蜂照片来自花园G，鲸照片来自海区C；来源保持固定。",
+      "requiresWordIds": ["word-bee", "word-photo", "word-from", "word-please", "word-whale"],
+      "options": [
+        {
+          "id": "outdoor-choice-day-choose-animal-bee",
+          "english": "The bee photo from Garden G, please.",
+          "translation": "请给我来自花园G的蜂照片。",
+          "wordIds": ["word-bee", "word-photo", "word-from", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“花园G蜂照片”，后续沿用本次选择表达。",
+          "effects": { "animal": "bee" }
+        },
+        {
+          "id": "outdoor-choice-day-choose-animal-whale",
+          "english": "The whale photo from Sea C, please.",
+          "translation": "请给我来自海区C的鲸照片。",
+          "wordIds": ["word-whale", "word-photo", "word-from", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“海区C鲸照片”，后续沿用本次选择表达。",
+          "effects": { "animal": "whale" }
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-express-final",
+      "kind": "express",
+      "title": "确认三项资料后，完整请求",
+      "prompt": "天气、地形和动物三项均已选；动物照片来源独立且固定。",
+      "requiresWordIds": [
+        "word-rainbow",
+        "word-photo",
+        "word-coast",
+        "word-map",
+        "word-bee",
+        "word-from",
+        "word-like",
+        "word-please",
+        "word-whale",
+        "word-desert",
+        "word-fog"
+      ],
+      "speaker": "模拟自然展台 Jo",
+      "clarification": {
+        "english": "Does the animal photo come from the place on the land map?",
+        "translation": "动物照片来自所选地形图上的地点吗？",
+        "reply": "No. The bee photo is from Garden G, and the whale photo is from Sea C.",
+        "replyTranslation": "不是。蜂照片来自花园G，鲸照片来自海区C。"
+      },
+      "cases": [
+        {
+          "when": { "weather": "rainbow", "land": "coast", "animal": "bee" },
+          "prompt": "本次：公园R彩虹照片、海岸A地图和花园G蜂照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-rainbow-coast-bee",
+              "english": "I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please.",
+              "translation": "我想要公园R彩虹照片、海岸A地图和花园G蜂照片，谢谢。",
+              "wordIds": [
+                "word-rainbow",
+                "word-photo",
+                "word-coast",
+                "word-map",
+                "word-bee",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了公园R彩虹照片、海岸A地图和花园G蜂照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the rainbow photo, the coast map, and the bee photo from Garden G, please.",
+                "Could I have the rainbow photo, the coast map, and the bee photo from Garden G, please?",
+                "May I have the rainbow photo, the coast map, and the bee photo from Garden G, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow", "land": "coast", "animal": "whale" },
+          "prompt": "本次：公园R彩虹照片、海岸A地图和海区C鲸照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-rainbow-coast-whale",
+              "english": "I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please.",
+              "translation": "我想要公园R彩虹照片、海岸A地图和海区C鲸照片，谢谢。",
+              "wordIds": [
+                "word-rainbow",
+                "word-photo",
+                "word-coast",
+                "word-map",
+                "word-whale",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了公园R彩虹照片、海岸A地图和海区C鲸照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the rainbow photo, the coast map, and the whale photo from Sea C, please.",
+                "Could I have the rainbow photo, the coast map, and the whale photo from Sea C, please?",
+                "May I have the rainbow photo, the coast map, and the whale photo from Sea C, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow", "land": "desert", "animal": "bee" },
+          "prompt": "本次：公园R彩虹照片、沙漠B地图和花园G蜂照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-rainbow-desert-bee",
+              "english": "I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please.",
+              "translation": "我想要公园R彩虹照片、沙漠B地图和花园G蜂照片，谢谢。",
+              "wordIds": [
+                "word-rainbow",
+                "word-photo",
+                "word-desert",
+                "word-map",
+                "word-bee",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了公园R彩虹照片、沙漠B地图和花园G蜂照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the rainbow photo, the desert map, and the bee photo from Garden G, please.",
+                "Could I have the rainbow photo, the desert map, and the bee photo from Garden G, please?",
+                "May I have the rainbow photo, the desert map, and the bee photo from Garden G, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow", "land": "desert", "animal": "whale" },
+          "prompt": "本次：公园R彩虹照片、沙漠B地图和海区C鲸照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-rainbow-desert-whale",
+              "english": "I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please.",
+              "translation": "我想要公园R彩虹照片、沙漠B地图和海区C鲸照片，谢谢。",
+              "wordIds": [
+                "word-rainbow",
+                "word-photo",
+                "word-desert",
+                "word-map",
+                "word-whale",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了公园R彩虹照片、沙漠B地图和海区C鲸照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the rainbow photo, the desert map, and the whale photo from Sea C, please.",
+                "Could I have the rainbow photo, the desert map, and the whale photo from Sea C, please?",
+                "May I have the rainbow photo, the desert map, and the whale photo from Sea C, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "coast", "animal": "bee" },
+          "prompt": "本次：湖C雾照片、海岸A地图和花园G蜂照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-fog-coast-bee",
+              "english": "I'd like the fog photo, the coast map, and the bee photo from Garden G, please.",
+              "translation": "我想要湖C雾照片、海岸A地图和花园G蜂照片，谢谢。",
+              "wordIds": [
+                "word-fog",
+                "word-photo",
+                "word-coast",
+                "word-map",
+                "word-bee",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了湖C雾照片、海岸A地图和花园G蜂照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the fog photo, the coast map, and the bee photo from Garden G, please.",
+                "Could I have the fog photo, the coast map, and the bee photo from Garden G, please?",
+                "May I have the fog photo, the coast map, and the bee photo from Garden G, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "coast", "animal": "whale" },
+          "prompt": "本次：湖C雾照片、海岸A地图和海区C鲸照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-fog-coast-whale",
+              "english": "I'd like the fog photo, the coast map, and the whale photo from Sea C, please.",
+              "translation": "我想要湖C雾照片、海岸A地图和海区C鲸照片，谢谢。",
+              "wordIds": [
+                "word-fog",
+                "word-photo",
+                "word-coast",
+                "word-map",
+                "word-whale",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了湖C雾照片、海岸A地图和海区C鲸照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the fog photo, the coast map, and the whale photo from Sea C, please.",
+                "Could I have the fog photo, the coast map, and the whale photo from Sea C, please?",
+                "May I have the fog photo, the coast map, and the whale photo from Sea C, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "desert", "animal": "bee" },
+          "prompt": "本次：湖C雾照片、沙漠B地图和花园G蜂照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-fog-desert-bee",
+              "english": "I'd like the fog photo, the desert map, and the bee photo from Garden G, please.",
+              "translation": "我想要湖C雾照片、沙漠B地图和花园G蜂照片，谢谢。",
+              "wordIds": [
+                "word-fog",
+                "word-photo",
+                "word-desert",
+                "word-map",
+                "word-bee",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了湖C雾照片、沙漠B地图和花园G蜂照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the fog photo, the desert map, and the bee photo from Garden G, please.",
+                "Could I have the fog photo, the desert map, and the bee photo from Garden G, please?",
+                "May I have the fog photo, the desert map, and the bee photo from Garden G, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "desert", "animal": "whale" },
+          "prompt": "本次：湖C雾照片、沙漠B地图和海区C鲸照片。请完整请求三项资料，保留动物照片来源。",
+          "line": "Which weather photo, land map, and animal photo would you like?",
+          "lineTranslation": "你想要哪张天气照片、地形图和动物照片？",
+          "options": [
+            {
+              "id": "outdoor-choice-day-express-final-fog-desert-whale",
+              "english": "I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+              "translation": "我想要湖C雾照片、沙漠B地图和海区C鲸照片，谢谢。",
+              "wordIds": [
+                "word-fog",
+                "word-photo",
+                "word-desert",
+                "word-map",
+                "word-whale",
+                "word-from",
+                "word-like",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项选择请求了湖C雾照片、沙漠B地图和海区C鲸照片，动物来源保持给定图注。",
+              "accepted": [
+                "I'd like the fog photo, the desert map, and the whale photo from Sea C, please.",
+                "Could I have the fog photo, the desert map, and the whale photo from Sea C, please?",
+                "May I have the fog photo, the desert map, and the whale photo from Sea C, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-choice-day-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "weather": "rainbow", "land": "coast", "animal": "bee" },
+          "prompt": "你请求了公园R彩虹照片、海岸A地图和花园G蜂照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow", "land": "coast", "animal": "whale" },
+          "prompt": "你请求了公园R彩虹照片、海岸A地图和海区C鲸照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow", "land": "desert", "animal": "bee" },
+          "prompt": "你请求了公园R彩虹照片、沙漠B地图和花园G蜂照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow", "land": "desert", "animal": "whale" },
+          "prompt": "你请求了公园R彩虹照片、沙漠B地图和海区C鲸照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "coast", "animal": "bee" },
+          "prompt": "你请求了湖C雾照片、海岸A地图和花园G蜂照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "coast", "animal": "whale" },
+          "prompt": "你请求了湖C雾照片、海岸A地图和海区C鲸照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "desert", "animal": "bee" },
+          "prompt": "你请求了湖C雾照片、沙漠B地图和花园G蜂照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "fog", "land": "desert", "animal": "whale" },
+          "prompt": "你请求了湖C雾照片、沙漠B地图和海区C鲸照片。天气照片、地形图和动物来源是三份独立资料。 再选下次练习方式。",
+          "options": [
+            {
+              "id": "outdoor-choice-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-choice-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "分别选择一张天气照片、地形地图和独立来源的动物照片，保持三项选择完整请求资料。",
+    "icon": "compass",
+    "minutes": 15,
+    "order": 183,
+    "theme": "travel"
+  }
+}

@@ -1,0 +1,913 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-common-and-current",
+  "type": "teaching",
+  "title": "认常见资料与版本，再说会面安排",
+  "description": "读虚构游客资料、入口、道路和日程卡；选择新地图或原版地图，再说明当前会面或每周定期会面。",
+  "contextDefaults": { "version": null, "meeting": null },
+  "words": [
+    {
+      "id": "word-common",
+      "english": "common",
+      "translation": "常见的；共同的",
+      "example": "This is a common question.",
+      "exampleTranslation": "这张卡说这是一个常见问题。"
+    },
+    {
+      "id": "word-basic",
+      "english": "basic",
+      "translation": "基础的；基本的",
+      "example": "This is a basic map.",
+      "exampleTranslation": "这是一张基础地图。"
+    },
+    {
+      "id": "word-main",
+      "english": "main",
+      "translation": "主要的",
+      "example": "The main entrance is here.",
+      "exampleTranslation": "本次图上的主入口在这里。"
+    },
+    {
+      "id": "word-major",
+      "english": "major",
+      "translation": "主要的；较大的",
+      "example": "This is a major road on the map.",
+      "exampleTranslation": "这条路在本次地图上是主要道路。"
+    },
+    {
+      "id": "word-new",
+      "english": "new",
+      "translation": "新的",
+      "example": "This is the new map. I would like the new map, please. Could I have the new map, please? Please give me the new map.",
+      "exampleTranslation": "这是本次资料台的新地图。 我想要新地图，谢谢。 可以给我新地图吗？ 请给我新地图。"
+    },
+    {
+      "id": "word-whole",
+      "english": "whole",
+      "translation": "整个的；全部的",
+      "example": "I can see the whole map.",
+      "exampleTranslation": "给定角色能看到整张地图。"
+    },
+    {
+      "id": "word-final",
+      "english": "final",
+      "translation": "最后的；最终的",
+      "example": "This is my final plan for today.",
+      "exampleTranslation": "这是角色今天最终确定的计划。"
+    },
+    {
+      "id": "word-original",
+      "english": "original",
+      "translation": "最初的；原版的",
+      "example": "This is the original map. I would like the original map, please. Could I have the original map, please? Please give me the original map.",
+      "exampleTranslation": "这是本次资料台的原版地图。 我想要原版地图，谢谢。 可以给我原版地图吗？ 请给我原版地图。"
+    },
+    {
+      "id": "word-regular",
+      "english": "regular",
+      "translation": "定期的；有规律的；常规的",
+      "example": "We have a regular meeting each week. We have a regular weekly meeting. Our regular meeting takes place each week.",
+      "exampleTranslation": "给定小组每周有一次定期会面。 我们有每周定期会面。 我们的定期会面每周举行。"
+    },
+    {
+      "id": "word-current",
+      "english": "current",
+      "translation": "当前的；现在的",
+      "example": "This is the current meeting. This is our current meeting. This meeting is our current meeting. Our current meeting is this one.",
+      "exampleTranslation": "这是给定角色当前这次会面。 这是我们当前这次会面。 这次会面是我们当前的会面。 我们当前的会面是这一次。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "This is the new map. I can see the whole map.",
+      "exampleTranslation": "这是新地图，给定角色能看全图。"
+    },
+    {
+      "id": "word-be",
+      "english": "be",
+      "translation": "是；处于（am/is/are 等词形）",
+      "example": "This is a common question. This is a basic map.",
+      "exampleTranslation": "问题常见，地图基础。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "This is a common question. This is a basic map.",
+      "exampleTranslation": "问题常见，地图基础。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "This is a common question. This is a basic map.",
+      "exampleTranslation": "问题常见，地图基础。"
+    },
+    {
+      "id": "word-question",
+      "english": "question",
+      "translation": "问题；疑问",
+      "example": "This is a common question.",
+      "exampleTranslation": "这张卡说这是常见问题。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "This is a common question. This is a basic map.",
+      "exampleTranslation": "问题常见，地图基础。"
+    },
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The main entrance is here. This is a major road on the map.",
+      "exampleTranslation": "主入口在这里，图上这条是主要道路。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "The main entrance is here. This is a major road on the map.",
+      "exampleTranslation": "主入口在这里，图上这条是主要道路。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "The main entrance is here. This is a major road on the map.",
+      "exampleTranslation": "主入口在这里，图上这条是主要道路。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "This is the new map. I can see the whole map.",
+      "exampleTranslation": "这是新地图，给定角色能看全图。"
+    },
+    {
+      "id": "word-see",
+      "english": "see",
+      "translation": "看见；看到",
+      "example": "This is the new map. I can see the whole map.",
+      "exampleTranslation": "这是新地图，给定角色能看全图。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "This is my final plan for today. This is the original map.",
+      "exampleTranslation": "角色今天的最终计划已写定，这份是原版地图。"
+    },
+    {
+      "id": "word-for",
+      "english": "for",
+      "translation": "为；给；为了",
+      "example": "This is my final plan for today. This is the original map.",
+      "exampleTranslation": "角色今天的最终计划已写定，这份是原版地图。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "This is my final plan for today. This is the original map.",
+      "exampleTranslation": "角色今天的最终计划已写定，这份是原版地图。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We have a regular meeting each week. This is the current meeting.",
+      "exampleTranslation": "小组每周定期会面，这份卡说当前这次会面。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "We have a regular meeting each week. This is the current meeting.",
+      "exampleTranslation": "小组每周定期会面，这份卡说当前这次会面。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "We have a regular meeting each week. This is the current meeting.",
+      "exampleTranslation": "小组每周定期会面，这份卡说当前这次会面。"
+    },
+    {
+      "id": "word-each",
+      "english": "each",
+      "translation": "每个；各自",
+      "example": "We have a regular meeting each week. This is the current meeting.",
+      "exampleTranslation": "小组每周定期会面，这份卡说当前这次会面。"
+    },
+    {
+      "id": "word-week",
+      "english": "week",
+      "translation": "周；星期",
+      "example": "We have a regular meeting each week. This is the current meeting.",
+      "exampleTranslation": "小组每周定期会面，这份卡说当前这次会面。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I would like the new map, please.",
+      "exampleTranslation": "我想要新地图，谢谢。"
+    },
+    {
+      "id": "word-the",
+      "english": "the",
+      "translation": "这；那（定冠词，指已明确的对象）",
+      "example": "The main entrance is here. This is a major road on the map.",
+      "exampleTranslation": "主入口在这里，图上这条是主要道路。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "I would like the new map, please.",
+      "exampleTranslation": "我想要新地图，谢谢。"
+    },
+    {
+      "id": "word-give",
+      "english": "give",
+      "translation": "给；交给",
+      "example": "Please give me the new map.",
+      "exampleTranslation": "请给我新地图。"
+    },
+    {
+      "id": "word-not",
+      "english": "not",
+      "translation": "不；没有（构成否定）",
+      "example": "This is the original map, not the new map.",
+      "exampleTranslation": "这是原版地图，而不是新地图。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "common-and-current-group-set-1",
+      "title": "先读本次虚构资料",
+      "wordIds": [
+        "word-common",
+        "word-basic",
+        "word-main",
+        "word-major",
+        "word-new",
+        "word-whole",
+        "word-final",
+        "word-original",
+        "word-regular",
+        "word-current",
+        "word-i",
+        "word-be"
+      ]
+    },
+    {
+      "id": "common-and-current-group-set-2",
+      "title": "继续看属性与完整词句",
+      "wordIds": [
+        "word-this",
+        "word-a",
+        "word-question",
+        "word-map",
+        "word-entrance",
+        "word-here",
+        "word-road",
+        "word-can",
+        "word-see",
+        "word-plan",
+        "word-for",
+        "word-today"
+      ]
+    },
+    {
+      "id": "common-and-current-group-set-3",
+      "title": "先看完整表达，再准备请求",
+      "wordIds": [
+        "word-we",
+        "word-have",
+        "word-meeting",
+        "word-each",
+        "word-week",
+        "word-like",
+        "word-the",
+        "word-please",
+        "word-give",
+        "word-not"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "version",
+      "title": "选择请求的地图版本",
+      "values": { "new": "新地图", "original": "原版地图" }
+    },
+    {
+      "key": "meeting",
+      "title": "选一张会面卡",
+      "values": { "current": "当前会面", "regular": "每周定期会面" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-common-and-current-teach-set-1",
+      "kind": "teach",
+      "title": "先读本次虚构资料",
+      "prompt": "虚构游客卡把问题标为common、地图标为basic，主入口和主要道路另在图例中给定。版本卡提供一份新地图和另一份原版地图，角色能看到全图，今日最终计划已写定。会面卡A为当前这次，B为每周定期的一次。",
+      "requiresWordIds": [],
+      "groupId": "common-and-current-group-set-1"
+    },
+    {
+      "id": "unit-common-and-current-teach-set-2",
+      "kind": "teach",
+      "title": "继续看属性与完整词句",
+      "prompt": "属性和事实直接写在本次资料卡上；按卡片练习，不推断其他人物或物品。",
+      "requiresWordIds": [],
+      "groupId": "common-and-current-group-set-2"
+    },
+    {
+      "id": "unit-common-and-current-teach-set-3",
+      "kind": "teach",
+      "title": "先看完整表达，再准备请求",
+      "prompt": "读完整请求与回答例句，后面保留自己的实际选择。",
+      "requiresWordIds": [],
+      "groupId": "common-and-current-group-set-3"
+    },
+    {
+      "id": "unit-common-and-current-recognize-1",
+      "kind": "recognize",
+      "title": "读第1张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-this",
+        "word-be",
+        "word-a",
+        "word-common",
+        "word-question",
+        "word-basic",
+        "word-map",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "This is a common question. This is a basic map.",
+      "lineTranslation": "问题常见，地图基础。",
+      "options": [
+        {
+          "id": "common-and-current-recognize-1-right",
+          "english": "This is a common question. This is a basic map.",
+          "translation": "问题常见，地图基础。",
+          "wordIds": [
+            "word-this",
+            "word-be",
+            "word-a",
+            "word-common",
+            "word-question",
+            "word-basic",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "common-and-current-recognize-1-other",
+          "english": "This is not a basic map.",
+          "translation": "这不是基础地图。",
+          "wordIds": ["word-this", "word-be", "word-not", "word-a", "word-basic", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-recognize-2",
+      "kind": "recognize",
+      "title": "读第2张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-main",
+        "word-entrance",
+        "word-be",
+        "word-here",
+        "word-this",
+        "word-a",
+        "word-major",
+        "word-road",
+        "word-map",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "The main entrance is here. This is a major road on the map.",
+      "lineTranslation": "主入口在这里，图上这条是主要道路。",
+      "options": [
+        {
+          "id": "common-and-current-recognize-2-right",
+          "english": "The main entrance is here. This is a major road on the map.",
+          "translation": "主入口在这里，图上这条是主要道路。",
+          "wordIds": [
+            "word-main",
+            "word-entrance",
+            "word-be",
+            "word-here",
+            "word-this",
+            "word-a",
+            "word-major",
+            "word-road",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "common-and-current-recognize-2-other",
+          "english": "The main entrance is not here.",
+          "translation": "主入口不在这里。",
+          "wordIds": ["word-main", "word-entrance", "word-be", "word-not", "word-here"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-recognize-3",
+      "kind": "recognize",
+      "title": "读第3张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-this",
+        "word-be",
+        "word-new",
+        "word-map",
+        "word-i",
+        "word-can",
+        "word-see",
+        "word-whole"
+      ],
+      "speaker": "情境卡",
+      "line": "This is the new map. I can see the whole map.",
+      "lineTranslation": "这是新地图，给定角色能看全图。",
+      "options": [
+        {
+          "id": "common-and-current-recognize-3-right",
+          "english": "This is the new map. I can see the whole map.",
+          "translation": "这是新地图，给定角色能看全图。",
+          "wordIds": [
+            "word-this",
+            "word-be",
+            "word-new",
+            "word-map",
+            "word-i",
+            "word-can",
+            "word-see",
+            "word-whole"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "common-and-current-recognize-3-other",
+          "english": "I cannot see the whole map.",
+          "translation": "角色不能看全图。",
+          "wordIds": ["word-i", "word-can", "word-see", "word-whole", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-recognize-4",
+      "kind": "recognize",
+      "title": "读第4张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-this",
+        "word-be",
+        "word-i",
+        "word-final",
+        "word-plan",
+        "word-for",
+        "word-today",
+        "word-original",
+        "word-map",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "This is my final plan for today. This is the original map.",
+      "lineTranslation": "角色今天的最终计划已写定，这份是原版地图。",
+      "options": [
+        {
+          "id": "common-and-current-recognize-4-right",
+          "english": "This is my final plan for today. This is the original map.",
+          "translation": "角色今天的最终计划已写定，这份是原版地图。",
+          "wordIds": [
+            "word-this",
+            "word-be",
+            "word-i",
+            "word-final",
+            "word-plan",
+            "word-for",
+            "word-today",
+            "word-original",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "common-and-current-recognize-4-other",
+          "english": "This is not the original map.",
+          "translation": "这不是原版地图。",
+          "wordIds": ["word-this", "word-be", "word-not", "word-original", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-recognize-5",
+      "kind": "recognize",
+      "title": "读第5张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-we",
+        "word-have",
+        "word-a",
+        "word-regular",
+        "word-meeting",
+        "word-each",
+        "word-week",
+        "word-this",
+        "word-be",
+        "word-current",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "We have a regular meeting each week. This is the current meeting.",
+      "lineTranslation": "小组每周定期会面，这份卡说当前这次会面。",
+      "options": [
+        {
+          "id": "common-and-current-recognize-5-right",
+          "english": "We have a regular meeting each week. This is the current meeting.",
+          "translation": "小组每周定期会面，这份卡说当前这次会面。",
+          "wordIds": [
+            "word-we",
+            "word-have",
+            "word-a",
+            "word-regular",
+            "word-meeting",
+            "word-each",
+            "word-week",
+            "word-this",
+            "word-be",
+            "word-current"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "common-and-current-recognize-5-other",
+          "english": "We do not have a regular meeting each week.",
+          "translation": "小组没有每周定期会面。",
+          "wordIds": [
+            "word-we",
+            "word-not",
+            "word-have",
+            "word-regular",
+            "word-meeting",
+            "word-each",
+            "word-week"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-order-new",
+      "kind": "order",
+      "title": "拼出新地图请求",
+      "prompt": "请求新版本，不把原版与新版本混为一项。",
+      "requiresWordIds": ["word-i", "word-like", "word-the", "word-new", "word-map", "word-please"],
+      "speaker": "你",
+      "tokens": ["I", "would", "like", "the", "new", "map,", "please."],
+      "options": [
+        {
+          "id": "common-and-current-order-new-right",
+          "english": "I would like the new map, please.",
+          "translation": "我想要新地图，谢谢。",
+          "wordIds": ["word-i", "word-like", "word-the", "word-new", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-choose-version",
+      "kind": "choice",
+      "title": "选择请求的地图版本",
+      "prompt": "两份给定资料分别标注新版本和原版。",
+      "requiresWordIds": [
+        "word-i",
+        "word-like",
+        "word-the",
+        "word-new",
+        "word-map",
+        "word-please",
+        "word-original"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "common-and-current-choose-version-new",
+          "english": "I would like the new map, please.",
+          "translation": "我想要新地图，谢谢。",
+          "wordIds": ["word-i", "word-like", "word-the", "word-new", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了新地图，后面会沿用这个选择。",
+          "effects": { "version": "new" }
+        },
+        {
+          "id": "common-and-current-choose-version-original",
+          "english": "I would like the original map, please.",
+          "translation": "我想要原版地图，谢谢。",
+          "wordIds": ["word-i", "word-like", "word-the", "word-original", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了原版地图，后面会沿用这个选择。",
+          "effects": { "version": "original" }
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-express-version",
+      "kind": "express",
+      "title": "沿用版本请求",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-like",
+        "word-the",
+        "word-new",
+        "word-map",
+        "word-please",
+        "word-original"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "version": "new" },
+          "options": [
+            {
+              "id": "common-and-current-version-new",
+              "english": "I would like the new map, please.",
+              "translation": "我想要新地图，谢谢。",
+              "wordIds": ["word-i", "word-like", "word-the", "word-new", "word-map", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I would like the new map, please.",
+                "Could I have the new map, please?",
+                "Please give me the new map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "version": "original" },
+          "options": [
+            {
+              "id": "common-and-current-version-original",
+              "english": "I would like the original map, please.",
+              "translation": "我想要原版地图，谢谢。",
+              "wordIds": ["word-i", "word-like", "word-the", "word-original", "word-map", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I would like the original map, please.",
+                "Could I have the original map, please?",
+                "Please give me the original map."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-choose-meeting",
+      "kind": "choice",
+      "title": "选一张会面卡",
+      "prompt": "当前会面与每周定期会面是两张独立给定资料卡。",
+      "requiresWordIds": [
+        "word-this",
+        "word-be",
+        "word-we",
+        "word-current",
+        "word-meeting",
+        "word-have",
+        "word-a",
+        "word-regular",
+        "word-each",
+        "word-week"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "common-and-current-choose-meeting-current",
+          "english": "This is our current meeting.",
+          "translation": "这是我们当前这次会面。",
+          "wordIds": ["word-this", "word-be", "word-we", "word-current", "word-meeting"],
+          "acceptable": true,
+          "feedback": "你选择了当前会面，后面会沿用这个选择。",
+          "effects": { "meeting": "current" }
+        },
+        {
+          "id": "common-and-current-choose-meeting-regular",
+          "english": "We have a regular meeting each week.",
+          "translation": "我们每周有定期会面。",
+          "wordIds": [
+            "word-we",
+            "word-have",
+            "word-a",
+            "word-regular",
+            "word-meeting",
+            "word-each",
+            "word-week"
+          ],
+          "acceptable": true,
+          "feedback": "你选择了每周定期会面，后面会沿用这个选择。",
+          "effects": { "meeting": "regular" }
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-express-meeting",
+      "kind": "express",
+      "title": "沿用会面资料",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-this",
+        "word-be",
+        "word-we",
+        "word-current",
+        "word-meeting",
+        "word-have",
+        "word-a",
+        "word-regular",
+        "word-each",
+        "word-week"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "meeting": "current" },
+          "options": [
+            {
+              "id": "common-and-current-meeting-current",
+              "english": "This is our current meeting.",
+              "translation": "这是我们当前这次会面。",
+              "wordIds": ["word-this", "word-be", "word-we", "word-current", "word-meeting"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "This is our current meeting.",
+                "This meeting is our current meeting.",
+                "Our current meeting is this one."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "meeting": "regular" },
+          "options": [
+            {
+              "id": "common-and-current-meeting-regular",
+              "english": "We have a regular meeting each week.",
+              "translation": "我们每周有定期会面。",
+              "wordIds": [
+                "word-we",
+                "word-have",
+                "word-a",
+                "word-regular",
+                "word-meeting",
+                "word-each",
+                "word-week"
+              ],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We have a regular meeting each week.",
+                "We have a regular weekly meeting.",
+                "Our regular meeting takes place each week."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-common-and-current-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "version": "new", "meeting": "current" },
+          "prompt": "这次请求新地图，并复述当前会面资料；两项来源不混为一事。",
+          "options": [
+            {
+              "id": "common-and-current-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "common-and-current-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "version": "new", "meeting": "regular" },
+          "prompt": "这次请求新地图，并复述每周定期会面资料；两项来源不混为一事。",
+          "options": [
+            {
+              "id": "common-and-current-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "common-and-current-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "version": "original", "meeting": "current" },
+          "prompt": "这次请求原版地图，并复述当前会面资料；两项来源不混为一事。",
+          "options": [
+            {
+              "id": "common-and-current-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "common-and-current-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "version": "original", "meeting": "regular" },
+          "prompt": "这次请求原版地图，并复述每周定期会面资料；两项来源不混为一事。",
+          "options": [
+            {
+              "id": "common-and-current-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "common-and-current-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读虚构游客资料、入口、道路和日程卡；选择新地图或原版地图，再说明当前会面或每周定期会面。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 162,
+    "theme": "description"
+  }
+}

@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-weather-plan",
+  "type": "teaching",
+  "title": "看天气，再选步行或室内活动",
+  "description": "读模拟天气与温度牌，认识晴、雨、云、风和暖凉，再选择公园短步行或博物馆室内活动。本次晴天牌同时写暖和，小雨牌同时写凉爽；公园步道与博物馆均开放，雨天短步行可用本次提供的雨伞与外套。",
+  "contextDefaults": {
+    "forecast": null,
+    "plan": null
+  },
+  "words": [
+    {
+      "id": "word-weather",
+      "english": "weather",
+      "translation": "天气",
+      "example": "What is the weather like? How is the weather? Could you tell me what the weather is like?",
+      "exampleTranslation": "天气怎么样？天气如何？可以告诉我天气怎么样吗？"
+    },
+    {
+      "id": "word-sunny",
+      "english": "sunny",
+      "translation": "晴朗的",
+      "example": "It's sunny and warm today.",
+      "exampleTranslation": "本次模拟天气牌写：今天晴朗、暖和。这是本页给出的两个信息。"
+    },
+    {
+      "id": "word-rainy",
+      "english": "rainy",
+      "translation": "下雨的",
+      "example": "It's rainy and cool today.",
+      "exampleTranslation": "本次模拟天气牌写：今天有小雨、凉爽。这是本页给出的两个信息。"
+    },
+    {
+      "id": "word-cloudy",
+      "english": "cloudy",
+      "translation": "多云的",
+      "example": "It's cloudy today.",
+      "exampleTranslation": "本次练习标签写：今天多云。"
+    },
+    {
+      "id": "word-windy",
+      "english": "windy",
+      "translation": "有风的",
+      "example": "It's windy today.",
+      "exampleTranslation": "本次练习标签写：今天有风。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like to walk in the park. I'd like to stay in the museum.",
+      "exampleTranslation": "我想在公园散步。我想留在博物馆里。would like 表示礼貌地说出意愿。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you tell me the weather, please?",
+      "exampleTranslation": "可以请你告诉我天气吗？"
+    },
+    {
+      "id": "word-warm",
+      "english": "warm",
+      "translation": "暖和的",
+      "example": "It's warm today.",
+      "exampleTranslation": "今天暖和。warm 是温度描述，和晴雨描述分开。"
+    },
+    {
+      "id": "word-cool",
+      "english": "cool",
+      "translation": "凉爽的",
+      "example": "It's cool today.",
+      "exampleTranslation": "今天凉爽。cool 是温度描述，和晴雨描述分开。"
+    },
+    {
+      "id": "word-umbrella",
+      "english": "umbrella",
+      "translation": "雨伞",
+      "example": "I'll take an umbrella and a coat. I will take an umbrella and a coat. I'm going to take an umbrella and a coat.",
+      "exampleTranslation": "我会带一把雨伞和一件外套。我将带一把雨伞和一件外套。我准备带一把雨伞和一件外套。"
+    },
+    {
+      "id": "word-coat",
+      "english": "coat",
+      "translation": "外套",
+      "example": "I'll take an umbrella and a coat. I will take an umbrella and a coat. I'm going to take an umbrella and a coat.",
+      "exampleTranslation": "我会带一把雨伞和一件外套。我将带一把雨伞和一件外套。我准备带一把雨伞和一件外套。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have an umbrella and a coat, please?",
+      "exampleTranslation": "可以请你给我一把雨伞和一件外套吗？"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I'd like to walk in the park. It's sunny and warm. I'd like to walk in the park. It is sunny and warm. I would like to walk in the park. The card says it is sunny and warm. I want to walk in the park. It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk in the park. It is rainy and cool. I'll take an umbrella and a coat. I would like to walk in the park. The card says it is rainy and cool. I'll take an umbrella and a coat. I want to walk in the park.",
+      "exampleTranslation": "我想在公园散步。 本次晴朗、暖和。我想在公园散步。 本次晴朗、暖和。我想在公园散步。 本次晴朗、暖和。我想在公园散步。 本次小雨、凉爽。我会带雨伞和外套。我想在公园散步。 本次小雨、凉爽。我会带雨伞和外套。我想在公园散步。 本次小雨、凉爽。我会带雨伞和外套。我想在公园散步。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I'd like to walk in the park.",
+      "exampleTranslation": "我想在公园散步。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "I'll stay in the museum. It's sunny and warm. I'll stay in the museum. It is sunny and warm. I will stay in the museum. The card says it is sunny and warm. I would like to stay in the museum. It's rainy and cool. I'll stay in the museum. It is rainy and cool. I will stay in the museum. The card says it is rainy and cool. I would like to stay in the museum.",
+      "exampleTranslation": "我会留在博物馆里。 本次晴朗、暖和。我会留在博物馆里。 本次晴朗、暖和。我会留在博物馆里。 本次晴朗、暖和。我会留在博物馆里。 本次小雨、凉爽。我会留在博物馆里。 本次小雨、凉爽。我会留在博物馆里。 本次小雨、凉爽。我会留在博物馆里。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-weather-signs",
+      "title": "读天气标签",
+      "wordIds": [
+        "word-weather",
+        "word-sunny",
+        "word-rainy",
+        "word-cloudy",
+        "word-windy",
+        "word-like",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-weather-gear",
+      "title": "温度、雨伞和外套",
+      "wordIds": ["word-warm", "word-cool", "word-umbrella", "word-coat", "word-have"]
+    },
+    {
+      "id": "group-weather-plan",
+      "title": "选择步行或馆内活动",
+      "wordIds": ["word-walk", "word-park", "word-museum"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "forecast",
+      "title": "本次模拟天气牌",
+      "values": {
+        "sunny": "晴朗、暖和",
+        "rainy": "小雨、凉爽"
+      }
+    },
+    {
+      "key": "plan",
+      "title": "本次活动选择",
+      "values": {
+        "walk": "公园短步行",
+        "inside": "博物馆室内活动"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-weather-plan-teach-weather",
+      "kind": "teach",
+      "title": "先看天气词卡",
+      "prompt": "先读完整双语例句。sunny、rainy、cloudy、windy 分别说晴、雨、云、风，本次模拟标签提供给定信息。",
+      "requiresWordIds": [],
+      "groupId": "group-weather-signs"
+    },
+    {
+      "id": "unit-weather-plan-find-cloudy",
+      "kind": "recognize",
+      "title": "认出多云标签",
+      "prompt": "本页标签表示多云。找到对应的英语词。",
+      "requiresWordIds": ["word-cloudy", "word-sunny"],
+      "line": "It's cloudy today.",
+      "lineTranslation": "今天多云。",
+      "speaker": "同行伙伴",
+      "options": [
+        {
+          "id": "weather-find-cloudy",
+          "english": "cloudy",
+          "translation": "多云的",
+          "wordIds": ["word-cloudy"],
+          "acceptable": true,
+          "feedback": "你找到了多云对应的词。"
+        },
+        {
+          "id": "weather-cloudy-other",
+          "english": "sunny",
+          "translation": "晴朗的",
+          "wordIds": ["word-sunny"],
+          "acceptable": false,
+          "feedback": "这是另一种天气，再看看本页标签。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-find-windy",
+      "kind": "recognize",
+      "title": "认出有风标签",
+      "prompt": "本页标签表示有风。找到对应的英语词。",
+      "requiresWordIds": ["word-windy", "word-rainy"],
+      "line": "It's windy today.",
+      "lineTranslation": "今天有风。",
+      "speaker": "同行伙伴",
+      "options": [
+        {
+          "id": "weather-find-windy",
+          "english": "windy",
+          "translation": "有风的",
+          "wordIds": ["word-windy"],
+          "acceptable": true,
+          "feedback": "你找到了有风对应的词。"
+        },
+        {
+          "id": "weather-windy-other",
+          "english": "rainy",
+          "translation": "下雨的",
+          "wordIds": ["word-rainy"],
+          "acceptable": false,
+          "feedback": "这是另一种天气，再看看本页标签。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-order-weather",
+      "kind": "order",
+      "title": "拼出询问天气的话",
+      "prompt": "你想问同行伙伴天气怎么样。用这些词块提出完整问题。",
+      "requiresWordIds": ["word-weather", "word-like"],
+      "tokens": ["What", "is", "the weather", "like"],
+      "options": [
+        {
+          "id": "weather-ask",
+          "english": "What is the weather like?",
+          "translation": "天气怎么样？",
+          "wordIds": ["word-weather", "word-like"],
+          "acceptable": true,
+          "feedback": "你提出了天气问题。",
+          "accepted": [
+            "What is the weather like?",
+            "How is the weather?",
+            "Could you tell me what the weather is like?"
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一次吗？",
+        "reply": "Please look at the weather card.",
+        "replyTranslation": "请看本次给出的天气牌。"
+      }
+    },
+    {
+      "id": "unit-weather-plan-teach-gear",
+      "kind": "teach",
+      "title": "再看温度和雨具词卡",
+      "prompt": "warm 和 cool 分别表示暖和与凉爽，不由晴雨词自动推断。先练一种小雨出行准备：带一把雨伞和一件外套。",
+      "requiresWordIds": [],
+      "groupId": "group-weather-gear"
+    },
+    {
+      "id": "unit-weather-plan-find-warm",
+      "kind": "recognize",
+      "title": "分清暖和温度",
+      "prompt": "本页温度标签表示暖和，找到对应英语词。",
+      "requiresWordIds": ["word-warm", "word-cool"],
+      "line": "It's warm today.",
+      "lineTranslation": "今天暖和。",
+      "speaker": "同行伙伴",
+      "options": [
+        {
+          "id": "weather-temp-warm",
+          "english": "warm",
+          "translation": "暖和的",
+          "wordIds": ["word-warm"],
+          "acceptable": true,
+          "feedback": "你认出了这个温度描述。"
+        },
+        {
+          "id": "weather-temp-warm-other",
+          "english": "cool",
+          "translation": "凉爽的",
+          "wordIds": ["word-cool"],
+          "acceptable": false,
+          "feedback": "这是另一种温度描述。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-find-cool",
+      "kind": "recognize",
+      "title": "分清凉爽温度",
+      "prompt": "本页温度标签表示凉爽，找到对应英语词。",
+      "requiresWordIds": ["word-cool", "word-warm"],
+      "line": "It's cool today.",
+      "lineTranslation": "今天凉爽。",
+      "speaker": "同行伙伴",
+      "options": [
+        {
+          "id": "weather-temp-cool",
+          "english": "cool",
+          "translation": "凉爽的",
+          "wordIds": ["word-cool"],
+          "acceptable": true,
+          "feedback": "你认出了这个温度描述。"
+        },
+        {
+          "id": "weather-temp-cool-other",
+          "english": "warm",
+          "translation": "暖和的",
+          "wordIds": ["word-warm"],
+          "acceptable": false,
+          "feedback": "这是另一种温度描述。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-order-gear",
+      "kind": "order",
+      "title": "拼出小雨出行准备",
+      "prompt": "先按本页给出的小雨练习情境，说出要带雨伞和外套。下一组再选择本次模拟天气与活动。",
+      "requiresWordIds": ["word-umbrella", "word-coat"],
+      "tokens": ["I'll take", "an umbrella", "and", "a coat"],
+      "options": [
+        {
+          "id": "weather-take-gear",
+          "english": "I'll take an umbrella and a coat.",
+          "translation": "我会带一把雨伞和一件外套。",
+          "wordIds": ["word-umbrella", "word-coat"],
+          "acceptable": true,
+          "feedback": "你表达了小雨出行准备。",
+          "accepted": [
+            "I'll take an umbrella and a coat.",
+            "I will take an umbrella and a coat.",
+            "I'm going to take an umbrella and a coat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-teach-plan",
+      "kind": "teach",
+      "title": "最后看活动选择和完整计划",
+      "prompt": "本次公园步道与博物馆都开放。晴天可选步行或室内活动；小雨时可带给定雨伞、外套短步行，也可选室内活动。读两种模拟天气与两种活动的完整句型。",
+      "requiresWordIds": [],
+      "groupId": "group-weather-plan"
+    },
+    {
+      "id": "unit-weather-plan-choose-forecast",
+      "kind": "choice",
+      "title": "选一张模拟天气牌",
+      "prompt": "选择本次要练的天气牌：晴朗且暖和，或有小雨且凉爽。这两张牌给出天气与温度信息。",
+      "requiresWordIds": ["word-sunny", "word-rainy", "word-warm", "word-cool"],
+      "options": [
+        {
+          "id": "weather-choose-sunny",
+          "english": "It's sunny and warm.",
+          "translation": "本次晴朗、暖和。",
+          "wordIds": ["word-sunny", "word-warm"],
+          "acceptable": true,
+          "feedback": "选择了本次晴朗且暖和的模拟牌。",
+          "effects": {
+            "forecast": "sunny"
+          }
+        },
+        {
+          "id": "weather-choose-rainy",
+          "english": "It's rainy and cool.",
+          "translation": "本次有小雨、凉爽。",
+          "wordIds": ["word-rainy", "word-cool"],
+          "acceptable": true,
+          "feedback": "选择了本次小雨且凉爽的模拟牌。",
+          "effects": {
+            "forecast": "rainy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-choose-plan",
+      "kind": "choice",
+      "title": "为本次天气选活动",
+      "prompt": "按给出的天气与开放条件，选择这次活动。",
+      "requiresWordIds": ["word-walk", "word-park", "word-museum"],
+      "cases": [
+        {
+          "when": {
+            "forecast": "sunny"
+          },
+          "prompt": "本次晴朗、暖和。两处均开放，选公园短步行或博物馆室内活动。",
+          "options": [
+            {
+              "id": "weather-choose-walk",
+              "english": "I'd like to walk in the park.",
+              "translation": "我想在公园散步。",
+              "wordIds": ["word-walk", "word-park"],
+              "acceptable": true,
+              "feedback": "选择了本次公园短步行。",
+              "effects": {
+                "plan": "walk"
+              }
+            },
+            {
+              "id": "weather-choose-inside",
+              "english": "I'll stay in the museum.",
+              "translation": "我会留在博物馆里。",
+              "wordIds": ["word-museum"],
+              "acceptable": true,
+              "feedback": "选择了本次博物馆室内活动。",
+              "effects": {
+                "plan": "inside"
+              }
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "rainy"
+          },
+          "prompt": "本次小雨、凉爽，已提供雨伞和外套。两处均开放，选公园短步行或博物馆室内活动。",
+          "options": [
+            {
+              "id": "weather-choose-walk",
+              "english": "I'd like to walk in the park.",
+              "translation": "我想在公园散步。",
+              "wordIds": ["word-walk", "word-park"],
+              "acceptable": true,
+              "feedback": "选择了本次公园短步行。",
+              "effects": {
+                "plan": "walk"
+              }
+            },
+            {
+              "id": "weather-choose-inside",
+              "english": "I'll stay in the museum.",
+              "translation": "我会留在博物馆里。",
+              "wordIds": ["word-museum"],
+              "acceptable": true,
+              "feedback": "选择了本次博物馆室内活动。",
+              "effects": {
+                "plan": "inside"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-express-plan",
+      "kind": "express",
+      "title": "自己说出本次计划",
+      "prompt": "说出给定天气信息与刚才选的活动。",
+      "requiresWordIds": [
+        "word-sunny",
+        "word-rainy",
+        "word-warm",
+        "word-cool",
+        "word-walk",
+        "word-park",
+        "word-museum",
+        "word-umbrella",
+        "word-coat"
+      ],
+      "speaker": "同行伙伴",
+      "line": "What is your plan?",
+      "lineTranslation": "你的计划是什么？",
+      "cases": [
+        {
+          "when": {
+            "forecast": "sunny",
+            "plan": "walk"
+          },
+          "prompt": "按本次晴朗、暖和天气牌，说清公园步行安排。",
+          "options": [
+            {
+              "id": "weather-plan-sunny-walk",
+              "english": "It's sunny and warm. I'd like to walk in the park.",
+              "translation": "本次晴朗、暖和。我想在公园散步。",
+              "wordIds": ["word-sunny", "word-warm", "word-walk", "word-park"],
+              "acceptable": true,
+              "feedback": "你按给出的天气牌说清了实际活动选择。",
+              "accepted": [
+                "It's sunny and warm. I'd like to walk in the park.",
+                "It is sunny and warm. I would like to walk in the park.",
+                "The card says it is sunny and warm. I want to walk in the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "sunny",
+            "plan": "inside"
+          },
+          "prompt": "按本次晴朗、暖和天气牌，说清博物馆室内安排。",
+          "options": [
+            {
+              "id": "weather-plan-sunny-inside",
+              "english": "It's sunny and warm. I'll stay in the museum.",
+              "translation": "本次晴朗、暖和。我会留在博物馆里。",
+              "wordIds": ["word-sunny", "word-warm", "word-museum"],
+              "acceptable": true,
+              "feedback": "你按给出的天气牌说清了实际活动选择。",
+              "accepted": [
+                "It's sunny and warm. I'll stay in the museum.",
+                "It is sunny and warm. I will stay in the museum.",
+                "The card says it is sunny and warm. I would like to stay in the museum."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "rainy",
+            "plan": "walk"
+          },
+          "prompt": "按本次小雨、凉爽天气牌，说清公园短步行与小雨装备。",
+          "options": [
+            {
+              "id": "weather-plan-rainy-walk",
+              "english": "It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk in the park.",
+              "translation": "本次小雨、凉爽。我会带雨伞和外套。我想在公园散步。",
+              "wordIds": ["word-rainy", "word-cool", "word-walk", "word-park", "word-umbrella", "word-coat"],
+              "acceptable": true,
+              "feedback": "你按给出的天气牌说清了实际活动选择。",
+              "accepted": [
+                "It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk in the park.",
+                "It is rainy and cool. I'll take an umbrella and a coat. I would like to walk in the park.",
+                "The card says it is rainy and cool. I'll take an umbrella and a coat. I want to walk in the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "rainy",
+            "plan": "inside"
+          },
+          "prompt": "按本次小雨、凉爽天气牌，说清博物馆室内安排。",
+          "options": [
+            {
+              "id": "weather-plan-rainy-inside",
+              "english": "It's rainy and cool. I'll stay in the museum.",
+              "translation": "本次小雨、凉爽。我会留在博物馆里。",
+              "wordIds": ["word-rainy", "word-cool", "word-museum"],
+              "acceptable": true,
+              "feedback": "你按给出的天气牌说清了实际活动选择。",
+              "accepted": [
+                "It's rainy and cool. I'll stay in the museum.",
+                "It is rainy and cool. I will stay in the museum.",
+                "The card says it is rainy and cool. I would like to stay in the museum."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-plan-review",
+      "kind": "review",
+      "title": "回顾本次天气和活动",
+      "prompt": "只按本次模拟信息与选择回顾。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "forecast": "sunny",
+            "plan": "walk"
+          },
+          "prompt": "这次你选了晴朗、暖和的模拟天气牌和公园短步行。想回看词句，还是换一种安排？",
+          "options": [
+            {
+              "id": "weather-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "weather-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "sunny",
+            "plan": "inside"
+          },
+          "prompt": "这次你选了晴朗、暖和的模拟天气牌和博物馆室内活动。想回看词句，还是换一种安排？",
+          "options": [
+            {
+              "id": "weather-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "weather-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "rainy",
+            "plan": "walk"
+          },
+          "prompt": "这次你选了小雨、凉爽的模拟天气牌和公园短步行。想回看词句，还是换一种安排？",
+          "options": [
+            {
+              "id": "weather-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "weather-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "rainy",
+            "plan": "inside"
+          },
+          "prompt": "这次你选了小雨、凉爽的模拟天气牌和博物馆室内活动。想回看词句，还是换一种安排？",
+          "options": [
+            {
+              "id": "weather-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "weather-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "馆区游览时读天气和温度牌，备好雨伞外套，再选公园步行或馆内活动。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 21,
+    "theme": "travel"
+  }
+}

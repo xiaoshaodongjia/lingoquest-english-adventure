@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-everyday-actions",
+  "type": "teaching",
+  "title": "练地图动作、联系计划与借用请求",
+  "description": "在虚构服务点拿放地图、读住处与种植卡，计划联系朋友；表格由模拟工作人员明确交给你，随后可借地图或纸质指南并读明确许可答复。",
+  "contextDefaults": { "contact-plan": null, "borrow-item": null },
+  "words": [
+    {
+      "id": "word-hold",
+      "english": "hold",
+      "translation": "拿着；握住",
+      "example": "I will hold the map.",
+      "exampleTranslation": "我会拿着地图。"
+    },
+    {
+      "id": "word-set",
+      "english": "set",
+      "translation": "放置；设置",
+      "example": "I will set the map on the table.",
+      "exampleTranslation": "我会把地图放在桌上。"
+    },
+    {
+      "id": "word-let",
+      "english": "let",
+      "translation": "让；允许",
+      "example": "Please let me look at the map.",
+      "exampleTranslation": "请允许我看一下地图。"
+    },
+    {
+      "id": "word-live",
+      "english": "live",
+      "translation": "居住；生活",
+      "example": "I live near the park.",
+      "exampleTranslation": "我住在公园附近。"
+    },
+    {
+      "id": "word-grow",
+      "english": "grow",
+      "translation": "种植；生长",
+      "example": "I grow herbs at home.",
+      "exampleTranslation": "我在家种香草。"
+    },
+    {
+      "id": "word-turn",
+      "english": "turn",
+      "translation": "转向；转动",
+      "example": "I will turn left at the shop.",
+      "exampleTranslation": "我会在商店处左转。"
+    },
+    {
+      "id": "word-call",
+      "english": "call",
+      "translation": "打电话；呼叫",
+      "example": "I will call my friend. I am going to call my friend. I plan to call my friend.",
+      "exampleTranslation": "我会给朋友打电话。 我打算给朋友打电话。 我计划给朋友打电话。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send a sample email to my friend. I am going to send a sample email to my friend. I plan to send a sample email to my friend.",
+      "exampleTranslation": "我会给朋友发一封练习用示例邮件。 我打算给朋友发示例邮件。 我计划给朋友发示例邮件。"
+    },
+    {
+      "id": "word-receive",
+      "english": "receive",
+      "translation": "收到；接收",
+      "example": "I received the form.",
+      "exampleTranslation": "我收到了表格。"
+    },
+    {
+      "id": "word-borrow",
+      "english": "borrow",
+      "translation": "借用；借入",
+      "example": "Could I borrow the guide, please? Could I borrow the map, please? May I borrow the map, please? Please let me borrow the map. May I borrow the guide, please? Please let me borrow the guide.",
+      "exampleTranslation": "我可以借用纸质导览指南吗？ 我可以借地图吗？ 我可以借地图吗？ 请允许我借地图。 我可以借纸质指南吗？ 请允许我借纸质指南。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will hold the map, then set it on the table.",
+      "exampleTranslation": "我会拿着地图，然后把它放桌上。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will hold the map, then set it on the table.",
+      "exampleTranslation": "我会拿着地图，然后把它放桌上。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "I will hold the map, then set it on the table.",
+      "exampleTranslation": "我会拿着地图，然后把它放桌上。"
+    },
+    {
+      "id": "word-look",
+      "english": "look",
+      "translation": "看；把视线转向",
+      "example": "Please let me look at the map. I live near the park.",
+      "exampleTranslation": "请允许我看地图。我住在公园附近。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "Please let me look at the map. I live near the park.",
+      "exampleTranslation": "请允许我看地图。我住在公园附近。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "Please let me look at the map. I live near the park.",
+      "exampleTranslation": "请允许我看地图。我住在公园附近。"
+    },
+    {
+      "id": "word-herb",
+      "english": "herb",
+      "translation": "香草（调味用）",
+      "example": "I grow herbs at home. I will turn left at the shop.",
+      "exampleTranslation": "我在家种香草。我会在商店左转。"
+    },
+    {
+      "id": "word-home",
+      "english": "home",
+      "translation": "家；住所",
+      "example": "I grow herbs at home. I will turn left at the shop.",
+      "exampleTranslation": "我在家种香草。我会在商店左转。"
+    },
+    {
+      "id": "word-left",
+      "english": "left",
+      "translation": "左边；向左",
+      "example": "I grow herbs at home. I will turn left at the shop.",
+      "exampleTranslation": "我在家种香草。我会在商店左转。"
+    },
+    {
+      "id": "word-shop",
+      "english": "shop",
+      "translation": "商店",
+      "example": "I grow herbs at home. I will turn left at the shop.",
+      "exampleTranslation": "我在家种香草。我会在商店左转。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "I will call my friend. I will send a sample email to my friend.",
+      "exampleTranslation": "我会给朋友打电话，并给朋友发示例邮件。"
+    },
+    {
+      "id": "word-email",
+      "english": "email",
+      "translation": "电子邮件",
+      "example": "I will call my friend. I will send a sample email to my friend.",
+      "exampleTranslation": "我会给朋友打电话，并给朋友发示例邮件。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "I received the form. Could I borrow the guide?",
+      "exampleTranslation": "我收到了表格。我可以借指南吗？"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "I received the form. Could I borrow the guide?",
+      "exampleTranslation": "我收到了表格。我可以借指南吗？"
+    },
+    {
+      "id": "word-may",
+      "english": "may",
+      "translation": "可以；用于礼貌询问许可",
+      "example": "May I borrow the map, please?",
+      "exampleTranslation": "我可以借地图吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "everyday-actions-group-set-1",
+      "title": "地图动作与人物卡都是模拟材料",
+      "wordIds": [
+        "word-hold",
+        "word-set",
+        "word-let",
+        "word-live",
+        "word-grow",
+        "word-turn",
+        "word-call",
+        "word-send",
+        "word-receive"
+      ]
+    },
+    {
+      "id": "everyday-actions-group-set-2",
+      "title": "左转路线与联系计划",
+      "wordIds": [
+        "word-borrow",
+        "word-i",
+        "word-map",
+        "word-table",
+        "word-look",
+        "word-near",
+        "word-park",
+        "word-herb",
+        "word-home"
+      ]
+    },
+    {
+      "id": "everyday-actions-group-set-3",
+      "title": "已收到表格，再请求借另一件资料",
+      "wordIds": [
+        "word-left",
+        "word-shop",
+        "word-friend",
+        "word-email",
+        "word-form",
+        "word-guide",
+        "word-may"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "contact-plan",
+      "title": "选一种朋友联系计划",
+      "values": { "call": "计划给朋友打电话", "email": "计划给朋友发示例邮件" }
+    },
+    {
+      "key": "borrow-item",
+      "title": "选请求借用的资料",
+      "values": { "map": "请求借地图", "guide": "请求借纸质指南" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-everyday-actions-teach-set-1",
+      "kind": "teach",
+      "title": "地图动作与人物卡都是模拟材料",
+      "prompt": "动作卡准备先拿着地图，再把地图放桌上；查看地图需要提出许可请求。人物卡明确住在公园附近，并在家种香草，两项信息分别给定。",
+      "requiresWordIds": [],
+      "groupId": "everyday-actions-group-set-1"
+    },
+    {
+      "id": "unit-everyday-actions-teach-set-2",
+      "kind": "teach",
+      "title": "左转路线与联系计划",
+      "prompt": "路线图明确在商店左转。朋友联系练习可计划打电话或发送示例邮件；本课不会拨号或发送真实邮件，也没有邮件送达答复。",
+      "requiresWordIds": [],
+      "groupId": "everyday-actions-group-set-2"
+    },
+    {
+      "id": "unit-everyday-actions-teach-set-3",
+      "kind": "teach",
+      "title": "已收到表格，再请求借另一件资料",
+      "prompt": "模拟工作人员已明确说“Here is the sample form.”，角色因此已收到表格。接着请求借地图或纸质指南；选择后的反馈会给出本练习的借用许可与交付答复。",
+      "requiresWordIds": [],
+      "groupId": "everyday-actions-group-set-3"
+    },
+    {
+      "id": "unit-everyday-actions-recognize-place",
+      "kind": "recognize",
+      "title": "保留先拿地图再放桌上的动作",
+      "prompt": "动作卡先拿着地图，然后放在桌上；动作均为计划。",
+      "requiresWordIds": ["word-i", "word-hold", "word-map", "word-set", "word-table"],
+      "speaker": "虚拟动作计划者",
+      "line": "I will hold the map, then set it on the table.",
+      "lineTranslation": "我会拿着地图，然后把它放桌上。",
+      "options": [
+        {
+          "id": "everyday-actions-recognize-place-right",
+          "english": "I will hold the map, then set it on the table.",
+          "translation": "我会拿着地图，然后把它放桌上。",
+          "wordIds": ["word-i", "word-hold", "word-map", "word-set", "word-table"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-actions-recognize-place-other",
+          "english": "I will hold the map, then set it on the chair.",
+          "translation": "我会拿着地图，然后把它放椅上。",
+          "wordIds": ["word-i", "word-hold", "word-map", "word-set"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-recognize-permission",
+      "kind": "recognize",
+      "title": "读查看请求与已给定住处",
+      "prompt": "角色请求看地图；住处卡明确住在公园附近。",
+      "requiresWordIds": [
+        "word-let",
+        "word-i",
+        "word-look",
+        "word-map",
+        "word-live",
+        "word-near",
+        "word-park"
+      ],
+      "speaker": "虚拟人物",
+      "line": "Please let me look at the map. I live near the park.",
+      "lineTranslation": "请允许我看地图。我住在公园附近。",
+      "options": [
+        {
+          "id": "everyday-actions-recognize-permission-right",
+          "english": "Please let me look at the map. I live near the park.",
+          "translation": "请允许我看地图。我住在公园附近。",
+          "wordIds": ["word-let", "word-i", "word-look", "word-map", "word-live", "word-near", "word-park"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-actions-recognize-permission-other",
+          "english": "Please let me look at the map. I live near the airport.",
+          "translation": "请允许我看地图。我住在机场附近。",
+          "wordIds": ["word-let", "word-i", "word-look", "word-map", "word-live", "word-near"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-recognize-grow-turn",
+      "kind": "recognize",
+      "title": "分开家里种植与路线左转",
+      "prompt": "人物卡在家种香草，路线卡在商店左转。",
+      "requiresWordIds": [
+        "word-i",
+        "word-grow",
+        "word-herb",
+        "word-home",
+        "word-turn",
+        "word-left",
+        "word-shop"
+      ],
+      "speaker": "虚拟人物",
+      "line": "I grow herbs at home. I will turn left at the shop.",
+      "lineTranslation": "我在家种香草。我会在商店左转。",
+      "options": [
+        {
+          "id": "everyday-actions-recognize-grow-turn-right",
+          "english": "I grow herbs at home. I will turn left at the shop.",
+          "translation": "我在家种香草。我会在商店左转。",
+          "wordIds": ["word-i", "word-grow", "word-herb", "word-home", "word-turn", "word-left", "word-shop"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-actions-recognize-grow-turn-other",
+          "english": "I grow herbs at home. I will turn right at the shop.",
+          "translation": "我在家种香草。我会在商店右转。",
+          "wordIds": ["word-i", "word-grow", "word-herb", "word-home", "word-turn", "word-shop"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-recognize-contact",
+      "kind": "recognize",
+      "title": "把联系保留为未来计划",
+      "prompt": "示范者准备给朋友打电话并发示例邮件，尚未行动。",
+      "requiresWordIds": ["word-i", "word-call", "word-friend", "word-send", "word-email"],
+      "speaker": "虚拟联系计划者",
+      "line": "I will call my friend. I will send a sample email to my friend.",
+      "lineTranslation": "我会给朋友打电话，并给朋友发示例邮件。",
+      "options": [
+        {
+          "id": "everyday-actions-recognize-contact-right",
+          "english": "I will call my friend. I will send a sample email to my friend.",
+          "translation": "我会给朋友打电话，并给朋友发示例邮件。",
+          "wordIds": ["word-i", "word-call", "word-friend", "word-send", "word-email"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-actions-recognize-contact-other",
+          "english": "I called my friend. I sent a sample email to my friend.",
+          "translation": "我给朋友打过电话，发过示例邮件。",
+          "wordIds": ["word-i", "word-call", "word-friend", "word-send", "word-email"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-recognize-receive-borrow",
+      "kind": "recognize",
+      "title": "已收到表格，借指南仍是请求",
+      "prompt": "工作人员已交给角色示例表格；角色接着请求借另一件纸质指南。",
+      "requiresWordIds": ["word-i", "word-receive", "word-form", "word-borrow", "word-guide"],
+      "speaker": "虚拟借用者",
+      "line": "I received the form. Could I borrow the guide?",
+      "lineTranslation": "我收到了表格。我可以借指南吗？",
+      "options": [
+        {
+          "id": "everyday-actions-recognize-receive-borrow-right",
+          "english": "I received the form. Could I borrow the guide?",
+          "translation": "我收到了表格。我可以借指南吗？",
+          "wordIds": ["word-i", "word-receive", "word-form", "word-borrow", "word-guide"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-actions-recognize-receive-borrow-other",
+          "english": "I received the guide. Could I borrow the form?",
+          "translation": "我收到了指南。我可以借表格吗？",
+          "wordIds": ["word-i", "word-receive", "word-guide", "word-borrow", "word-form"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-order-call",
+      "kind": "order",
+      "title": "拼出给朋友打电话的计划",
+      "prompt": "本句只表达接下来的联系意图。",
+      "requiresWordIds": ["word-i", "word-call", "word-friend"],
+      "speaker": "你",
+      "tokens": ["I", "will", "call", "my", "friend."],
+      "options": [
+        {
+          "id": "everyday-actions-order-call-right",
+          "english": "I will call my friend.",
+          "translation": "我会给朋友打电话。",
+          "wordIds": ["word-i", "word-call", "word-friend"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-choose-contact",
+      "kind": "choice",
+      "title": "选一种朋友联系计划",
+      "prompt": "可计划打电话，或发一封本练习示例邮件。",
+      "requiresWordIds": ["word-i", "word-call", "word-friend", "word-send", "word-email"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-actions-choose-contact-call",
+          "english": "I will call my friend.",
+          "translation": "我会给朋友打电话。",
+          "wordIds": ["word-i", "word-call", "word-friend"],
+          "acceptable": true,
+          "feedback": "你选择了计划给朋友打电话，后面会沿用这个选择。",
+          "effects": { "contact-plan": "call" }
+        },
+        {
+          "id": "everyday-actions-choose-contact-email",
+          "english": "I will send a sample email to my friend.",
+          "translation": "我会给朋友发示例邮件。",
+          "wordIds": ["word-i", "word-send", "word-email", "word-friend"],
+          "acceptable": true,
+          "feedback": "你选择了计划给朋友发示例邮件，后面会沿用这个选择。",
+          "effects": { "contact-plan": "email" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-express-contact",
+      "kind": "express",
+      "title": "把联系说成下一步计划",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-call", "word-friend", "word-send", "word-email"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "contact-plan": "call" },
+          "options": [
+            {
+              "id": "everyday-actions-contact-call",
+              "english": "I will call my friend.",
+              "translation": "我会给朋友打电话。",
+              "wordIds": ["word-i", "word-call", "word-friend"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will call my friend.",
+                "I am going to call my friend.",
+                "I plan to call my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "contact-plan": "email" },
+          "options": [
+            {
+              "id": "everyday-actions-contact-email",
+              "english": "I will send a sample email to my friend.",
+              "translation": "我会给朋友发示例邮件。",
+              "wordIds": ["word-i", "word-send", "word-email", "word-friend"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will send a sample email to my friend.",
+                "I am going to send a sample email to my friend.",
+                "I plan to send a sample email to my friend."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-choose-borrow",
+      "kind": "choice",
+      "title": "选请求借用的资料",
+      "prompt": "借地图或纸质指南都可练习；两种答复只适用于本次模拟借用。",
+      "requiresWordIds": ["word-i", "word-borrow", "word-map", "word-guide"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-actions-choose-borrow-map",
+          "english": "Could I borrow the map, please?",
+          "translation": "我可以借地图吗？",
+          "wordIds": ["word-i", "word-borrow", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了请求借地图，后面会沿用这个选择。",
+          "effects": { "borrow-item": "map" }
+        },
+        {
+          "id": "everyday-actions-choose-borrow-guide",
+          "english": "Could I borrow the guide, please?",
+          "translation": "我可以借纸质指南吗？",
+          "wordIds": ["word-i", "word-borrow", "word-guide"],
+          "acceptable": true,
+          "feedback": "你选择了请求借纸质指南，后面会沿用这个选择。",
+          "effects": { "borrow-item": "guide" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-express-borrow",
+      "kind": "express",
+      "title": "提出借用请求，读模拟明确答复",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-borrow", "word-map", "word-guide"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "borrow-item": "map" },
+          "options": [
+            {
+              "id": "everyday-actions-borrow-map",
+              "english": "Could I borrow the map, please?",
+              "translation": "我可以借地图吗？",
+              "wordIds": ["word-i", "word-borrow", "word-map"],
+              "acceptable": true,
+              "feedback": "虚拟工作人员明确答复：Here is the map. You may borrow it for this practice. 本练习已交给你所选资料，并允许借用。",
+              "accepted": [
+                "Could I borrow the map, please?",
+                "May I borrow the map, please?",
+                "Please let me borrow the map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "borrow-item": "guide" },
+          "options": [
+            {
+              "id": "everyday-actions-borrow-guide",
+              "english": "Could I borrow the guide, please?",
+              "translation": "我可以借纸质指南吗？",
+              "wordIds": ["word-i", "word-borrow", "word-guide"],
+              "acceptable": true,
+              "feedback": "虚拟工作人员明确答复：Here is the guide. You may borrow it for this practice. 本练习已交给你所选资料，并允许借用。",
+              "accepted": [
+                "Could I borrow the guide, please?",
+                "May I borrow the guide, please?",
+                "Please let me borrow the guide."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-actions-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "contact-plan": "call", "borrow-item": "map" },
+          "prompt": "这次你计划给朋友打电话，联系尚未发生；借地图的练习已有工作人员明确交付和许可答复。已收到的表格是先前另一件物品。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-actions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "contact-plan": "call", "borrow-item": "guide" },
+          "prompt": "这次你计划给朋友打电话，联系尚未发生；借纸质指南的练习已有工作人员明确交付和许可答复。已收到的表格是先前另一件物品。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-actions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "contact-plan": "email", "borrow-item": "map" },
+          "prompt": "这次你计划给朋友发送示例邮件，联系尚未发生；借地图的练习已有工作人员明确交付和许可答复。已收到的表格是先前另一件物品。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-actions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "contact-plan": "email", "borrow-item": "guide" },
+          "prompt": "这次你计划给朋友发送示例邮件，联系尚未发生；借纸质指南的练习已有工作人员明确交付和许可答复。已收到的表格是先前另一件物品。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-actions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-actions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构服务点拿放地图、读住处与种植卡，计划联系朋友；表格由模拟工作人员明确交给你，随后可借地图或纸质指南并读明确许可答复。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 114,
+    "theme": "communication"
+  }
+}

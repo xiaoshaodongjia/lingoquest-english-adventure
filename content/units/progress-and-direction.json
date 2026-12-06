@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-progress-and-direction",
+  "type": "teaching",
+  "title": "读团体人数与路线卡，选择计划调整",
+  "description": "按给定的两人到三人或三人到两人计划，选择给路线计划添加十点时间或删除额外停靠；道路经过商店再到博物馆，不做人数或时间计算。",
+  "contextDefaults": { "group-plan": null, "plan-task": null },
+  "words": [
+    {
+      "id": "word-develop",
+      "english": "develop",
+      "translation": "制定；逐步发展",
+      "example": "I will develop a walking plan.",
+      "exampleTranslation": "我会制定一个步行计划。"
+    },
+    {
+      "id": "word-increase",
+      "english": "increase",
+      "translation": "增加",
+      "example": "I will increase the group from two people to three people. I am going to increase the group from two people to three people. I plan to increase the group from two people to three people.",
+      "exampleTranslation": "我会把团体人数从两人增加到三人。 我打算把团体从两人增到三人。 我计划把团体从两人增到三人。"
+    },
+    {
+      "id": "word-reduce",
+      "english": "reduce",
+      "translation": "减少",
+      "example": "I will reduce the group from three people to two people. I am going to reduce the group from three people to two people. I plan to reduce the group from three people to two people.",
+      "exampleTranslation": "我会把团体人数从三人减少到两人。 我打算把团体从三人减到两人。 我计划把团体从三人减到两人。"
+    },
+    {
+      "id": "word-add",
+      "english": "add",
+      "translation": "添加；加上",
+      "example": "I will add the time to the plan. I am going to add the time to the plan. I plan to add the time to the plan.",
+      "exampleTranslation": "我会把时间加进计划。 我打算把时间加进计划。 我计划把时间加进计划。"
+    },
+    {
+      "id": "word-remove",
+      "english": "remove",
+      "translation": "移除；删去",
+      "example": "I will remove the extra stop from the plan. I am going to remove the extra stop from the plan. I plan to remove the extra stop from the plan.",
+      "exampleTranslation": "我会删去计划中的额外停靠点。 我打算删去计划中的额外停靠。 我计划删去计划中的额外停靠。"
+    },
+    {
+      "id": "word-include",
+      "english": "include",
+      "translation": "包括；包含",
+      "example": "The plan will include the museum.",
+      "exampleTranslation": "计划会包括博物馆。"
+    },
+    {
+      "id": "word-follow",
+      "english": "follow",
+      "translation": "沿着；遵循",
+      "example": "I will follow the route on the map.",
+      "exampleTranslation": "我会沿着地图上的路线走。"
+    },
+    {
+      "id": "word-lead",
+      "english": "lead",
+      "translation": "通向；引领",
+      "example": "The road leads to the museum.",
+      "exampleTranslation": "这条路通向博物馆。"
+    },
+    {
+      "id": "word-reach",
+      "english": "reach",
+      "translation": "到达",
+      "example": "I will reach the museum.",
+      "exampleTranslation": "我会到达博物馆。"
+    },
+    {
+      "id": "word-pass",
+      "english": "pass",
+      "translation": "经过",
+      "example": "I will pass the shop, then reach the museum.",
+      "exampleTranslation": "我会经过商店，然后到达博物馆。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "exampleTranslation": "我会制定步行计划，把团体从两人增到三人。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "exampleTranslation": "我会制定步行计划，把团体从两人增到三人。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "exampleTranslation": "我会制定步行计划，把团体从两人增到三人。"
+    },
+    {
+      "id": "word-group",
+      "english": "group",
+      "translation": "组；团体",
+      "example": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "exampleTranslation": "我会制定步行计划，把团体从两人增到三人。"
+    },
+    {
+      "id": "word-person",
+      "english": "person",
+      "translation": "人；一个人",
+      "example": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "exampleTranslation": "我会制定步行计划，把团体从两人增到三人。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "exampleTranslation": "我会制定步行计划，把团体从两人增到三人。"
+    },
+    {
+      "id": "word-three",
+      "english": "three",
+      "translation": "三",
+      "example": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "exampleTranslation": "我会制定步行计划，把团体从两人增到三人。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "I will reduce the group from three people to two people. I will add the time to the plan.",
+      "exampleTranslation": "我会把团体从三人减到两人，并把时间加进计划。"
+    },
+    {
+      "id": "word-extra",
+      "english": "extra",
+      "translation": "额外的；另外",
+      "example": "I will remove the extra stop from the plan. The plan will include the museum.",
+      "exampleTranslation": "我会删去额外停靠；计划会包括博物馆。"
+    },
+    {
+      "id": "word-stop",
+      "english": "stop",
+      "translation": "站点；停下",
+      "example": "I will remove the extra stop from the plan. The plan will include the museum.",
+      "exampleTranslation": "我会删去额外停靠；计划会包括博物馆。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will follow the route on the map. The road leads to the museum.",
+      "exampleTranslation": "我会沿地图路线走；道路通向博物馆。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "I will follow the route on the map. The road leads to the museum.",
+      "exampleTranslation": "我会沿地图路线走；道路通向博物馆。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "I will follow the route on the map. The road leads to the museum.",
+      "exampleTranslation": "我会沿地图路线走；道路通向博物馆。"
+    },
+    {
+      "id": "word-shop",
+      "english": "shop",
+      "translation": "商店",
+      "example": "I will pass the shop, then reach the museum.",
+      "exampleTranslation": "我会经过商店，然后到博物馆。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "I will remove the extra stop from the plan. The plan will include the museum.",
+      "exampleTranslation": "我会删去额外停靠；计划会包括博物馆。"
+    },
+    {
+      "id": "word-then",
+      "english": "then",
+      "translation": "那时；然后",
+      "example": "I will pass the shop, then reach the museum.",
+      "exampleTranslation": "我会经过商店，然后到博物馆。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "progress-and-direction-group-set-1",
+      "title": "先读两张人数计划卡",
+      "wordIds": [
+        "word-develop",
+        "word-increase",
+        "word-reduce",
+        "word-add",
+        "word-remove",
+        "word-include",
+        "word-follow",
+        "word-lead",
+        "word-reach"
+      ]
+    },
+    {
+      "id": "progress-and-direction-group-set-2",
+      "title": "给定时间与额外停靠可分别处理",
+      "wordIds": [
+        "word-pass",
+        "word-i",
+        "word-plan",
+        "word-walk",
+        "word-group",
+        "word-person",
+        "word-two",
+        "word-three",
+        "word-time"
+      ]
+    },
+    {
+      "id": "progress-and-direction-group-set-3",
+      "title": "读地图路线的方向与先后",
+      "wordIds": [
+        "word-extra",
+        "word-stop",
+        "word-map",
+        "word-route",
+        "word-road",
+        "word-shop",
+        "word-museum",
+        "word-then"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "group-plan",
+      "title": "选一张人数计划卡",
+      "values": { "increase": "A组计划两人增到三人", "reduce": "B组计划三人减到两人" }
+    },
+    {
+      "key": "plan-task",
+      "title": "选一项路线计划任务",
+      "values": { "add": "计划加上给定时间", "remove": "计划删去额外停靠" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-progress-and-direction-teach-set-1",
+      "kind": "teach",
+      "title": "先读两张人数计划卡",
+      "prompt": "A组当前两人，有愿意加入的第三人，计划人数卡直接给两人到三人。B组当前三人，有成员自愿退出，卡直接给三人到两人。不用减法或加法求人数。",
+      "requiresWordIds": [],
+      "groupId": "progress-and-direction-group-set-1"
+    },
+    {
+      "id": "unit-progress-and-direction-teach-set-2",
+      "kind": "teach",
+      "title": "给定时间与额外停靠可分别处理",
+      "prompt": "两种计划都尚缺卡上给定的10:00时间，都有一个额外湖边停靠点。可计划加上时间或删去额外停靠；博物馆仍在基本路线中。",
+      "requiresWordIds": [],
+      "groupId": "progress-and-direction-group-set-2"
+    },
+    {
+      "id": "unit-progress-and-direction-teach-set-3",
+      "kind": "teach",
+      "title": "读地图路线的方向与先后",
+      "prompt": "纸质地图画出一条路，先经过商店，再到博物馆；额外湖边停靠属于可删的附加计划。follow是沿地图路线走，lead是道路通向目的地。",
+      "requiresWordIds": [],
+      "groupId": "progress-and-direction-group-set-3"
+    },
+    {
+      "id": "unit-progress-and-direction-recognize-increase",
+      "kind": "recognize",
+      "title": "读A组两人到三人的计划",
+      "prompt": "A组人数卡直接写两人到三人，并准备制定步行计划。",
+      "requiresWordIds": [
+        "word-i",
+        "word-develop",
+        "word-plan",
+        "word-increase",
+        "word-group",
+        "word-two",
+        "word-three",
+        "word-person"
+      ],
+      "speaker": "虚拟A组计划者",
+      "line": "I will develop a walking plan. I will increase the group from two people to three people.",
+      "lineTranslation": "我会制定步行计划，把团体从两人增到三人。",
+      "options": [
+        {
+          "id": "progress-and-direction-recognize-increase-right",
+          "english": "I will develop a walking plan. I will increase the group from two people to three people.",
+          "translation": "我会制定步行计划，把团体从两人增到三人。",
+          "wordIds": [
+            "word-i",
+            "word-develop",
+            "word-plan",
+            "word-increase",
+            "word-group",
+            "word-two",
+            "word-three",
+            "word-person"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "progress-and-direction-recognize-increase-other",
+          "english": "I will develop a walking plan. I will increase the group from two people to four people.",
+          "translation": "我会制定步行计划，把团体从两人增到四人。",
+          "wordIds": [
+            "word-i",
+            "word-develop",
+            "word-plan",
+            "word-increase",
+            "word-group",
+            "word-two",
+            "word-person"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-recognize-reduce",
+      "kind": "recognize",
+      "title": "读B组计划并加给定时间",
+      "prompt": "B组人数卡直接写三人到两人。示范计划准备加上给定时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-reduce",
+        "word-group",
+        "word-three",
+        "word-two",
+        "word-person",
+        "word-add",
+        "word-time",
+        "word-plan"
+      ],
+      "speaker": "虚拟B组计划者",
+      "line": "I will reduce the group from three people to two people. I will add the time to the plan.",
+      "lineTranslation": "我会把团体从三人减到两人，并把时间加进计划。",
+      "options": [
+        {
+          "id": "progress-and-direction-recognize-reduce-right",
+          "english": "I will reduce the group from three people to two people. I will add the time to the plan.",
+          "translation": "我会把团体从三人减到两人，并把时间加进计划。",
+          "wordIds": [
+            "word-i",
+            "word-reduce",
+            "word-group",
+            "word-three",
+            "word-two",
+            "word-person",
+            "word-add",
+            "word-time",
+            "word-plan"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "progress-and-direction-recognize-reduce-other",
+          "english": "I will reduce the group from three people to one person. I will add the time to the plan.",
+          "translation": "我会把团体从三人减到一人，并把时间加进计划。",
+          "wordIds": [
+            "word-i",
+            "word-reduce",
+            "word-group",
+            "word-three",
+            "word-person",
+            "word-add",
+            "word-time",
+            "word-plan"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-recognize-plan",
+      "kind": "recognize",
+      "title": "删额外停靠，仍保留博物馆",
+      "prompt": "示范卡删去额外湖边停靠，博物馆留在基本计划里。",
+      "requiresWordIds": [
+        "word-i",
+        "word-remove",
+        "word-extra",
+        "word-stop",
+        "word-plan",
+        "word-include",
+        "word-museum"
+      ],
+      "speaker": "情境卡",
+      "line": "I will remove the extra stop from the plan. The plan will include the museum.",
+      "lineTranslation": "我会删去额外停靠；计划会包括博物馆。",
+      "options": [
+        {
+          "id": "progress-and-direction-recognize-plan-right",
+          "english": "I will remove the extra stop from the plan. The plan will include the museum.",
+          "translation": "我会删去额外停靠；计划会包括博物馆。",
+          "wordIds": [
+            "word-i",
+            "word-remove",
+            "word-extra",
+            "word-stop",
+            "word-plan",
+            "word-include",
+            "word-museum"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "progress-and-direction-recognize-plan-other",
+          "english": "I will remove the museum from the plan. The plan will include the extra stop.",
+          "translation": "我会删去博物馆；计划会包括额外停靠。",
+          "wordIds": [
+            "word-i",
+            "word-remove",
+            "word-museum",
+            "word-plan",
+            "word-include",
+            "word-extra",
+            "word-stop"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-recognize-route",
+      "kind": "recognize",
+      "title": "区分沿路线走与道路通向",
+      "prompt": "地图给定路线通向博物馆，角色准备沿这条路线走。",
+      "requiresWordIds": [
+        "word-i",
+        "word-follow",
+        "word-route",
+        "word-map",
+        "word-road",
+        "word-lead",
+        "word-museum"
+      ],
+      "speaker": "虚拟路线计划者",
+      "line": "I will follow the route on the map. The road leads to the museum.",
+      "lineTranslation": "我会沿地图路线走；道路通向博物馆。",
+      "options": [
+        {
+          "id": "progress-and-direction-recognize-route-right",
+          "english": "I will follow the route on the map. The road leads to the museum.",
+          "translation": "我会沿地图路线走；道路通向博物馆。",
+          "wordIds": [
+            "word-i",
+            "word-follow",
+            "word-route",
+            "word-map",
+            "word-road",
+            "word-lead",
+            "word-museum"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "progress-and-direction-recognize-route-other",
+          "english": "I will follow the route on the map. The road leads to the airport.",
+          "translation": "我会沿地图路线走；道路通向机场。",
+          "wordIds": ["word-i", "word-follow", "word-route", "word-map", "word-road", "word-lead"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-recognize-arrival",
+      "kind": "recognize",
+      "title": "保留先商店后博物馆的顺序",
+      "prompt": "基本路线先经过商店，再到博物馆。",
+      "requiresWordIds": ["word-i", "word-pass", "word-shop", "word-then", "word-reach", "word-museum"],
+      "speaker": "虚拟路线计划者",
+      "line": "I will pass the shop, then reach the museum.",
+      "lineTranslation": "我会经过商店，然后到博物馆。",
+      "options": [
+        {
+          "id": "progress-and-direction-recognize-arrival-right",
+          "english": "I will pass the shop, then reach the museum.",
+          "translation": "我会经过商店，然后到博物馆。",
+          "wordIds": ["word-i", "word-pass", "word-shop", "word-then", "word-reach", "word-museum"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "progress-and-direction-recognize-arrival-other",
+          "english": "I will pass the museum, then reach the shop.",
+          "translation": "我会经过博物馆，然后到商店。",
+          "wordIds": ["word-i", "word-pass", "word-museum", "word-then", "word-reach", "word-shop"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-order-add",
+      "kind": "order",
+      "title": "拼出加时间的计划",
+      "prompt": "时间已由卡给出；这句不表示计划已经改好。",
+      "requiresWordIds": ["word-i", "word-add", "word-time", "word-plan"],
+      "speaker": "你",
+      "tokens": ["I", "will", "add", "the", "time", "to", "the", "plan."],
+      "options": [
+        {
+          "id": "progress-and-direction-order-add-right",
+          "english": "I will add the time to the plan.",
+          "translation": "我会把时间加进计划。",
+          "wordIds": ["word-i", "word-add", "word-time", "word-plan"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-choose-group",
+      "kind": "choice",
+      "title": "选一张人数计划卡",
+      "prompt": "A组两人到三人；B组三人到两人；保留起点和终点。",
+      "requiresWordIds": [
+        "word-i",
+        "word-increase",
+        "word-group",
+        "word-two",
+        "word-three",
+        "word-person",
+        "word-reduce"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "progress-and-direction-choose-group-increase",
+          "english": "I will increase the group from two people to three people.",
+          "translation": "我会把团体从两人增到三人。",
+          "wordIds": ["word-i", "word-increase", "word-group", "word-two", "word-three", "word-person"],
+          "acceptable": true,
+          "feedback": "你选择了A组计划两人增到三人，后面会沿用这个选择。",
+          "effects": { "group-plan": "increase" }
+        },
+        {
+          "id": "progress-and-direction-choose-group-reduce",
+          "english": "I will reduce the group from three people to two people.",
+          "translation": "我会把团体从三人减到两人。",
+          "wordIds": ["word-i", "word-reduce", "word-group", "word-three", "word-two", "word-person"],
+          "acceptable": true,
+          "feedback": "你选择了B组计划三人减到两人，后面会沿用这个选择。",
+          "effects": { "group-plan": "reduce" }
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-express-group",
+      "kind": "express",
+      "title": "把人数变化保留为所选计划",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-increase",
+        "word-group",
+        "word-two",
+        "word-three",
+        "word-person",
+        "word-reduce"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "group-plan": "increase" },
+          "options": [
+            {
+              "id": "progress-and-direction-group-increase",
+              "english": "I will increase the group from two people to three people.",
+              "translation": "我会把团体从两人增到三人。",
+              "wordIds": ["word-i", "word-increase", "word-group", "word-two", "word-three", "word-person"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will increase the group from two people to three people.",
+                "I am going to increase the group from two people to three people.",
+                "I plan to increase the group from two people to three people."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "group-plan": "reduce" },
+          "options": [
+            {
+              "id": "progress-and-direction-group-reduce",
+              "english": "I will reduce the group from three people to two people.",
+              "translation": "我会把团体从三人减到两人。",
+              "wordIds": ["word-i", "word-reduce", "word-group", "word-three", "word-two", "word-person"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will reduce the group from three people to two people.",
+                "I am going to reduce the group from three people to two people.",
+                "I plan to reduce the group from three people to two people."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-choose-plan",
+      "kind": "choice",
+      "title": "选一项路线计划任务",
+      "prompt": "给定10:00尚未加进计划；额外停靠尚在计划中。",
+      "requiresWordIds": [
+        "word-i",
+        "word-add",
+        "word-time",
+        "word-plan",
+        "word-remove",
+        "word-extra",
+        "word-stop"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "progress-and-direction-choose-plan-add",
+          "english": "I will add the time to the plan.",
+          "translation": "我会把时间加进计划。",
+          "wordIds": ["word-i", "word-add", "word-time", "word-plan"],
+          "acceptable": true,
+          "feedback": "你选择了计划加上给定时间，后面会沿用这个选择。",
+          "effects": { "plan-task": "add" }
+        },
+        {
+          "id": "progress-and-direction-choose-plan-remove",
+          "english": "I will remove the extra stop from the plan.",
+          "translation": "我会删去计划中的额外停靠。",
+          "wordIds": ["word-i", "word-remove", "word-extra", "word-stop", "word-plan"],
+          "acceptable": true,
+          "feedback": "你选择了计划删去额外停靠，后面会沿用这个选择。",
+          "effects": { "plan-task": "remove" }
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-express-plan",
+      "kind": "express",
+      "title": "把加时间或删停靠说成下一步",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-add",
+        "word-time",
+        "word-plan",
+        "word-remove",
+        "word-extra",
+        "word-stop"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "plan-task": "add" },
+          "options": [
+            {
+              "id": "progress-and-direction-plan-add",
+              "english": "I will add the time to the plan.",
+              "translation": "我会把时间加进计划。",
+              "wordIds": ["word-i", "word-add", "word-time", "word-plan"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will add the time to the plan.",
+                "I am going to add the time to the plan.",
+                "I plan to add the time to the plan."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plan-task": "remove" },
+          "options": [
+            {
+              "id": "progress-and-direction-plan-remove",
+              "english": "I will remove the extra stop from the plan.",
+              "translation": "我会删去计划中的额外停靠。",
+              "wordIds": ["word-i", "word-remove", "word-extra", "word-stop", "word-plan"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will remove the extra stop from the plan.",
+                "I am going to remove the extra stop from the plan.",
+                "I plan to remove the extra stop from the plan."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-progress-and-direction-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "group-plan": "increase", "plan-task": "add" },
+          "prompt": "这次你选了A组从两人到三人的增加计划，并计划加上卡片给定的10:00时间。路线与人数都未写成已改变。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "progress-and-direction-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "progress-and-direction-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "group-plan": "increase", "plan-task": "remove" },
+          "prompt": "这次你选了A组从两人到三人的增加计划，并计划删去额外湖边停靠。路线与人数都未写成已改变。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "progress-and-direction-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "progress-and-direction-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "group-plan": "reduce", "plan-task": "add" },
+          "prompt": "这次你选了B组从三人到两人的减少计划，并计划加上卡片给定的10:00时间。路线与人数都未写成已改变。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "progress-and-direction-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "progress-and-direction-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "group-plan": "reduce", "plan-task": "remove" },
+          "prompt": "这次你选了B组从三人到两人的减少计划，并计划删去额外湖边停靠。路线与人数都未写成已改变。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "progress-and-direction-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "progress-and-direction-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按给定的两人到三人或三人到两人计划，选择给路线计划添加十点时间或删除额外停靠；道路经过商店再到博物馆，不做人数或时间计算。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 113,
+    "theme": "communication"
+  }
+}

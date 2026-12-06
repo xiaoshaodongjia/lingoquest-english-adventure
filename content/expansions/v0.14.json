@@ -1,0 +1,917 @@
+{
+  "schemaVersion": 1,
+  "id": "v0.14",
+  "version": "0.14.0",
+  "previousWords": 750,
+  "previousUnits": 100,
+  "targetWords": 1200,
+  "targetUnits": 160,
+  "groups": [
+    {
+      "team": "general",
+      "topic": "numbers-and-months",
+      "units": [
+        {
+          "id": "unit-number-labels",
+          "file": "number-labels.json",
+          "order": 100,
+          "type": "teaching",
+          "core": [
+            "zero",
+            "thirteen",
+            "fourteen",
+            "fifteen",
+            "sixteen",
+            "seventeen",
+            "eighteen",
+            "nineteen",
+            "twenty",
+            "thirty"
+          ]
+        },
+        {
+          "id": "unit-large-number-labels",
+          "file": "large-number-labels.json",
+          "order": 101,
+          "type": "teaching",
+          "core": [
+            "forty",
+            "fifty",
+            "sixty",
+            "seventy",
+            "eighty",
+            "ninety",
+            "hundred",
+            "thousand",
+            "million",
+            "billion"
+          ]
+        },
+        {
+          "id": "unit-month-names",
+          "file": "month-names.json",
+          "order": 102,
+          "type": "teaching",
+          "core": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November"
+          ]
+        },
+        {
+          "id": "unit-number-and-date-day",
+          "file": "number-and-date-day.json",
+          "order": 103,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "general",
+      "topic": "time-and-frequency",
+      "units": [
+        {
+          "id": "unit-seasons-and-days",
+          "file": "seasons-and-days.json",
+          "order": 104,
+          "type": "teaching",
+          "core": [
+            "December",
+            "spring",
+            "summer",
+            "autumn",
+            "winter",
+            "year",
+            "yesterday",
+            "soon",
+            "tonight",
+            "noon"
+          ]
+        },
+        {
+          "id": "unit-past-and-future",
+          "file": "past-and-future.json",
+          "order": 105,
+          "type": "teaching",
+          "core": [
+            "midnight",
+            "moment",
+            "second",
+            "past",
+            "future",
+            "since",
+            "during",
+            "ago",
+            "already",
+            "yet"
+          ]
+        },
+        {
+          "id": "unit-frequency-words",
+          "file": "frequency-words.json",
+          "order": 106,
+          "type": "teaching",
+          "core": [
+            "often",
+            "sometimes",
+            "usually",
+            "never",
+            "once",
+            "twice",
+            "suddenly",
+            "immediately",
+            "eventually",
+            "recently"
+          ]
+        },
+        {
+          "id": "unit-time-and-frequency-day",
+          "file": "time-and-frequency-day.json",
+          "order": 107,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "general",
+      "topic": "precision-language",
+      "units": [
+        {
+          "id": "unit-negative-and-focus",
+          "file": "negative-and-focus.json",
+          "order": 108,
+          "type": "teaching",
+          "core": ["not", "there", "then", "now", "just", "still", "very", "really", "rather", "quite"]
+        },
+        {
+          "id": "unit-scope-and-options",
+          "file": "scope-and-options.json",
+          "order": 109,
+          "type": "teaching",
+          "core": [
+            "either",
+            "neither",
+            "every",
+            "several",
+            "such",
+            "same",
+            "own",
+            "else",
+            "certain",
+            "similar"
+          ]
+        },
+        {
+          "id": "unit-indefinite-language",
+          "file": "indefinite-language.json",
+          "order": 110,
+          "type": "teaching",
+          "core": [
+            "something",
+            "anything",
+            "everything",
+            "nothing",
+            "someone",
+            "anyone",
+            "everyone",
+            "nobody",
+            "somewhere",
+            "anywhere"
+          ]
+        },
+        {
+          "id": "unit-precision-request-day",
+          "file": "precision-request-day.json",
+          "order": 111,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "general",
+      "topic": "everyday-verbs",
+      "units": [
+        {
+          "id": "unit-changes-and-completion",
+          "file": "changes-and-completion.json",
+          "order": 112,
+          "type": "teaching",
+          "core": [
+            "happen",
+            "become",
+            "seem",
+            "appear",
+            "disappear",
+            "remain",
+            "continue",
+            "complete",
+            "adjust",
+            "improve"
+          ]
+        },
+        {
+          "id": "unit-progress-and-direction",
+          "file": "progress-and-direction.json",
+          "order": 113,
+          "type": "teaching",
+          "core": [
+            "develop",
+            "increase",
+            "reduce",
+            "add",
+            "remove",
+            "include",
+            "follow",
+            "lead",
+            "reach",
+            "pass"
+          ]
+        },
+        {
+          "id": "unit-everyday-actions",
+          "file": "everyday-actions.json",
+          "order": 114,
+          "type": "teaching",
+          "core": ["hold", "set", "let", "live", "grow", "turn", "call", "send", "receive", "borrow"]
+        },
+        {
+          "id": "unit-everyday-action-day",
+          "file": "everyday-action-day.json",
+          "order": 115,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "general",
+      "topic": "things-and-explanations",
+      "units": [
+        {
+          "id": "unit-parts-and-amounts",
+          "file": "parts-and-amounts.json",
+          "order": 116,
+          "type": "teaching",
+          "core": ["thing", "stuff", "part", "piece", "pair", "couple", "total", "amount", "sum", "level"]
+        },
+        {
+          "id": "unit-types-and-methods",
+          "file": "types-and-methods.json",
+          "order": 117,
+          "type": "teaching",
+          "core": [
+            "example",
+            "sample",
+            "model",
+            "type",
+            "kind",
+            "sort",
+            "category",
+            "method",
+            "way",
+            "result"
+          ]
+        },
+        {
+          "id": "unit-facts-and-problems",
+          "file": "facts-and-problems.json",
+          "order": 118,
+          "type": "teaching",
+          "core": [
+            "cause",
+            "effect",
+            "fact",
+            "truth",
+            "lie",
+            "mistake",
+            "problem",
+            "solution",
+            "question",
+            "issue"
+          ]
+        },
+        {
+          "id": "unit-explain-a-small-problem-day",
+          "file": "explain-a-small-problem-day.json",
+          "order": 119,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "life",
+      "topic": "nature-and-weather",
+      "units": [
+        {
+          "id": "unit-plants-and-trees",
+          "file": "plants-and-trees.json",
+          "order": 120,
+          "type": "teaching",
+          "core": ["tree", "plant", "flower", "leaf", "grass", "root", "branch", "seed", "wood", "soil"]
+        },
+        {
+          "id": "unit-animals-and-pets",
+          "file": "animals-and-pets.json",
+          "order": 121,
+          "type": "teaching",
+          "core": ["dog", "cat", "bird", "horse", "cow", "sheep", "pig", "duck", "rabbit", "pet"]
+        },
+        {
+          "id": "unit-sky-and-weather",
+          "file": "sky-and-weather.json",
+          "order": 122,
+          "type": "teaching",
+          "core": ["sun", "moon", "star", "sky", "cloud", "rain", "snow", "wind", "air", "fire"]
+        },
+        {
+          "id": "unit-nature-outing-day",
+          "file": "nature-outing-day.json",
+          "order": 123,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "life",
+      "topic": "clothes-and-materials",
+      "units": [
+        {
+          "id": "unit-clothing-extras",
+          "file": "clothing-extras.json",
+          "order": 124,
+          "type": "teaching",
+          "core": ["hat", "cap", "glove", "scarf", "belt", "tie", "suit", "uniform", "boot", "sandal"]
+        },
+        {
+          "id": "unit-accessories-and-parts",
+          "file": "accessories-and-parts.json",
+          "order": 125,
+          "type": "teaching",
+          "core": [
+            "purse",
+            "wallet",
+            "ring",
+            "necklace",
+            "bracelet",
+            "earring",
+            "accessory",
+            "button",
+            "zip",
+            "sleeve"
+          ]
+        },
+        {
+          "id": "unit-materials-and-colors",
+          "file": "materials-and-colors.json",
+          "order": 126,
+          "type": "teaching",
+          "core": [
+            "cotton",
+            "wool",
+            "silk",
+            "leather",
+            "plastic",
+            "metal",
+            "gold",
+            "silver",
+            "pink",
+            "purple"
+          ]
+        },
+        {
+          "id": "unit-clothing-detail-day",
+          "file": "clothing-detail-day.json",
+          "order": 127,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "life",
+      "topic": "housing-and-places",
+      "units": [
+        {
+          "id": "unit-buildings-and-homes",
+          "file": "buildings-and-homes.json",
+          "order": 128,
+          "type": "teaching",
+          "core": [
+            "apartment",
+            "flat",
+            "building",
+            "roof",
+            "wall",
+            "ceiling",
+            "stairs",
+            "step",
+            "fence",
+            "yard"
+          ]
+        },
+        {
+          "id": "unit-rooms-and-furnishings",
+          "file": "rooms-and-furnishings.json",
+          "order": 129,
+          "type": "teaching",
+          "core": [
+            "carpet",
+            "curtain",
+            "rug",
+            "cushion",
+            "furniture",
+            "decoration",
+            "corner",
+            "area",
+            "space",
+            "garage"
+          ]
+        },
+        {
+          "id": "unit-colors-and-neighborhoods",
+          "file": "colors-and-neighborhoods.json",
+          "order": 130,
+          "type": "teaching",
+          "core": [
+            "yellow",
+            "brown",
+            "gray",
+            "comfortable",
+            "convenient",
+            "private",
+            "public",
+            "urban",
+            "rural",
+            "village"
+          ]
+        },
+        {
+          "id": "unit-choose-a-place-day",
+          "file": "choose-a-place-day.json",
+          "order": 131,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "life",
+      "topic": "shopping-and-delivery",
+      "units": [
+        {
+          "id": "unit-shops-and-services",
+          "file": "shops-and-services.json",
+          "order": 132,
+          "type": "teaching",
+          "core": [
+            "store",
+            "supermarket",
+            "market",
+            "bakery",
+            "butcher",
+            "florist",
+            "kiosk",
+            "mall",
+            "bank",
+            "office"
+          ]
+        },
+        {
+          "id": "unit-post-and-delivery",
+          "file": "post-and-delivery.json",
+          "order": 133,
+          "type": "teaching",
+          "core": [
+            "post",
+            "parcel",
+            "package",
+            "stamp",
+            "envelope",
+            "letter",
+            "delivery",
+            "postage",
+            "courier",
+            "deliver"
+          ]
+        },
+        {
+          "id": "unit-purchase-and-refund",
+          "file": "purchase-and-refund.json",
+          "order": 134,
+          "type": "teaching",
+          "core": [
+            "discount",
+            "sale",
+            "offer",
+            "deal",
+            "bargain",
+            "refund",
+            "exchange",
+            "purchase",
+            "product",
+            "item"
+          ]
+        },
+        {
+          "id": "unit-shopping-service-day",
+          "file": "shopping-service-day.json",
+          "order": 135,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "life",
+      "topic": "everyday-technology",
+      "units": [
+        {
+          "id": "unit-computer-equipment",
+          "file": "computer-equipment.json",
+          "order": 136,
+          "type": "teaching",
+          "core": [
+            "computer",
+            "laptop",
+            "desktop",
+            "keyboard",
+            "mouse",
+            "monitor",
+            "printer",
+            "speaker",
+            "microphone",
+            "headphone"
+          ]
+        },
+        {
+          "id": "unit-files-and-actions",
+          "file": "files-and-actions.json",
+          "order": 137,
+          "type": "teaching",
+          "core": [
+            "device",
+            "icon",
+            "link",
+            "file",
+            "folder",
+            "search",
+            "download",
+            "upload",
+            "copy",
+            "paste"
+          ]
+        },
+        {
+          "id": "unit-media-and-messages",
+          "file": "media-and-messages.json",
+          "order": 138,
+          "type": "teaching",
+          "core": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "message",
+            "contact",
+            "app",
+            "program",
+            "system",
+            "network"
+          ]
+        },
+        {
+          "id": "unit-technology-help-day",
+          "file": "technology-help-day.json",
+          "order": 139,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "conversation",
+      "topic": "travel-planning",
+      "units": [
+        {
+          "id": "unit-travel-and-destinations",
+          "file": "travel-and-destinations.json",
+          "order": 140,
+          "type": "teaching",
+          "core": [
+            "journey",
+            "trip",
+            "travel",
+            "visit",
+            "vacation",
+            "holiday",
+            "tourism",
+            "tourist",
+            "destination",
+            "location"
+          ]
+        },
+        {
+          "id": "unit-tours-and-scenery",
+          "file": "tours-and-scenery.json",
+          "order": 141,
+          "type": "teaching",
+          "core": [
+            "tour",
+            "cruise",
+            "excursion",
+            "adventure",
+            "leader",
+            "souvenir",
+            "sightseeing",
+            "itinerary",
+            "brochure",
+            "scenery"
+          ]
+        },
+        {
+          "id": "unit-travel-budget",
+          "file": "travel-budget.json",
+          "order": 142,
+          "type": "teaching",
+          "core": [
+            "budget",
+            "expense",
+            "fee",
+            "tax",
+            "charge",
+            "bill",
+            "tip",
+            "deposit",
+            "balance",
+            "currency"
+          ]
+        },
+        {
+          "id": "unit-travel-planning-day",
+          "file": "travel-planning-day.json",
+          "order": 143,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "conversation",
+      "topic": "quantity-and-money",
+      "units": [
+        {
+          "id": "unit-measures-and-fractions",
+          "file": "measures-and-fractions.json",
+          "order": 144,
+          "type": "teaching",
+          "core": [
+            "quantity",
+            "ounce",
+            "pound",
+            "gram",
+            "liter",
+            "centimeter",
+            "inch",
+            "percent",
+            "fraction",
+            "quarter"
+          ]
+        },
+        {
+          "id": "unit-currencies-and-money",
+          "file": "currencies-and-money.json",
+          "order": 145,
+          "type": "teaching",
+          "core": ["dollar", "euro", "cent", "rate", "value", "coin", "income", "loan", "debt", "account"]
+        },
+        {
+          "id": "unit-amount-actions",
+          "file": "amount-actions.json",
+          "order": 146,
+          "type": "teaching",
+          "core": [
+            "weigh",
+            "measure",
+            "compare",
+            "estimate",
+            "count",
+            "calculate",
+            "earn",
+            "owe",
+            "lend",
+            "afford"
+          ]
+        },
+        {
+          "id": "unit-quantity-and-budget-day",
+          "file": "quantity-and-budget-day.json",
+          "order": 147,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "conversation",
+      "topic": "experiences-and-change",
+      "units": [
+        {
+          "id": "unit-travel-experiences",
+          "file": "travel-experiences.json",
+          "order": 148,
+          "type": "teaching",
+          "core": [
+            "arrive",
+            "depart",
+            "explore",
+            "discover",
+            "experience",
+            "notice",
+            "recognize",
+            "realize",
+            "forget",
+            "expect"
+          ]
+        },
+        {
+          "id": "unit-outcomes-and-chances",
+          "file": "outcomes-and-chances.json",
+          "order": 149,
+          "type": "teaching",
+          "core": [
+            "miss",
+            "fail",
+            "succeed",
+            "success",
+            "failure",
+            "luck",
+            "lucky",
+            "chance",
+            "opportunity",
+            "risk"
+          ]
+        },
+        {
+          "id": "unit-resolve-and-organize",
+          "file": "resolve-and-organize.json",
+          "order": 150,
+          "type": "teaching",
+          "core": [
+            "resolve",
+            "handle",
+            "manage",
+            "organize",
+            "arrange",
+            "allow",
+            "permit",
+            "prevent",
+            "avoid",
+            "protect"
+          ]
+        },
+        {
+          "id": "unit-experience-and-change-day",
+          "file": "experience-and-change-day.json",
+          "order": 151,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "conversation",
+      "topic": "information-and-service",
+      "units": [
+        {
+          "id": "unit-information-and-memory",
+          "file": "information-and-memory.json",
+          "order": 152,
+          "type": "teaching",
+          "core": [
+            "data",
+            "news",
+            "story",
+            "history",
+            "memory",
+            "record",
+            "note",
+            "list",
+            "instruction",
+            "knowledge"
+          ]
+        },
+        {
+          "id": "unit-requests-and-replies",
+          "file": "requests-and-replies.json",
+          "order": 153,
+          "type": "teaching",
+          "core": [
+            "permission",
+            "request",
+            "response",
+            "reply",
+            "feedback",
+            "advice",
+            "suggestion",
+            "decision",
+            "agreement",
+            "consent"
+          ]
+        },
+        {
+          "id": "unit-people-in-service",
+          "file": "people-in-service.json",
+          "order": 154,
+          "type": "teaching",
+          "core": [
+            "service",
+            "customer",
+            "client",
+            "seller",
+            "buyer",
+            "staff",
+            "employee",
+            "employer",
+            "business",
+            "company"
+          ]
+        },
+        {
+          "id": "unit-service-conversation-day",
+          "file": "service-conversation-day.json",
+          "order": 155,
+          "type": "application",
+          "core": []
+        }
+      ]
+    },
+    {
+      "team": "conversation",
+      "topic": "people-and-life",
+      "units": [
+        {
+          "id": "unit-people-and-relatives",
+          "file": "people-and-relatives.json",
+          "order": 156,
+          "type": "teaching",
+          "core": ["man", "woman", "boy", "girl", "baby", "kid", "teenager", "parent", "relative", "cousin"]
+        },
+        {
+          "id": "unit-generations-and-age",
+          "file": "generations-and-age.json",
+          "order": 157,
+          "type": "teaching",
+          "core": [
+            "aunt",
+            "uncle",
+            "grandmother",
+            "grandfather",
+            "grandson",
+            "granddaughter",
+            "generation",
+            "age",
+            "young",
+            "old"
+          ]
+        },
+        {
+          "id": "unit-relationships-and-life",
+          "file": "relationships-and-life.json",
+          "order": 158,
+          "type": "teaching",
+          "core": [
+            "relationship",
+            "marry",
+            "wedding",
+            "birth",
+            "born",
+            "dead",
+            "life",
+            "lifetime",
+            "human",
+            "surname"
+          ]
+        },
+        {
+          "id": "unit-family-story-day",
+          "file": "family-story-day.json",
+          "order": 159,
+          "type": "application",
+          "core": []
+        }
+      ]
+    }
+  ]
+}

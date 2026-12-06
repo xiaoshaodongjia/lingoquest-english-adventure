@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-plan-your-time",
+  "type": "teaching",
+  "title": "准备用品，写一小时活动计划",
+  "description": "按虚构下午活动卡练习 begin/end/plan/prepare 等动作，读步行二十分钟与乘车十分钟的对比，再选一小时时段和要准备的用品。",
+  "contextDefaults": { "slot": null, "item": null },
+  "words": [
+    {
+      "id": "word-begin",
+      "english": "begin",
+      "translation": "开始",
+      "example": "We will begin at 2:00. We will begin at 2:00 and end at 3:00. We'll start at 2:00 and finish at 3:00. We are going to begin at 2:00 and end at 3:00. We will begin at 3:00 and end at 4:00. We'll start at 3:00 and finish at 4:00. We are going to begin at 3:00 and end at 4:00.",
+      "exampleTranslation": "我们会在2:00开始。 我们会在2:00开始、3:00结束。 我们将在2:00开始、3:00结束。 我们打算在2:00开始、3:00结束。 我们会在3:00开始、4:00结束。 我们将在3:00开始、4:00结束。 我们打算在3:00开始、4:00结束。"
+    },
+    {
+      "id": "word-end",
+      "english": "end",
+      "translation": "结束；末尾",
+      "example": "We will end at 3:00.",
+      "exampleTranslation": "我们会在3:00结束。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I will plan the afternoon.",
+      "exampleTranslation": "我会规划下午的安排。"
+    },
+    {
+      "id": "word-prepare",
+      "english": "prepare",
+      "translation": "准备；预备",
+      "example": "I will prepare my bag for the walk. I'll get my bag ready for the walk. I am going to prepare my bag for the walk. I will prepare the map for our walk. I'll get the map ready for our walk. I am going to prepare the map for our walk.",
+      "exampleTranslation": "我会为这次步行准备好我的包。 我将为本次步行准备好我的包。 我打算为本次步行准备好我的包。 我会为本次步行准备好地图。 我将为本次步行准备好地图。 我打算为本次步行准备好地图。"
+    },
+    {
+      "id": "word-choose",
+      "english": "choose",
+      "translation": "选择；挑选",
+      "example": "I will choose a game.",
+      "exampleTranslation": "我会选择一个游戏。"
+    },
+    {
+      "id": "word-use",
+      "english": "use",
+      "translation": "使用；利用",
+      "example": "I will use this map.",
+      "exampleTranslation": "我会使用这张地图。"
+    },
+    {
+      "id": "word-make",
+      "english": "make",
+      "translation": "做；制作；使",
+      "example": "I will make a simple plan.",
+      "exampleTranslation": "我会做一个简单计划。make 在这里是制定。"
+    },
+    {
+      "id": "word-work",
+      "english": "work",
+      "translation": "工作；从事；致力于",
+      "example": "I will work on the plan at home.",
+      "exampleTranslation": "我会在家完善这个计划。work on 在这里是致力于或处理。"
+    },
+    {
+      "id": "word-spend",
+      "english": "spend",
+      "translation": "花费（时间或金钱）",
+      "example": "I will spend one hour in the park.",
+      "exampleTranslation": "我会在公园待一小时。spend 在这里是花时间。"
+    },
+    {
+      "id": "word-save",
+      "english": "save",
+      "translation": "节省；保存；挽救",
+      "example": "I will save ten minutes by taking the bus.",
+      "exampleTranslation": "我会通过乘公共汽车节省十分钟。模拟行程步行二十分钟、公共汽车十分钟。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will plan the afternoon. I will prepare my bag for the walk.",
+      "exampleTranslation": "我会规划下午。我会为步行准备好包。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We will begin at 2:00 and end at 3:00.",
+      "exampleTranslation": "我们会在2:00开始、3:00结束。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I will plan the afternoon. I will prepare my bag for the walk.",
+      "exampleTranslation": "我会规划下午。我会为步行准备好包。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will use this map.",
+      "exampleTranslation": "我会使用这张地图。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I will plan the afternoon. I will prepare my bag for the walk.",
+      "exampleTranslation": "我会规划下午。我会为步行准备好包。"
+    },
+    {
+      "id": "word-game",
+      "english": "game",
+      "translation": "游戏；比赛",
+      "example": "I will choose a game. I will use this map.",
+      "exampleTranslation": "我会选择一个游戏。我会使用这张地图。"
+    },
+    {
+      "id": "word-simple",
+      "english": "simple",
+      "translation": "简单的；简明的",
+      "example": "I will make a simple plan. I will work on it at home.",
+      "exampleTranslation": "我会制定一个简单计划。我会在家完善它。"
+    },
+    {
+      "id": "word-home",
+      "english": "home",
+      "translation": "家；住所",
+      "example": "I will make a simple plan. I will work on it at home.",
+      "exampleTranslation": "我会制定一个简单计划。我会在家完善它。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "I will spend one hour in the park.",
+      "exampleTranslation": "我会在公园待一小时。"
+    },
+    {
+      "id": "word-hour",
+      "english": "hour",
+      "translation": "小时",
+      "example": "I will spend one hour in the park.",
+      "exampleTranslation": "我会在公园待一小时。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I will spend one hour in the park.",
+      "exampleTranslation": "我会在公园待一小时。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "I will spend one hour in the park. I will save ten minutes by taking the bus.",
+      "exampleTranslation": "我会在公园待一小时。我会通过乘公共汽车节省十分钟。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "I will spend one hour in the park. I will save ten minutes by taking the bus.",
+      "exampleTranslation": "我会在公园待一小时。我会通过乘公共汽车节省十分钟。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "I will spend one hour in the park. I will save ten minutes by taking the bus.",
+      "exampleTranslation": "我会在公园待一小时。我会通过乘公共汽车节省十分钟。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "plan-your-time-group-set-1",
+      "title": "活动开始和结束，先做准备",
+      "wordIds": [
+        "word-begin",
+        "word-end",
+        "word-plan",
+        "word-prepare",
+        "word-choose",
+        "word-use",
+        "word-make",
+        "word-work"
+      ]
+    },
+    {
+      "id": "plan-your-time-group-set-2",
+      "title": "选择、使用和完善计划",
+      "wordIds": [
+        "word-spend",
+        "word-save",
+        "word-i",
+        "word-we",
+        "word-bag",
+        "word-map",
+        "word-walk",
+        "word-game"
+      ]
+    },
+    {
+      "id": "plan-your-time-group-set-3",
+      "title": "花一小时与节省十分钟",
+      "wordIds": [
+        "word-simple",
+        "word-home",
+        "word-one",
+        "word-hour",
+        "word-park",
+        "word-ten",
+        "word-minute",
+        "word-bus"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "slot",
+      "title": "选一小时时段",
+      "values": { "two": "2:00开始、3:00结束", "three": "3:00开始、4:00结束" }
+    },
+    {
+      "key": "item",
+      "title": "选步行前准备哪项用品",
+      "values": { "bag": "为步行准备自己的包", "map": "为步行准备地图" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-plan-your-time-teach-set-1",
+      "kind": "teach",
+      "title": "活动开始和结束，先做准备",
+      "prompt": "虚构活动时段可选2:00–3:00或3:00–4:00，都长一小时。begin/end 说开始和结束；plan/prepare 说做计划与准备用品。",
+      "requiresWordIds": [],
+      "groupId": "plan-your-time-group-set-1"
+    },
+    {
+      "id": "unit-plan-your-time-teach-set-2",
+      "kind": "teach",
+      "title": "选择、使用和完善计划",
+      "prompt": "choose a game 是选择游戏，use this map 是使用地图，make a simple plan 是制定简单计划，work on the plan 是处理或完善计划。都用本课下午活动理解。",
+      "requiresWordIds": [],
+      "groupId": "plan-your-time-group-set-2"
+    },
+    {
+      "id": "unit-plan-your-time-teach-set-3",
+      "kind": "teach",
+      "title": "花一小时与节省十分钟",
+      "prompt": "本课模拟去公园：步行二十分钟，公共汽车十分钟。因此乘车节省十分钟，save ten minutes；spend one hour 是在公园花一小时。后面的变体保留准确起止钟点和准备目的。",
+      "requiresWordIds": [],
+      "groupId": "plan-your-time-group-set-3"
+    },
+    {
+      "id": "unit-plan-your-time-recognize-begin-end",
+      "kind": "recognize",
+      "title": "开始和结束都保留准确钟点",
+      "prompt": "这张固定活动卡2:00开始，3:00结束。",
+      "requiresWordIds": ["word-we", "word-begin", "word-end"],
+      "speaker": "情境卡",
+      "line": "We will begin at 2:00 and end at 3:00.",
+      "lineTranslation": "我们会在2:00开始、3:00结束。",
+      "options": [
+        {
+          "id": "plan-your-time-recognize-begin-end-right",
+          "english": "We will begin at 2:00 and end at 3:00.",
+          "translation": "我们会在2:00开始、3:00结束。",
+          "wordIds": ["word-we", "word-begin", "word-end"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "plan-your-time-recognize-begin-end-other",
+          "english": "We will begin at 3:00 and end at 4:00.",
+          "translation": "我们会在3:00开始、4:00结束。",
+          "wordIds": ["word-we", "word-begin", "word-end"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-recognize-plan-prepare",
+      "kind": "recognize",
+      "title": "规划下午，再准备包",
+      "prompt": "人物安排下午，并准备步行要用的包。",
+      "requiresWordIds": [
+        "word-i",
+        "word-plan",
+        "word-prepare",
+        "word-bag",
+        "word-walk",
+        "word-use",
+        "word-map"
+      ],
+      "speaker": "虚构角色",
+      "line": "I will plan the afternoon. I will prepare my bag for the walk.",
+      "lineTranslation": "我会规划下午。我会为步行准备好包。",
+      "options": [
+        {
+          "id": "plan-your-time-recognize-plan-prepare-right",
+          "english": "I will plan the afternoon. I will prepare my bag for the walk.",
+          "translation": "我会规划下午。我会为步行准备好包。",
+          "wordIds": ["word-i", "word-plan", "word-prepare", "word-bag", "word-walk"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "plan-your-time-recognize-plan-prepare-other",
+          "english": "I will use this map.",
+          "translation": "我会使用这张地图。",
+          "wordIds": ["word-i", "word-use", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-recognize-choose-use",
+      "kind": "recognize",
+      "title": "选游戏与用地图",
+      "prompt": "人物计划选游戏，并使用指定地图。",
+      "requiresWordIds": [
+        "word-i",
+        "word-choose",
+        "word-use",
+        "word-game",
+        "word-map",
+        "word-prepare",
+        "word-bag",
+        "word-walk"
+      ],
+      "speaker": "虚构角色",
+      "line": "I will choose a game. I will use this map.",
+      "lineTranslation": "我会选择一个游戏。我会使用这张地图。",
+      "options": [
+        {
+          "id": "plan-your-time-recognize-choose-use-right",
+          "english": "I will choose a game. I will use this map.",
+          "translation": "我会选择一个游戏。我会使用这张地图。",
+          "wordIds": ["word-i", "word-choose", "word-use", "word-game", "word-map"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "plan-your-time-recognize-choose-use-other",
+          "english": "I will prepare my bag for the walk.",
+          "translation": "我会为步行准备好包。",
+          "wordIds": ["word-i", "word-prepare", "word-bag", "word-walk"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-recognize-make-work",
+      "kind": "recognize",
+      "title": "制定计划并在家完善",
+      "prompt": "人物先做简单计划，再在家处理这个计划。",
+      "requiresWordIds": [
+        "word-i",
+        "word-make",
+        "word-work",
+        "word-simple",
+        "word-plan",
+        "word-home",
+        "word-spend",
+        "word-one",
+        "word-hour",
+        "word-park"
+      ],
+      "speaker": "虚构角色",
+      "line": "I will make a simple plan. I will work on it at home.",
+      "lineTranslation": "我会制定一个简单计划。我会在家完善它。",
+      "options": [
+        {
+          "id": "plan-your-time-recognize-make-work-right",
+          "english": "I will make a simple plan. I will work on it at home.",
+          "translation": "我会制定一个简单计划。我会在家完善它。",
+          "wordIds": ["word-i", "word-make", "word-work", "word-simple", "word-plan", "word-home"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "plan-your-time-recognize-make-work-other",
+          "english": "I will spend one hour in the park.",
+          "translation": "我会在公园待一小时。",
+          "wordIds": ["word-i", "word-spend", "word-one", "word-hour", "word-park"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-recognize-spend-save",
+      "kind": "recognize",
+      "title": "花一小时与乘车省十分钟",
+      "prompt": "给定对比步行二十分钟、乘车十分钟；公园活动一小时。",
+      "requiresWordIds": [
+        "word-i",
+        "word-spend",
+        "word-save",
+        "word-one",
+        "word-hour",
+        "word-park",
+        "word-ten",
+        "word-minute",
+        "word-bus",
+        "word-work",
+        "word-plan",
+        "word-home"
+      ],
+      "speaker": "虚构角色",
+      "line": "I will spend one hour in the park. I will save ten minutes by taking the bus.",
+      "lineTranslation": "我会在公园待一小时。我会通过乘公共汽车节省十分钟。",
+      "options": [
+        {
+          "id": "plan-your-time-recognize-spend-save-right",
+          "english": "I will spend one hour in the park. I will save ten minutes by taking the bus.",
+          "translation": "我会在公园待一小时。我会通过乘公共汽车节省十分钟。",
+          "wordIds": [
+            "word-i",
+            "word-spend",
+            "word-save",
+            "word-one",
+            "word-hour",
+            "word-park",
+            "word-ten",
+            "word-minute",
+            "word-bus"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "plan-your-time-recognize-spend-save-other",
+          "english": "I will work on the plan at home.",
+          "translation": "我会在家完善计划。",
+          "wordIds": ["word-i", "word-work", "word-plan", "word-home"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-order-plan",
+      "kind": "order",
+      "title": "拼出制定简单计划",
+      "prompt": "按前面完整例句说自己的计划动作。",
+      "requiresWordIds": ["word-i", "word-make", "word-simple", "word-plan"],
+      "speaker": "你",
+      "tokens": ["I", "will", "make", "a", "simple", "plan."],
+      "options": [
+        {
+          "id": "plan-your-time-order-plan-right",
+          "english": "I will make a simple plan.",
+          "translation": "我会制定一个简单计划。",
+          "wordIds": ["word-i", "word-make", "word-simple", "word-plan"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-choose-slot",
+      "kind": "choice",
+      "title": "选一小时时段",
+      "prompt": "两个模拟时段都是一小时，选择后保留开始和结束时间。",
+      "requiresWordIds": ["word-we", "word-begin", "word-end"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "plan-your-time-choose-slot-two",
+          "english": "We will begin at 2:00 and end at 3:00.",
+          "translation": "我们会在2:00开始、3:00结束。",
+          "wordIds": ["word-we", "word-begin", "word-end"],
+          "acceptable": true,
+          "feedback": "你选择了2:00开始、3:00结束，后面会沿用这个选择。",
+          "effects": { "slot": "two" }
+        },
+        {
+          "id": "plan-your-time-choose-slot-three",
+          "english": "We will begin at 3:00 and end at 4:00.",
+          "translation": "我们会在3:00开始、4:00结束。",
+          "wordIds": ["word-we", "word-begin", "word-end"],
+          "acceptable": true,
+          "feedback": "你选择了3:00开始、4:00结束，后面会沿用这个选择。",
+          "effects": { "slot": "three" }
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-express-slot",
+      "kind": "express",
+      "title": "把起止时点完整说出",
+      "prompt": "保持所选的一小时起止，不改成笼统下午。",
+      "requiresWordIds": ["word-we", "word-begin", "word-end"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "slot": "two" },
+          "options": [
+            {
+              "id": "plan-your-time-slot-two",
+              "english": "We will begin at 2:00 and end at 3:00.",
+              "translation": "我们会在2:00开始、3:00结束。",
+              "wordIds": ["word-we", "word-begin", "word-end"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will begin at 2:00 and end at 3:00.",
+                "We'll start at 2:00 and finish at 3:00.",
+                "We are going to begin at 2:00 and end at 3:00."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "slot": "three" },
+          "options": [
+            {
+              "id": "plan-your-time-slot-three",
+              "english": "We will begin at 3:00 and end at 4:00.",
+              "translation": "我们会在3:00开始、4:00结束。",
+              "wordIds": ["word-we", "word-begin", "word-end"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will begin at 3:00 and end at 4:00.",
+                "We'll start at 3:00 and finish at 4:00.",
+                "We are going to begin at 3:00 and end at 4:00."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-choose-item",
+      "kind": "choice",
+      "title": "选步行前准备哪项用品",
+      "prompt": "可准备自己的包，或准备本次要用的地图。",
+      "requiresWordIds": ["word-i", "word-prepare", "word-bag", "word-walk", "word-map"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "plan-your-time-choose-item-bag",
+          "english": "I will prepare my bag for the walk.",
+          "translation": "我会为步行准备好我的包。",
+          "wordIds": ["word-i", "word-prepare", "word-bag", "word-walk"],
+          "acceptable": true,
+          "feedback": "你选择了为步行准备自己的包，后面会沿用这个选择。",
+          "effects": { "item": "bag" }
+        },
+        {
+          "id": "plan-your-time-choose-item-map",
+          "english": "I will prepare the map for our walk.",
+          "translation": "我会为我们的步行准备好地图。",
+          "wordIds": ["word-i", "word-prepare", "word-map", "word-walk"],
+          "acceptable": true,
+          "feedback": "你选择了为步行准备地图，后面会沿用这个选择。",
+          "effects": { "item": "map" }
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-express-item",
+      "kind": "express",
+      "title": "说清要准备的用品与用途",
+      "prompt": "保留所选用品和为本次步行准备的目的。",
+      "requiresWordIds": ["word-i", "word-prepare", "word-bag", "word-walk", "word-map"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "item": "bag" },
+          "options": [
+            {
+              "id": "plan-your-time-item-bag",
+              "english": "I will prepare my bag for the walk.",
+              "translation": "我会为本次步行准备好我的包。",
+              "wordIds": ["word-i", "word-prepare", "word-bag", "word-walk"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will prepare my bag for the walk.",
+                "I'll get my bag ready for the walk.",
+                "I am going to prepare my bag for the walk."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "map" },
+          "options": [
+            {
+              "id": "plan-your-time-item-map",
+              "english": "I will prepare the map for our walk.",
+              "translation": "我会为本次步行准备好地图。",
+              "wordIds": ["word-i", "word-prepare", "word-map", "word-walk"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will prepare the map for our walk.",
+                "I'll get the map ready for our walk.",
+                "I am going to prepare the map for our walk."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-your-time-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "slot": "two", "item": "bag" },
+          "prompt": "这次你计划2:00开始、3:00结束，并为本次步行准备自己的包；还没有声称活动或准备已经完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-your-time-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "plan-your-time-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "slot": "two", "item": "map" },
+          "prompt": "这次你计划2:00开始、3:00结束，并为本次步行准备地图；还没有声称活动或准备已经完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-your-time-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "plan-your-time-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "slot": "three", "item": "bag" },
+          "prompt": "这次你计划3:00开始、4:00结束，并为本次步行准备自己的包；还没有声称活动或准备已经完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-your-time-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "plan-your-time-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "slot": "three", "item": "map" },
+          "prompt": "这次你计划3:00开始、4:00结束，并为本次步行准备地图；还没有声称活动或准备已经完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-your-time-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "plan-your-time-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构下午活动卡练习 begin/end/plan/prepare 等动作，读步行二十分钟与乘车十分钟的对比，再选一小时时段和要准备的用品。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 58,
+    "theme": "leisure"
+  }
+}

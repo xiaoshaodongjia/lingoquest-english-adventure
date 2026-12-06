@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-shape-and-size",
+  "type": "teaching",
+  "title": "读尺寸卡，选道路和毛巾",
+  "description": "按虚构人物、房间与用品尺寸卡区分长短、高矮、宽窄、厚薄和圆形；选择一条长或短的路，再请求厚或薄的毛巾。",
+  "contextDefaults": { "road": null, "towel": null },
+  "words": [
+    {
+      "id": "word-long",
+      "english": "long",
+      "translation": "长的",
+      "example": "This road is long. I prefer the long road. The long road is my preference. I would rather take the long road.",
+      "exampleTranslation": "这条路很长。本课路线 A 长两公里。 我更喜欢那条长路。 我偏好那条长路。 我更愿意走那条长路。"
+    },
+    {
+      "id": "word-short",
+      "english": "short",
+      "translation": "短的；矮的",
+      "example": "That road is short. I prefer the short road. The short road is my preference. I would rather take the short road.",
+      "exampleTranslation": "那条路很短。本课路线 B 长半公里。这里 short 描述长度。 我更喜欢那条短路。 我偏好那条短路。 我更愿意走那条短路。"
+    },
+    {
+      "id": "word-tall",
+      "english": "tall",
+      "translation": "高的（常指人或细长物体）",
+      "example": "My father is tall.",
+      "exampleTranslation": "我的爸爸个子高。本课虚构人物卡身高1.9米。"
+    },
+    {
+      "id": "word-high",
+      "english": "high",
+      "translation": "高的（常指高度或位置）",
+      "example": "The window is high.",
+      "exampleTranslation": "窗户的位置很高。这里 high 指离地高度。"
+    },
+    {
+      "id": "word-low",
+      "english": "low",
+      "translation": "低的；矮的",
+      "example": "The table is low.",
+      "exampleTranslation": "桌子很矮。low 描述本课低桌的高度。"
+    },
+    {
+      "id": "word-wide",
+      "english": "wide",
+      "translation": "宽的",
+      "example": "The road is wide.",
+      "exampleTranslation": "这条路很宽。"
+    },
+    {
+      "id": "word-narrow",
+      "english": "narrow",
+      "translation": "窄的；狭窄的",
+      "example": "That road is narrow.",
+      "exampleTranslation": "那条路很窄。"
+    },
+    {
+      "id": "word-thick",
+      "english": "thick",
+      "translation": "厚的；粗的",
+      "example": "The towel is thick. I would like the thick towel, please. Could I have the thick towel, please? May I have the thick towel, please?",
+      "exampleTranslation": "这条毛巾很厚。 我想要那条厚毛巾，谢谢。 可以给我那条厚毛巾吗？ 可以给我那条厚毛巾吗？"
+    },
+    {
+      "id": "word-thin",
+      "english": "thin",
+      "translation": "薄的；细的；瘦的",
+      "example": "The shirt is thin. I would like the thin towel, please. Could I have the thin towel, please? May I have the thin towel, please?",
+      "exampleTranslation": "这件衬衫的面料很薄。thin 在此描述厚度。 我想要那条薄毛巾，谢谢。 可以给我那条薄毛巾吗？ 可以给我那条薄毛巾吗？"
+    },
+    {
+      "id": "word-round",
+      "english": "round",
+      "translation": "圆的；圆形的",
+      "example": "The table is round.",
+      "exampleTranslation": "这张桌子是圆形的。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "This road is long. That road is short.",
+      "exampleTranslation": "这条路很长。那条路很短。"
+    },
+    {
+      "id": "word-father",
+      "english": "father",
+      "translation": "父亲；爸爸",
+      "example": "My father is tall. The window is high.",
+      "exampleTranslation": "我的爸爸个子高。窗户位置很高。"
+    },
+    {
+      "id": "word-window",
+      "english": "window",
+      "translation": "窗户",
+      "example": "My father is tall. The window is high.",
+      "exampleTranslation": "我的爸爸个子高。窗户位置很高。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The table is low.",
+      "exampleTranslation": "桌子很矮。"
+    },
+    {
+      "id": "word-towel",
+      "english": "towel",
+      "translation": "毛巾",
+      "example": "The road is narrow. The towel is thick.",
+      "exampleTranslation": "道路很窄。毛巾很厚。"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "The shirt is thin.",
+      "exampleTranslation": "衬衫面料很薄。"
+    },
+    {
+      "id": "word-prefer",
+      "english": "prefer",
+      "translation": "更喜欢；更想要",
+      "example": "I prefer the long road.",
+      "exampleTranslation": "我更喜欢那条长路。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "shape-and-size-group-set-1",
+      "title": "道路长度与人物高度",
+      "wordIds": ["word-long", "word-short", "word-tall", "word-high", "word-low", "word-wide"]
+    },
+    {
+      "id": "shape-and-size-group-set-2",
+      "title": "低桌、路宽与用品厚度",
+      "wordIds": ["word-narrow", "word-thick", "word-thin", "word-round", "word-road", "word-father"]
+    },
+    {
+      "id": "shape-and-size-group-set-3",
+      "title": "圆桌与选择句型",
+      "wordIds": ["word-window", "word-table", "word-towel", "word-shirt", "word-prefer"]
+    }
+  ],
+  "resultFields": [
+    { "key": "road", "title": "选偏好的道路长度", "values": { "long": "偏好长路", "short": "偏好短路" } },
+    { "key": "towel", "title": "选样品毛巾厚度", "values": { "thick": "请求厚毛巾", "thin": "请求薄毛巾" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-shape-and-size-teach-set-1",
+      "kind": "teach",
+      "title": "道路长度与人物高度",
+      "prompt": "模拟路线 A 两公里、long，路线 B 半公里、short。tall 描述虚构爸爸的身高，high 说窗户位置离地高；它们的用法在完整例句中分开。",
+      "requiresWordIds": [],
+      "groupId": "shape-and-size-group-set-1"
+    },
+    {
+      "id": "unit-shape-and-size-teach-set-2",
+      "kind": "teach",
+      "title": "低桌、路宽与用品厚度",
+      "prompt": "low 描述低桌，wide/narrow 分别说道路宽窄，thick/thin 分别说用品厚薄。路长与路宽是不同特征，完整句子会说明描述的是哪一项。",
+      "requiresWordIds": [],
+      "groupId": "shape-and-size-group-set-2"
+    },
+    {
+      "id": "unit-shape-and-size-teach-set-3",
+      "kind": "teach",
+      "title": "圆桌与选择句型",
+      "prompt": "round 说圆桌形状。可以偏好长路或短路，也可请求样品中的厚毛巾或薄毛巾；毛巾请求尚无给物回复。",
+      "requiresWordIds": [],
+      "groupId": "shape-and-size-group-set-3"
+    },
+    {
+      "id": "unit-shape-and-size-recognize-long-short",
+      "kind": "recognize",
+      "title": "按两条路的长度卡选",
+      "prompt": "这页近处路线 A 很长，远处路线 B 很短。",
+      "requiresWordIds": ["word-long", "word-short", "word-road"],
+      "speaker": "情境卡",
+      "line": "This road is long. That road is short.",
+      "lineTranslation": "这条路很长。那条路很短。",
+      "options": [
+        {
+          "id": "shape-and-size-recognize-long-short-right",
+          "english": "This road is long. That road is short.",
+          "translation": "这条路很长。那条路很短。",
+          "wordIds": ["word-long", "word-short", "word-road"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "shape-and-size-recognize-long-short-other",
+          "english": "This road is short. That road is long.",
+          "translation": "这条路很短。那条路很长。",
+          "wordIds": ["word-short", "word-long", "word-road"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-recognize-tall-high",
+      "kind": "recognize",
+      "title": "分清人高和窗户位置高",
+      "prompt": "虚构爸爸个子高，窗户则是位置离地高。",
+      "requiresWordIds": ["word-tall", "word-high", "word-father", "word-window", "word-low", "word-table"],
+      "speaker": "情境卡",
+      "line": "My father is tall. The window is high.",
+      "lineTranslation": "我的爸爸个子高。窗户位置很高。",
+      "options": [
+        {
+          "id": "shape-and-size-recognize-tall-high-right",
+          "english": "My father is tall. The window is high.",
+          "translation": "我的爸爸个子高。窗户位置很高。",
+          "wordIds": ["word-tall", "word-high", "word-father", "word-window"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "shape-and-size-recognize-tall-high-other",
+          "english": "The table is low.",
+          "translation": "桌子很矮。",
+          "wordIds": ["word-low", "word-table"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-recognize-low-wide",
+      "kind": "recognize",
+      "title": "低桌和宽路分别描述什么",
+      "prompt": "桌子高度低，道路宽度大。",
+      "requiresWordIds": ["word-low", "word-wide", "word-table", "word-road", "word-narrow"],
+      "speaker": "情境卡",
+      "line": "The table is low. The road is wide.",
+      "lineTranslation": "桌子很矮。道路很宽。",
+      "options": [
+        {
+          "id": "shape-and-size-recognize-low-wide-right",
+          "english": "The table is low. The road is wide.",
+          "translation": "桌子很矮。道路很宽。",
+          "wordIds": ["word-low", "word-wide", "word-table", "word-road"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "shape-and-size-recognize-low-wide-other",
+          "english": "The road is narrow.",
+          "translation": "道路很窄。",
+          "wordIds": ["word-narrow", "word-road"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-recognize-narrow-thick",
+      "kind": "recognize",
+      "title": "窄路和厚毛巾",
+      "prompt": "样品卡给定道路窄，毛巾厚。",
+      "requiresWordIds": ["word-narrow", "word-thick", "word-road", "word-towel", "word-thin", "word-shirt"],
+      "speaker": "情境卡",
+      "line": "The road is narrow. The towel is thick.",
+      "lineTranslation": "道路很窄。毛巾很厚。",
+      "options": [
+        {
+          "id": "shape-and-size-recognize-narrow-thick-right",
+          "english": "The road is narrow. The towel is thick.",
+          "translation": "道路很窄。毛巾很厚。",
+          "wordIds": ["word-narrow", "word-thick", "word-road", "word-towel"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "shape-and-size-recognize-narrow-thick-other",
+          "english": "The shirt is thin.",
+          "translation": "衬衫面料很薄。",
+          "wordIds": ["word-thin", "word-shirt"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-recognize-thin-round",
+      "kind": "recognize",
+      "title": "薄面料与圆桌",
+      "prompt": "衬衫面料薄，桌面是圆形。",
+      "requiresWordIds": ["word-thin", "word-round", "word-shirt", "word-table", "word-thick", "word-towel"],
+      "speaker": "情境卡",
+      "line": "The shirt is thin. The table is round.",
+      "lineTranslation": "衬衫面料很薄。桌子是圆形的。",
+      "options": [
+        {
+          "id": "shape-and-size-recognize-thin-round-right",
+          "english": "The shirt is thin. The table is round.",
+          "translation": "衬衫面料很薄。桌子是圆形的。",
+          "wordIds": ["word-thin", "word-round", "word-shirt", "word-table"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "shape-and-size-recognize-thin-round-other",
+          "english": "The towel is thick.",
+          "translation": "毛巾很厚。",
+          "wordIds": ["word-thick", "word-towel"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-order-round",
+      "kind": "order",
+      "title": "拼出圆桌的描述",
+      "prompt": "按给定样品说桌子是圆形的。",
+      "requiresWordIds": ["word-table", "word-round"],
+      "speaker": "你",
+      "tokens": ["The", "table", "is", "round."],
+      "options": [
+        {
+          "id": "shape-and-size-order-round-right",
+          "english": "The table is round.",
+          "translation": "桌子是圆形的。",
+          "wordIds": ["word-table", "word-round"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-choose-road",
+      "kind": "choice",
+      "title": "选偏好的道路长度",
+      "prompt": "本课两条路都开放，可偏好长路或短路。",
+      "requiresWordIds": ["word-prefer", "word-long", "word-road", "word-short"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "shape-and-size-choose-road-long",
+          "english": "I prefer the long road.",
+          "translation": "我更喜欢那条长路。",
+          "wordIds": ["word-prefer", "word-long", "word-road"],
+          "acceptable": true,
+          "feedback": "你选择了偏好长路，后面会沿用这个选择。",
+          "effects": { "road": "long" }
+        },
+        {
+          "id": "shape-and-size-choose-road-short",
+          "english": "I prefer the short road.",
+          "translation": "我更喜欢那条短路。",
+          "wordIds": ["word-prefer", "word-short", "word-road"],
+          "acceptable": true,
+          "feedback": "你选择了偏好短路，后面会沿用这个选择。",
+          "effects": { "road": "short" }
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-express-road",
+      "kind": "express",
+      "title": "表达所选道路偏好",
+      "prompt": "保持具体长度特征，不改成不同的路线。",
+      "requiresWordIds": ["word-prefer", "word-long", "word-road", "word-short"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "road": "long" },
+          "options": [
+            {
+              "id": "shape-and-size-road-long",
+              "english": "I prefer the long road.",
+              "translation": "我更喜欢那条长路。",
+              "wordIds": ["word-prefer", "word-long", "word-road"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I prefer the long road.",
+                "The long road is my preference.",
+                "I would rather take the long road."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "road": "short" },
+          "options": [
+            {
+              "id": "shape-and-size-road-short",
+              "english": "I prefer the short road.",
+              "translation": "我更喜欢那条短路。",
+              "wordIds": ["word-prefer", "word-short", "word-road"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I prefer the short road.",
+                "The short road is my preference.",
+                "I would rather take the short road."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-choose-towel",
+      "kind": "choice",
+      "title": "选样品毛巾厚度",
+      "prompt": "样品提供厚毛巾和薄毛巾，选这次请求哪条。",
+      "requiresWordIds": ["word-thick", "word-towel", "word-thin"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "shape-and-size-choose-towel-thick",
+          "english": "I would like the thick towel.",
+          "translation": "我想要那条厚毛巾。",
+          "wordIds": ["word-thick", "word-towel"],
+          "acceptable": true,
+          "feedback": "你选择了请求厚毛巾，后面会沿用这个选择。",
+          "effects": { "towel": "thick" }
+        },
+        {
+          "id": "shape-and-size-choose-towel-thin",
+          "english": "I would like the thin towel.",
+          "translation": "我想要那条薄毛巾。",
+          "wordIds": ["word-thin", "word-towel"],
+          "acceptable": true,
+          "feedback": "你选择了请求薄毛巾，后面会沿用这个选择。",
+          "effects": { "towel": "thin" }
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-express-towel",
+      "kind": "express",
+      "title": "请求选定厚度的毛巾",
+      "prompt": "保留指认的样品与厚薄，表达请求。",
+      "requiresWordIds": ["word-thick", "word-towel", "word-thin"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "towel": "thick" },
+          "options": [
+            {
+              "id": "shape-and-size-towel-thick",
+              "english": "I would like the thick towel, please.",
+              "translation": "我想要那条厚毛巾，谢谢。",
+              "wordIds": ["word-thick", "word-towel"],
+              "acceptable": true,
+              "feedback": "你请求了所选厚度的毛巾；还没有给物答复。",
+              "accepted": [
+                "I would like the thick towel, please.",
+                "Could I have the thick towel, please?",
+                "May I have the thick towel, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thin" },
+          "options": [
+            {
+              "id": "shape-and-size-towel-thin",
+              "english": "I would like the thin towel, please.",
+              "translation": "我想要那条薄毛巾，谢谢。",
+              "wordIds": ["word-thin", "word-towel"],
+              "acceptable": true,
+              "feedback": "你请求了所选厚度的毛巾；还没有给物答复。",
+              "accepted": [
+                "I would like the thin towel, please.",
+                "Could I have the thin towel, please?",
+                "May I have the thin towel, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shape-and-size-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "road": "long", "towel": "thick" },
+          "prompt": "这次你偏好长路，并请求样品中的厚毛巾；没有声称已拿到毛巾。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "shape-and-size-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "shape-and-size-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "road": "long", "towel": "thin" },
+          "prompt": "这次你偏好长路，并请求样品中的薄毛巾；没有声称已拿到毛巾。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "shape-and-size-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "shape-and-size-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "road": "short", "towel": "thick" },
+          "prompt": "这次你偏好短路，并请求样品中的厚毛巾；没有声称已拿到毛巾。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "shape-and-size-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "shape-and-size-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "road": "short", "towel": "thin" },
+          "prompt": "这次你偏好短路，并请求样品中的薄毛巾；没有声称已拿到毛巾。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "shape-and-size-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "shape-and-size-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构人物、房间与用品尺寸卡区分长短、高矮、宽窄、厚薄和圆形；选择一条长或短的路，再请求厚或薄的毛巾。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 50,
+    "theme": "description"
+  }
+}

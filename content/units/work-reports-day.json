@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-reports-day",
+  "type": "application",
+  "title": "综合：读数据汇报，分清解释和证据质量",
+  "description": "把三段词句连成一次工作沟通，读懂回应，选择下一步，再沿用自己的选择表达。",
+  "contextDefaults": {
+    "focus": null,
+    "method": null,
+    "followup": null
+  },
+  "words": [
+    {
+      "id": "word-interpret",
+      "english": "interpret",
+      "translation": "解释；理解；口译",
+      "example": "We will interpret the chart and discuss our interpretation.",
+      "exampleTranslation": "我们会解释图表，并讨论我们的理解。"
+    },
+    {
+      "id": "word-interpretation",
+      "english": "interpretation",
+      "translation": "解释；理解；口译",
+      "example": "We will interpret the chart and discuss our interpretation.",
+      "exampleTranslation": "我们会解释图表，并讨论我们的理解。"
+    },
+    {
+      "id": "word-statistic",
+      "english": "statistic",
+      "translation": "一项统计数值",
+      "example": "This statistic comes from a statistical report.",
+      "exampleTranslation": "这项统计数值来自一份统计报告。"
+    },
+    {
+      "id": "word-statistical",
+      "english": "statistical",
+      "translation": "统计的",
+      "example": "This statistic comes from a statistical report. I will read the statistical report. I am going to read the statistical report. I plan to read the statistical report.",
+      "exampleTranslation": "这项统计数值来自一份统计报告。 我会阅读统计报告。 我打算阅读统计报告。 我计划阅读统计报告。"
+    },
+    {
+      "id": "word-metric",
+      "english": "metric",
+      "translation": "衡量指标；度量标准",
+      "example": "This metric is an indicator of service speed. I will check the metric. I am going to check the metric. I plan to check the metric.",
+      "exampleTranslation": "这项衡量指标反映了服务速度。 我会核对衡量指标。 我打算核对衡量指标。 我计划核对衡量指标。"
+    },
+    {
+      "id": "word-indicator",
+      "english": "indicator",
+      "translation": "指示指标；迹象",
+      "example": "This metric is an indicator of service speed.",
+      "exampleTranslation": "这项衡量指标反映了服务速度。"
+    },
+    {
+      "id": "word-benchmark",
+      "english": "benchmark",
+      "translation": "比较基准",
+      "example": "Compare the median delivery time with the benchmark.",
+      "exampleTranslation": "把送货时间的中位数与比较基准进行对照。"
+    },
+    {
+      "id": "word-median",
+      "english": "median",
+      "translation": "中位数；居中的",
+      "example": "Compare the median delivery time with the benchmark.",
+      "exampleTranslation": "把送货时间的中位数与比较基准进行对照。"
+    },
+    {
+      "id": "word-outlier",
+      "english": "outlier",
+      "translation": "离群值；明显偏离的例子",
+      "example": "This parameter helps us identify an outlier.",
+      "exampleTranslation": "这个参数帮助我们识别离群值。"
+    },
+    {
+      "id": "word-parameter",
+      "english": "parameter",
+      "translation": "参数；限定条件",
+      "example": "This parameter helps us identify an outlier.",
+      "exampleTranslation": "这个参数帮助我们识别离群值。"
+    },
+    {
+      "id": "word-questionnaire",
+      "english": "questionnaire",
+      "translation": "调查问卷",
+      "example": "Each respondent completes the same questionnaire. I will read the questionnaire. I am going to read the questionnaire. I plan to read the questionnaire.",
+      "exampleTranslation": "每位受访者填写同一份调查问卷。 我会阅读调查问卷。 我打算阅读调查问卷。 我计划阅读调查问卷。"
+    },
+    {
+      "id": "word-respondent",
+      "english": "respondent",
+      "translation": "受访者；问卷答复者",
+      "example": "Each respondent completes the same questionnaire.",
+      "exampleTranslation": "每位受访者填写同一份调查问卷。"
+    },
+    {
+      "id": "word-census",
+      "english": "census",
+      "translation": "人口普查；全面统计",
+      "example": "A census aims to count everyone, while a poll may use a sample.",
+      "exampleTranslation": "普查旨在统计所有人，而民意调查可能使用样本。"
+    },
+    {
+      "id": "word-poll",
+      "english": "poll",
+      "translation": "民意调查；投票",
+      "example": "A census aims to count everyone, while a poll may use a sample.",
+      "exampleTranslation": "普查旨在统计所有人，而民意调查可能使用样本。"
+    },
+    {
+      "id": "word-forecast",
+      "english": "forecast",
+      "translation": "预测；预测结果",
+      "example": "The forecast uses a correlation found in earlier data. I will check the forecast. I am going to check the forecast. I plan to check the forecast.",
+      "exampleTranslation": "这个预测使用了先前数据中发现的一种相关关系。 我会核对预测结果。 我打算核对预测结果。 我计划核对预测结果。"
+    },
+    {
+      "id": "word-correlation",
+      "english": "correlation",
+      "translation": "相关关系",
+      "example": "The forecast uses a correlation found in earlier data.",
+      "exampleTranslation": "这个预测使用了先前数据中发现的一种相关关系。"
+    },
+    {
+      "id": "word-correlate",
+      "english": "correlate",
+      "translation": "相关；使相互关联",
+      "example": "Two measures may correlate without proving causation.",
+      "exampleTranslation": "两个测量值可能相关，但这并不能证明因果关系。"
+    },
+    {
+      "id": "word-causation",
+      "english": "causation",
+      "translation": "因果关系；致因",
+      "example": "Two measures may correlate without proving causation.",
+      "exampleTranslation": "两个测量值可能相关，但这并不能证明因果关系。"
+    },
+    {
+      "id": "word-causal",
+      "english": "causal",
+      "translation": "因果的",
+      "example": "The hypothesis proposes a causal link that needs testing.",
+      "exampleTranslation": "这个假设提出了一种需要检验的因果联系。"
+    },
+    {
+      "id": "word-hypothesis",
+      "english": "hypothesis",
+      "translation": "假设；待检验的解释",
+      "example": "The hypothesis proposes a causal link that needs testing.",
+      "exampleTranslation": "这个假设提出了一种需要检验的因果联系。"
+    },
+    {
+      "id": "word-assumption",
+      "english": "assumption",
+      "translation": "假定；未经证实的前提",
+      "example": "Do not infer a result from an untested assumption.",
+      "exampleTranslation": "不要根据未经检验的假定推断结果。"
+    },
+    {
+      "id": "word-infer",
+      "english": "infer",
+      "translation": "推断",
+      "example": "Do not infer a result from an untested assumption.",
+      "exampleTranslation": "不要根据未经检验的假定推断结果。"
+    },
+    {
+      "id": "word-inference",
+      "english": "inference",
+      "translation": "推断；推论",
+      "example": "A careful inference may offer a useful insight.",
+      "exampleTranslation": "谨慎的推论可能带来有用的见解。"
+    },
+    {
+      "id": "word-insight",
+      "english": "insight",
+      "translation": "洞察；深入理解",
+      "example": "A careful inference may offer a useful insight.",
+      "exampleTranslation": "谨慎的推论可能带来有用的见解。"
+    },
+    {
+      "id": "word-qualitative",
+      "english": "qualitative",
+      "translation": "定性的；描述性质的",
+      "example": "The report includes qualitative comments and quantitative results. I will read the qualitative comments. I am going to read the qualitative comments. I plan to read the qualitative comments.",
+      "exampleTranslation": "报告包括定性评论和定量结果。 我会阅读定性评论。 我打算阅读定性评论。 我计划阅读定性评论。"
+    },
+    {
+      "id": "word-quantitative",
+      "english": "quantitative",
+      "translation": "定量的；以数量衡量的",
+      "example": "The report includes qualitative comments and quantitative results.",
+      "exampleTranslation": "报告包括定性评论和定量结果。"
+    },
+    {
+      "id": "word-accuracy",
+      "english": "accuracy",
+      "translation": "准确性；接近真实值的程度",
+      "example": "Check both accuracy and precision in the measurements. I will check the accuracy. I am going to check the accuracy. I plan to check the accuracy.",
+      "exampleTranslation": "检查这些测量值的准确性和精确度。 我会检查准确性。 我打算检查准确性。 我计划检查准确性。"
+    },
+    {
+      "id": "word-precision",
+      "english": "precision",
+      "translation": "精确度；测量的一致程度",
+      "example": "Check both accuracy and precision in the measurements.",
+      "exampleTranslation": "检查这些测量值的准确性和精确度。"
+    },
+    {
+      "id": "word-reliability",
+      "english": "reliability",
+      "translation": "可靠性；稳定程度",
+      "example": "The study examines the reliability and validity of the measure.",
+      "exampleTranslation": "这项研究检查这种测量方法的可靠性和有效性。"
+    },
+    {
+      "id": "word-validity",
+      "english": "validity",
+      "translation": "有效性；衡量目标的恰当程度",
+      "example": "The study examines the reliability and validity of the measure.",
+      "exampleTranslation": "这项研究检查这种测量方法的可靠性和有效性。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will check the metric. I will read the statistical report.",
+      "exampleTranslation": "我会核对衡量指标。 我会阅读统计报告。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the statistical report. I will read the questionnaire.",
+      "exampleTranslation": "我会阅读统计报告。 我会阅读调查问卷。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the metric. I will check the forecast.",
+      "exampleTranslation": "我会核对衡量指标。 我会核对预测结果。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-reports-day-1",
+      "title": "词卡 1",
+      "wordIds": [
+        "word-interpret",
+        "word-interpretation",
+        "word-statistic",
+        "word-statistical",
+        "word-metric"
+      ]
+    },
+    {
+      "id": "group-work-reports-day-2",
+      "title": "词卡 2",
+      "wordIds": ["word-indicator", "word-benchmark", "word-median", "word-outlier", "word-parameter"]
+    },
+    {
+      "id": "group-work-reports-day-3",
+      "title": "词卡 3",
+      "wordIds": ["word-questionnaire", "word-respondent", "word-census", "word-poll", "word-forecast"]
+    },
+    {
+      "id": "group-work-reports-day-4",
+      "title": "词卡 4",
+      "wordIds": ["word-correlation", "word-correlate", "word-causation", "word-causal", "word-hypothesis"]
+    },
+    {
+      "id": "group-work-reports-day-5",
+      "title": "词卡 5",
+      "wordIds": ["word-assumption", "word-infer", "word-inference", "word-insight", "word-qualitative"]
+    },
+    {
+      "id": "group-work-reports-day-6",
+      "title": "词卡 6",
+      "wordIds": ["word-quantitative", "word-accuracy", "word-precision", "word-reliability", "word-validity"]
+    },
+    {
+      "id": "group-work-reports-day-7",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会核对衡量指标。",
+        "b": "我会阅读统计报告。"
+      }
+    },
+    {
+      "key": "method",
+      "title": "第 2 项计划",
+      "values": {
+        "a": "我会阅读调查问卷。",
+        "b": "我会核对预测结果。"
+      }
+    },
+    {
+      "key": "followup",
+      "title": "第 3 项计划",
+      "values": {
+        "a": "我会检查准确性。",
+        "b": "我会阅读定性评论。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-reports-day-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reports-day-1"
+    },
+    {
+      "id": "unit-work-reports-day-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reports-day-2"
+    },
+    {
+      "id": "unit-work-reports-day-teach-3",
+      "kind": "teach",
+      "title": "词卡 3",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reports-day-3"
+    },
+    {
+      "id": "unit-work-reports-day-teach-4",
+      "kind": "teach",
+      "title": "词卡 4",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reports-day-4"
+    },
+    {
+      "id": "unit-work-reports-day-teach-5",
+      "kind": "teach",
+      "title": "词卡 5",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reports-day-5"
+    },
+    {
+      "id": "unit-work-reports-day-teach-6",
+      "kind": "teach",
+      "title": "词卡 6",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reports-day-6"
+    },
+    {
+      "id": "unit-work-reports-day-teach-7",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-reports-day-7"
+    },
+    {
+      "id": "unit-work-reports-day-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-interpret", "word-interpretation", "word-questionnaire", "word-respondent"],
+      "speaker": "同事 Jo",
+      "line": "We will interpret the chart and discuss our interpretation.",
+      "lineTranslation": "我们会解释图表，并讨论我们的理解。",
+      "options": [
+        {
+          "id": "unit-work-reports-day-recognize-1-yes",
+          "english": "We will interpret the chart and discuss our interpretation.",
+          "translation": "我们会解释图表，并讨论我们的理解。",
+          "wordIds": ["word-interpret", "word-interpretation"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-reports-day-recognize-1-other",
+          "english": "Each respondent completes the same questionnaire.",
+          "translation": "每位受访者填写同一份调查问卷。",
+          "wordIds": ["word-questionnaire", "word-respondent"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reports-day-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-questionnaire", "word-respondent", "word-assumption", "word-infer"],
+      "speaker": "同事 Jo",
+      "line": "Each respondent completes the same questionnaire.",
+      "lineTranslation": "每位受访者填写同一份调查问卷。",
+      "options": [
+        {
+          "id": "unit-work-reports-day-recognize-2-yes",
+          "english": "Each respondent completes the same questionnaire.",
+          "translation": "每位受访者填写同一份调查问卷。",
+          "wordIds": ["word-questionnaire", "word-respondent"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-reports-day-recognize-2-other",
+          "english": "Do not infer a result from an untested assumption.",
+          "translation": "不要根据未经检验的假定推断结果。",
+          "wordIds": ["word-assumption", "word-infer"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reports-day-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-assumption", "word-infer", "word-interpret", "word-interpretation"],
+      "speaker": "同事 Jo",
+      "line": "Do not infer a result from an untested assumption.",
+      "lineTranslation": "不要根据未经检验的假定推断结果。",
+      "options": [
+        {
+          "id": "unit-work-reports-day-recognize-3-yes",
+          "english": "Do not infer a result from an untested assumption.",
+          "translation": "不要根据未经检验的假定推断结果。",
+          "wordIds": ["word-assumption", "word-infer"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-reports-day-recognize-3-other",
+          "english": "We will interpret the chart and discuss our interpretation.",
+          "translation": "我们会解释图表，并讨论我们的理解。",
+          "wordIds": ["word-interpret", "word-interpretation"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reports-day-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-metric", "word-i"],
+      "tokens": ["check", "the", "metric.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-reports-day-order-plan",
+          "english": "I will check the metric.",
+          "translation": "我会核对衡量指标。",
+          "wordIds": ["word-metric", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will check the metric.",
+            "I am going to check the metric.",
+            "I plan to check the metric."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reports-day-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-metric",
+        "word-statistical",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-reports-day-choose-focus-a",
+          "english": "I will check the metric.",
+          "translation": "我会核对衡量指标。",
+          "wordIds": ["word-metric", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will check the metric.",
+            "I am going to check the metric.",
+            "I plan to check the metric."
+          ]
+        },
+        {
+          "id": "unit-work-reports-day-choose-focus-b",
+          "english": "I will read the statistical report.",
+          "translation": "我会阅读统计报告。",
+          "wordIds": ["word-statistical", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will read the statistical report.",
+            "I am going to read the statistical report.",
+            "I plan to read the statistical report."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reports-day-choose-method",
+      "kind": "choice",
+      "title": "选第 2 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-questionnaire",
+        "word-forecast",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-reports-day-choose-method-a",
+          "english": "I will read the questionnaire.",
+          "translation": "我会阅读调查问卷。",
+          "wordIds": ["word-questionnaire", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "a"
+          },
+          "accepted": [
+            "I will read the questionnaire.",
+            "I am going to read the questionnaire.",
+            "I plan to read the questionnaire."
+          ]
+        },
+        {
+          "id": "unit-work-reports-day-choose-method-b",
+          "english": "I will check the forecast.",
+          "translation": "我会核对预测结果。",
+          "wordIds": ["word-forecast", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "b"
+          },
+          "accepted": [
+            "I will check the forecast.",
+            "I am going to check the forecast.",
+            "I plan to check the forecast."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reports-day-choose-followup",
+      "kind": "choice",
+      "title": "选第 3 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-accuracy",
+        "word-qualitative",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-reports-day-choose-followup-a",
+          "english": "I will check the accuracy.",
+          "translation": "我会检查准确性。",
+          "wordIds": ["word-accuracy", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "a"
+          },
+          "accepted": [
+            "I will check the accuracy.",
+            "I am going to check the accuracy.",
+            "I plan to check the accuracy."
+          ]
+        },
+        {
+          "id": "unit-work-reports-day-choose-followup-b",
+          "english": "I will read the qualitative comments.",
+          "translation": "我会阅读定性评论。",
+          "wordIds": ["word-qualitative", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "b"
+          },
+          "accepted": [
+            "I will read the qualitative comments.",
+            "I am going to read the qualitative comments.",
+            "I plan to read the qualitative comments."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-reports-day-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-metric",
+        "word-statistical",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-reports-day-express-focus-a",
+              "english": "I will check the metric.",
+              "translation": "我会核对衡量指标。",
+              "wordIds": ["word-metric", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the metric.",
+                "I am going to check the metric.",
+                "I plan to check the metric."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-reports-day-express-focus-b",
+              "english": "I will read the statistical report.",
+              "translation": "我会阅读统计报告。",
+              "wordIds": ["word-statistical", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the statistical report.",
+                "I am going to read the statistical report.",
+                "I plan to read the statistical report."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-reports-day-express-method",
+      "kind": "express",
+      "title": "自己说清第 2 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-questionnaire",
+        "word-forecast",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "method": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-reports-day-express-method-a",
+              "english": "I will read the questionnaire.",
+              "translation": "我会阅读调查问卷。",
+              "wordIds": ["word-questionnaire", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the questionnaire.",
+                "I am going to read the questionnaire.",
+                "I plan to read the questionnaire."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "method": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-reports-day-express-method-b",
+              "english": "I will check the forecast.",
+              "translation": "我会核对预测结果。",
+              "wordIds": ["word-forecast", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the forecast.",
+                "I am going to check the forecast.",
+                "I plan to check the forecast."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-reports-day-express-followup",
+      "kind": "express",
+      "title": "自己说清第 3 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-accuracy",
+        "word-qualitative",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "followup": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-reports-day-express-followup-a",
+              "english": "I will check the accuracy.",
+              "translation": "我会检查准确性。",
+              "wordIds": ["word-accuracy", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the accuracy.",
+                "I am going to check the accuracy.",
+                "I plan to check the accuracy."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "followup": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-reports-day-express-followup-b",
+              "english": "I will read the qualitative comments.",
+              "translation": "我会阅读定性评论。",
+              "wordIds": ["word-qualitative", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the qualitative comments.",
+                "I am going to read the qualitative comments.",
+                "I plan to read the qualitative comments."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-reports-day-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-reports-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 243,
+    "theme": "work",
+    "summary": "读数据指标与比较结果；看调查、预测和关系说明；区分判断依据与数据质量"
+  }
+}

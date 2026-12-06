@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-thoughts-and-wishes",
+  "type": "teaching",
+  "title": "表达喜好、希望与想法，分清猜测和疑问",
+  "description": "在虚构花园参观计划里练习 love/hate/enjoy、hope/wish 与 think/guess/wonder；选择一个愿望，再给等待或散步提出自己的建议。",
+  "contextDefaults": { "wish": null, "thought": null },
+  "words": [
+    {
+      "id": "word-love",
+      "english": "love",
+      "translation": "喜爱；爱",
+      "example": "I love the garden.",
+      "exampleTranslation": "我很喜爱这个花园。这是本课人物的喜好。"
+    },
+    {
+      "id": "word-hate",
+      "english": "hate",
+      "translation": "讨厌；憎恶",
+      "example": "I hate loud music.",
+      "exampleTranslation": "我讨厌声音很大的音乐。这是人物明确写出的强烈喜好。"
+    },
+    {
+      "id": "word-enjoy",
+      "english": "enjoy",
+      "translation": "享受；喜欢",
+      "example": "I enjoy walking.",
+      "exampleTranslation": "我喜欢散步。enjoy 后接 walking 这一动作形式。"
+    },
+    {
+      "id": "word-hope",
+      "english": "hope",
+      "translation": "希望（常用于可能发生的事）",
+      "example": "I hope it is sunny tomorrow. I hope tomorrow is sunny. I am hoping for sunny weather tomorrow.",
+      "exampleTranslation": "我希望明天晴朗。hope 表达对未来天气的希望。 我希望明天是晴天。 我希望明天天气晴朗。"
+    },
+    {
+      "id": "word-wish",
+      "english": "wish",
+      "translation": "希望；但愿（常用于愿望或与现实不同的情况）",
+      "example": "I wish I could stay longer. I wish I could spend more time here. I wish I had more time to stay here.",
+      "exampleTranslation": "但愿我能停留更久。本课人物受既定离开时间限制。 但愿我能在这里多待一些时间。 但愿我有更多时间在这里停留。"
+    },
+    {
+      "id": "word-believe",
+      "english": "believe",
+      "translation": "相信；认为",
+      "example": "I believe the garden is open.",
+      "exampleTranslation": "我相信花园开放着。这是人物表达自己的判断。"
+    },
+    {
+      "id": "word-feel",
+      "english": "feel",
+      "translation": "感到；感觉",
+      "example": "I feel calm.",
+      "exampleTranslation": "我感到平静。这里是人物自己的感受。"
+    },
+    {
+      "id": "word-think",
+      "english": "think",
+      "translation": "想；认为",
+      "example": "I think we should wait. In my opinion, we should wait. My view is that we should wait. I think we should walk. In my opinion, we should walk. My view is that we should walk.",
+      "exampleTranslation": "我认为我们应该等。这是人物的建议。 在我看来，我们应该等。 我的看法是，我们应该等。 我认为我们应该散步。 在我看来，我们应该散步。 我的看法是，我们应该散步。"
+    },
+    {
+      "id": "word-guess",
+      "english": "guess",
+      "translation": "猜；猜测",
+      "example": "I guess the walk takes ten minutes.",
+      "exampleTranslation": "我猜这段步行需要十分钟。guess 保留猜测，不是确认时长。"
+    },
+    {
+      "id": "word-wonder",
+      "english": "wonder",
+      "translation": "想知道；纳闷",
+      "example": "I wonder when the garden opens.",
+      "exampleTranslation": "我想知道花园什么时候开放。wonder 保留尚未得到答复的疑问。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I love the garden, but I hate loud music.",
+      "exampleTranslation": "我喜爱花园，但讨厌声音很大的音乐。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "I love the garden, but I hate loud music.",
+      "exampleTranslation": "我喜爱花园，但讨厌声音很大的音乐。"
+    },
+    {
+      "id": "word-loud",
+      "english": "loud",
+      "translation": "响亮的；声音大的",
+      "example": "I love the garden, but I hate loud music.",
+      "exampleTranslation": "我喜爱花园，但讨厌声音很大的音乐。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I enjoy walking. I hope it is sunny tomorrow.",
+      "exampleTranslation": "我喜欢散步。我希望明天晴朗。"
+    },
+    {
+      "id": "word-sunny",
+      "english": "sunny",
+      "translation": "晴朗的",
+      "example": "I enjoy walking. I hope it is sunny tomorrow.",
+      "exampleTranslation": "我喜欢散步。我希望明天晴朗。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "I enjoy walking. I hope it is sunny tomorrow.",
+      "exampleTranslation": "我喜欢散步。我希望明天晴朗。"
+    },
+    {
+      "id": "word-calm",
+      "english": "calm",
+      "translation": "平静的；使平静",
+      "example": "I feel calm. I think we should wait.",
+      "exampleTranslation": "我感到平静。我认为我们应该等。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I feel calm. I think we should wait.",
+      "exampleTranslation": "我感到平静。我认为我们应该等。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "I guess the walk takes ten minutes. I wonder when the garden opens.",
+      "exampleTranslation": "我猜步行需要十分钟。我想知道花园什么时候开放。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "I guess the walk takes ten minutes. I wonder when the garden opens.",
+      "exampleTranslation": "我猜步行需要十分钟。我想知道花园什么时候开放。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "thoughts-and-wishes-group-set-1",
+      "title": "喜好与明天的希望",
+      "wordIds": [
+        "word-love",
+        "word-hate",
+        "word-enjoy",
+        "word-hope",
+        "word-wish",
+        "word-believe",
+        "word-feel"
+      ]
+    },
+    {
+      "id": "thoughts-and-wishes-group-set-2",
+      "title": "但愿、相信和自己的感受",
+      "wordIds": [
+        "word-think",
+        "word-guess",
+        "word-wonder",
+        "word-i",
+        "word-garden",
+        "word-loud",
+        "word-walk"
+      ]
+    },
+    {
+      "id": "thoughts-and-wishes-group-set-3",
+      "title": "想法、猜测与尚未回答的问题",
+      "wordIds": ["word-sunny", "word-tomorrow", "word-calm", "word-wait", "word-ten", "word-minute"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "wish",
+      "title": "选要表达的愿望",
+      "values": { "sunny": "希望明天天气晴朗", "longer": "但愿能停留更久" }
+    },
+    {
+      "key": "thought",
+      "title": "选自己想提出的建议",
+      "values": { "wait": "建议先等待", "walk": "建议去散步" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-thoughts-and-wishes-teach-set-1",
+      "kind": "teach",
+      "title": "喜好与明天的希望",
+      "prompt": "本课虚构人物喜爱花园、讨厌大声音乐、喜欢散步。hope 表达希望明天天气晴朗，不表示已知道天气预报。",
+      "requiresWordIds": [],
+      "groupId": "thoughts-and-wishes-group-set-1"
+    },
+    {
+      "id": "unit-thoughts-and-wishes-teach-set-2",
+      "kind": "teach",
+      "title": "但愿、相信和自己的感受",
+      "prompt": "人物已有固定离开时间，wish 表达但愿能停留更久。believe 是自己的判断，feel 是自己的感受；它们不替代模拟服务回复。",
+      "requiresWordIds": [],
+      "groupId": "thoughts-and-wishes-group-set-2"
+    },
+    {
+      "id": "unit-thoughts-and-wishes-teach-set-3",
+      "kind": "teach",
+      "title": "想法、猜测与尚未回答的问题",
+      "prompt": "think 表达建议，guess 保留猜测，wonder 表示想知道。十分钟的猜测不是已测得时长；问开放时间还没有新答复。完整建议句先在词卡展示。",
+      "requiresWordIds": [],
+      "groupId": "thoughts-and-wishes-group-set-3"
+    },
+    {
+      "id": "unit-thoughts-and-wishes-recognize-love-hate",
+      "kind": "recognize",
+      "title": "分清强烈喜好",
+      "prompt": "角色明确写喜爱花园、讨厌声音很大的音乐。",
+      "requiresWordIds": ["word-i", "word-love", "word-hate", "word-garden", "word-loud"],
+      "speaker": "虚构角色",
+      "line": "I love the garden, but I hate loud music.",
+      "lineTranslation": "我喜爱花园，但讨厌声音很大的音乐。",
+      "options": [
+        {
+          "id": "thoughts-and-wishes-recognize-love-hate-right",
+          "english": "I love the garden, but I hate loud music.",
+          "translation": "我喜爱花园，但讨厌声音很大的音乐。",
+          "wordIds": ["word-i", "word-love", "word-hate", "word-garden", "word-loud"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "thoughts-and-wishes-recognize-love-hate-other",
+          "english": "I hate the garden.",
+          "translation": "我讨厌这个花园。",
+          "wordIds": ["word-i", "word-hate", "word-garden"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-recognize-enjoy-hope",
+      "kind": "recognize",
+      "title": "喜欢活动，又希望明天晴朗",
+      "prompt": "角色喜欢散步，明天天气还只是希望。",
+      "requiresWordIds": [
+        "word-i",
+        "word-enjoy",
+        "word-hope",
+        "word-walk",
+        "word-sunny",
+        "word-tomorrow",
+        "word-wish"
+      ],
+      "speaker": "虚构角色",
+      "line": "I enjoy walking. I hope it is sunny tomorrow.",
+      "lineTranslation": "我喜欢散步。我希望明天晴朗。",
+      "options": [
+        {
+          "id": "thoughts-and-wishes-recognize-enjoy-hope-right",
+          "english": "I enjoy walking. I hope it is sunny tomorrow.",
+          "translation": "我喜欢散步。我希望明天晴朗。",
+          "wordIds": ["word-i", "word-enjoy", "word-hope", "word-walk", "word-sunny", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "thoughts-and-wishes-recognize-enjoy-hope-other",
+          "english": "I wish I could stay longer.",
+          "translation": "但愿我能停留更久。",
+          "wordIds": ["word-i", "word-wish"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-recognize-wish-believe",
+      "kind": "recognize",
+      "title": "但愿能停留与相信已开放",
+      "prompt": "人物受离开时间限制而说但愿，并另外表达对花园开放的判断。",
+      "requiresWordIds": [
+        "word-i",
+        "word-wish",
+        "word-believe",
+        "word-garden",
+        "word-hope",
+        "word-sunny",
+        "word-tomorrow"
+      ],
+      "speaker": "虚构角色",
+      "line": "I wish I could stay longer. I believe the garden is open.",
+      "lineTranslation": "但愿我能停留更久。我相信花园开放着。",
+      "options": [
+        {
+          "id": "thoughts-and-wishes-recognize-wish-believe-right",
+          "english": "I wish I could stay longer. I believe the garden is open.",
+          "translation": "但愿我能停留更久。我相信花园开放着。",
+          "wordIds": ["word-i", "word-wish", "word-believe", "word-garden"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "thoughts-and-wishes-recognize-wish-believe-other",
+          "english": "I hope it is sunny tomorrow.",
+          "translation": "我希望明天晴朗。",
+          "wordIds": ["word-i", "word-hope", "word-sunny", "word-tomorrow"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-recognize-feel-think",
+      "kind": "recognize",
+      "title": "感受与建议分别怎么说",
+      "prompt": "人物自述平静，再提出应该等待的建议。",
+      "requiresWordIds": [
+        "word-i",
+        "word-feel",
+        "word-think",
+        "word-calm",
+        "word-wait",
+        "word-love",
+        "word-garden"
+      ],
+      "speaker": "虚构角色",
+      "line": "I feel calm. I think we should wait.",
+      "lineTranslation": "我感到平静。我认为我们应该等。",
+      "options": [
+        {
+          "id": "thoughts-and-wishes-recognize-feel-think-right",
+          "english": "I feel calm. I think we should wait.",
+          "translation": "我感到平静。我认为我们应该等。",
+          "wordIds": ["word-i", "word-feel", "word-think", "word-calm", "word-wait"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "thoughts-and-wishes-recognize-feel-think-other",
+          "english": "I love the garden.",
+          "translation": "我喜爱花园。",
+          "wordIds": ["word-i", "word-love", "word-garden"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-recognize-guess-wonder",
+      "kind": "recognize",
+      "title": "保留猜测和尚未得到答复",
+      "prompt": "十分钟是人物猜测，开放时间仍是他想知道的事。",
+      "requiresWordIds": [
+        "word-i",
+        "word-guess",
+        "word-wonder",
+        "word-walk",
+        "word-ten",
+        "word-minute",
+        "word-garden",
+        "word-believe"
+      ],
+      "speaker": "虚构角色",
+      "line": "I guess the walk takes ten minutes. I wonder when the garden opens.",
+      "lineTranslation": "我猜步行需要十分钟。我想知道花园什么时候开放。",
+      "options": [
+        {
+          "id": "thoughts-and-wishes-recognize-guess-wonder-right",
+          "english": "I guess the walk takes ten minutes. I wonder when the garden opens.",
+          "translation": "我猜步行需要十分钟。我想知道花园什么时候开放。",
+          "wordIds": [
+            "word-i",
+            "word-guess",
+            "word-wonder",
+            "word-walk",
+            "word-ten",
+            "word-minute",
+            "word-garden"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "thoughts-and-wishes-recognize-guess-wonder-other",
+          "english": "I believe the garden is open.",
+          "translation": "我相信花园开放着。",
+          "wordIds": ["word-i", "word-believe", "word-garden"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-order-hope",
+      "kind": "order",
+      "title": "拼出希望明天天气晴朗",
+      "prompt": "只表达未来希望，不声称已获知预报。",
+      "requiresWordIds": ["word-i", "word-hope", "word-sunny", "word-tomorrow"],
+      "speaker": "你",
+      "tokens": ["I", "hope", "it", "is", "sunny", "tomorrow."],
+      "options": [
+        {
+          "id": "thoughts-and-wishes-order-hope-right",
+          "english": "I hope it is sunny tomorrow.",
+          "translation": "我希望明天晴朗。",
+          "wordIds": ["word-i", "word-hope", "word-sunny", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-choose-wish",
+      "kind": "choice",
+      "title": "选要表达的愿望",
+      "prompt": "可以说希望明天晴朗，或说但愿能停留更久。",
+      "requiresWordIds": ["word-i", "word-hope", "word-sunny", "word-tomorrow", "word-wish"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "thoughts-and-wishes-choose-wish-sunny",
+          "english": "I hope it is sunny tomorrow.",
+          "translation": "我希望明天晴朗。",
+          "wordIds": ["word-i", "word-hope", "word-sunny", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "你选择了希望明天天气晴朗，后面会沿用这个选择。",
+          "effects": { "wish": "sunny" }
+        },
+        {
+          "id": "thoughts-and-wishes-choose-wish-longer",
+          "english": "I wish I could stay longer.",
+          "translation": "但愿我能停留更久。",
+          "wordIds": ["word-i", "word-wish"],
+          "acceptable": true,
+          "feedback": "你选择了但愿能停留更久，后面会沿用这个选择。",
+          "effects": { "wish": "longer" }
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-express-wish",
+      "kind": "express",
+      "title": "把所选愿望说清楚",
+      "prompt": "保留 hope 或 wish 在本次愿望中的具体含义。",
+      "requiresWordIds": ["word-i", "word-hope", "word-sunny", "word-tomorrow", "word-wish"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "wish": "sunny" },
+          "options": [
+            {
+              "id": "thoughts-and-wishes-wish-sunny",
+              "english": "I hope it is sunny tomorrow.",
+              "translation": "我希望明天晴朗。",
+              "wordIds": ["word-i", "word-hope", "word-sunny", "word-tomorrow"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I hope it is sunny tomorrow.",
+                "I hope tomorrow is sunny.",
+                "I am hoping for sunny weather tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "wish": "longer" },
+          "options": [
+            {
+              "id": "thoughts-and-wishes-wish-longer",
+              "english": "I wish I could stay longer.",
+              "translation": "但愿我能停留更久。",
+              "wordIds": ["word-i", "word-wish"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I wish I could stay longer.",
+                "I wish I could spend more time here.",
+                "I wish I had more time to stay here."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-choose-thought",
+      "kind": "choice",
+      "title": "选自己想提出的建议",
+      "prompt": "你可以建议先等，或建议去散步；两者都是个人看法。",
+      "requiresWordIds": ["word-i", "word-think", "word-wait", "word-walk"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "thoughts-and-wishes-choose-thought-wait",
+          "english": "I think we should wait.",
+          "translation": "我认为我们应该等。",
+          "wordIds": ["word-i", "word-think", "word-wait"],
+          "acceptable": true,
+          "feedback": "你选择了建议先等待，后面会沿用这个选择。",
+          "effects": { "thought": "wait" }
+        },
+        {
+          "id": "thoughts-and-wishes-choose-thought-walk",
+          "english": "I think we should walk.",
+          "translation": "我认为我们应该散步。",
+          "wordIds": ["word-i", "word-think", "word-walk"],
+          "acceptable": true,
+          "feedback": "你选择了建议去散步，后面会沿用这个选择。",
+          "effects": { "thought": "walk" }
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-express-thought",
+      "kind": "express",
+      "title": "把建议保留为个人看法",
+      "prompt": "按刚选的建议说一句，不把它写成已经发生的行动。",
+      "requiresWordIds": ["word-i", "word-think", "word-wait", "word-walk"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "thought": "wait" },
+          "options": [
+            {
+              "id": "thoughts-and-wishes-thought-wait",
+              "english": "I think we should wait.",
+              "translation": "我认为我们应该等。",
+              "wordIds": ["word-i", "word-think", "word-wait"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I think we should wait.",
+                "In my opinion, we should wait.",
+                "My view is that we should wait."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "thought": "walk" },
+          "options": [
+            {
+              "id": "thoughts-and-wishes-thought-walk",
+              "english": "I think we should walk.",
+              "translation": "我认为我们应该散步。",
+              "wordIds": ["word-i", "word-think", "word-walk"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I think we should walk.",
+                "In my opinion, we should walk.",
+                "My view is that we should walk."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-thoughts-and-wishes-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "wish": "sunny", "thought": "wait" },
+          "prompt": "这次你希望明天天气晴朗，并提出先等待的个人建议；愿望与建议都不等于已确认的天气或已发生的行动。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "thoughts-and-wishes-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "thoughts-and-wishes-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "wish": "sunny", "thought": "walk" },
+          "prompt": "这次你希望明天天气晴朗，并提出去散步的个人建议；愿望与建议都不等于已确认的天气或已发生的行动。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "thoughts-and-wishes-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "thoughts-and-wishes-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "wish": "longer", "thought": "wait" },
+          "prompt": "这次你说但愿能停留更久，并提出先等待的个人建议；愿望与建议都不等于已确认的天气或已发生的行动。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "thoughts-and-wishes-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "thoughts-and-wishes-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "wish": "longer", "thought": "walk" },
+          "prompt": "这次你说但愿能停留更久，并提出去散步的个人建议；愿望与建议都不等于已确认的天气或已发生的行动。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "thoughts-and-wishes-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "thoughts-and-wishes-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构花园参观计划里练习 love/hate/enjoy、hope/wish 与 think/guess/wonder；选择一个愿望，再给等待或散步提出自己的建议。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 53,
+    "theme": "feelings"
+  }
+}

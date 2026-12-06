@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-precision-request-day",
+  "type": "application",
+  "title": "综合：说物品归属、地图关系与未指定需求",
+  "description": "在虚拟服务点选自己的包或已获许可的朋友包，选两张相同内容或相似不同的地图卡，再请求未指定饮品或某人帮读地图；八种范围均保留。",
+  "contextDefaults": { "bag": null, "maps": null, "request": null },
+  "words": [
+    {
+      "id": "word-not",
+      "english": "not",
+      "translation": "不；没有（构成否定）",
+      "example": "The ticket is not there.",
+      "exampleTranslation": "票不在那里。"
+    },
+    {
+      "id": "word-there",
+      "english": "there",
+      "translation": "那里；there is或there are表示有",
+      "example": "The ticket is not there.",
+      "exampleTranslation": "票不在那里。"
+    },
+    {
+      "id": "word-just",
+      "english": "just",
+      "translation": "刚刚；仅仅；正好",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-still",
+      "english": "still",
+      "translation": "仍然；还",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-own",
+      "english": "own",
+      "translation": "自己的；拥有",
+      "example": "This is my own bag.",
+      "exampleTranslation": "这是我自己的包。"
+    },
+    {
+      "id": "word-same",
+      "english": "same",
+      "translation": "相同的；同一个",
+      "example": "I will use my own bag. We have the same map. Could I have something to drink, please? I am going to use my own bag. My friend and I have the same map. I would like something to drink, please. My own bag is what I will use. We both have the same map. Please give me something to drink. I will use my own bag. We have the same map. Could someone help me with the map, please? I am going to use my own bag. My friend and I have the same map. I need someone to help me with the map. My own bag is what I will use. We both have the same map. Would someone help me with the map, please? I will use my friend's bag. We have the same map. Could I have something to drink, please? I am going to use my friend's bag. My friend and I have the same map. I would like something to drink, please. My friend's bag is what I will use. We both have the same map. Please give me something to drink. I will use my friend's bag. We have the same map. Could someone help me with the map, please? I am going to use my friend's bag. My friend and I have the same map. I need someone to help me with the map. My friend's bag is what I will use. We both have the same map. Would someone help me with the map, please?",
+      "exampleTranslation": "我计划用自己的包。我们两人的地图内容相同。我请求未指定种类的饮品。 我计划用自己的包。我们两人的地图内容相同。我请求未指定种类的饮品。 我计划用自己的包。我们两人的地图内容相同。我请求未指定种类的饮品。 我计划用自己的包。我们两人的地图内容相同。我请求某人帮助读地图。 我计划用自己的包。我们两人的地图内容相同。我请求某人帮助读地图。 我计划用自己的包。我们两人的地图内容相同。我请求某人帮助读地图。 我计划用朋友的包。我们两人的地图内容相同。我请求未指定种类的饮品。 我计划用朋友的包。我们两人的地图内容相同。我请求未指定种类的饮品。 我计划用朋友的包。我们两人的地图内容相同。我请求未指定种类的饮品。 我计划用朋友的包。我们两人的地图内容相同。我请求某人帮助读地图。 我计划用朋友的包。我们两人的地图内容相同。我请求某人帮助读地图。 我计划用朋友的包。我们两人的地图内容相同。我请求某人帮助读地图。"
+    },
+    {
+      "id": "word-similar",
+      "english": "similar",
+      "translation": "相似的；类似的",
+      "example": "I will use my own bag. Our maps are similar. Could I have something to drink, please? I am going to use my own bag. We have similar maps. I would like something to drink, please. My own bag is what I will use. The two maps we have are similar. Please give me something to drink. I will use my own bag. Our maps are similar. Could someone help me with the map, please? I am going to use my own bag. We have similar maps. I need someone to help me with the map. My own bag is what I will use. The two maps we have are similar. Would someone help me with the map, please? I will use my friend's bag. Our maps are similar. Could I have something to drink, please? I am going to use my friend's bag. We have similar maps. I would like something to drink, please. My friend's bag is what I will use. The two maps we have are similar. Please give me something to drink. I will use my friend's bag. Our maps are similar. Could someone help me with the map, please? I am going to use my friend's bag. We have similar maps. I need someone to help me with the map. My friend's bag is what I will use. The two maps we have are similar. Would someone help me with the map, please?",
+      "exampleTranslation": "我计划用自己的包。我们两人的地图相似而不同。我请求未指定种类的饮品。 我计划用自己的包。我们两人的地图相似而不同。我请求未指定种类的饮品。 我计划用自己的包。我们两人的地图相似而不同。我请求未指定种类的饮品。 我计划用自己的包。我们两人的地图相似而不同。我请求某人帮助读地图。 我计划用自己的包。我们两人的地图相似而不同。我请求某人帮助读地图。 我计划用自己的包。我们两人的地图相似而不同。我请求某人帮助读地图。 我计划用朋友的包。我们两人的地图相似而不同。我请求未指定种类的饮品。 我计划用朋友的包。我们两人的地图相似而不同。我请求未指定种类的饮品。 我计划用朋友的包。我们两人的地图相似而不同。我请求未指定种类的饮品。 我计划用朋友的包。我们两人的地图相似而不同。我请求某人帮助读地图。 我计划用朋友的包。我们两人的地图相似而不同。我请求某人帮助读地图。 我计划用朋友的包。我们两人的地图相似而不同。我请求某人帮助读地图。"
+    },
+    {
+      "id": "word-something",
+      "english": "something",
+      "translation": "某事；某物；一些东西",
+      "example": "Could I have something to drink, please?",
+      "exampleTranslation": "可以给我可喝的东西吗？"
+    },
+    {
+      "id": "word-someone",
+      "english": "someone",
+      "translation": "某人；有人",
+      "example": "Could someone help me with the map, please?",
+      "exampleTranslation": "可以请某人帮我读地图吗？"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We have the same map.",
+      "exampleTranslation": "我们有相同内容的地图。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "I will use my friend's bag.",
+      "exampleTranslation": "我会使用朋友的包。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I will use my own bag.",
+      "exampleTranslation": "我会使用自己的包。"
+    },
+    {
+      "id": "word-use",
+      "english": "use",
+      "translation": "使用；利用",
+      "example": "I will use my own bag.",
+      "exampleTranslation": "我会使用自己的包。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "The ticket is not there.",
+      "exampleTranslation": "票不在那里。"
+    },
+    {
+      "id": "word-get",
+      "english": "get",
+      "translation": "得到；取得",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could someone help me with the map, please?",
+      "exampleTranslation": "可以请某人帮我读地图吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "I have just got the map. I am still waiting for the guide.",
+      "exampleTranslation": "我刚拿到地图，仍在等纸质指南。"
+    },
+    {
+      "id": "word-may",
+      "english": "may",
+      "translation": "可以；用于礼貌询问许可",
+      "example": "Yes, you may use my bag.",
+      "exampleTranslation": "是的，你可以用我的包。这是虚拟朋友已给的许可。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "precision-request-day-group-set-1",
+      "title": "归属与位置各有明示卡",
+      "wordIds": [
+        "word-not",
+        "word-there",
+        "word-just",
+        "word-still",
+        "word-own",
+        "word-same",
+        "word-similar",
+        "word-something"
+      ]
+    },
+    {
+      "id": "precision-request-day-group-set-2",
+      "title": "两人的地图关系由照片明示",
+      "wordIds": [
+        "word-someone",
+        "word-i",
+        "word-we",
+        "word-friend",
+        "word-bag",
+        "word-use",
+        "word-map",
+        "word-ticket"
+      ]
+    },
+    {
+      "id": "precision-request-day-group-set-3",
+      "title": "需求保留未指定范围",
+      "wordIds": ["word-get", "word-wait", "word-guide", "word-help", "word-have", "word-may"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "bag",
+      "title": "选使用计划中的包归属",
+      "values": { "own": "计划使用自己的包", "friend": "计划使用朋友的包" }
+    },
+    {
+      "key": "maps",
+      "title": "选持有的地图对照卡",
+      "values": { "same": "两人有相同内容的地图", "similar": "两人有相似而不同的地图" }
+    },
+    {
+      "key": "request",
+      "title": "选本次未指定需求",
+      "values": { "drink": "请求未指定饮品", "help": "请求某人帮助读地图" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-precision-request-day-teach-set-1",
+      "kind": "teach",
+      "title": "归属与位置各有明示卡",
+      "prompt": "位置示意卡画出票在包里，不在指示柜台上。角色卡明确自己有包，朋友也说可以使用他的包。使用哪一个仍是计划，own只说明归属。",
+      "requiresWordIds": [],
+      "groupId": "precision-request-day-group-set-1"
+    },
+    {
+      "id": "unit-precision-request-day-teach-set-2",
+      "kind": "teach",
+      "title": "两人的地图关系由照片明示",
+      "prompt": "你和伙伴各持一张地图。same卡两张内容相同，similar卡两张内容不同但相似；两种卡都可用于本课公园计划。所有人物卡均已刚拿图，还在等纸质指南。",
+      "requiresWordIds": [],
+      "groupId": "precision-request-day-group-set-2"
+    },
+    {
+      "id": "unit-precision-request-day-teach-set-3",
+      "kind": "teach",
+      "title": "需求保留未指定范围",
+      "prompt": "最终可请求something to drink或someone help with the map，未指定饮品或帮助者姓名。归属、地图关系和需求分别选择；本课没有新的给物或帮助完成答复。",
+      "requiresWordIds": [],
+      "groupId": "precision-request-day-group-set-3"
+    },
+    {
+      "id": "unit-precision-request-day-recognize-location",
+      "kind": "recognize",
+      "title": "复习票不在指示位置",
+      "prompt": "固定示意卡的票在包内，不在指示柜台上。",
+      "requiresWordIds": ["word-ticket", "word-not", "word-there"],
+      "speaker": "情境卡",
+      "line": "The ticket is not there.",
+      "lineTranslation": "票不在那里。",
+      "options": [
+        {
+          "id": "precision-request-day-recognize-location-right",
+          "english": "The ticket is not there.",
+          "translation": "票不在那里。",
+          "wordIds": ["word-ticket", "word-not", "word-there"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "precision-request-day-recognize-location-other",
+          "english": "The ticket is there.",
+          "translation": "票在那里。",
+          "wordIds": ["word-ticket", "word-there"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-precision-request-day-recognize-update",
+      "kind": "recognize",
+      "title": "已刚拿图，仍等另一份材料",
+      "prompt": "所有人物卡都有工作人员刚给地图、指南尚未给的明确文字。",
+      "requiresWordIds": [
+        "word-i",
+        "word-just",
+        "word-get",
+        "word-map",
+        "word-still",
+        "word-wait",
+        "word-guide"
+      ],
+      "speaker": "虚拟人物更新卡",
+      "line": "I have just got the map. I am still waiting for the guide.",
+      "lineTranslation": "我刚拿到地图，仍在等纸质指南。",
+      "options": [
+        {
+          "id": "precision-request-day-recognize-update-right",
+          "english": "I have just got the map. I am still waiting for the guide.",
+          "translation": "我刚拿到地图，仍在等纸质指南。",
+          "wordIds": ["word-i", "word-just", "word-get", "word-map", "word-still", "word-wait", "word-guide"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "precision-request-day-recognize-update-other",
+          "english": "I am still waiting for the map.",
+          "translation": "我仍在等地图。",
+          "wordIds": ["word-i", "word-still", "word-wait", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-precision-request-day-choose-bag",
+      "kind": "choice",
+      "title": "选使用计划中的包归属",
+      "prompt": "朋友已明确允许使用他的包，自己也有包；不限定其他包数量。",
+      "requiresWordIds": ["word-i", "word-use", "word-own", "word-bag", "word-friend"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "precision-request-day-choose-bag-own",
+          "english": "I will use my own bag.",
+          "translation": "我会使用自己的包。",
+          "wordIds": ["word-i", "word-use", "word-own", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划使用自己的包，后面会沿用这个选择。",
+          "effects": { "bag": "own" }
+        },
+        {
+          "id": "precision-request-day-choose-bag-friend",
+          "english": "I will use my friend's bag.",
+          "translation": "我会使用朋友的包。",
+          "wordIds": ["word-i", "word-use", "word-friend", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划使用朋友的包，后面会沿用这个选择。",
+          "effects": { "bag": "friend" }
+        }
+      ]
+    },
+    {
+      "id": "unit-precision-request-day-choose-maps",
+      "kind": "choice",
+      "title": "选持有的地图对照卡",
+      "prompt": "两人各有地图，选择相同内容打印件或相似不同的图卡。",
+      "requiresWordIds": ["word-we", "word-same", "word-map", "word-similar"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "precision-request-day-choose-maps-same",
+          "english": "We have the same map.",
+          "translation": "我们有相同内容的地图。",
+          "wordIds": ["word-we", "word-same", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了两人有相同内容的地图，后面会沿用这个选择。",
+          "effects": { "maps": "same" }
+        },
+        {
+          "id": "precision-request-day-choose-maps-similar",
+          "english": "Our maps are similar.",
+          "translation": "我们的地图相似。",
+          "wordIds": ["word-we", "word-map", "word-similar"],
+          "acceptable": true,
+          "feedback": "你选择了两人有相似而不同的地图，后面会沿用这个选择。",
+          "effects": { "maps": "similar" }
+        }
+      ]
+    },
+    {
+      "id": "unit-precision-request-day-choose-request",
+      "kind": "choice",
+      "title": "选本次未指定需求",
+      "prompt": "只选择需求类型，不替未列出的饮品或人名做选择。",
+      "requiresWordIds": ["word-i", "word-have", "word-something", "word-someone", "word-help", "word-map"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "precision-request-day-choose-request-drink",
+          "english": "Could I have something to drink, please?",
+          "translation": "可以给我可喝的东西吗？",
+          "wordIds": ["word-i", "word-have", "word-something"],
+          "acceptable": true,
+          "feedback": "你选择了请求未指定饮品，后面会沿用这个选择。",
+          "effects": { "request": "drink" }
+        },
+        {
+          "id": "precision-request-day-choose-request-help",
+          "english": "Could someone help me with the map, please?",
+          "translation": "可以请某人帮我读地图吗？",
+          "wordIds": ["word-someone", "word-i", "word-help", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了请求某人帮助读地图，后面会沿用这个选择。",
+          "effects": { "request": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-precision-request-day-order-own",
+      "kind": "order",
+      "title": "复习自己的包的归属句型",
+      "prompt": "固定句型不覆盖已经选定的包归属。",
+      "requiresWordIds": ["word-i", "word-own", "word-bag"],
+      "speaker": "你",
+      "tokens": ["This", "is", "my", "own", "bag."],
+      "options": [
+        {
+          "id": "precision-request-day-order-own-right",
+          "english": "This is my own bag.",
+          "translation": "这是我自己的包。",
+          "wordIds": ["word-i", "word-own", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-precision-request-day-express-final",
+      "kind": "express",
+      "title": "把归属、地图关系与请求合起来",
+      "prompt": "保留own或朋友归属、same或similar、something或someone，未指定额外数量、物品或姓名。",
+      "requiresWordIds": [
+        "word-i",
+        "word-use",
+        "word-bag",
+        "word-own",
+        "word-we",
+        "word-map",
+        "word-same",
+        "word-have",
+        "word-something",
+        "word-someone",
+        "word-help",
+        "word-similar",
+        "word-friend"
+      ],
+      "speaker": "虚拟服务点工作人员",
+      "cases": [
+        {
+          "when": { "bag": "own", "maps": "same", "request": "drink" },
+          "options": [
+            {
+              "id": "precision-request-day-final-own-same-drink",
+              "english": "I will use my own bag. We have the same map. Could I have something to drink, please?",
+              "translation": "我计划用自己的包。我们两人的地图内容相同。我请求未指定种类的饮品。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-own",
+                "word-we",
+                "word-map",
+                "word-same",
+                "word-have",
+                "word-something"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my own bag. We have the same map. Could I have something to drink, please?",
+                "I am going to use my own bag. My friend and I have the same map. I would like something to drink, please.",
+                "My own bag is what I will use. We both have the same map. Please give me something to drink."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bag": "own", "maps": "same", "request": "help" },
+          "options": [
+            {
+              "id": "precision-request-day-final-own-same-help",
+              "english": "I will use my own bag. We have the same map. Could someone help me with the map, please?",
+              "translation": "我计划用自己的包。我们两人的地图内容相同。我请求某人帮助读地图。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-own",
+                "word-we",
+                "word-map",
+                "word-same",
+                "word-someone",
+                "word-help"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my own bag. We have the same map. Could someone help me with the map, please?",
+                "I am going to use my own bag. My friend and I have the same map. I need someone to help me with the map.",
+                "My own bag is what I will use. We both have the same map. Would someone help me with the map, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bag": "own", "maps": "similar", "request": "drink" },
+          "options": [
+            {
+              "id": "precision-request-day-final-own-similar-drink",
+              "english": "I will use my own bag. Our maps are similar. Could I have something to drink, please?",
+              "translation": "我计划用自己的包。我们两人的地图相似而不同。我请求未指定种类的饮品。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-own",
+                "word-we",
+                "word-map",
+                "word-similar",
+                "word-have",
+                "word-something"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my own bag. Our maps are similar. Could I have something to drink, please?",
+                "I am going to use my own bag. We have similar maps. I would like something to drink, please.",
+                "My own bag is what I will use. The two maps we have are similar. Please give me something to drink."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bag": "own", "maps": "similar", "request": "help" },
+          "options": [
+            {
+              "id": "precision-request-day-final-own-similar-help",
+              "english": "I will use my own bag. Our maps are similar. Could someone help me with the map, please?",
+              "translation": "我计划用自己的包。我们两人的地图相似而不同。我请求某人帮助读地图。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-own",
+                "word-we",
+                "word-map",
+                "word-similar",
+                "word-someone",
+                "word-help"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my own bag. Our maps are similar. Could someone help me with the map, please?",
+                "I am going to use my own bag. We have similar maps. I need someone to help me with the map.",
+                "My own bag is what I will use. The two maps we have are similar. Would someone help me with the map, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "same", "request": "drink" },
+          "options": [
+            {
+              "id": "precision-request-day-final-friend-same-drink",
+              "english": "I will use my friend's bag. We have the same map. Could I have something to drink, please?",
+              "translation": "我计划用朋友的包。我们两人的地图内容相同。我请求未指定种类的饮品。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-friend",
+                "word-we",
+                "word-map",
+                "word-same",
+                "word-have",
+                "word-something"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my friend's bag. We have the same map. Could I have something to drink, please?",
+                "I am going to use my friend's bag. My friend and I have the same map. I would like something to drink, please.",
+                "My friend's bag is what I will use. We both have the same map. Please give me something to drink."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "same", "request": "help" },
+          "options": [
+            {
+              "id": "precision-request-day-final-friend-same-help",
+              "english": "I will use my friend's bag. We have the same map. Could someone help me with the map, please?",
+              "translation": "我计划用朋友的包。我们两人的地图内容相同。我请求某人帮助读地图。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-friend",
+                "word-we",
+                "word-map",
+                "word-same",
+                "word-someone",
+                "word-help"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my friend's bag. We have the same map. Could someone help me with the map, please?",
+                "I am going to use my friend's bag. My friend and I have the same map. I need someone to help me with the map.",
+                "My friend's bag is what I will use. We both have the same map. Would someone help me with the map, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "similar", "request": "drink" },
+          "options": [
+            {
+              "id": "precision-request-day-final-friend-similar-drink",
+              "english": "I will use my friend's bag. Our maps are similar. Could I have something to drink, please?",
+              "translation": "我计划用朋友的包。我们两人的地图相似而不同。我请求未指定种类的饮品。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-friend",
+                "word-we",
+                "word-map",
+                "word-similar",
+                "word-have",
+                "word-something"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my friend's bag. Our maps are similar. Could I have something to drink, please?",
+                "I am going to use my friend's bag. We have similar maps. I would like something to drink, please.",
+                "My friend's bag is what I will use. The two maps we have are similar. Please give me something to drink."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "similar", "request": "help" },
+          "options": [
+            {
+              "id": "precision-request-day-final-friend-similar-help",
+              "english": "I will use my friend's bag. Our maps are similar. Could someone help me with the map, please?",
+              "translation": "我计划用朋友的包。我们两人的地图相似而不同。我请求某人帮助读地图。",
+              "wordIds": [
+                "word-i",
+                "word-use",
+                "word-bag",
+                "word-friend",
+                "word-we",
+                "word-map",
+                "word-similar",
+                "word-someone",
+                "word-help"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择表达了使用计划、地图关系和未指定需求。",
+              "accepted": [
+                "I will use my friend's bag. Our maps are similar. Could someone help me with the map, please?",
+                "I am going to use my friend's bag. We have similar maps. I need someone to help me with the map.",
+                "My friend's bag is what I will use. The two maps we have are similar. Would someone help me with the map, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "Which bag will you use, how are your maps related, and what would you like?",
+      "lineTranslation": "你会用哪个包，地图有什么关系，你想要什么？",
+      "clarification": {
+        "english": "May I use my friend's bag in this exercise?",
+        "translation": "本练习中我可以用朋友的包吗？",
+        "reply": "Yes. Your friend has said you may use the bag.",
+        "replyTranslation": "可以，朋友已经说过你可以用这个包。"
+      }
+    },
+    {
+      "id": "unit-precision-request-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "bag": "own", "maps": "same", "request": "drink" },
+          "prompt": "这次你计划用自己的包，按卡说明地图内容相同，并请求未指定饮品。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bag": "own", "maps": "same", "request": "help" },
+          "prompt": "这次你计划用自己的包，按卡说明地图内容相同，并请求某人帮助读地图。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bag": "own", "maps": "similar", "request": "drink" },
+          "prompt": "这次你计划用自己的包，按卡说明地图相似而不同，并请求未指定饮品。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bag": "own", "maps": "similar", "request": "help" },
+          "prompt": "这次你计划用自己的包，按卡说明地图相似而不同，并请求某人帮助读地图。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "same", "request": "drink" },
+          "prompt": "这次你计划用已获许可的朋友包，按卡说明地图内容相同，并请求未指定饮品。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "same", "request": "help" },
+          "prompt": "这次你计划用已获许可的朋友包，按卡说明地图内容相同，并请求某人帮助读地图。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "similar", "request": "drink" },
+          "prompt": "这次你计划用已获许可的朋友包，按卡说明地图相似而不同，并请求未指定饮品。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bag": "friend", "maps": "similar", "request": "help" },
+          "prompt": "这次你计划用已获许可的朋友包，按卡说明地图相似而不同，并请求某人帮助读地图。使用与服务均未写成已完成。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "precision-request-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "precision-request-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚拟服务点选自己的包或已获许可的朋友包，选两张相同内容或相似不同的地图卡，再请求未指定饮品或某人帮读地图；八种范围均保留。",
+    "icon": "hello",
+    "minutes": 18,
+    "order": 111,
+    "theme": "communication"
+  }
+}

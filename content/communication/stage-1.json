@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 1,
+  "tracks": [
+    {
+      "id": "communication-renting",
+      "title": "和房东确认入住安排",
+      "context": "你准备入住一套公寓，需要核对宽带费用、报修联系人和号码位置。",
+      "groupTitle": "租房与安顿",
+      "stageNumber": 1,
+      "sourceUnitId": "unit-scenario-renting-day",
+      "turns": [
+        {
+          "id": "communication-renting-turn-1",
+          "goal": "询问宽带是否包含在租金中",
+          "prompt": {
+            "speaker": "房东",
+            "english": "Welcome to the flat. What would you like to check first?",
+            "translation": "欢迎入住公寓。你想先确认什么？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is broadband included in the rent?",
+              "translation": "租金包含宽带吗？",
+              "feedback": "这句符合本轮目标：询问宽带是否包含在租金中。",
+              "response": {
+                "english": "No. Broadband costs twenty pounds a month.",
+                "translation": "不包含。宽带每月二十英镑。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Who should I contact if the heating stops working?",
+              "translation": "暖气不工作时我应该联系谁？",
+              "feedback": "这句是在询问暖气故障的联系人；本轮需要询问宽带是否包含在租金中。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please call the caretaker if the heating stops working. We can discuss repairs later. First, broadband costs twenty pounds a month.",
+                "translation": "暖气不工作时请联系楼宇看管员。 报修可以稍后讨论。先说明一下，宽带每月二十英镑。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I can find her number beside the intercom, right?",
+              "translation": "所以我能在对讲机旁找到她的号码，对吗？",
+              "feedback": "这句是在确认看管员号码的位置；本轮需要询问宽带是否包含在租金中。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the number is beside the intercom. We can discuss repairs later. First, broadband costs twenty pounds a month.",
+                "translation": "对，号码就在对讲机旁边。 报修可以稍后讨论。先说明一下，宽带每月二十英镑。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-renting-turn-2",
+          "goal": "询问暖气故障的联系人",
+          "prompt": {
+            "speaker": "房东",
+            "english": "Broadband is twenty pounds a month. What else would you like to know?",
+            "translation": "宽带每月二十英镑。你还想了解什么？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is broadband included in the rent?",
+              "translation": "租金包含宽带吗？",
+              "feedback": "这句是在询问宽带是否包含在租金中；本轮需要询问暖气故障的联系人。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No. Broadband costs twenty pounds a month. For heating problems, call the caretaker. We can check the number next.",
+                "translation": "不包含。宽带每月二十英镑。 暖气有问题请联系楼宇看管员。接下来可以确认号码。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Who should I contact if the heating stops working?",
+              "translation": "暖气不工作时我应该联系谁？",
+              "feedback": "这句符合本轮目标：询问暖气故障的联系人。",
+              "response": {
+                "english": "Please call the caretaker if the heating stops working.",
+                "translation": "暖气不工作时请联系楼宇看管员。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I can find her number beside the intercom, right?",
+              "translation": "所以我能在对讲机旁找到她的号码，对吗？",
+              "feedback": "这句是在确认看管员号码的位置；本轮需要询问暖气故障的联系人。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the number is beside the intercom. For heating problems, call the caretaker. We can check the number next.",
+                "translation": "对，号码就在对讲机旁边。 暖气有问题请联系楼宇看管员。接下来可以确认号码。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-renting-turn-3",
+          "goal": "确认看管员号码的位置",
+          "prompt": {
+            "speaker": "房东",
+            "english": "The caretaker handles heating problems. Her number is beside the intercom.",
+            "translation": "看管员负责暖气问题。她的号码在对讲机旁边。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is broadband included in the rent?",
+              "translation": "租金包含宽带吗？",
+              "feedback": "这句是在询问宽带是否包含在租金中；本轮需要确认看管员号码的位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No. Broadband costs twenty pounds a month. We have covered the cost and repairs. The number you need is beside the intercom.",
+                "translation": "不包含。宽带每月二十英镑。 我们已经说明费用和报修。你需要的号码就在对讲机旁边。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Who should I contact if the heating stops working?",
+              "translation": "暖气不工作时我应该联系谁？",
+              "feedback": "这句是在询问暖气故障的联系人；本轮需要确认看管员号码的位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please call the caretaker if the heating stops working. We have covered the cost and repairs. The number you need is beside the intercom.",
+                "translation": "暖气不工作时请联系楼宇看管员。 我们已经说明费用和报修。你需要的号码就在对讲机旁边。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I can find her number beside the intercom, right?",
+              "translation": "所以我能在对讲机旁找到她的号码，对吗？",
+              "feedback": "这句符合本轮目标：确认看管员号码的位置。",
+              "response": {
+                "english": "Yes, the number is beside the intercom.",
+                "translation": "对，号码就在对讲机旁边。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-laundry",
+      "title": "在洗衣店确认洗被子的步骤",
+      "context": "你要单独洗一床厚被子，并确认机器、洗涤剂用量和漂洗步骤。",
+      "groupTitle": "洗衣与家务",
+      "stageNumber": 1,
+      "sourceUnitId": "unit-scenario-laundry-day",
+      "turns": [
+        {
+          "id": "communication-laundry-turn-1",
+          "goal": "询问厚被子应该用哪台机器",
+          "prompt": {
+            "speaker": "店员",
+            "english": "Hello. What are you washing today?",
+            "translation": "你好。今天要洗什么？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "How much detergent should I use?",
+              "translation": "应该用多少洗涤剂？",
+              "feedback": "这句是在询问洗涤剂用量；本轮需要询问厚被子应该用哪台机器。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use one capful of detergent. Before detergent and rinsing, choose the large machine for the duvet.",
+                "translation": "用一瓶盖洗涤剂。 使用洗涤剂和漂洗之前，先为被子选择大洗衣机。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which machine should I use for this duvet?",
+              "translation": "这床厚被子应该用哪台机器？",
+              "feedback": "这句符合本轮目标：询问厚被子应该用哪台机器。",
+              "response": {
+                "english": "Use the large machine and wash the duvet on its own.",
+                "translation": "用大洗衣机，并单独洗这床被子。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should choose an extra rinse after the wash?",
+              "translation": "所以洗完后我应该选择额外漂洗吗？",
+              "feedback": "这句是在确认洗完后额外漂洗；本轮需要询问厚被子应该用哪台机器。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, an extra rinse will remove the remaining detergent. Before detergent and rinsing, choose the large machine for the duvet.",
+                "translation": "对，额外漂洗可以去掉残留洗涤剂。 使用洗涤剂和漂洗之前，先为被子选择大洗衣机。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-laundry-turn-2",
+          "goal": "询问洗涤剂用量",
+          "prompt": {
+            "speaker": "店员",
+            "english": "The large machine is ready. Do you need help with the detergent?",
+            "translation": "大洗衣机准备好了。需要我说明洗涤剂怎么用吗？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which machine should I use for this duvet?",
+              "translation": "这床厚被子应该用哪台机器？",
+              "feedback": "这句是在询问厚被子应该用哪台机器；本轮需要询问洗涤剂用量。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the large machine and wash the duvet on its own. You have the right machine. For detergent, use one capful.",
+                "translation": "用大洗衣机，并单独洗这床被子。 机器选好了。洗涤剂用一瓶盖。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should choose an extra rinse after the wash?",
+              "translation": "所以洗完后我应该选择额外漂洗吗？",
+              "feedback": "这句是在确认洗完后额外漂洗；本轮需要询问洗涤剂用量。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, an extra rinse will remove the remaining detergent. You have the right machine. For detergent, use one capful.",
+                "translation": "对，额外漂洗可以去掉残留洗涤剂。 机器选好了。洗涤剂用一瓶盖。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How much detergent should I use?",
+              "translation": "应该用多少洗涤剂？",
+              "feedback": "这句符合本轮目标：询问洗涤剂用量。",
+              "response": { "english": "Use one capful of detergent.", "translation": "用一瓶盖洗涤剂。" }
+            }
+          ]
+        },
+        {
+          "id": "communication-laundry-turn-3",
+          "goal": "确认洗完后额外漂洗",
+          "prompt": {
+            "speaker": "店员",
+            "english": "Use one capful. Choose an extra rinse after the wash.",
+            "translation": "用一瓶盖。洗完后选择额外漂洗。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "So I should choose an extra rinse after the wash?",
+              "translation": "所以洗完后我应该选择额外漂洗吗？",
+              "feedback": "这句符合本轮目标：确认洗完后额外漂洗。",
+              "response": {
+                "english": "Yes, an extra rinse will remove the remaining detergent.",
+                "translation": "对，额外漂洗可以去掉残留洗涤剂。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which machine should I use for this duvet?",
+              "translation": "这床厚被子应该用哪台机器？",
+              "feedback": "这句是在询问厚被子应该用哪台机器；本轮需要确认洗完后额外漂洗。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the large machine and wash the duvet on its own. The machine and detergent are sorted. Please choose an extra rinse after the wash.",
+                "translation": "用大洗衣机，并单独洗这床被子。 机器和洗涤剂已经确认。洗完后请选择额外漂洗。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How much detergent should I use?",
+              "translation": "应该用多少洗涤剂？",
+              "feedback": "这句是在询问洗涤剂用量；本轮需要确认洗完后额外漂洗。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use one capful of detergent. The machine and detergent are sorted. Please choose an extra rinse after the wash.",
+                "translation": "用一瓶盖洗涤剂。 机器和洗涤剂已经确认。洗完后请选择额外漂洗。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-home",
+      "title": "电话安排房屋维修",
+      "context": "厨房水槽下方漏水；你只能周四下午在家，想确认维修前的安排。",
+      "groupTitle": "家电与房屋报修",
+      "stageNumber": 1,
+      "sourceUnitId": "unit-scenario-home-day",
+      "turns": [
+        {
+          "id": "communication-home-turn-1",
+          "goal": "说明漏水位置",
+          "prompt": {
+            "speaker": "维修人员",
+            "english": "Repair service. Where is the problem?",
+            "translation": "维修服务。问题在哪里？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I will be home on Thursday afternoon.",
+              "translation": "我周四下午会在家。",
+              "feedback": "这句是在说明周四下午可以在家；本轮需要说明漏水位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thursday afternoon works. We will arrange the visit then. We can arrange a visit, but first I need the location: under the kitchen sink.",
+                "translation": "周四下午可以。我们安排那个时间上门。 我们可以安排上门，但先需要确认位置：厨房水槽下方。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please call me before you arrive.",
+              "translation": "请在到达前给我打电话。",
+              "feedback": "这句是在确认维修人员到达前会来电；本轮需要说明漏水位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. We will call you before we arrive. We can arrange a visit, but first I need the location: under the kitchen sink.",
+                "translation": "当然。我们到达前会给你打电话。 我们可以安排上门，但先需要确认位置：厨房水槽下方。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Water is leaking under the kitchen sink.",
+              "translation": "厨房水槽下方正在漏水。",
+              "feedback": "这句符合本轮目标：说明漏水位置。",
+              "response": {
+                "english": "I understand. The leak is under the kitchen sink.",
+                "translation": "明白了。漏水在厨房水槽下方。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-home-turn-2",
+          "goal": "说明周四下午可以在家",
+          "prompt": {
+            "speaker": "维修人员",
+            "english": "We can send someone on Thursday. When will you be home?",
+            "translation": "我们可以周四派人去。你什么时候在家？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I will be home on Thursday afternoon.",
+              "translation": "我周四下午会在家。",
+              "feedback": "这句符合本轮目标：说明周四下午可以在家。",
+              "response": {
+                "english": "Thursday afternoon works. We will arrange the visit then.",
+                "translation": "周四下午可以。我们安排那个时间上门。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Water is leaking under the kitchen sink.",
+              "translation": "厨房水槽下方正在漏水。",
+              "feedback": "这句是在说明漏水位置；本轮需要说明周四下午可以在家。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. The leak is under the kitchen sink. The leak is noted. To book the visit, I need Thursday afternoon confirmed.",
+                "translation": "明白了。漏水在厨房水槽下方。 漏水情况已记下。预约上门还需要确认周四下午。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Please call me before you arrive.",
+              "translation": "请在到达前给我打电话。",
+              "feedback": "这句是在确认维修人员到达前会来电；本轮需要说明周四下午可以在家。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. We will call you before we arrive. The leak is noted. To book the visit, I need Thursday afternoon confirmed.",
+                "translation": "当然。我们到达前会给你打电话。 漏水情况已记下。预约上门还需要确认周四下午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-home-turn-3",
+          "goal": "确认维修人员到达前会来电",
+          "prompt": {
+            "speaker": "维修人员",
+            "english": "The visit is on Thursday afternoon. We will call before arriving.",
+            "translation": "上门时间是周四下午。我们到达前会打电话。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Water is leaking under the kitchen sink.",
+              "translation": "厨房水槽下方正在漏水。",
+              "feedback": "这句是在说明漏水位置；本轮需要确认维修人员到达前会来电。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. The leak is under the kitchen sink. The location and afternoon visit are confirmed. We will call before arriving.",
+                "translation": "明白了。漏水在厨房水槽下方。 位置和下午上门已确认。我们到达前会来电。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please call me before you arrive.",
+              "translation": "请在到达前给我打电话。",
+              "feedback": "这句符合本轮目标：确认维修人员到达前会来电。",
+              "response": {
+                "english": "Of course. We will call you before we arrive.",
+                "translation": "当然。我们到达前会给你打电话。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will be home on Thursday afternoon.",
+              "translation": "我周四下午会在家。",
+              "feedback": "这句是在说明周四下午可以在家；本轮需要确认维修人员到达前会来电。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thursday afternoon works. We will arrange the visit then. The location and afternoon visit are confirmed. We will call before arriving.",
+                "translation": "周四下午可以。我们安排那个时间上门。 位置和下午上门已确认。我们到达前会来电。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-road",
+      "title": "在路边说明位置并等候援助",
+      "context": "车辆无法启动，你在北路加油站旁，要确认拖车时间和安全等候处。",
+      "groupTitle": "车辆与道路求助",
+      "stageNumber": 1,
+      "sourceUnitId": "unit-scenario-road-day",
+      "turns": [
+        {
+          "id": "communication-road-turn-1",
+          "goal": "说明车辆问题和当前位置",
+          "prompt": {
+            "speaker": "救援接线员",
+            "english": "Roadside assistance. What has happened, and where are you?",
+            "translation": "道路救援。发生了什么？你在哪里？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "My car will not start. I am beside the petrol station on North Road.",
+              "translation": "我的车启动不了。我在北路加油站旁边。",
+              "feedback": "这句符合本轮目标：说明车辆问题和当前位置。",
+              "response": {
+                "english": "I have your location: the petrol station on North Road.",
+                "translation": "我记下了位置：北路加油站。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How long will the tow truck take?",
+              "translation": "拖车多久能到？",
+              "feedback": "这句是在询问拖车多久能到；本轮需要说明车辆问题和当前位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It should arrive in about thirty minutes. We will discuss waiting time next. First, I have the car beside the petrol station on North Road.",
+                "translation": "预计大约三十分钟到。 接下来说明等候时间。先确认车辆在北路加油站旁。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will wait inside the petrol station.",
+              "translation": "我会在加油站里面等候。",
+              "feedback": "这句是在确认在加油站内安全等候；本轮需要说明车辆问题和当前位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Good. Stay inside while you wait for the truck. We will discuss waiting time next. First, I have the car beside the petrol station on North Road.",
+                "translation": "好的。等拖车时请待在里面。 接下来说明等候时间。先确认车辆在北路加油站旁。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-road-turn-2",
+          "goal": "询问拖车多久能到",
+          "prompt": {
+            "speaker": "救援接线员",
+            "english": "We will send a tow truck to North Road.",
+            "translation": "我们会派拖车去北路。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "My car will not start. I am beside the petrol station on North Road.",
+              "translation": "我的车启动不了。我在北路加油站旁边。",
+              "feedback": "这句是在说明车辆问题和当前位置；本轮需要询问拖车多久能到。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I have your location: the petrol station on North Road. Your location is recorded. The tow truck should take about thirty minutes.",
+                "translation": "我记下了位置：北路加油站。 你的位置已记下。拖车预计需要三十分钟左右。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How long will the tow truck take?",
+              "translation": "拖车多久能到？",
+              "feedback": "这句符合本轮目标：询问拖车多久能到。",
+              "response": {
+                "english": "It should arrive in about thirty minutes.",
+                "translation": "预计大约三十分钟到。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will wait inside the petrol station.",
+              "translation": "我会在加油站里面等候。",
+              "feedback": "这句是在确认在加油站内安全等候；本轮需要询问拖车多久能到。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Good. Stay inside while you wait for the truck. Your location is recorded. The tow truck should take about thirty minutes.",
+                "translation": "好的。等拖车时请待在里面。 你的位置已记下。拖车预计需要三十分钟左右。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-road-turn-3",
+          "goal": "确认在加油站内安全等候",
+          "prompt": {
+            "speaker": "救援接线员",
+            "english": "The truck should arrive in thirty minutes. Please wait inside the petrol station.",
+            "translation": "拖车预计三十分钟到。请在加油站里面等候。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "My car will not start. I am beside the petrol station on North Road.",
+              "translation": "我的车启动不了。我在北路加油站旁边。",
+              "feedback": "这句是在说明车辆问题和当前位置；本轮需要确认在加油站内安全等候。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I have your location: the petrol station on North Road. The car location and thirty-minute estimate are clear. Please wait inside the petrol station.",
+                "translation": "我记下了位置：北路加油站。 车辆位置和三十分钟的预计时间已明确。请在加油站里面等。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How long will the tow truck take?",
+              "translation": "拖车多久能到？",
+              "feedback": "这句是在询问拖车多久能到；本轮需要确认在加油站内安全等候。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It should arrive in about thirty minutes. The car location and thirty-minute estimate are clear. Please wait inside the petrol station.",
+                "translation": "预计大约三十分钟到。 车辆位置和三十分钟的预计时间已明确。请在加油站里面等。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will wait inside the petrol station.",
+              "translation": "我会在加油站里面等候。",
+              "feedback": "这句符合本轮目标：确认在加油站内安全等候。",
+              "response": {
+                "english": "Good. Stay inside while you wait for the truck.",
+                "translation": "好的。等拖车时请待在里面。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

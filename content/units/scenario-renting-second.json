@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-renting-second",
+  "type": "teaching",
+  "title": "核对租赁与转租条件",
+  "description": "核对租赁与转租条件，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-occupancy",
+      "english": "occupancy",
+      "translation": "入住；占用",
+      "example": "The room is ready for occupancy.",
+      "exampleTranslation": "这个房间已经可以入住。"
+    },
+    {
+      "id": "word-roommate",
+      "english": "roommate",
+      "translation": "室友",
+      "example": "My roommate works from home.",
+      "exampleTranslation": "我的室友在家办公。"
+    },
+    {
+      "id": "word-sublet",
+      "english": "sublet",
+      "translation": "转租",
+      "example": "You need permission to sublet the apartment. I will ask for permission to sublet. I am going to ask for permission to sublet. I plan to ask for permission to sublet.",
+      "exampleTranslation": "转租这套公寓需要获得许可。 我会询问转租许可。 我打算询问转租许可。 我计划询问转租许可。"
+    },
+    {
+      "id": "word-eviction",
+      "english": "eviction",
+      "translation": "驱逐租客；收回租住房屋",
+      "example": "The letter mentions a possible eviction.",
+      "exampleTranslation": "这封信提到了可能收回租住房屋的情况。"
+    },
+    {
+      "id": "word-arrears",
+      "english": "arrears",
+      "translation": "逾期未付款；欠款",
+      "example": "The notice lists the rent arrears.",
+      "exampleTranslation": "通知列出了拖欠的房租。"
+    },
+    {
+      "id": "word-refundable",
+      "english": "refundable",
+      "translation": "可以退还的",
+      "example": "The deposit is refundable under this agreement. I will check whether the deposit is refundable. I am going to check whether the deposit is refundable. I plan to check whether the deposit is refundable.",
+      "exampleTranslation": "按照这份协议，押金可以退还。 我会核对押金是否可以退还。 我打算核对押金是否可以退还。 我计划核对押金是否可以退还。"
+    },
+    {
+      "id": "word-leasehold",
+      "english": "leasehold",
+      "translation": "租赁产权；租赁持有权",
+      "example": "This flat is sold as a leasehold property.",
+      "exampleTranslation": "这套公寓出售的是租赁产权。"
+    },
+    {
+      "id": "word-rental",
+      "english": "rental",
+      "translation": "租赁的；租赁",
+      "example": "The rental agreement lists the fees.",
+      "exampleTranslation": "租赁协议列明了费用。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-renting-second-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-occupancy",
+        "word-roommate",
+        "word-sublet",
+        "word-eviction",
+        "word-arrears",
+        "word-refundable",
+        "word-leasehold",
+        "word-rental"
+      ]
+    },
+    {
+      "id": "group-scenario-renting-second-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会核对押金是否可以退还。", "b": "我会询问转租许可。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-renting-second-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-renting-second-1"
+    },
+    {
+      "id": "unit-scenario-renting-second-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-renting-second-expressions"
+    },
+    {
+      "id": "unit-scenario-renting-second-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 occupancy 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The room is ready for occupancy.",
+      "lineTranslation": "这个房间已经可以入住。",
+      "requiresWordIds": ["word-occupancy", "word-roommate"],
+      "options": [
+        {
+          "id": "unit-scenario-renting-second-recognize-1-target",
+          "english": "occupancy",
+          "translation": "入住；占用",
+          "wordIds": ["word-occupancy"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-renting-second-recognize-1-other",
+          "english": "roommate",
+          "translation": "室友",
+          "wordIds": ["word-roommate"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-renting-second-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 sublet 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "You need permission to sublet the apartment.",
+      "lineTranslation": "转租这套公寓需要获得许可。",
+      "requiresWordIds": ["word-sublet", "word-eviction"],
+      "options": [
+        {
+          "id": "unit-scenario-renting-second-recognize-2-target",
+          "english": "sublet",
+          "translation": "转租",
+          "wordIds": ["word-sublet"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-renting-second-recognize-2-other",
+          "english": "eviction",
+          "translation": "驱逐租客；收回租住房屋",
+          "wordIds": ["word-eviction"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-renting-second-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 arrears 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The notice lists the rent arrears.",
+      "lineTranslation": "通知列出了拖欠的房租。",
+      "requiresWordIds": ["word-arrears", "word-refundable"],
+      "options": [
+        {
+          "id": "unit-scenario-renting-second-recognize-3-target",
+          "english": "arrears",
+          "translation": "逾期未付款；欠款",
+          "wordIds": ["word-arrears"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-renting-second-recognize-3-other",
+          "english": "refundable",
+          "translation": "可以退还的",
+          "wordIds": ["word-refundable"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-renting-second-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 leasehold 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "This flat is sold as a leasehold property.",
+      "lineTranslation": "这套公寓出售的是租赁产权。",
+      "requiresWordIds": ["word-leasehold", "word-rental"],
+      "options": [
+        {
+          "id": "unit-scenario-renting-second-recognize-4-target",
+          "english": "leasehold",
+          "translation": "租赁产权；租赁持有权",
+          "wordIds": ["word-leasehold"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-renting-second-recognize-4-other",
+          "english": "rental",
+          "translation": "租赁的；租赁",
+          "wordIds": ["word-rental"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-renting-second-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会核对押金是否可以退还。",
+      "requiresWordIds": ["word-refundable", "word-i"],
+      "tokens": ["I", "will", "check", "whether", "the", "deposit", "is", "refundable."],
+      "options": [
+        {
+          "id": "unit-scenario-renting-second-order-plan",
+          "english": "I will check whether the deposit is refundable.",
+          "translation": "我会核对押金是否可以退还。",
+          "wordIds": ["word-refundable", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check whether the deposit is refundable.",
+            "I am going to check whether the deposit is refundable.",
+            "I plan to check whether the deposit is refundable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-renting-second-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-refundable",
+        "word-sublet",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-renting-second-choose-choice1-a",
+          "english": "I will check whether the deposit is refundable.",
+          "translation": "我会核对押金是否可以退还。",
+          "wordIds": ["word-refundable", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check whether the deposit is refundable.",
+            "I am going to check whether the deposit is refundable.",
+            "I plan to check whether the deposit is refundable."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-renting-second-choose-choice1-b",
+          "english": "I will ask for permission to sublet.",
+          "translation": "我会询问转租许可。",
+          "wordIds": ["word-sublet", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for permission to sublet.",
+            "I am going to ask for permission to sublet.",
+            "I plan to ask for permission to sublet."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-renting-second-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-refundable",
+        "word-sublet",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-renting-second-express-choice1-a",
+              "english": "I will check whether the deposit is refundable.",
+              "translation": "我会核对押金是否可以退还。",
+              "wordIds": ["word-refundable", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check whether the deposit is refundable.",
+                "I am going to check whether the deposit is refundable.",
+                "I plan to check whether the deposit is refundable."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-renting-second-express-choice1-b",
+              "english": "I will ask for permission to sublet.",
+              "translation": "我会询问转租许可。",
+              "wordIds": ["word-sublet", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask for permission to sublet.",
+                "I am going to ask for permission to sublet.",
+                "I plan to ask for permission to sublet."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-renting-second-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-renting-second-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": { "order": 269, "theme": "home", "summary": "2500词进阶场景 · 租房与安顿", "minutes": 10 }
+}

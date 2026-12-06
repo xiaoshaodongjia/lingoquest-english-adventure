@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-leisure-day",
+  "type": "application",
+  "title": "书影音与音乐活动：综合应用",
+  "description": "在书影音与音乐活动的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-podcast",
+      "english": "podcast",
+      "translation": "播客",
+      "example": "I listen to a podcast on the train. I will listen to a podcast. I am going to listen to a podcast. I plan to listen to a podcast.",
+      "exampleTranslation": "我在火车上听播客。 我会听播客。 我打算听播客。 我计划听播客。"
+    },
+    {
+      "id": "word-documentary",
+      "english": "documentary",
+      "translation": "纪录片",
+      "example": "The documentary is about wildlife.",
+      "exampleTranslation": "这部纪录片讲的是野生动植物。"
+    },
+    {
+      "id": "word-comedy",
+      "english": "comedy",
+      "translation": "喜剧",
+      "example": "We watched a comedy last night.",
+      "exampleTranslation": "我们昨晚看了一部喜剧。"
+    },
+    {
+      "id": "word-thriller",
+      "english": "thriller",
+      "translation": "惊悚作品；惊悚片",
+      "example": "This thriller is about a missing passenger.",
+      "exampleTranslation": "这部惊悚片讲的是一名失踪的乘客。"
+    },
+    {
+      "id": "word-novel",
+      "english": "novel",
+      "translation": "小说；新颖的",
+      "example": "I borrowed a novel from the library. I will borrow a novel. I am going to borrow a novel. I plan to borrow a novel.",
+      "exampleTranslation": "我从图书馆借了一本小说。 我会借一本小说。 我打算借一本小说。 我计划借一本小说。"
+    },
+    {
+      "id": "word-fiction",
+      "english": "fiction",
+      "translation": "虚构作品；小说类文学",
+      "example": "The library has a large fiction section.",
+      "exampleTranslation": "图书馆有一个很大的小说类文学区。"
+    },
+    {
+      "id": "word-nonfiction",
+      "english": "nonfiction",
+      "translation": "非虚构作品",
+      "example": "This book is in the nonfiction section.",
+      "exampleTranslation": "这本书在非虚构作品区。"
+    },
+    {
+      "id": "word-poetry",
+      "english": "poetry",
+      "translation": "诗歌；诗作",
+      "example": "She enjoys reading poetry.",
+      "exampleTranslation": "她喜欢读诗。"
+    },
+    {
+      "id": "word-poet",
+      "english": "poet",
+      "translation": "诗人",
+      "example": "The poet will read at the festival.",
+      "exampleTranslation": "这位诗人会在节庆活动上朗诵。"
+    },
+    {
+      "id": "word-author",
+      "english": "author",
+      "translation": "作者",
+      "example": "Who is the author of this novel?",
+      "exampleTranslation": "这本小说的作者是谁？"
+    },
+    {
+      "id": "word-audience",
+      "english": "audience",
+      "translation": "观众；听众；读者",
+      "example": "The audience waited for the concert to begin.",
+      "exampleTranslation": "观众等待音乐会开始。"
+    },
+    {
+      "id": "word-episode",
+      "english": "episode",
+      "translation": "一集；一段经历",
+      "example": "The next episode is available on Friday.",
+      "exampleTranslation": "下一集星期五可以观看。"
+    },
+    {
+      "id": "word-series",
+      "english": "series",
+      "translation": "系列；连续节目",
+      "example": "This series has six episodes.",
+      "exampleTranslation": "这个系列节目有六集。"
+    },
+    {
+      "id": "word-sequel",
+      "english": "sequel",
+      "translation": "续集；后续",
+      "example": "The film has a sequel.",
+      "exampleTranslation": "这部电影有一部续集。"
+    },
+    {
+      "id": "word-trailer",
+      "english": "trailer",
+      "translation": "预告片；拖车",
+      "example": "We watched the trailer before choosing the film. I will watch the trailer. I am going to watch the trailer. I plan to watch the trailer.",
+      "exampleTranslation": "我们选电影之前看了预告片。 我会看预告片。 我打算看预告片。 我计划看预告片。"
+    },
+    {
+      "id": "word-subtitle",
+      "english": "subtitle",
+      "translation": "字幕；副标题",
+      "example": "I could not read the subtitle on the screen. I will read the subtitle. I am going to read the subtitle. I plan to read the subtitle.",
+      "exampleTranslation": "我看不清屏幕上的字幕。 我会读字幕。 我打算读字幕。 我计划读字幕。"
+    },
+    {
+      "id": "word-playlist",
+      "english": "playlist",
+      "translation": "播放列表",
+      "example": "I added the song to my playlist. I will make a playlist. I am going to make a playlist. I plan to make a playlist.",
+      "exampleTranslation": "我把这首歌加入了播放列表。 我会制作播放列表。 我打算制作播放列表。 我计划制作播放列表。"
+    },
+    {
+      "id": "word-membership",
+      "english": "membership",
+      "translation": "会员资格；成员身份",
+      "example": "The museum offers annual membership.",
+      "exampleTranslation": "博物馆提供年度会员资格。"
+    },
+    {
+      "id": "word-acoustic",
+      "english": "acoustic",
+      "translation": "原声的；声音的",
+      "example": "The concert includes an acoustic guitar.",
+      "exampleTranslation": "音乐会上会使用一把原声吉他。"
+    },
+    {
+      "id": "word-orchestra",
+      "english": "orchestra",
+      "translation": "管弦乐队",
+      "example": "The orchestra is preparing for the concert. I will listen to the orchestra. I am going to listen to the orchestra. I plan to listen to the orchestra.",
+      "exampleTranslation": "管弦乐队正在为音乐会做准备。 我会听管弦乐队演奏。 我打算听管弦乐队演奏。 我计划听管弦乐队演奏。"
+    },
+    {
+      "id": "word-violin",
+      "english": "violin",
+      "translation": "小提琴",
+      "example": "She plays the violin in the orchestra.",
+      "exampleTranslation": "她在管弦乐队中拉小提琴。"
+    },
+    {
+      "id": "word-cello",
+      "english": "cello",
+      "translation": "大提琴",
+      "example": "The cello has a deep sound.",
+      "exampleTranslation": "大提琴的声音低沉。"
+    },
+    {
+      "id": "word-flute",
+      "english": "flute",
+      "translation": "长笛",
+      "example": "I would like to learn the flute.",
+      "exampleTranslation": "我想学长笛。"
+    },
+    {
+      "id": "word-melody",
+      "english": "melody",
+      "translation": "旋律",
+      "example": "I remember the melody of that song.",
+      "exampleTranslation": "我记得那首歌的旋律。"
+    },
+    {
+      "id": "word-rhythm",
+      "english": "rhythm",
+      "translation": "节奏",
+      "example": "The drum sets the rhythm.",
+      "exampleTranslation": "鼓确定了节奏。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-leisure-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-podcast",
+        "word-documentary",
+        "word-comedy",
+        "word-thriller",
+        "word-novel",
+        "word-fiction",
+        "word-nonfiction",
+        "word-poetry"
+      ]
+    },
+    {
+      "id": "group-scenario-leisure-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-poet",
+        "word-author",
+        "word-audience",
+        "word-episode",
+        "word-series",
+        "word-sequel",
+        "word-trailer",
+        "word-subtitle"
+      ]
+    },
+    {
+      "id": "group-scenario-leisure-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-playlist",
+        "word-membership",
+        "word-acoustic",
+        "word-orchestra",
+        "word-violin",
+        "word-cello",
+        "word-flute",
+        "word-melody"
+      ]
+    },
+    { "id": "group-scenario-leisure-day-4", "title": "回看本场景词句 4", "wordIds": ["word-rhythm"] },
+    {
+      "id": "group-scenario-leisure-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会听播客。", "b": "我会借一本小说。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会看预告片。", "b": "我会读字幕。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会制作播放列表。", "b": "我会听管弦乐队演奏。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-leisure-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-leisure-day-1"
+    },
+    {
+      "id": "unit-scenario-leisure-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-leisure-day-2"
+    },
+    {
+      "id": "unit-scenario-leisure-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-leisure-day-3"
+    },
+    {
+      "id": "unit-scenario-leisure-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-leisure-day-4"
+    },
+    {
+      "id": "unit-scenario-leisure-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-leisure-day-expressions"
+    },
+    {
+      "id": "unit-scenario-leisure-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 podcast 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I listen to a podcast on the train.",
+      "lineTranslation": "我在火车上听播客。",
+      "requiresWordIds": ["word-podcast", "word-documentary"],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-recognize-1-target",
+          "english": "podcast",
+          "translation": "播客",
+          "wordIds": ["word-podcast"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-leisure-day-recognize-1-other",
+          "english": "documentary",
+          "translation": "纪录片",
+          "wordIds": ["word-documentary"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 fiction 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The library has a large fiction section.",
+      "lineTranslation": "图书馆有一个很大的小说类文学区。",
+      "requiresWordIds": ["word-fiction", "word-nonfiction"],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-recognize-2-target",
+          "english": "fiction",
+          "translation": "虚构作品；小说类文学",
+          "wordIds": ["word-fiction"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-leisure-day-recognize-2-other",
+          "english": "nonfiction",
+          "translation": "非虚构作品",
+          "wordIds": ["word-nonfiction"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 poet 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The poet will read at the festival.",
+      "lineTranslation": "这位诗人会在节庆活动上朗诵。",
+      "requiresWordIds": ["word-poet", "word-author"],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-recognize-3-target",
+          "english": "poet",
+          "translation": "诗人",
+          "wordIds": ["word-poet"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-leisure-day-recognize-3-other",
+          "english": "author",
+          "translation": "作者",
+          "wordIds": ["word-author"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 sequel 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The film has a sequel.",
+      "lineTranslation": "这部电影有一部续集。",
+      "requiresWordIds": ["word-sequel", "word-trailer"],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-recognize-4-target",
+          "english": "sequel",
+          "translation": "续集；后续",
+          "wordIds": ["word-sequel"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-leisure-day-recognize-4-other",
+          "english": "trailer",
+          "translation": "预告片；拖车",
+          "wordIds": ["word-trailer"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 playlist 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I added the song to my playlist.",
+      "lineTranslation": "我把这首歌加入了播放列表。",
+      "requiresWordIds": ["word-playlist", "word-membership"],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-recognize-5-target",
+          "english": "playlist",
+          "translation": "播放列表",
+          "wordIds": ["word-playlist"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-leisure-day-recognize-5-other",
+          "english": "membership",
+          "translation": "会员资格；成员身份",
+          "wordIds": ["word-membership"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 flute 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I would like to learn the flute.",
+      "lineTranslation": "我想学长笛。",
+      "requiresWordIds": ["word-flute", "word-melody"],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-recognize-6-target",
+          "english": "flute",
+          "translation": "长笛",
+          "wordIds": ["word-flute"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-leisure-day-recognize-6-other",
+          "english": "melody",
+          "translation": "旋律",
+          "wordIds": ["word-melody"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会听播客。",
+      "requiresWordIds": ["word-podcast", "word-i"],
+      "tokens": ["I", "will", "listen", "to", "a", "podcast."],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-order-plan",
+          "english": "I will listen to a podcast.",
+          "translation": "我会听播客。",
+          "wordIds": ["word-podcast", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will listen to a podcast.",
+            "I am going to listen to a podcast.",
+            "I plan to listen to a podcast."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-podcast",
+        "word-novel",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-choose-choice1-a",
+          "english": "I will listen to a podcast.",
+          "translation": "我会听播客。",
+          "wordIds": ["word-podcast", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will listen to a podcast.",
+            "I am going to listen to a podcast.",
+            "I plan to listen to a podcast."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-leisure-day-choose-choice1-b",
+          "english": "I will borrow a novel.",
+          "translation": "我会借一本小说。",
+          "wordIds": ["word-novel", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will borrow a novel.",
+            "I am going to borrow a novel.",
+            "I plan to borrow a novel."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-podcast",
+        "word-novel",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-leisure-day-express-choice1-a",
+              "english": "I will listen to a podcast.",
+              "translation": "我会听播客。",
+              "wordIds": ["word-podcast", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will listen to a podcast.",
+                "I am going to listen to a podcast.",
+                "I plan to listen to a podcast."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-leisure-day-express-choice1-b",
+              "english": "I will borrow a novel.",
+              "translation": "我会借一本小说。",
+              "wordIds": ["word-novel", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will borrow a novel.",
+                "I am going to borrow a novel.",
+                "I plan to borrow a novel."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-leisure-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-trailer",
+        "word-subtitle",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-choose-choice2-a",
+          "english": "I will watch the trailer.",
+          "translation": "我会看预告片。",
+          "wordIds": ["word-trailer", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will watch the trailer.",
+            "I am going to watch the trailer.",
+            "I plan to watch the trailer."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-leisure-day-choose-choice2-b",
+          "english": "I will read the subtitle.",
+          "translation": "我会读字幕。",
+          "wordIds": ["word-subtitle", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will read the subtitle.",
+            "I am going to read the subtitle.",
+            "I plan to read the subtitle."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-trailer",
+        "word-subtitle",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-leisure-day-express-choice2-a",
+              "english": "I will watch the trailer.",
+              "translation": "我会看预告片。",
+              "wordIds": ["word-trailer", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will watch the trailer.",
+                "I am going to watch the trailer.",
+                "I plan to watch the trailer."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-leisure-day-express-choice2-b",
+              "english": "I will read the subtitle.",
+              "translation": "我会读字幕。",
+              "wordIds": ["word-subtitle", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will read the subtitle.",
+                "I am going to read the subtitle.",
+                "I plan to read the subtitle."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-leisure-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-playlist",
+        "word-orchestra",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-choose-choice3-a",
+          "english": "I will make a playlist.",
+          "translation": "我会制作播放列表。",
+          "wordIds": ["word-playlist", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will make a playlist.",
+            "I am going to make a playlist.",
+            "I plan to make a playlist."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-leisure-day-choose-choice3-b",
+          "english": "I will listen to the orchestra.",
+          "translation": "我会听管弦乐队演奏。",
+          "wordIds": ["word-orchestra", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will listen to the orchestra.",
+            "I am going to listen to the orchestra.",
+            "I plan to listen to the orchestra."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-leisure-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-playlist",
+        "word-orchestra",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-leisure-day-express-choice3-a",
+              "english": "I will make a playlist.",
+              "translation": "我会制作播放列表。",
+              "wordIds": ["word-playlist", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will make a playlist.",
+                "I am going to make a playlist.",
+                "I plan to make a playlist."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-leisure-day-express-choice3-b",
+              "english": "I will listen to the orchestra.",
+              "translation": "我会听管弦乐队演奏。",
+              "wordIds": ["word-orchestra", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will listen to the orchestra.",
+                "I am going to listen to the orchestra.",
+                "I plan to listen to the orchestra."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-leisure-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-leisure-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 343,
+    "theme": "leisure",
+    "summary": "2500词进阶场景 · 书影音与音乐活动",
+    "minutes": 15
+  }
+}

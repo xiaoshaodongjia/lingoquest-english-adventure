@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-home-spaces",
+  "type": "teaching",
+  "title": "看居家户型，问房间和选座位",
+  "description": "使用明确的虚构户型认识家、房子、厨房、浴室和客厅家具。先欢迎朋友，再改扮访客询问所选房间、选择落座位置并提出开灯请求。",
+  "contextDefaults": {
+    "room": null,
+    "seat": null
+  },
+  "words": [
+    {
+      "id": "word-home",
+      "english": "home",
+      "translation": "家；住所",
+      "example": "Welcome to my home. Welcome. This is my home. This is my home. Please come in.",
+      "exampleTranslation": "欢迎来我家。 欢迎。这是我的家。 这是我的家。请进。"
+    },
+    {
+      "id": "word-house",
+      "english": "house",
+      "translation": "房子；住宅",
+      "example": "This is Lin's house.",
+      "exampleTranslation": "这是 Lin 的房子（本次虚构房屋）。"
+    },
+    {
+      "id": "word-door",
+      "english": "door",
+      "translation": "门",
+      "example": "The front door is here.",
+      "exampleTranslation": "入户门在这里。"
+    },
+    {
+      "id": "word-window",
+      "english": "window",
+      "translation": "窗户",
+      "example": "There is a window in this room.",
+      "exampleTranslation": "这个房间里有一扇窗。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "This is Lin's room.",
+      "exampleTranslation": "这是 Lin 的房间。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "This is my home. Please come in. Please turn on the light.",
+      "exampleTranslation": "这是我的家。请进。请把灯打开。"
+    },
+    {
+      "id": "word-kitchen",
+      "english": "kitchen",
+      "translation": "厨房",
+      "example": "Where is the kitchen? Can you show me the kitchen? Could you tell me where the kitchen is? The fridge is in the kitchen.",
+      "exampleTranslation": "厨房在哪里？ 你可以带我看一下厨房吗？ 可以告诉我厨房在哪里吗？ 冰箱在厨房里。"
+    },
+    {
+      "id": "word-bathroom",
+      "english": "bathroom",
+      "translation": "浴室；卫生间",
+      "example": "Where is the bathroom? Can you show me the bathroom? Could you tell me where the bathroom is?",
+      "exampleTranslation": "浴室在哪里？ 你可以带我看一下浴室吗？ 可以告诉我浴室在哪里吗？"
+    },
+    {
+      "id": "word-fridge",
+      "english": "fridge",
+      "translation": "冰箱",
+      "example": "The fridge is in the kitchen.",
+      "exampleTranslation": "冰箱在厨房里。"
+    },
+    {
+      "id": "word-bed",
+      "english": "bed",
+      "translation": "床",
+      "example": "The bed is in the bedroom.",
+      "exampleTranslation": "床在卧室里。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the kitchen? Where is the bathroom?",
+      "exampleTranslation": "厨房在哪里？浴室在哪里？"
+    },
+    {
+      "id": "word-sofa",
+      "english": "sofa",
+      "translation": "沙发",
+      "example": "I would like to sit on the sofa. Can I sit on the sofa? I want to sit on the sofa.",
+      "exampleTranslation": "我想坐在沙发上。 我可以坐在沙发上吗？ 我想坐在沙发上。"
+    },
+    {
+      "id": "word-chair",
+      "english": "chair",
+      "translation": "椅子",
+      "example": "The chair is next to the desk.",
+      "exampleTranslation": "椅子在书桌旁边。"
+    },
+    {
+      "id": "word-desk",
+      "english": "desk",
+      "translation": "书桌",
+      "example": "I would like to sit at the desk. Can I sit at the desk? I want to sit at the desk. The chair is next to the desk.",
+      "exampleTranslation": "我想在书桌旁坐下。 我可以在书桌旁坐下吗？ 我想在书桌旁坐下。 椅子在书桌旁边。"
+    },
+    {
+      "id": "word-light",
+      "english": "light",
+      "translation": "灯；光",
+      "example": "The light is above the desk. Please turn on the light.",
+      "exampleTranslation": "灯在书桌上方。请把灯打开。"
+    },
+    {
+      "id": "word-next",
+      "english": "next",
+      "translation": "接下来的；next to 表示在旁边",
+      "example": "The chair is next to the desk.",
+      "exampleTranslation": "椅子在书桌旁边；next to 在这里表示在旁边。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-home-spaces-welcome",
+      "title": "家、房子与门窗",
+      "wordIds": ["word-home", "word-house", "word-door", "word-window", "word-room", "word-please"]
+    },
+    {
+      "id": "group-home-spaces-rooms",
+      "title": "厨房、浴室与设备",
+      "wordIds": ["word-kitchen", "word-bathroom", "word-fridge", "word-bed", "word-where"]
+    },
+    {
+      "id": "group-home-spaces-furniture",
+      "title": "在客厅找座位和灯",
+      "wordIds": ["word-sofa", "word-chair", "word-desk", "word-light", "word-next"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "room",
+      "title": "本次询问的房间",
+      "values": {
+        "kitchen": "厨房",
+        "bathroom": "浴室"
+      }
+    },
+    {
+      "key": "seat",
+      "title": "本次落座选择",
+      "values": {
+        "desk": "书桌旁的椅子",
+        "sofa": "沙发"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-home-spaces-teach-welcome",
+      "kind": "teach",
+      "title": "先看 Lin 的虚构房屋卡",
+      "prompt": "本课使用 Lin 家的虚构户型卡：入户门通向客厅，厨房在门左手边，浴室在门右手边，卧室里有床。home 表示家或住所，house 在本卡指房子这座建筑。先扮演主人 Lin 练习欢迎朋友进门；Please come in 是“请进”的完整用法。",
+      "requiresWordIds": [],
+      "groupId": "group-home-spaces-welcome"
+    },
+    {
+      "id": "unit-home-spaces-recognize-house",
+      "kind": "recognize",
+      "title": "认出整座房子",
+      "prompt": "房屋卡上写着“这是 Lin 的房子”。选择与整座房屋标签一致的句子。",
+      "requiresWordIds": ["word-house", "word-room"],
+      "speaker": "虚构房屋卡",
+      "line": "This is Lin's house.",
+      "lineTranslation": "这是 Lin 的房子。",
+      "options": [
+        {
+          "id": "spaces-identify-house",
+          "english": "This is Lin's house.",
+          "translation": "这是 Lin 的房子。",
+          "wordIds": ["word-house"],
+          "acceptable": true,
+          "feedback": "house 对应本课标注的整座房子。"
+        },
+        {
+          "id": "spaces-house-as-room",
+          "english": "This is Lin's room.",
+          "translation": "这是 Lin 的房间。",
+          "wordIds": ["word-room"],
+          "acceptable": false,
+          "feedback": "room 说的是一个房间；本页标签指整座房子。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-express-home",
+      "kind": "express",
+      "title": "用完整句欢迎朋友来家里",
+      "prompt": "扮演虚构主人 Lin，向站在门口的朋友 Jo 发出欢迎。",
+      "requiresWordIds": ["word-home", "word-please"],
+      "speaker": "门口的朋友 Jo",
+      "line": "Hello, Lin.",
+      "lineTranslation": "你好，Lin。",
+      "options": [
+        {
+          "id": "spaces-welcome-home",
+          "english": "Welcome to my home.",
+          "translation": "欢迎来我家。",
+          "wordIds": ["word-home", "word-please"],
+          "acceptable": true,
+          "feedback": "你欢迎 Jo 来到本次模拟的家；my 指虚构主人 Lin。",
+          "accepted": ["Welcome to my home.", "Welcome. This is my home.", "This is my home. Please come in."]
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-teach-rooms",
+      "kind": "teach",
+      "title": "按户型卡找房间和设备",
+      "prompt": "接下来改扮来访朋友 Jo，主人 Lin 讲解本次户型卡：厨房在入户门左手边，浴室在右手边；冰箱只标在厨房，床在卧室。先看问位置的三种完整说法。浴室是本卡的洗浴空间；这里不把浴室当作做饭地点。",
+      "requiresWordIds": [],
+      "groupId": "group-home-spaces-rooms"
+    },
+    {
+      "id": "unit-home-spaces-recognize-fridge",
+      "kind": "recognize",
+      "title": "确认冰箱所在房间",
+      "prompt": "按刚展示的本课地图，选择冰箱的实际位置。",
+      "requiresWordIds": ["word-fridge", "word-kitchen", "word-bathroom"],
+      "speaker": "虚构户型卡",
+      "line": "The fridge is in the kitchen.",
+      "lineTranslation": "冰箱在厨房里。",
+      "options": [
+        {
+          "id": "spaces-fridge-kitchen",
+          "english": "The fridge is in the kitchen.",
+          "translation": "冰箱在厨房里。",
+          "wordIds": ["word-fridge", "word-kitchen"],
+          "acceptable": true,
+          "feedback": "本课户型卡明确把冰箱放在厨房。"
+        },
+        {
+          "id": "spaces-fridge-bathroom",
+          "english": "The fridge is in the bathroom.",
+          "translation": "冰箱在浴室里。",
+          "wordIds": ["word-fridge", "word-bathroom"],
+          "acceptable": false,
+          "feedback": "这与本课户型卡不符；冰箱标在厨房。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-choose-room",
+      "kind": "choice",
+      "title": "选择想询问的房间",
+      "prompt": "扮演 Jo，选择想找厨房还是浴室。两种需求都可以；下一页向 Lin 询问实际选中的房间。",
+      "requiresWordIds": ["word-kitchen", "word-bathroom"],
+      "speaker": "模拟主人 Lin",
+      "line": "Which room would you like to find?",
+      "lineTranslation": "你想找哪个房间？",
+      "options": [
+        {
+          "id": "spaces-choose-kitchen",
+          "english": "The kitchen, please.",
+          "translation": "请告诉我厨房的位置。",
+          "wordIds": ["word-kitchen"],
+          "acceptable": true,
+          "feedback": "本次想找的房间选择为厨房。",
+          "effects": {
+            "room": "kitchen"
+          }
+        },
+        {
+          "id": "spaces-choose-bathroom",
+          "english": "The bathroom, please.",
+          "translation": "请告诉我浴室的位置。",
+          "wordIds": ["word-bathroom"],
+          "acceptable": true,
+          "feedback": "本次想找的房间选择为浴室。",
+          "effects": {
+            "room": "bathroom"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-express-room",
+      "kind": "express",
+      "title": "询问实际选中的房间",
+      "prompt": "以 Jo 的口吻向 Lin 问所选房间的位置。",
+      "requiresWordIds": ["word-kitchen", "word-bathroom", "word-where"],
+      "speaker": "模拟主人 Lin",
+      "cases": [
+        {
+          "when": {
+            "room": "kitchen"
+          },
+          "prompt": "你选了想找厨房，现在向 Lin 询问厨房的位置。",
+          "options": [
+            {
+              "id": "spaces-ask-kitchen",
+              "english": "Where is the kitchen?",
+              "translation": "厨房在哪里？",
+              "wordIds": ["word-kitchen", "word-where"],
+              "acceptable": true,
+              "feedback": "你提出了所选房间的位置询问；这条记录是询问本身。",
+              "accepted": [
+                "Where is the kitchen?",
+                "Can you show me the kitchen?",
+                "Could you tell me where the kitchen is?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "room": "bathroom"
+          },
+          "prompt": "你选了想找浴室，现在向 Lin 询问浴室的位置。",
+          "options": [
+            {
+              "id": "spaces-ask-bathroom",
+              "english": "Where is the bathroom?",
+              "translation": "浴室在哪里？",
+              "wordIds": ["word-bathroom", "word-where"],
+              "acceptable": true,
+              "feedback": "你提出了所选房间的位置询问；这条记录是询问本身。",
+              "accepted": [
+                "Where is the bathroom?",
+                "Can you show me the bathroom?",
+                "Could you tell me where the bathroom is?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Do you mean the room on the map?",
+        "translation": "你是说地图上的房间吗？",
+        "reply": "Yes. The kitchen is on the left, and the bathroom is on the right.",
+        "replyTranslation": "是的。厨房在左边，浴室在右边。"
+      }
+    },
+    {
+      "id": "unit-home-spaces-teach-furniture",
+      "kind": "teach",
+      "title": "继续看客厅里的座位和灯",
+      "prompt": "Lin 的完整模拟讲解明确回答：厨房在门左手边，浴室在右手边。现在你们仍在客厅看卡：椅子在书桌旁，沙发在窗边，灯在书桌上方。at the desk 表示在书桌旁的座位，on the sofa 表示坐在沙发上；先看完整落座句。",
+      "requiresWordIds": [],
+      "groupId": "group-home-spaces-furniture"
+    },
+    {
+      "id": "unit-home-spaces-recognize-chair",
+      "kind": "recognize",
+      "title": "认出书桌旁的椅子",
+      "prompt": "按客厅卡，选出椅子的位置说明。",
+      "requiresWordIds": ["word-chair", "word-desk", "word-next", "word-sofa"],
+      "speaker": "虚构客厅卡",
+      "line": "The chair is next to the desk.",
+      "lineTranslation": "椅子在书桌旁边。",
+      "options": [
+        {
+          "id": "spaces-chair-desk",
+          "english": "The chair is next to the desk.",
+          "translation": "椅子在书桌旁边。",
+          "wordIds": ["word-chair", "word-next", "word-desk"],
+          "acceptable": true,
+          "feedback": "chair 是椅子；本课椅子的位置是 next to the desk。"
+        },
+        {
+          "id": "spaces-chair-sofa",
+          "english": "The chair is next to the sofa.",
+          "translation": "椅子在沙发旁边。",
+          "wordIds": ["word-chair", "word-next", "word-sofa"],
+          "acceptable": false,
+          "feedback": "这与本课客厅卡不同；椅子标在书桌旁。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-recognize-light",
+      "kind": "recognize",
+      "title": "找到书桌上方的灯",
+      "prompt": "按客厅卡，选择灯的实际位置。",
+      "requiresWordIds": ["word-light", "word-desk", "word-sofa"],
+      "speaker": "虚构客厅卡",
+      "line": "The light is above the desk.",
+      "lineTranslation": "灯在书桌上方。",
+      "options": [
+        {
+          "id": "spaces-light-desk",
+          "english": "The light is above the desk.",
+          "translation": "灯在书桌上方。",
+          "wordIds": ["word-light", "word-desk"],
+          "acceptable": true,
+          "feedback": "本课 light 指这盏灯，位置是书桌上方。"
+        },
+        {
+          "id": "spaces-light-sofa",
+          "english": "The light is above the sofa.",
+          "translation": "灯在沙发上方。",
+          "wordIds": ["word-light", "word-sofa"],
+          "acceptable": false,
+          "feedback": "本课这盏灯标在书桌上方。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-choose-seat",
+      "kind": "choice",
+      "title": "选择客厅里的落座位置",
+      "prompt": "户型讲解后，你想坐在书桌旁的椅子上，还是沙发上？两种都可；先前想找的房间选择继续保留。",
+      "requiresWordIds": ["word-desk", "word-sofa", "word-chair"],
+      "speaker": "模拟主人 Lin",
+      "line": "Where would you like to sit?",
+      "lineTranslation": "你想坐在哪里？",
+      "options": [
+        {
+          "id": "spaces-choose-desk",
+          "english": "I would like to sit at the desk.",
+          "translation": "我想在书桌旁坐下。",
+          "wordIds": ["word-desk"],
+          "acceptable": true,
+          "feedback": "本次落座选择为书桌旁的椅子。",
+          "effects": {
+            "seat": "desk"
+          }
+        },
+        {
+          "id": "spaces-choose-sofa",
+          "english": "I would like to sit on the sofa.",
+          "translation": "我想坐在沙发上。",
+          "wordIds": ["word-sofa"],
+          "acceptable": true,
+          "feedback": "本次落座选择为沙发。",
+          "effects": {
+            "seat": "sofa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-express-seat",
+      "kind": "express",
+      "title": "说清你实际选中的座位",
+      "prompt": "以 Jo 的口吻向 Lin 说明所选落座位置，或提出在同一位置落座的请求。",
+      "requiresWordIds": ["word-desk", "word-sofa"],
+      "speaker": "模拟主人 Lin",
+      "cases": [
+        {
+          "when": {
+            "room": "kitchen",
+            "seat": "desk"
+          },
+          "prompt": "你先询问了厨房的位置，并听了 Lin 的明确地图讲解；现在选了书桌旁的椅子。向 Lin 说清这个座位，或提出在同一位置坐下的请求。",
+          "options": [
+            {
+              "id": "spaces-seat-desk",
+              "english": "I would like to sit at the desk.",
+              "translation": "我想在书桌旁坐下。",
+              "wordIds": ["word-desk"],
+              "acceptable": true,
+              "feedback": "你说明了实际选中的落座位置。",
+              "accepted": [
+                "I would like to sit at the desk.",
+                "Can I sit at the desk?",
+                "I want to sit at the desk."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "room": "kitchen",
+            "seat": "sofa"
+          },
+          "prompt": "你先询问了厨房的位置，并听了 Lin 的明确地图讲解；现在选了沙发。向 Lin 说清这个座位，或提出在同一位置坐下的请求。",
+          "options": [
+            {
+              "id": "spaces-seat-sofa",
+              "english": "I would like to sit on the sofa.",
+              "translation": "我想坐在沙发上。",
+              "wordIds": ["word-sofa"],
+              "acceptable": true,
+              "feedback": "你说明了实际选中的落座位置。",
+              "accepted": [
+                "I would like to sit on the sofa.",
+                "Can I sit on the sofa?",
+                "I want to sit on the sofa."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "room": "bathroom",
+            "seat": "desk"
+          },
+          "prompt": "你先询问了浴室的位置，并听了 Lin 的明确地图讲解；现在选了书桌旁的椅子。向 Lin 说清这个座位，或提出在同一位置坐下的请求。",
+          "options": [
+            {
+              "id": "spaces-seat-desk",
+              "english": "I would like to sit at the desk.",
+              "translation": "我想在书桌旁坐下。",
+              "wordIds": ["word-desk"],
+              "acceptable": true,
+              "feedback": "你说明了实际选中的落座位置。",
+              "accepted": [
+                "I would like to sit at the desk.",
+                "Can I sit at the desk?",
+                "I want to sit at the desk."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "room": "bathroom",
+            "seat": "sofa"
+          },
+          "prompt": "你先询问了浴室的位置，并听了 Lin 的明确地图讲解；现在选了沙发。向 Lin 说清这个座位，或提出在同一位置坐下的请求。",
+          "options": [
+            {
+              "id": "spaces-seat-sofa",
+              "english": "I would like to sit on the sofa.",
+              "translation": "我想坐在沙发上。",
+              "wordIds": ["word-sofa"],
+              "acceptable": true,
+              "feedback": "你说明了实际选中的落座位置。",
+              "accepted": [
+                "I would like to sit on the sofa.",
+                "Can I sit on the sofa?",
+                "I want to sit on the sofa."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-order-light",
+      "kind": "order",
+      "title": "请主人打开灯以便看卡",
+      "prompt": "无论你选哪个座位，大家都还要看这张户型卡。本次屋内灯已关闭，灯开关在 Lin 手边。按已教句型，请 Lin 把书桌上方的灯打开。",
+      "requiresWordIds": ["word-please", "word-light"],
+      "speaker": "模拟主人 Lin",
+      "tokens": ["Please", "turn on", "the", "light."],
+      "options": [
+        {
+          "id": "spaces-request-light",
+          "english": "Please turn on the light.",
+          "translation": "请把灯打开。",
+          "wordIds": ["word-please", "word-light"],
+          "acceptable": true,
+          "feedback": "你提出了开灯请求；本页只记录请求，没有假定开灯已经完成。"
+        }
+      ]
+    },
+    {
+      "id": "unit-home-spaces-review",
+      "kind": "review",
+      "title": "按两个实际选择回顾居家问路",
+      "prompt": "回顾你询问过的房间、落座选择和开灯请求。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "room": "kitchen",
+            "seat": "desk"
+          },
+          "prompt": "你先以 Lin 的口吻欢迎 Jo；改扮 Jo 后询问了厨房的位置，并看了 Lin 的明确地图讲解。随后你选择在书桌旁的椅子落座并说清位置，最后提出开灯请求。选择下一次想怎样练习。",
+          "line": "The kitchen. The desk.",
+          "lineTranslation": "本次询问：厨房；落座选择：书桌旁的椅子。",
+          "options": [
+            {
+              "id": "spaces-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "spaces-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "room": "kitchen",
+            "seat": "sofa"
+          },
+          "prompt": "你先以 Lin 的口吻欢迎 Jo；改扮 Jo 后询问了厨房的位置，并看了 Lin 的明确地图讲解。随后你选择在沙发落座并说清位置，最后提出开灯请求。选择下一次想怎样练习。",
+          "line": "The kitchen. The sofa.",
+          "lineTranslation": "本次询问：厨房；落座选择：沙发。",
+          "options": [
+            {
+              "id": "spaces-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "spaces-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "room": "bathroom",
+            "seat": "desk"
+          },
+          "prompt": "你先以 Lin 的口吻欢迎 Jo；改扮 Jo 后询问了浴室的位置，并看了 Lin 的明确地图讲解。随后你选择在书桌旁的椅子落座并说清位置，最后提出开灯请求。选择下一次想怎样练习。",
+          "line": "The bathroom. The desk.",
+          "lineTranslation": "本次询问：浴室；落座选择：书桌旁的椅子。",
+          "options": [
+            {
+              "id": "spaces-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "spaces-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "room": "bathroom",
+            "seat": "sofa"
+          },
+          "prompt": "你先以 Lin 的口吻欢迎 Jo；改扮 Jo 后询问了浴室的位置，并看了 Lin 的明确地图讲解。随后你选择在沙发落座并说清位置，最后提出开灯请求。选择下一次想怎样练习。",
+          "line": "The bathroom. The sofa.",
+          "lineTranslation": "本次询问：浴室；落座选择：沙发。",
+          "options": [
+            {
+              "id": "spaces-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "spaces-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构户型找厨房或浴室，选书桌旁或沙发落座，再练习开灯请求。",
+    "icon": "book",
+    "minutes": 17,
+    "order": 33,
+    "theme": "home"
+  }
+}

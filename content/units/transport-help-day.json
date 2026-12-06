@@ -1,0 +1,1000 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-transport-help-day",
+  "type": "application",
+  "title": "综合：询问部件标签，选步道并联络人员",
+  "description": "请求核对发动机或轮胎标签，计划走公园步道或人行道，再请求联络给定交通人员。",
+  "contextDefaults": { "part-label": null, "walking-route": null, "transport-contact": null },
+  "words": [
+    {
+      "id": "word-engine",
+      "english": "engine",
+      "translation": "发动机",
+      "example": "The engine is inside the van; the wheel is outside. Please help me check the engine label. I am going to use the sidewalk. I would like to speak to the mechanic, please.",
+      "exampleTranslation": "发动机在厢式车内部；车轮在外部。 我请求核对发动机标签，计划走人行道，并请求联络修理工。"
+    },
+    {
+      "id": "word-wheel",
+      "english": "wheel",
+      "translation": "车轮",
+      "example": "The engine is inside the van; the wheel is outside.",
+      "exampleTranslation": "发动机在厢式车内部；车轮在外部。"
+    },
+    {
+      "id": "word-tire",
+      "english": "tire",
+      "translation": "轮胎（英式拼写 tyre，同一词）",
+      "example": "The tire is on the wheel; the brake is behind it in this diagram. Could you help me check the tire label, please? I will use the park path. Could I speak to the mechanic, please? I would like help checking the tire label, please. I plan to use the sidewalk. May I speak to the mechanic, please?",
+      "exampleTranslation": "本图轮胎在车轮上，刹车在其后。 我请求核对轮胎标签，计划走公园步道，并请求联络修理工。 我请求核对轮胎标签，计划走人行道，并请求联络修理工。"
+    },
+    {
+      "id": "word-brake",
+      "english": "brake",
+      "translation": "刹车；制动器",
+      "example": "The tire is on the wheel; the brake is behind it in this diagram.",
+      "exampleTranslation": "本图轮胎在车轮上，刹车在其后。"
+    },
+    {
+      "id": "word-fuel",
+      "english": "fuel",
+      "translation": "燃料",
+      "example": "The fuel label on car P says petrol.",
+      "exampleTranslation": "P车燃料标签写着汽油。"
+    },
+    {
+      "id": "word-petrol",
+      "english": "petrol",
+      "translation": "汽油（英式用词）",
+      "example": "The fuel label on car P says petrol.",
+      "exampleTranslation": "P车燃料标签写着汽油。"
+    },
+    {
+      "id": "word-diesel",
+      "english": "diesel",
+      "translation": "柴油",
+      "example": "Truck D has a diesel label.",
+      "exampleTranslation": "D卡车有柴油标签。"
+    },
+    {
+      "id": "word-truck",
+      "english": "truck",
+      "translation": "卡车",
+      "example": "Truck D has a diesel label.",
+      "exampleTranslation": "D卡车有柴油标签。"
+    },
+    {
+      "id": "word-van",
+      "english": "van",
+      "translation": "厢式货车；面包车",
+      "example": "The van is next to the motorcycle in the picture.",
+      "exampleTranslation": "图上厢式车在摩托车旁。"
+    },
+    {
+      "id": "word-motorcycle",
+      "english": "motorcycle",
+      "translation": "摩托车",
+      "example": "The van is next to the motorcycle in the picture.",
+      "exampleTranslation": "图上厢式车在摩托车旁。"
+    },
+    {
+      "id": "word-railway",
+      "english": "railway",
+      "translation": "铁路",
+      "example": "The railway is west of the highway on this map.",
+      "exampleTranslation": "本图铁路在公路西边。"
+    },
+    {
+      "id": "word-highway",
+      "english": "highway",
+      "translation": "公路；干道",
+      "example": "The railway is west of the highway on this map.",
+      "exampleTranslation": "本图铁路在公路西边。"
+    },
+    {
+      "id": "word-motorway",
+      "english": "motorway",
+      "translation": "高速公路（英式用词）",
+      "example": "The motorway is separate from the pavement in this diagram.",
+      "exampleTranslation": "本图高速路与人行道分开。"
+    },
+    {
+      "id": "word-pavement",
+      "english": "pavement",
+      "translation": "人行道（英式用法；也可指铺装路面）",
+      "example": "The motorway is separate from the pavement in this diagram.",
+      "exampleTranslation": "本图高速路与人行道分开。"
+    },
+    {
+      "id": "word-sidewalk",
+      "english": "sidewalk",
+      "translation": "人行道（美式用词）",
+      "example": "The sidewalk joins the park path. Could you help me check the engine label, please? I will use the sidewalk. Could I speak to the mechanic, please? Could you help me check the tire label, please? I will use the sidewalk. Could I speak to the mechanic, please?",
+      "exampleTranslation": "人行道与公园步道相连。 我请求核对发动机标签，计划走人行道，并请求联络修理工。 我请求核对轮胎标签，计划走人行道，并请求联络修理工。"
+    },
+    {
+      "id": "word-path",
+      "english": "path",
+      "translation": "小路；步道",
+      "example": "The sidewalk joins the park path. Please help me check the engine label. I am going to use the park path. I would like to speak to the mechanic, please. Please help me check the tire label. I am going to use the park path. I would like to speak to the mechanic, please.",
+      "exampleTranslation": "人行道与公园步道相连。 我请求核对发动机标签，计划走公园步道，并请求联络修理工。 我请求核对轮胎标签，计划走公园步道，并请求联络修理工。"
+    },
+    {
+      "id": "word-track",
+      "english": "track",
+      "translation": "轨道；小道",
+      "example": "The track reaches a railway junction.",
+      "exampleTranslation": "轨道通向一个铁路交汇点。"
+    },
+    {
+      "id": "word-junction",
+      "english": "junction",
+      "translation": "交汇处；连接点",
+      "example": "The track reaches a railway junction.",
+      "exampleTranslation": "轨道通向一个铁路交汇点。"
+    },
+    {
+      "id": "word-roundabout",
+      "english": "roundabout",
+      "translation": "环岛；环形交叉路口",
+      "example": "The roundabout is north of the intersection.",
+      "exampleTranslation": "环岛在十字路口北边。"
+    },
+    {
+      "id": "word-intersection",
+      "english": "intersection",
+      "translation": "十字路口；交叉路口",
+      "example": "The roundabout is north of the intersection.",
+      "exampleTranslation": "环岛在十字路口北边。"
+    },
+    {
+      "id": "word-conductor",
+      "english": "conductor",
+      "translation": "列车员；售票员",
+      "example": "The conductor works on the train; the captain works on the boat.",
+      "exampleTranslation": "列车员在火车上工作；船长在船上工作。"
+    },
+    {
+      "id": "word-captain",
+      "english": "captain",
+      "translation": "船长；机长；队长",
+      "example": "The conductor works on the train; the captain works on the boat.",
+      "exampleTranslation": "列车员在火车上工作；船长在船上工作。"
+    },
+    {
+      "id": "word-mechanic",
+      "english": "mechanic",
+      "translation": "机械修理工",
+      "example": "The mechanic and the attendant are listed on the help card. I would like help checking the engine label, please. I plan to use the sidewalk. May I speak to the mechanic, please? Please help me check the tire label. I am going to use the sidewalk. I would like to speak to the mechanic, please.",
+      "exampleTranslation": "帮助卡列出修理工与值勤人员。 我请求核对发动机标签，计划走人行道，并请求联络修理工。 我请求核对轮胎标签，计划走人行道，并请求联络修理工。"
+    },
+    {
+      "id": "word-attendant",
+      "english": "attendant",
+      "translation": "服务员；值勤人员",
+      "example": "The mechanic and the attendant are listed on the help card. Could you help me check the engine label, please? I will use the sidewalk. Could I speak to the attendant, please? Could you help me check the tire label, please? I will use the sidewalk. Could I speak to the attendant, please?",
+      "exampleTranslation": "帮助卡列出修理工与值勤人员。 我请求核对发动机标签，计划走人行道，并请求联络值勤人员。 我请求核对轮胎标签，计划走人行道，并请求联络值勤人员。"
+    },
+    {
+      "id": "word-porter",
+      "english": "porter",
+      "translation": "行李搬运员",
+      "example": "The porter has a trolley for the luggage.",
+      "exampleTranslation": "搬运员有一辆用于行李的手推车。"
+    },
+    {
+      "id": "word-trolley",
+      "english": "trolley",
+      "translation": "手推车；行李车",
+      "example": "The porter has a trolley for the luggage.",
+      "exampleTranslation": "搬运员有一辆用于行李的手推车。"
+    },
+    {
+      "id": "word-backpack",
+      "english": "backpack",
+      "translation": "背包",
+      "example": "The backpack is beside the helmet in the picture.",
+      "exampleTranslation": "图上背包在头盔旁。"
+    },
+    {
+      "id": "word-helmet",
+      "english": "helmet",
+      "translation": "头盔",
+      "example": "The backpack is beside the helmet in the picture.",
+      "exampleTranslation": "图上背包在头盔旁。"
+    },
+    {
+      "id": "word-license",
+      "english": "license",
+      "translation": "执照；许可证（名词；英式拼写 licence，同一词）",
+      "example": "The license card is separate from the pedestrian information card.",
+      "exampleTranslation": "执照卡与行人信息卡分开。"
+    },
+    {
+      "id": "word-pedestrian",
+      "english": "pedestrian",
+      "translation": "行人",
+      "example": "The license card is separate from the pedestrian information card.",
+      "exampleTranslation": "执照卡与行人信息卡分开。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will use the park path. Could I speak to the mechanic, please? Please help me check the engine label. I am going to use the sidewalk. I would like to speak to the attendant, please. Please help me check the tire label. I am going to use the sidewalk. I would like to speak to the attendant, please.",
+      "exampleTranslation": "我会走公园步道。 我可以与修理工说话吗？ 我请求核对发动机标签，计划走人行道，并请求联络值勤人员。 我请求核对轮胎标签，计划走人行道，并请求联络值勤人员。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I speak to the attendant, please? Could you help me check the engine label, please? I will use the park path. Could I speak to the attendant, please? I would like help checking the tire label, please. I plan to use the park path. May I speak to the mechanic, please?",
+      "exampleTranslation": "我可以与值勤人员说话吗？ 我请求核对发动机标签，计划走公园步道，并请求联络值勤人员。 我请求核对轮胎标签，计划走公园步道，并请求联络修理工。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Please help me check the tire label. I would like help checking the engine label, please. I plan to use the park path. May I speak to the mechanic, please? Could you help me check the tire label, please? I will use the park path. Could I speak to the attendant, please?",
+      "exampleTranslation": "请帮我核对轮胎标签。 我请求核对发动机标签，计划走公园步道，并请求联络修理工。 我请求核对轮胎标签，计划走公园步道，并请求联络值勤人员。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "The request is to check a sample label. Please help me check the engine label. I am going to use the park path. I would like to speak to the attendant, please. Please help me check the tire label. I am going to use the park path. I would like to speak to the attendant, please.",
+      "exampleTranslation": "这项请求是核对样例标签。 我请求核对发动机标签，计划走公园步道，并请求联络值勤人员。 我请求核对轮胎标签，计划走公园步道，并请求联络值勤人员。"
+    },
+    {
+      "id": "word-speak",
+      "english": "speak",
+      "translation": "说话；讲（语言）",
+      "example": "I would like to speak to the mechanic, please. I would like help checking the engine label, please. I plan to use the park path. May I speak to the attendant, please? I would like help checking the tire label, please. I plan to use the park path. May I speak to the attendant, please?",
+      "exampleTranslation": "我想与修理工说话，谢谢。 我请求核对发动机标签，计划走公园步道，并请求联络值勤人员。 我请求核对轮胎标签，计划走公园步道，并请求联络值勤人员。"
+    },
+    {
+      "id": "word-use",
+      "english": "use",
+      "translation": "使用；利用",
+      "example": "I will use the sidewalk. Could you help me check the engine label, please? I will use the park path. Could I speak to the mechanic, please? I would like help checking the engine label, please. I plan to use the sidewalk. May I speak to the attendant, please? I would like help checking the tire label, please. I plan to use the sidewalk. May I speak to the attendant, please?",
+      "exampleTranslation": "我会走人行道。 我请求核对发动机标签，计划走公园步道，并请求联络修理工。 我请求核对发动机标签，计划走人行道，并请求联络值勤人员。 我请求核对轮胎标签，计划走人行道，并请求联络值勤人员。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-transport-help-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-engine",
+        "word-wheel",
+        "word-tire",
+        "word-brake",
+        "word-fuel",
+        "word-petrol",
+        "word-diesel",
+        "word-truck",
+        "word-van",
+        "word-motorcycle",
+        "word-i",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-transport-help-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-railway",
+        "word-highway",
+        "word-motorway",
+        "word-pavement",
+        "word-sidewalk",
+        "word-path",
+        "word-track",
+        "word-junction",
+        "word-roundabout",
+        "word-intersection",
+        "word-help",
+        "word-check"
+      ]
+    },
+    {
+      "id": "group-transport-help-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-conductor",
+        "word-captain",
+        "word-mechanic",
+        "word-attendant",
+        "word-porter",
+        "word-trolley",
+        "word-backpack",
+        "word-helmet",
+        "word-license",
+        "word-pedestrian",
+        "word-speak",
+        "word-use"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "part-label",
+      "title": "本次部件标签",
+      "values": { "engine": "发动机标签", "tire": "轮胎标签" }
+    },
+    {
+      "key": "walking-route",
+      "title": "本次步行路线",
+      "values": { "path": "公园步道", "sidewalk": "人行道" }
+    },
+    {
+      "key": "transport-contact",
+      "title": "本次交通资料联络人",
+      "values": { "mechanic": "修理工", "attendant": "值勤人员" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-transport-help-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "虚构车辆图给定：发动机在厢式车内部，车轮在外；轮胎在车轮上，刹车标签在轮胎后方。P车燃料标签写petrol，D卡车标签写diesel；另一图将厢式车与摩托车并列。这里只读标签并请求检查标签，不判断真实车况、加油或维修。tire与tyre是同一词的拼写。 虚构交通图北箭头朝上，铁路在公路西边，高速路与标为pavement的行人便道分开。sidewalk与公园步道相连；轨道通向铁路交汇点；环岛在十字路口北边。本课pavement用英式人行道义，sidewalk是另一词的美式称呼。所选两条步行路线都通往资料站，只读图作计划。 虚构角色卡明确列车员在火车上、船长在船上，帮助卡列修理工与值勤人员，搬运员卡有行李车。背包与头盔在同一资料图中。样例驾驶执照卡与行人信息卡分开，不说明任何真实人的驾驶资格或修理能力。这里只请求联络人员，不承诺行李搬运或维修完成。 标签询问在模型资料台进行；两张标签均可读，两位角色均可接收该询问，但不说明真实修理资格。另有独立步行图，公园步道与人行道都到资料点。八组合均是资料请求与步行计划，不涉及驾驶、加油或维修。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-transport-help-day-1"
+    },
+    {
+      "id": "unit-transport-help-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-transport-help-day-2"
+    },
+    {
+      "id": "unit-transport-help-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-transport-help-day-3"
+    },
+    {
+      "id": "unit-transport-help-day-recognize-1",
+      "kind": "recognize",
+      "title": "按图读两个部件",
+      "prompt": "卡A给的是部件位置示意图，不要求根据声音判断车况。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-engine", "word-wheel", "word-van", "word-railway", "word-highway"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The engine is inside the van; the wheel is outside.",
+      "lineTranslation": "发动机在厢式车内部；车轮在外部。",
+      "options": [
+        {
+          "id": "unit-transport-help-day-recognize-1-yes",
+          "english": "The engine is inside the van; the wheel is outside.",
+          "translation": "发动机在厢式车内部；车轮在外部。",
+          "wordIds": ["word-engine", "word-wheel", "word-van"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-help-day-recognize-1-other",
+          "english": "The railway is west of the highway on this map.",
+          "translation": "本图铁路在公路西边。",
+          "wordIds": ["word-railway", "word-highway"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-help-day-recognize-2",
+      "kind": "recognize",
+      "title": "读铁路与公路方位",
+      "prompt": "卡A北箭头朝上，铁路与公路位置直接给定。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-railway", "word-highway", "word-conductor", "word-captain"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The railway is west of the highway on this map.",
+      "lineTranslation": "本图铁路在公路西边。",
+      "options": [
+        {
+          "id": "unit-transport-help-day-recognize-2-yes",
+          "english": "The railway is west of the highway on this map.",
+          "translation": "本图铁路在公路西边。",
+          "wordIds": ["word-railway", "word-highway"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-help-day-recognize-2-other",
+          "english": "The conductor works on the train; the captain works on the boat.",
+          "translation": "列车员在火车上工作；船长在船上工作。",
+          "wordIds": ["word-conductor", "word-captain"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-help-day-recognize-3",
+      "kind": "recognize",
+      "title": "读两个岗位所在交通工具",
+      "prompt": "卡A已列岗位与工作场所，没有出发或服务完成消息。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-conductor", "word-captain", "word-engine", "word-wheel", "word-van"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The conductor works on the train; the captain works on the boat.",
+      "lineTranslation": "列车员在火车上工作；船长在船上工作。",
+      "options": [
+        {
+          "id": "unit-transport-help-day-recognize-3-yes",
+          "english": "The conductor works on the train; the captain works on the boat.",
+          "translation": "列车员在火车上工作；船长在船上工作。",
+          "wordIds": ["word-conductor", "word-captain"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-help-day-recognize-3-other",
+          "english": "The engine is inside the van; the wheel is outside.",
+          "translation": "发动机在厢式车内部；车轮在外部。",
+          "wordIds": ["word-engine", "word-wheel", "word-van"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-help-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我可以与修理工说话吗？”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-mechanic", "word-i", "word-please", "word-speak"],
+      "tokens": ["Could", "I", "speak", "to", "the", "mechanic,", "please?"],
+      "options": [
+        {
+          "id": "unit-transport-help-day-order-answer",
+          "english": "Could I speak to the mechanic, please?",
+          "translation": "我可以与修理工说话吗？",
+          "wordIds": ["word-mechanic", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Could I speak to the mechanic, please?"]
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-help-day-choice-1",
+      "kind": "choice",
+      "title": "本次部件标签",
+      "prompt": "模型图发动机与轮胎标签均已给定。选一张，请求阅读帮助。",
+      "requiresWordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check", "word-tire"],
+      "options": [
+        {
+          "id": "unit-transport-help-day-choose-1-engine",
+          "english": "Could you help me check the engine label, please?",
+          "translation": "可以帮我核对发动机标签吗？",
+          "wordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check"],
+          "acceptable": true,
+          "feedback": "本次请求核对发动机标签。接下来沿用这一项。",
+          "effects": { "part-label": "engine" }
+        },
+        {
+          "id": "unit-transport-help-day-choose-1-tire",
+          "english": "Could you help me check the tire label, please?",
+          "translation": "可以帮我核对轮胎标签吗？",
+          "wordIds": ["word-tire", "word-i", "word-please", "word-help", "word-check"],
+          "acceptable": true,
+          "feedback": "本次请求核对轮胎标签。接下来沿用这一项。",
+          "effects": { "part-label": "tire" }
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-help-day-choice-2",
+      "kind": "choice",
+      "title": "本次步行路线",
+      "prompt": "两条给定行人路线均到资料点。只选步行计划，不走轨道或高速路。",
+      "requiresWordIds": ["word-path", "word-i", "word-use", "word-sidewalk"],
+      "options": [
+        {
+          "id": "unit-transport-help-day-choose-2-path",
+          "english": "I will use the park path.",
+          "translation": "我会走公园步道。",
+          "wordIds": ["word-path", "word-i", "word-use"],
+          "acceptable": true,
+          "feedback": "本次计划走公园步道。接下来沿用这一项。",
+          "effects": { "walking-route": "path" }
+        },
+        {
+          "id": "unit-transport-help-day-choose-2-sidewalk",
+          "english": "I will use the sidewalk.",
+          "translation": "我会走人行道。",
+          "wordIds": ["word-sidewalk", "word-i", "word-use"],
+          "acceptable": true,
+          "feedback": "本次计划走人行道。接下来沿用这一项。",
+          "effects": { "walking-route": "sidewalk" }
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-help-day-choice-3",
+      "kind": "choice",
+      "title": "本次交通资料联络人",
+      "prompt": "两位给定角色都可接收标签询问。仅请求联络，不承诺维修。",
+      "requiresWordIds": ["word-mechanic", "word-i", "word-please", "word-speak", "word-attendant"],
+      "options": [
+        {
+          "id": "unit-transport-help-day-choose-3-mechanic",
+          "english": "Could I speak to the mechanic, please?",
+          "translation": "我可以与修理工说话吗？",
+          "wordIds": ["word-mechanic", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "本次请求联络修理工。接下来沿用这一项。",
+          "effects": { "transport-contact": "mechanic" }
+        },
+        {
+          "id": "unit-transport-help-day-choose-3-attendant",
+          "english": "Could I speak to the attendant, please?",
+          "translation": "我可以与值勤人员说话吗？",
+          "wordIds": ["word-attendant", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "本次请求联络值勤人员。接下来沿用这一项。",
+          "effects": { "transport-contact": "attendant" }
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-help-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-engine",
+        "word-path",
+        "word-mechanic",
+        "word-i",
+        "word-please",
+        "word-help",
+        "word-check",
+        "word-speak",
+        "word-use",
+        "word-attendant",
+        "word-sidewalk",
+        "word-tire"
+      ],
+      "speaker": "虚构交通资料台 Lin",
+      "line": "Which label, walking route, and contact do you choose?",
+      "lineTranslation": "你选择哪张标签、哪条步行路线和哪位联络人？",
+      "cases": [
+        {
+          "when": { "part-label": "engine", "walking-route": "path", "transport-contact": "mechanic" },
+          "prompt": "这次选了发动机标签、公园步道、修理工。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-1",
+              "english": "Could you help me check the engine label, please? I will use the park path. Could I speak to the mechanic, please?",
+              "translation": "我请求核对发动机标签，计划走公园步道，并请求联络修理工。",
+              "wordIds": [
+                "word-engine",
+                "word-path",
+                "word-mechanic",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读发动机样例标签，计划走给定公园步道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the engine label, please? I will use the park path. Could I speak to the mechanic, please?",
+                "Please help me check the engine label. I am going to use the park path. I would like to speak to the mechanic, please.",
+                "I would like help checking the engine label, please. I plan to use the park path. May I speak to the mechanic, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "engine", "walking-route": "path", "transport-contact": "attendant" },
+          "prompt": "这次选了发动机标签、公园步道、值勤人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-2",
+              "english": "Could you help me check the engine label, please? I will use the park path. Could I speak to the attendant, please?",
+              "translation": "我请求核对发动机标签，计划走公园步道，并请求联络值勤人员。",
+              "wordIds": [
+                "word-engine",
+                "word-path",
+                "word-attendant",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读发动机样例标签，计划走给定公园步道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the engine label, please? I will use the park path. Could I speak to the attendant, please?",
+                "Please help me check the engine label. I am going to use the park path. I would like to speak to the attendant, please.",
+                "I would like help checking the engine label, please. I plan to use the park path. May I speak to the attendant, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "engine", "walking-route": "sidewalk", "transport-contact": "mechanic" },
+          "prompt": "这次选了发动机标签、人行道、修理工。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-3",
+              "english": "Could you help me check the engine label, please? I will use the sidewalk. Could I speak to the mechanic, please?",
+              "translation": "我请求核对发动机标签，计划走人行道，并请求联络修理工。",
+              "wordIds": [
+                "word-engine",
+                "word-sidewalk",
+                "word-mechanic",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读发动机样例标签，计划走给定人行道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the engine label, please? I will use the sidewalk. Could I speak to the mechanic, please?",
+                "Please help me check the engine label. I am going to use the sidewalk. I would like to speak to the mechanic, please.",
+                "I would like help checking the engine label, please. I plan to use the sidewalk. May I speak to the mechanic, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "engine", "walking-route": "sidewalk", "transport-contact": "attendant" },
+          "prompt": "这次选了发动机标签、人行道、值勤人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-4",
+              "english": "Could you help me check the engine label, please? I will use the sidewalk. Could I speak to the attendant, please?",
+              "translation": "我请求核对发动机标签，计划走人行道，并请求联络值勤人员。",
+              "wordIds": [
+                "word-engine",
+                "word-sidewalk",
+                "word-attendant",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读发动机样例标签，计划走给定人行道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the engine label, please? I will use the sidewalk. Could I speak to the attendant, please?",
+                "Please help me check the engine label. I am going to use the sidewalk. I would like to speak to the attendant, please.",
+                "I would like help checking the engine label, please. I plan to use the sidewalk. May I speak to the attendant, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "path", "transport-contact": "mechanic" },
+          "prompt": "这次选了轮胎标签、公园步道、修理工。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-5",
+              "english": "Could you help me check the tire label, please? I will use the park path. Could I speak to the mechanic, please?",
+              "translation": "我请求核对轮胎标签，计划走公园步道，并请求联络修理工。",
+              "wordIds": [
+                "word-tire",
+                "word-path",
+                "word-mechanic",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读轮胎样例标签，计划走给定公园步道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the tire label, please? I will use the park path. Could I speak to the mechanic, please?",
+                "Please help me check the tire label. I am going to use the park path. I would like to speak to the mechanic, please.",
+                "I would like help checking the tire label, please. I plan to use the park path. May I speak to the mechanic, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "path", "transport-contact": "attendant" },
+          "prompt": "这次选了轮胎标签、公园步道、值勤人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-6",
+              "english": "Could you help me check the tire label, please? I will use the park path. Could I speak to the attendant, please?",
+              "translation": "我请求核对轮胎标签，计划走公园步道，并请求联络值勤人员。",
+              "wordIds": [
+                "word-tire",
+                "word-path",
+                "word-attendant",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读轮胎样例标签，计划走给定公园步道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the tire label, please? I will use the park path. Could I speak to the attendant, please?",
+                "Please help me check the tire label. I am going to use the park path. I would like to speak to the attendant, please.",
+                "I would like help checking the tire label, please. I plan to use the park path. May I speak to the attendant, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "sidewalk", "transport-contact": "mechanic" },
+          "prompt": "这次选了轮胎标签、人行道、修理工。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-7",
+              "english": "Could you help me check the tire label, please? I will use the sidewalk. Could I speak to the mechanic, please?",
+              "translation": "我请求核对轮胎标签，计划走人行道，并请求联络修理工。",
+              "wordIds": [
+                "word-tire",
+                "word-sidewalk",
+                "word-mechanic",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读轮胎样例标签，计划走给定人行道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the tire label, please? I will use the sidewalk. Could I speak to the mechanic, please?",
+                "Please help me check the tire label. I am going to use the sidewalk. I would like to speak to the mechanic, please.",
+                "I would like help checking the tire label, please. I plan to use the sidewalk. May I speak to the mechanic, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "sidewalk", "transport-contact": "attendant" },
+          "prompt": "这次选了轮胎标签、人行道、值勤人员。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-transport-help-day-final-8",
+              "english": "Could you help me check the tire label, please? I will use the sidewalk. Could I speak to the attendant, please?",
+              "translation": "我请求核对轮胎标签，计划走人行道，并请求联络值勤人员。",
+              "wordIds": [
+                "word-tire",
+                "word-sidewalk",
+                "word-attendant",
+                "word-i",
+                "word-please",
+                "word-help",
+                "word-check",
+                "word-speak",
+                "word-use"
+              ],
+              "acceptable": true,
+              "feedback": "你请求读轮胎样例标签，计划走给定人行道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。",
+              "accepted": [
+                "Could you help me check the tire label, please? I will use the sidewalk. Could I speak to the attendant, please?",
+                "Please help me check the tire label. I am going to use the sidewalk. I would like to speak to the attendant, please.",
+                "I would like help checking the tire label, please. I plan to use the sidewalk. May I speak to the attendant, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Does checking a label mean the vehicle is repaired?",
+        "translation": "检查标签就表示车已经修好了吗？",
+        "reply": "No. This is a request to read a sample label. No repair is reported.",
+        "replyTranslation": "不是，这只是请求读样例标签，没有车辆已修好的消息。"
+      }
+    },
+    {
+      "id": "unit-transport-help-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "part-label": "engine", "walking-route": "path", "transport-contact": "mechanic" },
+          "prompt": "你请求读发动机样例标签，计划走给定公园步道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "engine", "walking-route": "path", "transport-contact": "attendant" },
+          "prompt": "你请求读发动机样例标签，计划走给定公园步道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "engine", "walking-route": "sidewalk", "transport-contact": "mechanic" },
+          "prompt": "你请求读发动机样例标签，计划走给定人行道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "engine", "walking-route": "sidewalk", "transport-contact": "attendant" },
+          "prompt": "你请求读发动机样例标签，计划走给定人行道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "path", "transport-contact": "mechanic" },
+          "prompt": "你请求读轮胎样例标签，计划走给定公园步道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "path", "transport-contact": "attendant" },
+          "prompt": "你请求读轮胎样例标签，计划走给定公园步道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "sidewalk", "transport-contact": "mechanic" },
+          "prompt": "你请求读轮胎样例标签，计划走给定人行道，并请求联络修理工。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire", "walking-route": "sidewalk", "transport-contact": "attendant" },
+          "prompt": "你请求读轮胎样例标签，计划走给定人行道，并请求联络值勤人员。没有出发、维修、行李搬运或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "请求核对发动机或轮胎标签，计划走公园步道或人行道，再请求联络给定交通人员。",
+    "icon": "compass",
+    "minutes": 16,
+    "order": 195,
+    "theme": "travel"
+  }
+}

@@ -1,0 +1,871 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-documents-day",
+  "type": "application",
+  "title": "综合：整理文件、附件与引用，再发出清楚的版本",
+  "description": "把三段词句连成一次工作沟通，读懂回应，选择下一步，再沿用自己的选择表达。",
+  "contextDefaults": {
+    "focus": null,
+    "method": null,
+    "followup": null
+  },
+  "words": [
+    {
+      "id": "word-draft",
+      "english": "draft",
+      "translation": "草稿；起草",
+      "example": "Please revise the draft before you send it. I will revise the draft. I am going to revise the draft. I plan to revise the draft.",
+      "exampleTranslation": "请先修订草稿，再把它发出去。 我会修订草稿。 我打算修订草稿。 我计划修订草稿。"
+    },
+    {
+      "id": "word-edit",
+      "english": "edit",
+      "translation": "编辑；修改",
+      "example": "I will edit the next revision of the document.",
+      "exampleTranslation": "我会编辑文件的下一版修订稿。"
+    },
+    {
+      "id": "word-revise",
+      "english": "revise",
+      "translation": "修订；修改",
+      "example": "Please revise the draft before you send it. I will revise the draft. I am going to revise the draft. I plan to revise the draft.",
+      "exampleTranslation": "请先修订草稿，再把它发出去。 我会修订草稿。 我打算修订草稿。 我计划修订草稿。"
+    },
+    {
+      "id": "word-revision",
+      "english": "revision",
+      "translation": "修订；修订稿",
+      "example": "I will edit the next revision of the document.",
+      "exampleTranslation": "我会编辑文件的下一版修订稿。"
+    },
+    {
+      "id": "word-documentation",
+      "english": "documentation",
+      "translation": "文件资料；说明文档",
+      "example": "The documentation is included as an attachment.",
+      "exampleTranslation": "说明文档已作为附件附上。"
+    },
+    {
+      "id": "word-attachment",
+      "english": "attachment",
+      "translation": "附件",
+      "example": "The documentation is included as an attachment. I will check the attachment. I am going to check the attachment. I plan to check the attachment.",
+      "exampleTranslation": "说明文档已作为附件附上。 我会检查附件。 我打算检查附件。 我计划检查附件。"
+    },
+    {
+      "id": "word-attach",
+      "english": "attach",
+      "translation": "附上；连接",
+      "example": "Attach the cable when you start and detach it when you finish.",
+      "exampleTranslation": "开始时接上电缆，结束后再把它拆下。"
+    },
+    {
+      "id": "word-detach",
+      "english": "detach",
+      "translation": "拆下；解除连接",
+      "example": "Attach the cable when you start and detach it when you finish.",
+      "exampleTranslation": "开始时接上电缆，结束后再把它拆下。"
+    },
+    {
+      "id": "word-appendix",
+      "english": "appendix",
+      "translation": "附录",
+      "example": "Use the index to find the appendix.",
+      "exampleTranslation": "利用索引找到附录。"
+    },
+    {
+      "id": "word-index",
+      "english": "index",
+      "translation": "索引",
+      "example": "Use the index to find the appendix.",
+      "exampleTranslation": "利用索引找到附录。"
+    },
+    {
+      "id": "word-glossary",
+      "english": "glossary",
+      "translation": "术语表",
+      "example": "The glossary explains a term used in this paragraph. I will read the glossary. I am going to read the glossary. I plan to read the glossary.",
+      "exampleTranslation": "术语表解释了这个段落里使用的一个术语。 我会阅读术语表。 我打算阅读术语表。 我计划阅读术语表。"
+    },
+    {
+      "id": "word-paragraph",
+      "english": "paragraph",
+      "translation": "段落",
+      "example": "The glossary explains a term used in this paragraph.",
+      "exampleTranslation": "术语表解释了这个段落里使用的一个术语。"
+    },
+    {
+      "id": "word-heading",
+      "english": "heading",
+      "translation": "标题；小标题",
+      "example": "The heading is short, and the headline is in larger text.",
+      "exampleTranslation": "小标题简短，大标题的字号更大。"
+    },
+    {
+      "id": "word-headline",
+      "english": "headline",
+      "translation": "大标题；新闻标题",
+      "example": "The heading is short, and the headline is in larger text.",
+      "exampleTranslation": "小标题简短，大标题的字号更大。"
+    },
+    {
+      "id": "word-footer",
+      "english": "footer",
+      "translation": "页脚",
+      "example": "The footer gives the source of the quotation.",
+      "exampleTranslation": "页脚注明了这段引文的来源。"
+    },
+    {
+      "id": "word-quotation",
+      "english": "quotation",
+      "translation": "引文；报价",
+      "example": "The footer gives the source of the quotation.",
+      "exampleTranslation": "页脚注明了这段引文的来源。"
+    },
+    {
+      "id": "word-quote",
+      "english": "quote",
+      "translation": "引用；报价",
+      "example": "If you quote the report, include a citation.",
+      "exampleTranslation": "如果引用这份报告，请标明出处。"
+    },
+    {
+      "id": "word-citation",
+      "english": "citation",
+      "translation": "引文标注；引用出处",
+      "example": "If you quote the report, include a citation. I will check the citation. I am going to check the citation. I plan to check the citation.",
+      "exampleTranslation": "如果引用这份报告，请标明出处。 我会检查引文出处。 我打算检查引文出处。 我计划检查引文出处。"
+    },
+    {
+      "id": "word-cite",
+      "english": "cite",
+      "translation": "引用；引证",
+      "example": "Cite each source and list it in the bibliography.",
+      "exampleTranslation": "引用每个来源，并把它列入参考书目。"
+    },
+    {
+      "id": "word-bibliography",
+      "english": "bibliography",
+      "translation": "参考书目",
+      "example": "Cite each source and list it in the bibliography.",
+      "exampleTranslation": "引用每个来源，并把它列入参考书目。"
+    },
+    {
+      "id": "word-proofread",
+      "english": "proofread",
+      "translation": "校对",
+      "example": "Please proofread the text after the spellcheck. I will proofread the caption. I am going to proofread the caption. I plan to proofread the caption.",
+      "exampleTranslation": "请在拼写检查后继续校对文字。 我会校对图片说明。 我打算校对图片说明。 我计划校对图片说明。"
+    },
+    {
+      "id": "word-spellcheck",
+      "english": "spellcheck",
+      "translation": "拼写检查",
+      "example": "Please proofread the text after the spellcheck.",
+      "exampleTranslation": "请在拼写检查后继续校对文字。"
+    },
+    {
+      "id": "word-punctuation",
+      "english": "punctuation",
+      "translation": "标点符号",
+      "example": "Check the punctuation in the caption.",
+      "exampleTranslation": "检查图片说明中的标点符号。"
+    },
+    {
+      "id": "word-caption",
+      "english": "caption",
+      "translation": "图片说明；字幕",
+      "example": "Check the punctuation in the caption. I will proofread the caption. I am going to proofread the caption. I plan to proofread the caption.",
+      "exampleTranslation": "检查图片说明中的标点符号。 我会校对图片说明。 我打算校对图片说明。 我计划校对图片说明。"
+    },
+    {
+      "id": "word-annotate",
+      "english": "annotate",
+      "translation": "加注释",
+      "example": "Annotate this page with a short annotation.",
+      "exampleTranslation": "在这一页加一条简短注释。"
+    },
+    {
+      "id": "word-annotation",
+      "english": "annotation",
+      "translation": "注释",
+      "example": "Annotate this page with a short annotation.",
+      "exampleTranslation": "在这一页加一条简短注释。"
+    },
+    {
+      "id": "word-format",
+      "english": "format",
+      "translation": "格式；排版",
+      "example": "Keep the same format and font throughout the document.",
+      "exampleTranslation": "整份文档使用一致的格式和字体。"
+    },
+    {
+      "id": "word-font",
+      "english": "font",
+      "translation": "字体",
+      "example": "Keep the same format and font throughout the document.",
+      "exampleTranslation": "整份文档使用一致的格式和字体。"
+    },
+    {
+      "id": "word-typeface",
+      "english": "typeface",
+      "translation": "字体样式",
+      "example": "This typeface fits the simple layout.",
+      "exampleTranslation": "这种字体样式适合这个简洁的版面。"
+    },
+    {
+      "id": "word-layout",
+      "english": "layout",
+      "translation": "版面布局",
+      "example": "This typeface fits the simple layout. I will check the layout. I am going to check the layout. I plan to check the layout.",
+      "exampleTranslation": "这种字体样式适合这个简洁的版面。 我会检查版面布局。 我打算检查版面布局。 我计划检查版面布局。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will revise the draft. I will check the attachment.",
+      "exampleTranslation": "我会修订草稿。 我会检查附件。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the glossary.",
+      "exampleTranslation": "我会阅读术语表。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the attachment. I will check the citation.",
+      "exampleTranslation": "我会检查附件。 我会检查引文出处。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-documents-day-1",
+      "title": "词卡 1",
+      "wordIds": ["word-draft", "word-edit", "word-revise", "word-revision", "word-documentation"]
+    },
+    {
+      "id": "group-work-documents-day-2",
+      "title": "词卡 2",
+      "wordIds": ["word-attachment", "word-attach", "word-detach", "word-appendix", "word-index"]
+    },
+    {
+      "id": "group-work-documents-day-3",
+      "title": "词卡 3",
+      "wordIds": ["word-glossary", "word-paragraph", "word-heading", "word-headline", "word-footer"]
+    },
+    {
+      "id": "group-work-documents-day-4",
+      "title": "词卡 4",
+      "wordIds": ["word-quotation", "word-quote", "word-citation", "word-cite", "word-bibliography"]
+    },
+    {
+      "id": "group-work-documents-day-5",
+      "title": "词卡 5",
+      "wordIds": ["word-proofread", "word-spellcheck", "word-punctuation", "word-caption", "word-annotate"]
+    },
+    {
+      "id": "group-work-documents-day-6",
+      "title": "词卡 6",
+      "wordIds": ["word-annotation", "word-format", "word-font", "word-typeface", "word-layout"]
+    },
+    {
+      "id": "group-work-documents-day-7",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会修订草稿。",
+        "b": "我会检查附件。"
+      }
+    },
+    {
+      "key": "method",
+      "title": "第 2 项计划",
+      "values": {
+        "a": "我会阅读术语表。",
+        "b": "我会检查引文出处。"
+      }
+    },
+    {
+      "key": "followup",
+      "title": "第 3 项计划",
+      "values": {
+        "a": "我会校对图片说明。",
+        "b": "我会检查版面布局。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-documents-day-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-documents-day-1"
+    },
+    {
+      "id": "unit-work-documents-day-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-documents-day-2"
+    },
+    {
+      "id": "unit-work-documents-day-teach-3",
+      "kind": "teach",
+      "title": "词卡 3",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-documents-day-3"
+    },
+    {
+      "id": "unit-work-documents-day-teach-4",
+      "kind": "teach",
+      "title": "词卡 4",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-documents-day-4"
+    },
+    {
+      "id": "unit-work-documents-day-teach-5",
+      "kind": "teach",
+      "title": "词卡 5",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-documents-day-5"
+    },
+    {
+      "id": "unit-work-documents-day-teach-6",
+      "kind": "teach",
+      "title": "词卡 6",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-documents-day-6"
+    },
+    {
+      "id": "unit-work-documents-day-teach-7",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-documents-day-7"
+    },
+    {
+      "id": "unit-work-documents-day-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-draft", "word-revise", "word-glossary", "word-paragraph"],
+      "speaker": "同事 Jo",
+      "line": "Please revise the draft before you send it.",
+      "lineTranslation": "请先修订草稿，再把它发出去。",
+      "options": [
+        {
+          "id": "unit-work-documents-day-recognize-1-yes",
+          "english": "Please revise the draft before you send it.",
+          "translation": "请先修订草稿，再把它发出去。",
+          "wordIds": ["word-draft", "word-revise"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-documents-day-recognize-1-other",
+          "english": "The glossary explains a term used in this paragraph.",
+          "translation": "术语表解释了这个段落里使用的一个术语。",
+          "wordIds": ["word-glossary", "word-paragraph"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-documents-day-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-glossary", "word-paragraph", "word-proofread", "word-spellcheck"],
+      "speaker": "同事 Jo",
+      "line": "The glossary explains a term used in this paragraph.",
+      "lineTranslation": "术语表解释了这个段落里使用的一个术语。",
+      "options": [
+        {
+          "id": "unit-work-documents-day-recognize-2-yes",
+          "english": "The glossary explains a term used in this paragraph.",
+          "translation": "术语表解释了这个段落里使用的一个术语。",
+          "wordIds": ["word-glossary", "word-paragraph"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-documents-day-recognize-2-other",
+          "english": "Please proofread the text after the spellcheck.",
+          "translation": "请在拼写检查后继续校对文字。",
+          "wordIds": ["word-proofread", "word-spellcheck"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-documents-day-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-proofread", "word-spellcheck", "word-draft", "word-revise"],
+      "speaker": "同事 Jo",
+      "line": "Please proofread the text after the spellcheck.",
+      "lineTranslation": "请在拼写检查后继续校对文字。",
+      "options": [
+        {
+          "id": "unit-work-documents-day-recognize-3-yes",
+          "english": "Please proofread the text after the spellcheck.",
+          "translation": "请在拼写检查后继续校对文字。",
+          "wordIds": ["word-proofread", "word-spellcheck"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-documents-day-recognize-3-other",
+          "english": "Please revise the draft before you send it.",
+          "translation": "请先修订草稿，再把它发出去。",
+          "wordIds": ["word-draft", "word-revise"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-documents-day-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-revise", "word-draft", "word-i"],
+      "tokens": ["revise", "the", "draft.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-documents-day-order-plan",
+          "english": "I will revise the draft.",
+          "translation": "我会修订草稿。",
+          "wordIds": ["word-revise", "word-draft", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will revise the draft.",
+            "I am going to revise the draft.",
+            "I plan to revise the draft."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-documents-day-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-revise",
+        "word-draft",
+        "word-i",
+        "word-attachment",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-documents-day-choose-focus-a",
+          "english": "I will revise the draft.",
+          "translation": "我会修订草稿。",
+          "wordIds": ["word-revise", "word-draft", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will revise the draft.",
+            "I am going to revise the draft.",
+            "I plan to revise the draft."
+          ]
+        },
+        {
+          "id": "unit-work-documents-day-choose-focus-b",
+          "english": "I will check the attachment.",
+          "translation": "我会检查附件。",
+          "wordIds": ["word-attachment", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will check the attachment.",
+            "I am going to check the attachment.",
+            "I plan to check the attachment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-documents-day-choose-method",
+      "kind": "choice",
+      "title": "选第 2 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-glossary",
+        "word-i",
+        "word-citation",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-documents-day-choose-method-a",
+          "english": "I will read the glossary.",
+          "translation": "我会阅读术语表。",
+          "wordIds": ["word-glossary", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "a"
+          },
+          "accepted": [
+            "I will read the glossary.",
+            "I am going to read the glossary.",
+            "I plan to read the glossary."
+          ]
+        },
+        {
+          "id": "unit-work-documents-day-choose-method-b",
+          "english": "I will check the citation.",
+          "translation": "我会检查引文出处。",
+          "wordIds": ["word-citation", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "b"
+          },
+          "accepted": [
+            "I will check the citation.",
+            "I am going to check the citation.",
+            "I plan to check the citation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-documents-day-choose-followup",
+      "kind": "choice",
+      "title": "选第 3 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-proofread",
+        "word-caption",
+        "word-i",
+        "word-layout",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-documents-day-choose-followup-a",
+          "english": "I will proofread the caption.",
+          "translation": "我会校对图片说明。",
+          "wordIds": ["word-proofread", "word-caption", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "a"
+          },
+          "accepted": [
+            "I will proofread the caption.",
+            "I am going to proofread the caption.",
+            "I plan to proofread the caption."
+          ]
+        },
+        {
+          "id": "unit-work-documents-day-choose-followup-b",
+          "english": "I will check the layout.",
+          "translation": "我会检查版面布局。",
+          "wordIds": ["word-layout", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "b"
+          },
+          "accepted": [
+            "I will check the layout.",
+            "I am going to check the layout.",
+            "I plan to check the layout."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-documents-day-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-revise",
+        "word-draft",
+        "word-i",
+        "word-attachment",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-documents-day-express-focus-a",
+              "english": "I will revise the draft.",
+              "translation": "我会修订草稿。",
+              "wordIds": ["word-revise", "word-draft", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will revise the draft.",
+                "I am going to revise the draft.",
+                "I plan to revise the draft."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-documents-day-express-focus-b",
+              "english": "I will check the attachment.",
+              "translation": "我会检查附件。",
+              "wordIds": ["word-attachment", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the attachment.",
+                "I am going to check the attachment.",
+                "I plan to check the attachment."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-documents-day-express-method",
+      "kind": "express",
+      "title": "自己说清第 2 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-glossary",
+        "word-i",
+        "word-citation",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "method": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-documents-day-express-method-a",
+              "english": "I will read the glossary.",
+              "translation": "我会阅读术语表。",
+              "wordIds": ["word-glossary", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the glossary.",
+                "I am going to read the glossary.",
+                "I plan to read the glossary."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "method": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-documents-day-express-method-b",
+              "english": "I will check the citation.",
+              "translation": "我会检查引文出处。",
+              "wordIds": ["word-citation", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the citation.",
+                "I am going to check the citation.",
+                "I plan to check the citation."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-documents-day-express-followup",
+      "kind": "express",
+      "title": "自己说清第 3 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-proofread",
+        "word-caption",
+        "word-i",
+        "word-layout",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "followup": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-documents-day-express-followup-a",
+              "english": "I will proofread the caption.",
+              "translation": "我会校对图片说明。",
+              "wordIds": ["word-proofread", "word-caption", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will proofread the caption.",
+                "I am going to proofread the caption.",
+                "I plan to proofread the caption."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "followup": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-documents-day-express-followup-b",
+              "english": "I will check the layout.",
+              "translation": "我会检查版面布局。",
+              "wordIds": ["word-layout", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the layout.",
+                "I am going to check the layout.",
+                "I plan to check the layout."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-documents-day-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-documents-day-review-done",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 207,
+    "theme": "work",
+    "summary": "整理文件与附件；组织段落和引用；校对文字并调整排版"
+  }
+}

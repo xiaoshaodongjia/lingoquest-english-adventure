@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 1,
+  "tasks": [
+    {
+      "id": "writing-renting-1",
+      "title": "向房东核对宽带",
+      "situation": "你准备签租约，想确认租金是否包含宽带，以及连接问题应该找谁处理。",
+      "sourceUnitId": "unit-scenario-renting-first",
+      "wordIds": ["word-landlord", "word-broadband"],
+      "checks": [
+        { "id": "purpose", "label": "说明租住需求" },
+        { "id": "request", "label": "询问宽带费用" },
+        { "id": "detail", "label": "确认联系对象" }
+      ],
+      "examples": [
+        {
+          "english": "Could you ask the landlord whether broadband is included in the rent?",
+          "translation": "你能问问房东，租金是否包含宽带吗？"
+        },
+        {
+          "english": "I would like to check the broadband connection with the landlord before I move in.",
+          "translation": "我想在搬入前和房东核对宽带连接的情况。"
+        }
+      ],
+      "words": [
+        { "id": "word-landlord", "english": "landlord", "translation": "房东" },
+        { "id": "word-broadband", "english": "broadband", "translation": "宽带网络" }
+      ],
+      "groupId": "course-group-scenario-renting-day",
+      "groupTitle": "租房与安顿",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-renting-2",
+      "title": "核对押金和转租",
+      "situation": "你打算短租一个月，付款前需要了解押金能否退还，以及能否转租。",
+      "sourceUnitId": "unit-scenario-renting-second",
+      "wordIds": ["word-refundable", "word-sublet"],
+      "checks": [
+        { "id": "purpose", "label": "说明租住安排" },
+        { "id": "request", "label": "问清押金退还" },
+        { "id": "detail", "label": "询问转租许可" }
+      ],
+      "examples": [
+        {
+          "english": "Is the deposit refundable, and am I allowed to sublet the flat for one month?",
+          "translation": "押金可以退还吗？我可以把公寓转租一个月吗？"
+        },
+        {
+          "english": "Could you confirm whether the deposit is refundable and whether I can sublet this room?",
+          "translation": "请确认一下押金是否可退，以及我能否转租这个房间。"
+        }
+      ],
+      "words": [
+        { "id": "word-refundable", "english": "refundable", "translation": "可以退还的" },
+        { "id": "word-sublet", "english": "sublet", "translation": "转租" }
+      ],
+      "groupId": "course-group-scenario-renting-day",
+      "groupTitle": "租房与安顿",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-renting-3",
+      "title": "询问住处和楼宇联系人",
+      "situation": "你正在找下周入住的住处，想知道这栋楼是否有可以联系的看管员。",
+      "sourceUnitId": "unit-scenario-renting-third",
+      "wordIds": ["word-caretaker", "word-accommodation"],
+      "checks": [
+        { "id": "purpose", "label": "说清入住需求" },
+        { "id": "request", "label": "询问住处信息" },
+        { "id": "detail", "label": "确认联系对象" }
+      ],
+      "examples": [
+        {
+          "english": "I am looking for accommodation for next week. Is there a caretaker I can speak to?",
+          "translation": "我在找下周的住处。这里有我可以联系的楼宇看管员吗？"
+        },
+        {
+          "english": "Could the caretaker tell me whether any accommodation is available in this building?",
+          "translation": "看管员能告诉我这栋楼里是否有可住的房间吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-caretaker", "english": "caretaker", "translation": "楼宇看管员；照料者" },
+        { "id": "word-accommodation", "english": "accommodation", "translation": "住宿；住处" }
+      ],
+      "groupId": "course-group-scenario-renting-day",
+      "groupTitle": "租房与安顿",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-laundry-1",
+      "title": "询问洗涤剂的用法",
+      "situation": "你第一次使用一款洗涤剂，不知道应该用多少，也想确认衣物是否需要再次漂洗。",
+      "sourceUnitId": "unit-scenario-laundry-first",
+      "wordIds": ["word-detergent", "word-rinse"],
+      "checks": [
+        { "id": "purpose", "label": "说明不熟悉产品" },
+        { "id": "request", "label": "问清用量" },
+        { "id": "detail", "label": "询问漂洗步骤" }
+      ],
+      "examples": [
+        {
+          "english": "How much detergent should I use, and should I rinse the shirt again?",
+          "translation": "我应该用多少洗涤剂？这件衬衫还需要再漂洗一次吗？"
+        },
+        {
+          "english": "Could you show me how to use this detergent and rinse these clothes?",
+          "translation": "你能教我如何使用这种洗涤剂并漂洗这些衣服吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-detergent", "english": "detergent", "translation": "洗涤剂" },
+        { "id": "word-rinse", "english": "rinse", "translation": "冲洗；漂洗" }
+      ],
+      "groupId": "course-group-scenario-laundry-day",
+      "groupTitle": "洗衣与家务",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-laundry-2",
+      "title": "确认清洁顺序",
+      "situation": "你需要清洗一块布并清洁餐桌，想确认先浸泡还是先消毒。",
+      "sourceUnitId": "unit-scenario-laundry-second",
+      "wordIds": ["word-soak", "word-disinfect"],
+      "checks": [
+        { "id": "purpose", "label": "说明要清洁的物品" },
+        { "id": "request", "label": "询问处理顺序" },
+        { "id": "detail", "label": "明确两项动作" }
+      ],
+      "examples": [
+        {
+          "english": "Should I soak the cloth first and then disinfect the table?",
+          "translation": "我应该先浸泡这块布，再给桌子消毒吗？"
+        },
+        {
+          "english": "Could you help me soak this cloth and disinfect the kitchen table afterwards?",
+          "translation": "你能帮我浸泡这块布，之后再给厨房桌子消毒吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-soak", "english": "soak", "translation": "浸泡" },
+        { "id": "word-disinfect", "english": "disinfect", "translation": "消毒" }
+      ],
+      "groupId": "course-group-scenario-laundry-day",
+      "groupTitle": "洗衣与家务",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-laundry-3",
+      "title": "请人处理床品和脏衣",
+      "situation": "客人即将到来，你想请室友清洗厚被子并清空脏衣篮。",
+      "sourceUnitId": "unit-scenario-laundry-third",
+      "wordIds": ["word-duvet", "word-hamper"],
+      "checks": [
+        { "id": "purpose", "label": "交代准备背景" },
+        { "id": "request", "label": "提出具体请求" },
+        { "id": "detail", "label": "说明需要处理的物品" }
+      ],
+      "examples": [
+        {
+          "english": "Could you wash the duvet and empty the hamper before our guests arrive?",
+          "translation": "客人到来前，你能洗一下厚被子并清空脏衣篮吗？"
+        },
+        {
+          "english": "The duvet needs washing. Could you take the clothes out of the hamper too?",
+          "translation": "厚被子需要清洗。你也能把脏衣篮里的衣服拿出来吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-duvet", "english": "duvet", "translation": "羽绒被；厚被子" },
+        { "id": "word-hamper", "english": "hamper", "translation": "装脏衣物的篮子；妨碍" }
+      ],
+      "groupId": "course-group-scenario-laundry-day",
+      "groupTitle": "洗衣与家务",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-home-1",
+      "title": "向房东说明温控和管道问题",
+      "situation": "房间很冷，而且水管出现问题。你需要请房东检查两个地方。",
+      "sourceUnitId": "unit-scenario-home-first",
+      "wordIds": ["word-thermostat", "word-plumbing"],
+      "checks": [
+        { "id": "purpose", "label": "描述房屋问题" },
+        { "id": "request", "label": "指出两处设施" },
+        { "id": "detail", "label": "请求安排检查" }
+      ],
+      "examples": [
+        {
+          "english": "The room is cold. Could you check the thermostat and the plumbing?",
+          "translation": "房间很冷。你能检查一下温控器和管道吗？"
+        },
+        {
+          "english": "I think there is a problem with the thermostat and the plumbing. Could someone have a look?",
+          "translation": "我觉得温控器和管道有问题。能请人来看一下吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-thermostat", "english": "thermostat", "translation": "温控器" },
+        { "id": "word-plumbing", "english": "plumbing", "translation": "管道设施；管道工程" }
+      ],
+      "groupId": "course-group-scenario-home-day",
+      "groupTitle": "家电与房屋报修",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-home-2",
+      "title": "安排水管工并说明电灯问题",
+      "situation": "你发现水管漏水，同时电灯开关不工作，想联系物业安排维修。",
+      "sourceUnitId": "unit-scenario-home-second",
+      "wordIds": ["word-plumber", "word-switch"],
+      "checks": [
+        { "id": "purpose", "label": "说明维修需求" },
+        { "id": "request", "label": "请求水管工" },
+        { "id": "detail", "label": "补充开关问题" }
+      ],
+      "examples": [
+        {
+          "english": "Could you call a plumber? The light switch is not working either.",
+          "translation": "你能联系水管工吗？电灯开关也不工作了。"
+        },
+        {
+          "english": "I need a plumber for the leak, and I would like someone to check the switch.",
+          "translation": "我需要水管工处理漏水，也想请人检查开关。"
+        }
+      ],
+      "words": [
+        { "id": "word-plumber", "english": "plumber", "translation": "管道工" },
+        { "id": "word-switch", "english": "switch", "translation": "开关；切换" }
+      ],
+      "groupId": "course-group-scenario-home-day",
+      "groupTitle": "家电与房屋报修",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-home-3",
+      "title": "借工具更换灯泡",
+      "situation": "灯泡坏了，你想向邻居借工具箱，并确认能否自行更换。",
+      "sourceUnitId": "unit-scenario-home-third",
+      "wordIds": ["word-bulb", "word-toolbox"],
+      "checks": [
+        { "id": "purpose", "label": "说明灯泡问题" },
+        { "id": "request", "label": "提出借物请求" },
+        { "id": "detail", "label": "询问更换方法" }
+      ],
+      "examples": [
+        {
+          "english": "May I borrow your toolbox to replace this bulb?",
+          "translation": "我可以借你的工具箱来更换这个灯泡吗？"
+        },
+        {
+          "english": "The bulb has stopped working. Could you help me find a toolbox?",
+          "translation": "灯泡不亮了。你能帮我找一个工具箱吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-bulb", "english": "bulb", "translation": "灯泡；球茎" },
+        { "id": "word-toolbox", "english": "toolbox", "translation": "工具箱" }
+      ],
+      "groupId": "course-group-scenario-home-day",
+      "groupTitle": "家电与房屋报修",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-road-1",
+      "title": "说明轮胎和雨刷问题",
+      "situation": "车辆轮胎可能被扎破，雨刷也损坏了，你需要向维修店说明情况。",
+      "sourceUnitId": "unit-scenario-road-first",
+      "wordIds": ["word-puncture", "word-wiper"],
+      "checks": [
+        { "id": "purpose", "label": "说明车辆问题" },
+        { "id": "request", "label": "指出两个部件" },
+        { "id": "detail", "label": "请求检查" }
+      ],
+      "examples": [
+        {
+          "english": "I think I have a puncture, and the wiper is broken. Could you check the car?",
+          "translation": "我觉得轮胎被扎破了，雨刷也坏了。你能检查一下车吗？"
+        },
+        {
+          "english": "Could you repair the puncture and have a look at the wiper?",
+          "translation": "你能修补轮胎破口，并检查一下雨刷吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-puncture", "english": "puncture", "translation": "轮胎破口；刺破" },
+        { "id": "word-wiper", "english": "wiper", "translation": "雨刷；擦拭器" }
+      ],
+      "groupId": "course-group-scenario-road-day",
+      "groupTitle": "车辆与道路求助",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-road-2",
+      "title": "请求道路救援并说明导航问题",
+      "situation": "你的车停在路边，导航设备也没有反应，你需要请求帮助定位。",
+      "sourceUnitId": "unit-scenario-road-second",
+      "wordIds": ["word-roadside", "word-satnav"],
+      "checks": [
+        { "id": "purpose", "label": "交代路边状况" },
+        { "id": "request", "label": "提出救援请求" },
+        { "id": "detail", "label": "说明导航困难" }
+      ],
+      "examples": [
+        {
+          "english": "I need roadside help. My satnav is not working, so I am not sure where I am.",
+          "translation": "我需要道路救援。我的卫星导航不工作，所以不确定自己在哪里。"
+        },
+        {
+          "english": "Could you send roadside assistance? I cannot get a location from the satnav.",
+          "translation": "你能派道路救援吗？我无法从导航设备获得位置。"
+        }
+      ],
+      "words": [
+        { "id": "word-roadside", "english": "roadside", "translation": "路边" },
+        { "id": "word-satnav", "english": "satnav", "translation": "卫星导航设备" }
+      ],
+      "groupId": "course-group-scenario-road-day",
+      "groupTitle": "车辆与道路求助",
+      "stageNumber": 1
+    },
+    {
+      "id": "writing-road-3",
+      "title": "请维修店检查车灯和油门",
+      "situation": "开车时你发现一个车前灯不亮，油门反应也异常，需要预约检查。",
+      "sourceUnitId": "unit-scenario-road-third",
+      "wordIds": ["word-headlight", "word-accelerator"],
+      "checks": [
+        { "id": "purpose", "label": "说明驾驶问题" },
+        { "id": "request", "label": "指出车灯和油门" },
+        { "id": "detail", "label": "请求维修安排" }
+      ],
+      "examples": [
+        {
+          "english": "One headlight is not working, and the accelerator feels unusual. Could I book a check?",
+          "translation": "一个车前灯不亮，油门的感觉也不正常。我可以预约检查吗？"
+        },
+        {
+          "english": "Could you check the headlight and the accelerator before I drive again?",
+          "translation": "在我再次驾驶前，你能检查车前灯和油门吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-headlight", "english": "headlight", "translation": "车前灯" },
+        { "id": "word-accelerator", "english": "accelerator", "translation": "油门；加速装置" }
+      ],
+      "groupId": "course-group-scenario-road-day",
+      "groupTitle": "车辆与道路求助",
+      "stageNumber": 1
+    }
+  ]
+}

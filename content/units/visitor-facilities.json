@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-visitor-facilities",
+  "type": "teaching",
+  "title": "找游客设施，再去湖边或花园",
+  "description": "在本课模拟馆区认识信息中心、洗手间和长椅，选择湖边或花园游览；按原步道回到入口提出设施或游客信息请求，再到所选地点的标示拍照区练习询问拍照许可。",
+  "contextDefaults": {
+    "spot": null,
+    "help": null
+  },
+  "words": [
+    {
+      "id": "word-toilet",
+      "english": "toilet",
+      "translation": "洗手间；厕所",
+      "example": "Where is the toilet? Could you tell me where the toilet is? Do you know where the toilet is?",
+      "exampleTranslation": "洗手间在哪里？可以告诉我洗手间在哪里吗？你知道洗手间在哪里吗？"
+    },
+    {
+      "id": "word-information",
+      "english": "information",
+      "translation": "信息",
+      "example": "Can I have some information, please? Could I have some information, please? I'd like some information, please.",
+      "exampleTranslation": "可以请你给我一些信息吗？可以请你给我一些信息吗？我想要一些信息，谢谢。"
+    },
+    {
+      "id": "word-center",
+      "english": "center",
+      "translation": "中心",
+      "example": "Where is the information center? The toilet is inside the information center. The bench is outside the information center.",
+      "exampleTranslation": "信息中心在哪里？洗手间在信息中心里面。长椅在信息中心外面。"
+    },
+    {
+      "id": "word-bench",
+      "english": "bench",
+      "translation": "长椅",
+      "example": "The bench is outside the information center.",
+      "exampleTranslation": "长椅在信息中心外面。"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "The toilet is inside the information center.",
+      "exampleTranslation": "洗手间在信息中心里面。"
+    },
+    {
+      "id": "word-outside",
+      "english": "outside",
+      "translation": "在外面；向外面",
+      "example": "The bench is outside the information center.",
+      "exampleTranslation": "长椅在信息中心外面。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the toilet? Where is the information center?",
+      "exampleTranslation": "洗手间在哪里？信息中心在哪里？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can I have a map, please? Could I have a map, please? I'd like a map, please.",
+      "exampleTranslation": "可以请你给我一份地图吗？可以请你给我一份地图吗？我想要一份地图，谢谢。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have some information, please? Can I have a map, please?",
+      "exampleTranslation": "可以请你给我一些信息吗？可以请你给我一份地图吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "Can I have a map, please? Could I have a map, please? I'd like a map, please.",
+      "exampleTranslation": "可以请你给我一份地图吗？可以请你给我一份地图吗？我想要一份地图，谢谢。"
+    },
+    {
+      "id": "word-lake",
+      "english": "lake",
+      "translation": "湖",
+      "example": "I'd like to go to the lake. Can I have some information about the lake, please? Could I have some information about the lake, please? I'd like some information about the lake, please.",
+      "exampleTranslation": "我想去湖边。可以请你给我一些关于湖的信息吗？可以请你给我一些关于湖的信息吗？我想要一些关于湖的信息，谢谢。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "I'd like to go to the garden. Can I have some information about the garden, please? Could I have some information about the garden, please? I'd like some information about the garden, please.",
+      "exampleTranslation": "我想去花园。可以请你给我一些关于花园的信息吗？可以请你给我一些关于花园的信息吗？我想要一些关于花园的信息，谢谢。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "The lake and the garden are in the park.",
+      "exampleTranslation": "湖和花园都在公园里。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "Can I have some information about the museum, please?",
+      "exampleTranslation": "可以请你给我一些关于博物馆的信息吗？"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "Can I use my camera to take a photo here? Could I use my camera to take a photo here? May I take a photo here with my camera?",
+      "exampleTranslation": "我可以在这里用相机拍一张照片吗？我可以在这里用相机拍一张照片吗？我可以在这里用相机拍一张照片吗？"
+    },
+    {
+      "id": "word-camera",
+      "english": "camera",
+      "translation": "照相机",
+      "example": "I have a camera. Can I use my camera to take a photo here? Could I use my camera to take a photo here? May I take a photo here with my camera?",
+      "exampleTranslation": "我有一台照相机。我可以在这里用相机拍一张照片吗？我可以在这里用相机拍一张照片吗？我可以在这里用相机拍一张照片吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-visitor-facilities-center",
+      "title": "信息中心内外与礼貌请求",
+      "wordIds": [
+        "word-toilet",
+        "word-information",
+        "word-center",
+        "word-bench",
+        "word-inside",
+        "word-outside",
+        "word-where",
+        "word-please",
+        "word-have",
+        "word-map"
+      ]
+    },
+    {
+      "id": "group-visitor-facilities-spots",
+      "title": "选择湖边或花园，询问景点信息",
+      "wordIds": ["word-lake", "word-garden", "word-park", "word-museum"]
+    },
+    {
+      "id": "group-visitor-facilities-photos",
+      "title": "照片、相机与拍照许可问句",
+      "wordIds": ["word-photo", "word-camera"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "spot",
+      "title": "本次游览地点",
+      "values": {
+        "lake": "湖边",
+        "garden": "花园"
+      }
+    },
+    {
+      "key": "help",
+      "title": "回到入口后的请求",
+      "values": {
+        "toilet": "询问洗手间位置",
+        "information": "请求所选景点的游客信息"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-visitor-facilities-teach-center",
+      "kind": "teach",
+      "title": "先认识入口的信息中心",
+      "prompt": "本次使用模拟馆区地图：博物馆和公园共用入口处的信息中心，你从信息中心门口出发。地图明确标出洗手间在中心里面（inside），长椅在中心外面（outside）。先看词卡与完整问句；information是不可数名词，说some information；information center是信息中心。这里的地图只用于本课模拟游览。",
+      "requiresWordIds": [],
+      "groupId": "group-visitor-facilities-center"
+    },
+    {
+      "id": "unit-visitor-facilities-find-inside",
+      "kind": "recognize",
+      "title": "看清中心里面的设施",
+      "prompt": "按本次模拟地图，选择说明信息中心里面设施的那一句。",
+      "requiresWordIds": [
+        "word-toilet",
+        "word-information",
+        "word-center",
+        "word-inside",
+        "word-bench",
+        "word-outside"
+      ],
+      "line": "The toilet is inside the information center.",
+      "lineTranslation": "洗手间在信息中心里面。",
+      "speaker": "模拟馆区地图卡",
+      "options": [
+        {
+          "id": "visitor-toilet-inside",
+          "english": "The toilet is inside the information center.",
+          "translation": "洗手间在信息中心里面。",
+          "wordIds": ["word-toilet", "word-inside", "word-information", "word-center"],
+          "acceptable": true,
+          "feedback": "inside表示在里面；本次地图把洗手间标在信息中心内。"
+        },
+        {
+          "id": "visitor-bench-outside-inside-task",
+          "english": "The bench is outside the information center.",
+          "translation": "长椅在信息中心外面。",
+          "wordIds": ["word-bench", "word-outside", "word-information", "word-center"],
+          "acceptable": false,
+          "feedback": "这句说明中心外面的长椅；本页要找中心里面的设施。"
+        }
+      ],
+      "clarification": {
+        "english": "Do you mean inside the information center?",
+        "translation": "你是说在信息中心里面吗？",
+        "reply": "Yes. The toilet is inside the information center.",
+        "replyTranslation": "是的。洗手间在信息中心里面。"
+      }
+    },
+    {
+      "id": "unit-visitor-facilities-find-outside",
+      "kind": "recognize",
+      "title": "认出门外可观察的长椅",
+      "prompt": "返回入口时，门外长椅可以帮助你确认信息中心的位置。按本次地图，选说明长椅位置的那一句。",
+      "requiresWordIds": [
+        "word-bench",
+        "word-outside",
+        "word-information",
+        "word-center",
+        "word-toilet",
+        "word-inside"
+      ],
+      "line": "The bench is outside the information center.",
+      "lineTranslation": "长椅在信息中心外面。",
+      "speaker": "模拟馆区地图卡",
+      "options": [
+        {
+          "id": "visitor-bench-outside",
+          "english": "The bench is outside the information center.",
+          "translation": "长椅在信息中心外面。",
+          "wordIds": ["word-bench", "word-outside", "word-information", "word-center"],
+          "acceptable": true,
+          "feedback": "bench是长椅，outside表示在外面。回入口时可以同时看门牌与门外长椅。"
+        },
+        {
+          "id": "visitor-toilet-inside-outside-task",
+          "english": "The toilet is inside the information center.",
+          "translation": "洗手间在信息中心里面。",
+          "wordIds": ["word-toilet", "word-inside", "word-information", "word-center"],
+          "acceptable": false,
+          "feedback": "这句说明里面的洗手间；本页要辨认外面的长椅。"
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-facilities-order-information",
+      "kind": "order",
+      "title": "把信息请求拼成整句",
+      "prompt": "使用全部四个词块，请工作人员给你一些信息。材料中已展示完整参考句。",
+      "requiresWordIds": ["word-information", "word-have", "word-please"],
+      "tokens": ["Can I", "have", "some information,", "please?"],
+      "options": [
+        {
+          "id": "visitor-information-pattern",
+          "english": "Can I have some information, please?",
+          "translation": "可以请你给我一些信息吗？",
+          "wordIds": ["word-information", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "你把some information的信息请求拼出来了。information在这里不可数。",
+          "accepted": [
+            "Could I have some information, please?",
+            "I'd like some information, please.",
+            "Could you give me some information, please?"
+          ]
+        }
+      ],
+      "pitfall": "请求一些信息说some information；不说an information或informations。"
+    },
+    {
+      "id": "unit-visitor-facilities-express-map",
+      "kind": "express",
+      "title": "出发前请求一份地图",
+      "prompt": "你仍在入口信息中心门口。向模拟工作人员请求一份地图，为接下来的游览做准备。",
+      "requiresWordIds": ["word-map", "word-have", "word-please"],
+      "line": "What would you like before your visit?",
+      "lineTranslation": "游览前你想要什么？",
+      "speaker": "模拟信息中心工作人员林",
+      "options": [
+        {
+          "id": "visitor-request-map",
+          "english": "Can I have a map, please?",
+          "translation": "可以请你给我一份地图吗？",
+          "wordIds": ["word-map", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "你提出了一份地图的请求。下一页会直接提供本课的模拟路线资料。",
+          "accepted": [
+            "Could I have a map, please?",
+            "I'd like a map, please.",
+            "Could you give me a map, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-facilities-teach-spots",
+      "kind": "teach",
+      "title": "先看湖边、花园与两条步道",
+      "prompt": "本课模拟公园里有湖和花园。从入口信息中心门口，标有LAKE的步道通往湖边，标有GARDEN的步道通往花园；本次两条步道都开放。回来时沿自己走过的同一条步道原路返回入口，以INFORMATION CENTER门牌和门外长椅确认信息中心。先看选择地点与请求这处景点信息的双语整句，再做选择。博物馆只是本课馆区中的另一处地点，这张地图不说明真实博物馆的规则。",
+      "requiresWordIds": [],
+      "groupId": "group-visitor-facilities-spots"
+    },
+    {
+      "id": "unit-visitor-facilities-choose-spot",
+      "kind": "choice",
+      "title": "选择先游览的地方",
+      "prompt": "你在入口信息中心门口。两条步道本次都开放，选择先去湖边或花园；后面会按这次选择继续。",
+      "requiresWordIds": ["word-lake", "word-garden"],
+      "options": [
+        {
+          "id": "visitor-choose-lake",
+          "english": "I'd like to go to the lake.",
+          "translation": "我想去湖边。",
+          "wordIds": ["word-lake"],
+          "acceptable": true,
+          "feedback": "你选择了湖边，沿入口标有LAKE的步道前往。",
+          "effects": {
+            "spot": "lake"
+          }
+        },
+        {
+          "id": "visitor-choose-garden",
+          "english": "I'd like to go to the garden.",
+          "translation": "我想去花园。",
+          "wordIds": ["word-garden"],
+          "acceptable": true,
+          "feedback": "你选择了花园，沿入口标有GARDEN的步道前往。",
+          "effects": {
+            "spot": "garden"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-facilities-choose-help",
+      "kind": "choice",
+      "title": "决定回入口后要问什么",
+      "prompt": "游览所选地点后，你会按原步道回到入口信息中心。选择要向入口工作人员提出的请求。",
+      "requiresWordIds": ["word-toilet", "word-where", "word-information", "word-have", "word-please"],
+      "cases": [
+        {
+          "when": {
+            "spot": "lake"
+          },
+          "prompt": "你已沿LAKE步道来到湖边。接下来会按原路回入口信息中心，选择要问洗手间位置，或要请求湖的游客信息；两种需要都合理。",
+          "options": [
+            {
+              "id": "visitor-choose-toilet-lake",
+              "english": "Where is the toilet?",
+              "translation": "洗手间在哪里？",
+              "wordIds": ["word-where", "word-toilet"],
+              "acceptable": true,
+              "feedback": "你准备回入口后询问洗手间位置。",
+              "effects": {
+                "help": "toilet"
+              }
+            },
+            {
+              "id": "visitor-choose-information-lake",
+              "english": "Can I have some information, please?",
+              "translation": "可以请你给我一些信息吗？",
+              "wordIds": ["word-information", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你准备回入口后请求关于湖的游客信息。",
+              "effects": {
+                "help": "information"
+              }
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "garden"
+          },
+          "prompt": "你已沿GARDEN步道来到花园。接下来会按原路回入口信息中心，选择要问洗手间位置，或要请求花园的游客信息；两种需要都合理。",
+          "options": [
+            {
+              "id": "visitor-choose-toilet-garden",
+              "english": "Where is the toilet?",
+              "translation": "洗手间在哪里？",
+              "wordIds": ["word-where", "word-toilet"],
+              "acceptable": true,
+              "feedback": "你准备回入口后询问洗手间位置。",
+              "effects": {
+                "help": "toilet"
+              }
+            },
+            {
+              "id": "visitor-choose-information-garden",
+              "english": "Can I have some information, please?",
+              "translation": "可以请你给我一些信息吗？",
+              "wordIds": ["word-information", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你准备回入口后请求关于花园的游客信息。",
+              "effects": {
+                "help": "information"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-visitor-facilities-express-help",
+      "kind": "express",
+      "title": "回到信息中心提出所选请求",
+      "prompt": "按原步道返回入口，以信息中心门牌和门外长椅确认位置，再向工作人员提出刚才选中的请求。",
+      "requiresWordIds": [
+        "word-toilet",
+        "word-where",
+        "word-information",
+        "word-have",
+        "word-please",
+        "word-lake",
+        "word-garden"
+      ],
+      "speaker": "模拟信息中心工作人员林",
+      "cases": [
+        {
+          "when": {
+            "spot": "lake",
+            "help": "toilet"
+          },
+          "prompt": "你从湖边沿来时的LAKE步道原路回到入口，停在INFORMATION CENTER门牌和门外长椅旁。现在你在信息中心门口，按刚才的选择询问洗手间在哪里；本次地图标出的洗手间在中心里面。",
+          "line": "How can I help you?",
+          "lineTranslation": "你需要什么帮助？",
+          "options": [
+            {
+              "id": "visitor-ask-toilet-from-lake",
+              "english": "Where is the toilet?",
+              "translation": "洗手间在哪里？",
+              "wordIds": ["word-where", "word-toilet"],
+              "acceptable": true,
+              "feedback": "你回到入口信息中心后询问了洗手间位置。本次地图说明它在中心里面。",
+              "accepted": [
+                "Could you tell me where the toilet is?",
+                "Do you know where the toilet is?",
+                "Could you show me the way to the toilet?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "lake",
+            "help": "information"
+          },
+          "prompt": "你从湖边沿来时的LAKE步道原路回到入口，停在INFORMATION CENTER门牌和门外长椅旁。现在你在信息中心门口，按刚才的选择请求一些关于湖的游客信息。",
+          "line": "How can I help you?",
+          "lineTranslation": "你需要什么帮助？",
+          "options": [
+            {
+              "id": "visitor-request-information-lake",
+              "english": "Can I have some information about the lake, please?",
+              "translation": "可以请你给我一些关于湖的信息吗？",
+              "wordIds": ["word-information", "word-lake", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你回到入口信息中心后提出了关于湖的游客信息请求。",
+              "accepted": [
+                "Could I have some information about the lake, please?",
+                "I'd like some information about the lake, please.",
+                "Could you give me some information about the lake, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "garden",
+            "help": "toilet"
+          },
+          "prompt": "你从花园沿来时的GARDEN步道原路回到入口，停在INFORMATION CENTER门牌和门外长椅旁。现在你在信息中心门口，按刚才的选择询问洗手间在哪里；本次地图标出的洗手间在中心里面。",
+          "line": "How can I help you?",
+          "lineTranslation": "你需要什么帮助？",
+          "options": [
+            {
+              "id": "visitor-ask-toilet-from-garden",
+              "english": "Where is the toilet?",
+              "translation": "洗手间在哪里？",
+              "wordIds": ["word-where", "word-toilet"],
+              "acceptable": true,
+              "feedback": "你回到入口信息中心后询问了洗手间位置。本次地图说明它在中心里面。",
+              "accepted": [
+                "Could you tell me where the toilet is?",
+                "Do you know where the toilet is?",
+                "Could you show me the way to the toilet?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "garden",
+            "help": "information"
+          },
+          "prompt": "你从花园沿来时的GARDEN步道原路回到入口，停在INFORMATION CENTER门牌和门外长椅旁。现在你在信息中心门口，按刚才的选择请求一些关于花园的游客信息。",
+          "line": "How can I help you?",
+          "lineTranslation": "你需要什么帮助？",
+          "options": [
+            {
+              "id": "visitor-request-information-garden",
+              "english": "Can I have some information about the garden, please?",
+              "translation": "可以请你给我一些关于花园的信息吗？",
+              "wordIds": ["word-information", "word-garden", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你回到入口信息中心后提出了关于花园的游客信息请求。",
+              "accepted": [
+                "Could I have some information about the garden, please?",
+                "I'd like some information about the garden, please.",
+                "Could you give me some information about the garden, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you repeat that, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Of course. How can I help you?",
+        "replyTranslation": "当然可以。你需要什么帮助？"
+      }
+    },
+    {
+      "id": "unit-visitor-facilities-teach-photos",
+      "kind": "teach",
+      "title": "先看标示拍照区与许可问句",
+      "prompt": "完成入口问话后，会沿同一条步道回到你选中的湖边或花园。本课模拟地图在两处各指定了一个标着PHOTO AREA（拍照区）的区域，牌示明确允许在该区域使用相机拍照；这一条件只适用于本次两个标示区域，其他地点要另问。photo是照片，camera是照相机。先看三种完整许可问句，再在所选拍照区向模拟工作人员提问。",
+      "requiresWordIds": [],
+      "groupId": "group-visitor-facilities-photos"
+    },
+    {
+      "id": "unit-visitor-facilities-express-photo",
+      "kind": "express",
+      "title": "在所选拍照区先询问",
+      "prompt": "沿原步道回到刚才选中的地点，在标示拍照区向工作人员提出使用相机拍照的许可问题。",
+      "requiresWordIds": ["word-photo", "word-camera"],
+      "speaker": "模拟拍照区工作人员周",
+      "cases": [
+        {
+          "when": {
+            "spot": "lake"
+          },
+          "prompt": "完成入口问话后，你沿LAKE步道回到湖边，并停在PHOTO AREA标示拍照区。本次牌示允许在这个区域使用相机拍照，现在练习向工作人员先提出许可问题。本页没有工作人员的许可答复。",
+          "line": "What would you like to ask before taking a photo?",
+          "lineTranslation": "拍照前你想问什么？",
+          "options": [
+            {
+              "id": "visitor-ask-photo-lake",
+              "english": "Can I use my camera to take a photo here?",
+              "translation": "我可以在这里用相机拍一张照片吗？",
+              "wordIds": ["word-camera", "word-photo"],
+              "acceptable": true,
+              "feedback": "你在湖边标示拍照区提出了使用相机拍照的问题。这里完成的是询问练习。",
+              "accepted": [
+                "Could I use my camera to take a photo here?",
+                "May I take a photo here with my camera?",
+                "Can I take a photo here using my camera?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "garden"
+          },
+          "prompt": "完成入口问话后，你沿GARDEN步道回到花园，并停在PHOTO AREA标示拍照区。本次牌示允许在这个区域使用相机拍照，现在练习向工作人员先提出许可问题。本页没有工作人员的许可答复。",
+          "line": "What would you like to ask before taking a photo?",
+          "lineTranslation": "拍照前你想问什么？",
+          "options": [
+            {
+              "id": "visitor-ask-photo-garden",
+              "english": "Can I use my camera to take a photo here?",
+              "translation": "我可以在这里用相机拍一张照片吗？",
+              "wordIds": ["word-camera", "word-photo"],
+              "acceptable": true,
+              "feedback": "你在花园标示拍照区提出了使用相机拍照的问题。这里完成的是询问练习。",
+              "accepted": [
+                "Could I use my camera to take a photo here?",
+                "May I take a photo here with my camera?",
+                "Can I take a photo here using my camera?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Does 'here' mean this photo area?",
+        "translation": "这里的here是指这个拍照区吗？",
+        "reply": "Yes. 'Here' means the marked photo area in this exercise.",
+        "replyTranslation": "是的。这里的here指本练习中标示的拍照区。"
+      }
+    },
+    {
+      "id": "unit-visitor-facilities-review",
+      "kind": "review",
+      "title": "回顾所选地点与入口请求",
+      "prompt": "回顾本次实际选择的游览地点、回到入口后的请求，以及在标示拍照区提出的许可问题。",
+      "requiresWordIds": [
+        "word-lake",
+        "word-garden",
+        "word-toilet",
+        "word-information",
+        "word-photo",
+        "word-camera"
+      ],
+      "speaker": "模拟游览伙伴丹",
+      "cases": [
+        {
+          "when": {
+            "spot": "lake",
+            "help": "toilet"
+          },
+          "prompt": "你选择湖边，沿LAKE步道原路回到入口，以INFORMATION CENTER门牌和门外长椅确认位置，并询问了洗手间在哪里；本次地图显示洗手间在中心里面。随后你回到湖边标示拍照区，提出了使用相机拍照的问题。地图请求与信息整句也已练习；拍照问话没有工作人员的许可答复，回顾只保留提出的问题。选择接下来想怎样练。",
+          "line": "You chose the lake and asked where the toilet is.",
+          "lineTranslation": "你选择湖边，并询问了洗手间在哪里。",
+          "options": [
+            {
+              "id": "visitor-review-transfer-lake-toilet",
+              "english": "想换一个景点或请求再练",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一个景点或请求再练。"
+            },
+            {
+              "id": "visitor-review-revisit-lake-toilet",
+              "english": "想回看设施位置与拍照问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看设施位置与拍照问句。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "lake",
+            "help": "information"
+          },
+          "prompt": "你选择湖边，沿LAKE步道原路回到入口，以INFORMATION CENTER门牌和门外长椅确认位置，并请求了关于湖的游客信息。随后你回到湖边标示拍照区，提出了使用相机拍照的问题。地图请求与信息整句也已练习；本次问话没有游客信息内容或工作人员的拍照许可答复，回顾只保留提出的请求和问题。选择接下来想怎样练。",
+          "line": "You chose the lake and asked for information about the lake.",
+          "lineTranslation": "你选择湖边，并请求了关于湖的游客信息。",
+          "options": [
+            {
+              "id": "visitor-review-transfer-lake-information",
+              "english": "想换一个景点或请求再练",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一个景点或请求再练。"
+            },
+            {
+              "id": "visitor-review-revisit-lake-information",
+              "english": "想回看设施位置与拍照问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看设施位置与拍照问句。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "garden",
+            "help": "toilet"
+          },
+          "prompt": "你选择花园，沿GARDEN步道原路回到入口，以INFORMATION CENTER门牌和门外长椅确认位置，并询问了洗手间在哪里；本次地图显示洗手间在中心里面。随后你回到花园标示拍照区，提出了使用相机拍照的问题。地图请求与信息整句也已练习；拍照问话没有工作人员的许可答复，回顾只保留提出的问题。选择接下来想怎样练。",
+          "line": "You chose the garden and asked where the toilet is.",
+          "lineTranslation": "你选择花园，并询问了洗手间在哪里。",
+          "options": [
+            {
+              "id": "visitor-review-transfer-garden-toilet",
+              "english": "想换一个景点或请求再练",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一个景点或请求再练。"
+            },
+            {
+              "id": "visitor-review-revisit-garden-toilet",
+              "english": "想回看设施位置与拍照问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看设施位置与拍照问句。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "garden",
+            "help": "information"
+          },
+          "prompt": "你选择花园，沿GARDEN步道原路回到入口，以INFORMATION CENTER门牌和门外长椅确认位置，并请求了关于花园的游客信息。随后你回到花园标示拍照区，提出了使用相机拍照的问题。地图请求与信息整句也已练习；本次问话没有游客信息内容或工作人员的拍照许可答复，回顾只保留提出的请求和问题。选择接下来想怎样练。",
+          "line": "You chose the garden and asked for information about the garden.",
+          "lineTranslation": "你选择花园，并请求了关于花园的游客信息。",
+          "options": [
+            {
+              "id": "visitor-review-transfer-garden-information",
+              "english": "想换一个景点或请求再练",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一个景点或请求再练。"
+            },
+            {
+              "id": "visitor-review-revisit-garden-information",
+              "english": "想回看设施位置与拍照问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看设施位置与拍照问句。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟馆区游览，找信息中心内外的设施，选湖边或花园并练习拍照许可问句。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 22,
+    "theme": "travel"
+  }
+}

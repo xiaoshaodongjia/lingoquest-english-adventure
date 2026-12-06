@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-indefinite-language",
+  "type": "teaching",
+  "title": "问有没有人、需要什么和座位范围",
+  "description": "在虚拟服务点练something、anything、everyone、nobody等不定代词；限定清单、团体和座位区域的范围，再提出饮品、帮助或座位请求。",
+  "contextDefaults": { "request": null, "seat": null },
+  "words": [
+    {
+      "id": "word-something",
+      "english": "something",
+      "translation": "某事；某物；一些东西",
+      "example": "I need something to drink. Could I have something to drink, please? I would like something to drink, please. Please give me something to drink.",
+      "exampleTranslation": "我需要一些可喝的东西，未指定饮品。 可以给我可喝的东西吗？ 我想要可喝的东西，谢谢。 请给我可喝的东西。"
+    },
+    {
+      "id": "word-anything",
+      "english": "anything",
+      "translation": "任何事物；一些东西（疑问或否定中）",
+      "example": "Do you have anything to drink?",
+      "exampleTranslation": "你有可喝的东西吗？这是询问是否有，尚未得到答复。"
+    },
+    {
+      "id": "word-everything",
+      "english": "everything",
+      "translation": "每件事物；一切",
+      "example": "Everything on this list is here.",
+      "exampleTranslation": "这份清单上的物品全在这里。范围只限此清单。"
+    },
+    {
+      "id": "word-nothing",
+      "english": "nothing",
+      "translation": "没有任何事物；什么也没有",
+      "example": "Nothing on this list is missing.",
+      "exampleTranslation": "这份清单上没有遗漏的物品。范围只限此清单。"
+    },
+    {
+      "id": "word-someone",
+      "english": "someone",
+      "translation": "某人；有人",
+      "example": "Someone is at desk A. Could someone help me with the map, please? I need someone to help me with the map. Would someone help me with the map, please?",
+      "exampleTranslation": "A台有人。图卡只给出有人，不指定姓名。 可以请某人帮我读地图吗？ 我需要有人帮助我读地图。 可以请有人帮助我读地图吗？"
+    },
+    {
+      "id": "word-anyone",
+      "english": "anyone",
+      "translation": "任何人；有人（疑问或否定中）",
+      "example": "Is anyone at desk B?",
+      "exampleTranslation": "B台有人吗？B台的询问尚未得到答复。"
+    },
+    {
+      "id": "word-everyone",
+      "english": "everyone",
+      "translation": "每个人；所有人",
+      "example": "Everyone in this group has a ticket.",
+      "exampleTranslation": "这个团体每个人都有票，范围只限图中团体。"
+    },
+    {
+      "id": "word-nobody",
+      "english": "nobody",
+      "translation": "没有人",
+      "example": "Nobody is at desk C.",
+      "exampleTranslation": "C台没有人，范围只限这个柜台。"
+    },
+    {
+      "id": "word-somewhere",
+      "english": "somewhere",
+      "translation": "在某处；到某处",
+      "example": "We can sit somewhere quiet. Could I sit somewhere quiet, please? May I sit somewhere quiet, please? Would it be all right for me to sit somewhere quiet?",
+      "exampleTranslation": "我们可以坐在某个安静位置。这是虚拟安静角落的既有许可。 我可以坐在某个安静位置吗？ 我可以坐在某个安静位置吗？ 我可以坐在某个安静位置吗？"
+    },
+    {
+      "id": "word-anywhere",
+      "english": "anywhere",
+      "translation": "任何地方；在某处（疑问或否定中）",
+      "example": "Can we sit anywhere in this marked seating area? Could I sit anywhere in this marked seating area, please? May I sit anywhere in this marked seating area, please? Would it be all right for me to sit anywhere in this marked seating area?",
+      "exampleTranslation": "我们可以在这个标示座位区内任意位置坐吗？这是询问，不是已获许可。 我可以坐在这个标示座位区内任意位置吗？ 我可以坐在这个标示座位区内任意位置吗？ 我可以坐在这个标示座位区内任意位置吗？"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I need something to drink. Do you have anything to drink?",
+      "exampleTranslation": "我需要可喝的东西，你有可喝的东西吗？"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We can sit somewhere quiet. Can we sit anywhere in this marked seating area?",
+      "exampleTranslation": "我们可坐某个安静位置，标示座位区能否任意坐？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "I need something to drink. Do you have anything to drink?",
+      "exampleTranslation": "我需要可喝的东西，你有可喝的东西吗？"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need something to drink. Do you have anything to drink?",
+      "exampleTranslation": "我需要可喝的东西，你有可喝的东西吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could someone help me with the map, please?",
+      "exampleTranslation": "可以请某人帮我读地图吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I need a map.",
+      "exampleTranslation": "我需要一张地图。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "Everyone in this group has a ticket. Nobody is at desk C.",
+      "exampleTranslation": "这个团体每人有票，C台没有人。"
+    },
+    {
+      "id": "word-quiet",
+      "english": "quiet",
+      "translation": "安静的",
+      "example": "We can sit somewhere quiet. Can we sit anywhere in this marked seating area?",
+      "exampleTranslation": "我们可坐某个安静位置，标示座位区能否任意坐？"
+    },
+    {
+      "id": "word-sit",
+      "english": "sit",
+      "translation": "坐；坐下",
+      "example": "We can sit somewhere quiet. Can we sit anywhere in this marked seating area?",
+      "exampleTranslation": "我们可坐某个安静位置，标示座位区能否任意坐？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "indefinite-language-group-set-1",
+      "title": "需求未指定物品，清单有明确范围",
+      "wordIds": [
+        "word-something",
+        "word-anything",
+        "word-everything",
+        "word-nothing",
+        "word-someone",
+        "word-anyone",
+        "word-everyone"
+      ]
+    },
+    {
+      "id": "indefinite-language-group-set-2",
+      "title": "三处柜台与一个团体分别读",
+      "wordIds": [
+        "word-nobody",
+        "word-somewhere",
+        "word-anywhere",
+        "word-i",
+        "word-we",
+        "word-have",
+        "word-need"
+      ]
+    },
+    {
+      "id": "indefinite-language-group-set-3",
+      "title": "安静角落与整个座位区的许可分开",
+      "wordIds": ["word-help", "word-map", "word-ticket", "word-quiet", "word-sit"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "request",
+      "title": "选本次需求请求",
+      "values": { "drink": "请求未指定的饮品", "help": "请求某人帮助读地图" }
+    },
+    {
+      "key": "seat",
+      "title": "选所问的座位范围",
+      "values": { "quiet": "询问某个安静位置", "area": "询问整个标示座位区任意位置" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-indefinite-language-teach-set-1",
+      "kind": "teach",
+      "title": "需求未指定物品，清单有明确范围",
+      "prompt": "服务点可接受饮品或地图帮助请求，尚没有实际回复。物品清单只有地图、票和水，卡上三项全在；everything与nothing都只说这份清单。",
+      "requiresWordIds": [],
+      "groupId": "indefinite-language-group-set-1"
+    },
+    {
+      "id": "unit-indefinite-language-teach-set-2",
+      "kind": "teach",
+      "title": "三处柜台与一个团体分别读",
+      "prompt": "A台有人，B台是否有人仍是问题，C台空着。图中的团体每个人都有票；不要把团体或某个柜台扩大成整个城市。",
+      "requiresWordIds": [],
+      "groupId": "indefinite-language-group-set-2"
+    },
+    {
+      "id": "unit-indefinite-language-teach-set-3",
+      "kind": "teach",
+      "title": "安静角落与整个座位区的许可分开",
+      "prompt": "虚拟主人已允许在某个安静角落坐；整个标示座位区能否任选仍是问题。后面请求保留somewhere quiet或anywhere in this marked seating area的范围。",
+      "requiresWordIds": [],
+      "groupId": "indefinite-language-group-set-3"
+    },
+    {
+      "id": "unit-indefinite-language-recognize-something-anything",
+      "kind": "recognize",
+      "title": "需要未指定饮品，再询问有没有",
+      "prompt": "说需要可喝的东西，再问对方有没有。",
+      "requiresWordIds": ["word-i", "word-need", "word-something", "word-have", "word-anything", "word-map"],
+      "speaker": "虚拟服务点访客",
+      "line": "I need something to drink. Do you have anything to drink?",
+      "lineTranslation": "我需要可喝的东西，你有可喝的东西吗？",
+      "options": [
+        {
+          "id": "indefinite-language-recognize-something-anything-right",
+          "english": "I need something to drink. Do you have anything to drink?",
+          "translation": "我需要可喝的东西，你有可喝的东西吗？",
+          "wordIds": ["word-i", "word-need", "word-something", "word-have", "word-anything"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "indefinite-language-recognize-something-anything-other",
+          "english": "I need a map.",
+          "translation": "我需要一张地图。",
+          "wordIds": ["word-i", "word-need", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-recognize-everything-nothing",
+      "kind": "recognize",
+      "title": "仅核对此清单的全部物品",
+      "prompt": "清单三项都在，没有漏项；只说这份清单。",
+      "requiresWordIds": ["word-everything", "word-nothing"],
+      "speaker": "情境卡",
+      "line": "Everything on this list is here. Nothing on this list is missing.",
+      "lineTranslation": "这份清单全部物品都在，没有漏项。",
+      "options": [
+        {
+          "id": "indefinite-language-recognize-everything-nothing-right",
+          "english": "Everything on this list is here. Nothing on this list is missing.",
+          "translation": "这份清单全部物品都在，没有漏项。",
+          "wordIds": ["word-everything", "word-nothing"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "indefinite-language-recognize-everything-nothing-other",
+          "english": "Everything on this list is missing.",
+          "translation": "这份清单所有物品都缺少。",
+          "wordIds": ["word-everything"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-recognize-someone-anyone",
+      "kind": "recognize",
+      "title": "A台有人，B台仍在询问",
+      "prompt": "A台有人；B台有没有人还是问题。",
+      "requiresWordIds": ["word-someone", "word-anyone", "word-nobody"],
+      "speaker": "情境卡",
+      "line": "Someone is at desk A. Is anyone at desk B?",
+      "lineTranslation": "A台有人，B台有人吗？",
+      "options": [
+        {
+          "id": "indefinite-language-recognize-someone-anyone-right",
+          "english": "Someone is at desk A. Is anyone at desk B?",
+          "translation": "A台有人，B台有人吗？",
+          "wordIds": ["word-someone", "word-anyone"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "indefinite-language-recognize-someone-anyone-other",
+          "english": "Nobody is at desk A.",
+          "translation": "A台没有人。",
+          "wordIds": ["word-nobody"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-recognize-everyone-nobody",
+      "kind": "recognize",
+      "title": "一个团体与C台分别有什么信息",
+      "prompt": "团体每个人都有票，C台没有人；范围各自限定。",
+      "requiresWordIds": ["word-everyone", "word-nobody", "word-ticket"],
+      "speaker": "情境卡",
+      "line": "Everyone in this group has a ticket. Nobody is at desk C.",
+      "lineTranslation": "这个团体每人有票，C台没有人。",
+      "options": [
+        {
+          "id": "indefinite-language-recognize-everyone-nobody-right",
+          "english": "Everyone in this group has a ticket. Nobody is at desk C.",
+          "translation": "这个团体每人有票，C台没有人。",
+          "wordIds": ["word-everyone", "word-nobody", "word-ticket"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "indefinite-language-recognize-everyone-nobody-other",
+          "english": "Everyone in this group is at desk C.",
+          "translation": "这个团体每个人都在C台。",
+          "wordIds": ["word-everyone"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-recognize-somewhere-anywhere",
+      "kind": "recognize",
+      "title": "已有安静角落许可，再问更大座位范围",
+      "prompt": "安静角落可坐，整个标示座位区能否任坐仍是询问。",
+      "requiresWordIds": ["word-we", "word-sit", "word-somewhere", "word-quiet", "word-anywhere"],
+      "speaker": "情境卡",
+      "line": "We can sit somewhere quiet. Can we sit anywhere in this marked seating area?",
+      "lineTranslation": "我们可坐某个安静位置，标示座位区能否任意坐？",
+      "options": [
+        {
+          "id": "indefinite-language-recognize-somewhere-anywhere-right",
+          "english": "We can sit somewhere quiet. Can we sit anywhere in this marked seating area?",
+          "translation": "我们可坐某个安静位置，标示座位区能否任意坐？",
+          "wordIds": ["word-we", "word-sit", "word-somewhere", "word-quiet", "word-anywhere"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "indefinite-language-recognize-somewhere-anywhere-other",
+          "english": "We can sit anywhere in this marked seating area.",
+          "translation": "我们可在整个标示座位区任意坐。",
+          "wordIds": ["word-we", "word-sit", "word-anywhere"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-order-drink",
+      "kind": "order",
+      "title": "拼出未指定饮品的需要",
+      "prompt": "不把something换成已指定的水或果汁。",
+      "requiresWordIds": ["word-i", "word-need", "word-something"],
+      "speaker": "你",
+      "tokens": ["I", "need", "something", "to", "drink."],
+      "options": [
+        {
+          "id": "indefinite-language-order-drink-right",
+          "english": "I need something to drink.",
+          "translation": "我需要可喝的东西。",
+          "wordIds": ["word-i", "word-need", "word-something"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-choose-request",
+      "kind": "choice",
+      "title": "选本次需求请求",
+      "prompt": "可请求未指定的可喝物品，或请求某人帮助读地图。都没有服务完成答复。",
+      "requiresWordIds": ["word-i", "word-have", "word-something", "word-someone", "word-help", "word-map"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "indefinite-language-choose-request-drink",
+          "english": "Could I have something to drink, please?",
+          "translation": "可以给我可喝的东西吗？",
+          "wordIds": ["word-i", "word-have", "word-something"],
+          "acceptable": true,
+          "feedback": "你选择了请求未指定的饮品，后面会沿用这个选择。",
+          "effects": { "request": "drink" }
+        },
+        {
+          "id": "indefinite-language-choose-request-help",
+          "english": "Could someone help me with the map, please?",
+          "translation": "可以请某人帮我读地图吗？",
+          "wordIds": ["word-someone", "word-i", "word-help", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了请求某人帮助读地图，后面会沿用这个选择。",
+          "effects": { "request": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-express-request",
+      "kind": "express",
+      "title": "保持物品或帮助对象未指定",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-have", "word-something", "word-someone", "word-help", "word-map"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "request": "drink" },
+          "options": [
+            {
+              "id": "indefinite-language-request-drink",
+              "english": "Could I have something to drink, please?",
+              "translation": "可以给我可喝的东西吗？",
+              "wordIds": ["word-i", "word-have", "word-something"],
+              "acceptable": true,
+              "feedback": "你提出了未指定种类的饮品请求。",
+              "accepted": [
+                "Could I have something to drink, please?",
+                "I would like something to drink, please.",
+                "Please give me something to drink."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "request": "help" },
+          "options": [
+            {
+              "id": "indefinite-language-request-help",
+              "english": "Could someone help me with the map, please?",
+              "translation": "可以请某人帮我读地图吗？",
+              "wordIds": ["word-someone", "word-i", "word-help", "word-map"],
+              "acceptable": true,
+              "feedback": "你提出了由某人帮助读地图的请求，没有给出姓名。",
+              "accepted": [
+                "Could someone help me with the map, please?",
+                "I need someone to help me with the map.",
+                "Would someone help me with the map, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-choose-seat",
+      "kind": "choice",
+      "title": "选所问的座位范围",
+      "prompt": "可以问某个安静位置，或问整个标示座位区任意位置的许可。两项范围不同。",
+      "requiresWordIds": ["word-i", "word-sit", "word-somewhere", "word-quiet", "word-anywhere"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "indefinite-language-choose-seat-quiet",
+          "english": "Could I sit somewhere quiet, please?",
+          "translation": "我可以坐在某个安静位置吗？",
+          "wordIds": ["word-i", "word-sit", "word-somewhere", "word-quiet"],
+          "acceptable": true,
+          "feedback": "你选择了询问某个安静位置，后面会沿用这个选择。",
+          "effects": { "seat": "quiet" }
+        },
+        {
+          "id": "indefinite-language-choose-seat-area",
+          "english": "Could I sit anywhere in this marked seating area, please?",
+          "translation": "我可以坐在这个标示座位区内任意位置吗？",
+          "wordIds": ["word-i", "word-sit", "word-anywhere"],
+          "acceptable": true,
+          "feedback": "你选择了询问整个标示座位区任意位置，后面会沿用这个选择。",
+          "effects": { "seat": "area" }
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-express-seat",
+      "kind": "express",
+      "title": "把座位许可的范围说准确",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-sit", "word-somewhere", "word-quiet", "word-anywhere"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "seat": "quiet" },
+          "options": [
+            {
+              "id": "indefinite-language-seat-quiet",
+              "english": "Could I sit somewhere quiet, please?",
+              "translation": "我可以坐在某个安静位置吗？",
+              "wordIds": ["word-i", "word-sit", "word-somewhere", "word-quiet"],
+              "acceptable": true,
+              "feedback": "你询问了某个安静位置的许可。",
+              "accepted": [
+                "Could I sit somewhere quiet, please?",
+                "May I sit somewhere quiet, please?",
+                "Would it be all right for me to sit somewhere quiet?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "seat": "area" },
+          "options": [
+            {
+              "id": "indefinite-language-seat-area",
+              "english": "Could I sit anywhere in this marked seating area, please?",
+              "translation": "我可以坐在这个标示座位区内任意位置吗？",
+              "wordIds": ["word-i", "word-sit", "word-anywhere"],
+              "acceptable": true,
+              "feedback": "你询问了标示座位区内任意位置的许可，尚未得到该许可答复。",
+              "accepted": [
+                "Could I sit anywhere in this marked seating area, please?",
+                "May I sit anywhere in this marked seating area, please?",
+                "Would it be all right for me to sit anywhere in this marked seating area?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-indefinite-language-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "request": "drink", "seat": "quiet" },
+          "prompt": "这次你请求未指定种类的饮品，并询问某个安静位置的许可；未给出新的服务或许可答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "indefinite-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "indefinite-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "request": "drink", "seat": "area" },
+          "prompt": "这次你请求未指定种类的饮品，并询问整个标示座位区任意位置的许可；未给出新的服务或许可答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "indefinite-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "indefinite-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "request": "help", "seat": "quiet" },
+          "prompt": "这次你请求某人帮助读地图，并询问某个安静位置的许可；未给出新的服务或许可答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "indefinite-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "indefinite-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "request": "help", "seat": "area" },
+          "prompt": "这次你请求某人帮助读地图，并询问整个标示座位区任意位置的许可；未给出新的服务或许可答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "indefinite-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "indefinite-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚拟服务点练something、anything、everyone、nobody等不定代词；限定清单、团体和座位区域的范围，再提出饮品、帮助或座位请求。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 110,
+    "theme": "communication"
+  }
+}

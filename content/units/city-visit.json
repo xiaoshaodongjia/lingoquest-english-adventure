@@ -1,0 +1,997 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-city-visit",
+  "type": "application",
+  "title": "带着参观票，走一趟馆区游览",
+  "description": "本次10:00到访模拟博物馆，按成人Alex或持有效模拟学生证的Lee选择参观票、请求地图与纸质指南，再按给定晴暖或小雨凉爽天气选择湖边或花园。两步道都开放，雨具由本次提供；信息中心内外设施与标示拍照区按给出的馆区资料使用。",
+  "contextDefaults": {
+    "visitor": null,
+    "forecast": null,
+    "spot": null
+  },
+  "words": [
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The entrance is open.",
+      "exampleTranslation": "本次10:00到访时，入口开放。"
+    },
+    {
+      "id": "word-adult",
+      "english": "adult",
+      "translation": "成年人；成人",
+      "example": "An adult ticket, please. I would like an adult ticket, please. Could I have an adult ticket, please?",
+      "exampleTranslation": "请给我一张成人票。我想要一张成人票，谢谢。可以请你给我一张成人票吗？"
+    },
+    {
+      "id": "word-child",
+      "english": "child",
+      "translation": "儿童；孩子",
+      "example": "A child ticket, please.",
+      "exampleTranslation": "请给我一张儿童票。"
+    },
+    {
+      "id": "word-student",
+      "english": "student",
+      "translation": "学生",
+      "example": "A student ticket, please. I would like a student ticket, please. Could I have a student ticket, please?",
+      "exampleTranslation": "请给我一张学生票。我想要一张学生票，谢谢。可以请你给我一张学生票吗？"
+    },
+    {
+      "id": "word-free",
+      "english": "free",
+      "translation": "免费的",
+      "example": "The map and printed guide are free.",
+      "exampleTranslation": "本次这份地图和纸质导览指南免费。"
+    },
+    {
+      "id": "word-open",
+      "english": "open",
+      "translation": "开放的；打开；开始营业",
+      "example": "The museum opens at 9:00. It is open at 10:00.",
+      "exampleTranslation": "本次博物馆9:00开放；10:00到访时已经开放。"
+    },
+    {
+      "id": "word-close",
+      "english": "close",
+      "translation": "关闭；结束营业",
+      "example": "The museum closes at 17:00.",
+      "exampleTranslation": "本次博物馆17:00关闭。"
+    },
+    {
+      "id": "word-hour",
+      "english": "hour",
+      "translation": "小时",
+      "example": "Opening hours: 9:00 to 17:00.",
+      "exampleTranslation": "本次开放时间9:00–17:00，无需计算小时数。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "Can I have a map and a printed guide, please? Could I have a map and a printed guide, please? I would like a map and a printed guide, please.",
+      "exampleTranslation": "可以请你给我一份地图和纸质指南吗？可以给我地图和纸质指南吗？我想要地图和纸质指南，谢谢。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "Can I have a map and a printed guide, please? Could I have a map and a printed guide, please? I would like a map and a printed guide, please.",
+      "exampleTranslation": "可以请你给我一份地图和纸质指南吗？可以给我地图和纸质指南吗？我想要地图和纸质指南，谢谢。guide在本课是纸质导览指南。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "An adult ticket, please. A student ticket, please.",
+      "exampleTranslation": "请给我一张成人票。请给我一张学生票。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The museum is open at 10:00.",
+      "exampleTranslation": "本次10:00到访时博物馆开放。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "An adult ticket, please. A student ticket, please.",
+      "exampleTranslation": "请给我一张成人票。请给我一张学生票。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have a map and a printed guide, please?",
+      "exampleTranslation": "可以请你给我一份地图和紙质导览指南吗？"
+    },
+    {
+      "id": "word-weather",
+      "english": "weather",
+      "translation": "天气",
+      "example": "What is the weather like?",
+      "exampleTranslation": "天气怎么样？"
+    },
+    {
+      "id": "word-sunny",
+      "english": "sunny",
+      "translation": "晴朗的",
+      "example": "It's sunny and warm today.",
+      "exampleTranslation": "本次模拟天气牌说明今天晴朗、暖和。"
+    },
+    {
+      "id": "word-rainy",
+      "english": "rainy",
+      "translation": "下雨的",
+      "example": "It's rainy and cool today.",
+      "exampleTranslation": "本次模拟天气牌说明今天有小雨、凉爽。"
+    },
+    {
+      "id": "word-cloudy",
+      "english": "cloudy",
+      "translation": "多云的",
+      "example": "It's cloudy today.",
+      "exampleTranslation": "今天多云。"
+    },
+    {
+      "id": "word-windy",
+      "english": "windy",
+      "translation": "有风的",
+      "example": "It's windy today.",
+      "exampleTranslation": "今天有风。"
+    },
+    {
+      "id": "word-warm",
+      "english": "warm",
+      "translation": "暖和的",
+      "example": "It's warm today.",
+      "exampleTranslation": "本次今天暖和。"
+    },
+    {
+      "id": "word-cool",
+      "english": "cool",
+      "translation": "凉爽的",
+      "example": "It's cool today.",
+      "exampleTranslation": "本次今天凉爽。"
+    },
+    {
+      "id": "word-umbrella",
+      "english": "umbrella",
+      "translation": "雨伞",
+      "example": "I'll take an umbrella and a coat. I will take an umbrella and a coat. I'm going to take an umbrella and a coat.",
+      "exampleTranslation": "我会带一把雨伞和一件外套。我将带一把雨伞和一件外套。我准备带一把雨伞和一件外套。"
+    },
+    {
+      "id": "word-coat",
+      "english": "coat",
+      "translation": "外套",
+      "example": "I'll take an umbrella and a coat. I will take an umbrella and a coat. I'm going to take an umbrella and a coat.",
+      "exampleTranslation": "我会带一把雨伞和一件外套。我将带一把雨伞和一件外套。我准备带一把雨伞和一件外套。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I'd like to walk in the park.",
+      "exampleTranslation": "我想在公园散步。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "The park has a lake and a garden.",
+      "exampleTranslation": "本次馆区公园有湖和花园。"
+    },
+    {
+      "id": "word-toilet",
+      "english": "toilet",
+      "translation": "洗手间；厕所",
+      "example": "Where is the toilet? It is inside the information center.",
+      "exampleTranslation": "洗手间在哪里？它在信息中心里面。"
+    },
+    {
+      "id": "word-information",
+      "english": "information",
+      "translation": "信息",
+      "example": "The information center is at the entrance.",
+      "exampleTranslation": "本次信息中心位于入口。information在这里不可数。"
+    },
+    {
+      "id": "word-center",
+      "english": "center",
+      "translation": "中心",
+      "example": "The bench is outside the information center.",
+      "exampleTranslation": "本次长椅在信息中心外面。"
+    },
+    {
+      "id": "word-bench",
+      "english": "bench",
+      "translation": "长椅",
+      "example": "The bench is outside the information center. The bench is outdoors, outside the information center. Outside the information center is the bench.",
+      "exampleTranslation": "长椅在信息中心外面。长椅在室外、信息中心外面。信息中心外面就是长椅。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "Where is the garden? It's sunny and warm. I'd like to walk to the garden. It is sunny and warm. I would like to walk to the garden. The card says it is sunny and warm. I want to walk to the garden. It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk to the garden. It is rainy and cool. I'll take an umbrella and a coat. I would like to walk to the garden. The card says it is rainy and cool. I'll take an umbrella and a coat. I want to walk to the garden.",
+      "exampleTranslation": "花园在哪里？ 本次晴朗、暖和。我想步行去花园。 本次晴朗、暖和。我想步行去花园。 本次晴朗、暖和。我想步行去花园。 本次小雨、凉爽。我会带雨伞和外套。我想步行去花园。 本次小雨、凉爽。我会带雨伞和外套。我想步行去花园。 本次小雨、凉爽。我会带雨伞和外套。我想步行去花园。"
+    },
+    {
+      "id": "word-lake",
+      "english": "lake",
+      "translation": "湖",
+      "example": "Where is the lake? It's sunny and warm. I'd like to walk to the lake. It is sunny and warm. I would like to walk to the lake. The card says it is sunny and warm. I want to walk to the lake. It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk to the lake. It is rainy and cool. I'll take an umbrella and a coat. I would like to walk to the lake. The card says it is rainy and cool. I'll take an umbrella and a coat. I want to walk to the lake.",
+      "exampleTranslation": "湖在哪里？ 本次晴朗、暖和。我想步行去湖边。 本次晴朗、暖和。我想步行去湖边。 本次晴朗、暖和。我想步行去湖边。 本次小雨、凉爽。我会带雨伞和外套。我想步行去湖边。 本次小雨、凉爽。我会带雨伞和外套。我想步行去湖边。 本次小雨、凉爽。我会带雨伞和外套。我想步行去湖边。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "Can I use my camera to take a photo here? May I take a photo here with my camera? Could I use my camera to take a photo here?",
+      "exampleTranslation": "我可以在这里用相机拍照吗？我可以用相机在这里拍照吗？可以请问我能在这里用相机拍照吗？"
+    },
+    {
+      "id": "word-camera",
+      "english": "camera",
+      "translation": "照相机",
+      "example": "Can I use my camera to take a photo here? May I take a photo here with my camera? Could I use my camera to take a photo here?",
+      "exampleTranslation": "我可以在这里用相机拍照吗？我可以用相机在这里拍照吗？可以请问我能在这里用相机拍照吗？"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "The toilet is inside the information center.",
+      "exampleTranslation": "本次洗手间在信息中心里面。"
+    },
+    {
+      "id": "word-outside",
+      "english": "outside",
+      "translation": "在外面；向外面",
+      "example": "The bench is outside the information center. The bench is outdoors, outside the information center. Outside the information center is the bench.",
+      "exampleTranslation": "长椅在信息中心外面。长椅在室外、信息中心外面。信息中心外面就是长椅。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the information center?",
+      "exampleTranslation": "信息中心在哪里？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-city-visit-entry",
+      "title": "参观票、开放时间和导览资料",
+      "wordIds": [
+        "word-entrance",
+        "word-adult",
+        "word-child",
+        "word-student",
+        "word-free",
+        "word-open",
+        "word-close",
+        "word-hour",
+        "word-map",
+        "word-guide",
+        "word-ticket",
+        "word-museum",
+        "word-please",
+        "word-have"
+      ]
+    },
+    {
+      "id": "group-city-visit-weather",
+      "title": "本次天气牌和备用雨具",
+      "wordIds": [
+        "word-weather",
+        "word-sunny",
+        "word-rainy",
+        "word-cloudy",
+        "word-windy",
+        "word-warm",
+        "word-cool",
+        "word-umbrella",
+        "word-coat",
+        "word-walk",
+        "word-park"
+      ]
+    },
+    {
+      "id": "group-city-visit-facilities",
+      "title": "馆区设施和拍照请求",
+      "wordIds": [
+        "word-toilet",
+        "word-information",
+        "word-center",
+        "word-bench",
+        "word-garden",
+        "word-lake",
+        "word-photo",
+        "word-camera",
+        "word-inside",
+        "word-outside",
+        "word-where"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "visitor",
+      "title": "本次模拟旅客",
+      "values": {
+        "adult": "成人Alex",
+        "student": "持模拟学生证的Lee"
+      }
+    },
+    {
+      "key": "forecast",
+      "title": "本次给定天气牌",
+      "values": {
+        "sunny": "晴朗、暖和",
+        "rainy": "小雨、凉爽"
+      }
+    },
+    {
+      "key": "spot",
+      "title": "本次游览地点",
+      "values": {
+        "lake": "湖边",
+        "garden": "花园"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-city-visit-teach-entry",
+      "kind": "teach",
+      "title": "先读模拟入馆信息和请求",
+      "prompt": "本次10:00到访，模拟开放时间9:00–17:00。选择成人Alex或持有效模拟学生证的Lee，按给定资格请求对应票；本次地图与纸质指南免费。先读完整双语请求，不用填写真实证件或计算时段。",
+      "requiresWordIds": [],
+      "groupId": "group-city-visit-entry"
+    },
+    {
+      "id": "unit-city-visit-choose-visitor",
+      "kind": "choice",
+      "title": "选一个本次模拟旅客",
+      "prompt": "选择这次要扮演的模拟旅客：成人Alex，或已持有效模拟学生证的Lee。接待处已开放，两种对应票型都可请求。",
+      "requiresWordIds": ["word-adult", "word-student", "word-ticket", "word-please"],
+      "options": [
+        {
+          "id": "city-visit-adult",
+          "english": "An adult ticket, please.",
+          "translation": "请给我一张成人票。",
+          "wordIds": ["word-adult", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "本次扮演成人Alex，请求成人票。",
+          "effects": {
+            "visitor": "adult"
+          }
+        },
+        {
+          "id": "city-visit-student",
+          "english": "A student ticket, please.",
+          "translation": "请给我一张学生票。",
+          "wordIds": ["word-student", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "本次扮演持模拟学生证的Lee，请求学生票。",
+          "effects": {
+            "visitor": "student"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-visit-express-ticket",
+      "kind": "express",
+      "title": "自己说出对应参观票",
+      "prompt": "根据本次模拟身份说出请求。",
+      "requiresWordIds": ["word-adult", "word-student", "word-ticket", "word-please"],
+      "line": "Which ticket would you like?",
+      "lineTranslation": "你想要哪种票？",
+      "speaker": "接待工作人员",
+      "cases": [
+        {
+          "when": {
+            "visitor": "adult"
+          },
+          "prompt": "按刚才选的模拟旅客，向接待工作人员提出成人票请求。",
+          "options": [
+            {
+              "id": "city-visit-ticket-adult",
+              "english": "An adult ticket, please.",
+              "translation": "请给我一张成人票。",
+              "wordIds": ["word-adult", "word-ticket", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次模拟身份提出了对应票型请求。",
+              "accepted": [
+                "An adult ticket, please.",
+                "I would like an adult ticket, please.",
+                "Could I have an adult ticket, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student"
+          },
+          "prompt": "按刚才选的模拟旅客，向接待工作人员提出学生票请求。",
+          "options": [
+            {
+              "id": "city-visit-ticket-student",
+              "english": "A student ticket, please.",
+              "translation": "请给我一张学生票。",
+              "wordIds": ["word-student", "word-ticket", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次模拟身份提出了对应票型请求。",
+              "accepted": [
+                "A student ticket, please.",
+                "I would like a student ticket, please.",
+                "Could I have a student ticket, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-visit-order-map-guide",
+      "kind": "order",
+      "title": "拼出地图和纸质指南请求",
+      "prompt": "你想要本次免费地图和纸质导览指南，向接待工作人员提出请求。",
+      "requiresWordIds": ["word-map", "word-guide", "word-have", "word-please"],
+      "tokens": ["Can I have", "a map", "and", "a printed guide", "please"],
+      "options": [
+        {
+          "id": "city-visit-map-guide",
+          "english": "Can I have a map and a printed guide, please?",
+          "translation": "可以请你给我一份地图和纸质导览指南吗？",
+          "wordIds": ["word-map", "word-guide", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "你提出了地图与纸质指南请求。",
+          "accepted": [
+            "Can I have a map and a printed guide, please?",
+            "Could I have a map and a printed guide, please?",
+            "I would like a map and a printed guide, please."
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Are the map and printed guide free?",
+        "translation": "本次地图和纸质指南免费吗？",
+        "reply": "Yes, the map and printed guide are free.",
+        "replyTranslation": "是的，本次地图和纸质指南免费。"
+      }
+    },
+    {
+      "id": "unit-city-visit-teach-weather",
+      "kind": "teach",
+      "title": "再看天气牌和雨具",
+      "prompt": "情境继续：接待工作人员已给你对应参观票、地图和纸质指南，指向10:00开放的入口。接下来读本次两张模拟天气牌：晴朗且暖和，或小雨且凉爽。两条游览步道均开放；雨伞和外套已提供，可作为小雨出行装备或备用物品。",
+      "requiresWordIds": [],
+      "groupId": "group-city-visit-weather"
+    },
+    {
+      "id": "unit-city-visit-choose-forecast",
+      "kind": "choice",
+      "title": "选本次模拟天气牌",
+      "prompt": "选择这次练习的天气牌。天气与温度都由本页直接提供。",
+      "requiresWordIds": ["word-sunny", "word-rainy", "word-warm", "word-cool"],
+      "options": [
+        {
+          "id": "city-visit-sunny",
+          "english": "It's sunny and warm.",
+          "translation": "本次晴朗、暖和。",
+          "wordIds": ["word-sunny", "word-warm"],
+          "acceptable": true,
+          "feedback": "选择了本次晴暖牌。",
+          "effects": {
+            "forecast": "sunny"
+          }
+        },
+        {
+          "id": "city-visit-rainy",
+          "english": "It's rainy and cool.",
+          "translation": "本次小雨、凉爽。",
+          "wordIds": ["word-rainy", "word-cool"],
+          "acceptable": true,
+          "feedback": "选择了本次小雨凉爽牌。",
+          "effects": {
+            "forecast": "rainy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-visit-order-gear",
+      "kind": "order",
+      "title": "拼出雨具或备用物品安排",
+      "prompt": "本次提供了雨伞和外套，选择小雨牌时可带上，晴天也可作为备用。先按完整词卡句型说出携带安排。",
+      "requiresWordIds": ["word-umbrella", "word-coat"],
+      "tokens": ["I'll take", "an umbrella", "and", "a coat"],
+      "options": [
+        {
+          "id": "city-visit-gear",
+          "english": "I'll take an umbrella and a coat.",
+          "translation": "我会带一把雨伞和一件外套。",
+          "wordIds": ["word-umbrella", "word-coat"],
+          "acceptable": true,
+          "feedback": "你表达了本次携带雨伞和外套的安排。",
+          "accepted": [
+            "I'll take an umbrella and a coat.",
+            "I will take an umbrella and a coat.",
+            "I'm going to take an umbrella and a coat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-visit-teach-facilities",
+      "kind": "teach",
+      "title": "最后看馆区路线和拍照请求",
+      "prompt": "现在在入口信息中心。洗手间在中心里面，长椅在中心外面。湖边和花园两条步道都开放，沿原路可回入口的信息中心门牌。两处均设标示PHOTO AREA的拍照区，本次牌示允许在标区使用相机。先读路线、完整游览计划和拍照请求。",
+      "requiresWordIds": [],
+      "groupId": "group-city-visit-facilities"
+    },
+    {
+      "id": "unit-city-visit-choose-spot",
+      "kind": "choice",
+      "title": "选本次湖边或花园",
+      "prompt": "两条模拟步道都开放。按偏好选择湖边或花园；小雨时按刚才的安排带上雨伞与外套。",
+      "requiresWordIds": ["word-lake", "word-garden", "word-walk"],
+      "options": [
+        {
+          "id": "city-visit-lake",
+          "english": "I'd like to walk to the lake.",
+          "translation": "我想步行去湖边。",
+          "wordIds": ["word-lake", "word-walk"],
+          "acceptable": true,
+          "feedback": "本次目的地已选湖边。",
+          "effects": {
+            "spot": "lake"
+          }
+        },
+        {
+          "id": "city-visit-garden",
+          "english": "I'd like to walk to the garden.",
+          "translation": "我想步行去花园。",
+          "wordIds": ["word-garden", "word-walk"],
+          "acceptable": true,
+          "feedback": "本次目的地已选花园。",
+          "effects": {
+            "spot": "garden"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-visit-express-plan",
+      "kind": "express",
+      "title": "自己说清本次游览计划",
+      "prompt": "按刚才天气牌和目的地说出计划。",
+      "requiresWordIds": [
+        "word-sunny",
+        "word-rainy",
+        "word-warm",
+        "word-cool",
+        "word-lake",
+        "word-garden",
+        "word-walk",
+        "word-umbrella",
+        "word-coat"
+      ],
+      "speaker": "同行伙伴",
+      "line": "Where would you like to walk?",
+      "lineTranslation": "你想步行去哪里？",
+      "cases": [
+        {
+          "when": {
+            "forecast": "sunny",
+            "spot": "lake"
+          },
+          "prompt": "本次天气牌是晴朗、暖和，刚才目的地选了湖边。向同行伙伴说清计划。",
+          "options": [
+            {
+              "id": "city-visit-plan-sunny-lake",
+              "english": "It's sunny and warm. I'd like to walk to the lake.",
+              "translation": "本次晴朗、暖和。我想步行去湖边。",
+              "wordIds": ["word-sunny", "word-warm", "word-lake", "word-walk"],
+              "acceptable": true,
+              "feedback": "你根据给定天气与实际地点说清了本次计划。",
+              "accepted": [
+                "It's sunny and warm. I'd like to walk to the lake.",
+                "It is sunny and warm. I would like to walk to the lake.",
+                "The card says it is sunny and warm. I want to walk to the lake."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "sunny",
+            "spot": "garden"
+          },
+          "prompt": "本次天气牌是晴朗、暖和，刚才目的地选了花园。向同行伙伴说清计划。",
+          "options": [
+            {
+              "id": "city-visit-plan-sunny-garden",
+              "english": "It's sunny and warm. I'd like to walk to the garden.",
+              "translation": "本次晴朗、暖和。我想步行去花园。",
+              "wordIds": ["word-sunny", "word-warm", "word-garden", "word-walk"],
+              "acceptable": true,
+              "feedback": "你根据给定天气与实际地点说清了本次计划。",
+              "accepted": [
+                "It's sunny and warm. I'd like to walk to the garden.",
+                "It is sunny and warm. I would like to walk to the garden.",
+                "The card says it is sunny and warm. I want to walk to the garden."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "rainy",
+            "spot": "lake"
+          },
+          "prompt": "本次天气牌是小雨、凉爽，刚才目的地选了湖边。向同行伙伴说清计划。",
+          "options": [
+            {
+              "id": "city-visit-plan-rainy-lake",
+              "english": "It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk to the lake.",
+              "translation": "本次小雨、凉爽。我会带雨伞和外套。我想步行去湖边。",
+              "wordIds": ["word-rainy", "word-cool", "word-lake", "word-walk", "word-umbrella", "word-coat"],
+              "acceptable": true,
+              "feedback": "你根据给定天气与实际地点说清了本次计划。",
+              "accepted": [
+                "It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk to the lake.",
+                "It is rainy and cool. I'll take an umbrella and a coat. I would like to walk to the lake.",
+                "The card says it is rainy and cool. I'll take an umbrella and a coat. I want to walk to the lake."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "forecast": "rainy",
+            "spot": "garden"
+          },
+          "prompt": "本次天气牌是小雨、凉爽，刚才目的地选了花园。向同行伙伴说清计划。",
+          "options": [
+            {
+              "id": "city-visit-plan-rainy-garden",
+              "english": "It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk to the garden.",
+              "translation": "本次小雨、凉爽。我会带雨伞和外套。我想步行去花园。",
+              "wordIds": [
+                "word-rainy",
+                "word-cool",
+                "word-garden",
+                "word-walk",
+                "word-umbrella",
+                "word-coat"
+              ],
+              "acceptable": true,
+              "feedback": "你根据给定天气与实际地点说清了本次计划。",
+              "accepted": [
+                "It's rainy and cool. I'll take an umbrella and a coat. I'd like to walk to the garden.",
+                "It is rainy and cool. I'll take an umbrella and a coat. I would like to walk to the garden.",
+                "The card says it is rainy and cool. I'll take an umbrella and a coat. I want to walk to the garden."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Are both paths open?",
+        "translation": "本次两条步道都开放吗？",
+        "reply": "Yes, both paths are open for this visit.",
+        "replyTranslation": "是的，本次游览中两条步道都开放。"
+      }
+    },
+    {
+      "id": "unit-city-visit-order-bench",
+      "kind": "order",
+      "title": "拼出入口长椅位置",
+      "prompt": "出发前，向同行伙伴说明入口信息中心外的长椅位置。用原词块组成完整句子。",
+      "requiresWordIds": ["word-bench", "word-outside", "word-information", "word-center"],
+      "tokens": ["The bench", "is", "outside", "the information center"],
+      "options": [
+        {
+          "id": "city-visit-bench",
+          "english": "The bench is outside the information center.",
+          "translation": "长椅在信息中心外面。",
+          "wordIds": ["word-bench", "word-outside", "word-information", "word-center"],
+          "acceptable": true,
+          "feedback": "你说清了本次给定的入口定位点。",
+          "accepted": [
+            "The bench is outside the information center.",
+            "The bench is outdoors, outside the information center.",
+            "Outside the information center is the bench."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-visit-express-photo",
+      "kind": "express",
+      "title": "自己提出拍照请求",
+      "prompt": "在本次标示拍照区礼貌地提出请求。",
+      "requiresWordIds": ["word-photo", "word-camera"],
+      "speaker": "馆区志愿者",
+      "line": "This is the marked photo area.",
+      "lineTranslation": "这里是本次标示的拍照区。",
+      "cases": [
+        {
+          "when": {
+            "spot": "lake"
+          },
+          "prompt": "情境继续：你已沿开放步道到湖边的PHOTO AREA标区，本次牌示明确允许用相机拍照。礼貌地向志愿者确认拍照请求。",
+          "options": [
+            {
+              "id": "city-visit-photo-lake",
+              "english": "Can I use my camera to take a photo here?",
+              "translation": "我可以在这里用相机拍照吗？",
+              "wordIds": ["word-camera", "word-photo"],
+              "acceptable": true,
+              "feedback": "你在本次允许拍照的标区礼貌地提出了相机与拍照请求。",
+              "accepted": [
+                "Can I use my camera to take a photo here?",
+                "May I take a photo here with my camera?",
+                "Could I use my camera to take a photo here?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "spot": "garden"
+          },
+          "prompt": "情境继续：你已沿开放步道到花园的PHOTO AREA标区，本次牌示明确允许用相机拍照。礼貌地向志愿者确认拍照请求。",
+          "options": [
+            {
+              "id": "city-visit-photo-garden",
+              "english": "Can I use my camera to take a photo here?",
+              "translation": "我可以在这里用相机拍照吗？",
+              "wordIds": ["word-camera", "word-photo"],
+              "acceptable": true,
+              "feedback": "你在本次允许拍照的标区礼貌地提出了相机与拍照请求。",
+              "accepted": [
+                "Can I use my camera to take a photo here?",
+                "May I take a photo here with my camera?",
+                "Could I use my camera to take a photo here?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-visit-review",
+      "kind": "review",
+      "title": "回顾本次馆区游览",
+      "prompt": "按本次旅客、天气牌和目的地回顾。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "visitor": "adult",
+            "forecast": "sunny",
+            "spot": "lake"
+          },
+          "prompt": "这次你扮演成人Alex、请求了对应参观票。按本次晴朗、暖和天气牌选择去湖边，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "adult",
+            "forecast": "sunny",
+            "spot": "garden"
+          },
+          "prompt": "这次你扮演成人Alex、请求了对应参观票。按本次晴朗、暖和天气牌选择去花园，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "adult",
+            "forecast": "rainy",
+            "spot": "lake"
+          },
+          "prompt": "这次你扮演成人Alex、请求了对应参观票。按本次小雨、凉爽天气牌选择去湖边，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "adult",
+            "forecast": "rainy",
+            "spot": "garden"
+          },
+          "prompt": "这次你扮演成人Alex、请求了对应参观票。按本次小雨、凉爽天气牌选择去花园，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "forecast": "sunny",
+            "spot": "lake"
+          },
+          "prompt": "这次你扮演持模拟学生证的Lee、请求了对应参观票。按本次晴朗、暖和天气牌选择去湖边，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "forecast": "sunny",
+            "spot": "garden"
+          },
+          "prompt": "这次你扮演持模拟学生证的Lee、请求了对应参观票。按本次晴朗、暖和天气牌选择去花园，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "forecast": "rainy",
+            "spot": "lake"
+          },
+          "prompt": "这次你扮演持模拟学生证的Lee、请求了对应参观票。按本次小雨、凉爽天气牌选择去湖边，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "forecast": "rainy",
+            "spot": "garden"
+          },
+          "prompt": "这次你扮演持模拟学生证的Lee、请求了对应参观票。按本次小雨、凉爽天气牌选择去花园，说明携带安排与中心外长椅位置，并在本次标区询问用相机拍照。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "city-visit-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你可以回看词卡，再表达本次安排。"
+            },
+            {
+              "id": "city-visit-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了换一种选择再练的意愿，本次选择保留。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "馆区游览前选模拟旅客和票，读天气牌，再去湖边或花园并询问拍照。",
+    "icon": "compass",
+    "minutes": 18,
+    "order": 23,
+    "theme": "travel"
+  }
+}

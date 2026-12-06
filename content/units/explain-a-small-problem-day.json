@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-explain-a-small-problem-day",
+  "type": "application",
+  "title": "综合：说明确认问题、读卡方法与查看请求",
+  "description": "在虚构服务点选已确认的坏灯或缺标签地图，计划用图片或标签读问题卡上的既有信息，再请求看例句或地图样品；八种组合不推定诊断、维修或展示结果。",
+  "contextDefaults": { "problem-card": null, "reading-method": null, "view-request": null },
+  "words": [
+    {
+      "id": "word-problem",
+      "english": "problem",
+      "translation": "问题；故障",
+      "example": "The light is broken. It is a problem.",
+      "exampleTranslation": "灯坏了，这是一个问题。"
+    },
+    {
+      "id": "word-solution",
+      "english": "solution",
+      "translation": "解决办法",
+      "example": "Replacing the light is a proposed solution.",
+      "exampleTranslation": "更换灯是一个尚未实施的提议。本课只读已给的问题卡。"
+    },
+    {
+      "id": "word-example",
+      "english": "example",
+      "translation": "例子；示例",
+      "example": "The light is broken. I will use the pictures to read the given problem card. Could I see an example of a polite request, please? It is confirmed that the light is broken. I am going to use the pictures to read the given problem card. May I see an example of a polite request, please? The light has been confirmed as broken. I plan to use the pictures to read the given problem card. I would like to see an example of a polite request, please. The light is broken. I will use the labels to read the given problem card. Could I see an example of a polite request, please? It is confirmed that the light is broken. I am going to use the labels to read the given problem card. May I see an example of a polite request, please? The light has been confirmed as broken. I plan to use the labels to read the given problem card. I would like to see an example of a polite request, please. The map is missing a label. I will use the pictures to read the given problem card. Could I see an example of a polite request, please? A label is missing from the map. I am going to use the pictures to read the given problem card. May I see an example of a polite request, please? The map has a missing label. I plan to use the pictures to read the given problem card. I would like to see an example of a polite request, please. The map is missing a label. I will use the labels to read the given problem card. Could I see an example of a polite request, please? A label is missing from the map. I am going to use the labels to read the given problem card. May I see an example of a polite request, please? The map has a missing label. I plan to use the labels to read the given problem card. I would like to see an example of a polite request, please.",
+      "exampleTranslation": "已确认灯坏了。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。 已确认灯坏了。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。 已确认灯坏了。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。 已确认灯坏了。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。 已确认灯坏了。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。 已确认灯坏了。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。 已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。 已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。 已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。 已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。 已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。 已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。"
+    },
+    {
+      "id": "word-sample",
+      "english": "sample",
+      "translation": "样品；样本",
+      "example": "The light is broken. I will use the pictures to read the given problem card. Could I see a sample map, please? It is confirmed that the light is broken. I am going to use the pictures to read the given problem card. May I see a sample map, please? The light has been confirmed as broken. I plan to use the pictures to read the given problem card. I would like to see a sample map, please. The light is broken. I will use the labels to read the given problem card. Could I see a sample map, please? It is confirmed that the light is broken. I am going to use the labels to read the given problem card. May I see a sample map, please? The light has been confirmed as broken. I plan to use the labels to read the given problem card. I would like to see a sample map, please. The map is missing a label. I will use the pictures to read the given problem card. Could I see a sample map, please? A label is missing from the map. I am going to use the pictures to read the given problem card. May I see a sample map, please? The map has a missing label. I plan to use the pictures to read the given problem card. I would like to see a sample map, please. The map is missing a label. I will use the labels to read the given problem card. Could I see a sample map, please? A label is missing from the map. I am going to use the labels to read the given problem card. May I see a sample map, please? The map has a missing label. I plan to use the labels to read the given problem card. I would like to see a sample map, please.",
+      "exampleTranslation": "已确认灯坏了。我计划用图片读给定问题卡，并请求看一张地图样品。 已确认灯坏了。我计划用图片读给定问题卡，并请求看一张地图样品。 已确认灯坏了。我计划用图片读给定问题卡，并请求看一张地图样品。 已确认灯坏了。我计划用标签读给定问题卡，并请求看一张地图样品。 已确认灯坏了。我计划用标签读给定问题卡，并请求看一张地图样品。 已确认灯坏了。我计划用标签读给定问题卡，并请求看一张地图样品。 已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一张地图样品。 已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一张地图样品。 已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一张地图样品。 已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一张地图样品。 已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一张地图样品。 已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一张地图样品。"
+    },
+    {
+      "id": "word-method",
+      "english": "method",
+      "translation": "方法",
+      "example": "Using the pictures is a method for reading the given problem card. I will use pictures to read this card.",
+      "exampleTranslation": "用图片是一种读给定问题卡的方法。 我会用图片读这张卡。"
+    },
+    {
+      "id": "word-way",
+      "english": "way",
+      "translation": "方法；方式",
+      "example": "Using the labels is a way to read the given problem card.",
+      "exampleTranslation": "用标签是一种读给定问题卡的方法。"
+    },
+    {
+      "id": "word-result",
+      "english": "result",
+      "translation": "结果",
+      "example": "The result of the completed example check is a match.",
+      "exampleTranslation": "独立的已完成示范核对结果是匹配。它不属于新选择。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will use the pictures to read the given problem card.",
+      "exampleTranslation": "我会用图片读给定问题卡。"
+    },
+    {
+      "id": "word-light",
+      "english": "light",
+      "translation": "灯；光",
+      "example": "The light is broken. It is a problem.",
+      "exampleTranslation": "灯坏了，这是一个问题。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map is missing a label.",
+      "exampleTranslation": "地图缺一个标签。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will use the pictures to read the given problem card.",
+      "exampleTranslation": "我会用图片读给定问题卡。"
+    },
+    {
+      "id": "word-use",
+      "english": "use",
+      "translation": "使用；利用",
+      "example": "I will use the pictures to read the given problem card.",
+      "exampleTranslation": "我会用图片读给定问题卡。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "The completed example check has a matching result.",
+      "exampleTranslation": "已完成的示范核对有匹配结果。"
+    },
+    {
+      "id": "word-see",
+      "english": "see",
+      "translation": "看见；看到",
+      "example": "Could I see an example of a polite request, please?",
+      "exampleTranslation": "我可以看一个礼貌请求的例子吗？"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "I will use the pictures to read the given problem card.",
+      "exampleTranslation": "我会用图片读给定问题卡。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could you help me read the map, please?",
+      "exampleTranslation": "可以帮我读地图吗？这是服务点已有的礼貌请求例句。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "explain-a-small-problem-day-group-set-1",
+      "title": "两种问题已由模拟工作人员确认",
+      "wordIds": ["word-problem", "word-solution", "word-example", "word-sample", "word-method", "word-way"]
+    },
+    {
+      "id": "explain-a-small-problem-day-group-set-2",
+      "title": "两种方法都是读已有问题信息",
+      "wordIds": ["word-result", "word-i", "word-light", "word-map", "word-read", "word-use"]
+    },
+    {
+      "id": "explain-a-small-problem-day-group-set-3",
+      "title": "最后请求只查看例句或地图样品",
+      "wordIds": ["word-check", "word-see", "word-card", "word-help"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "problem-card",
+      "title": "选已确认的问题卡",
+      "values": { "light": "甲：已确认灯坏了", "map": "乙：已确认地图缺一个标签" }
+    },
+    {
+      "key": "reading-method",
+      "title": "选读既有问题信息的方法计划",
+      "values": { "pictures": "计划用图片读给定问题卡", "labels": "计划用标签读给定问题卡" }
+    },
+    {
+      "key": "view-request",
+      "title": "选请求查看的材料",
+      "values": { "example": "请求看礼貌请求例句", "sample": "请求看地图样品" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-explain-a-small-problem-day-teach-set-1",
+      "kind": "teach",
+      "title": "两种问题已由模拟工作人员确认",
+      "prompt": "问题卡甲明确坏灯已确认，乙明确地图缺一个标签。人物只需读卡说明，不接触电器。坏灯卡的更换只是一项旧提议，本课没有维修动作。",
+      "requiresWordIds": [],
+      "groupId": "explain-a-small-problem-day-group-set-1"
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-teach-set-2",
+      "kind": "teach",
+      "title": "两种方法都是读已有问题信息",
+      "prompt": "两张问题卡都有图片和文字标签，可计划用图片或标签读已给的信息。这是阅读方法，不能据选择方法推定新检查、新电气诊断或新结果。独立示范匹配结果只用于复习。",
+      "requiresWordIds": [],
+      "groupId": "explain-a-small-problem-day-group-set-2"
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-teach-set-3",
+      "kind": "teach",
+      "title": "最后请求只查看例句或地图样品",
+      "prompt": "礼貌请求例句为“Could you help me read the map, please?”，地图样品也可请求查看。先选问题、再选读卡方法、最后选查看材料；没有展示、交付或问题解决答复。",
+      "requiresWordIds": [],
+      "groupId": "explain-a-small-problem-day-group-set-3"
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-recognize-problem",
+      "kind": "recognize",
+      "title": "按甲卡说明已确认坏灯",
+      "prompt": "甲卡已有工作人员确认坏灯，尚未维修。",
+      "requiresWordIds": ["word-light", "word-problem"],
+      "speaker": "情境卡",
+      "line": "The light is broken. It is a problem.",
+      "lineTranslation": "灯坏了，这是一个问题。",
+      "options": [
+        {
+          "id": "explain-a-small-problem-day-recognize-problem-right",
+          "english": "The light is broken. It is a problem.",
+          "translation": "灯坏了，这是一个问题。",
+          "wordIds": ["word-light", "word-problem"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "explain-a-small-problem-day-recognize-problem-other",
+          "english": "The light has been replaced. The problem is solved.",
+          "translation": "灯已更换，问题已解决。",
+          "wordIds": ["word-light", "word-problem"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-recognize-result",
+      "kind": "recognize",
+      "title": "把旧示范结果留在旧示范",
+      "prompt": "独立示范卡写核对已完成，结果匹配；新问题卡阅读尚未开始。",
+      "requiresWordIds": ["word-result", "word-example", "word-check"],
+      "speaker": "情境卡",
+      "line": "The result of the completed example check is a match.",
+      "lineTranslation": "已完成的示范核对结果是匹配。",
+      "options": [
+        {
+          "id": "explain-a-small-problem-day-recognize-result-right",
+          "english": "The result of the completed example check is a match.",
+          "translation": "已完成的示范核对结果是匹配。",
+          "wordIds": ["word-result", "word-example", "word-check"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "explain-a-small-problem-day-recognize-result-other",
+          "english": "The result of the new check is a match.",
+          "translation": "新核对结果是匹配。",
+          "wordIds": ["word-result", "word-check"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-choose-problem",
+      "kind": "choice",
+      "title": "选已确认的问题卡",
+      "prompt": "坏灯与缺标签地图均由工作人员明确确认。",
+      "requiresWordIds": ["word-light", "word-map"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "explain-a-small-problem-day-choose-problem-light",
+          "english": "The light is broken.",
+          "translation": "灯坏了。",
+          "wordIds": ["word-light"],
+          "acceptable": true,
+          "feedback": "你选择了甲：已确认灯坏了，后面会沿用这个选择。",
+          "effects": { "problem-card": "light" }
+        },
+        {
+          "id": "explain-a-small-problem-day-choose-problem-map",
+          "english": "The map is missing a label.",
+          "translation": "地图缺一个标签。",
+          "wordIds": ["word-map"],
+          "acceptable": true,
+          "feedback": "你选择了乙：已确认地图缺一个标签，后面会沿用这个选择。",
+          "effects": { "problem-card": "map" }
+        }
+      ]
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-choose-method",
+      "kind": "choice",
+      "title": "选读既有问题信息的方法计划",
+      "prompt": "两种方法都只读给定问题卡，不诊断真实电器。",
+      "requiresWordIds": ["word-i", "word-use", "word-read", "word-problem", "word-card"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "explain-a-small-problem-day-choose-method-pictures",
+          "english": "I will use the pictures to read the given problem card.",
+          "translation": "我会用图片读给定问题卡。",
+          "wordIds": ["word-i", "word-use", "word-read", "word-problem", "word-card"],
+          "acceptable": true,
+          "feedback": "你选择了计划用图片读给定问题卡，后面会沿用这个选择。",
+          "effects": { "reading-method": "pictures" }
+        },
+        {
+          "id": "explain-a-small-problem-day-choose-method-labels",
+          "english": "I will use the labels to read the given problem card.",
+          "translation": "我会用标签读给定问题卡。",
+          "wordIds": ["word-i", "word-use", "word-read", "word-problem", "word-card"],
+          "acceptable": true,
+          "feedback": "你选择了计划用标签读给定问题卡，后面会沿用这个选择。",
+          "effects": { "reading-method": "labels" }
+        }
+      ]
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-choose-view",
+      "kind": "choice",
+      "title": "选请求查看的材料",
+      "prompt": "请求看例句或地图样品，不请求拿走或推定已展示。",
+      "requiresWordIds": ["word-i", "word-see", "word-example", "word-sample", "word-map"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "explain-a-small-problem-day-choose-view-example",
+          "english": "Could I see an example of a polite request, please?",
+          "translation": "我可以看一个礼貌请求的例子吗？",
+          "wordIds": ["word-i", "word-see", "word-example"],
+          "acceptable": true,
+          "feedback": "你选择了请求看礼貌请求例句，后面会沿用这个选择。",
+          "effects": { "view-request": "example" }
+        },
+        {
+          "id": "explain-a-small-problem-day-choose-view-sample",
+          "english": "Could I see a sample map, please?",
+          "translation": "我可以看一张地图样品吗？",
+          "wordIds": ["word-i", "word-see", "word-sample", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了请求看地图样品，后面会沿用这个选择。",
+          "effects": { "view-request": "sample" }
+        }
+      ]
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-order-card",
+      "kind": "order",
+      "title": "复习用图片读给定卡的计划句",
+      "prompt": "固定句型不覆盖已选的读卡方法。",
+      "requiresWordIds": ["word-i", "word-use", "word-read", "word-card"],
+      "speaker": "你",
+      "tokens": ["I", "will", "use", "pictures", "to", "read", "this", "card."],
+      "options": [
+        {
+          "id": "explain-a-small-problem-day-order-card-right",
+          "english": "I will use pictures to read this card.",
+          "translation": "我会用图片读这张卡。",
+          "wordIds": ["word-i", "word-use", "word-read", "word-card"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-express-final",
+      "kind": "express",
+      "title": "按三项选择说明问题、方法与请求",
+      "prompt": "问题是卡上确认事实；方法仍是计划；查看仍是请求。不得补充诊断、展示或修好结果。",
+      "requiresWordIds": [
+        "word-light",
+        "word-i",
+        "word-use",
+        "word-read",
+        "word-problem",
+        "word-card",
+        "word-see",
+        "word-example",
+        "word-sample",
+        "word-map"
+      ],
+      "speaker": "虚拟服务点工作人员",
+      "cases": [
+        {
+          "when": { "problem-card": "light", "reading-method": "pictures", "view-request": "example" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-light-pictures-example",
+              "english": "The light is broken. I will use the pictures to read the given problem card. Could I see an example of a polite request, please?",
+              "translation": "已确认灯坏了。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。",
+              "wordIds": [
+                "word-light",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-example"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The light is broken. I will use the pictures to read the given problem card. Could I see an example of a polite request, please?",
+                "It is confirmed that the light is broken. I am going to use the pictures to read the given problem card. May I see an example of a polite request, please?",
+                "The light has been confirmed as broken. I plan to use the pictures to read the given problem card. I would like to see an example of a polite request, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "light", "reading-method": "pictures", "view-request": "sample" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-light-pictures-sample",
+              "english": "The light is broken. I will use the pictures to read the given problem card. Could I see a sample map, please?",
+              "translation": "已确认灯坏了。我计划用图片读给定问题卡，并请求看一张地图样品。",
+              "wordIds": [
+                "word-light",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-sample",
+                "word-map"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The light is broken. I will use the pictures to read the given problem card. Could I see a sample map, please?",
+                "It is confirmed that the light is broken. I am going to use the pictures to read the given problem card. May I see a sample map, please?",
+                "The light has been confirmed as broken. I plan to use the pictures to read the given problem card. I would like to see a sample map, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "light", "reading-method": "labels", "view-request": "example" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-light-labels-example",
+              "english": "The light is broken. I will use the labels to read the given problem card. Could I see an example of a polite request, please?",
+              "translation": "已确认灯坏了。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。",
+              "wordIds": [
+                "word-light",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-example"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The light is broken. I will use the labels to read the given problem card. Could I see an example of a polite request, please?",
+                "It is confirmed that the light is broken. I am going to use the labels to read the given problem card. May I see an example of a polite request, please?",
+                "The light has been confirmed as broken. I plan to use the labels to read the given problem card. I would like to see an example of a polite request, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "light", "reading-method": "labels", "view-request": "sample" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-light-labels-sample",
+              "english": "The light is broken. I will use the labels to read the given problem card. Could I see a sample map, please?",
+              "translation": "已确认灯坏了。我计划用标签读给定问题卡，并请求看一张地图样品。",
+              "wordIds": [
+                "word-light",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-sample",
+                "word-map"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The light is broken. I will use the labels to read the given problem card. Could I see a sample map, please?",
+                "It is confirmed that the light is broken. I am going to use the labels to read the given problem card. May I see a sample map, please?",
+                "The light has been confirmed as broken. I plan to use the labels to read the given problem card. I would like to see a sample map, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "pictures", "view-request": "example" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-map-pictures-example",
+              "english": "The map is missing a label. I will use the pictures to read the given problem card. Could I see an example of a polite request, please?",
+              "translation": "已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一个礼貌请求例句。",
+              "wordIds": [
+                "word-map",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-example"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The map is missing a label. I will use the pictures to read the given problem card. Could I see an example of a polite request, please?",
+                "A label is missing from the map. I am going to use the pictures to read the given problem card. May I see an example of a polite request, please?",
+                "The map has a missing label. I plan to use the pictures to read the given problem card. I would like to see an example of a polite request, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "pictures", "view-request": "sample" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-map-pictures-sample",
+              "english": "The map is missing a label. I will use the pictures to read the given problem card. Could I see a sample map, please?",
+              "translation": "已确认地图缺一个标签。我计划用图片读给定问题卡，并请求看一张地图样品。",
+              "wordIds": [
+                "word-map",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-sample"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The map is missing a label. I will use the pictures to read the given problem card. Could I see a sample map, please?",
+                "A label is missing from the map. I am going to use the pictures to read the given problem card. May I see a sample map, please?",
+                "The map has a missing label. I plan to use the pictures to read the given problem card. I would like to see a sample map, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "labels", "view-request": "example" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-map-labels-example",
+              "english": "The map is missing a label. I will use the labels to read the given problem card. Could I see an example of a polite request, please?",
+              "translation": "已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一个礼貌请求例句。",
+              "wordIds": [
+                "word-map",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-example"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The map is missing a label. I will use the labels to read the given problem card. Could I see an example of a polite request, please?",
+                "A label is missing from the map. I am going to use the labels to read the given problem card. May I see an example of a polite request, please?",
+                "The map has a missing label. I plan to use the labels to read the given problem card. I would like to see an example of a polite request, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "labels", "view-request": "sample" },
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-final-map-labels-sample",
+              "english": "The map is missing a label. I will use the labels to read the given problem card. Could I see a sample map, please?",
+              "translation": "已确认地图缺一个标签。我计划用标签读给定问题卡，并请求看一张地图样品。",
+              "wordIds": [
+                "word-map",
+                "word-i",
+                "word-use",
+                "word-read",
+                "word-problem",
+                "word-card",
+                "word-see",
+                "word-sample"
+              ],
+              "acceptable": true,
+              "feedback": "你说明了确认问题、阅读计划和查看请求；没有新的诊断、展示或修好结果。",
+              "accepted": [
+                "The map is missing a label. I will use the labels to read the given problem card. Could I see a sample map, please?",
+                "A label is missing from the map. I am going to use the labels to read the given problem card. May I see a sample map, please?",
+                "The map has a missing label. I plan to use the labels to read the given problem card. I would like to see a sample map, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "Which confirmed problem do you have, and what would you like to do?",
+      "lineTranslation": "你选的是哪一个已确认问题，想做什么？",
+      "clarification": {
+        "english": "Will I only read the information already given on the card?",
+        "translation": "我只会读卡上已经给出的信息吗？",
+        "reply": "Yes. You will read the given card information. You will not diagnose the light.",
+        "replyTranslation": "是的，你会读卡上已有信息，不做灯的诊断。"
+      }
+    },
+    {
+      "id": "unit-explain-a-small-problem-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "problem-card": "light", "reading-method": "pictures", "view-request": "example" },
+          "prompt": "这次你说明工作人员已确认灯坏了，计划用图片读既有问题卡，并请求查看礼貌请求例句。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "light", "reading-method": "pictures", "view-request": "sample" },
+          "prompt": "这次你说明工作人员已确认灯坏了，计划用图片读既有问题卡，并请求查看地图样品。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "light", "reading-method": "labels", "view-request": "example" },
+          "prompt": "这次你说明工作人员已确认灯坏了，计划用标签读既有问题卡，并请求查看礼貌请求例句。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "light", "reading-method": "labels", "view-request": "sample" },
+          "prompt": "这次你说明工作人员已确认灯坏了，计划用标签读既有问题卡，并请求查看地图样品。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "pictures", "view-request": "example" },
+          "prompt": "这次你说明工作人员已确认地图缺一个标签，计划用图片读既有问题卡，并请求查看礼貌请求例句。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "pictures", "view-request": "sample" },
+          "prompt": "这次你说明工作人员已确认地图缺一个标签，计划用图片读既有问题卡，并请求查看地图样品。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "labels", "view-request": "example" },
+          "prompt": "这次你说明工作人员已确认地图缺一个标签，计划用标签读既有问题卡，并请求查看礼貌请求例句。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "problem-card": "map", "reading-method": "labels", "view-request": "sample" },
+          "prompt": "这次你说明工作人员已确认地图缺一个标签，计划用标签读既有问题卡，并请求查看地图样品。没有新诊断、展示、交付或修复结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "explain-a-small-problem-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "explain-a-small-problem-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构服务点选已确认的坏灯或缺标签地图，计划用图片或标签读问题卡上的既有信息，再请求看例句或地图样品；八种组合不推定诊断、维修或展示结果。",
+    "icon": "compass",
+    "minutes": 18,
+    "order": 119,
+    "theme": "description"
+  }
+}

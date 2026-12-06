@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-leisure-plan-day",
+  "type": "application",
+  "title": "安排1:00运动，再选一小时学习或游戏",
+  "description": "在虚构活动中心先选指定歌曲或游戏，再选1:00的公园跑步或泳池游泳，最后选2:00–3:00或3:00–4:00的学习游戏时段。",
+  "contextDefaults": { "practice": null, "activity": null, "slot": null },
+  "words": [
+    {
+      "id": "word-hobby",
+      "english": "hobby",
+      "translation": "爱好；业余爱好",
+      "example": "Learning songs is my hobby.",
+      "exampleTranslation": "学歌曲是本课角色的业余爱好。"
+    },
+    {
+      "id": "word-interest",
+      "english": "interest",
+      "translation": "兴趣；关注",
+      "example": "I have an interest in this game.",
+      "exampleTranslation": "我对本课指定游戏感兴趣。"
+    },
+    {
+      "id": "word-song",
+      "english": "song",
+      "translation": "歌曲；歌",
+      "example": "I will learn this song. Could you teach me this song?",
+      "exampleTranslation": "我会学这首歌。可以教我这首歌吗？"
+    },
+    {
+      "id": "word-game",
+      "english": "game",
+      "translation": "游戏；比赛",
+      "example": "I will play this game.",
+      "exampleTranslation": "我会玩这个游戏。"
+    },
+    {
+      "id": "word-learn",
+      "english": "learn",
+      "translation": "学；学习",
+      "example": "I will learn this song. Could you teach me this song?",
+      "exampleTranslation": "我会学这首歌。可以教我这首歌吗？"
+    },
+    {
+      "id": "word-teach",
+      "english": "teach",
+      "translation": "教；教授",
+      "example": "Could you teach me this song?",
+      "exampleTranslation": "可以教我这首歌吗？这是请求，没有新答复。"
+    },
+    {
+      "id": "word-play",
+      "english": "play",
+      "translation": "玩；参加（游戏或运动）；演奏",
+      "example": "I will play this game.",
+      "exampleTranslation": "我会玩这个游戏。"
+    },
+    {
+      "id": "word-swim",
+      "english": "swim",
+      "translation": "游泳",
+      "example": "At 1:00, I will swim in the pool.",
+      "exampleTranslation": "1:00我会在泳池游泳。"
+    },
+    {
+      "id": "word-run",
+      "english": "run",
+      "translation": "跑；跑步",
+      "example": "At 1:00, I will run in the park.",
+      "exampleTranslation": "1:00我会在公园跑步。"
+    },
+    {
+      "id": "word-begin",
+      "english": "begin",
+      "translation": "开始",
+      "example": "We will begin at 2:00.",
+      "exampleTranslation": "我们会在2:00开始。这是本课一项可选时段。"
+    },
+    {
+      "id": "word-end",
+      "english": "end",
+      "translation": "结束；末尾",
+      "example": "We will end at 3:00.",
+      "exampleTranslation": "我们会在3:00结束。这是同一时段的结束点。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I will make a plan for the afternoon. At 1:00, I will run in the park. From 2:00 to 3:00, I will learn this song. I will run in the park at 1:00. I will learn this song from 2:00 to 3:00. I am going to learn this song from 2:00 to 3:00. At 1:00, I am going to run in the park. At 1:00, I will run in the park. From 3:00 to 4:00, I will learn this song. I will run in the park at 1:00. I will learn this song from 3:00 to 4:00. I am going to learn this song from 3:00 to 4:00. At 1:00, I am going to run in the park. At 1:00, I will swim in the pool. From 2:00 to 3:00, I will learn this song. I will swim in the pool at 1:00. I will learn this song from 2:00 to 3:00. I am going to learn this song from 2:00 to 3:00. At 1:00, I am going to swim in the pool. At 1:00, I will swim in the pool. From 3:00 to 4:00, I will learn this song. I will swim in the pool at 1:00. I will learn this song from 3:00 to 4:00. I am going to learn this song from 3:00 to 4:00. At 1:00, I am going to swim in the pool. At 1:00, I will run in the park. From 2:00 to 3:00, I will play this game. I will run in the park at 1:00. I will play this game from 2:00 to 3:00. I am going to play this game from 2:00 to 3:00. At 1:00, I am going to run in the park. At 1:00, I will run in the park. From 3:00 to 4:00, I will play this game. I will run in the park at 1:00. I will play this game from 3:00 to 4:00. I am going to play this game from 3:00 to 4:00. At 1:00, I am going to run in the park. At 1:00, I will swim in the pool. From 2:00 to 3:00, I will play this game. I will swim in the pool at 1:00. I will play this game from 2:00 to 3:00. I am going to play this game from 2:00 to 3:00. At 1:00, I am going to swim in the pool. At 1:00, I will swim in the pool. From 3:00 to 4:00, I will play this game. I will swim in the pool at 1:00. I will play this game from 3:00 to 4:00. I am going to play this game from 3:00 to 4:00. At 1:00, I am going to swim in the pool.",
+      "exampleTranslation": "我会制定下午计划。 1:00我会在公园跑步。从2:00到3:00，我会学这首歌。 1:00我会在公园跑步。从2:00到3:00，我会学这首歌。 1:00我会在公园跑步。从2:00到3:00，我会学这首歌。 1:00我会在公园跑步。从3:00到4:00，我会学这首歌。 1:00我会在公园跑步。从3:00到4:00，我会学这首歌。 1:00我会在公园跑步。从3:00到4:00，我会学这首歌。 1:00我会在泳池游泳。从2:00到3:00，我会学这首歌。 1:00我会在泳池游泳。从2:00到3:00，我会学这首歌。 1:00我会在泳池游泳。从2:00到3:00，我会学这首歌。 1:00我会在泳池游泳。从3:00到4:00，我会学这首歌。 1:00我会在泳池游泳。从3:00到4:00，我会学这首歌。 1:00我会在泳池游泳。从3:00到4:00，我会学这首歌。 1:00我会在公园跑步。从2:00到3:00，我会玩这个游戏。 1:00我会在公园跑步。从2:00到3:00，我会玩这个游戏。 1:00我会在公园跑步。从2:00到3:00，我会玩这个游戏。 1:00我会在公园跑步。从3:00到4:00，我会玩这个游戏。 1:00我会在公园跑步。从3:00到4:00，我会玩这个游戏。 1:00我会在公园跑步。从3:00到4:00，我会玩这个游戏。 1:00我会在泳池游泳。从2:00到3:00，我会玩这个游戏。 1:00我会在泳池游泳。从2:00到3:00，我会玩这个游戏。 1:00我会在泳池游泳。从2:00到3:00，我会玩这个游戏。 1:00我会在泳池游泳。从3:00到4:00，我会玩这个游戏。 1:00我会在泳池游泳。从3:00到4:00，我会玩这个游戏。 1:00我会在泳池游泳。从3:00到4:00，我会玩这个游戏。"
+    },
+    {
+      "id": "word-prepare",
+      "english": "prepare",
+      "translation": "准备；预备",
+      "example": "I will prepare my bag for the afternoon.",
+      "exampleTranslation": "我会为下午活动准备自己的包。"
+    },
+    {
+      "id": "word-choose",
+      "english": "choose",
+      "translation": "选择；挑选",
+      "example": "I will choose this game.",
+      "exampleTranslation": "我会选择本课指定游戏。"
+    },
+    {
+      "id": "word-use",
+      "english": "use",
+      "translation": "使用；利用",
+      "example": "I will use this map.",
+      "exampleTranslation": "我会使用本课园区图。"
+    },
+    {
+      "id": "word-make",
+      "english": "make",
+      "translation": "做；制作；使",
+      "example": "I will make a plan for the afternoon.",
+      "exampleTranslation": "我会制定本课下午计划。"
+    },
+    {
+      "id": "word-work",
+      "english": "work",
+      "translation": "工作；从事；致力于",
+      "example": "I will work on the plan before 1:00.",
+      "exampleTranslation": "我会在1:00之前完善本课计划。"
+    },
+    {
+      "id": "word-spend",
+      "english": "spend",
+      "translation": "花费（时间或金钱）",
+      "example": "I will spend one hour learning this song.",
+      "exampleTranslation": "我会花一小时学习本课指定歌曲。"
+    },
+    {
+      "id": "word-save",
+      "english": "save",
+      "translation": "节省；保存；挽救",
+      "example": "I will save ten minutes by taking the bus.",
+      "exampleTranslation": "本课模拟交通步行二十分钟、乘车十分钟；我会乘车节省十分钟。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "At 1:00, I will run in the park.",
+      "exampleTranslation": "1:00我会在公园跑步。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "At 1:00, I will run in the park.",
+      "exampleTranslation": "1:00我会在公园跑步。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I will prepare my bag for the afternoon.",
+      "exampleTranslation": "我会为本课下午活动准备自己的包。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will use this map.",
+      "exampleTranslation": "我会使用本课园区图。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "I will save ten minutes by taking the bus.",
+      "exampleTranslation": "按本课模拟交通对比，乘车会节省十分钟。"
+    },
+    {
+      "id": "word-hour",
+      "english": "hour",
+      "translation": "小时",
+      "example": "I will spend one hour learning this song.",
+      "exampleTranslation": "我会花一小时学习本课指定歌曲。"
+    },
+    {
+      "id": "word-at",
+      "english": "at",
+      "translation": "在（具体地点或时点）",
+      "example": "At 1:00, I will run in the park.",
+      "exampleTranslation": "1:00我会在公园跑步。"
+    },
+    {
+      "id": "word-to",
+      "english": "to",
+      "translation": "到；向",
+      "example": "At 1:00, I will run in the park. From 2:00 to 3:00, I will learn this song.",
+      "exampleTranslation": "1:00我会在公园跑步。从2:00到3:00，我会学这首歌。"
+    },
+    {
+      "id": "word-from",
+      "english": "from",
+      "translation": "来自；从",
+      "example": "At 1:00, I will run in the park. From 2:00 to 3:00, I will learn this song.",
+      "exampleTranslation": "1:00我会在公园跑步。从2:00到3:00，我会学这首歌。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "leisure-plan-day-group-set-1",
+      "title": "具体兴趣与学习游戏",
+      "wordIds": [
+        "word-hobby",
+        "word-interest",
+        "word-song",
+        "word-game",
+        "word-learn",
+        "word-teach",
+        "word-play"
+      ]
+    },
+    {
+      "id": "leisure-plan-day-group-set-2",
+      "title": "运动活动与固定首个时点",
+      "wordIds": [
+        "word-swim",
+        "word-run",
+        "word-begin",
+        "word-end",
+        "word-plan",
+        "word-prepare",
+        "word-choose"
+      ]
+    },
+    {
+      "id": "leisure-plan-day-group-set-3",
+      "title": "准确起止与用品准备",
+      "wordIds": ["word-use", "word-make", "word-work", "word-spend", "word-save", "word-i", "word-park"]
+    },
+    {
+      "id": "leisure-plan-day-group-set-4",
+      "title": "把两项活动和钟点连起来",
+      "wordIds": ["word-bag", "word-map", "word-minute", "word-hour", "word-at", "word-to", "word-from"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "practice",
+      "title": "选第二项学习或游戏",
+      "values": { "song": "计划学指定歌曲", "game": "计划玩指定游戏" }
+    },
+    {
+      "key": "activity",
+      "title": "选1:00的运动",
+      "values": { "run": "1:00在公园跑步", "swim": "1:00在泳池游泳" }
+    },
+    {
+      "key": "slot",
+      "title": "选第二项的一小时时段",
+      "values": { "two": "第二项2:00–3:00", "three": "第二项3:00–4:00" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-leisure-plan-day-teach-set-1",
+      "kind": "teach",
+      "title": "具体兴趣与学习游戏",
+      "prompt": "本课有指定歌曲和指定桌面游戏，可选学习这首歌或玩这个游戏。hobby/interest 用这两项具体活动复习。",
+      "requiresWordIds": [],
+      "groupId": "leisure-plan-day-group-set-1"
+    },
+    {
+      "id": "unit-leisure-plan-day-teach-set-2",
+      "kind": "teach",
+      "title": "运动活动与固定首个时点",
+      "prompt": "第一项运动固定在1:00：公园跑步或泳池游泳。你只选择运动种类和地点，不改变1:00。学习或游戏安排在后一个时段。",
+      "requiresWordIds": [],
+      "groupId": "leisure-plan-day-group-set-2"
+    },
+    {
+      "id": "unit-leisure-plan-day-teach-set-3",
+      "kind": "teach",
+      "title": "准确起止与用品准备",
+      "prompt": "第二项时段可选2:00–3:00或3:00–4:00，均一小时。词卡复习开始、结束、计划、准备、选择、使用、制作、工作、花费和节省。",
+      "requiresWordIds": [],
+      "groupId": "leisure-plan-day-group-set-3"
+    },
+    {
+      "id": "unit-leisure-plan-day-teach-set-4",
+      "kind": "teach",
+      "title": "把两项活动和钟点连起来",
+      "prompt": "三个选择都做完后，最终表达保留1:00的运动，以及所选学习或游戏的准确起止。表达仍是计划，不声称已参加活动。",
+      "requiresWordIds": [],
+      "groupId": "leisure-plan-day-group-set-4"
+    },
+    {
+      "id": "unit-leisure-plan-day-recognize-fixed-time",
+      "kind": "recognize",
+      "title": "第一项运动固定在1:00",
+      "prompt": "这页固定运动卡说1:00开始，不是后面的可选学习时段。",
+      "requiresWordIds": ["word-at", "word-i", "word-run", "word-park"],
+      "speaker": "情境卡",
+      "line": "At 1:00, I will run in the park.",
+      "lineTranslation": "1:00我会在公园跑步。",
+      "options": [
+        {
+          "id": "leisure-plan-day-recognize-fixed-time-right",
+          "english": "At 1:00, I will run in the park.",
+          "translation": "1:00我会在公园跑步。",
+          "wordIds": ["word-at", "word-i", "word-run", "word-park"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "leisure-plan-day-recognize-fixed-time-other",
+          "english": "At 3:00, I will run in the park.",
+          "translation": "3:00我会在公园跑步。",
+          "wordIds": ["word-at", "word-i", "word-run", "word-park"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-leisure-plan-day-recognize-learning",
+      "kind": "recognize",
+      "title": "学习和请人教分清发起者",
+      "prompt": "人物自己计划学歌，随后向朋友提出教歌请求。",
+      "requiresWordIds": ["word-i", "word-learn", "word-teach", "word-song", "word-play", "word-game"],
+      "speaker": "虚构角色",
+      "line": "I will learn this song. Could you teach me this song?",
+      "lineTranslation": "我会学这首歌。可以教我这首歌吗？",
+      "options": [
+        {
+          "id": "leisure-plan-day-recognize-learning-right",
+          "english": "I will learn this song. Could you teach me this song?",
+          "translation": "我会学这首歌。可以教我这首歌吗？",
+          "wordIds": ["word-i", "word-learn", "word-teach", "word-song"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "leisure-plan-day-recognize-learning-other",
+          "english": "I will play this game.",
+          "translation": "我会玩这个游戏。",
+          "wordIds": ["word-i", "word-play", "word-game"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-leisure-plan-day-choose-practice",
+      "kind": "choice",
+      "title": "选第二项学习或游戏",
+      "prompt": "可计划学指定歌曲，或玩指定桌面游戏。",
+      "requiresWordIds": ["word-i", "word-learn", "word-song", "word-play", "word-game"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "leisure-plan-day-choose-practice-song",
+          "english": "I will learn this song.",
+          "translation": "我会学这首歌。",
+          "wordIds": ["word-i", "word-learn", "word-song"],
+          "acceptable": true,
+          "feedback": "你选择了计划学指定歌曲，后面会沿用这个选择。",
+          "effects": { "practice": "song" }
+        },
+        {
+          "id": "leisure-plan-day-choose-practice-game",
+          "english": "I will play this game.",
+          "translation": "我会玩这个游戏。",
+          "wordIds": ["word-i", "word-play", "word-game"],
+          "acceptable": true,
+          "feedback": "你选择了计划玩指定游戏，后面会沿用这个选择。",
+          "effects": { "practice": "game" }
+        }
+      ]
+    },
+    {
+      "id": "unit-leisure-plan-day-choose-activity",
+      "kind": "choice",
+      "title": "选1:00的运动",
+      "prompt": "1:00固定，运动可选公园跑步或泳池游泳。",
+      "requiresWordIds": ["word-at", "word-i", "word-run", "word-park", "word-swim"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "leisure-plan-day-choose-activity-run",
+          "english": "At 1:00, I will run in the park.",
+          "translation": "1:00我会在公园跑步。",
+          "wordIds": ["word-at", "word-i", "word-run", "word-park"],
+          "acceptable": true,
+          "feedback": "你选择了1:00在公园跑步，后面会沿用这个选择。",
+          "effects": { "activity": "run" }
+        },
+        {
+          "id": "leisure-plan-day-choose-activity-swim",
+          "english": "At 1:00, I will swim in the pool.",
+          "translation": "1:00我会在泳池游泳。",
+          "wordIds": ["word-at", "word-i", "word-swim"],
+          "acceptable": true,
+          "feedback": "你选择了1:00在泳池游泳，后面会沿用这个选择。",
+          "effects": { "activity": "swim" }
+        }
+      ]
+    },
+    {
+      "id": "unit-leisure-plan-day-choose-slot",
+      "kind": "choice",
+      "title": "选第二项的一小时时段",
+      "prompt": "歌曲或游戏时段可选2:00–3:00或3:00–4:00。",
+      "requiresWordIds": ["word-begin", "word-at", "word-end"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "leisure-plan-day-choose-slot-two",
+          "english": "We will begin at 2:00 and end at 3:00.",
+          "translation": "我们会在2:00开始、3:00结束。",
+          "wordIds": ["word-begin", "word-at", "word-end"],
+          "acceptable": true,
+          "feedback": "你选择了第二项2:00–3:00，后面会沿用这个选择。",
+          "effects": { "slot": "two" }
+        },
+        {
+          "id": "leisure-plan-day-choose-slot-three",
+          "english": "We will begin at 3:00 and end at 4:00.",
+          "translation": "我们会在3:00开始、4:00结束。",
+          "wordIds": ["word-begin", "word-at", "word-end"],
+          "acceptable": true,
+          "feedback": "你选择了第二项3:00–4:00，后面会沿用这个选择。",
+          "effects": { "slot": "three" }
+        }
+      ]
+    },
+    {
+      "id": "unit-leisure-plan-day-order-plan",
+      "kind": "order",
+      "title": "复习制定下午计划的句型",
+      "prompt": "固定句型复习，不覆盖三项实际选择。",
+      "requiresWordIds": ["word-i", "word-make", "word-plan"],
+      "speaker": "你",
+      "tokens": ["I", "will", "make", "a", "plan", "for", "the", "afternoon."],
+      "options": [
+        {
+          "id": "leisure-plan-day-order-plan-right",
+          "english": "I will make a plan for the afternoon.",
+          "translation": "我会制定下午计划。",
+          "wordIds": ["word-i", "word-make", "word-plan"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-leisure-plan-day-express-final",
+      "kind": "express",
+      "title": "把两个活动与准确钟点说完整",
+      "prompt": "先说1:00的所选运动，再说指定歌曲或游戏的一小时起止。",
+      "requiresWordIds": [
+        "word-at",
+        "word-i",
+        "word-run",
+        "word-park",
+        "word-from",
+        "word-to",
+        "word-learn",
+        "word-song",
+        "word-swim",
+        "word-play",
+        "word-game"
+      ],
+      "speaker": "朋友",
+      "cases": [
+        {
+          "when": { "practice": "song", "activity": "run", "slot": "two" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-song-run-two",
+              "english": "At 1:00, I will run in the park. From 2:00 to 3:00, I will learn this song.",
+              "translation": "1:00我会在公园跑步。从2:00到3:00，我会学这首歌。",
+              "wordIds": [
+                "word-at",
+                "word-i",
+                "word-run",
+                "word-park",
+                "word-from",
+                "word-to",
+                "word-learn",
+                "word-song"
+              ],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will run in the park. From 2:00 to 3:00, I will learn this song.",
+                "I will run in the park at 1:00. I will learn this song from 2:00 to 3:00.",
+                "I am going to learn this song from 2:00 to 3:00. At 1:00, I am going to run in the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "song", "activity": "run", "slot": "three" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-song-run-three",
+              "english": "At 1:00, I will run in the park. From 3:00 to 4:00, I will learn this song.",
+              "translation": "1:00我会在公园跑步。从3:00到4:00，我会学这首歌。",
+              "wordIds": [
+                "word-at",
+                "word-i",
+                "word-run",
+                "word-park",
+                "word-from",
+                "word-to",
+                "word-learn",
+                "word-song"
+              ],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will run in the park. From 3:00 to 4:00, I will learn this song.",
+                "I will run in the park at 1:00. I will learn this song from 3:00 to 4:00.",
+                "I am going to learn this song from 3:00 to 4:00. At 1:00, I am going to run in the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "song", "activity": "swim", "slot": "two" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-song-swim-two",
+              "english": "At 1:00, I will swim in the pool. From 2:00 to 3:00, I will learn this song.",
+              "translation": "1:00我会在泳池游泳。从2:00到3:00，我会学这首歌。",
+              "wordIds": [
+                "word-at",
+                "word-i",
+                "word-swim",
+                "word-from",
+                "word-to",
+                "word-learn",
+                "word-song"
+              ],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will swim in the pool. From 2:00 to 3:00, I will learn this song.",
+                "I will swim in the pool at 1:00. I will learn this song from 2:00 to 3:00.",
+                "I am going to learn this song from 2:00 to 3:00. At 1:00, I am going to swim in the pool."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "song", "activity": "swim", "slot": "three" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-song-swim-three",
+              "english": "At 1:00, I will swim in the pool. From 3:00 to 4:00, I will learn this song.",
+              "translation": "1:00我会在泳池游泳。从3:00到4:00，我会学这首歌。",
+              "wordIds": [
+                "word-at",
+                "word-i",
+                "word-swim",
+                "word-from",
+                "word-to",
+                "word-learn",
+                "word-song"
+              ],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will swim in the pool. From 3:00 to 4:00, I will learn this song.",
+                "I will swim in the pool at 1:00. I will learn this song from 3:00 to 4:00.",
+                "I am going to learn this song from 3:00 to 4:00. At 1:00, I am going to swim in the pool."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "run", "slot": "two" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-game-run-two",
+              "english": "At 1:00, I will run in the park. From 2:00 to 3:00, I will play this game.",
+              "translation": "1:00我会在公园跑步。从2:00到3:00，我会玩这个游戏。",
+              "wordIds": [
+                "word-at",
+                "word-i",
+                "word-run",
+                "word-park",
+                "word-from",
+                "word-to",
+                "word-play",
+                "word-game"
+              ],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will run in the park. From 2:00 to 3:00, I will play this game.",
+                "I will run in the park at 1:00. I will play this game from 2:00 to 3:00.",
+                "I am going to play this game from 2:00 to 3:00. At 1:00, I am going to run in the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "run", "slot": "three" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-game-run-three",
+              "english": "At 1:00, I will run in the park. From 3:00 to 4:00, I will play this game.",
+              "translation": "1:00我会在公园跑步。从3:00到4:00，我会玩这个游戏。",
+              "wordIds": [
+                "word-at",
+                "word-i",
+                "word-run",
+                "word-park",
+                "word-from",
+                "word-to",
+                "word-play",
+                "word-game"
+              ],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will run in the park. From 3:00 to 4:00, I will play this game.",
+                "I will run in the park at 1:00. I will play this game from 3:00 to 4:00.",
+                "I am going to play this game from 3:00 to 4:00. At 1:00, I am going to run in the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "swim", "slot": "two" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-game-swim-two",
+              "english": "At 1:00, I will swim in the pool. From 2:00 to 3:00, I will play this game.",
+              "translation": "1:00我会在泳池游泳。从2:00到3:00，我会玩这个游戏。",
+              "wordIds": ["word-at", "word-i", "word-swim", "word-from", "word-to", "word-play", "word-game"],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will swim in the pool. From 2:00 to 3:00, I will play this game.",
+                "I will swim in the pool at 1:00. I will play this game from 2:00 to 3:00.",
+                "I am going to play this game from 2:00 to 3:00. At 1:00, I am going to swim in the pool."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "swim", "slot": "three" },
+          "options": [
+            {
+              "id": "leisure-plan-day-final-game-swim-three",
+              "english": "At 1:00, I will swim in the pool. From 3:00 to 4:00, I will play this game.",
+              "translation": "1:00我会在泳池游泳。从3:00到4:00，我会玩这个游戏。",
+              "wordIds": ["word-at", "word-i", "word-swim", "word-from", "word-to", "word-play", "word-game"],
+              "acceptable": true,
+              "feedback": "你完整表达了两项活动和所选准确钟点，仍是下午计划。",
+              "accepted": [
+                "At 1:00, I will swim in the pool. From 3:00 to 4:00, I will play this game.",
+                "I will swim in the pool at 1:00. I will play this game from 3:00 to 4:00.",
+                "I am going to play this game from 3:00 to 4:00. At 1:00, I am going to swim in the pool."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "What is your afternoon plan?",
+      "lineTranslation": "你的下午计划是什么？",
+      "clarification": {
+        "english": "Does the first activity start at 1:00?",
+        "translation": "第一项活动是1:00开始吗？",
+        "reply": "Yes, at 1:00.",
+        "replyTranslation": "是的，1:00。"
+      }
+    },
+    {
+      "id": "unit-leisure-plan-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "practice": "song", "activity": "run", "slot": "two" },
+          "prompt": "这次你计划1:00在公园跑步，并在2:00–3:00学指定歌曲。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "practice": "song", "activity": "run", "slot": "three" },
+          "prompt": "这次你计划1:00在公园跑步，并在3:00–4:00学指定歌曲。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "practice": "song", "activity": "swim", "slot": "two" },
+          "prompt": "这次你计划1:00在泳池游泳，并在2:00–3:00学指定歌曲。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "practice": "song", "activity": "swim", "slot": "three" },
+          "prompt": "这次你计划1:00在泳池游泳，并在3:00–4:00学指定歌曲。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "run", "slot": "two" },
+          "prompt": "这次你计划1:00在公园跑步，并在2:00–3:00玩指定游戏。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "run", "slot": "three" },
+          "prompt": "这次你计划1:00在公园跑步，并在3:00–4:00玩指定游戏。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "swim", "slot": "two" },
+          "prompt": "这次你计划1:00在泳池游泳，并在2:00–3:00玩指定游戏。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "practice": "game", "activity": "swim", "slot": "three" },
+          "prompt": "这次你计划1:00在泳池游泳，并在3:00–4:00玩指定游戏。没有参加、教学或游戏完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "leisure-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "leisure-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构活动中心先选指定歌曲或游戏，再选1:00的公园跑步或泳池游泳，最后选2:00–3:00或3:00–4:00的学习游戏时段。",
+    "icon": "book",
+    "minutes": 18,
+    "order": 59,
+    "theme": "leisure"
+  }
+}

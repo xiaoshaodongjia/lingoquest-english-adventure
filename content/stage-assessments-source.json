@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "stages": [
+    {
+      "id": "settling",
+      "title": "居家安顿与道路出行",
+      "groups": ["renting", "laundry", "home", "road"],
+      "questions": [
+        [
+          "renting",
+          "landlord",
+          "The tenant has a heating problem. The landlord manages the apartment.",
+          "谁负责出租房屋的管理？",
+          ["房东", "租客", "快递员"],
+          "landlord 指房东；tenant 指租客。"
+        ],
+        [
+          "renting",
+          "refundable",
+          "This agreement says the deposit is refundable after the keys are returned.",
+          "这份协议如何说明押金？",
+          ["归还钥匙后可以按协议退还", "押金永远不能退还", "押金已经自动退到账户"],
+          "refundable 表示可以退还；句子给出了归还钥匙这一条件，未说明已经退款。"
+        ],
+        [
+          "laundry",
+          "detergent",
+          "The label says this detergent is for delicate clothes.",
+          "这句话介绍的是什么用品？",
+          ["用于洗精细衣物的洗涤剂", "用来固定晾衣绳的衣夹", "用于记录价格的标签"],
+          "detergent 是洗涤剂，for delicate clothes 说明其用途。"
+        ],
+        [
+          "laundry",
+          "duvet",
+          "Please put a clean cover on the duvet before the guest arrives.",
+          "需要给什么套上干净的套子？",
+          ["厚被子", "门垫", "海绵"],
+          "duvet 指厚被子；cover 在这里是被套。"
+        ],
+        [
+          "home",
+          "plumber",
+          "There is a leak under the sink. A plumber will arrive at two.",
+          "下午两点谁会到达？",
+          ["处理管道问题的工人", "负责配眼镜的人", "负责修鞋的人"],
+          "漏水发生在水槽下，plumber 是管道工。"
+        ],
+        [
+          "home",
+          "thermostat",
+          "The thermostat shows the room temperature. The room is still cold.",
+          "哪一个设备显示室温？",
+          ["温控器", "洗碗机", "灯泡"],
+          "thermostat 指温控器；句子没有说房间已变暖。"
+        ],
+        [
+          "road",
+          "puncture",
+          "The car cannot continue because one tyre has a puncture.",
+          "车辆出现了什么问题？",
+          ["轮胎有破口", "车灯太亮", "导航更新了路线"],
+          "puncture 在此指轮胎的破口，不是导航或车灯问题。"
+        ],
+        [
+          "road",
+          "roadside",
+          "After the breakdown, the driver called for help and waited at the roadside.",
+          "司机在哪里等候？",
+          ["路边", "驾驶舱里", "屋顶上"],
+          "roadside 是路边；breakdown 是车辆故障。"
+        ],
+        [
+          "renting",
+          "broadband",
+          "The rent includes water but not broadband. Ask about the internet fee.",
+          "哪一项费用需要另外问清？",
+          ["宽带网络费用", "已经包含的水费", "免费早餐的时间"],
+          "not broadband 表示宽带不包含在房租中，需问清网络费用。"
+        ],
+        [
+          "road",
+          "spare",
+          "The driver has a spare wheel but still needs someone to fit it.",
+          "这位司机已经有什么？",
+          ["一个备用车轮", "已经完成的维修", "一张新的租房协议"],
+          "spare wheel 是备用车轮；still needs someone to fit it 表示尚未装好。"
+        ]
+      ]
+    },
+    {
+      "id": "digital-services",
+      "title": "出行变动与数字服务",
+      "groups": ["airtravel", "shopping", "banking", "digital"],
+      "questions": [
+        [
+          "airtravel",
+          "cancellation",
+          "The screen shows a cancellation, not a delay. The passenger needs another flight.",
+          "当前航班状态是什么？",
+          ["被取消，需要另找航班", "只是延误，已可正常登机", "已经抵达目的地"],
+          "cancellation 表示取消；题干明确排除了 delay。"
+        ],
+        [
+          "airtravel",
+          "rebook",
+          "The agent says, 'We can rebook you on tomorrow's flight.'",
+          "工作人员提出什么安排？",
+          ["重新预订明天的航班", "退回所有购物商品", "给房间重新配家具"],
+          "rebook 指重新预订；tomorrow's flight 给出了新的日期。"
+        ],
+        [
+          "shopping",
+          "coupon",
+          "The coupon expires today. The customer wants to use it at checkout.",
+          "顾客想在结账时用什么？",
+          ["优惠券", "贷款抵押物", "保温瓶"],
+          "coupon 是优惠券；checkout 是结账流程。"
+        ],
+        [
+          "shopping",
+          "defective",
+          "The charger is defective. The seller agrees to replace it.",
+          "商家同意怎样处理充电器？",
+          ["更换有缺陷的充电器", "替顾客取消航班", "确认充电器是正常的"],
+          "defective 表示有缺陷；replace it 指更换它。"
+        ],
+        [
+          "banking",
+          "beneficiary",
+          "Check the beneficiary's name before you confirm the remittance.",
+          "确认汇款前要核对谁的姓名？",
+          ["收款人", "修理工", "电影作者"],
+          "beneficiary 在汇款场景中是收款人；remittance 指汇款。"
+        ],
+        [
+          "banking",
+          "suspicious",
+          "A suspicious message asks for your password. You contact the bank using its official number.",
+          "当事人采取了哪项行动？",
+          ["通过银行官方号码联系银行", "把密码发给消息发送者", "根据消息直接增加借款"],
+          "题干说 contact the bank using its official number；suspicious 表示可疑。"
+        ],
+        [
+          "digital",
+          "mute",
+          "The meeting host asks everyone to mute the microphone while another person speaks.",
+          "主持人要求怎样做？",
+          ["将麦克风静音", "删除整个应用", "提高电话铃声音量"],
+          "mute the microphone 指将麦克风静音。"
+        ],
+        [
+          "digital",
+          "backup",
+          "Before changing the laptop, I made a backup of the important files.",
+          "当事人在换电脑前做了什么？",
+          ["为重要文件制作备份", "确认文件全部丢失", "永久关闭网络连接"],
+          "made a backup 表示制作备份；题干没有说原文件丢失。"
+        ],
+        [
+          "airtravel",
+          "valid",
+          "The ticket is valid for Friday only. Today is Thursday.",
+          "这张票适用于哪一天？",
+          ["星期五", "今天星期四", "任何一天"],
+          "valid for Friday only 明确规定只在星期五有效。"
+        ],
+        [
+          "shopping",
+          "unsubscribe",
+          "I want to unsubscribe from the weekly emails, but keep my shopping account.",
+          "当事人希望停止什么？",
+          ["每周的订阅邮件", "整个购物账户", "所有已付款订单"],
+          "unsubscribe from the weekly emails 指取消邮件订阅；keep my account 表示保留账户。"
+        ]
+      ]
+    },
+    {
+      "id": "health-food",
+      "title": "健康沟通与饮食",
+      "groups": ["clinic", "wellbeing", "food", "cooking"],
+      "questions": [
+        [
+          "clinic",
+          "diagnosis",
+          "The patient asks, 'Could you explain the diagnosis in simple words?'",
+          "病人想问清什么？",
+          ["诊断结果的含义", "银行转账的费用", "电影播放的时间"],
+          "diagnosis 是诊断结果；in simple words 是用简单的话解释。"
+        ],
+        [
+          "clinic",
+          "rash",
+          "I have a rash on my arm, and the spots itch at night.",
+          "病人描述了什么？",
+          ["手臂有皮疹，斑点夜里发痒", "牙齿已经完成清洁", "手腕没有任何不适"],
+          "rash 是皮疹，itch 是发痒；题干指明了 arm 手臂。"
+        ],
+        [
+          "wellbeing",
+          "pulse",
+          "The nurse checked my pulse before the appointment.",
+          "护士检查了什么？",
+          ["脉搏", "鞋跟", "食物的味道"],
+          "pulse 指脉搏。"
+        ],
+        [
+          "wellbeing",
+          "protein",
+          "The label lists 8 grams of protein per portion.",
+          "标签上的八克指什么？",
+          ["每份的蛋白质含量", "整包食物的价格", "每份的食用时间"],
+          "protein 是蛋白质；per portion 表示每份。"
+        ],
+        [
+          "food",
+          "coriander",
+          "I like the soup, but could you leave out the coriander?",
+          "当事人请求不放什么？",
+          ["香菜", "汤本身", "所有蔬菜"],
+          "leave out the coriander 指不放香菜，并没有要求取消整道汤。"
+        ],
+        [
+          "food",
+          "sesame",
+          "The bread has sesame on top. The customer asks for bread without it.",
+          "顾客想要哪一种面包？",
+          ["不含芝麻的面包", "额外加芝麻的面包", "没有包装的面包"],
+          "sesame 是芝麻，without it 表示不含芝麻。"
+        ],
+        [
+          "cooking",
+          "colander",
+          "Put the cooked pasta in the colander to drain the water.",
+          "需要使用什么工具？",
+          ["能滤水的漏盆", "封闭的保温瓶", "汽车的仪表盘"],
+          "colander 是滤水篮或漏盆，用来沥去水分。"
+        ],
+        [
+          "cooking",
+          "simmer",
+          "The recipe says to let the soup simmer rather than boil rapidly.",
+          "食谱要求怎样煮汤？",
+          ["小火慢煮", "持续大火猛烈沸腾", "把汤倒进冷冻柜"],
+          "simmer 指小火慢煮，与 boil rapidly 的猛烈沸腾不同。"
+        ],
+        [
+          "food",
+          "aubergine",
+          "The shopper asks for one aubergine and two carrots.",
+          "顾客想买哪组食材？",
+          ["一个茄子和两根胡萝卜", "一个花椰菜和两根韭葱", "一份黑麦面包和两个苹果"],
+          "aubergine 是茄子，carrot 是胡萝卜。"
+        ],
+        [
+          "cooking",
+          "preheat",
+          "The recipe asks us to preheat the oven before putting in the tray.",
+          "放入烤盘之前要做什么？",
+          ["先预热烤箱", "先把烤箱冷冻", "先将烤箱搬走"],
+          "preheat 是预热；before 明确了操作先后顺序。"
+        ]
+      ]
+    },
+    {
+      "id": "study-outdoors",
+      "title": "户外环保与学习工作",
+      "groups": ["outdoors", "environment", "education", "jobsearch"],
+      "questions": [
+        [
+          "outdoors",
+          "torch",
+          "It will be dark when we return. Put a torch in the rucksack.",
+          "为什么要带手电筒？",
+          ["返回时天会黑", "要完成银行验证", "要更换汽车保险杠"],
+          "torch 在此指手电筒；It will be dark 解释了需要它的原因。"
+        ],
+        [
+          "outdoors",
+          "trail",
+          "The guide says to follow the marked trail and avoid the cliff edge.",
+          "应该走哪条路线？",
+          ["有标记的步道", "悬崖边缘", "任何没有标记的小路"],
+          "marked trail 是有标记的步道；avoid the cliff edge 指避开悬崖边缘。"
+        ],
+        [
+          "environment",
+          "reusable",
+          "I brought a reusable bag instead of taking a new bag each time.",
+          "这只袋子有什么特点？",
+          ["可以重复使用", "只能使用一次", "需要每次重新购买"],
+          "reusable 指可重复使用。"
+        ],
+        [
+          "environment",
+          "conserve",
+          "The campaign asks people to conserve water.",
+          "这项活动呼吁什么？",
+          ["节约用水", "增加漏水", "取消所有能源服务"],
+          "conserve water 是节约用水。"
+        ],
+        [
+          "education",
+          "assignment",
+          "The assignment is due on Monday, while the exam is on Friday.",
+          "星期一截止的是什么？",
+          ["作业", "考试", "毕业典礼"],
+          "assignment 是作业；题干将作业截止日与考试日分开说明。"
+        ],
+        [
+          "education",
+          "rubric",
+          "Read the rubric to understand how the essay will be graded.",
+          "为什么要读评分标准？",
+          ["了解短文将如何评分", "确认房租里是否有宽带", "查找电影的下一集"],
+          "rubric 是评分标准，how the essay will be graded 表明其用途。"
+        ],
+        [
+          "jobsearch",
+          "resume",
+          "The application asks for a resume and a reference from a former manager.",
+          "申请要求哪组材料？",
+          ["简历和前经理的推荐证明", "住宿协议和车辆里程表", "食谱和乐队播放列表"],
+          "resume 是简历；reference 在此是推荐证明。"
+        ],
+        [
+          "jobsearch",
+          "flexible",
+          "The job offers flexible hours. You can discuss your starting time.",
+          "岗位允许讨论什么？",
+          ["开始工作的时间", "是否必须删除简历", "是否取消所有工资"],
+          "flexible hours 指灵活工时，starting time 指上班开始时间。"
+        ],
+        [
+          "education",
+          "plagiarism",
+          "The course says to credit your sources and avoid plagiarism.",
+          "课程要求避免什么？",
+          ["抄袭", "认真说明资料来源", "使用笔记本"],
+          "plagiarism 是抄袭；credit your sources 指说明资料来源。"
+        ],
+        [
+          "jobsearch",
+          "portfolio",
+          "My portfolio contains three design projects, not my bank transactions.",
+          "作品集里有什么？",
+          ["三个设计项目", "三笔银行交易", "一张医疗处方"],
+          "portfolio 在求职场景中是作品集；题干明确说明包含设计项目。"
+        ]
+      ]
+    },
+    {
+      "id": "community-expression",
+      "title": "社区生活与人际表达",
+      "groups": ["services", "social", "leisure", "communication"],
+      "questions": [
+        [
+          "services",
+          "locksmith",
+          "The door lock is broken, so we call a locksmith.",
+          "应该联系哪类服务人员？",
+          ["锁匠", "裁缝", "理发师"],
+          "locksmith 是锁匠，题干的问题是门锁坏了。"
+        ],
+        [
+          "services",
+          "guardian",
+          "The nursery form needs the child's guardian to sign.",
+          "谁需要在表格上签名？",
+          ["孩子的监护人", "任何路过的人", "电器维修人员"],
+          "guardian 指监护人；签名与托儿所的儿童资料有关。"
+        ],
+        [
+          "social",
+          "gratitude",
+          "I would like to express my gratitude for your help.",
+          "这句话主要在表达什么？",
+          ["感谢", "威胁", "否认收到帮助"],
+          "gratitude 指感激，for your help 说明感谢的原因。"
+        ],
+        [
+          "social",
+          "sincere",
+          "Please accept my sincere apology for the mistake.",
+          "说话人如何描述自己的道歉？",
+          ["真诚的", "只是传闻", "已经被拒绝的"],
+          "sincere 指真诚的；题干请求对方接受道歉，没有说明对方已拒绝。"
+        ],
+        [
+          "leisure",
+          "trailer",
+          "We watched the trailer before deciding whether to see the film.",
+          "他们先看了什么？",
+          ["电影预告片", "整部电影的续集", "学校评分标准"],
+          "trailer 在电影语境中指预告片。"
+        ],
+        [
+          "leisure",
+          "nonfiction",
+          "This book describes real events and is in the nonfiction section.",
+          "这本书属于什么类别？",
+          ["非虚构作品", "完全虚构的小说", "纯器乐播放列表"],
+          "nonfiction 是非虚构作品，real events 指真实事件。"
+        ],
+        [
+          "communication",
+          "approval",
+          "The plan is ready, but we still need the manager's approval.",
+          "计划现在还缺少什么？",
+          ["经理批准", "已经完成的付款", "新的乐器"],
+          "still need approval 表示仍待批准，不能把计划已写好当作已经获批。"
+        ],
+        [
+          "communication",
+          "misunderstand",
+          "Could you repeat the date? I do not want to misunderstand it.",
+          "说话人为什么请求重复日期？",
+          ["避免误解日期", "要求取消所有安排", "表示拒绝听取说明"],
+          "misunderstand 指误解；请求重复是为了问清日期。"
+        ],
+        [
+          "leisure",
+          "episode",
+          "The series has six episodes. The next episode is available on Friday.",
+          "星期五可以看到什么？",
+          ["这个系列的下一集", "一场新的考试", "一张住房租赁证明"],
+          "episode 是一集；next episode 指下一集。"
+        ],
+        [
+          "communication",
+          "assertive",
+          "I want to be assertive and respectful when I explain my opinion.",
+          "说话人希望怎样表达意见？",
+          ["坚定表达，同时尊重对方", "保持沉默，不说明意见", "以侮辱对方的方式表达"],
+          "assertive 表示坚定、自信地表达；respectful 说明还要尊重他人。"
+        ]
+      ]
+    }
+  ]
+}

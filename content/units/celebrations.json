@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-celebrations",
+  "type": "teaching",
+  "title": "看生日聚会邀请，选择参加或礼貌婉拒",
+  "description": "在虚构生日聚会卡中认识聚会、生日、礼物、邀请、庆祝、参加、聊天与交谈。gift与present在本课都指礼物；最后可接受或礼貌婉拒同一邀请，两种选择均合理。",
+  "contextDefaults": { "attendance": null },
+  "words": [
+    {
+      "id": "word-party",
+      "english": "party",
+      "translation": "聚会；派对",
+      "example": "This party is for Jo's birthday. Thanks for the invitation. I would like to join the party. Thank you for inviting me. I'd like to come to the party. I appreciate the invitation, and I'd like to join the party. Thanks for the invitation, but I won't join the party today. Thank you for inviting me, but I will not come to the party today. I appreciate the invitation, but I'll pass on the party today.",
+      "exampleTranslation": "这场聚会为Jo的生日而办。 谢谢你的邀请。我想参加聚会。 谢谢你的邀请。我想参加聚会。 谢谢你的邀请。我想参加聚会。 谢谢你的邀请，但我今天不参加这场聚会。 谢谢你的邀请，但我今天不参加这场聚会。 谢谢你的邀请，但我今天不参加这场聚会。"
+    },
+    {
+      "id": "word-birthday",
+      "english": "birthday",
+      "translation": "生日",
+      "example": "This party is for Jo's birthday.",
+      "exampleTranslation": "这场聚会为Jo的生日而办。"
+    },
+    {
+      "id": "word-gift",
+      "english": "gift",
+      "translation": "礼物",
+      "example": "I have a gift, a birthday present for Jo.",
+      "exampleTranslation": "我有一份礼物，是送给Jo的生日礼物。"
+    },
+    {
+      "id": "word-present",
+      "english": "present",
+      "translation": "礼物",
+      "example": "I have a gift, a birthday present for Jo.",
+      "exampleTranslation": "我有一份礼物，是送给Jo的生日礼物。"
+    },
+    {
+      "id": "word-invite",
+      "english": "invite",
+      "translation": "邀请",
+      "example": "I invite Lin with this invitation.",
+      "exampleTranslation": "我用这份邀请函邀请Lin。"
+    },
+    {
+      "id": "word-invitation",
+      "english": "invitation",
+      "translation": "邀请；邀请函",
+      "example": "I invite Lin with this invitation.",
+      "exampleTranslation": "我用这份邀请函邀请Lin。"
+    },
+    {
+      "id": "word-celebrate",
+      "english": "celebrate",
+      "translation": "庆祝",
+      "example": "Please join us to celebrate Jo's birthday.",
+      "exampleTranslation": "请加入我们，一起庆祝Jo的生日。"
+    },
+    {
+      "id": "word-join",
+      "english": "join",
+      "translation": "参加；加入",
+      "example": "Please join us to celebrate Jo's birthday.",
+      "exampleTranslation": "请加入我们，一起庆祝Jo的生日。"
+    },
+    {
+      "id": "word-chat",
+      "english": "chat",
+      "translation": "聊天；闲聊",
+      "example": "Let's chat and have a short conversation.",
+      "exampleTranslation": "我们聊聊，作一次简短交谈吧。"
+    },
+    {
+      "id": "word-conversation",
+      "english": "conversation",
+      "translation": "交谈；谈话",
+      "example": "Let's chat and have a short conversation.",
+      "exampleTranslation": "我们聊聊，作一次简短交谈吧。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks for the invitation.",
+      "exampleTranslation": "谢谢你的邀请。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "My friend invited me to the party.",
+      "exampleTranslation": "我的朋友邀请我参加聚会。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "I won't join the party today.",
+      "exampleTranslation": "我今天不参加这场聚会。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-celebrations-first",
+      "title": "聚会、生日与邀请",
+      "wordIds": ["word-party", "word-birthday", "word-gift", "word-present", "word-invite"]
+    },
+    {
+      "id": "group-celebrations-second",
+      "title": "邀请函、庆祝与交谈",
+      "wordIds": ["word-invitation", "word-celebrate", "word-join", "word-chat", "word-conversation"]
+    },
+    {
+      "id": "group-celebrations-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-thanks", "word-friend", "word-today"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "attendance",
+      "title": "本次对聚会邀请的回复",
+      "values": {
+        "join": "接受今天的生日聚会邀请",
+        "pass": "礼貌婉拒今天的邀请"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-celebrations-teach-1",
+      "kind": "teach",
+      "title": "聚会、生日与邀请",
+      "prompt": "虚构社区为Jo办生日聚会，邀请今天14:00到欢迎室参加，活动为自愿。卡上有生日礼物、邀请函、庆祝与聊天安排。gift和present同指Jo的礼物，不用同一礼物的两个名称制造不同结果。可以愿意参加，也可以今天不参加；这里只表达计划， 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-celebrations-first"
+    },
+    {
+      "id": "unit-celebrations-teach-2",
+      "kind": "teach",
+      "title": "邀请函、庆祝与交谈",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-celebrations-second"
+    },
+    {
+      "id": "unit-celebrations-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-celebrations-support"
+    },
+    {
+      "id": "unit-celebrations-recognize-1",
+      "kind": "recognize",
+      "title": "读生日聚会用途",
+      "prompt": "A卡明确聚会是庆祝Jo的生日。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-party", "word-birthday", "word-gift", "word-present"],
+      "speaker": "社区主持人 Mei",
+      "line": "This party is for Jo's birthday.",
+      "lineTranslation": "这场聚会为Jo的生日而办。",
+      "options": [
+        {
+          "id": "unit-celebrations-recognize-1-yes",
+          "english": "This party is for Jo's birthday.",
+          "translation": "这场聚会为Jo的生日而办。",
+          "wordIds": ["word-party", "word-birthday"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-celebrations-recognize-1-other",
+          "english": "I have a gift, a birthday present for Jo.",
+          "translation": "我有一份礼物，是送给Jo的生日礼物。",
+          "wordIds": ["word-birthday", "word-gift", "word-present"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-celebrations-recognize-2",
+      "kind": "recognize",
+      "title": "认出礼物的两个名称",
+      "prompt": "B卡同一件礼物用gift和present两种名称，不是两份礼物。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-birthday", "word-gift", "word-present", "word-invite", "word-invitation"],
+      "speaker": "模拟朋友 Lin",
+      "line": "I have a gift, a birthday present for Jo.",
+      "lineTranslation": "我有一份礼物，是送给Jo的生日礼物。",
+      "options": [
+        {
+          "id": "unit-celebrations-recognize-2-yes",
+          "english": "I have a gift, a birthday present for Jo.",
+          "translation": "我有一份礼物，是送给Jo的生日礼物。",
+          "wordIds": ["word-birthday", "word-gift", "word-present"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-celebrations-recognize-2-other",
+          "english": "I invite Lin with this invitation.",
+          "translation": "我用这份邀请函邀请Lin。",
+          "wordIds": ["word-invite", "word-invitation"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-celebrations-recognize-3",
+      "kind": "recognize",
+      "title": "区分邀请动作与邀请函",
+      "prompt": "C卡主人发出邀请，invitation指这份邀请函。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-invite", "word-invitation", "word-birthday", "word-celebrate", "word-join"],
+      "speaker": "模拟聚会主人 Jo",
+      "line": "I invite Lin with this invitation.",
+      "lineTranslation": "我用这份邀请函邀请Lin。",
+      "options": [
+        {
+          "id": "unit-celebrations-recognize-3-yes",
+          "english": "I invite Lin with this invitation.",
+          "translation": "我用这份邀请函邀请Lin。",
+          "wordIds": ["word-invite", "word-invitation"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-celebrations-recognize-3-other",
+          "english": "Please join us to celebrate Jo's birthday.",
+          "translation": "请加入我们，一起庆祝Jo的生日。",
+          "wordIds": ["word-birthday", "word-celebrate", "word-join"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-celebrations-recognize-4",
+      "kind": "recognize",
+      "title": "读参加与庆祝请求",
+      "prompt": "D卡的邀请希望对方参加生日庆祝，仍是请求。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-birthday", "word-celebrate", "word-join", "word-chat", "word-conversation"],
+      "speaker": "社区主持人 Mei",
+      "line": "Please join us to celebrate Jo's birthday.",
+      "lineTranslation": "请加入我们，一起庆祝Jo的生日。",
+      "options": [
+        {
+          "id": "unit-celebrations-recognize-4-yes",
+          "english": "Please join us to celebrate Jo's birthday.",
+          "translation": "请加入我们，一起庆祝Jo的生日。",
+          "wordIds": ["word-birthday", "word-celebrate", "word-join"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-celebrations-recognize-4-other",
+          "english": "Let's chat and have a short conversation.",
+          "translation": "我们聊聊，作一次简短交谈吧。",
+          "wordIds": ["word-chat", "word-conversation"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-celebrations-recognize-5",
+      "kind": "recognize",
+      "title": "认出交谈活动",
+      "prompt": "E卡提出短聊天，chat和conversation分别用动作与名词结构。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-chat", "word-conversation", "word-party", "word-birthday"],
+      "speaker": "模拟朋友 Lin",
+      "line": "Let's chat and have a short conversation.",
+      "lineTranslation": "我们聊聊，作一次简短交谈吧。",
+      "options": [
+        {
+          "id": "unit-celebrations-recognize-5-yes",
+          "english": "Let's chat and have a short conversation.",
+          "translation": "我们聊聊，作一次简短交谈吧。",
+          "wordIds": ["word-chat", "word-conversation"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-celebrations-recognize-5-other",
+          "english": "This party is for Jo's birthday.",
+          "translation": "这场聚会为Jo的生日而办。",
+          "wordIds": ["word-party", "word-birthday"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-celebrations-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这场聚会为Jo的生日而办。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-party", "word-birthday"],
+      "tokens": ["This", "party", "is", "for", "Jo's", "birthday."],
+      "options": [
+        {
+          "id": "unit-celebrations-order-answer",
+          "english": "This party is for Jo's birthday.",
+          "translation": "这场聚会为Jo的生日而办。",
+          "wordIds": ["word-party", "word-birthday"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["This party is for Jo's birthday."]
+        }
+      ]
+    },
+    {
+      "id": "unit-celebrations-choice",
+      "kind": "choice",
+      "title": "本次对聚会邀请的回复",
+      "prompt": "Jo邀请你今天14:00参加自愿生日聚会。选择想参加或今天不参加；两种礼貌回复都合理，和社区身份无关。",
+      "requiresWordIds": ["word-party", "word-invitation", "word-join", "word-thanks", "word-today"],
+      "options": [
+        {
+          "id": "unit-celebrations-choose-join",
+          "english": "Thanks for the invitation. I would like to join the party.",
+          "translation": "谢谢你的邀请。我想参加聚会。",
+          "wordIds": ["word-party", "word-invitation", "word-join", "word-thanks"],
+          "acceptable": true,
+          "feedback": "你选择了接受今天的生日聚会邀请。接下来用这一项做完整表达。",
+          "effects": { "attendance": "join" }
+        },
+        {
+          "id": "unit-celebrations-choose-pass",
+          "english": "Thanks for the invitation, but I won't join the party today.",
+          "translation": "谢谢你的邀请，但我今天不参加这场聚会。",
+          "wordIds": ["word-party", "word-invitation", "word-join", "word-thanks", "word-today"],
+          "acceptable": true,
+          "feedback": "你选择了礼貌婉拒今天的邀请。接下来用这一项做完整表达。",
+          "effects": { "attendance": "pass" }
+        }
+      ]
+    },
+    {
+      "id": "unit-celebrations-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "沿用参加或婉拒选择回复同一邀请。只表达今天的计划，不表示已出席聚会。",
+      "requiresWordIds": ["word-party", "word-invitation", "word-join", "word-thanks", "word-today"],
+      "speaker": "模拟聚会主人 Jo",
+      "line": "Would you like to join the birthday party today?",
+      "lineTranslation": "你今天愿意参加生日聚会吗？",
+      "cases": [
+        {
+          "when": { "attendance": "join" },
+          "prompt": "沿用参加或婉拒选择回复同一邀请。只表达今天的计划，不表示已出席聚会。",
+          "options": [
+            {
+              "id": "unit-celebrations-express-join",
+              "english": "Thanks for the invitation. I would like to join the party.",
+              "translation": "谢谢你的邀请。我想参加聚会。",
+              "wordIds": ["word-party", "word-invitation", "word-join", "word-thanks"],
+              "acceptable": true,
+              "feedback": "你接受今天的生日聚会邀请，但尚未实际参加聚会。",
+              "accepted": [
+                "Thanks for the invitation. I would like to join the party.",
+                "Thank you for inviting me. I'd like to come to the party.",
+                "I appreciate the invitation, and I'd like to join the party."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "attendance": "pass" },
+          "prompt": "沿用参加或婉拒选择回复同一邀请。只表达今天的计划，不表示已出席聚会。",
+          "options": [
+            {
+              "id": "unit-celebrations-express-pass",
+              "english": "Thanks for the invitation, but I won't join the party today.",
+              "translation": "谢谢你的邀请，但我今天不参加这场聚会。",
+              "wordIds": ["word-party", "word-invitation", "word-join", "word-thanks", "word-today"],
+              "acceptable": true,
+              "feedback": "你礼貌婉拒今天的聚会，选择不被解释为能力或身份限制。",
+              "accepted": [
+                "Thanks for the invitation, but I won't join the party today.",
+                "Thank you for inviting me, but I will not come to the party today.",
+                "I appreciate the invitation, but I'll pass on the party today."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Would you like to join the birthday party today?",
+        "replyTranslation": "你今天愿意参加生日聚会吗？"
+      }
+    },
+    {
+      "id": "unit-celebrations-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "attendance": "join" },
+          "prompt": "你接受今天的生日聚会邀请，但尚未实际参加聚会。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-celebrations-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-celebrations-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "attendance": "pass" },
+          "prompt": "你礼貌婉拒今天的聚会，选择不被解释为能力或身份限制。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-celebrations-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-celebrations-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构生日聚会卡中认识聚会、生日、礼物、邀请、庆祝、参加、聊天与交谈。gift与present在本课都指礼物；最后可接受或礼貌婉拒同一邀请，两种选择均合理。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 97,
+    "theme": "social"
+  }
+}

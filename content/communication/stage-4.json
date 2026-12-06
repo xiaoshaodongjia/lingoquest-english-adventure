@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 4,
+  "tracks": [
+    {
+      "id": "communication-outdoors",
+      "title": "向向导确认徒步安排",
+      "context": "你准备参加两小时徒步，需要确认路线、水量和恶劣天气的返回安排。",
+      "groupTitle": "露营徒步与户外活动",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-outdoors-day",
+      "turns": [
+        {
+          "id": "communication-outdoors-turn-1",
+          "goal": "询问路线是否适合初学者",
+          "prompt": {
+            "speaker": "向导",
+            "english": "Welcome to the walk. Do you have any questions about the route?",
+            "translation": "欢迎参加徒步。对路线有什么问题吗？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is this trail suitable for beginners?",
+              "translation": "这条步道适合初学者吗？",
+              "feedback": "这句符合本轮目标：询问路线是否适合初学者。",
+              "response": {
+                "english": "Yes, it is a gentle two-hour walk.",
+                "translation": "适合，是两小时的平缓徒步路线。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How much water should I bring?",
+              "translation": "我应该带多少水？",
+              "feedback": "这句是在询问需要带多少水；本轮需要询问路线是否适合初学者。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring at least one litre of water. We will discuss water and weather next. This route is a gentle two-hour walk.",
+                "translation": "至少带一升水。 接下来说明饮水和天气。这条路线是两小时的平缓徒步。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Will we turn back if it starts raining heavily?",
+              "translation": "如果开始下大雨，我们会返回吗？",
+              "feedback": "这句是在询问下雨时是否返回；本轮需要询问路线是否适合初学者。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will turn back if there is heavy rain. We will discuss water and weather next. This route is a gentle two-hour walk.",
+                "translation": "会，如果下大雨，我们会返回。 接下来说明饮水和天气。这条路线是两小时的平缓徒步。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-outdoors-turn-2",
+          "goal": "询问需要带多少水",
+          "prompt": {
+            "speaker": "向导",
+            "english": "The walk takes about two hours. Make sure you have enough water.",
+            "translation": "徒步大约两小时。请确保带足水。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is this trail suitable for beginners?",
+              "translation": "这条步道适合初学者吗？",
+              "feedback": "这句是在询问路线是否适合初学者；本轮需要询问需要带多少水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, it is a gentle two-hour walk. The route length is clear. For water, bring at least one litre.",
+                "translation": "适合，是两小时的平缓徒步路线。 路线时长已明确。水至少带一升。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How much water should I bring?",
+              "translation": "我应该带多少水？",
+              "feedback": "这句符合本轮目标：询问需要带多少水。",
+              "response": { "english": "Bring at least one litre of water.", "translation": "至少带一升水。" }
+            },
+            {
+              "id": "option-3",
+              "english": "Will we turn back if it starts raining heavily?",
+              "translation": "如果开始下大雨，我们会返回吗？",
+              "feedback": "这句是在询问下雨时是否返回；本轮需要询问需要带多少水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will turn back if there is heavy rain. The route length is clear. For water, bring at least one litre.",
+                "translation": "会，如果下大雨，我们会返回。 路线时长已明确。水至少带一升。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-outdoors-turn-3",
+          "goal": "询问下雨时是否返回",
+          "prompt": {
+            "speaker": "向导",
+            "english": "Bring one litre of water. We will watch the weather during the walk.",
+            "translation": "带一升水。徒步期间我们会观察天气。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is this trail suitable for beginners?",
+              "translation": "这条步道适合初学者吗？",
+              "feedback": "这句是在询问路线是否适合初学者；本轮需要询问下雨时是否返回。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, it is a gentle two-hour walk. The route and water are sorted. In heavy rain, we will turn back.",
+                "translation": "适合，是两小时的平缓徒步路线。 路线和饮水都确认了。遇到大雨我们会返回。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How much water should I bring?",
+              "translation": "我应该带多少水？",
+              "feedback": "这句是在询问需要带多少水；本轮需要询问下雨时是否返回。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring at least one litre of water. The route and water are sorted. In heavy rain, we will turn back.",
+                "translation": "至少带一升水。 路线和饮水都确认了。遇到大雨我们会返回。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Will we turn back if it starts raining heavily?",
+              "translation": "如果开始下大雨，我们会返回吗？",
+              "feedback": "这句符合本轮目标：询问下雨时是否返回。",
+              "response": {
+                "english": "Yes, we will turn back if there is heavy rain.",
+                "translation": "会，如果下大雨，我们会返回。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-environment",
+      "title": "在保护区分类垃圾",
+      "context": "你在自然保护区，想确认瓶子的回收桶、可否装满水瓶和食物残渣处理。",
+      "groupTitle": "环保选择与自然保护",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-environment-day",
+      "turns": [
+        {
+          "id": "communication-environment-turn-1",
+          "goal": "询问塑料瓶放哪个回收桶",
+          "prompt": {
+            "speaker": "管理员",
+            "english": "Please sort your rubbish before you leave.",
+            "translation": "离开前请分类垃圾。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Where can I refill my water bottle?",
+              "translation": "在哪里可以给我的水瓶装水？",
+              "feedback": "这句是在询问哪里可以给水瓶补水；本轮需要询问塑料瓶放哪个回收桶。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There is a refill station beside the entrance. We can check refills and food waste next. Plastic bottles go in the blue recycling bin.",
+                "translation": "入口旁边有补水点。 接下来确认补水和食物残渣。塑料瓶放蓝色回收桶。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which bin should I use for this plastic bottle?",
+              "translation": "这个塑料瓶应该放哪个桶？",
+              "feedback": "这句符合本轮目标：询问塑料瓶放哪个回收桶。",
+              "response": {
+                "english": "Put plastic bottles in the blue recycling bin.",
+                "translation": "塑料瓶放进蓝色回收桶。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should take my food waste home?",
+              "translation": "所以我应该把食物残渣带回家吗？",
+              "feedback": "这句是在确认食物残渣应带走；本轮需要询问塑料瓶放哪个回收桶。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, please take it home rather than leaving it on the trail. We can check refills and food waste next. Plastic bottles go in the blue recycling bin.",
+                "translation": "对，请带回家，不要留在步道上。 接下来确认补水和食物残渣。塑料瓶放蓝色回收桶。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-environment-turn-2",
+          "goal": "询问哪里可以给水瓶补水",
+          "prompt": {
+            "speaker": "管理员",
+            "english": "The blue bin is for plastic bottles. You can reuse your own bottle too.",
+            "translation": "蓝色桶收塑料瓶。你也可以重复使用自己的水瓶。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which bin should I use for this plastic bottle?",
+              "translation": "这个塑料瓶应该放哪个桶？",
+              "feedback": "这句是在询问塑料瓶放哪个回收桶；本轮需要询问哪里可以给水瓶补水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Put plastic bottles in the blue recycling bin. The recycling bin is clear. To refill your bottle, use the station beside the entrance.",
+                "translation": "塑料瓶放进蓝色回收桶。 回收桶已明确。要给水瓶补水，请用入口旁的补水点。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should take my food waste home?",
+              "translation": "所以我应该把食物残渣带回家吗？",
+              "feedback": "这句是在确认食物残渣应带走；本轮需要询问哪里可以给水瓶补水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, please take it home rather than leaving it on the trail. The recycling bin is clear. To refill your bottle, use the station beside the entrance.",
+                "translation": "对，请带回家，不要留在步道上。 回收桶已明确。要给水瓶补水，请用入口旁的补水点。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Where can I refill my water bottle?",
+              "translation": "在哪里可以给我的水瓶装水？",
+              "feedback": "这句符合本轮目标：询问哪里可以给水瓶补水。",
+              "response": {
+                "english": "There is a refill station beside the entrance.",
+                "translation": "入口旁边有补水点。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-environment-turn-3",
+          "goal": "确认食物残渣应带走",
+          "prompt": {
+            "speaker": "管理员",
+            "english": "The refill station is by the entrance. Please take food waste home.",
+            "translation": "补水点在入口旁。请把食物残渣带回家。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "So I should take my food waste home?",
+              "translation": "所以我应该把食物残渣带回家吗？",
+              "feedback": "这句符合本轮目标：确认食物残渣应带走。",
+              "response": {
+                "english": "Yes, please take it home rather than leaving it on the trail.",
+                "translation": "对，请带回家，不要留在步道上。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which bin should I use for this plastic bottle?",
+              "translation": "这个塑料瓶应该放哪个桶？",
+              "feedback": "这句是在询问塑料瓶放哪个回收桶；本轮需要确认食物残渣应带走。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Put plastic bottles in the blue recycling bin. Bins and refills are sorted. Please take the food waste home.",
+                "translation": "塑料瓶放进蓝色回收桶。 垃圾桶和补水都确认了。请把食物残渣带回家。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Where can I refill my water bottle?",
+              "translation": "在哪里可以给我的水瓶装水？",
+              "feedback": "这句是在询问哪里可以给水瓶补水；本轮需要确认食物残渣应带走。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There is a refill station beside the entrance. Bins and refills are sorted. Please take the food waste home.",
+                "translation": "入口旁边有补水点。 垃圾桶和补水都确认了。请把食物残渣带回家。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-education",
+      "title": "报名晚间课程",
+      "context": "你想参加晚间英语课，需要确认入学条件、上课时间和报名材料。",
+      "groupTitle": "课程报名与学习任务",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-education-day",
+      "turns": [
+        {
+          "id": "communication-education-turn-1",
+          "goal": "询问报名是否需要测试",
+          "prompt": {
+            "speaker": "课程顾问",
+            "english": "You are interested in our evening English course. What would you like to know?",
+            "translation": "你对我们的晚间英语课感兴趣。想了解什么？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which evenings does the class meet?",
+              "translation": "课程在每周哪几个晚上上课？",
+              "feedback": "这句是在询问课程每周的上课时间；本轮需要询问报名是否需要测试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "The class meets on Tuesday and Thursday evenings. We can discuss times and documents next. First, you need a short placement test.",
+                "translation": "课程在周二和周四晚上上课。 接下来说明时间和材料。首先需要简短的分级测试。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "What should I bring to enrol?",
+              "translation": "报名时我应该带什么？",
+              "feedback": "这句是在询问报名应带什么材料；本轮需要询问报名是否需要测试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring your ID and the completed application form. We can discuss times and documents next. First, you need a short placement test.",
+                "translation": "带上身份证件和填好的申请表。 接下来说明时间和材料。首先需要简短的分级测试。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Do I need to take a placement test?",
+              "translation": "我需要参加分级测试吗？",
+              "feedback": "这句符合本轮目标：询问报名是否需要测试。",
+              "response": {
+                "english": "Yes, a short placement test helps us choose your class.",
+                "translation": "需要，简短的分级测试帮助我们为你选择班级。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-education-turn-2",
+          "goal": "询问课程每周的上课时间",
+          "prompt": {
+            "speaker": "课程顾问",
+            "english": "After the placement test, we can put you in the evening class.",
+            "translation": "分级测试后，我们可以把你安排在晚间班。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which evenings does the class meet?",
+              "translation": "课程在每周哪几个晚上上课？",
+              "feedback": "这句符合本轮目标：询问课程每周的上课时间。",
+              "response": {
+                "english": "The class meets on Tuesday and Thursday evenings.",
+                "translation": "课程在周二和周四晚上上课。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Do I need to take a placement test?",
+              "translation": "我需要参加分级测试吗？",
+              "feedback": "这句是在询问报名是否需要测试；本轮需要询问课程每周的上课时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a short placement test helps us choose your class. The test requirement is clear. The evening class meets on Tuesday and Thursday.",
+                "translation": "需要，简短的分级测试帮助我们为你选择班级。 测试要求已明确。晚间班在周二和周四上课。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What should I bring to enrol?",
+              "translation": "报名时我应该带什么？",
+              "feedback": "这句是在询问报名应带什么材料；本轮需要询问课程每周的上课时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring your ID and the completed application form. The test requirement is clear. The evening class meets on Tuesday and Thursday.",
+                "translation": "带上身份证件和填好的申请表。 测试要求已明确。晚间班在周二和周四上课。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-education-turn-3",
+          "goal": "询问报名应带什么材料",
+          "prompt": {
+            "speaker": "课程顾问",
+            "english": "Classes are on Tuesday and Thursday. Please complete the enrolment in person.",
+            "translation": "课程在周二和周四。请本人来完成报名。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Do I need to take a placement test?",
+              "translation": "我需要参加分级测试吗？",
+              "feedback": "这句是在询问报名是否需要测试；本轮需要询问报名应带什么材料。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a short placement test helps us choose your class. The test and class times are confirmed. For enrolment, bring your ID and completed form.",
+                "translation": "需要，简短的分级测试帮助我们为你选择班级。 测试和上课时间已确认。报名请带身份证件和填好的表格。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "What should I bring to enrol?",
+              "translation": "报名时我应该带什么？",
+              "feedback": "这句符合本轮目标：询问报名应带什么材料。",
+              "response": {
+                "english": "Bring your ID and the completed application form.",
+                "translation": "带上身份证件和填好的申请表。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Which evenings does the class meet?",
+              "translation": "课程在每周哪几个晚上上课？",
+              "feedback": "这句是在询问课程每周的上课时间；本轮需要询问报名应带什么材料。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "The class meets on Tuesday and Thursday evenings. The test and class times are confirmed. For enrolment, bring your ID and completed form.",
+                "translation": "课程在周二和周四晚上上课。 测试和上课时间已确认。报名请带身份证件和填好的表格。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-jobsearch",
+      "title": "确认面试安排",
+      "context": "你获邀参加线上面试，需要确认时间、形式和准备的作品资料。",
+      "groupTitle": "求职面试与职业选择",
+      "stageNumber": 4,
+      "sourceUnitId": "unit-scenario-jobsearch-day",
+      "turns": [
+        {
+          "id": "communication-jobsearch-turn-1",
+          "goal": "询问面试日期与时间",
+          "prompt": {
+            "speaker": "招聘人员",
+            "english": "We would like to invite you to an interview.",
+            "translation": "我们想邀请你参加面试。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What date and time is the interview?",
+              "translation": "面试在哪一天、几点？",
+              "feedback": "这句符合本轮目标：询问面试日期与时间。",
+              "response": {
+                "english": "It is on Friday at ten in the morning.",
+                "translation": "周五上午十点。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will the interview be online or in person?",
+              "translation": "面试在线上还是现场进行？",
+              "feedback": "这句是在询问线上还是现场面试；本轮需要询问面试日期与时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It will be online. We will send you the meeting link. We can cover the format and preparation next. The interview is Friday at ten in the morning.",
+                "translation": "在线上进行。我们会发给你会议链接。 接下来说明形式和准备事项。面试是周五上午十点。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I prepare a portfolio for the interview?",
+              "translation": "面试需要准备作品集吗？",
+              "feedback": "这句是在询问是否需要准备作品集；本轮需要询问面试日期与时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a few relevant examples in your portfolio would help. We can cover the format and preparation next. The interview is Friday at ten in the morning.",
+                "translation": "需要，作品集中的几个相关实例会有帮助。 接下来说明形式和准备事项。面试是周五上午十点。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-jobsearch-turn-2",
+          "goal": "询问线上还是现场面试",
+          "prompt": {
+            "speaker": "招聘人员",
+            "english": "Your interview is on Friday at ten.",
+            "translation": "你的面试是周五十点。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What date and time is the interview?",
+              "translation": "面试在哪一天、几点？",
+              "feedback": "这句是在询问面试日期与时间；本轮需要询问线上还是现场面试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It is on Friday at ten in the morning. The time is confirmed. The interview will be online, and we will send a link.",
+                "translation": "周五上午十点。 时间已确认。面试在线上，我们会发送链接。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will the interview be online or in person?",
+              "translation": "面试在线上还是现场进行？",
+              "feedback": "这句符合本轮目标：询问线上还是现场面试。",
+              "response": {
+                "english": "It will be online. We will send you the meeting link.",
+                "translation": "在线上进行。我们会发给你会议链接。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I prepare a portfolio for the interview?",
+              "translation": "面试需要准备作品集吗？",
+              "feedback": "这句是在询问是否需要准备作品集；本轮需要询问线上还是现场面试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a few relevant examples in your portfolio would help. The time is confirmed. The interview will be online, and we will send a link.",
+                "translation": "需要，作品集中的几个相关实例会有帮助。 时间已确认。面试在线上，我们会发送链接。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-jobsearch-turn-3",
+          "goal": "询问是否需要准备作品集",
+          "prompt": {
+            "speaker": "招聘人员",
+            "english": "We will send the online meeting link. Please prepare examples of your work.",
+            "translation": "我们会发送线上会议链接。请准备工作实例。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What date and time is the interview?",
+              "translation": "面试在哪一天、几点？",
+              "feedback": "这句是在询问面试日期与时间；本轮需要询问是否需要准备作品集。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It is on Friday at ten in the morning. The time and online format are clear. Please prepare a few relevant work examples.",
+                "translation": "周五上午十点。 时间和线上形式已明确。请准备几个相关的工作实例。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will the interview be online or in person?",
+              "translation": "面试在线上还是现场进行？",
+              "feedback": "这句是在询问线上还是现场面试；本轮需要询问是否需要准备作品集。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It will be online. We will send you the meeting link. The time and online format are clear. Please prepare a few relevant work examples.",
+                "translation": "在线上进行。我们会发给你会议链接。 时间和线上形式已明确。请准备几个相关的工作实例。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I prepare a portfolio for the interview?",
+              "translation": "面试需要准备作品集吗？",
+              "feedback": "这句符合本轮目标：询问是否需要准备作品集。",
+              "response": {
+                "english": "Yes, a few relevant examples in your portfolio would help.",
+                "translation": "需要，作品集中的几个相关实例会有帮助。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

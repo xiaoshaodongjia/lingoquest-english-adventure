@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-clothes-selection",
+  "type": "teaching",
+  "title": "挑衣裤鞋袜，再表达你的选择",
+  "description": "认识连衣裙、半身裙、长裤、牛仔裤、鞋、袜子、夹克和毛衣，在模拟货架八种衣物中选一种，再自己提出请求。长裤和牛仔裤用复数，鞋袜练一双的说法；本课没有付款。",
+  "contextDefaults": {
+    "garment": null
+  },
+  "words": [
+    {
+      "id": "word-dress",
+      "english": "dress",
+      "translation": "连衣裙",
+      "example": "I'd like a dress, please. I'd like the dress, please. Could I have the dress, please? Can I have the dress, please? The dress, please.",
+      "exampleTranslation": "我想要一件连衣裙，谢谢。 我想要刚才所选的连衣裙，谢谢。 可以给我刚才所选的连衣裙吗？ 可以请你给我刚才所选的连衣裙吗？ 请给我刚才所选的连衣裙。"
+    },
+    {
+      "id": "word-skirt",
+      "english": "skirt",
+      "translation": "半身裙；裙子",
+      "example": "I'd like a skirt, please. I'd like the skirt, please. Could I have the skirt, please? Can I have the skirt, please? The skirt, please.",
+      "exampleTranslation": "我想要一件半身裙，谢谢。 我想要刚才所选的半身裙，谢谢。 可以给我刚才所选的半身裙吗？ 可以请你给我刚才所选的半身裙吗？ 请给我刚才所选的半身裙。"
+    },
+    {
+      "id": "word-trousers",
+      "english": "trousers",
+      "translation": "长裤（复数形式）",
+      "example": "I'd like a pair of trousers, please. I'd like the trousers, please. Could I have the trousers, please? Can I have the trousers, please? The trousers, please.",
+      "exampleTranslation": "我想要一条长裤，谢谢。 我想要刚才所选的长裤，谢谢。 可以给我刚才所选的长裤吗？ 可以请你给我刚才所选的长裤吗？ 请给我刚才所选的长裤。"
+    },
+    {
+      "id": "word-jeans",
+      "english": "jeans",
+      "translation": "牛仔裤（复数形式）",
+      "example": "I'd like a pair of jeans, please. I'd like the jeans, please. Could I have the jeans, please? Can I have the jeans, please? The jeans, please.",
+      "exampleTranslation": "我想要一条牛仔裤，谢谢。 我想要刚才所选的牛仔裤，谢谢。 可以给我刚才所选的牛仔裤吗？ 可以请你给我刚才所选的牛仔裤吗？ 请给我刚才所选的牛仔裤。"
+    },
+    {
+      "id": "word-shoe",
+      "english": "shoe",
+      "translation": "鞋",
+      "example": "I'd like a pair of shoes, please. I'd like the shoes, please. Could I have the shoes, please? Can I have the shoes, please? The shoes, please.",
+      "exampleTranslation": "我想要一双鞋，谢谢。 我想要刚才所选的鞋，谢谢。 可以给我刚才所选的鞋吗？ 可以请你给我刚才所选的鞋吗？ 请给我刚才所选的鞋。"
+    },
+    {
+      "id": "word-sock",
+      "english": "sock",
+      "translation": "袜子",
+      "example": "I'd like a pair of socks, please. I'd like the socks, please. Could I have the socks, please? Can I have the socks, please? The socks, please.",
+      "exampleTranslation": "我想要一双袜子，谢谢。 我想要刚才所选的袜子，谢谢。 可以给我刚才所选的袜子吗？ 可以请你给我刚才所选的袜子吗？ 请给我刚才所选的袜子。"
+    },
+    {
+      "id": "word-jacket",
+      "english": "jacket",
+      "translation": "夹克；短外套",
+      "example": "I'd like a jacket, please. I'd like the jacket, please. Could I have the jacket, please? Can I have the jacket, please? The jacket, please.",
+      "exampleTranslation": "我想要一件夹克，谢谢。 我想要刚才所选的夹克，谢谢。 可以给我刚才所选的夹克吗？ 可以请你给我刚才所选的夹克吗？ 请给我刚才所选的夹克。"
+    },
+    {
+      "id": "word-sweater",
+      "english": "sweater",
+      "translation": "毛衣",
+      "example": "I'd like a sweater, please. I'd like the sweater, please. Could I have the sweater, please? Can I have the sweater, please? The sweater, please.",
+      "exampleTranslation": "我想要一件毛衣，谢谢。 我想要刚才所选的毛衣，谢谢。 可以给我刚才所选的毛衣吗？ 可以请你给我刚才所选的毛衣吗？ 请给我刚才所选的毛衣。"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "This is a shirt.",
+      "exampleTranslation": "这是一件衬衫。"
+    },
+    {
+      "id": "word-coat",
+      "english": "coat",
+      "translation": "外套",
+      "example": "This is a coat.",
+      "exampleTranslation": "这是一件外套。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have the jacket, please?",
+      "exampleTranslation": "可以请你给我那件夹克吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like a pair of shoes, please.",
+      "exampleTranslation": "我想要一双鞋，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The sweater, please.",
+      "exampleTranslation": "请给我那件毛衣。"
+    },
+    {
+      "id": "word-wear",
+      "english": "wear",
+      "translation": "穿；戴",
+      "example": "I like to wear jeans.",
+      "exampleTranslation": "我喜欢穿牛仔裤。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-clothes-selection-garments",
+      "title": "裙装、夹克和毛衣",
+      "wordIds": [
+        "word-dress",
+        "word-skirt",
+        "word-jacket",
+        "word-sweater",
+        "word-shirt",
+        "word-coat",
+        "word-have",
+        "word-like",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-clothes-selection-pairs",
+      "title": "长裤、牛仔裤与一双鞋袜",
+      "wordIds": ["word-trousers", "word-jeans", "word-shoe", "word-sock"]
+    },
+    {
+      "id": "group-clothes-selection-wear",
+      "title": "穿衣的 wear",
+      "wordIds": ["word-wear"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "garment",
+      "title": "本次向店员请求的衣物",
+      "values": {
+        "dress": "连衣裙",
+        "skirt": "半身裙",
+        "trousers": "长裤",
+        "jeans": "牛仔裤",
+        "shoes": "鞋",
+        "socks": "袜子",
+        "jacket": "夹克",
+        "sweater": "毛衣"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-clothes-selection-teach-garments",
+      "kind": "teach",
+      "title": "先看裙装和上衣的词句",
+      "prompt": "dress 是连衣裙，skirt 是半身裙；jacket 是夹克或短外套，sweater 是毛衣。shirt 仍是衬衫，coat 沿用外套的义项。先看完整请求，后面会和衣裤鞋袜一起供你选择。",
+      "requiresWordIds": [],
+      "groupId": "group-clothes-selection-garments"
+    },
+    {
+      "id": "unit-clothes-selection-recognize-dress",
+      "kind": "recognize",
+      "title": "认出连衣裙",
+      "prompt": "店员拿出一件连衣裙。选出表示“连衣裙”的词。",
+      "requiresWordIds": ["word-dress", "word-skirt", "word-shirt"],
+      "speaker": "店员",
+      "line": "This is a dress.",
+      "lineTranslation": "这是一件连衣裙。",
+      "options": [
+        {
+          "id": "clothes-recognize-dress",
+          "english": "dress",
+          "translation": "连衣裙",
+          "wordIds": ["word-dress"],
+          "acceptable": true,
+          "feedback": "dress 是连衣裙。"
+        },
+        {
+          "id": "clothes-dress-skirt",
+          "english": "skirt",
+          "translation": "半身裙",
+          "wordIds": ["word-skirt"],
+          "acceptable": false,
+          "feedback": "skirt 是半身裙，本次拿出的是连衣裙。"
+        },
+        {
+          "id": "clothes-dress-shirt",
+          "english": "shirt",
+          "translation": "衬衫",
+          "wordIds": ["word-shirt"],
+          "acceptable": false,
+          "feedback": "shirt 是衬衫，不是连衣裙。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothes-selection-teach-pairs",
+      "kind": "teach",
+      "title": "再看长裤、牛仔裤、鞋和袜子",
+      "prompt": "trousers 和 jeans 本身就是复数形式，分别说 a pair of trousers 和 a pair of jeans。shoe、sock 按单数基本词形登记；本课请求一双时用 a pair of shoes 和 a pair of socks。完整句子已放在词卡中。",
+      "requiresWordIds": [],
+      "groupId": "group-clothes-selection-pairs"
+    },
+    {
+      "id": "unit-clothes-selection-recognize-trousers",
+      "kind": "recognize",
+      "title": "分清长裤与牛仔裤",
+      "prompt": "店员这次介绍的是长裤，不是牛仔裤。选出 trousers。",
+      "requiresWordIds": ["word-trousers", "word-jeans", "word-skirt"],
+      "speaker": "店员",
+      "line": "These are trousers.",
+      "lineTranslation": "这是长裤。",
+      "options": [
+        {
+          "id": "clothes-recognize-trousers",
+          "english": "trousers",
+          "translation": "长裤",
+          "wordIds": ["word-trousers"],
+          "acceptable": true,
+          "feedback": "trousers 是长裤，英语使用复数 These are。"
+        },
+        {
+          "id": "clothes-trousers-jeans",
+          "english": "jeans",
+          "translation": "牛仔裤",
+          "wordIds": ["word-jeans"],
+          "acceptable": false,
+          "feedback": "jeans 是牛仔裤；本次介绍的是 trousers。"
+        },
+        {
+          "id": "clothes-trousers-skirt",
+          "english": "skirt",
+          "translation": "半身裙",
+          "wordIds": ["word-skirt"],
+          "acceptable": false,
+          "feedback": "skirt 是半身裙，不是长裤。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothes-selection-order-shoes",
+      "kind": "order",
+      "title": "先练请求一双鞋的整句",
+      "prompt": "这页先用词卡中的句子练“一双鞋”的量词，下一页才选择本次想要的衣物；练句本身不会替你决定后面的选择。",
+      "requiresWordIds": ["word-like", "word-shoe", "word-please"],
+      "tokens": ["I'd like", "a pair of", "shoes", "please"],
+      "options": [
+        {
+          "id": "clothes-order-shoes",
+          "english": "I'd like a pair of shoes, please.",
+          "translation": "我想要一双鞋，谢谢。",
+          "wordIds": ["word-like", "word-shoe", "word-please"],
+          "acceptable": true,
+          "feedback": "你练了 a pair of shoes 的整句。shoe 在一双的短语里使用复数 shoes。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothes-selection-choose-garment",
+      "kind": "choice",
+      "title": "本次想挑哪种衣物",
+      "prompt": "模拟货架有八种衣物，都可选。选择一种，后面的表达和回顾会读取这个实际选择。鞋和袜子均为一双，长裤和牛仔裤均为一条。",
+      "requiresWordIds": [
+        "word-dress",
+        "word-skirt",
+        "word-trousers",
+        "word-jeans",
+        "word-shoe",
+        "word-sock",
+        "word-jacket",
+        "word-sweater",
+        "word-please"
+      ],
+      "speaker": "店员",
+      "line": "Which would you like?",
+      "lineTranslation": "你想要哪一种？",
+      "options": [
+        {
+          "id": "clothes-choose-dress",
+          "english": "The dress, please.",
+          "translation": "请给我那件连衣裙。",
+          "wordIds": ["word-dress", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了连衣裙。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "dress"
+          }
+        },
+        {
+          "id": "clothes-choose-skirt",
+          "english": "The skirt, please.",
+          "translation": "请给我那件半身裙。",
+          "wordIds": ["word-skirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了半身裙。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "skirt"
+          }
+        },
+        {
+          "id": "clothes-choose-trousers",
+          "english": "The trousers, please.",
+          "translation": "请给我那条长裤。",
+          "wordIds": ["word-trousers", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了长裤。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "trousers"
+          }
+        },
+        {
+          "id": "clothes-choose-jeans",
+          "english": "The jeans, please.",
+          "translation": "请给我那条牛仔裤。",
+          "wordIds": ["word-jeans", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了牛仔裤。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "jeans"
+          }
+        },
+        {
+          "id": "clothes-choose-shoes",
+          "english": "The shoes, please.",
+          "translation": "请给我那双鞋。",
+          "wordIds": ["word-shoe", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了鞋。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "shoes"
+          }
+        },
+        {
+          "id": "clothes-choose-socks",
+          "english": "The socks, please.",
+          "translation": "请给我那双袜子。",
+          "wordIds": ["word-sock", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了袜子。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "socks"
+          }
+        },
+        {
+          "id": "clothes-choose-jacket",
+          "english": "The jacket, please.",
+          "translation": "请给我那件夹克。",
+          "wordIds": ["word-jacket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了夹克。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "jacket"
+          }
+        },
+        {
+          "id": "clothes-choose-sweater",
+          "english": "The sweater, please.",
+          "translation": "请给我那件毛衣。",
+          "wordIds": ["word-sweater", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了毛衣。下一步自己表达这个请求。",
+          "effects": {
+            "garment": "sweater"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-clothes-selection-express-garment",
+      "kind": "express",
+      "title": "自己请求刚才选的衣物",
+      "prompt": "按本次实际选择向店员提出请求。这里表达的是选择与请求，还没有付款。",
+      "requiresWordIds": [
+        "word-dress",
+        "word-skirt",
+        "word-trousers",
+        "word-jeans",
+        "word-shoe",
+        "word-sock",
+        "word-jacket",
+        "word-sweater",
+        "word-like",
+        "word-have",
+        "word-please"
+      ],
+      "speaker": "店员",
+      "cases": [
+        {
+          "when": {
+            "garment": "dress"
+          },
+          "prompt": "你刚才选择了连衣裙，现在自己请求那件连衣裙。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-dress",
+              "english": "I'd like the dress, please.",
+              "translation": "我想要刚才所选的连衣裙，谢谢。",
+              "wordIds": ["word-dress", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选连衣裙的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the dress, please?",
+                "Can I have the dress, please?",
+                "The dress, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "skirt"
+          },
+          "prompt": "你刚才选择了半身裙，现在自己请求那件半身裙。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-skirt",
+              "english": "I'd like the skirt, please.",
+              "translation": "我想要刚才所选的半身裙，谢谢。",
+              "wordIds": ["word-skirt", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选半身裙的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the skirt, please?",
+                "Can I have the skirt, please?",
+                "The skirt, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "trousers"
+          },
+          "prompt": "你刚才选择了长裤，现在自己请求那条长裤。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-trousers",
+              "english": "I'd like the trousers, please.",
+              "translation": "我想要刚才所选的长裤，谢谢。",
+              "wordIds": ["word-trousers", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选长裤的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the trousers, please?",
+                "Can I have the trousers, please?",
+                "The trousers, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jeans"
+          },
+          "prompt": "你刚才选择了牛仔裤，现在自己请求那条牛仔裤。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-jeans",
+              "english": "I'd like the jeans, please.",
+              "translation": "我想要刚才所选的牛仔裤，谢谢。",
+              "wordIds": ["word-jeans", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选牛仔裤的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the jeans, please?",
+                "Can I have the jeans, please?",
+                "The jeans, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "shoes"
+          },
+          "prompt": "你刚才选择了鞋，现在自己请求那双鞋。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-shoes",
+              "english": "I'd like the shoes, please.",
+              "translation": "我想要刚才所选的鞋，谢谢。",
+              "wordIds": ["word-shoe", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选鞋的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the shoes, please?",
+                "Can I have the shoes, please?",
+                "The shoes, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "socks"
+          },
+          "prompt": "你刚才选择了袜子，现在自己请求那双袜子。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-socks",
+              "english": "I'd like the socks, please.",
+              "translation": "我想要刚才所选的袜子，谢谢。",
+              "wordIds": ["word-sock", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选袜子的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the socks, please?",
+                "Can I have the socks, please?",
+                "The socks, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jacket"
+          },
+          "prompt": "你刚才选择了夹克，现在自己请求那件夹克。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-jacket",
+              "english": "I'd like the jacket, please.",
+              "translation": "我想要刚才所选的夹克，谢谢。",
+              "wordIds": ["word-jacket", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选夹克的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the jacket, please?",
+                "Can I have the jacket, please?",
+                "The jacket, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater"
+          },
+          "prompt": "你刚才选择了毛衣，现在自己请求那件毛衣。",
+          "line": "Please tell me which item you would like.",
+          "lineTranslation": "请告诉我你想要哪种衣物。",
+          "options": [
+            {
+              "id": "clothes-express-sweater",
+              "english": "I'd like the sweater, please.",
+              "translation": "我想要刚才所选的毛衣，谢谢。",
+              "wordIds": ["word-sweater", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你表达了本次所选毛衣的请求。本课还没有模拟付款。",
+              "accepted": [
+                "Could I have the sweater, please?",
+                "Can I have the sweater, please?",
+                "The sweater, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-clothes-selection-teach-wear",
+      "kind": "teach",
+      "title": "最后看表示穿衣的 wear",
+      "prompt": "wear 表示穿或戴。这里用完整的日常喜好句 I like to wear jeans. 来练“喜欢穿牛仔裤”，不会改变刚才向店员请求的衣物。",
+      "requiresWordIds": [],
+      "groupId": "group-clothes-selection-wear"
+    },
+    {
+      "id": "unit-clothes-selection-order-wear",
+      "kind": "order",
+      "title": "拼出喜欢穿牛仔裤的整句",
+      "prompt": "用四个词块练词卡中的通用喜好句“我喜欢穿牛仔裤”。这页是句子练习，回顾仍沿用你前面挑选的实际衣物。",
+      "requiresWordIds": ["word-like", "word-wear", "word-jeans"],
+      "tokens": ["I", "like to", "wear", "jeans"],
+      "options": [
+        {
+          "id": "clothes-order-wear",
+          "english": "I like to wear jeans.",
+          "translation": "我喜欢穿牛仔裤。",
+          "wordIds": ["word-like", "word-wear", "word-jeans"],
+          "acceptable": true,
+          "feedback": "你拼出了完整的穿衣喜好句。jeans 保持复数形式。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothes-selection-recognize-socks",
+      "kind": "recognize",
+      "title": "认出一双袜子",
+      "prompt": "最后再看一双袜子的名称。选出与店员介绍一致的说法。",
+      "requiresWordIds": ["word-sock", "word-shoe", "word-trousers"],
+      "speaker": "店员",
+      "line": "These are socks.",
+      "lineTranslation": "这是袜子。",
+      "options": [
+        {
+          "id": "clothes-recognize-socks",
+          "english": "a pair of socks",
+          "translation": "一双袜子",
+          "wordIds": ["word-sock"],
+          "acceptable": true,
+          "feedback": "一双袜子是 a pair of socks，socks 使用复数。"
+        },
+        {
+          "id": "clothes-socks-shoes",
+          "english": "a pair of shoes",
+          "translation": "一双鞋",
+          "wordIds": ["word-shoe"],
+          "acceptable": false,
+          "feedback": "a pair of shoes 是一双鞋，店员介绍的是袜子。"
+        },
+        {
+          "id": "clothes-socks-trousers",
+          "english": "a pair of trousers",
+          "translation": "一条长裤",
+          "wordIds": ["word-trousers"],
+          "acceptable": false,
+          "feedback": "a pair of trousers 是一条长裤，不是袜子。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothes-selection-review",
+      "kind": "review",
+      "title": "回顾实际衣物选择与完整请求",
+      "prompt": "回顾本次你挑选的衣物，以及另外练过的一双鞋和穿牛仔裤的句子。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "garment": "dress"
+          },
+          "prompt": "你本次选择并请求了连衣裙，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次连衣裙的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "skirt"
+          },
+          "prompt": "你本次选择并请求了半身裙，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次半身裙的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "trousers"
+          },
+          "prompt": "你本次选择并请求了长裤，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次长裤的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jeans"
+          },
+          "prompt": "你本次选择并请求了牛仔裤，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次牛仔裤的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "shoes"
+          },
+          "prompt": "你本次选择并请求了鞋，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次鞋的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "socks"
+          },
+          "prompt": "你本次选择并请求了袜子，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次袜子的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jacket"
+          },
+          "prompt": "你本次选择并请求了夹克，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次夹克的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater"
+          },
+          "prompt": "你本次选择并请求了毛衣，没有模拟付款。你还单独练了一双鞋的量词句与“我喜欢穿牛仔裤”的句子；这些练句没有替换本次毛衣的选择。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "clothes-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "clothes-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识连衣裙、半身裙、长裤、牛仔裤、鞋、袜子、夹克和毛衣，在模拟货架八种衣物中选一种，再自己提出请求。长裤和牛仔裤用复数，鞋袜练一双的说法；本课没有付款。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 25,
+    "theme": "shopping"
+  }
+}

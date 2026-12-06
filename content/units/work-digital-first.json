@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-digital-first",
+  "type": "teaching",
+  "title": "核对账号、登录和访问权限",
+  "description": "在核对账号、登录和访问权限的情境里学习新词，听懂例句，并练习说清下一步计划。",
+  "contextDefaults": {
+    "focus": null
+  },
+  "words": [
+    {
+      "id": "word-username",
+      "english": "username",
+      "translation": "用户名",
+      "example": "Enter your username on the login page. I will check the username. I am going to check the username. I plan to check the username.",
+      "exampleTranslation": "在登录页面输入你的用户名。 我会核对用户名。 我打算核对用户名。 我计划核对用户名。"
+    },
+    {
+      "id": "word-login",
+      "english": "login",
+      "translation": "登录；登录信息",
+      "example": "Enter your username on the login page.",
+      "exampleTranslation": "在登录页面输入你的用户名。"
+    },
+    {
+      "id": "word-logout",
+      "english": "logout",
+      "translation": "退出登录",
+      "example": "After logout, authentication is needed for a new session.",
+      "exampleTranslation": "退出登录后，开始新的会话需要进行身份验证。"
+    },
+    {
+      "id": "word-authentication",
+      "english": "authentication",
+      "translation": "身份验证",
+      "example": "After logout, authentication is needed for a new session.",
+      "exampleTranslation": "退出登录后，开始新的会话需要进行身份验证。"
+    },
+    {
+      "id": "word-authenticate",
+      "english": "authenticate",
+      "translation": "验证身份；鉴定真伪",
+      "example": "Authenticate your identity before requesting authorization.",
+      "exampleTranslation": "申请授权前先验证你的身份。"
+    },
+    {
+      "id": "word-authorization",
+      "english": "authorization",
+      "translation": "授权；许可",
+      "example": "Authenticate your identity before requesting authorization. I will read the authorization notice. I am going to read the authorization notice. I plan to read the authorization notice.",
+      "exampleTranslation": "申请授权前先验证你的身份。 我会阅读授权通知。 我打算阅读授权通知。 我计划阅读授权通知。"
+    },
+    {
+      "id": "word-authorize",
+      "english": "authorize",
+      "translation": "授权；准许",
+      "example": "The manager will authorize the team to encrypt these files.",
+      "exampleTranslation": "经理会授权团队对这些文件加密。"
+    },
+    {
+      "id": "word-encrypt",
+      "english": "encrypt",
+      "translation": "加密",
+      "example": "The manager will authorize the team to encrypt these files.",
+      "exampleTranslation": "经理会授权团队对这些文件加密。"
+    },
+    {
+      "id": "word-encryption",
+      "english": "encryption",
+      "translation": "加密；加密过程",
+      "example": "You need the correct key to decrypt a file protected by encryption.",
+      "exampleTranslation": "要解开受加密保护的文件，需要正确的密钥。"
+    },
+    {
+      "id": "word-decrypt",
+      "english": "decrypt",
+      "translation": "解密",
+      "example": "You need the correct key to decrypt a file protected by encryption.",
+      "exampleTranslation": "要解开受加密保护的文件，需要正确的密钥。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will check the username. I will read the authorization notice.",
+      "exampleTranslation": "我会核对用户名。 我会阅读授权通知。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the authorization notice.",
+      "exampleTranslation": "我会阅读授权通知。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the username.",
+      "exampleTranslation": "我会核对用户名。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-digital-first-1",
+      "title": "词卡 1",
+      "wordIds": ["word-username", "word-login", "word-logout", "word-authentication", "word-authenticate"]
+    },
+    {
+      "id": "group-work-digital-first-2",
+      "title": "词卡 2",
+      "wordIds": ["word-authorization", "word-authorize", "word-encrypt", "word-encryption", "word-decrypt"]
+    },
+    {
+      "id": "group-work-digital-first-3",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会核对用户名。",
+        "b": "我会阅读授权通知。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-digital-first-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-digital-first-1"
+    },
+    {
+      "id": "unit-work-digital-first-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-digital-first-2"
+    },
+    {
+      "id": "unit-work-digital-first-teach-3",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-digital-first-3"
+    },
+    {
+      "id": "unit-work-digital-first-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-username", "word-login", "word-logout", "word-authentication"],
+      "speaker": "同事 Jo",
+      "line": "Enter your username on the login page.",
+      "lineTranslation": "在登录页面输入你的用户名。",
+      "options": [
+        {
+          "id": "unit-work-digital-first-recognize-1-yes",
+          "english": "Enter your username on the login page.",
+          "translation": "在登录页面输入你的用户名。",
+          "wordIds": ["word-username", "word-login"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-digital-first-recognize-1-other",
+          "english": "After logout, authentication is needed for a new session.",
+          "translation": "退出登录后，开始新的会话需要进行身份验证。",
+          "wordIds": ["word-logout", "word-authentication"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-digital-first-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-logout", "word-authentication", "word-authenticate", "word-authorization"],
+      "speaker": "同事 Jo",
+      "line": "After logout, authentication is needed for a new session.",
+      "lineTranslation": "退出登录后，开始新的会话需要进行身份验证。",
+      "options": [
+        {
+          "id": "unit-work-digital-first-recognize-2-yes",
+          "english": "After logout, authentication is needed for a new session.",
+          "translation": "退出登录后，开始新的会话需要进行身份验证。",
+          "wordIds": ["word-logout", "word-authentication"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-digital-first-recognize-2-other",
+          "english": "Authenticate your identity before requesting authorization.",
+          "translation": "申请授权前先验证你的身份。",
+          "wordIds": ["word-authenticate", "word-authorization"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-digital-first-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-authenticate", "word-authorization", "word-authorize", "word-encrypt"],
+      "speaker": "同事 Jo",
+      "line": "Authenticate your identity before requesting authorization.",
+      "lineTranslation": "申请授权前先验证你的身份。",
+      "options": [
+        {
+          "id": "unit-work-digital-first-recognize-3-yes",
+          "english": "Authenticate your identity before requesting authorization.",
+          "translation": "申请授权前先验证你的身份。",
+          "wordIds": ["word-authenticate", "word-authorization"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-digital-first-recognize-3-other",
+          "english": "The manager will authorize the team to encrypt these files.",
+          "translation": "经理会授权团队对这些文件加密。",
+          "wordIds": ["word-authorize", "word-encrypt"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-digital-first-recognize-4",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-authorize", "word-encrypt", "word-encryption", "word-decrypt"],
+      "speaker": "同事 Jo",
+      "line": "The manager will authorize the team to encrypt these files.",
+      "lineTranslation": "经理会授权团队对这些文件加密。",
+      "options": [
+        {
+          "id": "unit-work-digital-first-recognize-4-yes",
+          "english": "The manager will authorize the team to encrypt these files.",
+          "translation": "经理会授权团队对这些文件加密。",
+          "wordIds": ["word-authorize", "word-encrypt"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-digital-first-recognize-4-other",
+          "english": "You need the correct key to decrypt a file protected by encryption.",
+          "translation": "要解开受加密保护的文件，需要正确的密钥。",
+          "wordIds": ["word-encryption", "word-decrypt"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-digital-first-recognize-5",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-encryption", "word-decrypt", "word-username", "word-login"],
+      "speaker": "同事 Jo",
+      "line": "You need the correct key to decrypt a file protected by encryption.",
+      "lineTranslation": "要解开受加密保护的文件，需要正确的密钥。",
+      "options": [
+        {
+          "id": "unit-work-digital-first-recognize-5-yes",
+          "english": "You need the correct key to decrypt a file protected by encryption.",
+          "translation": "要解开受加密保护的文件，需要正确的密钥。",
+          "wordIds": ["word-encryption", "word-decrypt"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-digital-first-recognize-5-other",
+          "english": "Enter your username on the login page.",
+          "translation": "在登录页面输入你的用户名。",
+          "wordIds": ["word-username", "word-login"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-digital-first-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-username", "word-i"],
+      "tokens": ["check", "the", "username.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-digital-first-order-plan",
+          "english": "I will check the username.",
+          "translation": "我会核对用户名。",
+          "wordIds": ["word-username", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will check the username.",
+            "I am going to check the username.",
+            "I plan to check the username."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-digital-first-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-username",
+        "word-authorization",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-digital-first-choose-focus-a",
+          "english": "I will check the username.",
+          "translation": "我会核对用户名。",
+          "wordIds": ["word-username", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will check the username.",
+            "I am going to check the username.",
+            "I plan to check the username."
+          ]
+        },
+        {
+          "id": "unit-work-digital-first-choose-focus-b",
+          "english": "I will read the authorization notice.",
+          "translation": "我会阅读授权通知。",
+          "wordIds": ["word-authorization", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will read the authorization notice.",
+            "I am going to read the authorization notice.",
+            "I plan to read the authorization notice."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-digital-first-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-username",
+        "word-authorization",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-digital-first-express-focus-a",
+              "english": "I will check the username.",
+              "translation": "我会核对用户名。",
+              "wordIds": ["word-username", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the username.",
+                "I am going to check the username.",
+                "I plan to check the username."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-digital-first-express-focus-b",
+              "english": "I will read the authorization notice.",
+              "translation": "我会阅读授权通知。",
+              "wordIds": ["word-authorization", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the authorization notice.",
+                "I am going to read the authorization notice.",
+                "I plan to read the authorization notice."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-digital-first-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-digital-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 228,
+    "theme": "work",
+    "summary": "核对账号、登录和访问权限；识别安全提示并整理邮件；看收件人、网络和办公文件"
+  }
+}

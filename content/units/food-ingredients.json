@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-food-ingredients",
+  "type": "teaching",
+  "title": "看清食物类别与配料，再点肉或海鲜",
+  "description": "读模拟菜单的肉类、海鲜、汤和沙拉配料，辨认虾、金枪鱼、蘑菇、蒜、黄瓜、生菜和柠檬，再请求肉或海鲜。",
+  "contextDefaults": {
+    "dish": null
+  },
+  "words": [
+    {
+      "id": "word-food",
+      "english": "food",
+      "translation": "食物",
+      "example": "Beef is meat, and meat is food.",
+      "exampleTranslation": "牛肉属于肉，肉属于食物。"
+    },
+    {
+      "id": "word-meat",
+      "english": "meat",
+      "translation": "肉",
+      "example": "Beef is meat, and meat is food. Some meat, please. Can I have some meat, please? Could I have some meat, please? I'd like some meat, please. May I have some meat, please?",
+      "exampleTranslation": "牛肉属于肉，肉属于食物。 请给我一些肉。 可以请你给我一些肉吗？ 可以请你给我一些肉吗？ 可以请你给我一些肉吗？ 可以请你给我一些肉吗？"
+    },
+    {
+      "id": "word-seafood",
+      "english": "seafood",
+      "translation": "海鲜",
+      "example": "Shrimp and tuna are seafood. Can I have some seafood, please? Some seafood, please. Could I have some seafood, please? I'd like some seafood, please. May I have some seafood, please?",
+      "exampleTranslation": "虾和金枪鱼属于海鲜。 可以请你给我一些海鲜吗？ 请给我一些海鲜。 可以请你给我一些海鲜吗？ 可以请你给我一些海鲜吗？ 可以请你给我一些海鲜吗？"
+    },
+    {
+      "id": "word-shrimp",
+      "english": "shrimp",
+      "translation": "虾",
+      "example": "Shrimp and tuna are seafood.",
+      "exampleTranslation": "虾和金枪鱼属于海鲜。"
+    },
+    {
+      "id": "word-tuna",
+      "english": "tuna",
+      "translation": "金枪鱼",
+      "example": "Shrimp and tuna are seafood.",
+      "exampleTranslation": "虾和金枪鱼属于海鲜。"
+    },
+    {
+      "id": "word-mushroom",
+      "english": "mushroom",
+      "translation": "蘑菇",
+      "example": "The soup has mushrooms and garlic.",
+      "exampleTranslation": "汤里有蘑菇和大蒜。"
+    },
+    {
+      "id": "word-garlic",
+      "english": "garlic",
+      "translation": "大蒜",
+      "example": "The soup has mushrooms and garlic.",
+      "exampleTranslation": "汤里有蘑菇和大蒜。"
+    },
+    {
+      "id": "word-cucumber",
+      "english": "cucumber",
+      "translation": "黄瓜",
+      "example": "The salad has cucumber and lettuce.",
+      "exampleTranslation": "沙拉里有黄瓜和生菜。"
+    },
+    {
+      "id": "word-lettuce",
+      "english": "lettuce",
+      "translation": "生菜",
+      "example": "The salad has cucumber and lettuce.",
+      "exampleTranslation": "沙拉里有黄瓜和生菜。"
+    },
+    {
+      "id": "word-lemon",
+      "english": "lemon",
+      "translation": "柠檬",
+      "example": "The fish has lemon.",
+      "exampleTranslation": "这份鱼肉配有柠檬。"
+    },
+    {
+      "id": "word-beef",
+      "english": "beef",
+      "translation": "牛肉",
+      "example": "Beef is meat, and meat is food.",
+      "exampleTranslation": "牛肉属于肉，肉属于食物。"
+    },
+    {
+      "id": "word-soup",
+      "english": "soup",
+      "translation": "汤",
+      "example": "The soup has mushrooms and garlic.",
+      "exampleTranslation": "汤里有蘑菇和大蒜。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The soup has mushrooms and garlic. The salad has cucumber and lettuce. The fish has lemon. Can I have some seafood, please? Can I have some meat, please?",
+      "exampleTranslation": "汤里有蘑菇和大蒜。 沙拉里有黄瓜和生菜。 这份鱼肉配有柠檬。 可以请你给我一些海鲜吗？ 可以请你给我一些肉吗？"
+    },
+    {
+      "id": "word-salad",
+      "english": "salad",
+      "translation": "沙拉",
+      "example": "The salad has cucumber and lettuce.",
+      "exampleTranslation": "沙拉里有黄瓜和生菜。"
+    },
+    {
+      "id": "word-fish",
+      "english": "fish",
+      "translation": "鱼；鱼肉",
+      "example": "The fish has lemon.",
+      "exampleTranslation": "这份鱼肉配有柠檬。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have some seafood, please? Can I have some meat, please?",
+      "exampleTranslation": "可以请你给我一些海鲜吗？ 可以请你给我一些肉吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can I have some seafood, please? Some meat, please. Some seafood, please. Can I have some meat, please?",
+      "exampleTranslation": "可以请你给我一些海鲜吗？ 请给我一些肉。 请给我一些海鲜。 可以请你给我一些肉吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-food-ingredients-1",
+      "title": "食物、肉类与海鲜",
+      "wordIds": ["word-food", "word-meat", "word-seafood", "word-shrimp", "word-tuna", "word-mushroom"]
+    },
+    {
+      "id": "group-food-ingredients-2",
+      "title": "汤和沙拉的明确配料",
+      "wordIds": ["word-garlic", "word-cucumber", "word-lettuce", "word-lemon", "word-beef", "word-soup"]
+    },
+    {
+      "id": "group-food-ingredients-3",
+      "title": "柠檬样品与食物请求",
+      "wordIds": ["word-have", "word-salad", "word-fish", "word-can", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "dish",
+      "title": "本次请求并收到的模拟食物",
+      "values": {
+        "meat": "一些肉",
+        "seafood": "一些海鲜"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-food-ingredients-teach-1",
+      "kind": "teach",
+      "title": "食物、肉类与海鲜",
+      "prompt": "food/meat/seafood 在本课按不可数食物使用，shrimp/tuna 是给定海鲜栏的食物。",
+      "requiresWordIds": [],
+      "groupId": "group-food-ingredients-1"
+    },
+    {
+      "id": "unit-food-ingredients-teach-2",
+      "kind": "teach",
+      "title": "汤和沙拉的明确配料",
+      "prompt": "garlic/lettuce 按物质使用；mushroom 的复数 mushrooms 与基本词对应。先看整句与具体清单。",
+      "requiresWordIds": [],
+      "groupId": "group-food-ingredients-2"
+    },
+    {
+      "id": "unit-food-ingredients-teach-3",
+      "kind": "teach",
+      "title": "柠檬样品与食物请求",
+      "prompt": "本次请求 some meat / some seafood，明确给餐回复后才说收到。",
+      "requiresWordIds": [],
+      "groupId": "group-food-ingredients-3"
+    },
+    {
+      "id": "unit-food-ingredients-food-meat",
+      "kind": "recognize",
+      "title": "读食物与肉类的分类",
+      "prompt": "本模拟菜单把牛肉、猪肉列在 Meat 栏；这都是 food。只按此栏分类读。",
+      "requiresWordIds": ["word-beef", "word-meat", "word-food", "word-seafood"],
+      "speaker": "模拟资料卡",
+      "line": "Beef is meat, and meat is food.",
+      "lineTranslation": "牛肉属于肉，肉属于食物。",
+      "options": [
+        {
+          "id": "food-ingredients-food-meat-match",
+          "english": "Beef is meat, and meat is food.",
+          "translation": "牛肉属于肉，肉属于食物。",
+          "wordIds": ["word-beef", "word-meat", "word-food"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：牛肉属于肉，肉属于食物。"
+        },
+        {
+          "id": "food-ingredients-food-meat-other",
+          "english": "Beef is seafood.",
+          "translation": "牛肉属于海鲜。",
+          "wordIds": ["word-beef", "word-seafood"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“牛肉属于肉，肉属于食物。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-seafood",
+      "kind": "recognize",
+      "title": "读海鲜栏的虾和金枪鱼",
+      "prompt": "Seafood 栏明确列 Shrimp / Tuna，不列蔬菜。虾在本题按海鲜食物使用。",
+      "requiresWordIds": ["word-shrimp", "word-tuna", "word-seafood", "word-mushroom", "word-cucumber"],
+      "speaker": "模拟资料卡",
+      "line": "Shrimp and tuna are seafood.",
+      "lineTranslation": "虾和金枪鱼属于海鲜。",
+      "options": [
+        {
+          "id": "food-ingredients-seafood-match",
+          "english": "Shrimp and tuna are seafood.",
+          "translation": "虾和金枪鱼属于海鲜。",
+          "wordIds": ["word-shrimp", "word-tuna", "word-seafood"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：虾和金枪鱼属于海鲜。"
+        },
+        {
+          "id": "food-ingredients-seafood-other",
+          "english": "Mushrooms and cucumbers are seafood.",
+          "translation": "蘑菇和黄瓜属于海鲜。",
+          "wordIds": ["word-mushroom", "word-cucumber", "word-seafood"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“虾和金枪鱼属于海鲜。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-soup",
+      "kind": "recognize",
+      "title": "读汤的蘑菇与大蒜",
+      "prompt": "模拟汤的配料清单明确列 Mushrooms / Garlic。mushrooms 是 mushroom 的复数。",
+      "requiresWordIds": [
+        "word-soup",
+        "word-have",
+        "word-mushroom",
+        "word-garlic",
+        "word-cucumber",
+        "word-lemon"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The soup has mushrooms and garlic.",
+      "lineTranslation": "汤里有蘑菇和大蒜。",
+      "options": [
+        {
+          "id": "food-ingredients-soup-match",
+          "english": "The soup has mushrooms and garlic.",
+          "translation": "汤里有蘑菇和大蒜。",
+          "wordIds": ["word-soup", "word-have", "word-mushroom", "word-garlic"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：汤里有蘑菇和大蒜。"
+        },
+        {
+          "id": "food-ingredients-soup-other",
+          "english": "The soup has cucumber and lemon.",
+          "translation": "汤里有黄瓜和柠檬。",
+          "wordIds": ["word-soup", "word-have", "word-cucumber", "word-lemon"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“汤里有蘑菇和大蒜。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-salad",
+      "kind": "recognize",
+      "title": "读沙拉的黄瓜与生菜",
+      "prompt": "模拟沙拉清单列 Cucumber / Lettuce，不是海鲜沙拉。",
+      "requiresWordIds": [
+        "word-salad",
+        "word-have",
+        "word-cucumber",
+        "word-lettuce",
+        "word-tuna",
+        "word-shrimp"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The salad has cucumber and lettuce.",
+      "lineTranslation": "沙拉里有黄瓜和生菜。",
+      "options": [
+        {
+          "id": "food-ingredients-salad-match",
+          "english": "The salad has cucumber and lettuce.",
+          "translation": "沙拉里有黄瓜和生菜。",
+          "wordIds": ["word-salad", "word-have", "word-cucumber", "word-lettuce"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：沙拉里有黄瓜和生菜。"
+        },
+        {
+          "id": "food-ingredients-salad-other",
+          "english": "The salad has tuna and shrimp.",
+          "translation": "沙拉里有金枪鱼和虾。",
+          "wordIds": ["word-salad", "word-have", "word-tuna", "word-shrimp"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“沙拉里有黄瓜和生菜。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-lemon",
+      "kind": "recognize",
+      "title": "读鱼肉上的柠檬标签",
+      "prompt": "鱼肉样品卡标明配柠檬，不是蒜。这里只读这份样品。",
+      "requiresWordIds": ["word-fish", "word-have", "word-lemon", "word-garlic"],
+      "speaker": "模拟资料卡",
+      "line": "The fish has lemon.",
+      "lineTranslation": "这份鱼肉配有柠檬。",
+      "options": [
+        {
+          "id": "food-ingredients-lemon-match",
+          "english": "The fish has lemon.",
+          "translation": "这份鱼肉配有柠檬。",
+          "wordIds": ["word-fish", "word-have", "word-lemon"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份鱼肉配有柠檬。"
+        },
+        {
+          "id": "food-ingredients-lemon-other",
+          "english": "The fish has garlic.",
+          "translation": "这份鱼肉配有大蒜。",
+          "wordIds": ["word-fish", "word-have", "word-garlic"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份鱼肉配有柠檬。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-order-seafood",
+      "kind": "order",
+      "title": "拼出请求一些海鲜的整句",
+      "prompt": "seafood 在本课按不可数食物使用；拼出已教 some seafood 的请求。",
+      "requiresWordIds": ["word-can", "word-have", "word-seafood", "word-please"],
+      "tokens": ["Can I have", "some seafood", "please"],
+      "options": [
+        {
+          "id": "food-ingredients-order-seafood-sentence",
+          "english": "Can I have some seafood, please?",
+          "translation": "可以请你给我一些海鲜吗？",
+          "wordIds": ["word-can", "word-have", "word-seafood", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：可以请你给我一些海鲜吗？"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-choose-dish",
+      "kind": "choice",
+      "title": "选本次想要的食物类别",
+      "prompt": "模拟服务员明确有一些肉和一些海鲜，选择一种再自己请求。这个选择没有表达对成分的医学判断。",
+      "requiresWordIds": ["word-meat", "word-please", "word-seafood"],
+      "speaker": "模拟服务员",
+      "line": "Would you like meat or seafood?",
+      "lineTranslation": "你想要肉还是海鲜？",
+      "clarification": {
+        "english": "What is in the seafood dish?",
+        "translation": "这道海鲜菜里有什么？",
+        "reply": "This sample seafood dish has shrimp and tuna.",
+        "replyTranslation": "这道样例海鲜菜里有虾和金枪鱼。"
+      },
+      "options": [
+        {
+          "id": "food-ingredients-choose-dish-meat",
+          "english": "Some meat, please.",
+          "translation": "请给我一些肉。",
+          "wordIds": ["word-meat", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“肉”，后续按这个真实选择表达。",
+          "effects": {
+            "dish": "meat"
+          }
+        },
+        {
+          "id": "food-ingredients-choose-dish-seafood",
+          "english": "Some seafood, please.",
+          "translation": "请给我一些海鲜。",
+          "wordIds": ["word-seafood", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“海鲜”，后续按这个真实选择表达。",
+          "effects": {
+            "dish": "seafood"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-express-food",
+      "kind": "express",
+      "title": "请求实际所选食物",
+      "prompt": "按刚才的食物类别选择提出请求，some 用于本课这份未逐个计数的食物。",
+      "requiresWordIds": ["word-can", "word-have", "word-meat", "word-please", "word-seafood"],
+      "speaker": "模拟服务员",
+      "cases": [
+        {
+          "when": {
+            "dish": "meat"
+          },
+          "prompt": "你实际选择了肉。请向服务员请求一些。",
+          "line": "What food would you like?",
+          "lineTranslation": "你想要什么食物？",
+          "options": [
+            {
+              "id": "food-ingredients-express-food-meat",
+              "english": "Can I have some meat, please?",
+              "translation": "可以请你给我一些肉吗？",
+              "wordIds": ["word-can", "word-have", "word-meat", "word-please"],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is some meat.”——这是一些肉。本练习现在确认给出所选食物；菜单资料只说明给定配料。",
+              "accepted": [
+                "Could I have some meat, please?",
+                "I'd like some meat, please.",
+                "May I have some meat, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "seafood"
+          },
+          "prompt": "你实际选择了海鲜。请向服务员请求一些。",
+          "line": "What food would you like?",
+          "lineTranslation": "你想要什么食物？",
+          "options": [
+            {
+              "id": "food-ingredients-express-food-seafood",
+              "english": "Can I have some seafood, please?",
+              "translation": "可以请你给我一些海鲜吗？",
+              "wordIds": ["word-can", "word-have", "word-seafood", "word-please"],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is some seafood.”——这是一些海鲜。本练习现在确认给出所选食物；菜单资料只说明给定配料。",
+              "accepted": [
+                "Could I have some seafood, please?",
+                "I'd like some seafood, please.",
+                "May I have some seafood, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-ingredients-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "dish": "meat"
+          },
+          "prompt": "你按模拟菜单读了食物分类、海鲜、汤、沙拉和柠檬样品。本次实际请求一些肉，服务员明确给出该食物。没有把给定菜单扩大成其他菜的成分说明。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "food-ingredients-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "food-ingredients-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "seafood"
+          },
+          "prompt": "你按模拟菜单读了食物分类、海鲜、汤、沙拉和柠檬样品。本次实际请求一些海鲜，服务员明确给出该食物。没有把给定菜单扩大成其他菜的成分说明。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "food-ingredients-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "food-ingredients-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读模拟菜单的肉类、海鲜、汤和沙拉配料，辨认虾、金枪鱼、蘑菇、蒜、黄瓜、生菜和柠檬，再请求肉或海鲜。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 73,
+    "theme": "food"
+  }
+}

@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-city-movement",
+  "type": "teaching",
+  "title": "分清乘坐与驾驶，读站点和过街提示",
+  "description": "在虚构交通卡上区分乘客与司机动作、坐和站、车道及红色过街信号，最后请求在标示等候区坐下或站立。",
+  "contextDefaults": {
+    "position": null
+  },
+  "words": [
+    {
+      "id": "word-ride",
+      "english": "ride",
+      "translation": "乘坐；骑",
+      "example": "I ride the tram; the driver drives it.",
+      "exampleTranslation": "我乘坐有轨电车；司机驾驶它。"
+    },
+    {
+      "id": "word-drive",
+      "english": "drive",
+      "translation": "驾驶",
+      "example": "I ride the tram; the driver drives it.",
+      "exampleTranslation": "我乘坐有轨电车；司机驾驶它。"
+    },
+    {
+      "id": "word-sit",
+      "english": "sit",
+      "translation": "坐；坐下",
+      "example": "The green card says 'Sit'; the red card says 'Stand'. I want to sit here. Can I sit here, please? May I sit here, please? Could I sit here, please? I'd like to sit here, please.",
+      "exampleTranslation": "绿卡写着“坐下”；红卡写着“站立”。 我想坐在这里。 请问我可以坐在这里吗？ 请问我可以坐在这里吗？ 请问我可以坐在这里吗？ 请问我可以坐在这里吗？"
+    },
+    {
+      "id": "word-stand",
+      "english": "stand",
+      "translation": "站；站立",
+      "example": "The green card says 'Sit'; the red card says 'Stand'. I want to stand here. Can I stand here, please? May I stand here, please? Could I stand here, please? I'd like to stand here, please.",
+      "exampleTranslation": "绿卡写着“坐下”；红卡写着“站立”。 我想站在这里。 请问我可以站在这里吗？ 请问我可以站在这里吗？ 请问我可以站在这里吗？ 请问我可以站在这里吗？"
+    },
+    {
+      "id": "word-move",
+      "english": "move",
+      "translation": "移动",
+      "example": "The vehicle moves at the given speed.",
+      "exampleTranslation": "车辆按给定速度移动。"
+    },
+    {
+      "id": "word-speed",
+      "english": "speed",
+      "translation": "速度",
+      "example": "The vehicle moves at the given speed.",
+      "exampleTranslation": "车辆按给定速度移动。"
+    },
+    {
+      "id": "word-traffic",
+      "english": "traffic",
+      "translation": "交通；车流",
+      "example": "Traffic is in this lane.",
+      "exampleTranslation": "车流在这条车道上。"
+    },
+    {
+      "id": "word-lane",
+      "english": "lane",
+      "translation": "车道",
+      "example": "Traffic is in this lane.",
+      "exampleTranslation": "车流在这条车道上。"
+    },
+    {
+      "id": "word-crossing",
+      "english": "crossing",
+      "translation": "人行横道；过街处",
+      "example": "The signal at the crossing is red. Please wait at the crossing.",
+      "exampleTranslation": "人行横道处的信号是红色的。 请在人行横道前等候。"
+    },
+    {
+      "id": "word-signal",
+      "english": "signal",
+      "translation": "信号；交通信号",
+      "example": "The signal at the crossing is red.",
+      "exampleTranslation": "人行横道处的信号是红色的。"
+    },
+    {
+      "id": "word-tram",
+      "english": "tram",
+      "translation": "有轨电车",
+      "example": "I ride the tram; the driver drives it.",
+      "exampleTranslation": "我乘坐有轨电车；司机驾驶它。"
+    },
+    {
+      "id": "word-driver",
+      "english": "driver",
+      "translation": "司机",
+      "example": "I ride the tram; the driver drives it.",
+      "exampleTranslation": "我乘坐有轨电车；司机驾驶它。"
+    },
+    {
+      "id": "word-green",
+      "english": "green",
+      "translation": "绿色；绿色的",
+      "example": "The green card says 'Sit'; the red card says 'Stand'.",
+      "exampleTranslation": "绿卡写着“坐下”；红卡写着“站立”。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "The green card says 'Sit'; the red card says 'Stand'.",
+      "exampleTranslation": "绿卡写着“坐下”；红卡写着“站立”。"
+    },
+    {
+      "id": "word-red",
+      "english": "red",
+      "translation": "红色；红色的",
+      "example": "The green card says 'Sit'; the red card says 'Stand'. The signal at the crossing is red.",
+      "exampleTranslation": "绿卡写着“坐下”；红卡写着“站立”。 人行横道处的信号是红色的。"
+    },
+    {
+      "id": "word-vehicle",
+      "english": "vehicle",
+      "translation": "车辆；交通工具",
+      "example": "The vehicle moves at the given speed.",
+      "exampleTranslation": "车辆按给定速度移动。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I sit here, please? Can I stand here, please?",
+      "exampleTranslation": "请问我可以坐在这里吗？ 请问我可以站在这里吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please wait at the crossing. Can I sit here, please? Can I stand here, please?",
+      "exampleTranslation": "请在人行横道前等候。 请问我可以坐在这里吗？ 请问我可以站在这里吗？"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "Please wait at the crossing.",
+      "exampleTranslation": "请在人行横道前等候。"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to sit here. I want to stand here.",
+      "exampleTranslation": "我想坐在这里。 我想站在这里。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "I want to sit here. I want to stand here. Can I sit here, please? Can I stand here, please?",
+      "exampleTranslation": "我想坐在这里。 我想站在这里。 请问我可以坐在这里吗？ 请问我可以站在这里吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-city-movement-1",
+      "title": "乘坐、驾驶与坐站提示",
+      "wordIds": [
+        "word-ride",
+        "word-drive",
+        "word-sit",
+        "word-stand",
+        "word-move",
+        "word-speed",
+        "word-traffic"
+      ]
+    },
+    {
+      "id": "group-city-movement-2",
+      "title": "移动、速度和车道",
+      "wordIds": [
+        "word-lane",
+        "word-crossing",
+        "word-signal",
+        "word-tram",
+        "word-driver",
+        "word-green",
+        "word-card"
+      ]
+    },
+    {
+      "id": "group-city-movement-3",
+      "title": "过街信号与站点等候",
+      "wordIds": [
+        "word-red",
+        "word-vehicle",
+        "word-can",
+        "word-please",
+        "word-wait",
+        "word-want",
+        "word-here"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "position",
+      "title": "本次获得明确许可的等候方式",
+      "values": {
+        "sit": "在标示座位坐下",
+        "stand": "在标示等候区站立"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-city-movement-teach-1",
+      "kind": "teach",
+      "title": "乘坐、驾驶与坐站提示",
+      "prompt": "角色身份与提示卡由虚构图片给定；先看双语词卡和完整许可请求。",
+      "requiresWordIds": [],
+      "groupId": "group-city-movement-1"
+    },
+    {
+      "id": "unit-city-movement-teach-2",
+      "kind": "teach",
+      "title": "移动、速度和车道",
+      "prompt": "moves/drives 是基本词 move/drive 的词形。速度由卡片给定，无需计算。",
+      "requiresWordIds": [],
+      "groupId": "group-city-movement-2"
+    },
+    {
+      "id": "unit-city-movement-teach-3",
+      "kind": "teach",
+      "title": "过街信号与站点等候",
+      "prompt": "红灯过街图与站点等候区分开；后一场景明确允许坐或站。",
+      "requiresWordIds": [],
+      "groupId": "group-city-movement-3"
+    },
+    {
+      "id": "unit-city-movement-ride-drive",
+      "kind": "recognize",
+      "title": "区分乘客和司机的动作",
+      "prompt": "虚构角色是乘客；另有司机驾驶电车。选与两个人身份一致的句子。",
+      "requiresWordIds": ["word-ride", "word-tram", "word-driver", "word-drive"],
+      "speaker": "虚构乘客",
+      "line": "I ride the tram; the driver drives it.",
+      "lineTranslation": "我乘坐有轨电车；司机驾驶它。",
+      "options": [
+        {
+          "id": "city-movement-ride-drive-match",
+          "english": "I ride the tram; the driver drives it.",
+          "translation": "我乘坐有轨电车；司机驾驶它。",
+          "wordIds": ["word-ride", "word-tram", "word-driver", "word-drive"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我乘坐有轨电车；司机驾驶它。"
+        },
+        {
+          "id": "city-movement-ride-drive-other",
+          "english": "I drive the tram; the driver rides it.",
+          "translation": "我驾驶有轨电车；司机乘坐它。",
+          "wordIds": ["word-drive", "word-tram", "word-driver", "word-ride"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我乘坐有轨电车；司机驾驶它。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-sit-stand",
+      "kind": "recognize",
+      "title": "读坐与站的两张提示卡",
+      "prompt": "本图片中的绿卡写 Sit，红卡写 Stand；这里只辨认词义，不把这两张区内提示卡当成交通灯。",
+      "requiresWordIds": ["word-green", "word-card", "word-sit", "word-red", "word-stand"],
+      "speaker": "模拟资料卡",
+      "line": "The green card says 'Sit'; the red card says 'Stand'.",
+      "lineTranslation": "绿卡写着“坐下”；红卡写着“站立”。",
+      "options": [
+        {
+          "id": "city-movement-sit-stand-match",
+          "english": "The green card says 'Sit'; the red card says 'Stand'.",
+          "translation": "绿卡写着“坐下”；红卡写着“站立”。",
+          "wordIds": ["word-green", "word-card", "word-sit", "word-red", "word-stand"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：绿卡写着“坐下”；红卡写着“站立”。"
+        },
+        {
+          "id": "city-movement-sit-stand-other",
+          "english": "The green card says 'Stand'; the red card says 'Sit'.",
+          "translation": "绿卡写着“站立”；红卡写着“坐下”。",
+          "wordIds": ["word-green", "word-card", "word-stand", "word-red", "word-sit"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“绿卡写着“坐下”；红卡写着“站立”。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-move-speed",
+      "kind": "recognize",
+      "title": "读车辆移动和速度",
+      "prompt": "演示卡给定车辆在移动，并按卡上给定速度行驶。无需计算或换算速度。",
+      "requiresWordIds": ["word-vehicle", "word-move", "word-speed", "word-can"],
+      "speaker": "模拟资料卡",
+      "line": "The vehicle moves at the given speed.",
+      "lineTranslation": "车辆按给定速度移动。",
+      "options": [
+        {
+          "id": "city-movement-move-speed-match",
+          "english": "The vehicle moves at the given speed.",
+          "translation": "车辆按给定速度移动。",
+          "wordIds": ["word-vehicle", "word-move", "word-speed"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：车辆按给定速度移动。"
+        },
+        {
+          "id": "city-movement-move-speed-other",
+          "english": "The vehicle cannot move.",
+          "translation": "车辆不能移动。",
+          "wordIds": ["word-vehicle", "word-can"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“车辆按给定速度移动。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-traffic-lane",
+      "kind": "recognize",
+      "title": "认出车流所在的车道",
+      "prompt": "示意图把车流画在 lane 中，platform 是另一处站台。选这幅图的说明。",
+      "requiresWordIds": ["word-traffic", "word-lane", "word-crossing"],
+      "speaker": "模拟资料卡",
+      "line": "Traffic is in this lane.",
+      "lineTranslation": "车流在这条车道上。",
+      "options": [
+        {
+          "id": "city-movement-traffic-lane-match",
+          "english": "Traffic is in this lane.",
+          "translation": "车流在这条车道上。",
+          "wordIds": ["word-traffic", "word-lane"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：车流在这条车道上。"
+        },
+        {
+          "id": "city-movement-traffic-lane-other",
+          "english": "Traffic is at the crossing.",
+          "translation": "车流在人行横道处。",
+          "wordIds": ["word-traffic", "word-crossing"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“车流在这条车道上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-crossing-signal",
+      "kind": "recognize",
+      "title": "读红色过街信号",
+      "prompt": "这张独立过街图明确显示红色信号，并要求等候。选给定的信号信息。",
+      "requiresWordIds": ["word-signal", "word-crossing", "word-red", "word-green"],
+      "speaker": "模拟资料卡",
+      "line": "Wait at the crossing. The signal is red.",
+      "lineTranslation": "在人行横道前等候，信号是红色的。",
+      "options": [
+        {
+          "id": "city-movement-crossing-signal-match",
+          "english": "The signal at the crossing is red.",
+          "translation": "人行横道处的信号是红色的。",
+          "wordIds": ["word-signal", "word-crossing", "word-red"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：人行横道处的信号是红色的。"
+        },
+        {
+          "id": "city-movement-crossing-signal-other",
+          "english": "The signal at the crossing is green.",
+          "translation": "人行横道处的信号是绿色的。",
+          "wordIds": ["word-signal", "word-crossing", "word-green"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“人行横道处的信号是红色的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-order-wait",
+      "kind": "order",
+      "title": "拼出过街处等候的提示",
+      "prompt": "沿用本页明确红灯的独立示例，不安排穿过车道。",
+      "requiresWordIds": ["word-please", "word-wait", "word-crossing"],
+      "tokens": ["Please", "wait", "at the crossing"],
+      "options": [
+        {
+          "id": "city-movement-order-wait-sentence",
+          "english": "Please wait at the crossing.",
+          "translation": "请在人行横道前等候。",
+          "wordIds": ["word-please", "word-wait", "word-crossing"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：请在人行横道前等候。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-choose-position",
+      "kind": "choice",
+      "title": "选择站点内的等候方式",
+      "prompt": "现在回到站点的标示等候区：模拟资料明确有空座位，也有可站立的区域；两种都允许。选本次想练的方式。",
+      "requiresWordIds": ["word-want", "word-sit", "word-here", "word-stand"],
+      "speaker": "站点工作人员",
+      "line": "You can sit in a marked seat or stand in the waiting area.",
+      "lineTranslation": "你可以在标示座位坐下，或在等候区站立。",
+      "clarification": {
+        "english": "Can I wait here?",
+        "translation": "我可以在这里等候吗？",
+        "reply": "Yes. This is the marked waiting area.",
+        "replyTranslation": "可以，这里是标示的等候区。"
+      },
+      "options": [
+        {
+          "id": "city-movement-choose-position-sit",
+          "english": "I want to sit here.",
+          "translation": "我想坐在这里。",
+          "wordIds": ["word-want", "word-sit", "word-here"],
+          "acceptable": true,
+          "feedback": "你选择了“坐下”，后续按这个真实选择表达。",
+          "effects": {
+            "position": "sit"
+          }
+        },
+        {
+          "id": "city-movement-choose-position-stand",
+          "english": "I want to stand here.",
+          "translation": "我想站在这里。",
+          "wordIds": ["word-want", "word-stand", "word-here"],
+          "acceptable": true,
+          "feedback": "你选择了“站立”，后续按这个真实选择表达。",
+          "effects": {
+            "position": "stand"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-express-position",
+      "kind": "express",
+      "title": "按实际选择请求坐下或站立",
+      "prompt": "请向站点工作人员请求刚才选的等候方式；这里与先前过街图是不同场景。",
+      "requiresWordIds": ["word-can", "word-sit", "word-here", "word-please", "word-stand"],
+      "speaker": "站点工作人员",
+      "cases": [
+        {
+          "when": {
+            "position": "sit"
+          },
+          "prompt": "你实际选择在等候区坐下。请礼貌询问许可。",
+          "line": "How would you like to wait?",
+          "lineTranslation": "你想怎样等候？",
+          "options": [
+            {
+              "id": "city-movement-express-position-sit",
+              "english": "Can I sit here, please?",
+              "translation": "请问我可以坐在这里吗？",
+              "wordIds": ["word-can", "word-sit", "word-here", "word-please"],
+              "acceptable": true,
+              "feedback": "工作人员明确模拟回复：“Yes. You can sit here in the marked seat.”——可以，你可以在标示座位坐下。本次只确认这个站点区域的等候许可。",
+              "accepted": [
+                "May I sit here, please?",
+                "Could I sit here, please?",
+                "I'd like to sit here, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "position": "stand"
+          },
+          "prompt": "你实际选择在等候区站立。请礼貌询问许可。",
+          "line": "How would you like to wait?",
+          "lineTranslation": "你想怎样等候？",
+          "options": [
+            {
+              "id": "city-movement-express-position-stand",
+              "english": "Can I stand here, please?",
+              "translation": "请问我可以站在这里吗？",
+              "wordIds": ["word-can", "word-stand", "word-here", "word-please"],
+              "acceptable": true,
+              "feedback": "工作人员明确模拟回复：“Yes. You can stand here in the marked waiting area.”——可以，你可以在标示等候区站立。本次只确认这个站点区域的等候许可。",
+              "accepted": [
+                "May I stand here, please?",
+                "Could I stand here, please?",
+                "I'd like to stand here, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-movement-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "position": "sit"
+          },
+          "prompt": "你区分了 ride / drive 的乘客与司机身份，读了坐站提示、车辆移动、速度、车道和独立红色过街信号。本次实际请求在站点等候区坐下，得到明确许可；没有请求过街或驾驶。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-movement-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-movement-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "position": "stand"
+          },
+          "prompt": "你区分了 ride / drive 的乘客与司机身份，读了坐站提示、车辆移动、速度、车道和独立红色过街信号。本次实际请求在站点等候区站立，得到明确许可；没有请求过街或驾驶。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-movement-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-movement-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构交通卡上区分乘客与司机动作、坐和站、车道及红色过街信号，最后请求在标示等候区坐下或站立。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 65,
+    "theme": "travel"
+  }
+}

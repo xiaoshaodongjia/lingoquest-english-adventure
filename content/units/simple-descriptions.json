@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-simple-descriptions",
+  "type": "teaching",
+  "title": "读游客评价卡，说品质和难易",
+  "description": "在虚构游客评价卡上区分 good/bad/great/excellent 等评价，再选自己的地图评价与简单或困难的路线描述；每次保持具体评价程度。",
+  "contextDefaults": { "rating": null, "route": null },
+  "words": [
+    {
+      "id": "word-good",
+      "english": "good",
+      "translation": "好的；不错的",
+      "example": "This map is good. It is a good map. The map is good.",
+      "exampleTranslation": "这张地图不错。这是本课虚构游客的评价。 它是一张不错的地图。 这张地图不错。"
+    },
+    {
+      "id": "word-bad",
+      "english": "bad",
+      "translation": "坏的；差的",
+      "example": "That map is bad.",
+      "exampleTranslation": "那张地图很差。这是本课给定的另一张评价卡。"
+    },
+    {
+      "id": "word-great",
+      "english": "great",
+      "translation": "很棒的；很好的",
+      "example": "The garden is great.",
+      "exampleTranslation": "花园很棒。great 在这里是较强的赞许。"
+    },
+    {
+      "id": "word-excellent",
+      "english": "excellent",
+      "translation": "优秀的；极好的",
+      "example": "The guide is excellent. This map is excellent. It is an excellent map. The map is excellent.",
+      "exampleTranslation": "这份导览指南非常出色。guide 在本课仍指纸质导览指南。 这张地图非常出色。 它是一张非常出色的地图。 这张地图非常出色。"
+    },
+    {
+      "id": "word-wonderful",
+      "english": "wonderful",
+      "translation": "美好的；令人赞叹的",
+      "example": "The garden is wonderful.",
+      "exampleTranslation": "花园令人赞叹。这是人物的主观评价。"
+    },
+    {
+      "id": "word-important",
+      "english": "important",
+      "translation": "重要的",
+      "example": "The entrance information is important.",
+      "exampleTranslation": "入口信息很重要。它会影响本课会合安排。"
+    },
+    {
+      "id": "word-special",
+      "english": "special",
+      "translation": "特别的；特殊的",
+      "example": "This is a special ticket.",
+      "exampleTranslation": "这是一张特别的票。本课模拟票附带花园参观。"
+    },
+    {
+      "id": "word-normal",
+      "english": "normal",
+      "translation": "正常的；通常的；普通的",
+      "example": "That is a normal ticket.",
+      "exampleTranslation": "那是一张普通票。本课模拟普通票只用于馆内参观。"
+    },
+    {
+      "id": "word-simple",
+      "english": "simple",
+      "translation": "简单的；简明的",
+      "example": "This route is simple. It is a simple route. The route is simple.",
+      "exampleTranslation": "这条路线很简单。本课路线 A 只有一个转弯。 它是一条简单的路线。 这条路线很简单。"
+    },
+    {
+      "id": "word-difficult",
+      "english": "difficult",
+      "translation": "困难的；难的",
+      "example": "That route is difficult. This route is difficult. It is a difficult route. The route is difficult.",
+      "exampleTranslation": "那条路线很难。本课路线 B 有许多复杂转弯。 这条路线很困难。 它是一条困难的路线。 这条路线很困难。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "This map is good. That map is bad.",
+      "exampleTranslation": "这张地图不错。那张地图很差。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "The garden is great. The guide is excellent.",
+      "exampleTranslation": "花园很棒。导览指南非常出色。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The garden is great. The guide is excellent.",
+      "exampleTranslation": "花园很棒。导览指南非常出色。"
+    },
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The garden is wonderful. The entrance information is important.",
+      "exampleTranslation": "花园令人赞叹。入口信息很重要。"
+    },
+    {
+      "id": "word-information",
+      "english": "information",
+      "translation": "信息",
+      "example": "The garden is wonderful. The entrance information is important.",
+      "exampleTranslation": "花园令人赞叹。入口信息很重要。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "That is a normal ticket.",
+      "exampleTranslation": "那是一张普通票。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "simple-descriptions-group-set-1",
+      "title": "先读地图和导览评价",
+      "wordIds": ["word-good", "word-bad", "word-great", "word-excellent", "word-wonderful", "word-important"]
+    },
+    {
+      "id": "simple-descriptions-group-set-2",
+      "title": "景物、重要信息和票种",
+      "wordIds": ["word-special", "word-normal", "word-simple", "word-difficult", "word-map", "word-guide"]
+    },
+    {
+      "id": "simple-descriptions-group-set-3",
+      "title": "路线难易与主观评价",
+      "wordIds": ["word-garden", "word-entrance", "word-information", "word-ticket"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "rating",
+      "title": "选自己的地图评价",
+      "values": { "good": "评价地图不错", "excellent": "评价地图非常出色" }
+    },
+    {
+      "key": "route",
+      "title": "选描述哪条路线",
+      "values": { "simple": "描述简单路线 A", "difficult": "描述困难路线 B" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-simple-descriptions-teach-set-1",
+      "kind": "teach",
+      "title": "先读地图和导览评价",
+      "prompt": "本课评价卡由虚构游客填写：good 是不错，bad 是差，great 是很棒，excellent 是优秀或极好。后面表达变体保留选定的评价程度。",
+      "requiresWordIds": [],
+      "groupId": "simple-descriptions-group-set-1"
+    },
+    {
+      "id": "unit-simple-descriptions-teach-set-2",
+      "kind": "teach",
+      "title": "景物、重要信息和票种",
+      "prompt": "wonderful 赞叹景物，important 表示入口信息会影响本课会合。模拟 special ticket 附带花园参观，normal ticket 只参观馆内；这不是一般票务规则。",
+      "requiresWordIds": [],
+      "groupId": "simple-descriptions-group-set-2"
+    },
+    {
+      "id": "unit-simple-descriptions-teach-set-3",
+      "kind": "teach",
+      "title": "路线难易与主观评价",
+      "prompt": "模拟路线 A 转弯少、simple；路线 B 转弯复杂、difficult。你可以选择描述哪条路线，并给地图选一个主观评价。无需把所有正面词视为同一程度。",
+      "requiresWordIds": [],
+      "groupId": "simple-descriptions-group-set-3"
+    },
+    {
+      "id": "unit-simple-descriptions-recognize-good-bad",
+      "kind": "recognize",
+      "title": "分清两张地图评价",
+      "prompt": "近处图评价不错，远处图评价很差。",
+      "requiresWordIds": ["word-good", "word-bad", "word-map"],
+      "speaker": "情境卡",
+      "line": "This map is good. That map is bad.",
+      "lineTranslation": "这张地图不错。那张地图很差。",
+      "options": [
+        {
+          "id": "simple-descriptions-recognize-good-bad-right",
+          "english": "This map is good. That map is bad.",
+          "translation": "这张地图不错。那张地图很差。",
+          "wordIds": ["word-good", "word-bad", "word-map"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "simple-descriptions-recognize-good-bad-other",
+          "english": "This map is bad. That map is good.",
+          "translation": "这张地图很差。那张地图不错。",
+          "wordIds": ["word-bad", "word-good", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-recognize-great-excellent",
+      "kind": "recognize",
+      "title": "读景物和纸质指南评价",
+      "prompt": "卡上花园很棒，纸质导览指南非常出色。",
+      "requiresWordIds": ["word-great", "word-excellent", "word-garden", "word-guide", "word-bad"],
+      "speaker": "情境卡",
+      "line": "The garden is great. The guide is excellent.",
+      "lineTranslation": "花园很棒。导览指南非常出色。",
+      "options": [
+        {
+          "id": "simple-descriptions-recognize-great-excellent-right",
+          "english": "The garden is great. The guide is excellent.",
+          "translation": "花园很棒。导览指南非常出色。",
+          "wordIds": ["word-great", "word-excellent", "word-garden", "word-guide"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "simple-descriptions-recognize-great-excellent-other",
+          "english": "The guide is bad.",
+          "translation": "导览指南很差。",
+          "wordIds": ["word-guide", "word-bad"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-recognize-wonderful-important",
+      "kind": "recognize",
+      "title": "赞叹景物和强调信息重要",
+      "prompt": "游客赞叹花园，入口信息对会合安排很重要。",
+      "requiresWordIds": [
+        "word-wonderful",
+        "word-important",
+        "word-garden",
+        "word-entrance",
+        "word-information",
+        "word-normal",
+        "word-ticket"
+      ],
+      "speaker": "情境卡",
+      "line": "The garden is wonderful. The entrance information is important.",
+      "lineTranslation": "花园令人赞叹。入口信息很重要。",
+      "options": [
+        {
+          "id": "simple-descriptions-recognize-wonderful-important-right",
+          "english": "The garden is wonderful. The entrance information is important.",
+          "translation": "花园令人赞叹。入口信息很重要。",
+          "wordIds": ["word-wonderful", "word-important", "word-garden", "word-entrance", "word-information"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "simple-descriptions-recognize-wonderful-important-other",
+          "english": "That is a normal ticket.",
+          "translation": "那是一张普通票。",
+          "wordIds": ["word-normal", "word-ticket"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-recognize-special-normal",
+      "kind": "recognize",
+      "title": "读本课两种模拟票",
+      "prompt": "近处票附带花园参观，远处票是本课普通馆内票。",
+      "requiresWordIds": ["word-special", "word-normal", "word-ticket"],
+      "speaker": "情境卡",
+      "line": "This is a special ticket. That is a normal ticket.",
+      "lineTranslation": "这是一张特别票。那是一张普通票。",
+      "options": [
+        {
+          "id": "simple-descriptions-recognize-special-normal-right",
+          "english": "This is a special ticket. That is a normal ticket.",
+          "translation": "这是一张特别票。那是一张普通票。",
+          "wordIds": ["word-special", "word-normal", "word-ticket"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "simple-descriptions-recognize-special-normal-other",
+          "english": "This is a normal ticket. That is a special ticket.",
+          "translation": "这是一张普通票。那是一张特别票。",
+          "wordIds": ["word-normal", "word-special", "word-ticket"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-recognize-simple-difficult",
+      "kind": "recognize",
+      "title": "按路线卡分清难易",
+      "prompt": "路线 A 很简单，路线 B 很困难；只匹配这页给定评价。",
+      "requiresWordIds": ["word-simple", "word-difficult"],
+      "speaker": "情境卡",
+      "line": "This route is simple. That route is difficult.",
+      "lineTranslation": "这条路线很简单。那条路线很困难。",
+      "options": [
+        {
+          "id": "simple-descriptions-recognize-simple-difficult-right",
+          "english": "This route is simple. That route is difficult.",
+          "translation": "这条路线很简单。那条路线很困难。",
+          "wordIds": ["word-simple", "word-difficult"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "simple-descriptions-recognize-simple-difficult-other",
+          "english": "This route is difficult. That route is simple.",
+          "translation": "这条路线很困难。那条路线很简单。",
+          "wordIds": ["word-difficult", "word-simple"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-order-important",
+      "kind": "order",
+      "title": "拼出入口信息很重要",
+      "prompt": "保留“重要”这个评价。",
+      "requiresWordIds": ["word-entrance", "word-information", "word-important"],
+      "speaker": "你",
+      "tokens": ["The", "entrance", "information", "is", "important."],
+      "options": [
+        {
+          "id": "simple-descriptions-order-important-right",
+          "english": "The entrance information is important.",
+          "translation": "入口信息很重要。",
+          "wordIds": ["word-entrance", "word-information", "word-important"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-choose-rating",
+      "kind": "choice",
+      "title": "选自己的地图评价",
+      "prompt": "你扮演另一位游客，可以评价为不错，或评价为非常出色。",
+      "requiresWordIds": ["word-map", "word-good", "word-excellent"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "simple-descriptions-choose-rating-good",
+          "english": "This map is good.",
+          "translation": "这张地图不错。",
+          "wordIds": ["word-map", "word-good"],
+          "acceptable": true,
+          "feedback": "你选择了评价地图不错，后面会沿用这个选择。",
+          "effects": { "rating": "good" }
+        },
+        {
+          "id": "simple-descriptions-choose-rating-excellent",
+          "english": "This map is excellent.",
+          "translation": "这张地图非常出色。",
+          "wordIds": ["word-map", "word-excellent"],
+          "acceptable": true,
+          "feedback": "你选择了评价地图非常出色，后面会沿用这个选择。",
+          "effects": { "rating": "excellent" }
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-express-rating",
+      "kind": "express",
+      "title": "把评价程度说准确",
+      "prompt": "保持刚选的 good 或 excellent，不换成不同程度的评价。",
+      "requiresWordIds": ["word-map", "word-good", "word-excellent"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "rating": "good" },
+          "options": [
+            {
+              "id": "simple-descriptions-rating-good",
+              "english": "This map is good.",
+              "translation": "这张地图不错。",
+              "wordIds": ["word-map", "word-good"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["This map is good.", "It is a good map.", "The map is good."]
+            }
+          ]
+        },
+        {
+          "when": { "rating": "excellent" },
+          "options": [
+            {
+              "id": "simple-descriptions-rating-excellent",
+              "english": "This map is excellent.",
+              "translation": "这张地图非常出色。",
+              "wordIds": ["word-map", "word-excellent"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["This map is excellent.", "It is an excellent map.", "The map is excellent."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-choose-route",
+      "kind": "choice",
+      "title": "选描述哪条路线",
+      "prompt": "路线 A 简单，路线 B 困难；按你选的卡描述。",
+      "requiresWordIds": ["word-simple", "word-difficult"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "simple-descriptions-choose-route-simple",
+          "english": "This route is simple.",
+          "translation": "这条路线很简单。",
+          "wordIds": ["word-simple"],
+          "acceptable": true,
+          "feedback": "你选择了描述简单路线 A，后面会沿用这个选择。",
+          "effects": { "route": "simple" }
+        },
+        {
+          "id": "simple-descriptions-choose-route-difficult",
+          "english": "This route is difficult.",
+          "translation": "这条路线很困难。",
+          "wordIds": ["word-difficult"],
+          "acceptable": true,
+          "feedback": "你选择了描述困难路线 B，后面会沿用这个选择。",
+          "effects": { "route": "difficult" }
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-express-route",
+      "kind": "express",
+      "title": "描述所选路线难易",
+      "prompt": "保留路线卡给出的难易，不说已经走完。",
+      "requiresWordIds": ["word-simple", "word-difficult"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "route": "simple" },
+          "options": [
+            {
+              "id": "simple-descriptions-route-simple",
+              "english": "This route is simple.",
+              "translation": "这条路线很简单。",
+              "wordIds": ["word-simple"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["This route is simple.", "It is a simple route.", "The route is simple."]
+            }
+          ]
+        },
+        {
+          "when": { "route": "difficult" },
+          "options": [
+            {
+              "id": "simple-descriptions-route-difficult",
+              "english": "This route is difficult.",
+              "translation": "这条路线很困难。",
+              "wordIds": ["word-difficult"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["This route is difficult.", "It is a difficult route.", "The route is difficult."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-simple-descriptions-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "rating": "good", "route": "simple" },
+          "prompt": "这次你评价地图不错，并描述路线 A 很简单。这是对给定资料的描述，没有声称已完成路线。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "simple-descriptions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "simple-descriptions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "rating": "good", "route": "difficult" },
+          "prompt": "这次你评价地图不错，并描述路线 B 很困难。这是对给定资料的描述，没有声称已完成路线。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "simple-descriptions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "simple-descriptions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "rating": "excellent", "route": "simple" },
+          "prompt": "这次你评价地图非常出色，并描述路线 A 很简单。这是对给定资料的描述，没有声称已完成路线。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "simple-descriptions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "simple-descriptions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "rating": "excellent", "route": "difficult" },
+          "prompt": "这次你评价地图非常出色，并描述路线 B 很困难。这是对给定资料的描述，没有声称已完成路线。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "simple-descriptions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "simple-descriptions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构游客评价卡上区分 good/bad/great/excellent 等评价，再选自己的地图评价与简单或困难的路线描述；每次保持具体评价程度。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 48,
+    "theme": "description"
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-describe-and-choose-day",
+  "type": "application",
+  "title": "选旅馆用品和房间，再说道路偏好",
+  "description": "读模拟旅馆样品与两条道路卡，选柔软或厚毛巾、短宽或长窄道路、明亮或较暗的安静房间；最终请求与偏好保留三项选择。",
+  "contextDefaults": { "towel": null, "road": null, "room": null },
+  "words": [
+    {
+      "id": "word-good",
+      "english": "good",
+      "translation": "好的；不错的",
+      "example": "The map is good. The guide is excellent.",
+      "exampleTranslation": "地图不错。导览指南非常出色。"
+    },
+    {
+      "id": "word-bad",
+      "english": "bad",
+      "translation": "坏的；差的",
+      "example": "That map is bad.",
+      "exampleTranslation": "本课虚构评价卡上另一张模糊地图评价很差。"
+    },
+    {
+      "id": "word-great",
+      "english": "great",
+      "translation": "很棒的；很好的",
+      "example": "The view from the room is great.",
+      "exampleTranslation": "本课虚构评价卡说房间外景色很棒。"
+    },
+    {
+      "id": "word-excellent",
+      "english": "excellent",
+      "translation": "优秀的；极好的",
+      "example": "The map is good. The guide is excellent.",
+      "exampleTranslation": "地图不错。导览指南非常出色。"
+    },
+    {
+      "id": "word-important",
+      "english": "important",
+      "translation": "重要的",
+      "example": "The room information is important.",
+      "exampleTranslation": "本课房间特征信息很重要。"
+    },
+    {
+      "id": "word-special",
+      "english": "special",
+      "translation": "特别的；特殊的",
+      "example": "This is a special ticket.",
+      "exampleTranslation": "本课复习票卡：特别票附带花园参观。"
+    },
+    {
+      "id": "word-normal",
+      "english": "normal",
+      "translation": "正常的；通常的；普通的",
+      "example": "That is a normal ticket.",
+      "exampleTranslation": "本课复习票卡：普通票只参观馆内。"
+    },
+    {
+      "id": "word-simple",
+      "english": "simple",
+      "translation": "简单的；简明的",
+      "example": "This route is simple.",
+      "exampleTranslation": "本课短宽道路的路线卡很简单。"
+    },
+    {
+      "id": "word-difficult",
+      "english": "difficult",
+      "translation": "困难的；难的",
+      "example": "That route is difficult.",
+      "exampleTranslation": "本课长窄道路的路线卡转弯复杂。"
+    },
+    {
+      "id": "word-easy",
+      "english": "easy",
+      "translation": "容易的；轻松的",
+      "example": "This walk is easy.",
+      "exampleTranslation": "本课短宽道路的步行卡写轻松。"
+    },
+    {
+      "id": "word-hard",
+      "english": "hard",
+      "translation": "困难的；坚硬的",
+      "example": "That walk is hard.",
+      "exampleTranslation": "本课长窄道路的步行卡写困难。"
+    },
+    {
+      "id": "word-soft",
+      "english": "soft",
+      "translation": "柔软的；轻柔的",
+      "example": "I would like the soft towel.",
+      "exampleTranslation": "我想要那条柔软毛巾。"
+    },
+    {
+      "id": "word-quiet",
+      "english": "quiet",
+      "translation": "安静的",
+      "example": "I would like a quiet room.",
+      "exampleTranslation": "我想要一个安静的房间。"
+    },
+    {
+      "id": "word-bright",
+      "english": "bright",
+      "translation": "明亮的；鲜亮的",
+      "example": "I would like the bright, quiet room.",
+      "exampleTranslation": "我想要那个明亮的安静房间。"
+    },
+    {
+      "id": "word-dark",
+      "english": "dark",
+      "translation": "黑暗的；暗的",
+      "example": "I would like the dark, quiet room.",
+      "exampleTranslation": "我想要那个较暗的安静房间。"
+    },
+    {
+      "id": "word-long",
+      "english": "long",
+      "translation": "长的",
+      "example": "The road is long and narrow.",
+      "exampleTranslation": "道路长而窄。"
+    },
+    {
+      "id": "word-short",
+      "english": "short",
+      "translation": "短的；矮的",
+      "example": "The road is short and wide.",
+      "exampleTranslation": "道路短而宽。"
+    },
+    {
+      "id": "word-wide",
+      "english": "wide",
+      "translation": "宽的",
+      "example": "The road is short and wide.",
+      "exampleTranslation": "道路短而宽。"
+    },
+    {
+      "id": "word-narrow",
+      "english": "narrow",
+      "translation": "窄的；狭窄的",
+      "example": "The road is long and narrow.",
+      "exampleTranslation": "道路长而窄。"
+    },
+    {
+      "id": "word-thick",
+      "english": "thick",
+      "translation": "厚的；粗的",
+      "example": "I would like the thick towel.",
+      "exampleTranslation": "我想要那条厚毛巾。"
+    },
+    {
+      "id": "word-towel",
+      "english": "towel",
+      "translation": "毛巾",
+      "example": "I would like the soft towel.",
+      "exampleTranslation": "我想要那条柔软毛巾。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "I would like the bright, quiet room.",
+      "exampleTranslation": "我想要那个明亮的安静房间。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "The road is short and wide.",
+      "exampleTranslation": "道路短而宽。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map is good. The guide is excellent.",
+      "exampleTranslation": "地图不错。导览指南非常出色。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "The map is good. The guide is excellent.",
+      "exampleTranslation": "地图不错。导览指南非常出色。"
+    },
+    {
+      "id": "word-prefer",
+      "english": "prefer",
+      "translation": "更喜欢；更想要",
+      "example": "I would like the soft towel and the bright, quiet room. I prefer the short, wide road. Could I have the soft towel and the bright, quiet room, please? I would rather take the short, wide road. I would like the bright, quiet room and the soft towel, please. The short, wide road is my preference. I would like the soft towel and the dark, quiet room. I prefer the short, wide road. Could I have the soft towel and the dark, quiet room, please? I would rather take the short, wide road. I would like the dark, quiet room and the soft towel, please. The short, wide road is my preference. I would like the soft towel and the bright, quiet room. I prefer the long, narrow road. Could I have the soft towel and the bright, quiet room, please? I would rather take the long, narrow road. I would like the bright, quiet room and the soft towel, please. The long, narrow road is my preference. I would like the soft towel and the dark, quiet room. I prefer the long, narrow road. Could I have the soft towel and the dark, quiet room, please? I would rather take the long, narrow road. I would like the dark, quiet room and the soft towel, please. The long, narrow road is my preference. I would like the thick towel and the bright, quiet room. I prefer the short, wide road. Could I have the thick towel and the bright, quiet room, please? I would rather take the short, wide road. I would like the bright, quiet room and the thick towel, please. The short, wide road is my preference. I would like the thick towel and the dark, quiet room. I prefer the short, wide road. Could I have the thick towel and the dark, quiet room, please? I would rather take the short, wide road. I would like the dark, quiet room and the thick towel, please. The short, wide road is my preference. I would like the thick towel and the bright, quiet room. I prefer the long, narrow road. Could I have the thick towel and the bright, quiet room, please? I would rather take the long, narrow road. I would like the bright, quiet room and the thick towel, please. The long, narrow road is my preference. I would like the thick towel and the dark, quiet room. I prefer the long, narrow road. Could I have the thick towel and the dark, quiet room, please? I would rather take the long, narrow road. I would like the dark, quiet room and the thick towel, please. The long, narrow road is my preference.",
+      "exampleTranslation": "我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。 我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。 我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。 我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。 我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。 我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。 我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。 我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。 我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。 我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。 我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。 我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。 我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。 我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。 我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。 我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。 我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。 我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。 我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。 我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。 我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。 我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。 我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。 我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "describe-and-choose-day-group-set-1",
+      "title": "读地图和模拟样品评价",
+      "wordIds": [
+        "word-good",
+        "word-bad",
+        "word-great",
+        "word-excellent",
+        "word-important",
+        "word-special",
+        "word-normal"
+      ]
+    },
+    {
+      "id": "describe-and-choose-day-group-set-2",
+      "title": "读毛巾与安静房间样品",
+      "wordIds": [
+        "word-simple",
+        "word-difficult",
+        "word-easy",
+        "word-hard",
+        "word-soft",
+        "word-quiet",
+        "word-bright"
+      ]
+    },
+    {
+      "id": "describe-and-choose-day-group-set-3",
+      "title": "读两条开放道路",
+      "wordIds": [
+        "word-dark",
+        "word-long",
+        "word-short",
+        "word-wide",
+        "word-narrow",
+        "word-thick",
+        "word-towel"
+      ]
+    },
+    {
+      "id": "describe-and-choose-day-group-set-4",
+      "title": "准备把用品、房间和道路一起说",
+      "wordIds": ["word-room", "word-road", "word-map", "word-guide", "word-prefer"]
+    }
+  ],
+  "resultFields": [
+    { "key": "towel", "title": "选毛巾样品", "values": { "soft": "请求柔软毛巾", "thick": "请求厚毛巾" } },
+    {
+      "key": "road",
+      "title": "选道路偏好",
+      "values": { "short": "偏好短宽道路 A", "long": "偏好长窄道路 B" }
+    },
+    {
+      "key": "room",
+      "title": "选安静房间的光线",
+      "values": { "bright": "请求明亮的安静房间", "dark": "请求较暗的安静房间" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-describe-and-choose-day-teach-set-1",
+      "kind": "teach",
+      "title": "读地图和模拟样品评价",
+      "prompt": "纸质指南评价 excellent，地图评价 good。special/normal 在这里继续按本课模拟票种理解，不作为一般旅馆或票务政策。",
+      "requiresWordIds": [],
+      "groupId": "describe-and-choose-day-group-set-1"
+    },
+    {
+      "id": "unit-describe-and-choose-day-teach-set-2",
+      "kind": "teach",
+      "title": "读毛巾与安静房间样品",
+      "prompt": "本课两条毛巾分别标“柔软”和“厚”；两间样品房都安静，一间明亮、一间较暗。描述来自本课样品卡，后面仅提出请求。",
+      "requiresWordIds": [],
+      "groupId": "describe-and-choose-day-group-set-2"
+    },
+    {
+      "id": "unit-describe-and-choose-day-teach-set-3",
+      "kind": "teach",
+      "title": "读两条开放道路",
+      "prompt": "道路 A 短且宽，道路 B 长且窄；两者都开放。最后表达不将长短、宽窄或房间亮暗放宽成不等价的形容。",
+      "requiresWordIds": [],
+      "groupId": "describe-and-choose-day-group-set-3"
+    },
+    {
+      "id": "unit-describe-and-choose-day-teach-set-4",
+      "kind": "teach",
+      "title": "准备把用品、房间和道路一起说",
+      "prompt": "三项选择都完成后，再说毛巾请求、房间请求和道路偏好；本课没有真实分房、给毛巾或走完道路的回复。",
+      "requiresWordIds": [],
+      "groupId": "describe-and-choose-day-group-set-4"
+    },
+    {
+      "id": "unit-describe-and-choose-day-recognize-quality",
+      "kind": "recognize",
+      "title": "复习地图和纸质指南品质",
+      "prompt": "卡上地图不错，导览指南非常出色；保留两种程度。",
+      "requiresWordIds": ["word-map", "word-good", "word-guide", "word-excellent", "word-bad"],
+      "speaker": "情境卡",
+      "line": "The map is good. The guide is excellent.",
+      "lineTranslation": "地图不错。导览指南非常出色。",
+      "options": [
+        {
+          "id": "describe-and-choose-day-recognize-quality-right",
+          "english": "The map is good. The guide is excellent.",
+          "translation": "地图不错。导览指南非常出色。",
+          "wordIds": ["word-map", "word-good", "word-guide", "word-excellent"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "describe-and-choose-day-recognize-quality-other",
+          "english": "The map is bad.",
+          "translation": "地图很差。",
+          "wordIds": ["word-map", "word-bad"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-describe-and-choose-day-recognize-road",
+      "kind": "recognize",
+      "title": "读道路 A 的两个尺寸",
+      "prompt": "道路 A 短而宽。",
+      "requiresWordIds": ["word-road", "word-short", "word-wide", "word-long", "word-narrow"],
+      "speaker": "情境卡",
+      "line": "The road is short and wide.",
+      "lineTranslation": "道路短而宽。",
+      "options": [
+        {
+          "id": "describe-and-choose-day-recognize-road-right",
+          "english": "The road is short and wide.",
+          "translation": "道路短而宽。",
+          "wordIds": ["word-road", "word-short", "word-wide"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "describe-and-choose-day-recognize-road-other",
+          "english": "The road is long and narrow.",
+          "translation": "道路长而窄。",
+          "wordIds": ["word-road", "word-long", "word-narrow"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-describe-and-choose-day-choose-towel",
+      "kind": "choice",
+      "title": "选毛巾样品",
+      "prompt": "可以请求标为柔软的样品或标为厚的样品；后面沿用你选的样品。",
+      "requiresWordIds": ["word-soft", "word-towel", "word-thick"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "describe-and-choose-day-choose-towel-soft",
+          "english": "I would like the soft towel.",
+          "translation": "我想要那条柔软毛巾。",
+          "wordIds": ["word-soft", "word-towel"],
+          "acceptable": true,
+          "feedback": "你选择了请求柔软毛巾，后面会沿用这个选择。",
+          "effects": { "towel": "soft" }
+        },
+        {
+          "id": "describe-and-choose-day-choose-towel-thick",
+          "english": "I would like the thick towel.",
+          "translation": "我想要那条厚毛巾。",
+          "wordIds": ["word-thick", "word-towel"],
+          "acceptable": true,
+          "feedback": "你选择了请求厚毛巾，后面会沿用这个选择。",
+          "effects": { "towel": "thick" }
+        }
+      ]
+    },
+    {
+      "id": "unit-describe-and-choose-day-choose-road",
+      "kind": "choice",
+      "title": "选道路偏好",
+      "prompt": "两条模拟道路都开放，偏好短宽 A 或长窄 B。",
+      "requiresWordIds": ["word-prefer", "word-short", "word-wide", "word-road", "word-long", "word-narrow"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "describe-and-choose-day-choose-road-short",
+          "english": "I prefer the short, wide road.",
+          "translation": "我更喜欢那条短而宽的路。",
+          "wordIds": ["word-prefer", "word-short", "word-wide", "word-road"],
+          "acceptable": true,
+          "feedback": "你选择了偏好短宽道路 A，后面会沿用这个选择。",
+          "effects": { "road": "short" }
+        },
+        {
+          "id": "describe-and-choose-day-choose-road-long",
+          "english": "I prefer the long, narrow road.",
+          "translation": "我更喜欢那条长而窄的路。",
+          "wordIds": ["word-prefer", "word-long", "word-narrow", "word-road"],
+          "acceptable": true,
+          "feedback": "你选择了偏好长窄道路 B，后面会沿用这个选择。",
+          "effects": { "road": "long" }
+        }
+      ]
+    },
+    {
+      "id": "unit-describe-and-choose-day-choose-room",
+      "kind": "choice",
+      "title": "选安静房间的光线",
+      "prompt": "两间样品房均安静；你可请求明亮房或较暗房。",
+      "requiresWordIds": ["word-bright", "word-quiet", "word-room", "word-dark"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "describe-and-choose-day-choose-room-bright",
+          "english": "I would like the bright, quiet room.",
+          "translation": "我想要那个明亮的安静房间。",
+          "wordIds": ["word-bright", "word-quiet", "word-room"],
+          "acceptable": true,
+          "feedback": "你选择了请求明亮的安静房间，后面会沿用这个选择。",
+          "effects": { "room": "bright" }
+        },
+        {
+          "id": "describe-and-choose-day-choose-room-dark",
+          "english": "I would like the dark, quiet room.",
+          "translation": "我想要那个较暗的安静房间。",
+          "wordIds": ["word-dark", "word-quiet", "word-room"],
+          "acceptable": true,
+          "feedback": "你选择了请求较暗的安静房间，后面会沿用这个选择。",
+          "effects": { "room": "dark" }
+        }
+      ]
+    },
+    {
+      "id": "unit-describe-and-choose-day-order-quiet",
+      "kind": "order",
+      "title": "复习安静房间的请求句型",
+      "prompt": "固定句型复习，不覆盖已选的亮暗特征。",
+      "requiresWordIds": ["word-quiet", "word-room"],
+      "speaker": "你",
+      "tokens": ["I", "would", "like", "a", "quiet", "room."],
+      "options": [
+        {
+          "id": "describe-and-choose-day-order-quiet-right",
+          "english": "I would like a quiet room.",
+          "translation": "我想要一个安静的房间。",
+          "wordIds": ["word-quiet", "word-room"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-describe-and-choose-day-express-final",
+      "kind": "express",
+      "title": "把实际样品请求和道路偏好合起来",
+      "prompt": "保持选定毛巾、房间亮暗与安静特征、道路长短和宽窄。",
+      "requiresWordIds": [
+        "word-soft",
+        "word-towel",
+        "word-bright",
+        "word-quiet",
+        "word-room",
+        "word-prefer",
+        "word-short",
+        "word-wide",
+        "word-road",
+        "word-dark",
+        "word-long",
+        "word-narrow",
+        "word-thick"
+      ],
+      "speaker": "前台工作人员",
+      "cases": [
+        {
+          "when": { "towel": "soft", "road": "short", "room": "bright" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-soft-short-bright",
+              "english": "I would like the soft towel and the bright, quiet room. I prefer the short, wide road.",
+              "translation": "我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。",
+              "wordIds": [
+                "word-soft",
+                "word-towel",
+                "word-bright",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-short",
+                "word-wide",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the soft towel and the bright, quiet room. I prefer the short, wide road.",
+                "Could I have the soft towel and the bright, quiet room, please? I would rather take the short, wide road.",
+                "I would like the bright, quiet room and the soft towel, please. The short, wide road is my preference."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "soft", "road": "short", "room": "dark" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-soft-short-dark",
+              "english": "I would like the soft towel and the dark, quiet room. I prefer the short, wide road.",
+              "translation": "我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。",
+              "wordIds": [
+                "word-soft",
+                "word-towel",
+                "word-dark",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-short",
+                "word-wide",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the soft towel and the dark, quiet room. I prefer the short, wide road.",
+                "Could I have the soft towel and the dark, quiet room, please? I would rather take the short, wide road.",
+                "I would like the dark, quiet room and the soft towel, please. The short, wide road is my preference."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "soft", "road": "long", "room": "bright" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-soft-long-bright",
+              "english": "I would like the soft towel and the bright, quiet room. I prefer the long, narrow road.",
+              "translation": "我想要那条柔软毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。",
+              "wordIds": [
+                "word-soft",
+                "word-towel",
+                "word-bright",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-long",
+                "word-narrow",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the soft towel and the bright, quiet room. I prefer the long, narrow road.",
+                "Could I have the soft towel and the bright, quiet room, please? I would rather take the long, narrow road.",
+                "I would like the bright, quiet room and the soft towel, please. The long, narrow road is my preference."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "soft", "road": "long", "room": "dark" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-soft-long-dark",
+              "english": "I would like the soft towel and the dark, quiet room. I prefer the long, narrow road.",
+              "translation": "我想要那条柔软毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。",
+              "wordIds": [
+                "word-soft",
+                "word-towel",
+                "word-dark",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-long",
+                "word-narrow",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the soft towel and the dark, quiet room. I prefer the long, narrow road.",
+                "Could I have the soft towel and the dark, quiet room, please? I would rather take the long, narrow road.",
+                "I would like the dark, quiet room and the soft towel, please. The long, narrow road is my preference."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "short", "room": "bright" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-thick-short-bright",
+              "english": "I would like the thick towel and the bright, quiet room. I prefer the short, wide road.",
+              "translation": "我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条短而宽的路。",
+              "wordIds": [
+                "word-thick",
+                "word-towel",
+                "word-bright",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-short",
+                "word-wide",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the thick towel and the bright, quiet room. I prefer the short, wide road.",
+                "Could I have the thick towel and the bright, quiet room, please? I would rather take the short, wide road.",
+                "I would like the bright, quiet room and the thick towel, please. The short, wide road is my preference."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "short", "room": "dark" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-thick-short-dark",
+              "english": "I would like the thick towel and the dark, quiet room. I prefer the short, wide road.",
+              "translation": "我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条短而宽的路。",
+              "wordIds": [
+                "word-thick",
+                "word-towel",
+                "word-dark",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-short",
+                "word-wide",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the thick towel and the dark, quiet room. I prefer the short, wide road.",
+                "Could I have the thick towel and the dark, quiet room, please? I would rather take the short, wide road.",
+                "I would like the dark, quiet room and the thick towel, please. The short, wide road is my preference."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "long", "room": "bright" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-thick-long-bright",
+              "english": "I would like the thick towel and the bright, quiet room. I prefer the long, narrow road.",
+              "translation": "我想要那条厚毛巾和那个明亮的安静房间。我更喜欢那条长而窄的路。",
+              "wordIds": [
+                "word-thick",
+                "word-towel",
+                "word-bright",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-long",
+                "word-narrow",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the thick towel and the bright, quiet room. I prefer the long, narrow road.",
+                "Could I have the thick towel and the bright, quiet room, please? I would rather take the long, narrow road.",
+                "I would like the bright, quiet room and the thick towel, please. The long, narrow road is my preference."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "long", "room": "dark" },
+          "options": [
+            {
+              "id": "describe-and-choose-day-final-thick-long-dark",
+              "english": "I would like the thick towel and the dark, quiet room. I prefer the long, narrow road.",
+              "translation": "我想要那条厚毛巾和那个较暗的安静房间。我更喜欢那条长而窄的路。",
+              "wordIds": [
+                "word-thick",
+                "word-towel",
+                "word-dark",
+                "word-quiet",
+                "word-room",
+                "word-prefer",
+                "word-long",
+                "word-narrow",
+                "word-road"
+              ],
+              "acceptable": true,
+              "feedback": "你提出所选用品和房间请求，并表达道路偏好；没有服务完成答复。",
+              "accepted": [
+                "I would like the thick towel and the dark, quiet room. I prefer the long, narrow road.",
+                "Could I have the thick towel and the dark, quiet room, please? I would rather take the long, narrow road.",
+                "I would like the dark, quiet room and the thick towel, please. The long, narrow road is my preference."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "Which samples would you like, and which road do you prefer?",
+      "lineTranslation": "你想要哪些样品，偏好哪条路？",
+      "clarification": {
+        "english": "Are these sample rooms?",
+        "translation": "这些是样品房间吗？",
+        "reply": "Yes, these are sample rooms.",
+        "replyTranslation": "是的，这些是样品房间。"
+      }
+    },
+    {
+      "id": "unit-describe-and-choose-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "towel": "soft", "road": "short", "room": "bright" },
+          "prompt": "这次你请求柔软毛巾与明亮的安静房间，偏好短宽道路 A。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "towel": "soft", "road": "short", "room": "dark" },
+          "prompt": "这次你请求柔软毛巾与较暗的安静房间，偏好短宽道路 A。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "towel": "soft", "road": "long", "room": "bright" },
+          "prompt": "这次你请求柔软毛巾与明亮的安静房间，偏好长窄道路 B。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "towel": "soft", "road": "long", "room": "dark" },
+          "prompt": "这次你请求柔软毛巾与较暗的安静房间，偏好长窄道路 B。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "short", "room": "bright" },
+          "prompt": "这次你请求厚毛巾与明亮的安静房间，偏好短宽道路 A。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "short", "room": "dark" },
+          "prompt": "这次你请求厚毛巾与较暗的安静房间，偏好短宽道路 A。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "long", "room": "bright" },
+          "prompt": "这次你请求厚毛巾与明亮的安静房间，偏好长窄道路 B。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "towel": "thick", "road": "long", "room": "dark" },
+          "prompt": "这次你请求厚毛巾与较暗的安静房间，偏好长窄道路 B。这些是实际选择的请求和偏好，没有服务完成记录。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "describe-and-choose-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "describe-and-choose-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读模拟旅馆样品与两条道路卡，选柔软或厚毛巾、短宽或长窄道路、明亮或较暗的安静房间；最终请求与偏好保留三项选择。",
+    "icon": "hello",
+    "minutes": 18,
+    "order": 51,
+    "theme": "description"
+  }
+}

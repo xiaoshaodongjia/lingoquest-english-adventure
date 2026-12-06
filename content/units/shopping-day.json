@@ -1,0 +1,1143 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-shopping-day",
+  "type": "application",
+  "title": "选衣物、试穿、询价，再完成付款",
+  "description": "走完一次模拟购物：选夹克或毛衣、蓝色或黑色，固定要中码；获准试穿且给定合身后询价，再买一件10元衣物。选择现金或刷卡并请求收据，八种组合均读取真实选择和明确模拟回复。",
+  "contextDefaults": {
+    "garment": null,
+    "color": null,
+    "payment": null
+  },
+  "words": [
+    {
+      "id": "word-jacket",
+      "english": "jacket",
+      "translation": "夹克；短外套",
+      "example": "The blue jacket comes in medium. Can I try on the blue jacket in a medium size, please? Could I try on the blue jacket in a medium size, please? I'd like to try on the blue jacket in a medium size, please. Can I try the blue jacket on in a medium size, please? Can I try on the black jacket in a medium size, please? Could I try on the black jacket in a medium size, please? I'd like to try on the black jacket in a medium size, please. Can I try the black jacket on in a medium size, please?",
+      "exampleTranslation": "那件蓝色夹克有中码。 我可以试穿这件蓝色夹克的中码吗？ 可以让我试穿这件蓝色夹克的中码吗？ 我想试穿这件蓝色夹克的中码，谢谢。 我可以试穿这件蓝色夹克的中码吗？ 我可以试穿这件黑色夹克的中码吗？ 可以让我试穿这件黑色夹克的中码吗？ 我想试穿这件黑色夹克的中码，谢谢。 我可以试穿这件黑色夹克的中码吗？"
+    },
+    {
+      "id": "word-sweater",
+      "english": "sweater",
+      "translation": "毛衣",
+      "example": "The black sweater comes in medium. Can I try on the blue sweater in a medium size, please? Could I try on the blue sweater in a medium size, please? I'd like to try on the blue sweater in a medium size, please. Can I try the blue sweater on in a medium size, please? Can I try on the black sweater in a medium size, please? Could I try on the black sweater in a medium size, please? I'd like to try on the black sweater in a medium size, please. Can I try the black sweater on in a medium size, please?",
+      "exampleTranslation": "那件黑色毛衣有中码。 我可以试穿这件蓝色毛衣的中码吗？ 可以让我试穿这件蓝色毛衣的中码吗？ 我想试穿这件蓝色毛衣的中码，谢谢。 我可以试穿这件蓝色毛衣的中码吗？ 我可以试穿这件黑色毛衣的中码吗？ 可以让我试穿这件黑色毛衣的中码吗？ 我想试穿这件黑色毛衣的中码，谢谢。 我可以试穿这件黑色毛衣的中码吗？"
+    },
+    {
+      "id": "word-size",
+      "english": "size",
+      "translation": "尺码；尺寸",
+      "example": "What size would you like?",
+      "exampleTranslation": "你想要什么尺码？"
+    },
+    {
+      "id": "word-medium",
+      "english": "medium",
+      "translation": "中等的；中码的",
+      "example": "I'd like a medium, please.",
+      "exampleTranslation": "我想要中码的，谢谢。"
+    },
+    {
+      "id": "word-color",
+      "english": "color",
+      "translation": "颜色",
+      "example": "What color would you like?",
+      "exampleTranslation": "你想要什么颜色？"
+    },
+    {
+      "id": "word-blue",
+      "english": "blue",
+      "translation": "蓝色；蓝色的",
+      "example": "The blue one, please.",
+      "exampleTranslation": "请给我蓝色的那件。"
+    },
+    {
+      "id": "word-black",
+      "english": "black",
+      "translation": "黑色；黑色的",
+      "example": "The black one, please.",
+      "exampleTranslation": "请给我黑色的那件。"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "This is a small size.",
+      "exampleTranslation": "这是小码。"
+    },
+    {
+      "id": "word-large",
+      "english": "large",
+      "translation": "大的；大码的",
+      "example": "This is a large size.",
+      "exampleTranslation": "这是大码。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "I'd like a medium, please.",
+      "exampleTranslation": "我想要中码的，谢谢。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Could I have a medium, please?",
+      "exampleTranslation": "可以请你给我中码的那件吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like a medium, please.",
+      "exampleTranslation": "我想要中码的，谢谢。"
+    },
+    {
+      "id": "word-try",
+      "english": "try",
+      "translation": "尝试；try on 表示试穿",
+      "example": "Can I try this on, please?",
+      "exampleTranslation": "我可以试穿这件吗？"
+    },
+    {
+      "id": "word-fit",
+      "english": "fit",
+      "translation": "合身；适合",
+      "example": "It fits me.",
+      "exampleTranslation": "它适合我的尺码，很合身。"
+    },
+    {
+      "id": "word-wear",
+      "english": "wear",
+      "translation": "穿；戴",
+      "example": "I like to wear jackets and sweaters.",
+      "exampleTranslation": "我喜欢穿夹克和毛衣。"
+    },
+    {
+      "id": "word-shop",
+      "english": "shop",
+      "translation": "商店",
+      "example": "This shop has jackets and sweaters.",
+      "exampleTranslation": "这家商店有夹克和毛衣。"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "The shirt costs 50 yuan.",
+      "exampleTranslation": "比较用的那件衬衫价格是50元。"
+    },
+    {
+      "id": "word-expensive",
+      "english": "expensive",
+      "translation": "贵的；昂贵的",
+      "example": "The shirt costs 50 yuan. It is expensive for me.",
+      "exampleTranslation": "比较用的那件衬衫50元。对我来说它偏贵。"
+    },
+    {
+      "id": "word-cheap",
+      "english": "cheap",
+      "translation": "便宜的",
+      "example": "The jacket and the sweater are cheap.",
+      "exampleTranslation": "本次促销区的夹克和毛衣便宜。"
+    },
+    {
+      "id": "word-prefer",
+      "english": "prefer",
+      "translation": "更喜欢；更想要",
+      "example": "I prefer the cheaper one.",
+      "exampleTranslation": "我更喜欢便宜一些的那件。"
+    },
+    {
+      "id": "word-another",
+      "english": "another",
+      "translation": "另一个；再一个",
+      "example": "Another jacket is on the shelf.",
+      "exampleTranslation": "货架上还有另一件夹克。"
+    },
+    {
+      "id": "word-buy",
+      "english": "buy",
+      "translation": "买；购买",
+      "example": "I'd like to buy it, please.",
+      "exampleTranslation": "我想买这件衣物，谢谢。"
+    },
+    {
+      "id": "word-price",
+      "english": "price",
+      "translation": "价格",
+      "example": "What is the price of the blue jacket?",
+      "exampleTranslation": "那件蓝色夹克的价格是多少？"
+    },
+    {
+      "id": "word-cost",
+      "english": "cost",
+      "translation": "花费；价钱为",
+      "example": "The jacket and the sweater cost 10 yuan each. How much does the blue jacket cost? What does the blue jacket cost? What is the price of the blue jacket? How much is the blue jacket? How much does the black jacket cost? What does the black jacket cost? What is the price of the black jacket? How much is the black jacket? How much does the blue sweater cost? What does the blue sweater cost? What is the price of the blue sweater? How much is the blue sweater? How much does the black sweater cost? What does the black sweater cost? What is the price of the black sweater? How much is the black sweater?",
+      "exampleTranslation": "本次夹克和毛衣每件10元。 那件蓝色夹克多少钱？ 那件蓝色夹克价钱是多少？ 那件蓝色夹克的价格是多少？ 那件蓝色夹克多少钱？ 那件黑色夹克多少钱？ 那件黑色夹克价钱是多少？ 那件黑色夹克的价格是多少？ 那件黑色夹克多少钱？ 那件蓝色毛衣多少钱？ 那件蓝色毛衣价钱是多少？ 那件蓝色毛衣的价格是多少？ 那件蓝色毛衣多少钱？ 那件黑色毛衣多少钱？ 那件黑色毛衣价钱是多少？ 那件黑色毛衣的价格是多少？ 那件黑色毛衣多少钱？"
+    },
+    {
+      "id": "word-each",
+      "english": "each",
+      "translation": "每个；各自",
+      "example": "The jacket and the sweater cost 10 yuan each.",
+      "exampleTranslation": "本次夹克和毛衣每件10元。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "The selected item costs ten yuan.",
+      "exampleTranslation": "本次所选的一件衣物价格是十元。"
+    },
+    {
+      "id": "word-pay",
+      "english": "pay",
+      "translation": "付款；支付",
+      "example": "You can pay in cash or by card.",
+      "exampleTranslation": "你可以用现金或银行卡付款。"
+    },
+    {
+      "id": "word-cash",
+      "english": "cash",
+      "translation": "现金",
+      "example": "I'll pay in cash. Here is 20 yuan. I'd like to pay in cash. Here is 20 yuan. I want to pay in cash. Here is 20 yuan. Here is 20 yuan. I'll pay in cash.",
+      "exampleTranslation": "我会用现金付款。这是20元。 我想用现金付款。这是20元。 我想用现金付款。这是20元。 这是20元。我会用现金付款。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "I'll pay by card. I'd like to pay by card. I'd like to use my card, please. I'm paying by card.",
+      "exampleTranslation": "我会刷卡付款。 我想刷卡付款。 我想用我的银行卡付款，谢谢。 我用银行卡付款。"
+    },
+    {
+      "id": "word-change",
+      "english": "change",
+      "translation": "找零；零钱",
+      "example": "Here is 10 yuan in change. No cash change is needed for this card payment.",
+      "exampleTranslation": "这是找给你的10元零钱。这次刷卡付款不需要现金找零。"
+    },
+    {
+      "id": "word-receipt",
+      "english": "receipt",
+      "translation": "收据",
+      "example": "Can I have a receipt, please? Could I have a receipt, please? I'd like a receipt, please. May I have a receipt, please?",
+      "exampleTranslation": "可以请你给我一张收据吗？ 可以给我一张收据吗？ 我想要一张收据，谢谢。 可以请你给我一张收据吗？"
+    },
+    {
+      "id": "word-money",
+      "english": "money",
+      "translation": "钱",
+      "example": "I have enough money for this item.",
+      "exampleTranslation": "我的钱够买这件衣物。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "Here is 20 yuan.",
+      "exampleTranslation": "这是20元。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-shopping-day-clothes",
+      "title": "衣物、颜色、中码与试穿",
+      "wordIds": [
+        "word-jacket",
+        "word-sweater",
+        "word-size",
+        "word-medium",
+        "word-color",
+        "word-blue",
+        "word-black",
+        "word-small",
+        "word-large",
+        "word-please",
+        "word-have",
+        "word-like",
+        "word-try",
+        "word-fit",
+        "word-wear"
+      ]
+    },
+    {
+      "id": "group-shopping-day-prices",
+      "title": "本次价格比较与购买请求",
+      "wordIds": [
+        "word-shop",
+        "word-shirt",
+        "word-expensive",
+        "word-cheap",
+        "word-prefer",
+        "word-another",
+        "word-buy",
+        "word-price",
+        "word-cost",
+        "word-each",
+        "word-ten"
+      ]
+    },
+    {
+      "id": "group-shopping-day-payment",
+      "title": "两种付款和收据请求",
+      "wordIds": [
+        "word-pay",
+        "word-cash",
+        "word-card",
+        "word-change",
+        "word-receipt",
+        "word-money",
+        "word-here"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "garment",
+      "title": "本次购买的中码衣物",
+      "values": {
+        "jacket": "夹克",
+        "sweater": "毛衣"
+      }
+    },
+    {
+      "key": "color",
+      "title": "本次衣物颜色",
+      "values": {
+        "blue": "蓝色",
+        "black": "黑色"
+      }
+    },
+    {
+      "key": "payment",
+      "title": "本次明确完成的模拟付款",
+      "values": {
+        "cash": "现金：价10元，给20元，找10元",
+        "card": "刷卡：支付10元，没有现金找零"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-shopping-day-teach-clothes",
+      "kind": "teach",
+      "title": "先看衣物、颜色、中码与试穿的完整句子",
+      "prompt": "本次模拟促销区有夹克和毛衣，两种都备有蓝色与黑色中码。你这次固定需要中码，先选衣物再选颜色。试穿必须先请求并得到店员允许；本次试穿结果给定合身。各词卡已展示后面要用的完整表达。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-day-clothes"
+    },
+    {
+      "id": "unit-shopping-day-recognize-medium",
+      "kind": "recognize",
+      "title": "认出本次固定要的中码",
+      "prompt": "本次购物清单固定要中码，两个款式都有中码。选出相符的尺码词。",
+      "requiresWordIds": ["word-medium", "word-small", "word-large", "word-size"],
+      "speaker": "店员",
+      "line": "Both the jacket and the sweater come in medium.",
+      "lineTranslation": "夹克和毛衣都有中码。",
+      "options": [
+        {
+          "id": "day-recognize-medium",
+          "english": "medium",
+          "translation": "中码的",
+          "wordIds": ["word-medium"],
+          "acceptable": true,
+          "feedback": "medium 是本次固定需要的中码。"
+        },
+        {
+          "id": "day-medium-small",
+          "english": "small",
+          "translation": "小码的",
+          "wordIds": ["word-small"],
+          "acceptable": false,
+          "feedback": "small 是小码，不符合本次清单。"
+        },
+        {
+          "id": "day-medium-large",
+          "english": "large",
+          "translation": "大码的",
+          "wordIds": ["word-large"],
+          "acceptable": false,
+          "feedback": "large 是大码，不符合本次清单。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-choose-garment",
+      "kind": "choice",
+      "title": "这次选夹克还是毛衣",
+      "prompt": "两个款式都可选。后面的试穿、询价和回顾会读取你实际选的衣物。",
+      "requiresWordIds": ["word-jacket", "word-sweater", "word-please"],
+      "speaker": "店员",
+      "line": "Would you like the jacket or the sweater?",
+      "lineTranslation": "你想要夹克还是毛衣？",
+      "options": [
+        {
+          "id": "day-choose-jacket",
+          "english": "The jacket, please.",
+          "translation": "请给我夹克。",
+          "wordIds": ["word-jacket", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选择了夹克，下一步挑颜色。",
+          "effects": {
+            "garment": "jacket"
+          }
+        },
+        {
+          "id": "day-choose-sweater",
+          "english": "The sweater, please.",
+          "translation": "请给我毛衣。",
+          "wordIds": ["word-sweater", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选择了毛衣，下一步挑颜色。",
+          "effects": {
+            "garment": "sweater"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-choose-color",
+      "kind": "choice",
+      "title": "给所选衣物挑蓝色或黑色",
+      "prompt": "为刚才选的夹克或毛衣挑一种颜色。蓝色和黑色都有中码，两种都能继续。",
+      "requiresWordIds": ["word-blue", "word-black", "word-color", "word-please"],
+      "speaker": "店员",
+      "line": "Would you like blue or black?",
+      "lineTranslation": "你想要蓝色还是黑色？",
+      "options": [
+        {
+          "id": "day-choose-blue",
+          "english": "The blue one, please.",
+          "translation": "请给我蓝色的那件。",
+          "wordIds": ["word-blue", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选择蓝色，衣物种类沿用上一页。",
+          "effects": {
+            "color": "blue"
+          }
+        },
+        {
+          "id": "day-choose-black",
+          "english": "The black one, please.",
+          "translation": "请给我黑色的那件。",
+          "wordIds": ["word-black", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选择黑色，衣物种类沿用上一页。",
+          "effects": {
+            "color": "black"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-order-size",
+      "kind": "order",
+      "title": "拼出需要中码的整句",
+      "prompt": "衣物和颜色已选好，本次固定需要中码。拼出“我想要中码的，谢谢”，下一页再请求试穿所选衣物。",
+      "requiresWordIds": ["word-like", "word-medium", "word-please"],
+      "tokens": ["I'd like", "a medium", "please"],
+      "options": [
+        {
+          "id": "day-order-medium",
+          "english": "I'd like a medium, please.",
+          "translation": "我想要中码的，谢谢。",
+          "wordIds": ["word-like", "word-medium", "word-please"],
+          "acceptable": true,
+          "feedback": "你说明了本次所需中码，夹克或毛衣和颜色仍沿用实际选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-express-try",
+      "kind": "express",
+      "title": "自己请求试穿所选颜色的中码衣物",
+      "prompt": "按实际衣物和颜色选择请求试穿中码。表达后反馈会明确给出店员允许，再推进到已试穿且合身的模拟情境。",
+      "requiresWordIds": [
+        "word-jacket",
+        "word-sweater",
+        "word-blue",
+        "word-black",
+        "word-medium",
+        "word-size",
+        "word-try",
+        "word-like",
+        "word-please"
+      ],
+      "speaker": "店员",
+      "cases": [
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "blue"
+          },
+          "prompt": "你实际选择了蓝色夹克，本次固定要中码。现在礼貌地请求试穿这件中码衣物。",
+          "line": "Would you like to try on the blue jacket?",
+          "lineTranslation": "你想试穿这件蓝色夹克吗？",
+          "options": [
+            {
+              "id": "day-try-jacket-blue",
+              "english": "Can I try on the blue jacket in a medium size, please?",
+              "translation": "我可以试穿这件蓝色夹克的中码吗？",
+              "wordIds": ["word-try", "word-jacket", "word-blue", "word-medium", "word-size", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Yes. You can try it on here.”——可以，你可以在这里试穿。随后你已模拟试穿刚才实际选的蓝色中码夹克，本次资料明确给定它合身。",
+              "accepted": [
+                "Could I try on the blue jacket in a medium size, please?",
+                "I'd like to try on the blue jacket in a medium size, please.",
+                "Can I try the blue jacket on in a medium size, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "black"
+          },
+          "prompt": "你实际选择了黑色夹克，本次固定要中码。现在礼貌地请求试穿这件中码衣物。",
+          "line": "Would you like to try on the black jacket?",
+          "lineTranslation": "你想试穿这件黑色夹克吗？",
+          "options": [
+            {
+              "id": "day-try-jacket-black",
+              "english": "Can I try on the black jacket in a medium size, please?",
+              "translation": "我可以试穿这件黑色夹克的中码吗？",
+              "wordIds": ["word-try", "word-jacket", "word-black", "word-medium", "word-size", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Yes. You can try it on here.”——可以，你可以在这里试穿。随后你已模拟试穿刚才实际选的黑色中码夹克，本次资料明确给定它合身。",
+              "accepted": [
+                "Could I try on the black jacket in a medium size, please?",
+                "I'd like to try on the black jacket in a medium size, please.",
+                "Can I try the black jacket on in a medium size, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "blue"
+          },
+          "prompt": "你实际选择了蓝色毛衣，本次固定要中码。现在礼貌地请求试穿这件中码衣物。",
+          "line": "Would you like to try on the blue sweater?",
+          "lineTranslation": "你想试穿这件蓝色毛衣吗？",
+          "options": [
+            {
+              "id": "day-try-sweater-blue",
+              "english": "Can I try on the blue sweater in a medium size, please?",
+              "translation": "我可以试穿这件蓝色毛衣的中码吗？",
+              "wordIds": ["word-try", "word-sweater", "word-blue", "word-medium", "word-size", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Yes. You can try it on here.”——可以，你可以在这里试穿。随后你已模拟试穿刚才实际选的蓝色中码毛衣，本次资料明确给定它合身。",
+              "accepted": [
+                "Could I try on the blue sweater in a medium size, please?",
+                "I'd like to try on the blue sweater in a medium size, please.",
+                "Can I try the blue sweater on in a medium size, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "black"
+          },
+          "prompt": "你实际选择了黑色毛衣，本次固定要中码。现在礼貌地请求试穿这件中码衣物。",
+          "line": "Would you like to try on the black sweater?",
+          "lineTranslation": "你想试穿这件黑色毛衣吗？",
+          "options": [
+            {
+              "id": "day-try-sweater-black",
+              "english": "Can I try on the black sweater in a medium size, please?",
+              "translation": "我可以试穿这件黑色毛衣的中码吗？",
+              "wordIds": [
+                "word-try",
+                "word-sweater",
+                "word-black",
+                "word-medium",
+                "word-size",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Yes. You can try it on here.”——可以，你可以在这里试穿。随后你已模拟试穿刚才实际选的黑色中码毛衣，本次资料明确给定它合身。",
+              "accepted": [
+                "Could I try on the black sweater in a medium size, please?",
+                "I'd like to try on the black sweater in a medium size, please.",
+                "Can I try the black sweater on in a medium size, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-order-fit",
+      "kind": "order",
+      "title": "试穿后拼出它合身的整句",
+      "prompt": "店员明确允许后，你已试穿刚才所选颜色的中码衣物，本次资料给定合身。用三个词块说“它很合身”。",
+      "requiresWordIds": ["word-fit"],
+      "tokens": ["It", "fits", "me"],
+      "options": [
+        {
+          "id": "day-order-fit",
+          "english": "It fits me.",
+          "translation": "它适合我的尺码，很合身。",
+          "wordIds": ["word-fit"],
+          "acceptable": true,
+          "feedback": "你说明了本次所选衣物的给定合身结果。It 指刚才实际选的那件中码衣物。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-teach-prices",
+      "kind": "teach",
+      "title": "再看所选衣物的价格与比较资料",
+      "prompt": "试穿已完成。模拟价格牌明确给定：促销区夹克和毛衣每件10元，比较用的另一件衬衫50元、对本次预算偏贵。你本次只买之前实际选的那一件10元衣物。each 是每件，数字直接给定；先看完整询价和购买句。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-day-prices"
+    },
+    {
+      "id": "unit-shopping-day-recognize-expensive",
+      "kind": "recognize",
+      "title": "认出比较用衬衫的贵",
+      "prompt": "比较用的衬衫50元，本次资料认为它偏贵；你之前选的促销衣物10元。选出表示贵的词。",
+      "requiresWordIds": ["word-expensive", "word-cheap", "word-shirt", "word-price"],
+      "speaker": "店员",
+      "line": "The shirt is expensive.",
+      "lineTranslation": "比较用的那件衬衫很贵。",
+      "options": [
+        {
+          "id": "day-recognize-expensive",
+          "english": "expensive",
+          "translation": "贵的",
+          "wordIds": ["word-expensive"],
+          "acceptable": true,
+          "feedback": "expensive 在这里描述50元的比较品，不会改变你实际所选衣物。"
+        },
+        {
+          "id": "day-expensive-cheap",
+          "english": "cheap",
+          "translation": "便宜的",
+          "wordIds": ["word-cheap"],
+          "acceptable": false,
+          "feedback": "cheap 是便宜的；本句介绍的是偏贵的比较品。"
+        },
+        {
+          "id": "day-expensive-price",
+          "english": "price",
+          "translation": "价格",
+          "wordIds": ["word-price"],
+          "acceptable": false,
+          "feedback": "price 是价格这个名词，不是贵。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-order-prefer",
+      "kind": "order",
+      "title": "拼出更喜欢便宜一些那件的整句",
+      "prompt": "和50元的比较品相比，你更喜欢已选的10元促销衣物。拼出这句偏好；不会改变之前保存的衣物和颜色。",
+      "requiresWordIds": ["word-prefer", "word-cheap"],
+      "tokens": ["I", "prefer", "the cheaper one"],
+      "options": [
+        {
+          "id": "day-order-prefer",
+          "english": "I prefer the cheaper one.",
+          "translation": "我更喜欢便宜一些的那件。",
+          "wordIds": ["word-prefer", "word-cheap"],
+          "acceptable": true,
+          "feedback": "你说明了对本次已选10元衣物的偏好。cheaper 是 cheap 的比较形式。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-express-cost",
+      "kind": "express",
+      "title": "自己确认所选衣物的价钱",
+      "prompt": "你已看过本次价格牌，现在按实际衣物与颜色选择，再次向店员确认价钱。询价只记询问，店员反馈才给明确报价。",
+      "requiresWordIds": [
+        "word-jacket",
+        "word-sweater",
+        "word-blue",
+        "word-black",
+        "word-cost",
+        "word-price"
+      ],
+      "speaker": "店员",
+      "cases": [
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "blue"
+          },
+          "prompt": "你实际选择的是蓝色中码夹克。现在自己确认这件衣物多少钱。",
+          "line": "Do you want to check the price of the blue jacket?",
+          "lineTranslation": "你想确认这件蓝色夹克的价格吗？",
+          "options": [
+            {
+              "id": "day-cost-jacket-blue",
+              "english": "How much does the blue jacket cost?",
+              "translation": "那件蓝色夹克多少钱？",
+              "wordIds": ["word-jacket", "word-blue", "word-cost"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“The blue jacket costs 10 yuan.”——那件蓝色夹克价格是10元。这是你实际所选衣物的报价，还没有付款。",
+              "accepted": [
+                "What does the blue jacket cost?",
+                "What is the price of the blue jacket?",
+                "How much is the blue jacket?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "black"
+          },
+          "prompt": "你实际选择的是黑色中码夹克。现在自己确认这件衣物多少钱。",
+          "line": "Do you want to check the price of the black jacket?",
+          "lineTranslation": "你想确认这件黑色夹克的价格吗？",
+          "options": [
+            {
+              "id": "day-cost-jacket-black",
+              "english": "How much does the black jacket cost?",
+              "translation": "那件黑色夹克多少钱？",
+              "wordIds": ["word-jacket", "word-black", "word-cost"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“The black jacket costs 10 yuan.”——那件黑色夹克价格是10元。这是你实际所选衣物的报价，还没有付款。",
+              "accepted": [
+                "What does the black jacket cost?",
+                "What is the price of the black jacket?",
+                "How much is the black jacket?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "blue"
+          },
+          "prompt": "你实际选择的是蓝色中码毛衣。现在自己确认这件衣物多少钱。",
+          "line": "Do you want to check the price of the blue sweater?",
+          "lineTranslation": "你想确认这件蓝色毛衣的价格吗？",
+          "options": [
+            {
+              "id": "day-cost-sweater-blue",
+              "english": "How much does the blue sweater cost?",
+              "translation": "那件蓝色毛衣多少钱？",
+              "wordIds": ["word-sweater", "word-blue", "word-cost"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“The blue sweater costs 10 yuan.”——那件蓝色毛衣价格是10元。这是你实际所选衣物的报价，还没有付款。",
+              "accepted": [
+                "What does the blue sweater cost?",
+                "What is the price of the blue sweater?",
+                "How much is the blue sweater?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "black"
+          },
+          "prompt": "你实际选择的是黑色中码毛衣。现在自己确认这件衣物多少钱。",
+          "line": "Do you want to check the price of the black sweater?",
+          "lineTranslation": "你想确认这件黑色毛衣的价格吗？",
+          "options": [
+            {
+              "id": "day-cost-sweater-black",
+              "english": "How much does the black sweater cost?",
+              "translation": "那件黑色毛衣多少钱？",
+              "wordIds": ["word-sweater", "word-black", "word-cost"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“The black sweater costs 10 yuan.”——那件黑色毛衣价格是10元。这是你实际所选衣物的报价，还没有付款。",
+              "accepted": [
+                "What does the black sweater cost?",
+                "What is the price of the black sweater?",
+                "How much is the black sweater?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-order-buy",
+      "kind": "order",
+      "title": "拼出买下刚才所选衣物的整句",
+      "prompt": "你已经试穿且给定合身，也得到所选衣物10元的明确报价。拼出购买请求，下一步才选付款方式。",
+      "requiresWordIds": ["word-like", "word-buy", "word-please"],
+      "tokens": ["I'd like to", "buy it", "please"],
+      "options": [
+        {
+          "id": "day-order-buy",
+          "english": "I'd like to buy it, please.",
+          "translation": "我想买这件衣物，谢谢。",
+          "wordIds": ["word-like", "word-buy", "word-please"],
+          "acceptable": true,
+          "feedback": "你提出了购买刚才实际所选那件10元衣物的请求，还没有完成模拟付款。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-teach-payment",
+      "kind": "teach",
+      "title": "最后看现金、刷卡和收据的完整句子",
+      "prompt": "本次只买之前所选的那件10元衣物。现金资料直接给定：给20元，找10元；刷卡支付10元，没有现金找零。提出付款意愿后，要等店员明确回复才写成完成；收据也在请求并得到明确回复后才算给出。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-day-payment"
+    },
+    {
+      "id": "unit-shopping-day-choose-payment",
+      "kind": "choice",
+      "title": "本次选现金还是银行卡付款",
+      "prompt": "选择本次付款方式，下一页按真实选择自己表达。这个选择只保存方式意愿，尚未完成模拟付款。",
+      "requiresWordIds": ["word-pay", "word-cash", "word-card", "word-like"],
+      "speaker": "店员",
+      "line": "You can pay in cash or by card.",
+      "lineTranslation": "你可以用现金或银行卡付款。",
+      "options": [
+        {
+          "id": "day-choose-cash",
+          "english": "I'd like to pay in cash.",
+          "translation": "我想用现金付款。",
+          "wordIds": ["word-pay", "word-cash", "word-like"],
+          "acceptable": true,
+          "feedback": "你选择现金，下一页按已给资料表达给20元。",
+          "effects": {
+            "payment": "cash"
+          }
+        },
+        {
+          "id": "day-choose-card",
+          "english": "I'd like to pay by card.",
+          "translation": "我想刷卡付款。",
+          "wordIds": ["word-pay", "word-card", "word-like"],
+          "acceptable": true,
+          "feedback": "你选择刷卡，下一页表达银行卡付款。",
+          "effects": {
+            "payment": "card"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "Do you accept cash and cards?",
+        "translation": "你们收现金和银行卡吗？",
+        "reply": "Yes. You can pay in cash or by card.",
+        "replyTranslation": "收。你可以用现金或银行卡付款。"
+      }
+    },
+    {
+      "id": "unit-shopping-day-express-payment",
+      "kind": "express",
+      "title": "自己表达刚才选的付款方式",
+      "prompt": "按实际选择完成这次模拟付款表达。现金给20元、价10元、找10元；刷卡支付10元，没有现金找零。",
+      "requiresWordIds": ["word-pay", "word-cash", "word-card", "word-here", "word-like"],
+      "speaker": "店员",
+      "cases": [
+        {
+          "when": {
+            "payment": "cash"
+          },
+          "prompt": "你实际选择现金，买的是之前所选的那件10元中码衣物。按本次给定资料说用现金付款，并递20元。",
+          "line": "Your selected item costs 10 yuan. How would you like to pay?",
+          "lineTranslation": "你所选的一件衣物10元。你想怎样付款？",
+          "options": [
+            {
+              "id": "day-express-cash",
+              "english": "I'll pay in cash. Here is 20 yuan.",
+              "translation": "我会用现金付款。这是20元。",
+              "wordIds": ["word-pay", "word-cash", "word-here"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Thank you. Your item costs 10 yuan. Here is 10 yuan in change.”——谢谢，你的这件衣物10元，这是找给你的10元零钱。本次现金付款已完成；收据尚未请求。",
+              "accepted": [
+                "I'd like to pay in cash. Here is 20 yuan.",
+                "I want to pay in cash. Here is 20 yuan.",
+                "Here is 20 yuan. I'll pay in cash."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "payment": "card"
+          },
+          "prompt": "你实际选择刷卡，买的是之前所选的那件10元中码衣物。自己表达银行卡付款；本分支没有现金找零。",
+          "line": "Your selected item costs 10 yuan. How would you like to pay?",
+          "lineTranslation": "你所选的一件衣物10元。你想怎样付款？",
+          "options": [
+            {
+              "id": "day-express-card",
+              "english": "I'll pay by card.",
+              "translation": "我会刷卡付款。",
+              "wordIds": ["word-pay", "word-card"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Your card payment of 10 yuan is complete.”——你的10元刷卡付款已完成。本次没有递20元或现金找零；收据尚未请求。",
+              "accepted": [
+                "I'd like to pay by card.",
+                "I'd like to use my card, please.",
+                "I'm paying by card."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-express-receipt",
+      "kind": "express",
+      "title": "付款回复后自己请求收据",
+      "prompt": "店员已明确确认刚才实际选择的模拟付款完成。现在礼貌地请求一张收据；反馈会给明确模拟回复。",
+      "requiresWordIds": ["word-receipt", "word-have", "word-like", "word-please"],
+      "speaker": "店员",
+      "line": "Would you like a receipt?",
+      "lineTranslation": "你想要一张收据吗？",
+      "options": [
+        {
+          "id": "day-express-receipt",
+          "english": "Can I have a receipt, please?",
+          "translation": "可以请你给我一张收据吗？",
+          "wordIds": ["word-receipt", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "店员明确模拟回复：“Here is your receipt.”——这是你的收据。现在本次模拟购物已给出收据。",
+          "accepted": [
+            "Could I have a receipt, please?",
+            "I'd like a receipt, please.",
+            "May I have a receipt, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-day-review",
+      "kind": "review",
+      "title": "回顾你实际完成的这次模拟购物",
+      "prompt": "按保存的衣物、颜色和付款方式回顾这次模拟购物，八种组合都沿用实际选择。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "blue",
+            "payment": "cash"
+          },
+          "prompt": "你本次选择蓝色中码夹克，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择现金，给20元，店员明确找10元并确认本次模拟付款完成。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "blue",
+            "payment": "card"
+          },
+          "prompt": "你本次选择蓝色中码夹克，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择刷卡，店员明确确认10元付款完成，没有现金找零。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "black",
+            "payment": "cash"
+          },
+          "prompt": "你本次选择黑色中码夹克，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择现金，给20元，店员明确找10元并确认本次模拟付款完成。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "jacket",
+            "color": "black",
+            "payment": "card"
+          },
+          "prompt": "你本次选择黑色中码夹克，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择刷卡，店员明确确认10元付款完成，没有现金找零。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "blue",
+            "payment": "cash"
+          },
+          "prompt": "你本次选择蓝色中码毛衣，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择现金，给20元，店员明确找10元并确认本次模拟付款完成。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "blue",
+            "payment": "card"
+          },
+          "prompt": "你本次选择蓝色中码毛衣，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择刷卡，店员明确确认10元付款完成，没有现金找零。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "black",
+            "payment": "cash"
+          },
+          "prompt": "你本次选择黑色中码毛衣，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择现金，给20元，店员明确找10元并确认本次模拟付款完成。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "garment": "sweater",
+            "color": "black",
+            "payment": "card"
+          },
+          "prompt": "你本次选择黑色中码毛衣，获店员明确允许后模拟试穿，资料给定合身。与50元衬衫比较后，你保留这件促销衣物；再次询价得到店员明确的10元报价，再提出买一件的请求。你实际选择刷卡，店员明确确认10元付款完成，没有现金找零。你最后请求收据，店员明确给出了收据。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "day-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "day-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "走完一次模拟购物：选夹克或毛衣、蓝色或黑色，固定要中码；获准试穿且给定合身后询价，再买一件10元衣物。选择现金或刷卡并请求收据，八种组合均读取真实选择和明确模拟回复。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 27,
+    "theme": "shopping"
+  }
+}

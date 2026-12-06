@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-incident-reports",
+  "type": "teaching",
+  "title": "读虚构事故记录，练习报告事故或洪水",
+  "description": "根据已标注记录识别危险、伤情和灾害词，最后只练报告已有信息。",
+  "contextDefaults": { "incident": null },
+  "words": [
+    {
+      "id": "word-danger",
+      "english": "danger",
+      "translation": "危险",
+      "example": "The accident card includes a danger warning.",
+      "exampleTranslation": "事故卡有危险提示。"
+    },
+    {
+      "id": "word-accident",
+      "english": "accident",
+      "translation": "事故；意外事件",
+      "example": "The accident card includes a danger warning. Could I report the accident, please?",
+      "exampleTranslation": "事故卡有危险提示。 我想报告这次事故，谢谢。"
+    },
+    {
+      "id": "word-injury",
+      "english": "injury",
+      "translation": "受伤；伤害",
+      "example": "The report calls the cut an injury and a wound.",
+      "exampleTranslation": "报告把这处割伤标为受伤和伤口。"
+    },
+    {
+      "id": "word-wound",
+      "english": "wound",
+      "translation": "伤口",
+      "example": "The report calls the cut an injury and a wound.",
+      "exampleTranslation": "报告把这处割伤标为受伤和伤口。"
+    },
+    {
+      "id": "word-blood",
+      "english": "blood",
+      "translation": "血液；血",
+      "example": "The report lists a burn and some blood.",
+      "exampleTranslation": "记录列出一处烫伤和一些血迹。"
+    },
+    {
+      "id": "word-burn",
+      "english": "burn",
+      "translation": "烧伤；烫伤；烧",
+      "example": "The report lists a burn and some blood.",
+      "exampleTranslation": "记录列出一处烫伤和一些血迹。"
+    },
+    {
+      "id": "word-damage",
+      "english": "damage",
+      "translation": "损坏；损害",
+      "example": "The report links the damage to the flood.",
+      "exampleTranslation": "报告确认损坏与洪水有关。"
+    },
+    {
+      "id": "word-flood",
+      "english": "flood",
+      "translation": "洪水；淹水",
+      "example": "The report links the damage to the flood. I would like to report the flood, please.",
+      "exampleTranslation": "报告确认损坏与洪水有关。 我想报告这次洪水，谢谢。"
+    },
+    {
+      "id": "word-earthquake",
+      "english": "earthquake",
+      "translation": "地震",
+      "example": "The earthquake card requests rescue.",
+      "exampleTranslation": "地震卡请求救援。"
+    },
+    {
+      "id": "word-rescue",
+      "english": "rescue",
+      "translation": "救援；营救",
+      "example": "The earthquake card requests rescue.",
+      "exampleTranslation": "地震卡请求救援。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like to report the accident, please. I want to report the accident, please.",
+      "exampleTranslation": "我想报告这次事故，谢谢。 我想报告这次事故，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I report the flood, please? I would like to report the accident, please. I want to report the flood, please.",
+      "exampleTranslation": "我可以报告这次洪水吗？ 我想报告这次事故，谢谢。 我想报告这次洪水，谢谢。"
+    },
+    {
+      "id": "word-report",
+      "english": "report",
+      "translation": "报告；报告问题",
+      "example": "I want to report the accident, please. I would like to report the accident, please.",
+      "exampleTranslation": "我想报告这次事故，谢谢。 我想报告这次事故，谢谢。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "The training card requests help.",
+      "exampleTranslation": "训练卡请求帮助。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "The card asks for help.",
+      "exampleTranslation": "这张卡请求帮助。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-incident-reports-first",
+      "title": "事故与记录中的伤情名称",
+      "wordIds": ["word-danger", "word-accident", "word-injury", "word-wound", "word-blood"]
+    },
+    {
+      "id": "group-incident-reports-second",
+      "title": "损坏、灾害与求助记录",
+      "wordIds": ["word-burn", "word-damage", "word-flood", "word-earthquake", "word-rescue"]
+    },
+    {
+      "id": "group-incident-reports-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-please", "word-report", "word-card", "word-help"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "incident",
+      "title": "选要报告的资料卡",
+      "values": { "accident": "事故记录", "flood": "洪水记录" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-incident-reports-teach-1",
+      "kind": "teach",
+      "title": "事故与记录中的伤情名称",
+      "prompt": "这是虚构训练资料，五张记录分别给事故危险提示、已标注的伤口、烫伤与血液文字记录、洪水损坏报告、地震求助卡。伤情名称与因果关系均由记录明确给定，不从图片猜诊断或严重程度。最后只练报告事故或洪水，没有救援完成回复。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-incident-reports-first"
+    },
+    {
+      "id": "unit-incident-reports-teach-2",
+      "kind": "teach",
+      "title": "损坏、灾害与求助记录",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-incident-reports-second"
+    },
+    {
+      "id": "unit-incident-reports-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-incident-reports-support"
+    },
+    {
+      "id": "unit-incident-reports-recognize-1",
+      "kind": "recognize",
+      "title": "分清事故与危险提示",
+      "prompt": "卡A写明是事故记录，并附危险提示；本练习没有真实事故。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-danger",
+        "word-accident",
+        "word-card",
+        "word-injury",
+        "word-wound",
+        "word-report"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The accident card includes a danger warning.",
+      "lineTranslation": "事故卡有危险提示。",
+      "options": [
+        {
+          "id": "unit-incident-reports-recognize-1-yes",
+          "english": "The accident card includes a danger warning.",
+          "translation": "事故卡有危险提示。",
+          "wordIds": ["word-danger", "word-accident", "word-card"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-incident-reports-recognize-1-other",
+          "english": "The report calls the cut an injury and a wound.",
+          "translation": "报告把这处割伤标为受伤和伤口。",
+          "wordIds": ["word-injury", "word-wound", "word-report"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-incident-reports-recognize-2",
+      "kind": "recognize",
+      "title": "读记录给定的两个名称",
+      "prompt": "卡B已经给出伤情用词，不要求你看图判断严重程度。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-injury", "word-wound", "word-report", "word-blood", "word-burn"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The report calls the cut an injury and a wound.",
+      "lineTranslation": "报告把这处割伤标为受伤和伤口。",
+      "options": [
+        {
+          "id": "unit-incident-reports-recognize-2-yes",
+          "english": "The report calls the cut an injury and a wound.",
+          "translation": "报告把这处割伤标为受伤和伤口。",
+          "wordIds": ["word-injury", "word-wound", "word-report"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-incident-reports-recognize-2-other",
+          "english": "The report lists a burn and some blood.",
+          "translation": "记录列出一处烫伤和一些血迹。",
+          "wordIds": ["word-blood", "word-burn", "word-report"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-incident-reports-recognize-3",
+      "kind": "recognize",
+      "title": "读文字伤情记录",
+      "prompt": "卡C只是明确的文字记录，没有让你判断伤情原因或处理办法。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-blood", "word-burn", "word-report", "word-damage", "word-flood"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The report lists a burn and some blood.",
+      "lineTranslation": "记录列出一处烫伤和一些血迹。",
+      "options": [
+        {
+          "id": "unit-incident-reports-recognize-3-yes",
+          "english": "The report lists a burn and some blood.",
+          "translation": "记录列出一处烫伤和一些血迹。",
+          "wordIds": ["word-blood", "word-burn", "word-report"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-incident-reports-recognize-3-other",
+          "english": "The report links the damage to the flood.",
+          "translation": "报告确认损坏与洪水有关。",
+          "wordIds": ["word-damage", "word-flood", "word-report"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-incident-reports-recognize-4",
+      "kind": "recognize",
+      "title": "按报告读损坏来源",
+      "prompt": "卡D明确给出洪水造成损坏的关系，不从损坏反推灾害。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-damage",
+        "word-flood",
+        "word-report",
+        "word-earthquake",
+        "word-rescue",
+        "word-card"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The report links the damage to the flood.",
+      "lineTranslation": "报告确认损坏与洪水有关。",
+      "options": [
+        {
+          "id": "unit-incident-reports-recognize-4-yes",
+          "english": "The report links the damage to the flood.",
+          "translation": "报告确认损坏与洪水有关。",
+          "wordIds": ["word-damage", "word-flood", "word-report"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-incident-reports-recognize-4-other",
+          "english": "The earthquake card requests rescue.",
+          "translation": "地震卡请求救援。",
+          "wordIds": ["word-earthquake", "word-rescue", "word-card"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-incident-reports-recognize-5",
+      "kind": "recognize",
+      "title": "保留救援的请求状态",
+      "prompt": "卡E已标地震，只写需要救援；没有人员已获救的消息。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-earthquake", "word-rescue", "word-card", "word-danger", "word-accident"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The earthquake card requests rescue.",
+      "lineTranslation": "地震卡请求救援。",
+      "options": [
+        {
+          "id": "unit-incident-reports-recognize-5-yes",
+          "english": "The earthquake card requests rescue.",
+          "translation": "地震卡请求救援。",
+          "wordIds": ["word-earthquake", "word-rescue", "word-card"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-incident-reports-recognize-5-other",
+          "english": "The accident card includes a danger warning.",
+          "translation": "事故卡有危险提示。",
+          "wordIds": ["word-danger", "word-accident", "word-card"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-incident-reports-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我想报告这次事故，谢谢。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-accident", "word-i", "word-please", "word-report"],
+      "tokens": ["I", "would", "like", "to", "report", "the", "accident,", "please."],
+      "options": [
+        {
+          "id": "unit-incident-reports-order-answer",
+          "english": "I would like to report the accident, please.",
+          "translation": "我想报告这次事故，谢谢。",
+          "wordIds": ["word-accident", "word-i", "word-please", "word-report"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I would like to report the accident, please."]
+        }
+      ]
+    },
+    {
+      "id": "unit-incident-reports-choice",
+      "kind": "choice",
+      "title": "选要报告的资料卡",
+      "prompt": "事故与洪水两张训练卡都可报告，内容已经给定；选一张，只提出报告请求。",
+      "requiresWordIds": ["word-accident", "word-i", "word-please", "word-report", "word-flood"],
+      "options": [
+        {
+          "id": "unit-incident-reports-choose-accident",
+          "english": "I would like to report the accident, please.",
+          "translation": "我想报告这次事故，谢谢。",
+          "wordIds": ["word-accident", "word-i", "word-please", "word-report"],
+          "acceptable": true,
+          "feedback": "你选择了事故记录。接下来用这一项做完整表达。",
+          "effects": { "incident": "accident" }
+        },
+        {
+          "id": "unit-incident-reports-choose-flood",
+          "english": "I would like to report the flood, please.",
+          "translation": "我想报告这次洪水，谢谢。",
+          "wordIds": ["word-flood", "word-i", "word-please", "word-report"],
+          "acceptable": true,
+          "feedback": "你选择了洪水记录。接下来用这一项做完整表达。",
+          "effects": { "incident": "flood" }
+        }
+      ]
+    },
+    {
+      "id": "unit-incident-reports-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只报告所选训练卡已有的信息。",
+      "requiresWordIds": ["word-accident", "word-i", "word-please", "word-report", "word-flood"],
+      "speaker": "虚构报告接收员 Mei",
+      "line": "Which incident would you like to report?",
+      "lineTranslation": "你想报告哪张事件卡？",
+      "cases": [
+        {
+          "when": { "incident": "accident" },
+          "prompt": "只报告所选训练卡已有的信息。",
+          "options": [
+            {
+              "id": "unit-incident-reports-express-accident",
+              "english": "I would like to report the accident, please.",
+              "translation": "我想报告这次事故，谢谢。",
+              "wordIds": ["word-accident", "word-i", "word-please", "word-report"],
+              "acceptable": true,
+              "feedback": "你请求报告给定事故，没有诊断、派遣或救援完成消息。",
+              "accepted": [
+                "I would like to report the accident, please.",
+                "Could I report the accident, please?",
+                "I want to report the accident, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "incident": "flood" },
+          "prompt": "只报告所选训练卡已有的信息。",
+          "options": [
+            {
+              "id": "unit-incident-reports-express-flood",
+              "english": "I would like to report the flood, please.",
+              "translation": "我想报告这次洪水，谢谢。",
+              "wordIds": ["word-flood", "word-i", "word-please", "word-report"],
+              "acceptable": true,
+              "feedback": "你请求报告给定洪水，没有诊断、派遣或救援完成消息。",
+              "accepted": [
+                "I would like to report the flood, please.",
+                "Could I report the flood, please?",
+                "I want to report the flood, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which incident would you like to report?",
+        "replyTranslation": "你想报告哪张事件卡？"
+      }
+    },
+    {
+      "id": "unit-incident-reports-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "incident": "accident" },
+          "prompt": "你请求报告给定事故，没有诊断、派遣或救援完成消息。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-incident-reports-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-incident-reports-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "incident": "flood" },
+          "prompt": "你请求报告给定洪水，没有诊断、派遣或救援完成消息。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-incident-reports-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-incident-reports-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "根据已标注记录识别危险、伤情和灾害词，最后只练报告已有信息。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 188,
+    "theme": "health"
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-currencies-and-money",
+  "type": "teaching",
+  "title": "读模拟金额表，询问借款或账户栏的词义",
+  "description": "认识美元、欧元、分、练习汇率、硬币、收入、借款、欠款与账户标签。",
+  "contextDefaults": { "field": null },
+  "words": [
+    {
+      "id": "word-dollar",
+      "english": "dollar",
+      "translation": "美元",
+      "example": "The dollar card shows two dollars; the euro card shows one euro.",
+      "exampleTranslation": "美元卡写两美元；欧元卡写一欧元。"
+    },
+    {
+      "id": "word-euro",
+      "english": "euro",
+      "translation": "欧元",
+      "example": "The dollar card shows two dollars; the euro card shows one euro.",
+      "exampleTranslation": "美元卡写两美元；欧元卡写一欧元。"
+    },
+    {
+      "id": "word-cent",
+      "english": "cent",
+      "translation": "分（货币单位）",
+      "example": "The practice rate is two dollars per euro; the coin is worth ten cents.",
+      "exampleTranslation": "练习汇率是每欧元两美元；这枚硬币价值十美分。"
+    },
+    {
+      "id": "word-rate",
+      "english": "rate",
+      "translation": "比率；汇率",
+      "example": "The practice rate is two dollars per euro; the coin is worth ten cents.",
+      "exampleTranslation": "练习汇率是每欧元两美元；这枚硬币价值十美分。"
+    },
+    {
+      "id": "word-value",
+      "english": "value",
+      "translation": "价值；数值",
+      "example": "This coin has a value of ten cents.",
+      "exampleTranslation": "这枚硬币价值十美分。"
+    },
+    {
+      "id": "word-coin",
+      "english": "coin",
+      "translation": "硬币",
+      "example": "This coin has a value of ten cents.",
+      "exampleTranslation": "这枚硬币价值十美分。"
+    },
+    {
+      "id": "word-income",
+      "english": "income",
+      "translation": "收入",
+      "example": "The income is 20 dollars; the loan field is blank.",
+      "exampleTranslation": "收入是20美元；借款栏是空的。"
+    },
+    {
+      "id": "word-loan",
+      "english": "loan",
+      "translation": "贷款；借款",
+      "example": "The income is 20 dollars; the loan field is blank. I'd like an explanation of this form's loan field, please.",
+      "exampleTranslation": "收入是20美元；借款栏是空的。 可以请你解释这张表上的借款栏吗？"
+    },
+    {
+      "id": "word-debt",
+      "english": "debt",
+      "translation": "债务；欠款",
+      "example": "The debt is four dollars on account K01.",
+      "exampleTranslation": "虚构账户K01上的欠款是四美元。"
+    },
+    {
+      "id": "word-account",
+      "english": "account",
+      "translation": "账户",
+      "example": "The debt is four dollars on account K01. Could you explain the account field on this form, please? I'd like an explanation of this form's account field, please.",
+      "exampleTranslation": "虚构账户K01上的欠款是四美元。 可以请你解释这张表上的账户栏吗？ 可以请你解释这张表上的账户栏吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain the loan field on this form. Please explain what the loan field means on this form.",
+      "exampleTranslation": "请解释这张表上的借款栏。 可以请你解释这张表上的借款栏吗？"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "This form has a blank loan field. Could you explain the loan field on this form, please? Please explain what the account field means on this form.",
+      "exampleTranslation": "这张表的借款栏为空。 可以请你解释这张表上的借款栏吗？ 可以请你解释这张表上的账户栏吗？"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "The coin is worth ten cents. This coin has a value of ten cents.",
+      "exampleTranslation": "这枚硬币价值十美分。 这枚硬币价值十美分。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-currencies-and-money-first",
+      "title": "货币、分与价值",
+      "wordIds": ["word-dollar", "word-euro", "word-cent", "word-rate", "word-value"]
+    },
+    {
+      "id": "group-currencies-and-money-second",
+      "title": "硬币、收入与表格标签",
+      "wordIds": ["word-coin", "word-income", "word-loan", "word-debt", "word-account"]
+    },
+    {
+      "id": "group-currencies-and-money-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-form", "word-ten"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "field",
+      "title": "本次请求解释的金额表字段",
+      "values": { "loan": "空白借款栏", "account": "账户栏" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-currencies-and-money-teach-1",
+      "kind": "teach",
+      "title": "货币、分与价值",
+      "prompt": "全部金额资料均为虚构练习表。A卡写2美元与1欧元；B给定练习汇率每欧元2美元，并把一枚硬币价值标为10美分。角色Lin的收入卡写20美元，欠款栏4美元；loan借款栏为空，account账户栏是虚构代号K01。最后只解释字段，不做兑换、借款或账户操作。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-currencies-and-money-first"
+    },
+    {
+      "id": "unit-currencies-and-money-teach-2",
+      "kind": "teach",
+      "title": "硬币、收入与表格标签",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-currencies-and-money-second"
+    },
+    {
+      "id": "unit-currencies-and-money-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-currencies-and-money-support"
+    },
+    {
+      "id": "unit-currencies-and-money-recognize-1",
+      "kind": "recognize",
+      "title": "读两种货币金额",
+      "prompt": "A卡分别列2美元和1欧元。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-dollar", "word-euro", "word-cent", "word-rate", "word-coin", "word-ten"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The dollar card shows two dollars; the euro card shows one euro.",
+      "lineTranslation": "美元卡写两美元；欧元卡写一欧元。",
+      "options": [
+        {
+          "id": "unit-currencies-and-money-recognize-1-yes",
+          "english": "The dollar card shows two dollars; the euro card shows one euro.",
+          "translation": "美元卡写两美元；欧元卡写一欧元。",
+          "wordIds": ["word-dollar", "word-euro"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-currencies-and-money-recognize-1-other",
+          "english": "The practice rate is two dollars per euro; the coin is worth ten cents.",
+          "translation": "练习汇率是每欧元两美元；这枚硬币价值十美分。",
+          "wordIds": ["word-dollar", "word-euro", "word-cent", "word-rate", "word-coin", "word-ten"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-currencies-and-money-recognize-2",
+      "kind": "recognize",
+      "title": "读练习汇率与币值",
+      "prompt": "B卡明给练习汇率，并注明10 cents是美元的分。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-dollar",
+        "word-euro",
+        "word-cent",
+        "word-rate",
+        "word-coin",
+        "word-ten",
+        "word-value"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The practice rate is two dollars per euro; the coin is worth ten cents.",
+      "lineTranslation": "练习汇率是每欧元两美元；这枚硬币价值十美分。",
+      "options": [
+        {
+          "id": "unit-currencies-and-money-recognize-2-yes",
+          "english": "The practice rate is two dollars per euro; the coin is worth ten cents.",
+          "translation": "练习汇率是每欧元两美元；这枚硬币价值十美分。",
+          "wordIds": ["word-dollar", "word-euro", "word-cent", "word-rate", "word-coin", "word-ten"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-currencies-and-money-recognize-2-other",
+          "english": "This coin has a value of ten cents.",
+          "translation": "这枚硬币价值十美分。",
+          "wordIds": ["word-cent", "word-value", "word-coin", "word-ten"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-currencies-and-money-recognize-3",
+      "kind": "recognize",
+      "title": "区分物品与价值",
+      "prompt": "同一枚硬币的价值在本卡明确写成10美分。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-cent",
+        "word-value",
+        "word-coin",
+        "word-ten",
+        "word-dollar",
+        "word-income",
+        "word-loan"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This coin has a value of ten cents.",
+      "lineTranslation": "这枚硬币价值十美分。",
+      "options": [
+        {
+          "id": "unit-currencies-and-money-recognize-3-yes",
+          "english": "This coin has a value of ten cents.",
+          "translation": "这枚硬币价值十美分。",
+          "wordIds": ["word-cent", "word-value", "word-coin", "word-ten"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-currencies-and-money-recognize-3-other",
+          "english": "The income is 20 dollars; the loan field is blank.",
+          "translation": "收入是20美元；借款栏是空的。",
+          "wordIds": ["word-dollar", "word-income", "word-loan"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-currencies-and-money-recognize-4",
+      "kind": "recognize",
+      "title": "分清收入与空白借款栏",
+      "prompt": "Lin的虚构金额表有收入数值，没有给出任何借款。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-dollar", "word-income", "word-loan", "word-debt", "word-account"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The income is 20 dollars; the loan field is blank.",
+      "lineTranslation": "收入是20美元；借款栏是空的。",
+      "options": [
+        {
+          "id": "unit-currencies-and-money-recognize-4-yes",
+          "english": "The income is 20 dollars; the loan field is blank.",
+          "translation": "收入是20美元；借款栏是空的。",
+          "wordIds": ["word-dollar", "word-income", "word-loan"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-currencies-and-money-recognize-4-other",
+          "english": "The debt is four dollars on account K01.",
+          "translation": "虚构账户K01上的欠款是四美元。",
+          "wordIds": ["word-dollar", "word-debt", "word-account"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-currencies-and-money-recognize-5",
+      "kind": "recognize",
+      "title": "读给定欠款与账户代号",
+      "prompt": "K01是假账户代号，4美元欠款仅来自角色卡。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-dollar", "word-debt", "word-account", "word-euro"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The debt is four dollars on account K01.",
+      "lineTranslation": "虚构账户K01上的欠款是四美元。",
+      "options": [
+        {
+          "id": "unit-currencies-and-money-recognize-5-yes",
+          "english": "The debt is four dollars on account K01.",
+          "translation": "虚构账户K01上的欠款是四美元。",
+          "wordIds": ["word-dollar", "word-debt", "word-account"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-currencies-and-money-recognize-5-other",
+          "english": "The dollar card shows two dollars; the euro card shows one euro.",
+          "translation": "美元卡写两美元；欧元卡写一欧元。",
+          "wordIds": ["word-dollar", "word-euro"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-currencies-and-money-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这枚硬币价值十美分。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-cent", "word-value", "word-coin", "word-ten"],
+      "tokens": ["This", "coin", "has", "a", "value", "of", "ten", "cents."],
+      "options": [
+        {
+          "id": "unit-currencies-and-money-order-answer",
+          "english": "This coin has a value of ten cents.",
+          "translation": "这枚硬币价值十美分。",
+          "wordIds": ["word-cent", "word-value", "word-coin", "word-ten"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["This coin has a value of ten cents."]
+        }
+      ]
+    },
+    {
+      "id": "unit-currencies-and-money-choice",
+      "kind": "choice",
+      "title": "本次请求解释的金额表字段",
+      "prompt": "可询问空白loan借款栏，或account账户栏的含义。选择词义询问。",
+      "requiresWordIds": ["word-loan", "word-please", "word-form", "word-account"],
+      "options": [
+        {
+          "id": "unit-currencies-and-money-choose-loan",
+          "english": "Could you explain the loan field on this form, please?",
+          "translation": "可以请你解释这张表上的借款栏吗？",
+          "wordIds": ["word-loan", "word-please", "word-form"],
+          "acceptable": true,
+          "feedback": "你选择了空白借款栏。接下来用这一项做完整表达。",
+          "effects": { "field": "loan" }
+        },
+        {
+          "id": "unit-currencies-and-money-choose-account",
+          "english": "Could you explain the account field on this form, please?",
+          "translation": "可以请你解释这张表上的账户栏吗？",
+          "wordIds": ["word-account", "word-please", "word-form"],
+          "acceptable": true,
+          "feedback": "你选择了账户栏。接下来用这一项做完整表达。",
+          "effects": { "field": "account" }
+        }
+      ]
+    },
+    {
+      "id": "unit-currencies-and-money-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只询问所选字段的含义。",
+      "requiresWordIds": ["word-loan", "word-please", "word-form", "word-account"],
+      "speaker": "模拟金额资料员 Jo",
+      "line": "Which field would you like explained?",
+      "lineTranslation": "你想请我解释哪个字段？",
+      "cases": [
+        {
+          "when": { "field": "loan" },
+          "prompt": "只询问所选字段的含义。",
+          "options": [
+            {
+              "id": "unit-currencies-and-money-express-loan",
+              "english": "Could you explain the loan field on this form, please?",
+              "translation": "可以请你解释这张表上的借款栏吗？",
+              "wordIds": ["word-loan", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你请求解释空白借款栏，并未申请或得到借款。",
+              "accepted": [
+                "Could you explain the loan field on this form, please?",
+                "Please explain what the loan field means on this form.",
+                "I'd like an explanation of this form's loan field, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "field": "account" },
+          "prompt": "只询问所选字段的含义。",
+          "options": [
+            {
+              "id": "unit-currencies-and-money-express-account",
+              "english": "Could you explain the account field on this form, please?",
+              "translation": "可以请你解释这张表上的账户栏吗？",
+              "wordIds": ["word-account", "word-please", "word-form"],
+              "acceptable": true,
+              "feedback": "你请求解释虚构账户栏的含义。",
+              "accepted": [
+                "Could you explain the account field on this form, please?",
+                "Please explain what the account field means on this form.",
+                "I'd like an explanation of this form's account field, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which field would you like explained?",
+        "replyTranslation": "你想请我解释哪个字段？"
+      }
+    },
+    {
+      "id": "unit-currencies-and-money-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "field": "loan" },
+          "prompt": "你请求解释空白借款栏，并未申请或得到借款。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-currencies-and-money-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-currencies-and-money-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "field": "account" },
+          "prompt": "你请求解释虚构账户栏的含义。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-currencies-and-money-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-currencies-and-money-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识美元、欧元、分、练习汇率、硬币、收入、借款、欠款与账户标签。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 145,
+    "theme": "money"
+  }
+}

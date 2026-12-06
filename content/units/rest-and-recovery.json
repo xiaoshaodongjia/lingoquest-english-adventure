@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-rest-and-recovery",
+  "type": "teaching",
+  "title": "分清休息、呼吸和医疗资料词，提出解释请求",
+  "description": "用虚构日程、动作和医疗资料卡分清休息、锻炼、伸展、呼吸动作、一口气、体温、症状、治疗、康复和紧急情况。只读既有卡片并请求解释，不给恢复或治疗建议。",
+  "contextDefaults": { "term": null },
+  "words": [
+    {
+      "id": "word-rest",
+      "english": "rest",
+      "translation": "休息",
+      "example": "This schedule has rest and exercise.",
+      "exampleTranslation": "这张日程有休息与锻炼。"
+    },
+    {
+      "id": "word-exercise",
+      "english": "exercise",
+      "translation": "锻炼；运动",
+      "example": "This schedule has rest and exercise.",
+      "exampleTranslation": "这张日程有休息与锻炼。"
+    },
+    {
+      "id": "word-stretch",
+      "english": "stretch",
+      "translation": "伸展；伸展身体",
+      "example": "The actor can stretch and breathe slowly.",
+      "exampleTranslation": "这位演员可以伸展身体并慢慢呼吸。"
+    },
+    {
+      "id": "word-breathe",
+      "english": "breathe",
+      "translation": "呼吸（动词）",
+      "example": "The actor can stretch and breathe slowly.",
+      "exampleTranslation": "这位演员可以伸展身体并慢慢呼吸。"
+    },
+    {
+      "id": "word-breath",
+      "english": "breath",
+      "translation": "一口气；呼吸（名词）",
+      "example": "The nurse notes each breath and the temperature.",
+      "exampleTranslation": "护士记录每一口气和体温。"
+    },
+    {
+      "id": "word-temperature",
+      "english": "temperature",
+      "translation": "温度；体温",
+      "example": "The nurse notes each breath and the temperature.",
+      "exampleTranslation": "护士记录每一口气和体温。"
+    },
+    {
+      "id": "word-symptom",
+      "english": "symptom",
+      "translation": "症状",
+      "example": "Please explain the symptom and treatment on this card. Could you explain this symptom label, please? Please explain the symptom label on this card. I'd like an explanation of this symptom label, please.",
+      "exampleTranslation": "请解释这张卡上的症状与治疗标签。 可以请你解释这个症状标签吗？ 可以请你解释这个症状标签吗？ 可以请你解释这个症状标签吗？"
+    },
+    {
+      "id": "word-treatment",
+      "english": "treatment",
+      "translation": "治疗；治疗方式",
+      "example": "Please explain the symptom and treatment on this card. Could you explain this treatment label, please? Please explain the treatment label on this card. I'd like an explanation of this treatment label, please.",
+      "exampleTranslation": "请解释这张卡上的症状与治疗标签。 可以请你解释这个治疗标签吗？ 可以请你解释这个治疗标签吗？ 可以请你解释这个治疗标签吗？"
+    },
+    {
+      "id": "word-recover",
+      "english": "recover",
+      "translation": "恢复；康复",
+      "example": "How will Jo recover after this emergency?",
+      "exampleTranslation": "Jo在这次紧急情况后将怎样康复？"
+    },
+    {
+      "id": "word-emergency",
+      "english": "emergency",
+      "translation": "紧急情况",
+      "example": "How will Jo recover after this emergency?",
+      "exampleTranslation": "Jo在这次紧急情况后将怎样康复？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain this symptom.",
+      "exampleTranslation": "请解释这个症状标签。"
+    },
+    {
+      "id": "word-nurse",
+      "english": "nurse",
+      "translation": "护士",
+      "example": "The nurse reads this fictional chart.",
+      "exampleTranslation": "护士读这张虚构资料表。"
+    },
+    {
+      "id": "word-slow",
+      "english": "slow",
+      "translation": "慢的；slowly 表示慢慢地",
+      "example": "The actor can breathe slowly.",
+      "exampleTranslation": "这位演员可以慢慢呼吸。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-rest-and-recovery-first",
+      "title": "休息、动作与一口气",
+      "wordIds": ["word-rest", "word-exercise", "word-stretch", "word-breathe", "word-breath"]
+    },
+    {
+      "id": "group-rest-and-recovery-second",
+      "title": "体温、症状与医疗资料",
+      "wordIds": ["word-temperature", "word-symptom", "word-treatment", "word-recover", "word-emergency"]
+    },
+    {
+      "id": "group-rest-and-recovery-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-nurse", "word-slow"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "term",
+      "title": "本次请求解释的资料标签",
+      "values": { "symptom": "症状标签", "treatment": "治疗标签" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-rest-and-recovery-teach-1",
+      "kind": "teach",
+      "title": "休息、动作与一口气",
+      "prompt": "虚构语言资料有五类卡：A日程上的休息与锻炼，B演员伸展与慢慢呼吸的动作，C护士记录每口气和体温的表，D症状与治疗标签，E故事中的紧急情况及如何康复的提问。breathe是动作动词，breath是一口气这个名词。最后只请求解释卡片标签。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-rest-and-recovery-first"
+    },
+    {
+      "id": "unit-rest-and-recovery-teach-2",
+      "kind": "teach",
+      "title": "体温、症状与医疗资料",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-rest-and-recovery-second"
+    },
+    {
+      "id": "unit-rest-and-recovery-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-rest-and-recovery-support"
+    },
+    {
+      "id": "unit-rest-and-recovery-recognize-1",
+      "kind": "recognize",
+      "title": "区分两项日程",
+      "prompt": "A卡只列出休息与锻炼两种活动名称，不建议任何人的运动量。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-rest", "word-exercise", "word-stretch", "word-breathe", "word-slow"],
+      "speaker": "模拟语言资料员 Jo",
+      "line": "This schedule has rest and exercise.",
+      "lineTranslation": "这张日程有休息与锻炼。",
+      "options": [
+        {
+          "id": "unit-rest-and-recovery-recognize-1-yes",
+          "english": "This schedule has rest and exercise.",
+          "translation": "这张日程有休息与锻炼。",
+          "wordIds": ["word-rest", "word-exercise"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-rest-and-recovery-recognize-1-other",
+          "english": "The actor can stretch and breathe slowly.",
+          "translation": "这位演员可以伸展身体并慢慢呼吸。",
+          "wordIds": ["word-stretch", "word-breathe", "word-slow"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rest-and-recovery-recognize-2",
+      "kind": "recognize",
+      "title": "认出两个动作动词",
+      "prompt": "B卡描述虚构演员两个演示动作，不作为呼吸训练或健康建议。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-stretch",
+        "word-breathe",
+        "word-slow",
+        "word-breath",
+        "word-temperature",
+        "word-nurse"
+      ],
+      "speaker": "模拟演示主持人 Mei",
+      "line": "The actor can stretch and breathe slowly.",
+      "lineTranslation": "这位演员可以伸展身体并慢慢呼吸。",
+      "options": [
+        {
+          "id": "unit-rest-and-recovery-recognize-2-yes",
+          "english": "The actor can stretch and breathe slowly.",
+          "translation": "这位演员可以伸展身体并慢慢呼吸。",
+          "wordIds": ["word-stretch", "word-breathe", "word-slow"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-rest-and-recovery-recognize-2-other",
+          "english": "The nurse notes each breath and the temperature.",
+          "translation": "护士记录每一口气和体温。",
+          "wordIds": ["word-breath", "word-temperature", "word-nurse"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rest-and-recovery-recognize-3",
+      "kind": "recognize",
+      "title": "区分名词与测量标签",
+      "prompt": "C卡的breath指一口气，temperature在这张表中指体温。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-breath",
+        "word-temperature",
+        "word-nurse",
+        "word-symptom",
+        "word-treatment",
+        "word-please"
+      ],
+      "speaker": "模拟语言资料员 Jo",
+      "line": "The nurse notes each breath and the temperature.",
+      "lineTranslation": "护士记录每一口气和体温。",
+      "options": [
+        {
+          "id": "unit-rest-and-recovery-recognize-3-yes",
+          "english": "The nurse notes each breath and the temperature.",
+          "translation": "护士记录每一口气和体温。",
+          "wordIds": ["word-breath", "word-temperature", "word-nurse"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-rest-and-recovery-recognize-3-other",
+          "english": "Please explain the symptom and treatment on this card.",
+          "translation": "请解释这张卡上的症状与治疗标签。",
+          "wordIds": ["word-symptom", "word-treatment", "word-please"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rest-and-recovery-recognize-4",
+      "kind": "recognize",
+      "title": "提出资料解释请求",
+      "prompt": "D卡给出两个词栏，只请求解释标签含义，不表示已经接受治疗。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-symptom", "word-treatment", "word-please", "word-recover", "word-emergency"],
+      "speaker": "模拟资料阅读者 Lin",
+      "line": "Please explain the symptom and treatment on this card.",
+      "lineTranslation": "请解释这张卡上的症状与治疗标签。",
+      "options": [
+        {
+          "id": "unit-rest-and-recovery-recognize-4-yes",
+          "english": "Please explain the symptom and treatment on this card.",
+          "translation": "请解释这张卡上的症状与治疗标签。",
+          "wordIds": ["word-symptom", "word-treatment", "word-please"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-rest-and-recovery-recognize-4-other",
+          "english": "How will Jo recover after this emergency?",
+          "translation": "Jo在这次紧急情况后将怎样康复？",
+          "wordIds": ["word-recover", "word-emergency"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rest-and-recovery-recognize-5",
+      "kind": "recognize",
+      "title": "认出关于故事的提问",
+      "prompt": "E卡只提出故事人物如何康复的问题，没有给出治疗方案或康复保证。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-recover", "word-emergency", "word-rest", "word-exercise"],
+      "speaker": "模拟故事阅读者 Lin",
+      "line": "How will Jo recover after this emergency?",
+      "lineTranslation": "Jo在这次紧急情况后将怎样康复？",
+      "options": [
+        {
+          "id": "unit-rest-and-recovery-recognize-5-yes",
+          "english": "How will Jo recover after this emergency?",
+          "translation": "Jo在这次紧急情况后将怎样康复？",
+          "wordIds": ["word-recover", "word-emergency"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-rest-and-recovery-recognize-5-other",
+          "english": "This schedule has rest and exercise.",
+          "translation": "这张日程有休息与锻炼。",
+          "wordIds": ["word-rest", "word-exercise"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-rest-and-recovery-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这张日程有休息与锻炼。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-rest", "word-exercise"],
+      "tokens": ["This", "schedule", "has", "rest", "and", "exercise."],
+      "options": [
+        {
+          "id": "unit-rest-and-recovery-order-answer",
+          "english": "This schedule has rest and exercise.",
+          "translation": "这张日程有休息与锻炼。",
+          "wordIds": ["word-rest", "word-exercise"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["This schedule has rest and exercise."]
+        }
+      ]
+    },
+    {
+      "id": "unit-rest-and-recovery-choice",
+      "kind": "choice",
+      "title": "本次请求解释的资料标签",
+      "prompt": "资料台可解释卡片中symptom或treatment这个标签的词义。选择一栏询问，不选择任何个人治疗。",
+      "requiresWordIds": ["word-symptom", "word-please", "word-treatment"],
+      "options": [
+        {
+          "id": "unit-rest-and-recovery-choose-symptom",
+          "english": "Could you explain this symptom label, please?",
+          "translation": "可以请你解释这个症状标签吗？",
+          "wordIds": ["word-symptom", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了症状标签。接下来用这一项做完整表达。",
+          "effects": { "term": "symptom" }
+        },
+        {
+          "id": "unit-rest-and-recovery-choose-treatment",
+          "english": "Could you explain this treatment label, please?",
+          "translation": "可以请你解释这个治疗标签吗？",
+          "wordIds": ["word-treatment", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了治疗标签。接下来用这一项做完整表达。",
+          "effects": { "term": "treatment" }
+        }
+      ]
+    },
+    {
+      "id": "unit-rest-and-recovery-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按选择请求解释一个词栏。",
+      "requiresWordIds": ["word-symptom", "word-please", "word-treatment"],
+      "speaker": "模拟医疗语言资料员 Jo",
+      "line": "Which label would you like explained?",
+      "lineTranslation": "你想请我解释哪个标签？",
+      "cases": [
+        {
+          "when": { "term": "symptom" },
+          "prompt": "按选择请求解释一个词栏。",
+          "options": [
+            {
+              "id": "unit-rest-and-recovery-express-symptom",
+              "english": "Could you explain this symptom label, please?",
+              "translation": "可以请你解释这个症状标签吗？",
+              "wordIds": ["word-symptom", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求解释symptom标签。",
+              "accepted": [
+                "Could you explain this symptom label, please?",
+                "Please explain the symptom label on this card.",
+                "I'd like an explanation of this symptom label, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "term": "treatment" },
+          "prompt": "按选择请求解释一个词栏。",
+          "options": [
+            {
+              "id": "unit-rest-and-recovery-express-treatment",
+              "english": "Could you explain this treatment label, please?",
+              "translation": "可以请你解释这个治疗标签吗？",
+              "wordIds": ["word-treatment", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求解释treatment标签，没有选择或接受治疗。",
+              "accepted": [
+                "Could you explain this treatment label, please?",
+                "Please explain the treatment label on this card.",
+                "I'd like an explanation of this treatment label, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which label would you like explained?",
+        "replyTranslation": "你想请我解释哪个标签？"
+      }
+    },
+    {
+      "id": "unit-rest-and-recovery-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "term": "symptom" },
+          "prompt": "你请求解释symptom标签， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-rest-and-recovery-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-rest-and-recovery-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "term": "treatment" },
+          "prompt": "你请求解释treatment标签，没有选择或接受治疗。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-rest-and-recovery-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-rest-and-recovery-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构日程、动作和医疗资料卡分清休息、锻炼、伸展、呼吸动作、一口气、体温、症状、治疗、康复和紧急情况。只读既有卡片并请求解释，不给恢复或治疗建议。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 93,
+    "theme": "health"
+  }
+}

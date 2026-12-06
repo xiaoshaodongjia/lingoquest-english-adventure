@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-outdoor-places",
+  "type": "teaching",
+  "title": "读自然地点地图，再请求去处的地图",
+  "description": "用虚构风景地图认识海滩、山林、河流与岛、海和大洋、山丘、山谷及景色，再选择海滩或森林并请求地图。",
+  "contextDefaults": {
+    "place": null
+  },
+  "words": [
+    {
+      "id": "word-beach",
+      "english": "beach",
+      "translation": "海滩",
+      "example": "The beach is beside the sea. The beach map, please. Can I have a map of the beach, please? Could I have a map of the beach, please? I'd like a map of the beach, please. May I have a map of the beach, please?",
+      "exampleTranslation": "海滩在海边。 请给我海滩地图。 可以请你给我一张海滩地图吗？ 可以请你给我一张海滩地图吗？ 可以请你给我一张海滩地图吗？ 可以请你给我一张海滩地图吗？"
+    },
+    {
+      "id": "word-mountain",
+      "english": "mountain",
+      "translation": "山；高山",
+      "example": "The forest is on the mountain.",
+      "exampleTranslation": "森林在山上。"
+    },
+    {
+      "id": "word-forest",
+      "english": "forest",
+      "translation": "森林",
+      "example": "The forest is on the mountain. The forest map, please. Can I have a map of the forest, please? Could I have a map of the forest, please? I'd like a map of the forest, please. May I have a map of the forest, please?",
+      "exampleTranslation": "森林在山上。 请给我森林地图。 可以请你给我一张森林地图吗？ 可以请你给我一张森林地图吗？ 可以请你给我一张森林地图吗？ 可以请你给我一张森林地图吗？"
+    },
+    {
+      "id": "word-river",
+      "english": "river",
+      "translation": "河流",
+      "example": "The island is in the river.",
+      "exampleTranslation": "这座岛在河中。"
+    },
+    {
+      "id": "word-island",
+      "english": "island",
+      "translation": "岛",
+      "example": "The island is in the river.",
+      "exampleTranslation": "这座岛在河中。"
+    },
+    {
+      "id": "word-sea",
+      "english": "sea",
+      "translation": "海",
+      "example": "The beach is beside the sea.",
+      "exampleTranslation": "海滩在海边。"
+    },
+    {
+      "id": "word-ocean",
+      "english": "ocean",
+      "translation": "海洋；大洋",
+      "example": "The hill has a view of the ocean.",
+      "exampleTranslation": "从小山上能看到海洋。"
+    },
+    {
+      "id": "word-hill",
+      "english": "hill",
+      "translation": "小山；山丘",
+      "example": "The hill has a view of the ocean.",
+      "exampleTranslation": "从小山上能看到海洋。"
+    },
+    {
+      "id": "word-valley",
+      "english": "valley",
+      "translation": "山谷",
+      "example": "The valley has a wide view.",
+      "exampleTranslation": "山谷的视野开阔。"
+    },
+    {
+      "id": "word-view",
+      "english": "view",
+      "translation": "景色；视野",
+      "example": "The hill has a view of the ocean. The valley has a wide view.",
+      "exampleTranslation": "从小山上能看到海洋。 山谷的视野开阔。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The hill has a view of the ocean. The valley has a wide view. Can I have a map of the beach, please? Can I have a map of the forest, please?",
+      "exampleTranslation": "从小山上能看到海洋。 山谷的视野开阔。 可以请你给我一张海滩地图吗？ 可以请你给我一张森林地图吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The beach map, please. The forest map, please. Can I have a map of the beach, please? Can I have a map of the forest, please?",
+      "exampleTranslation": "请给我海滩地图。 请给我森林地图。 可以请你给我一张海滩地图吗？ 可以请你给我一张森林地图吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The beach map, please. The forest map, please. Can I have a map of the beach, please? Can I have a map of the forest, please?",
+      "exampleTranslation": "请给我海滩地图。 请给我森林地图。 可以请你给我一张海滩地图吗？ 可以请你给我一张森林地图吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a map of the beach, please? Can I have a map of the forest, please?",
+      "exampleTranslation": "可以请你给我一张海滩地图吗？ 可以请你给我一张森林地图吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-outdoor-places-1",
+      "title": "海滩、山林与河岛",
+      "wordIds": ["word-beach", "word-mountain", "word-forest", "word-river", "word-island"]
+    },
+    {
+      "id": "group-outdoor-places-2",
+      "title": "海洋、山丘、山谷与景色",
+      "wordIds": ["word-sea", "word-ocean", "word-hill", "word-valley", "word-view"]
+    },
+    {
+      "id": "group-outdoor-places-3",
+      "title": "自然地点地图请求",
+      "wordIds": ["word-have", "word-map", "word-please", "word-can"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "place",
+      "title": "本次请求并收到的模拟地点地图",
+      "values": {
+        "beach": "海滩地图",
+        "forest": "森林地图"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-outdoor-places-teach-1",
+      "kind": "teach",
+      "title": "海滩、山林与河岛",
+      "prompt": "先看虚构地图词卡；mountain/hill 分别对应本图的高山/小山，sea/ocean 分别读海/大洋。",
+      "requiresWordIds": [],
+      "groupId": "group-outdoor-places-1"
+    },
+    {
+      "id": "unit-outdoor-places-teach-2",
+      "kind": "teach",
+      "title": "海洋、山丘、山谷与景色",
+      "prompt": "地点关系和景色由各图明确给定；先看完整句子再辨认。",
+      "requiresWordIds": [],
+      "groupId": "group-outdoor-places-2"
+    },
+    {
+      "id": "unit-outdoor-places-teach-3",
+      "kind": "teach",
+      "title": "自然地点地图请求",
+      "prompt": "两种完整地图请求都已提供，选择之后才请求并读明确给图回复。",
+      "requiresWordIds": [],
+      "groupId": "group-outdoor-places-3"
+    },
+    {
+      "id": "unit-outdoor-places-beach-sea",
+      "kind": "recognize",
+      "title": "读海滩与海的位置",
+      "prompt": "地图A明确把海滩画在海边。只按这张地图读。",
+      "requiresWordIds": ["word-beach", "word-sea", "word-river"],
+      "speaker": "模拟资料卡",
+      "line": "The beach is beside the sea.",
+      "lineTranslation": "海滩在海边。",
+      "options": [
+        {
+          "id": "outdoor-places-beach-sea-match",
+          "english": "The beach is beside the sea.",
+          "translation": "海滩在海边。",
+          "wordIds": ["word-beach", "word-sea"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：海滩在海边。"
+        },
+        {
+          "id": "outdoor-places-beach-sea-other",
+          "english": "The beach is beside the river.",
+          "translation": "海滩在河边。",
+          "wordIds": ["word-beach", "word-river"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“海滩在海边。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-mountain-forest",
+      "kind": "recognize",
+      "title": "找到山上的森林",
+      "prompt": "地图B给定森林在高山上，不是在岛上。",
+      "requiresWordIds": ["word-forest", "word-mountain", "word-island"],
+      "speaker": "模拟资料卡",
+      "line": "The forest is on the mountain.",
+      "lineTranslation": "森林在山上。",
+      "options": [
+        {
+          "id": "outdoor-places-mountain-forest-match",
+          "english": "The forest is on the mountain.",
+          "translation": "森林在山上。",
+          "wordIds": ["word-forest", "word-mountain"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：森林在山上。"
+        },
+        {
+          "id": "outdoor-places-mountain-forest-other",
+          "english": "The forest is on the island.",
+          "translation": "森林在岛上。",
+          "wordIds": ["word-forest", "word-island"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“森林在山上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-river-island",
+      "kind": "recognize",
+      "title": "读河中岛的位置",
+      "prompt": "地图C标明一座河中岛；不要把上一张海边图套进来。",
+      "requiresWordIds": ["word-island", "word-river", "word-sea"],
+      "speaker": "模拟资料卡",
+      "line": "The island is in the river.",
+      "lineTranslation": "这座岛在河中。",
+      "options": [
+        {
+          "id": "outdoor-places-river-island-match",
+          "english": "The island is in the river.",
+          "translation": "这座岛在河中。",
+          "wordIds": ["word-island", "word-river"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这座岛在河中。"
+        },
+        {
+          "id": "outdoor-places-river-island-other",
+          "english": "The island is in the sea.",
+          "translation": "这座岛在海中。",
+          "wordIds": ["word-island", "word-sea"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这座岛在河中。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-hill-ocean",
+      "kind": "recognize",
+      "title": "读山丘上的大洋景色",
+      "prompt": "地图D明确有一处小山，可以看到大洋；这处小山不是地图B的高山。",
+      "requiresWordIds": ["word-hill", "word-have", "word-view", "word-ocean", "word-mountain", "word-river"],
+      "speaker": "模拟资料卡",
+      "line": "The hill has a view of the ocean.",
+      "lineTranslation": "从小山上能看到海洋。",
+      "options": [
+        {
+          "id": "outdoor-places-hill-ocean-match",
+          "english": "The hill has a view of the ocean.",
+          "translation": "从小山上能看到海洋。",
+          "wordIds": ["word-hill", "word-have", "word-view", "word-ocean"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：从小山上能看到海洋。"
+        },
+        {
+          "id": "outdoor-places-hill-ocean-other",
+          "english": "The mountain has a view of the river.",
+          "translation": "从高山上能看到河流。",
+          "wordIds": ["word-mountain", "word-have", "word-view", "word-river"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“从小山上能看到海洋。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-valley-view",
+      "kind": "recognize",
+      "title": "读山谷的视野标签",
+      "prompt": "地图E写 Valley / wide view。选给定山谷信息。",
+      "requiresWordIds": ["word-valley", "word-have", "word-view", "word-forest"],
+      "speaker": "模拟资料卡",
+      "line": "The valley has a wide view.",
+      "lineTranslation": "山谷的视野开阔。",
+      "options": [
+        {
+          "id": "outdoor-places-valley-view-match",
+          "english": "The valley has a wide view.",
+          "translation": "山谷的视野开阔。",
+          "wordIds": ["word-valley", "word-have", "word-view"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：山谷的视野开阔。"
+        },
+        {
+          "id": "outdoor-places-valley-view-other",
+          "english": "The forest has a wide view.",
+          "translation": "森林的视野开阔。",
+          "wordIds": ["word-forest", "word-have", "word-view"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“山谷的视野开阔。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-order-beach",
+      "kind": "order",
+      "title": "拼出海滩在海边的整句",
+      "prompt": "沿用地图A给定位置拼句。",
+      "requiresWordIds": ["word-beach", "word-sea"],
+      "tokens": ["The beach", "is", "beside the sea"],
+      "options": [
+        {
+          "id": "outdoor-places-order-beach-sentence",
+          "english": "The beach is beside the sea.",
+          "translation": "海滩在海边。",
+          "wordIds": ["word-beach", "word-sea"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：海滩在海边。"
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-choose-place",
+      "kind": "choice",
+      "title": "选择本次想了解的自然地点",
+      "prompt": "模拟帮助台明确有海滩和森林两张地图，选择一种再请求。",
+      "requiresWordIds": ["word-beach", "word-map", "word-please", "word-forest"],
+      "speaker": "游客帮助台接待员",
+      "line": "Would you like a map of the beach or the forest?",
+      "lineTranslation": "你想要海滩地图还是森林地图？",
+      "clarification": {
+        "english": "Is the forest on the mountain?",
+        "translation": "森林在山上吗？",
+        "reply": "Yes. It is on the mountain on this map.",
+        "replyTranslation": "是的，这张地图上的森林在山上。"
+      },
+      "options": [
+        {
+          "id": "outdoor-places-choose-place-beach",
+          "english": "The beach map, please.",
+          "translation": "请给我海滩地图。",
+          "wordIds": ["word-beach", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“海滩”，后续按这个真实选择表达。",
+          "effects": {
+            "place": "beach"
+          }
+        },
+        {
+          "id": "outdoor-places-choose-place-forest",
+          "english": "The forest map, please.",
+          "translation": "请给我森林地图。",
+          "wordIds": ["word-forest", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“森林”，后续按这个真实选择表达。",
+          "effects": {
+            "place": "forest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-express-map",
+      "kind": "express",
+      "title": "请求实际选择的地点地图",
+      "prompt": "请向帮助台请求刚才所选地点的地图。",
+      "requiresWordIds": ["word-can", "word-have", "word-map", "word-beach", "word-please", "word-forest"],
+      "speaker": "游客帮助台接待员",
+      "cases": [
+        {
+          "when": {
+            "place": "beach"
+          },
+          "prompt": "你选择了海滩。请请求该地点地图。",
+          "line": "Which map would you like?",
+          "lineTranslation": "你想要哪张地图？",
+          "options": [
+            {
+              "id": "outdoor-places-express-map-beach",
+              "english": "Can I have a map of the beach, please?",
+              "translation": "可以请你给我一张海滩地图吗？",
+              "wordIds": ["word-can", "word-have", "word-map", "word-beach", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is a map of the beach.”——这是海滩地图。现在收到的是给定模拟地图；没有推测真实地理或步道开放情况。",
+              "accepted": [
+                "Could I have a map of the beach, please?",
+                "I'd like a map of the beach, please.",
+                "May I have a map of the beach, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "forest"
+          },
+          "prompt": "你选择了森林。请请求该地点地图。",
+          "line": "Which map would you like?",
+          "lineTranslation": "你想要哪张地图？",
+          "options": [
+            {
+              "id": "outdoor-places-express-map-forest",
+              "english": "Can I have a map of the forest, please?",
+              "translation": "可以请你给我一张森林地图吗？",
+              "wordIds": ["word-can", "word-have", "word-map", "word-forest", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is a map of the forest.”——这是森林地图。现在收到的是给定模拟地图；没有推测真实地理或步道开放情况。",
+              "accepted": [
+                "Could I have a map of the forest, please?",
+                "I'd like a map of the forest, please.",
+                "May I have a map of the forest, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-outdoor-places-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "place": "beach"
+          },
+          "prompt": "你读了五张自然风景示意图。本次实际选择并请求海滩地图，接待员明确给出相应模拟地图。所有地点关系只属于这些虚构图。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "outdoor-places-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-places-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "forest"
+          },
+          "prompt": "你读了五张自然风景示意图。本次实际选择并请求森林地图，接待员明确给出相应模拟地图。所有地点关系只属于这些虚构图。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "outdoor-places-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "outdoor-places-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构风景地图认识海滩、山林、河流与岛、海和大洋、山丘、山谷及景色，再选择海滩或森林并请求地图。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 76,
+    "theme": "travel"
+  }
+}

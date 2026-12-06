@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-cleaning-tools",
+  "type": "teaching",
+  "title": "看家务物品卡，分清工具和垃圾标签",
+  "description": "在虚构居家清洁卡中认识扫帚、拖把、刷子、水桶、灰尘、垃圾与回收动作。rubbish、garbage、trash在本课都指垃圾；只有本卡明确标记的纸张可回收。",
+  "contextDefaults": { "tools": null },
+  "words": [
+    {
+      "id": "word-broom",
+      "english": "broom",
+      "translation": "扫帚",
+      "example": "The broom and mop are by the kitchen door. I'd like the broom and mop, please. Could I have the broom and mop, please? Please give me the broom and mop.",
+      "exampleTranslation": "扫帚和拖把在厨房门边。 我想要扫帚和拖把，谢谢。 我想要扫帚和拖把，谢谢。 我想要扫帚和拖把，谢谢。"
+    },
+    {
+      "id": "word-mop",
+      "english": "mop",
+      "translation": "拖把",
+      "example": "The broom and mop are by the kitchen door.",
+      "exampleTranslation": "扫帚和拖把在厨房门边。"
+    },
+    {
+      "id": "word-brush",
+      "english": "brush",
+      "translation": "刷子",
+      "example": "The brush is in the bucket. I'd like the brush and bucket, please. Could I have the brush and bucket, please? Please give me the brush and bucket.",
+      "exampleTranslation": "刷子在水桶里。 我想要刷子和水桶，谢谢。 我想要刷子和水桶，谢谢。 我想要刷子和水桶，谢谢。"
+    },
+    {
+      "id": "word-bucket",
+      "english": "bucket",
+      "translation": "水桶；桶",
+      "example": "The brush is in the bucket.",
+      "exampleTranslation": "刷子在水桶里。"
+    },
+    {
+      "id": "word-dust",
+      "english": "dust",
+      "translation": "灰尘",
+      "example": "There is dust here, and the rubbish is there.",
+      "exampleTranslation": "这里有灰尘，垃圾在那里。"
+    },
+    {
+      "id": "word-rubbish",
+      "english": "rubbish",
+      "translation": "垃圾（英式用语）",
+      "example": "There is dust here, and the rubbish is there.",
+      "exampleTranslation": "这里有灰尘，垃圾在那里。"
+    },
+    {
+      "id": "word-garbage",
+      "english": "garbage",
+      "translation": "垃圾（美式用语）",
+      "example": "Put the garbage here; recycle the marked paper.",
+      "exampleTranslation": "把垃圾放在这里；回收有标记的纸。"
+    },
+    {
+      "id": "word-recycle",
+      "english": "recycle",
+      "translation": "回收利用",
+      "example": "Put the garbage here; recycle the marked paper.",
+      "exampleTranslation": "把垃圾放在这里；回收有标记的纸。"
+    },
+    {
+      "id": "word-trash",
+      "english": "trash",
+      "translation": "垃圾（美式用语）",
+      "example": "Put this trash in the bin.",
+      "exampleTranslation": "把这些垃圾放进垃圾桶。"
+    },
+    {
+      "id": "word-bin",
+      "english": "bin",
+      "translation": "垃圾桶；容器",
+      "example": "Put this trash in the bin.",
+      "exampleTranslation": "把这些垃圾放进垃圾桶。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please give me the broom and mop.",
+      "exampleTranslation": "请给我扫帚与拖把。"
+    },
+    {
+      "id": "word-kitchen",
+      "english": "kitchen",
+      "translation": "厨房",
+      "example": "The broom is in the kitchen.",
+      "exampleTranslation": "扫帚在厨房。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The brush is beside the table.",
+      "exampleTranslation": "刷子在桌子旁。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "There is water in the bucket.",
+      "exampleTranslation": "水桶里有水。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-cleaning-tools-first",
+      "title": "工具、桶与灰尘",
+      "wordIds": ["word-broom", "word-mop", "word-brush", "word-bucket", "word-dust"]
+    },
+    {
+      "id": "group-cleaning-tools-second",
+      "title": "垃圾名称与回收标签",
+      "wordIds": ["word-rubbish", "word-garbage", "word-recycle", "word-trash", "word-bin"]
+    },
+    {
+      "id": "group-cleaning-tools-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-kitchen", "word-table", "word-water"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "tools",
+      "title": "本次请求的清洁工具",
+      "values": { "floor": "扫帚与拖把", "brush": "刷子与水桶" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-cleaning-tools-teach-1",
+      "kind": "teach",
+      "title": "工具、桶与灰尘",
+      "prompt": "虚构户型把扫帚与拖把放厨房门边、刷子放在水桶里。A图是扫帚与拖把，B图是刷子与水桶，C图是柜顶灰尘与普通垃圾，D卡要求普通垃圾放此处并回收已标记的纸，E图是垃圾桶。回收规则只属于这张模拟物品卡，不推广到所有地区。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-cleaning-tools-first"
+    },
+    {
+      "id": "unit-cleaning-tools-teach-2",
+      "kind": "teach",
+      "title": "垃圾名称与回收标签",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-cleaning-tools-second"
+    },
+    {
+      "id": "unit-cleaning-tools-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-cleaning-tools-support"
+    },
+    {
+      "id": "unit-cleaning-tools-recognize-1",
+      "kind": "recognize",
+      "title": "找门边两件工具",
+      "prompt": "A图的厨房门边放着扫帚与拖把。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-broom", "word-mop", "word-kitchen", "word-brush", "word-bucket"],
+      "speaker": "模拟居家助手 Jo",
+      "line": "The broom and mop are by the kitchen door.",
+      "lineTranslation": "扫帚和拖把在厨房门边。",
+      "options": [
+        {
+          "id": "unit-cleaning-tools-recognize-1-yes",
+          "english": "The broom and mop are by the kitchen door.",
+          "translation": "扫帚和拖把在厨房门边。",
+          "wordIds": ["word-broom", "word-mop", "word-kitchen"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cleaning-tools-recognize-1-other",
+          "english": "The brush is in the bucket.",
+          "translation": "刷子在水桶里。",
+          "wordIds": ["word-brush", "word-bucket"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cleaning-tools-recognize-2",
+      "kind": "recognize",
+      "title": "找桶里的刷子",
+      "prompt": "B图中刷子放在水桶内部。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-brush", "word-bucket", "word-dust", "word-rubbish"],
+      "speaker": "模拟居家助手 Jo",
+      "line": "The brush is in the bucket.",
+      "lineTranslation": "刷子在水桶里。",
+      "options": [
+        {
+          "id": "unit-cleaning-tools-recognize-2-yes",
+          "english": "The brush is in the bucket.",
+          "translation": "刷子在水桶里。",
+          "wordIds": ["word-brush", "word-bucket"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cleaning-tools-recognize-2-other",
+          "english": "There is dust here, and the rubbish is there.",
+          "translation": "这里有灰尘，垃圾在那里。",
+          "wordIds": ["word-dust", "word-rubbish"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cleaning-tools-recognize-3",
+      "kind": "recognize",
+      "title": "分清灰尘与垃圾",
+      "prompt": "C图箭头分别指柜顶的灰尘和地面待收的普通垃圾。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-dust", "word-rubbish", "word-garbage", "word-recycle"],
+      "speaker": "模拟居家助手 Jo",
+      "line": "There is dust here, and the rubbish is there.",
+      "lineTranslation": "这里有灰尘，垃圾在那里。",
+      "options": [
+        {
+          "id": "unit-cleaning-tools-recognize-3-yes",
+          "english": "There is dust here, and the rubbish is there.",
+          "translation": "这里有灰尘，垃圾在那里。",
+          "wordIds": ["word-dust", "word-rubbish"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cleaning-tools-recognize-3-other",
+          "english": "Put the garbage here; recycle the marked paper.",
+          "translation": "把垃圾放在这里；回收有标记的纸。",
+          "wordIds": ["word-garbage", "word-recycle"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cleaning-tools-recognize-4",
+      "kind": "recognize",
+      "title": "读本卡的回收动作",
+      "prompt": "D卡只给有标记的纸作回收材料，普通垃圾另放。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-garbage", "word-recycle", "word-trash", "word-bin"],
+      "speaker": "模拟居家助手 Jo",
+      "line": "Put the garbage here; recycle the marked paper.",
+      "lineTranslation": "把垃圾放在这里；回收有标记的纸。",
+      "options": [
+        {
+          "id": "unit-cleaning-tools-recognize-4-yes",
+          "english": "Put the garbage here; recycle the marked paper.",
+          "translation": "把垃圾放在这里；回收有标记的纸。",
+          "wordIds": ["word-garbage", "word-recycle"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cleaning-tools-recognize-4-other",
+          "english": "Put this trash in the bin.",
+          "translation": "把这些垃圾放进垃圾桶。",
+          "wordIds": ["word-trash", "word-bin"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cleaning-tools-recognize-5",
+      "kind": "recognize",
+      "title": "读垃圾桶用途",
+      "prompt": "E卡要求把这份普通垃圾放进本图垃圾桶。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-trash", "word-bin", "word-broom", "word-mop", "word-kitchen"],
+      "speaker": "模拟居家助手 Jo",
+      "line": "Put this trash in the bin.",
+      "lineTranslation": "把这些垃圾放进垃圾桶。",
+      "options": [
+        {
+          "id": "unit-cleaning-tools-recognize-5-yes",
+          "english": "Put this trash in the bin.",
+          "translation": "把这些垃圾放进垃圾桶。",
+          "wordIds": ["word-trash", "word-bin"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cleaning-tools-recognize-5-other",
+          "english": "The broom and mop are by the kitchen door.",
+          "translation": "扫帚和拖把在厨房门边。",
+          "wordIds": ["word-broom", "word-mop", "word-kitchen"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cleaning-tools-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“刷子在水桶里。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-brush", "word-bucket"],
+      "tokens": ["The", "brush", "is", "in", "the", "bucket."],
+      "options": [
+        {
+          "id": "unit-cleaning-tools-order-answer",
+          "english": "The brush is in the bucket.",
+          "translation": "刷子在水桶里。",
+          "wordIds": ["word-brush", "word-bucket"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["The brush is in the bucket."]
+        }
+      ]
+    },
+    {
+      "id": "unit-cleaning-tools-choice",
+      "kind": "choice",
+      "title": "本次请求的清洁工具",
+      "prompt": "模拟助手可拿出厨房门边的扫帚和拖把，或桶内的刷子与水桶。两项都可选。",
+      "requiresWordIds": ["word-broom", "word-mop", "word-please", "word-brush", "word-bucket"],
+      "options": [
+        {
+          "id": "unit-cleaning-tools-choose-floor",
+          "english": "I'd like the broom and mop, please.",
+          "translation": "我想要扫帚和拖把，谢谢。",
+          "wordIds": ["word-broom", "word-mop", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了扫帚与拖把。接下来用这一项做完整表达。",
+          "effects": { "tools": "floor" }
+        },
+        {
+          "id": "unit-cleaning-tools-choose-brush",
+          "english": "I'd like the brush and bucket, please.",
+          "translation": "我想要刷子和水桶，谢谢。",
+          "wordIds": ["word-brush", "word-bucket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了刷子与水桶。接下来用这一项做完整表达。",
+          "effects": { "tools": "brush" }
+        }
+      ]
+    },
+    {
+      "id": "unit-cleaning-tools-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "沿用选择向助手请求工具。",
+      "requiresWordIds": ["word-broom", "word-mop", "word-please", "word-brush", "word-bucket"],
+      "speaker": "模拟居家助手 Jo",
+      "line": "Which cleaning tools do you need?",
+      "lineTranslation": "你需要哪种清洁工具？",
+      "cases": [
+        {
+          "when": { "tools": "floor" },
+          "prompt": "沿用选择向助手请求工具。",
+          "options": [
+            {
+              "id": "unit-cleaning-tools-express-floor",
+              "english": "I'd like the broom and mop, please.",
+              "translation": "我想要扫帚和拖把，谢谢。",
+              "wordIds": ["word-broom", "word-mop", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求扫帚与拖把。",
+              "accepted": [
+                "I'd like the broom and mop, please.",
+                "Could I have the broom and mop, please?",
+                "Please give me the broom and mop."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tools": "brush" },
+          "prompt": "沿用选择向助手请求工具。",
+          "options": [
+            {
+              "id": "unit-cleaning-tools-express-brush",
+              "english": "I'd like the brush and bucket, please.",
+              "translation": "我想要刷子和水桶，谢谢。",
+              "wordIds": ["word-brush", "word-bucket", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求刷子与水桶。",
+              "accepted": [
+                "I'd like the brush and bucket, please.",
+                "Could I have the brush and bucket, please?",
+                "Please give me the brush and bucket."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which cleaning tools do you need?",
+        "replyTranslation": "你需要哪种清洁工具？"
+      }
+    },
+    {
+      "id": "unit-cleaning-tools-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "tools": "floor" },
+          "prompt": "你请求扫帚与拖把， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cleaning-tools-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cleaning-tools-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tools": "brush" },
+          "prompt": "你请求刷子与水桶， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cleaning-tools-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cleaning-tools-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构居家清洁卡中认识扫帚、拖把、刷子、水桶、灰尘、垃圾与回收动作。rubbish、garbage、trash在本课都指垃圾；只有本卡明确标记的纸张可回收。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 85,
+    "theme": "home"
+  }
+}

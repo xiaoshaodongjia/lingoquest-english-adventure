@@ -1,0 +1,950 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-cook-a-meal-day",
+  "type": "application",
+  "title": "综合：选水果和储物材料，再说备餐计划",
+  "description": "在虚构厨房选桃梨或浆果、选一瓶油或醋，再计划烘焙已有面包或水煮已有玉米。三项独立选择形成八种合理备餐情境；采购请求与烹饪计划都不写成已完成。",
+  "contextDefaults": { "fruit": null, "pantry": null, "cooking": null },
+  "words": [
+    {
+      "id": "word-peach",
+      "english": "peach",
+      "translation": "桃子",
+      "example": "I need peaches and pears. I'd like peaches and pears and a bottle of oil, please. I will bake the bread. Could I have peaches and pears and a bottle of oil, please? I'm going to bake the bread. Please give me peaches and pears and a bottle of oil. I plan to bake the bread. I'd like peaches and pears and a bottle of oil, please. I will boil the corn. Could I have peaches and pears and a bottle of oil, please? I'm going to boil the corn. Please give me peaches and pears and a bottle of oil. I plan to boil the corn. I'd like peaches and pears and a bottle of vinegar, please. I will bake the bread. Could I have peaches and pears and a bottle of vinegar, please? I'm going to bake the bread. Please give me peaches and pears and a bottle of vinegar. I plan to bake the bread. I'd like peaches and pears and a bottle of vinegar, please. I will boil the corn. Could I have peaches and pears and a bottle of vinegar, please? I'm going to boil the corn. Please give me peaches and pears and a bottle of vinegar. I plan to boil the corn.",
+      "exampleTranslation": "我需要桃子和梨。 我想要桃子与梨与一瓶食用油，谢谢。我会烘焙面包。 我想要桃子与梨与一瓶食用油，谢谢。我会烘焙面包。 我想要桃子与梨与一瓶食用油，谢谢。我会烘焙面包。 我想要桃子与梨与一瓶食用油，谢谢。我会水煮玉米。 我想要桃子与梨与一瓶食用油，谢谢。我会水煮玉米。 我想要桃子与梨与一瓶食用油，谢谢。我会水煮玉米。 我想要桃子与梨与一瓶醋，谢谢。我会烘焙面包。 我想要桃子与梨与一瓶醋，谢谢。我会烘焙面包。 我想要桃子与梨与一瓶醋，谢谢。我会烘焙面包。 我想要桃子与梨与一瓶醋，谢谢。我会水煮玉米。 我想要桃子与梨与一瓶醋，谢谢。我会水煮玉米。 我想要桃子与梨与一瓶醋，谢谢。我会水煮玉米。"
+    },
+    {
+      "id": "word-pear",
+      "english": "pear",
+      "translation": "梨",
+      "example": "I need peaches and pears.",
+      "exampleTranslation": "我需要桃子和梨。"
+    },
+    {
+      "id": "word-strawberry",
+      "english": "strawberry",
+      "translation": "草莓",
+      "example": "I need strawberries and blueberries. I'd like strawberries and blueberries and a bottle of oil, please. I will bake the bread. Could I have strawberries and blueberries and a bottle of oil, please? I'm going to bake the bread. Please give me strawberries and blueberries and a bottle of oil. I plan to bake the bread. I'd like strawberries and blueberries and a bottle of oil, please. I will boil the corn. Could I have strawberries and blueberries and a bottle of oil, please? I'm going to boil the corn. Please give me strawberries and blueberries and a bottle of oil. I plan to boil the corn. I'd like strawberries and blueberries and a bottle of vinegar, please. I will bake the bread. Could I have strawberries and blueberries and a bottle of vinegar, please? I'm going to bake the bread. Please give me strawberries and blueberries and a bottle of vinegar. I plan to bake the bread. I'd like strawberries and blueberries and a bottle of vinegar, please. I will boil the corn. Could I have strawberries and blueberries and a bottle of vinegar, please? I'm going to boil the corn. Please give me strawberries and blueberries and a bottle of vinegar. I plan to boil the corn.",
+      "exampleTranslation": "我需要草莓和蓝莓。 我想要草莓与蓝莓与一瓶食用油，谢谢。我会烘焙面包。 我想要草莓与蓝莓与一瓶食用油，谢谢。我会烘焙面包。 我想要草莓与蓝莓与一瓶食用油，谢谢。我会烘焙面包。 我想要草莓与蓝莓与一瓶食用油，谢谢。我会水煮玉米。 我想要草莓与蓝莓与一瓶食用油，谢谢。我会水煮玉米。 我想要草莓与蓝莓与一瓶食用油，谢谢。我会水煮玉米。 我想要草莓与蓝莓与一瓶醋，谢谢。我会烘焙面包。 我想要草莓与蓝莓与一瓶醋，谢谢。我会烘焙面包。 我想要草莓与蓝莓与一瓶醋，谢谢。我会烘焙面包。 我想要草莓与蓝莓与一瓶醋，谢谢。我会水煮玉米。 我想要草莓与蓝莓与一瓶醋，谢谢。我会水煮玉米。 我想要草莓与蓝莓与一瓶醋，谢谢。我会水煮玉米。"
+    },
+    {
+      "id": "word-blueberry",
+      "english": "blueberry",
+      "translation": "蓝莓",
+      "example": "I need strawberries and blueberries.",
+      "exampleTranslation": "我需要草莓和蓝莓。"
+    },
+    {
+      "id": "word-melon",
+      "english": "melon",
+      "translation": "甜瓜",
+      "example": "I need melons and watermelons.",
+      "exampleTranslation": "我需要甜瓜和西瓜。"
+    },
+    {
+      "id": "word-watermelon",
+      "english": "watermelon",
+      "translation": "西瓜",
+      "example": "I need melons and watermelons.",
+      "exampleTranslation": "我需要甜瓜和西瓜。"
+    },
+    {
+      "id": "word-mango",
+      "english": "mango",
+      "translation": "芒果",
+      "example": "I need mangoes and pineapples.",
+      "exampleTranslation": "我需要芒果和菠萝。"
+    },
+    {
+      "id": "word-pineapple",
+      "english": "pineapple",
+      "translation": "菠萝",
+      "example": "I need mangoes and pineapples.",
+      "exampleTranslation": "我需要芒果和菠萝。"
+    },
+    {
+      "id": "word-cherry",
+      "english": "cherry",
+      "translation": "樱桃",
+      "example": "I need cherries and avocados.",
+      "exampleTranslation": "我需要樱桃和牛油果。"
+    },
+    {
+      "id": "word-avocado",
+      "english": "avocado",
+      "translation": "牛油果",
+      "example": "I need cherries and avocados.",
+      "exampleTranslation": "我需要樱桃和牛油果。"
+    },
+    {
+      "id": "word-flour",
+      "english": "flour",
+      "translation": "面粉",
+      "example": "We have a bag of flour and a bottle of oil.",
+      "exampleTranslation": "我们有一袋面粉和一瓶食用油。"
+    },
+    {
+      "id": "word-oil",
+      "english": "oil",
+      "translation": "食用油",
+      "example": "We have a bag of flour and a bottle of oil.",
+      "exampleTranslation": "我们有一袋面粉和一瓶食用油。"
+    },
+    {
+      "id": "word-vinegar",
+      "english": "vinegar",
+      "translation": "醋",
+      "example": "We have a bottle of vinegar and a jar of spice.",
+      "exampleTranslation": "我们有一瓶醋和一罐香料。"
+    },
+    {
+      "id": "word-spice",
+      "english": "spice",
+      "translation": "香料；调味香料",
+      "example": "We have a bottle of vinegar and a jar of spice.",
+      "exampleTranslation": "我们有一瓶醋和一罐香料。"
+    },
+    {
+      "id": "word-herb",
+      "english": "herb",
+      "translation": "香草（调味用）",
+      "example": "These herbs and beans are on card C.",
+      "exampleTranslation": "这些调味香草和豆子在卡C上。"
+    },
+    {
+      "id": "word-bean",
+      "english": "bean",
+      "translation": "豆；豆子",
+      "example": "These herbs and beans are on card C.",
+      "exampleTranslation": "这些调味香草和豆子在卡C上。"
+    },
+    {
+      "id": "word-pea",
+      "english": "pea",
+      "translation": "豌豆",
+      "example": "We have peas and corn.",
+      "exampleTranslation": "我们有豌豆和玉米。"
+    },
+    {
+      "id": "word-corn",
+      "english": "corn",
+      "translation": "玉米",
+      "example": "We have peas and corn.",
+      "exampleTranslation": "我们有豌豆和玉米。"
+    },
+    {
+      "id": "word-wheat",
+      "english": "wheat",
+      "translation": "小麦",
+      "example": "We have wheat and oats.",
+      "exampleTranslation": "我们有小麦和燕麦。"
+    },
+    {
+      "id": "word-oat",
+      "english": "oat",
+      "translation": "燕麦",
+      "example": "We have wheat and oats.",
+      "exampleTranslation": "我们有小麦和燕麦。"
+    },
+    {
+      "id": "word-cut",
+      "english": "cut",
+      "translation": "切；切开",
+      "example": "Cut the melon, then slice the pears.",
+      "exampleTranslation": "切开甜瓜，再把梨切成薄片。"
+    },
+    {
+      "id": "word-slice",
+      "english": "slice",
+      "translation": "切成薄片",
+      "example": "Cut the melon, then slice the pears.",
+      "exampleTranslation": "切开甜瓜，再把梨切成薄片。"
+    },
+    {
+      "id": "word-chop",
+      "english": "chop",
+      "translation": "切碎",
+      "example": "Chop the onions, then boil the potatoes.",
+      "exampleTranslation": "把洋葱切碎，再水煮土豆。"
+    },
+    {
+      "id": "word-boil",
+      "english": "boil",
+      "translation": "煮沸；水煮",
+      "example": "Chop the onions, then boil the potatoes.",
+      "exampleTranslation": "把洋葱切碎，再水煮土豆。"
+    },
+    {
+      "id": "word-fry",
+      "english": "fry",
+      "translation": "煎；炸",
+      "example": "Fry the beans, then bake the bread.",
+      "exampleTranslation": "煎豆子，再烘焙面包。"
+    },
+    {
+      "id": "word-bake",
+      "english": "bake",
+      "translation": "烘焙；烤（面包等）",
+      "example": "Fry the beans, then bake the bread.",
+      "exampleTranslation": "煎豆子，再烘焙面包。"
+    },
+    {
+      "id": "word-roast",
+      "english": "roast",
+      "translation": "烤；烘烤（肉或蔬菜等）",
+      "example": "Roast the carrots, then mix the beans and peas.",
+      "exampleTranslation": "烤胡萝卜，再把豆子与豌豆混合。"
+    },
+    {
+      "id": "word-mix",
+      "english": "mix",
+      "translation": "混合",
+      "example": "Roast the carrots, then mix the beans and peas.",
+      "exampleTranslation": "烤胡萝卜，再把豆子与豌豆混合。"
+    },
+    {
+      "id": "word-pour",
+      "english": "pour",
+      "translation": "倒；倾倒",
+      "example": "Pour the oil into the bowl, then stir the beans.",
+      "exampleTranslation": "把食用油倒进碗里，再搅拌豆子。"
+    },
+    {
+      "id": "word-stir",
+      "english": "stir",
+      "translation": "搅拌",
+      "example": "Pour the oil into the bowl, then stir the beans.",
+      "exampleTranslation": "把食用油倒进碗里，再搅拌豆子。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please give me peaches and pears.",
+      "exampleTranslation": "请给我桃子和梨。"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "The bread is ready for the baking plan.",
+      "exampleTranslation": "面包已作为烘焙计划的材料备好。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "There is water for the boiling plan.",
+      "exampleTranslation": "水已作为水煮计划的材料备好。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The fruit is on the kitchen table.",
+      "exampleTranslation": "水果在厨房桌上。"
+    },
+    {
+      "id": "word-half",
+      "english": "half",
+      "translation": "一半；半份",
+      "example": "Half a kilo of pears is on the practice list.",
+      "exampleTranslation": "练习清单写着半公斤梨。"
+    },
+    {
+      "id": "word-kilo",
+      "english": "kilo",
+      "translation": "千克（公斤）",
+      "example": "A kilo of peaches is on the practice list.",
+      "exampleTranslation": "练习清单写着一公斤桃子。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-cook-a-meal-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-peach",
+        "word-pear",
+        "word-strawberry",
+        "word-blueberry",
+        "word-melon",
+        "word-watermelon",
+        "word-mango",
+        "word-pineapple",
+        "word-cherry",
+        "word-avocado",
+        "word-please",
+        "word-bread"
+      ]
+    },
+    {
+      "id": "group-cook-a-meal-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-flour",
+        "word-oil",
+        "word-vinegar",
+        "word-spice",
+        "word-herb",
+        "word-bean",
+        "word-pea",
+        "word-corn",
+        "word-wheat",
+        "word-oat",
+        "word-water",
+        "word-table"
+      ]
+    },
+    {
+      "id": "group-cook-a-meal-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-cut",
+        "word-slice",
+        "word-chop",
+        "word-boil",
+        "word-fry",
+        "word-bake",
+        "word-roast",
+        "word-mix",
+        "word-pour",
+        "word-stir",
+        "word-half",
+        "word-kilo"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "fruit", "title": "本次甜点水果请求", "values": { "peach": "桃子与梨", "berry": "草莓与蓝莓" } },
+    {
+      "key": "pantry",
+      "title": "本次补充的储物材料",
+      "values": { "oil": "一瓶食用油", "vinegar": "一瓶醋" }
+    },
+    {
+      "key": "cooking",
+      "title": "本次已有材料的烹饪计划",
+      "values": { "bake": "烘焙面包", "boil": "水煮玉米" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-cook-a-meal-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "本次虚构厨房同时备好全部水果清单与储物卡。水果用于这顿饭的甜点；选择的一瓶油或醋用于补充明天的储物架，与今天的烹饪对象分开。今天演示台已经有用于烘焙的面包和用于水煮的玉米，两项均可自由选，不要求把所选油或醋用于所选烹饪动作。只练请求和计划，没有实际交货或完成回复。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-cook-a-meal-day-1"
+    },
+    {
+      "id": "unit-cook-a-meal-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-cook-a-meal-day-2"
+    },
+    {
+      "id": "unit-cook-a-meal-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-cook-a-meal-day-3"
+    },
+    {
+      "id": "unit-cook-a-meal-day-recognize-1",
+      "kind": "recognize",
+      "title": "认出清单A的桃梨",
+      "prompt": "清单A要若干个桃子和梨。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-peach", "word-pear", "word-flour", "word-oil"],
+      "speaker": "模拟采购者 Jo",
+      "line": "I need peaches and pears.",
+      "lineTranslation": "我需要桃子和梨。",
+      "options": [
+        {
+          "id": "unit-cook-a-meal-day-recognize-1-yes",
+          "english": "I need peaches and pears.",
+          "translation": "我需要桃子和梨。",
+          "wordIds": ["word-peach", "word-pear"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cook-a-meal-day-recognize-1-other",
+          "english": "We have a bag of flour and a bottle of oil.",
+          "translation": "我们有一袋面粉和一瓶食用油。",
+          "wordIds": ["word-flour", "word-oil"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cook-a-meal-day-recognize-2",
+      "kind": "recognize",
+      "title": "读面粉和油的容器",
+      "prompt": "卡A注明面粉按袋、食用油按瓶。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-flour", "word-oil", "word-pear", "word-melon", "word-cut", "word-slice"],
+      "speaker": "模拟厨房助手 Lin",
+      "line": "We have a bag of flour and a bottle of oil.",
+      "lineTranslation": "我们有一袋面粉和一瓶食用油。",
+      "options": [
+        {
+          "id": "unit-cook-a-meal-day-recognize-2-yes",
+          "english": "We have a bag of flour and a bottle of oil.",
+          "translation": "我们有一袋面粉和一瓶食用油。",
+          "wordIds": ["word-flour", "word-oil"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cook-a-meal-day-recognize-2-other",
+          "english": "Cut the melon, then slice the pears.",
+          "translation": "切开甜瓜，再把梨切成薄片。",
+          "wordIds": ["word-pear", "word-melon", "word-cut", "word-slice"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cook-a-meal-day-recognize-3",
+      "kind": "recognize",
+      "title": "区分切开与切片",
+      "prompt": "A卡先切开一个甜瓜，再把几个梨切成薄片。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-pear", "word-melon", "word-cut", "word-slice", "word-peach"],
+      "speaker": "模拟厨房演示员 Mei",
+      "line": "Cut the melon, then slice the pears.",
+      "lineTranslation": "切开甜瓜，再把梨切成薄片。",
+      "options": [
+        {
+          "id": "unit-cook-a-meal-day-recognize-3-yes",
+          "english": "Cut the melon, then slice the pears.",
+          "translation": "切开甜瓜，再把梨切成薄片。",
+          "wordIds": ["word-pear", "word-melon", "word-cut", "word-slice"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-cook-a-meal-day-recognize-3-other",
+          "english": "I need peaches and pears.",
+          "translation": "我需要桃子和梨。",
+          "wordIds": ["word-peach", "word-pear"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cook-a-meal-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“把洋葱切碎，再水煮土豆。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-chop", "word-boil"],
+      "tokens": ["Chop", "the", "onions,", "then", "boil", "the", "potatoes."],
+      "options": [
+        {
+          "id": "unit-cook-a-meal-day-order-answer",
+          "english": "Chop the onions, then boil the potatoes.",
+          "translation": "把洋葱切碎，再水煮土豆。",
+          "wordIds": ["word-chop", "word-boil"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Chop the onions, then boil the potatoes."]
+        }
+      ]
+    },
+    {
+      "id": "unit-cook-a-meal-day-choice-1",
+      "kind": "choice",
+      "title": "本次甜点水果请求",
+      "prompt": "两份水果组合都有货，选择这顿饭的甜点水果。",
+      "requiresWordIds": ["word-peach", "word-pear", "word-strawberry", "word-blueberry"],
+      "options": [
+        {
+          "id": "unit-cook-a-meal-day-choose-1-peach",
+          "english": "I would like peaches and pears.",
+          "translation": "我想要桃子和梨。",
+          "wordIds": ["word-peach", "word-pear"],
+          "acceptable": true,
+          "feedback": "本次请求桃子与梨作本次甜点。接下来沿用这一项。",
+          "effects": { "fruit": "peach" }
+        },
+        {
+          "id": "unit-cook-a-meal-day-choose-1-berry",
+          "english": "I would like strawberries and blueberries.",
+          "translation": "我想要草莓和蓝莓。",
+          "wordIds": ["word-strawberry", "word-blueberry"],
+          "acceptable": true,
+          "feedback": "本次请求草莓与蓝莓作本次甜点。接下来沿用这一项。",
+          "effects": { "fruit": "berry" }
+        }
+      ]
+    },
+    {
+      "id": "unit-cook-a-meal-day-choice-2",
+      "kind": "choice",
+      "title": "本次补充的储物材料",
+      "prompt": "这一瓶材料是为明天补充储物架，不要求用于今天的面包或玉米。选一瓶食用油或一瓶醋。",
+      "requiresWordIds": ["word-oil", "word-vinegar"],
+      "options": [
+        {
+          "id": "unit-cook-a-meal-day-choose-2-oil",
+          "english": "I would like a bottle of oil.",
+          "translation": "我想要一瓶食用油。",
+          "wordIds": ["word-oil"],
+          "acceptable": true,
+          "feedback": "本次请求一瓶食用油补充明天的储物架。接下来沿用这一项。",
+          "effects": { "pantry": "oil" }
+        },
+        {
+          "id": "unit-cook-a-meal-day-choose-2-vinegar",
+          "english": "I would like a bottle of vinegar.",
+          "translation": "我想要一瓶醋。",
+          "wordIds": ["word-vinegar"],
+          "acceptable": true,
+          "feedback": "本次请求一瓶醋补充明天的储物架。接下来沿用这一项。",
+          "effects": { "pantry": "vinegar" }
+        }
+      ]
+    },
+    {
+      "id": "unit-cook-a-meal-day-choice-3",
+      "kind": "choice",
+      "title": "本次已有材料的烹饪计划",
+      "prompt": "今天演示台已分别准备面包和玉米。选烘焙面包或水煮玉米，都是下一步计划。",
+      "requiresWordIds": ["word-bake", "word-bread", "word-corn", "word-boil"],
+      "options": [
+        {
+          "id": "unit-cook-a-meal-day-choose-3-bake",
+          "english": "I will bake the bread.",
+          "translation": "我会烘焙面包。",
+          "wordIds": ["word-bake", "word-bread"],
+          "acceptable": true,
+          "feedback": "本次计划烘焙演示台已有的面包。接下来沿用这一项。",
+          "effects": { "cooking": "bake" }
+        },
+        {
+          "id": "unit-cook-a-meal-day-choose-3-boil",
+          "english": "I will boil the corn.",
+          "translation": "我会水煮玉米。",
+          "wordIds": ["word-corn", "word-boil"],
+          "acceptable": true,
+          "feedback": "本次计划水煮演示台已有的玉米。接下来沿用这一项。",
+          "effects": { "cooking": "boil" }
+        }
+      ]
+    },
+    {
+      "id": "unit-cook-a-meal-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-peach",
+        "word-pear",
+        "word-oil",
+        "word-bake",
+        "word-please",
+        "word-bread",
+        "word-corn",
+        "word-boil",
+        "word-vinegar",
+        "word-strawberry",
+        "word-blueberry"
+      ],
+      "speaker": "模拟厨房搭档 Lin",
+      "line": "Tell me your fruit request, pantry request, and cooking plan.",
+      "lineTranslation": "请告诉我你的水果请求、储物材料请求和烹饪计划。",
+      "cases": [
+        {
+          "when": { "fruit": "peach", "pantry": "oil", "cooking": "bake" },
+          "prompt": "这次选了桃子与梨、一瓶食用油、烘焙面包。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-1",
+              "english": "I'd like peaches and pears and a bottle of oil, please. I will bake the bread.",
+              "translation": "我想要桃子与梨与一瓶食用油，谢谢。我会烘焙面包。",
+              "wordIds": ["word-peach", "word-pear", "word-oil", "word-bake", "word-please", "word-bread"],
+              "acceptable": true,
+              "feedback": "你请求桃子与梨作本次甜点、一瓶食用油补充明天的储物架，并计划今天烘焙面包。",
+              "accepted": [
+                "I'd like peaches and pears and a bottle of oil, please. I will bake the bread.",
+                "Could I have peaches and pears and a bottle of oil, please? I'm going to bake the bread.",
+                "Please give me peaches and pears and a bottle of oil. I plan to bake the bread."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "peach", "pantry": "oil", "cooking": "boil" },
+          "prompt": "这次选了桃子与梨、一瓶食用油、水煮玉米。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-2",
+              "english": "I'd like peaches and pears and a bottle of oil, please. I will boil the corn.",
+              "translation": "我想要桃子与梨与一瓶食用油，谢谢。我会水煮玉米。",
+              "wordIds": ["word-peach", "word-pear", "word-oil", "word-corn", "word-boil", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求桃子与梨作本次甜点、一瓶食用油补充明天的储物架，并计划今天水煮玉米。",
+              "accepted": [
+                "I'd like peaches and pears and a bottle of oil, please. I will boil the corn.",
+                "Could I have peaches and pears and a bottle of oil, please? I'm going to boil the corn.",
+                "Please give me peaches and pears and a bottle of oil. I plan to boil the corn."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "peach", "pantry": "vinegar", "cooking": "bake" },
+          "prompt": "这次选了桃子与梨、一瓶醋、烘焙面包。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-3",
+              "english": "I'd like peaches and pears and a bottle of vinegar, please. I will bake the bread.",
+              "translation": "我想要桃子与梨与一瓶醋，谢谢。我会烘焙面包。",
+              "wordIds": [
+                "word-peach",
+                "word-pear",
+                "word-vinegar",
+                "word-bake",
+                "word-please",
+                "word-bread"
+              ],
+              "acceptable": true,
+              "feedback": "你请求桃子与梨作本次甜点、一瓶醋补充明天的储物架，并计划今天烘焙面包。",
+              "accepted": [
+                "I'd like peaches and pears and a bottle of vinegar, please. I will bake the bread.",
+                "Could I have peaches and pears and a bottle of vinegar, please? I'm going to bake the bread.",
+                "Please give me peaches and pears and a bottle of vinegar. I plan to bake the bread."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "peach", "pantry": "vinegar", "cooking": "boil" },
+          "prompt": "这次选了桃子与梨、一瓶醋、水煮玉米。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-4",
+              "english": "I'd like peaches and pears and a bottle of vinegar, please. I will boil the corn.",
+              "translation": "我想要桃子与梨与一瓶醋，谢谢。我会水煮玉米。",
+              "wordIds": ["word-peach", "word-pear", "word-vinegar", "word-corn", "word-boil", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求桃子与梨作本次甜点、一瓶醋补充明天的储物架，并计划今天水煮玉米。",
+              "accepted": [
+                "I'd like peaches and pears and a bottle of vinegar, please. I will boil the corn.",
+                "Could I have peaches and pears and a bottle of vinegar, please? I'm going to boil the corn.",
+                "Please give me peaches and pears and a bottle of vinegar. I plan to boil the corn."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "oil", "cooking": "bake" },
+          "prompt": "这次选了草莓与蓝莓、一瓶食用油、烘焙面包。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-5",
+              "english": "I'd like strawberries and blueberries and a bottle of oil, please. I will bake the bread.",
+              "translation": "我想要草莓与蓝莓与一瓶食用油，谢谢。我会烘焙面包。",
+              "wordIds": [
+                "word-strawberry",
+                "word-blueberry",
+                "word-oil",
+                "word-bake",
+                "word-please",
+                "word-bread"
+              ],
+              "acceptable": true,
+              "feedback": "你请求草莓与蓝莓作本次甜点、一瓶食用油补充明天的储物架，并计划今天烘焙面包。",
+              "accepted": [
+                "I'd like strawberries and blueberries and a bottle of oil, please. I will bake the bread.",
+                "Could I have strawberries and blueberries and a bottle of oil, please? I'm going to bake the bread.",
+                "Please give me strawberries and blueberries and a bottle of oil. I plan to bake the bread."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "oil", "cooking": "boil" },
+          "prompt": "这次选了草莓与蓝莓、一瓶食用油、水煮玉米。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-6",
+              "english": "I'd like strawberries and blueberries and a bottle of oil, please. I will boil the corn.",
+              "translation": "我想要草莓与蓝莓与一瓶食用油，谢谢。我会水煮玉米。",
+              "wordIds": [
+                "word-strawberry",
+                "word-blueberry",
+                "word-oil",
+                "word-corn",
+                "word-boil",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你请求草莓与蓝莓作本次甜点、一瓶食用油补充明天的储物架，并计划今天水煮玉米。",
+              "accepted": [
+                "I'd like strawberries and blueberries and a bottle of oil, please. I will boil the corn.",
+                "Could I have strawberries and blueberries and a bottle of oil, please? I'm going to boil the corn.",
+                "Please give me strawberries and blueberries and a bottle of oil. I plan to boil the corn."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "vinegar", "cooking": "bake" },
+          "prompt": "这次选了草莓与蓝莓、一瓶醋、烘焙面包。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-7",
+              "english": "I'd like strawberries and blueberries and a bottle of vinegar, please. I will bake the bread.",
+              "translation": "我想要草莓与蓝莓与一瓶醋，谢谢。我会烘焙面包。",
+              "wordIds": [
+                "word-strawberry",
+                "word-blueberry",
+                "word-vinegar",
+                "word-bake",
+                "word-please",
+                "word-bread"
+              ],
+              "acceptable": true,
+              "feedback": "你请求草莓与蓝莓作本次甜点、一瓶醋补充明天的储物架，并计划今天烘焙面包。",
+              "accepted": [
+                "I'd like strawberries and blueberries and a bottle of vinegar, please. I will bake the bread.",
+                "Could I have strawberries and blueberries and a bottle of vinegar, please? I'm going to bake the bread.",
+                "Please give me strawberries and blueberries and a bottle of vinegar. I plan to bake the bread."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "vinegar", "cooking": "boil" },
+          "prompt": "这次选了草莓与蓝莓、一瓶醋、水煮玉米。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-final-8",
+              "english": "I'd like strawberries and blueberries and a bottle of vinegar, please. I will boil the corn.",
+              "translation": "我想要草莓与蓝莓与一瓶醋，谢谢。我会水煮玉米。",
+              "wordIds": [
+                "word-strawberry",
+                "word-blueberry",
+                "word-vinegar",
+                "word-corn",
+                "word-boil",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你请求草莓与蓝莓作本次甜点、一瓶醋补充明天的储物架，并计划今天水煮玉米。",
+              "accepted": [
+                "I'd like strawberries and blueberries and a bottle of vinegar, please. I will boil the corn.",
+                "Could I have strawberries and blueberries and a bottle of vinegar, please? I'm going to boil the corn.",
+                "Please give me strawberries and blueberries and a bottle of vinegar. I plan to boil the corn."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Tell me the fruit, the bottle for tomorrow, and what you will cook today.",
+        "replyTranslation": "说清水果、为明天补充的那瓶材料，以及今天准备做什么。"
+      }
+    },
+    {
+      "id": "unit-cook-a-meal-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "fruit": "peach", "pantry": "oil", "cooking": "bake" },
+          "prompt": "你请求桃子与梨作本次甜点、一瓶食用油补充明天的储物架，并计划今天烘焙面包。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "peach", "pantry": "oil", "cooking": "boil" },
+          "prompt": "你请求桃子与梨作本次甜点、一瓶食用油补充明天的储物架，并计划今天水煮玉米。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "peach", "pantry": "vinegar", "cooking": "bake" },
+          "prompt": "你请求桃子与梨作本次甜点、一瓶醋补充明天的储物架，并计划今天烘焙面包。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "peach", "pantry": "vinegar", "cooking": "boil" },
+          "prompt": "你请求桃子与梨作本次甜点、一瓶醋补充明天的储物架，并计划今天水煮玉米。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "oil", "cooking": "bake" },
+          "prompt": "你请求草莓与蓝莓作本次甜点、一瓶食用油补充明天的储物架，并计划今天烘焙面包。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "oil", "cooking": "boil" },
+          "prompt": "你请求草莓与蓝莓作本次甜点、一瓶食用油补充明天的储物架，并计划今天水煮玉米。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "vinegar", "cooking": "bake" },
+          "prompt": "你请求草莓与蓝莓作本次甜点、一瓶醋补充明天的储物架，并计划今天烘焙面包。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "berry", "pantry": "vinegar", "cooking": "boil" },
+          "prompt": "你请求草莓与蓝莓作本次甜点、一瓶醋补充明天的储物架，并计划今天水煮玉米。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-cook-a-meal-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-cook-a-meal-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构厨房选桃梨或浆果、选一瓶油或醋，再计划烘焙已有面包或水煮已有玉米。三项独立选择形成八种合理备餐情境；采购请求与烹饪计划都不写成已完成。",
+    "icon": "cup",
+    "minutes": 16,
+    "order": 83,
+    "theme": "food"
+  }
+}

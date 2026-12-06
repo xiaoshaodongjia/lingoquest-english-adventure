@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-city-directions",
+  "type": "teaching",
+  "title": "问清方向，找到下一站",
+  "description": "认识方向、位置和城市地点，选择公园或博物馆，再用自己的说法问路，并把方向转述给另一位伙伴。",
+  "contextDefaults": {
+    "destination": null,
+    "direction": null
+  },
+  "words": [
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the station?",
+      "exampleTranslation": "车站在哪里？"
+    },
+    {
+      "id": "word-left",
+      "english": "left",
+      "translation": "左边；向左",
+      "example": "Turn left.",
+      "exampleTranslation": "向左转。"
+    },
+    {
+      "id": "word-right",
+      "english": "right",
+      "translation": "右边；正确的",
+      "example": "Turn right.",
+      "exampleTranslation": "向右转。"
+    },
+    {
+      "id": "word-straight",
+      "english": "straight",
+      "translation": "笔直的；径直地",
+      "example": "Go straight.",
+      "exampleTranslation": "一直往前走。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The station is near the hotel.",
+      "exampleTranslation": "车站在酒店附近。"
+    },
+    {
+      "id": "word-next",
+      "english": "next",
+      "translation": "接下来的；next to 表示在旁边",
+      "example": "The museum is next to the park.",
+      "exampleTranslation": "博物馆在公园旁边。"
+    },
+    {
+      "id": "word-street",
+      "english": "street",
+      "translation": "街道",
+      "example": "The hotel is on this street.",
+      "exampleTranslation": "酒店在这条街上。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "The station is across the road.",
+      "exampleTranslation": "车站在马路对面。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "Where is the park?",
+      "exampleTranslation": "公园在哪里？"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "Where is the museum?",
+      "exampleTranslation": "博物馆在哪里？"
+    },
+    {
+      "id": "word-bridge",
+      "english": "bridge",
+      "translation": "桥",
+      "example": "Go across the bridge.",
+      "exampleTranslation": "过桥。"
+    },
+    {
+      "id": "word-station",
+      "english": "station",
+      "translation": "车站",
+      "example": "Where is the station?",
+      "exampleTranslation": "车站在哪里？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-directions-position",
+      "title": "方向与位置",
+      "wordIds": ["word-where", "word-left", "word-right", "word-straight", "word-near", "word-next"]
+    },
+    {
+      "id": "group-directions-places",
+      "title": "街道与地点",
+      "wordIds": ["word-street", "word-road", "word-park", "word-museum", "word-bridge", "word-station"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "destination",
+      "title": "本次想去的地点",
+      "values": {
+        "park": "公园",
+        "museum": "博物馆"
+      }
+    },
+    {
+      "key": "direction",
+      "title": "桥边的方向",
+      "values": {
+        "left": "向左",
+        "right": "向右"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-city-directions-teach-position",
+      "kind": "teach",
+      "title": "先认方向和位置",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-directions-position"
+    },
+    {
+      "id": "unit-city-directions-find-left",
+      "kind": "recognize",
+      "title": "辨认向左转",
+      "prompt": "先按说明找方向：向左转。",
+      "requiresWordIds": ["word-left", "word-right", "word-straight"],
+      "line": "Turn left.",
+      "lineTranslation": "向左转。",
+      "speaker": "城市伙伴丹",
+      "options": [
+        {
+          "id": "directions-left",
+          "english": "Turn left.",
+          "translation": "向左转。",
+          "wordIds": ["word-left"],
+          "acceptable": true,
+          "feedback": "left 对应左边，这次方向找到了。"
+        },
+        {
+          "id": "directions-right",
+          "english": "Turn right.",
+          "translation": "向右转。",
+          "wordIds": ["word-right"],
+          "acceptable": false,
+          "feedback": "right 是右边；这次说明是向左。"
+        },
+        {
+          "id": "directions-straight",
+          "english": "Go straight.",
+          "translation": "直走。",
+          "wordIds": ["word-straight"],
+          "acceptable": false,
+          "feedback": "straight 是直走；这次需要左转。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-directions-teach-places",
+      "kind": "teach",
+      "title": "再认街道和地点",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-directions-places"
+    },
+    {
+      "id": "unit-city-directions-find-museum-question",
+      "kind": "recognize",
+      "title": "把想问的地点说清楚",
+      "prompt": "想去博物馆，选择一个询问博物馆位置的问题。",
+      "requiresWordIds": ["word-where", "word-museum", "word-park", "word-station"],
+      "options": [
+        {
+          "id": "directions-ask-museum",
+          "english": "Where is the museum?",
+          "translation": "博物馆在哪里？",
+          "wordIds": ["word-where", "word-museum"],
+          "acceptable": true,
+          "feedback": "你问的是博物馆的位置。"
+        },
+        {
+          "id": "directions-ask-park",
+          "english": "Where is the park?",
+          "translation": "公园在哪里？",
+          "wordIds": ["word-where", "word-park"],
+          "acceptable": false,
+          "feedback": "这句在问公园；这次先练博物馆。"
+        },
+        {
+          "id": "directions-ask-station",
+          "english": "Where is the station?",
+          "translation": "车站在哪里？",
+          "wordIds": ["word-where", "word-station"],
+          "acceptable": false,
+          "feedback": "这句在问车站；这次先练博物馆。"
+        }
+      ],
+      "pitfall": "Where is…? 后面放这次真正想找的地点。near 是附近，next to 是紧挨着或在旁边。"
+    },
+    {
+      "id": "unit-city-directions-order-station",
+      "kind": "order",
+      "title": "把车站问题拼出来",
+      "prompt": "用三个词块问：车站在哪里？",
+      "requiresWordIds": ["word-where", "word-station"],
+      "tokens": ["the station", "Where", "is"],
+      "options": [
+        {
+          "id": "directions-station-pattern",
+          "english": "Where is the station?",
+          "translation": "车站在哪里？",
+          "wordIds": ["word-where", "word-station"],
+          "acceptable": true,
+          "feedback": "你把询问车站位置的问题拼出来了。",
+          "accepted": [
+            "Where is the station?",
+            "Could you tell me where the station is?",
+            "Do you know where the station is?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-directions-choose-destination",
+      "kind": "choice",
+      "title": "今天想去哪里",
+      "prompt": "你会先直走到桥边。公园在左边，博物馆在右边，两处都能去。选择今天想去的一处。",
+      "requiresWordIds": [
+        "word-straight",
+        "word-bridge",
+        "word-left",
+        "word-right",
+        "word-park",
+        "word-museum"
+      ],
+      "line": "Go straight to the bridge. The park is on the left. The museum is on the right.",
+      "lineTranslation": "直走到桥边。公园在左边，博物馆在右边。",
+      "speaker": "志愿者丹",
+      "options": [
+        {
+          "id": "directions-choose-park",
+          "english": "The park.",
+          "translation": "公园。",
+          "wordIds": ["word-park"],
+          "acceptable": true,
+          "feedback": "这次路线记下了：到桥边后向左去公园。",
+          "effects": {
+            "destination": "park",
+            "direction": "left"
+          }
+        },
+        {
+          "id": "directions-choose-museum",
+          "english": "The museum.",
+          "translation": "博物馆。",
+          "wordIds": ["word-museum"],
+          "acceptable": true,
+          "feedback": "这次路线记下了：到桥边后向右去博物馆。",
+          "effects": {
+            "destination": "museum",
+            "direction": "right"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Go straight to the bridge. The park is on the left; the museum is on the right.",
+        "replyTranslation": "直走到桥边。公园在左，博物馆在右。"
+      }
+    },
+    {
+      "id": "unit-city-directions-express-destination",
+      "kind": "express",
+      "title": "自己问一次路",
+      "prompt": "向志愿者问你刚选的地点在哪里。先自己表达，再按需要对照示例。",
+      "requiresWordIds": ["word-where", "word-park", "word-museum"],
+      "speaker": "志愿者丹",
+      "line": "How can I help?",
+      "lineTranslation": "有什么我可以帮你的吗？",
+      "cases": [
+        {
+          "when": {
+            "destination": "park"
+          },
+          "prompt": "你这次想去公园。向志愿者问它在哪里。",
+          "options": [
+            {
+              "id": "directions-request-park",
+              "english": "Where is the park?",
+              "translation": "公园在哪里？",
+              "wordIds": ["word-where", "word-park"],
+              "acceptable": true,
+              "feedback": "你询问了公园的位置；这次去公园的路线按刚才说明保留。",
+              "accepted": [
+                "Where is the park?",
+                "Could you tell me where the park is?",
+                "Do you know where the park is?",
+                "Where can I find the park?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "destination": "museum"
+          },
+          "prompt": "你这次想去博物馆。向志愿者问它在哪里。",
+          "options": [
+            {
+              "id": "directions-request-museum",
+              "english": "Where is the museum?",
+              "translation": "博物馆在哪里？",
+              "wordIds": ["word-where", "word-museum"],
+              "acceptable": true,
+              "feedback": "你询问了博物馆的位置；这次去博物馆的路线按刚才说明保留。",
+              "accepted": [
+                "Where is the museum?",
+                "Could you tell me where the museum is?",
+                "Do you know where the museum is?",
+                "Where can I find the museum?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-directions-transfer-route",
+      "kind": "express",
+      "title": "把方向告诉另一位伙伴",
+      "prompt": "另一位伙伴已经走到桥边。告诉他去你刚选的地点该左转还是右转。",
+      "requiresWordIds": ["word-bridge", "word-left", "word-right", "word-park", "word-museum"],
+      "speaker": "旅行伙伴里奥",
+      "cases": [
+        {
+          "when": {
+            "direction": "left"
+          },
+          "prompt": "伙伴已经在桥边，准备去公园。告诉他：向左转。",
+          "line": "I am at the bridge. Which way should I go?",
+          "lineTranslation": "我已经在桥边了，接下来往哪边走？",
+          "options": [
+            {
+              "id": "directions-transfer-left",
+              "english": "Turn left at the bridge.",
+              "translation": "在桥边向左转。",
+              "wordIds": ["word-bridge", "word-left"],
+              "acceptable": true,
+              "feedback": "你把这次去公园的左转方向说给另一位伙伴了。",
+              "accepted": [
+                "Turn left at the bridge.",
+                "Turn left.",
+                "Go left here.",
+                "Take a left at the bridge."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "direction": "right"
+          },
+          "prompt": "伙伴已经在桥边，准备去博物馆。告诉他：向右转。",
+          "line": "I am at the bridge. Which way should I go?",
+          "lineTranslation": "我已经在桥边了，接下来往哪边走？",
+          "options": [
+            {
+              "id": "directions-transfer-right",
+              "english": "Turn right at the bridge.",
+              "translation": "在桥边向右转。",
+              "wordIds": ["word-bridge", "word-right"],
+              "acceptable": true,
+              "feedback": "你把这次去博物馆的右转方向说给另一位伙伴了。",
+              "accepted": [
+                "Turn right at the bridge.",
+                "Turn right.",
+                "Go right here.",
+                "Take a right at the bridge."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-directions-review",
+      "kind": "review",
+      "title": "回顾这次真正做的选择",
+      "prompt": "回顾你选的目的地和桥边方向。street / road 表示街道或道路，near / next to 可以帮助补充位置。记录的是本次路线与表达尝试。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-city-directions-review-transfer",
+          "english": "想去新的情境再试一句",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你愿意换一个情境再试一句。"
+        },
+        {
+          "id": "unit-city-directions-review-revisit",
+          "english": "想先回看词句和示例",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你想先回看。可以在完成页重新打开这组。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "问地点、认左右，把路线说给伙伴听。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 8,
+    "theme": "travel"
+  }
+}

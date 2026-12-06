@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-movement-prepositions",
+  "type": "teaching",
+  "title": "看位置与移动图，准确说方向和放置计划",
+  "description": "在虚构服务点图上读桌下、楼梯向下、从包内取出、从桌面拿离、靠墙和旁边；选择朝公园走或下楼，再计划把地图放到桌上或包内，不推定已到达。",
+  "contextDefaults": { "direction-plan": null, "placement-plan": null },
+  "words": [
+    {
+      "id": "word-beneath",
+      "english": "beneath",
+      "translation": "在……下方",
+      "example": "The key is beneath the table.",
+      "exampleTranslation": "钥匙在桌子下方。"
+    },
+    {
+      "id": "word-down",
+      "english": "down",
+      "translation": "向下；沿着往下",
+      "example": "I will walk down the stairs. I am going to walk down the stairs. I plan to walk down the stairs.",
+      "exampleTranslation": "我会沿楼梯往下走。 我打算沿楼梯往下走。 我计划沿楼梯往下走。"
+    },
+    {
+      "id": "word-out",
+      "english": "out",
+      "translation": "向外；从内部出来",
+      "example": "I will take the map out of the bag.",
+      "exampleTranslation": "我会从包里取出地图。"
+    },
+    {
+      "id": "word-off",
+      "english": "off",
+      "translation": "离开表面；从……拿下",
+      "example": "I will take the bag off the table.",
+      "exampleTranslation": "我会把包从桌上拿下来。"
+    },
+    {
+      "id": "word-away",
+      "english": "away",
+      "translation": "离开；远离",
+      "example": "I will move away from the door.",
+      "exampleTranslation": "我会从门边离开。"
+    },
+    {
+      "id": "word-onto",
+      "english": "onto",
+      "translation": "到……上面",
+      "example": "I will put the map onto the table. I am going to put the map onto the table. I plan to put the map onto the table.",
+      "exampleTranslation": "我会把地图放到桌面上。 我打算把地图放到桌上。 我计划把地图放到桌上。"
+    },
+    {
+      "id": "word-into",
+      "english": "into",
+      "translation": "进入……里面",
+      "example": "I will put the key into the bag. I will put the map into the bag. I am going to put the map into the bag. I plan to put the map into the bag.",
+      "exampleTranslation": "我会把钥匙放进包里。 我会把地图放进包里。 我打算把地图放进包里。 我计划把地图放进包里。"
+    },
+    {
+      "id": "word-toward",
+      "english": "toward",
+      "translation": "朝着；向着",
+      "example": "I will walk toward the park. I am going to walk toward the park. I plan to walk toward the park.",
+      "exampleTranslation": "我会朝公园方向走，不承诺已经到达。 我打算朝公园走。 我计划朝公园走。"
+    },
+    {
+      "id": "word-against",
+      "english": "against",
+      "translation": "靠着；贴着",
+      "example": "The bag is against the wall.",
+      "exampleTranslation": "包贴靠着墙。"
+    },
+    {
+      "id": "word-beside",
+      "english": "beside",
+      "translation": "在……旁边",
+      "example": "The chair is beside the desk.",
+      "exampleTranslation": "椅子在书桌旁边。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "The key is beneath the table. I will walk down the stairs.",
+      "exampleTranslation": "钥匙在桌下。我会沿楼梯向下走。"
+    },
+    {
+      "id": "word-key",
+      "english": "key",
+      "translation": "钥匙；房间钥匙",
+      "example": "The key is beneath the table. I will walk down the stairs.",
+      "exampleTranslation": "钥匙在桌下。我会沿楼梯向下走。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The key is beneath the table. I will walk down the stairs.",
+      "exampleTranslation": "钥匙在桌下。我会沿楼梯向下走。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "The key is beneath the table. I will walk down the stairs.",
+      "exampleTranslation": "钥匙在桌下。我会沿楼梯向下走。"
+    },
+    {
+      "id": "word-stairs",
+      "english": "stairs",
+      "translation": "楼梯（常用复数形式）",
+      "example": "The key is beneath the table. I will walk down the stairs.",
+      "exampleTranslation": "钥匙在桌下。我会沿楼梯向下走。"
+    },
+    {
+      "id": "word-take",
+      "english": "take",
+      "translation": "拿；带走",
+      "example": "I will take the map out of the bag. I will take the bag off the table.",
+      "exampleTranslation": "我会从包里取地图，再把包从桌上拿下。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will take the map out of the bag. I will take the bag off the table.",
+      "exampleTranslation": "我会从包里取地图，再把包从桌上拿下。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I will take the map out of the bag. I will take the bag off the table.",
+      "exampleTranslation": "我会从包里取地图，再把包从桌上拿下。"
+    },
+    {
+      "id": "word-move",
+      "english": "move",
+      "translation": "移动",
+      "example": "I will move away from the door. I will put the map onto the table.",
+      "exampleTranslation": "我会远离门，并把地图放到桌面。"
+    },
+    {
+      "id": "word-door",
+      "english": "door",
+      "translation": "门",
+      "example": "I will move away from the door. I will put the map onto the table.",
+      "exampleTranslation": "我会远离门，并把地图放到桌面。"
+    },
+    {
+      "id": "word-put",
+      "english": "put",
+      "translation": "放；放置",
+      "example": "I will move away from the door. I will put the map onto the table.",
+      "exampleTranslation": "我会远离门，并把地图放到桌面。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I will put the key into the bag. I will walk toward the park.",
+      "exampleTranslation": "我会把钥匙放进包，并朝公园走。"
+    },
+    {
+      "id": "word-wall",
+      "english": "wall",
+      "translation": "墙",
+      "example": "The bag is against the wall. The chair is beside the desk.",
+      "exampleTranslation": "包贴靠墙。椅子在书桌旁。"
+    },
+    {
+      "id": "word-chair",
+      "english": "chair",
+      "translation": "椅子",
+      "example": "The bag is against the wall. The chair is beside the desk.",
+      "exampleTranslation": "包贴靠墙。椅子在书桌旁。"
+    },
+    {
+      "id": "word-desk",
+      "english": "desk",
+      "translation": "书桌",
+      "example": "The bag is against the wall. The chair is beside the desk.",
+      "exampleTranslation": "包贴靠墙。椅子在书桌旁。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "movement-prepositions-group-set-1",
+      "title": "读位置卡与楼梯方向",
+      "wordIds": [
+        "word-beneath",
+        "word-down",
+        "word-out",
+        "word-off",
+        "word-away",
+        "word-onto",
+        "word-into",
+        "word-toward",
+        "word-against"
+      ]
+    },
+    {
+      "id": "movement-prepositions-group-set-2",
+      "title": "从内部取出与从表面拿离",
+      "wordIds": [
+        "word-beside",
+        "word-i",
+        "word-key",
+        "word-table",
+        "word-walk",
+        "word-stairs",
+        "word-take",
+        "word-map",
+        "word-bag"
+      ]
+    },
+    {
+      "id": "movement-prepositions-group-set-3",
+      "title": "下一步选方向，再选地图放置",
+      "wordIds": ["word-move", "word-door", "word-put", "word-park", "word-wall", "word-chair", "word-desk"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "direction-plan",
+      "title": "选择下一步方向计划",
+      "values": { "park": "计划朝公园走", "stairs": "计划沿楼梯往下走" }
+    },
+    {
+      "key": "placement-plan",
+      "title": "选择地图的放置计划",
+      "values": { "table": "计划放到桌面上", "bag": "计划放进包里面" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-movement-prepositions-teach-set-1",
+      "kind": "teach",
+      "title": "读位置卡与楼梯方向",
+      "prompt": "这是虚构服务点图。钥匙在桌子下方，椅子在书桌旁，包贴靠墙。另一张动作图给出沿楼梯往下走；位置和动作不混为同一状态。",
+      "requiresWordIds": [],
+      "groupId": "movement-prepositions-group-set-1"
+    },
+    {
+      "id": "unit-movement-prepositions-teach-set-2",
+      "kind": "teach",
+      "title": "从内部取出与从表面拿离",
+      "prompt": "动作卡分别准备从包内取地图、从桌面拿下包、远离门、把地图放到桌面，以及把钥匙放进包。out、off、onto、into对应不同起点或终点。",
+      "requiresWordIds": [],
+      "groupId": "movement-prepositions-group-set-2"
+    },
+    {
+      "id": "unit-movement-prepositions-teach-set-3",
+      "kind": "teach",
+      "title": "下一步选方向，再选地图放置",
+      "prompt": "方向卡可选朝公园走或沿楼梯往下；toward只给方向，不保证到达公园。地图可计划放到桌面或放进包；均未执行。先看完整计划句。",
+      "requiresWordIds": [],
+      "groupId": "movement-prepositions-group-set-3"
+    },
+    {
+      "id": "unit-movement-prepositions-recognize-beneath-down",
+      "kind": "recognize",
+      "title": "分别读桌下位置与向下计划",
+      "prompt": "卡写钥匙在桌下，角色准备沿楼梯往下走。",
+      "requiresWordIds": [
+        "word-key",
+        "word-beneath",
+        "word-table",
+        "word-i",
+        "word-walk",
+        "word-down",
+        "word-stairs"
+      ],
+      "speaker": "情境卡",
+      "line": "The key is beneath the table. I will walk down the stairs.",
+      "lineTranslation": "钥匙在桌下。我会沿楼梯向下走。",
+      "options": [
+        {
+          "id": "movement-prepositions-recognize-beneath-down-right",
+          "english": "The key is beneath the table. I will walk down the stairs.",
+          "translation": "钥匙在桌下。我会沿楼梯向下走。",
+          "wordIds": [
+            "word-key",
+            "word-beneath",
+            "word-table",
+            "word-i",
+            "word-walk",
+            "word-down",
+            "word-stairs"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "movement-prepositions-recognize-beneath-down-other",
+          "english": "The key is on the table. I will walk down the stairs.",
+          "translation": "钥匙在桌上。我会沿楼梯向下走。",
+          "wordIds": ["word-key", "word-table", "word-i", "word-walk", "word-down", "word-stairs"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-recognize-out-off",
+      "kind": "recognize",
+      "title": "保留包内与桌面的不同起点",
+      "prompt": "角色准备从包内取地图，再把包从桌面拿下。",
+      "requiresWordIds": [
+        "word-i",
+        "word-take",
+        "word-map",
+        "word-out",
+        "word-bag",
+        "word-off",
+        "word-table",
+        "word-key"
+      ],
+      "speaker": "情境卡",
+      "line": "I will take the map out of the bag. I will take the bag off the table.",
+      "lineTranslation": "我会从包里取地图，再把包从桌上拿下。",
+      "options": [
+        {
+          "id": "movement-prepositions-recognize-out-off-right",
+          "english": "I will take the map out of the bag. I will take the bag off the table.",
+          "translation": "我会从包里取地图，再把包从桌上拿下。",
+          "wordIds": ["word-i", "word-take", "word-map", "word-out", "word-bag", "word-off", "word-table"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "movement-prepositions-recognize-out-off-other",
+          "english": "I will take the key out of the bag. I will take the map off the table.",
+          "translation": "我会从包里取钥匙，再把地图从桌上拿下。",
+          "wordIds": [
+            "word-i",
+            "word-take",
+            "word-key",
+            "word-out",
+            "word-bag",
+            "word-map",
+            "word-off",
+            "word-table"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-recognize-away-onto",
+      "kind": "recognize",
+      "title": "离开门，再计划放地图",
+      "prompt": "动作卡准备远离门，把地图放到桌面。",
+      "requiresWordIds": [
+        "word-i",
+        "word-move",
+        "word-away",
+        "word-door",
+        "word-put",
+        "word-map",
+        "word-onto",
+        "word-table",
+        "word-toward",
+        "word-into",
+        "word-bag"
+      ],
+      "speaker": "虚拟动作计划者",
+      "line": "I will move away from the door. I will put the map onto the table.",
+      "lineTranslation": "我会远离门，并把地图放到桌面。",
+      "options": [
+        {
+          "id": "movement-prepositions-recognize-away-onto-right",
+          "english": "I will move away from the door. I will put the map onto the table.",
+          "translation": "我会远离门，并把地图放到桌面。",
+          "wordIds": [
+            "word-i",
+            "word-move",
+            "word-away",
+            "word-door",
+            "word-put",
+            "word-map",
+            "word-onto",
+            "word-table"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "movement-prepositions-recognize-away-onto-other",
+          "english": "I will move toward the door. I will put the map into the bag.",
+          "translation": "我会朝门走，并把地图放进包。",
+          "wordIds": [
+            "word-i",
+            "word-move",
+            "word-toward",
+            "word-door",
+            "word-put",
+            "word-map",
+            "word-into",
+            "word-bag"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-recognize-into-toward",
+      "kind": "recognize",
+      "title": "入包是终点，朝公园是方向",
+      "prompt": "钥匙准备入包，步行准备朝公园方向走；没有到达结果。",
+      "requiresWordIds": [
+        "word-i",
+        "word-put",
+        "word-key",
+        "word-into",
+        "word-bag",
+        "word-walk",
+        "word-toward",
+        "word-park",
+        "word-onto",
+        "word-table",
+        "word-away"
+      ],
+      "speaker": "虚拟动作计划者",
+      "line": "I will put the key into the bag. I will walk toward the park.",
+      "lineTranslation": "我会把钥匙放进包，并朝公园走。",
+      "options": [
+        {
+          "id": "movement-prepositions-recognize-into-toward-right",
+          "english": "I will put the key into the bag. I will walk toward the park.",
+          "translation": "我会把钥匙放进包，并朝公园走。",
+          "wordIds": [
+            "word-i",
+            "word-put",
+            "word-key",
+            "word-into",
+            "word-bag",
+            "word-walk",
+            "word-toward",
+            "word-park"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "movement-prepositions-recognize-into-toward-other",
+          "english": "I will put the key onto the table. I will walk away from the park.",
+          "translation": "我会把钥匙放到桌上，并远离公园走。",
+          "wordIds": [
+            "word-i",
+            "word-put",
+            "word-key",
+            "word-onto",
+            "word-table",
+            "word-walk",
+            "word-away",
+            "word-park"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-recognize-against-beside",
+      "kind": "recognize",
+      "title": "贴靠墙与书桌旁各有给定图",
+      "prompt": "位置图写包贴靠墙，椅子在书桌旁。",
+      "requiresWordIds": ["word-bag", "word-against", "word-wall", "word-chair", "word-beside", "word-desk"],
+      "speaker": "情境卡",
+      "line": "The bag is against the wall. The chair is beside the desk.",
+      "lineTranslation": "包贴靠墙。椅子在书桌旁。",
+      "options": [
+        {
+          "id": "movement-prepositions-recognize-against-beside-right",
+          "english": "The bag is against the wall. The chair is beside the desk.",
+          "translation": "包贴靠墙。椅子在书桌旁。",
+          "wordIds": ["word-bag", "word-against", "word-wall", "word-chair", "word-beside", "word-desk"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "movement-prepositions-recognize-against-beside-other",
+          "english": "The bag is beside the desk. The chair is against the wall.",
+          "translation": "包在书桌旁。椅子贴靠墙。",
+          "wordIds": ["word-bag", "word-beside", "word-desk", "word-chair", "word-against", "word-wall"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-order-into",
+      "kind": "order",
+      "title": "拼出钥匙放进包的计划",
+      "prompt": "保留进入包内的终点，不表示已经放好。",
+      "requiresWordIds": ["word-i", "word-put", "word-key", "word-into", "word-bag"],
+      "speaker": "你",
+      "tokens": ["I", "will", "put", "the", "key", "into", "the", "bag."],
+      "options": [
+        {
+          "id": "movement-prepositions-order-into-right",
+          "english": "I will put the key into the bag.",
+          "translation": "我会把钥匙放进包里。",
+          "wordIds": ["word-i", "word-put", "word-key", "word-into", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-choose-direction",
+      "kind": "choice",
+      "title": "选择下一步方向计划",
+      "prompt": "两条示范方向都可选：朝公园，或沿楼梯下行。",
+      "requiresWordIds": ["word-i", "word-walk", "word-toward", "word-park", "word-down", "word-stairs"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "movement-prepositions-choose-direction-park",
+          "english": "I will walk toward the park.",
+          "translation": "我会朝公园走。",
+          "wordIds": ["word-i", "word-walk", "word-toward", "word-park"],
+          "acceptable": true,
+          "feedback": "你选择了计划朝公园走，后面会沿用这个选择。",
+          "effects": { "direction-plan": "park" }
+        },
+        {
+          "id": "movement-prepositions-choose-direction-stairs",
+          "english": "I will walk down the stairs.",
+          "translation": "我会沿楼梯往下走。",
+          "wordIds": ["word-i", "word-walk", "word-down", "word-stairs"],
+          "acceptable": true,
+          "feedback": "你选择了计划沿楼梯往下走，后面会沿用这个选择。",
+          "effects": { "direction-plan": "stairs" }
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-express-direction",
+      "kind": "express",
+      "title": "把方向保留在未来计划里",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": ["word-i", "word-walk", "word-toward", "word-park", "word-down", "word-stairs"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "direction-plan": "park" },
+          "options": [
+            {
+              "id": "movement-prepositions-direction-park",
+              "english": "I will walk toward the park.",
+              "translation": "我会朝公园走。",
+              "wordIds": ["word-i", "word-walk", "word-toward", "word-park"],
+              "acceptable": true,
+              "feedback": "你表达了朝公园方向走的计划，没有到达结果。",
+              "accepted": [
+                "I will walk toward the park.",
+                "I am going to walk toward the park.",
+                "I plan to walk toward the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs" },
+          "options": [
+            {
+              "id": "movement-prepositions-direction-stairs",
+              "english": "I will walk down the stairs.",
+              "translation": "我会沿楼梯往下走。",
+              "wordIds": ["word-i", "word-walk", "word-down", "word-stairs"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will walk down the stairs.",
+                "I am going to walk down the stairs.",
+                "I plan to walk down the stairs."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-choose-placement",
+      "kind": "choice",
+      "title": "选择地图的放置计划",
+      "prompt": "地图可计划放到桌面，或放进包内；当前都尚未放置。",
+      "requiresWordIds": [
+        "word-i",
+        "word-put",
+        "word-map",
+        "word-onto",
+        "word-table",
+        "word-into",
+        "word-bag"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "movement-prepositions-choose-placement-table",
+          "english": "I will put the map onto the table.",
+          "translation": "我会把地图放到桌上。",
+          "wordIds": ["word-i", "word-put", "word-map", "word-onto", "word-table"],
+          "acceptable": true,
+          "feedback": "你选择了计划放到桌面上，后面会沿用这个选择。",
+          "effects": { "placement-plan": "table" }
+        },
+        {
+          "id": "movement-prepositions-choose-placement-bag",
+          "english": "I will put the map into the bag.",
+          "translation": "我会把地图放进包里。",
+          "wordIds": ["word-i", "word-put", "word-map", "word-into", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划放进包里面，后面会沿用这个选择。",
+          "effects": { "placement-plan": "bag" }
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-express-placement",
+      "kind": "express",
+      "title": "保留桌面或包内的不同终点",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-put",
+        "word-map",
+        "word-onto",
+        "word-table",
+        "word-into",
+        "word-bag"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "placement-plan": "table" },
+          "options": [
+            {
+              "id": "movement-prepositions-placement-table",
+              "english": "I will put the map onto the table.",
+              "translation": "我会把地图放到桌上。",
+              "wordIds": ["word-i", "word-put", "word-map", "word-onto", "word-table"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will put the map onto the table.",
+                "I am going to put the map onto the table.",
+                "I plan to put the map onto the table."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "placement-plan": "bag" },
+          "options": [
+            {
+              "id": "movement-prepositions-placement-bag",
+              "english": "I will put the map into the bag.",
+              "translation": "我会把地图放进包里。",
+              "wordIds": ["word-i", "word-put", "word-map", "word-into", "word-bag"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will put the map into the bag.",
+                "I am going to put the map into the bag.",
+                "I plan to put the map into the bag."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-movement-prepositions-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "direction-plan": "park", "placement-plan": "table" },
+          "prompt": "这次你计划朝公园方向走，并计划把地图放到桌面上。方向、起终点与计划状态保留，没有到达或放好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "movement-prepositions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "movement-prepositions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "park", "placement-plan": "bag" },
+          "prompt": "这次你计划朝公园方向走，并计划把地图放进包里面。方向、起终点与计划状态保留，没有到达或放好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "movement-prepositions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "movement-prepositions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "placement-plan": "table" },
+          "prompt": "这次你计划沿楼梯往下走，并计划把地图放到桌面上。方向、起终点与计划状态保留，没有到达或放好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "movement-prepositions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "movement-prepositions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "direction-plan": "stairs", "placement-plan": "bag" },
+          "prompt": "这次你计划沿楼梯往下走，并计划把地图放进包里面。方向、起终点与计划状态保留，没有到达或放好结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "movement-prepositions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "movement-prepositions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构服务点图上读桌下、楼梯向下、从包内取出、从桌面拿离、靠墙和旁边；选择朝公园走或下楼，再计划把地图放到桌上或包内，不推定已到达。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 164,
+    "theme": "communication"
+  }
+}

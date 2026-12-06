@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-airport-checkin",
+  "type": "teaching",
+  "title": "在机场办理值机和选座",
+  "description": "从柜台、护照和航班词句开始，办理值机，说明一只行李箱的安排，再选靠窗或过道座位。本次模拟使用虚构航班 LQ123；工作人员已核对这只小行李箱的尺寸和重量，本情境中随身携带与托运都可选择。",
+  "contextDefaults": {
+    "baggage": null,
+    "seating": null
+  },
+  "words": [
+    {
+      "id": "word-flight",
+      "english": "flight",
+      "translation": "航班",
+      "example": "My flight is LQ123.",
+      "exampleTranslation": "我的航班是 LQ123（本次模拟编号）。"
+    },
+    {
+      "id": "word-passport",
+      "english": "passport",
+      "translation": "护照",
+      "example": "Here is my passport.",
+      "exampleTranslation": "这是我的护照。"
+    },
+    {
+      "id": "word-counter",
+      "english": "counter",
+      "translation": "柜台",
+      "example": "Where is the check-in counter?",
+      "exampleTranslation": "值机柜台在哪里？"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in, please.",
+      "exampleTranslation": "我想办理值机，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Your passport, please.",
+      "exampleTranslation": "请出示你的护照。"
+    },
+    {
+      "id": "word-luggage",
+      "english": "luggage",
+      "translation": "行李",
+      "example": "I'd like to check this luggage in.",
+      "exampleTranslation": "我想托运这些行李。luggage 表示行李总体，是不可数名词。"
+    },
+    {
+      "id": "word-suitcase",
+      "english": "suitcase",
+      "translation": "行李箱",
+      "example": "I have one suitcase.",
+      "exampleTranslation": "我有一只行李箱。suitcase 是可数名词。"
+    },
+    {
+      "id": "word-carry",
+      "english": "carry",
+      "translation": "携带",
+      "example": "Can I carry this bag on the plane?",
+      "exampleTranslation": "我可以把这个包带上飞机吗？"
+    },
+    {
+      "id": "word-weight",
+      "english": "weight",
+      "translation": "重量",
+      "example": "What is the weight of this suitcase?",
+      "exampleTranslation": "这只行李箱多重？"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "This is my bag.",
+      "exampleTranslation": "这是我的包。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "I have one suitcase.",
+      "exampleTranslation": "我有一只行李箱。"
+    },
+    {
+      "id": "word-seat",
+      "english": "seat",
+      "translation": "座位",
+      "example": "I'd like a window seat, please.",
+      "exampleTranslation": "我想要一个靠窗的座位，谢谢。"
+    },
+    {
+      "id": "word-aisle",
+      "english": "aisle",
+      "translation": "过道",
+      "example": "An aisle seat is next to the aisle.",
+      "exampleTranslation": "靠过道座位在过道旁边。"
+    },
+    {
+      "id": "word-window",
+      "english": "window",
+      "translation": "窗户",
+      "example": "A window seat is next to the window.",
+      "exampleTranslation": "靠窗座位在窗户旁边。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have an aisle seat, please?",
+      "exampleTranslation": "可以给我一个靠过道的座位吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-checkin-counter",
+      "title": "先找到柜台，出示护照",
+      "wordIds": ["word-flight", "word-passport", "word-counter", "word-check", "word-please"]
+    },
+    {
+      "id": "group-checkin-luggage",
+      "title": "一只行李箱与行李安排",
+      "wordIds": ["word-luggage", "word-suitcase", "word-carry", "word-weight", "word-bag", "word-one"]
+    },
+    {
+      "id": "group-checkin-seating",
+      "title": "靠窗或过道，礼貌选座",
+      "wordIds": ["word-seat", "word-aisle", "word-window", "word-have"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "baggage",
+      "title": "本次模拟的行李安排",
+      "values": {
+        "carry": "这只行李箱随身带上飞机",
+        "checked": "这只行李箱交柜台托运"
+      }
+    },
+    {
+      "key": "seating",
+      "title": "本次选择的座位",
+      "values": {
+        "window": "靠窗座位",
+        "aisle": "靠过道座位"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-airport-checkin-teach-counter",
+      "kind": "teach",
+      "title": "先认识值机柜台词句",
+      "prompt": "先看中英文和例句，也可以点朗读。本次航班编号 LQ123 是模拟信息；check in 表示办理值机，check-in counter 表示值机柜台。",
+      "requiresWordIds": [],
+      "groupId": "group-checkin-counter"
+    },
+    {
+      "id": "unit-airport-checkin-find-counter",
+      "kind": "recognize",
+      "title": "找到值机柜台",
+      "prompt": "先找到办理值机的地方。找到表示“柜台”的词。",
+      "requiresWordIds": ["word-flight", "word-passport", "word-counter"],
+      "line": "The check-in counter is here.",
+      "lineTranslation": "值机柜台就在这里。",
+      "speaker": "值机工作人员艾玛",
+      "options": [
+        {
+          "id": "checkin-counter-word",
+          "english": "counter",
+          "translation": "柜台",
+          "wordIds": ["word-counter"],
+          "acceptable": true,
+          "feedback": "counter 是柜台；check-in counter 是办理值机的柜台。"
+        },
+        {
+          "id": "checkin-flight-word",
+          "english": "flight",
+          "translation": "航班",
+          "wordIds": ["word-flight"],
+          "acceptable": false,
+          "feedback": "flight 是航班，不是办理业务的柜台。"
+        },
+        {
+          "id": "checkin-passport-word",
+          "english": "passport",
+          "translation": "护照",
+          "wordIds": ["word-passport"],
+          "acceptable": false,
+          "feedback": "passport 是护照，不是办理值机的地方。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-checkin-find-passport",
+      "kind": "recognize",
+      "title": "听懂要出示什么",
+      "prompt": "工作人员请你出示护照。找到表示“护照”的词。",
+      "requiresWordIds": ["word-passport", "word-flight", "word-counter", "word-please"],
+      "line": "Your passport, please.",
+      "lineTranslation": "请出示你的护照。",
+      "speaker": "值机工作人员艾玛",
+      "options": [
+        {
+          "id": "checkin-find-passport",
+          "english": "passport",
+          "translation": "护照",
+          "wordIds": ["word-passport"],
+          "acceptable": true,
+          "feedback": "passport 是护照，这次工作人员要看的是证件。"
+        },
+        {
+          "id": "checkin-find-flight",
+          "english": "flight",
+          "translation": "航班",
+          "wordIds": ["word-flight"],
+          "acceptable": false,
+          "feedback": "flight 是航班，不是工作人员要看的证件。"
+        },
+        {
+          "id": "checkin-find-counter",
+          "english": "counter",
+          "translation": "柜台",
+          "wordIds": ["word-counter"],
+          "acceptable": false,
+          "feedback": "counter 是办理业务的柜台，不是护照。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-checkin-order-checkin",
+      "kind": "order",
+      "title": "拼出办理值机的请求",
+      "prompt": "你到了值机柜台。用三个词块说：我想办理值机，谢谢。",
+      "requiresWordIds": ["word-check", "word-please", "word-counter"],
+      "tokens": ["I'd like to", "check in", "please"],
+      "options": [
+        {
+          "id": "checkin-request-checkin",
+          "english": "I'd like to check in, please.",
+          "translation": "我想办理值机，谢谢。",
+          "wordIds": ["word-check", "word-please"],
+          "acceptable": true,
+          "feedback": "你在柜台说明了办理值机的需求。check in 在这里是办理值机。",
+          "accepted": [
+            "I'd like to check in, please.",
+            "I would like to check in, please.",
+            "Can I check in, please?",
+            "May I check in, please?"
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Where is the check-in counter?",
+        "translation": "值机柜台在哪里？",
+        "reply": "The check-in counter is here.",
+        "replyTranslation": "值机柜台就在这里。"
+      }
+    },
+    {
+      "id": "unit-airport-checkin-express-passport",
+      "kind": "express",
+      "title": "自己出示护照并说明航班",
+      "prompt": "向工作人员出示护照，再说明你搭乘本次模拟航班 LQ123。可以分成两个短句。",
+      "requiresWordIds": ["word-passport", "word-flight"],
+      "line": "Your passport and flight number, please.",
+      "lineTranslation": "请出示护照，并告诉我航班编号。",
+      "speaker": "值机工作人员艾玛",
+      "options": [
+        {
+          "id": "checkin-give-passport-flight",
+          "english": "Here is my passport. My flight is LQ123.",
+          "translation": "这是我的护照。我的航班是 LQ123。",
+          "wordIds": ["word-passport", "word-flight"],
+          "acceptable": true,
+          "feedback": "你向工作人员出示了护照，也说明了本次模拟航班。",
+          "accepted": [
+            "Here is my passport. My flight is LQ123.",
+            "Here's my passport. My flight is LQ123.",
+            "This is my passport. My flight is LQ123.",
+            "Here is my passport. I'm on flight LQ123.",
+            "Here's my passport. I'm on flight LQ123."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-checkin-teach-luggage",
+      "kind": "teach",
+      "title": "再认识行李和重量词句",
+      "prompt": "先看这一组的中英文和例句。luggage 表示行李总体，是不可数名词；一只行李箱说 one suitcase。check this suitcase in 在这里表示托运行李箱。",
+      "requiresWordIds": [],
+      "groupId": "group-checkin-luggage"
+    },
+    {
+      "id": "unit-airport-checkin-find-luggage",
+      "kind": "recognize",
+      "title": "分清行李总体与一只箱子",
+      "prompt": "工作人员谈到你携带的行李总体。找到表示“行李”的词。",
+      "requiresWordIds": ["word-luggage", "word-suitcase", "word-counter"],
+      "line": "Your luggage is here.",
+      "lineTranslation": "你的行李在这里。",
+      "speaker": "值机工作人员艾玛",
+      "options": [
+        {
+          "id": "checkin-luggage-word",
+          "english": "luggage",
+          "translation": "行李（总体）",
+          "wordIds": ["word-luggage"],
+          "acceptable": true,
+          "feedback": "luggage 表示行李总体。这里用 is；一只箱子可以说 one suitcase。"
+        },
+        {
+          "id": "checkin-suitcase-word",
+          "english": "suitcase",
+          "translation": "行李箱",
+          "wordIds": ["word-suitcase"],
+          "acceptable": false,
+          "feedback": "suitcase 是可数的行李箱；这次要找的是表示行李总体的 luggage。"
+        },
+        {
+          "id": "checkin-luggage-counter",
+          "english": "counter",
+          "translation": "柜台",
+          "wordIds": ["word-counter"],
+          "acceptable": false,
+          "feedback": "counter 是柜台，不是你携带的行李。"
+        }
+      ],
+      "pitfall": "luggage 是不可数名词，不说 a luggage 或 luggages；要数箱子可以说 one suitcase、two suitcases。"
+    },
+    {
+      "id": "unit-airport-checkin-order-weight",
+      "kind": "order",
+      "title": "拼出询问行李箱重量的话",
+      "prompt": "你想问清这只行李箱的重量。用五个词块说：这只行李箱多重？",
+      "requiresWordIds": ["word-weight", "word-suitcase"],
+      "tokens": ["What", "is", "the weight", "of", "this suitcase"],
+      "options": [
+        {
+          "id": "checkin-ask-weight",
+          "english": "What is the weight of this suitcase?",
+          "translation": "这只行李箱多重？",
+          "wordIds": ["word-weight", "word-suitcase"],
+          "acceptable": true,
+          "feedback": "你问到了这只行李箱的重量。下一页会给出本次模拟已经核对好的安排条件。",
+          "accepted": [
+            "What is the weight of this suitcase?",
+            "How much does this suitcase weigh?",
+            "What does this suitcase weigh?",
+            "Can you tell me the weight of this suitcase?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-checkin-choose-baggage",
+      "kind": "choice",
+      "title": "为这只行李箱选一种安排",
+      "prompt": "本次模拟中，工作人员已核对这只小行李箱的尺寸和重量，并明确两种安排都可用：随身带上飞机，或在柜台托运。请按本页条件选一种安排。",
+      "requiresWordIds": [
+        "word-suitcase",
+        "word-luggage",
+        "word-carry",
+        "word-check",
+        "word-weight",
+        "word-bag",
+        "word-one",
+        "word-please"
+      ],
+      "line": "For this trip, you can carry this suitcase on the plane, or you can check it in.",
+      "lineTranslation": "这次行程中，你可以把这只行李箱带上飞机，也可以办理托运。",
+      "speaker": "值机工作人员艾玛",
+      "options": [
+        {
+          "id": "checkin-choose-carry",
+          "english": "I'll carry this suitcase on the plane.",
+          "translation": "我把这只行李箱随身带上飞机。",
+          "wordIds": ["word-carry", "word-suitcase"],
+          "acceptable": true,
+          "feedback": "本次选择已记为随身携带这只行李箱。下一步向工作人员确认这个安排。",
+          "effects": {
+            "baggage": "carry"
+          }
+        },
+        {
+          "id": "checkin-choose-checked",
+          "english": "I'd like to check this suitcase in, please.",
+          "translation": "我想托运这只行李箱，谢谢。",
+          "wordIds": ["word-check", "word-suitcase", "word-please"],
+          "acceptable": true,
+          "feedback": "本次选择已记为在柜台托运这只行李箱。下一步向工作人员说明这个安排。",
+          "effects": {
+            "baggage": "checked"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "Can I carry this suitcase on the plane?",
+        "translation": "我可以把这只行李箱带上飞机吗？",
+        "reply": "For this trip, you can carry this suitcase on the plane, or you can check it in.",
+        "replyTranslation": "按本次模拟中已经核对好的条件，这只行李箱可以随身携带，也可以托运。"
+      }
+    },
+    {
+      "id": "unit-airport-checkin-express-baggage",
+      "kind": "express",
+      "title": "自己说明刚才的行李安排",
+      "prompt": "根据你刚才的选择，向工作人员说明这只行李箱准备怎样处理。",
+      "requiresWordIds": [
+        "word-carry",
+        "word-check",
+        "word-suitcase",
+        "word-luggage",
+        "word-bag",
+        "word-please"
+      ],
+      "speaker": "值机工作人员艾玛",
+      "cases": [
+        {
+          "when": {
+            "baggage": "carry"
+          },
+          "prompt": "你刚才选择了随身携带。向工作人员确认能否把这只行李箱带上飞机。",
+          "line": "You want to carry this suitcase on the plane. What would you like to ask?",
+          "lineTranslation": "你想把这只行李箱带上飞机。你想确认什么？",
+          "options": [
+            {
+              "id": "checkin-confirm-carry",
+              "english": "Can I carry this suitcase on the plane?",
+              "translation": "我可以把这只行李箱带上飞机吗？",
+              "wordIds": ["word-carry", "word-suitcase"],
+              "acceptable": true,
+              "feedback": "你确认了随身携带这只行李箱的安排，和刚才的选择一致。",
+              "accepted": [
+                "Can I carry this suitcase on the plane?",
+                "May I carry this suitcase on the plane?",
+                "Can I take this suitcase on the plane?",
+                "May I take this suitcase on board?",
+                "Is it OK to carry this suitcase on the plane?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "baggage": "checked"
+          },
+          "prompt": "你刚才选择了柜台托运。向工作人员说明想托运这只行李箱。",
+          "line": "You want to check this suitcase in. How would you say that?",
+          "lineTranslation": "你想办理这只行李箱的托运。你会怎样说明？",
+          "options": [
+            {
+              "id": "checkin-confirm-checked",
+              "english": "I'd like to check this suitcase in, please.",
+              "translation": "我想托运这只行李箱，谢谢。",
+              "wordIds": ["word-check", "word-suitcase", "word-please"],
+              "acceptable": true,
+              "feedback": "你说明了托运这只行李箱的安排，和刚才的选择一致。",
+              "accepted": [
+                "I'd like to check this suitcase in, please.",
+                "I would like to check this suitcase in.",
+                "Can I check this suitcase in, please?",
+                "I'd like to check this suitcase, please.",
+                "Can I check this suitcase, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-checkin-teach-seating",
+      "kind": "teach",
+      "title": "最后认识两种座位",
+      "prompt": "先看座位词句。a window seat 是靠窗座位；an aisle seat 是靠过道座位。这里用 a window、an aisle，任选一种都合理。",
+      "requiresWordIds": [],
+      "groupId": "group-checkin-seating"
+    },
+    {
+      "id": "unit-airport-checkin-choose-seating",
+      "kind": "choice",
+      "title": "选靠窗还是靠过道",
+      "prompt": "本次模拟柜台还有靠窗和靠过道座位，两种都可选择。选你这次想坐的位置。",
+      "requiresWordIds": ["word-seat", "word-window", "word-aisle", "word-have", "word-please"],
+      "line": "Would you like a window seat or an aisle seat?",
+      "lineTranslation": "你想要靠窗座位，还是靠过道座位？",
+      "speaker": "值机工作人员艾玛",
+      "options": [
+        {
+          "id": "checkin-choose-window",
+          "english": "A window seat, please.",
+          "translation": "请给我靠窗座位。",
+          "wordIds": ["word-window", "word-seat", "word-please"],
+          "acceptable": true,
+          "feedback": "本次座位偏好记为靠窗。下一步再自己说明一次。",
+          "effects": {
+            "seating": "window"
+          }
+        },
+        {
+          "id": "checkin-choose-aisle",
+          "english": "An aisle seat, please.",
+          "translation": "请给我靠过道座位。",
+          "wordIds": ["word-aisle", "word-seat", "word-please"],
+          "acceptable": true,
+          "feedback": "本次座位偏好记为靠过道。下一步再自己说明一次。",
+          "effects": {
+            "seating": "aisle"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "What is an aisle seat?",
+        "translation": "什么是靠过道座位？",
+        "reply": "An aisle seat is next to the aisle. A window seat is next to the window.",
+        "replyTranslation": "靠过道座位在过道旁边；靠窗座位在窗户旁边。"
+      }
+    },
+    {
+      "id": "unit-airport-checkin-express-seating",
+      "kind": "express",
+      "title": "自己说明想要的座位",
+      "prompt": "按你刚才选择的座位，礼貌地向工作人员提出请求。",
+      "requiresWordIds": ["word-seat", "word-window", "word-aisle", "word-have", "word-please"],
+      "speaker": "值机工作人员艾玛",
+      "cases": [
+        {
+          "when": {
+            "seating": "window"
+          },
+          "prompt": "你刚才选了靠窗。自己请求一个靠窗座位。",
+          "line": "You chose a window seat. Please confirm your preference.",
+          "lineTranslation": "你选了靠窗座位。请再确认你的偏好。",
+          "options": [
+            {
+              "id": "checkin-request-window",
+              "english": "I'd like a window seat, please.",
+              "translation": "我想要一个靠窗座位，谢谢。",
+              "wordIds": ["word-window", "word-seat", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了靠窗座位的请求，和刚才选择的偏好一致。",
+              "accepted": [
+                "I'd like a window seat, please.",
+                "I would like a window seat.",
+                "Can I have a window seat, please?",
+                "A window seat, please.",
+                "Could I have a window seat?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "seating": "aisle"
+          },
+          "prompt": "你刚才选了靠过道。自己请求一个靠过道座位。",
+          "line": "You chose an aisle seat. Please confirm your preference.",
+          "lineTranslation": "你选了靠过道座位。请再确认你的偏好。",
+          "options": [
+            {
+              "id": "checkin-request-aisle",
+              "english": "I'd like an aisle seat, please.",
+              "translation": "我想要一个靠过道座位，谢谢。",
+              "wordIds": ["word-aisle", "word-seat", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了靠过道座位的请求，和刚才选择的偏好一致。",
+              "accepted": [
+                "I'd like an aisle seat, please.",
+                "I would like an aisle seat.",
+                "Can I have an aisle seat, please?",
+                "An aisle seat, please.",
+                "Could I have an aisle seat?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-checkin-review",
+      "kind": "review",
+      "title": "回顾本次座位与行李安排",
+      "prompt": "看看本次选择，再选你愿意怎样继续练习。座位与行李是两项独立安排；luggage 是不可数的行李总体，one suitcase 是一只行李箱。",
+      "requiresWordIds": [],
+      "speaker": "旅行伙伴丹",
+      "cases": [
+        {
+          "when": {
+            "baggage": "carry",
+            "seating": "window"
+          },
+          "prompt": "这次你选了靠窗座位，并选择把这只行李箱随身带上飞机。想先回看词句，还是换一种安排再试？",
+          "line": "A window seat. Carry this suitcase on the plane.",
+          "lineTranslation": "靠窗座位。这只行李箱随身带上飞机。",
+          "options": [
+            {
+              "id": "checkin-review-revisit",
+              "english": "想先回看值机和行李词句",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句。可以重新打开词卡，再练值机或行李表达。"
+            },
+            {
+              "id": "checkin-review-transfer",
+              "english": "想换一个座位或行李安排再试",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种安排再试。座位和行李选择可以分别说明。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "baggage": "carry",
+            "seating": "aisle"
+          },
+          "prompt": "这次你选了靠过道座位，并选择把这只行李箱随身带上飞机。想先回看词句，还是换一种安排再试？",
+          "line": "An aisle seat. Carry this suitcase on the plane.",
+          "lineTranslation": "靠过道座位。这只行李箱随身带上飞机。",
+          "options": [
+            {
+              "id": "checkin-review-revisit",
+              "english": "想先回看值机和行李词句",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句。可以重新打开词卡，再练值机或行李表达。"
+            },
+            {
+              "id": "checkin-review-transfer",
+              "english": "想换一个座位或行李安排再试",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种安排再试。座位和行李选择可以分别说明。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "baggage": "checked",
+            "seating": "window"
+          },
+          "prompt": "这次你选了靠窗座位，并选择在柜台托运这只行李箱。想先回看词句，还是换一种安排再试？",
+          "line": "A window seat. Check this suitcase in.",
+          "lineTranslation": "靠窗座位。在柜台托运这只行李箱。",
+          "options": [
+            {
+              "id": "checkin-review-revisit",
+              "english": "想先回看值机和行李词句",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句。可以重新打开词卡，再练值机或行李表达。"
+            },
+            {
+              "id": "checkin-review-transfer",
+              "english": "想换一个座位或行李安排再试",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种安排再试。座位和行李选择可以分别说明。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "baggage": "checked",
+            "seating": "aisle"
+          },
+          "prompt": "这次你选了靠过道座位，并选择在柜台托运这只行李箱。想先回看词句，还是换一种安排再试？",
+          "line": "An aisle seat. Check this suitcase in.",
+          "lineTranslation": "靠过道座位。在柜台托运这只行李箱。",
+          "options": [
+            {
+              "id": "checkin-review-revisit",
+              "english": "想先回看值机和行李词句",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句。可以重新打开词卡，再练值机或行李表达。"
+            },
+            {
+              "id": "checkin-review-transfer",
+              "english": "想换一个座位或行李安排再试",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种安排再试。座位和行李选择可以分别说明。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "出示护照办理值机，选行李安排和靠窗或过道座位。",
+    "icon": "plane",
+    "minutes": 16,
+    "order": 12,
+    "theme": "travel"
+  }
+}

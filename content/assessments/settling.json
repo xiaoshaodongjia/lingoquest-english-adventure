@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "assessment-settling",
+  "title": "居家安顿与道路出行",
+  "questions": [
+    {
+      "id": "assessment-settling-q1",
+      "prompt": "The tenant has a heating problem. The landlord manages the apartment.",
+      "question": "谁负责出租房屋的管理？",
+      "wordId": "word-landlord",
+      "sourceUnitId": "unit-scenario-renting-day",
+      "groupId": "course-group-scenario-renting-day",
+      "options": [
+        { "id": "assessment-settling-q1-o1", "label": "房东" },
+        { "id": "assessment-settling-q1-o2", "label": "租客" },
+        { "id": "assessment-settling-q1-o3", "label": "快递员" }
+      ],
+      "correctOptionId": "assessment-settling-q1-o1",
+      "explanation": "landlord 指房东；tenant 指租客。"
+    },
+    {
+      "id": "assessment-settling-q2",
+      "prompt": "This agreement says the deposit is refundable after the keys are returned.",
+      "question": "这份协议如何说明押金？",
+      "wordId": "word-refundable",
+      "sourceUnitId": "unit-scenario-renting-day",
+      "groupId": "course-group-scenario-renting-day",
+      "options": [
+        { "id": "assessment-settling-q2-o2", "label": "押金永远不能退还" },
+        { "id": "assessment-settling-q2-o3", "label": "押金已经自动退到账户" },
+        { "id": "assessment-settling-q2-o1", "label": "归还钥匙后可以按协议退还" }
+      ],
+      "correctOptionId": "assessment-settling-q2-o1",
+      "explanation": "refundable 表示可以退还；句子给出了归还钥匙这一条件，未说明已经退款。"
+    },
+    {
+      "id": "assessment-settling-q3",
+      "prompt": "The label says this detergent is for delicate clothes.",
+      "question": "这句话介绍的是什么用品？",
+      "wordId": "word-detergent",
+      "sourceUnitId": "unit-scenario-laundry-day",
+      "groupId": "course-group-scenario-laundry-day",
+      "options": [
+        { "id": "assessment-settling-q3-o3", "label": "用于记录价格的标签" },
+        { "id": "assessment-settling-q3-o1", "label": "用于洗精细衣物的洗涤剂" },
+        { "id": "assessment-settling-q3-o2", "label": "用来固定晾衣绳的衣夹" }
+      ],
+      "correctOptionId": "assessment-settling-q3-o1",
+      "explanation": "detergent 是洗涤剂，for delicate clothes 说明其用途。"
+    },
+    {
+      "id": "assessment-settling-q4",
+      "prompt": "Please put a clean cover on the duvet before the guest arrives.",
+      "question": "需要给什么套上干净的套子？",
+      "wordId": "word-duvet",
+      "sourceUnitId": "unit-scenario-laundry-day",
+      "groupId": "course-group-scenario-laundry-day",
+      "options": [
+        { "id": "assessment-settling-q4-o1", "label": "厚被子" },
+        { "id": "assessment-settling-q4-o2", "label": "门垫" },
+        { "id": "assessment-settling-q4-o3", "label": "海绵" }
+      ],
+      "correctOptionId": "assessment-settling-q4-o1",
+      "explanation": "duvet 指厚被子；cover 在这里是被套。"
+    },
+    {
+      "id": "assessment-settling-q5",
+      "prompt": "There is a leak under the sink. A plumber will arrive at two.",
+      "question": "下午两点谁会到达？",
+      "wordId": "word-plumber",
+      "sourceUnitId": "unit-scenario-home-day",
+      "groupId": "course-group-scenario-home-day",
+      "options": [
+        { "id": "assessment-settling-q5-o2", "label": "负责配眼镜的人" },
+        { "id": "assessment-settling-q5-o3", "label": "负责修鞋的人" },
+        { "id": "assessment-settling-q5-o1", "label": "处理管道问题的工人" }
+      ],
+      "correctOptionId": "assessment-settling-q5-o1",
+      "explanation": "漏水发生在水槽下，plumber 是管道工。"
+    },
+    {
+      "id": "assessment-settling-q6",
+      "prompt": "The thermostat shows the room temperature. The room is still cold.",
+      "question": "哪一个设备显示室温？",
+      "wordId": "word-thermostat",
+      "sourceUnitId": "unit-scenario-home-day",
+      "groupId": "course-group-scenario-home-day",
+      "options": [
+        { "id": "assessment-settling-q6-o3", "label": "灯泡" },
+        { "id": "assessment-settling-q6-o1", "label": "温控器" },
+        { "id": "assessment-settling-q6-o2", "label": "洗碗机" }
+      ],
+      "correctOptionId": "assessment-settling-q6-o1",
+      "explanation": "thermostat 指温控器；句子没有说房间已变暖。"
+    },
+    {
+      "id": "assessment-settling-q7",
+      "prompt": "The car cannot continue because one tyre has a puncture.",
+      "question": "车辆出现了什么问题？",
+      "wordId": "word-puncture",
+      "sourceUnitId": "unit-scenario-road-day",
+      "groupId": "course-group-scenario-road-day",
+      "options": [
+        { "id": "assessment-settling-q7-o1", "label": "轮胎有破口" },
+        { "id": "assessment-settling-q7-o2", "label": "车灯太亮" },
+        { "id": "assessment-settling-q7-o3", "label": "导航更新了路线" }
+      ],
+      "correctOptionId": "assessment-settling-q7-o1",
+      "explanation": "puncture 在此指轮胎的破口，不是导航或车灯问题。"
+    },
+    {
+      "id": "assessment-settling-q8",
+      "prompt": "After the breakdown, the driver called for help and waited at the roadside.",
+      "question": "司机在哪里等候？",
+      "wordId": "word-roadside",
+      "sourceUnitId": "unit-scenario-road-day",
+      "groupId": "course-group-scenario-road-day",
+      "options": [
+        { "id": "assessment-settling-q8-o2", "label": "驾驶舱里" },
+        { "id": "assessment-settling-q8-o3", "label": "屋顶上" },
+        { "id": "assessment-settling-q8-o1", "label": "路边" }
+      ],
+      "correctOptionId": "assessment-settling-q8-o1",
+      "explanation": "roadside 是路边；breakdown 是车辆故障。"
+    },
+    {
+      "id": "assessment-settling-q9",
+      "prompt": "The rent includes water but not broadband. Ask about the internet fee.",
+      "question": "哪一项费用需要另外问清？",
+      "wordId": "word-broadband",
+      "sourceUnitId": "unit-scenario-renting-day",
+      "groupId": "course-group-scenario-renting-day",
+      "options": [
+        { "id": "assessment-settling-q9-o3", "label": "免费早餐的时间" },
+        { "id": "assessment-settling-q9-o1", "label": "宽带网络费用" },
+        { "id": "assessment-settling-q9-o2", "label": "已经包含的水费" }
+      ],
+      "correctOptionId": "assessment-settling-q9-o1",
+      "explanation": "not broadband 表示宽带不包含在房租中，需问清网络费用。"
+    },
+    {
+      "id": "assessment-settling-q10",
+      "prompt": "The driver has a spare wheel but still needs someone to fit it.",
+      "question": "这位司机已经有什么？",
+      "wordId": "word-spare",
+      "sourceUnitId": "unit-scenario-road-day",
+      "groupId": "course-group-scenario-road-day",
+      "options": [
+        { "id": "assessment-settling-q10-o1", "label": "一个备用车轮" },
+        { "id": "assessment-settling-q10-o2", "label": "已经完成的维修" },
+        { "id": "assessment-settling-q10-o3", "label": "一张新的租房协议" }
+      ],
+      "correctOptionId": "assessment-settling-q10-o1",
+      "explanation": "spare wheel 是备用车轮；still needs someone to fit it 表示尚未装好。"
+    }
+  ]
+}

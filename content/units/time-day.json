@@ -1,0 +1,1844 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-time-day",
+  "type": "application",
+  "title": "按回复确认本周一次五分钟会面",
+  "description": "用虚构导师Sam的纸质周计划完成一次预约。自己选择星期一或星期五、原申请09:00上午或15:00下午，再选本次有空或忙于会议的回复卡，形成八个主情境。忙碌上午改同一天11:00，忙碌下午改16:00；明确同意和模拟回复之后再复述最终时段，并请求提前五分钟提醒。",
+  "contextDefaults": {
+    "day": null,
+    "slot": null,
+    "availability": null
+  },
+  "words": [
+    {
+      "id": "word-monday",
+      "english": "Monday",
+      "translation": "星期一",
+      "example": "Monday is one possible day for your weekly appointment. The other choice is Friday.",
+      "exampleTranslation": "星期一是本次每周预约的一个可选日，另一个可选日是星期五。"
+    },
+    {
+      "id": "word-tuesday",
+      "english": "Tuesday",
+      "translation": "星期二",
+      "example": "Tuesday and Thursday are marked as independent practice days on this calendar.",
+      "exampleTranslation": "这张模拟日历把星期二和星期四标为自主练习日。"
+    },
+    {
+      "id": "word-wednesday",
+      "english": "Wednesday",
+      "translation": "星期三",
+      "example": "The monthly group meeting is on Wednesday in this practice calendar.",
+      "exampleTranslation": "本次练习日历中的每月小组会议安排在星期三。"
+    },
+    {
+      "id": "word-thursday",
+      "english": "Thursday",
+      "translation": "星期四",
+      "example": "Tuesday and Thursday are marked as independent practice days on this calendar.",
+      "exampleTranslation": "这张模拟日历把星期二和星期四标为自主练习日。"
+    },
+    {
+      "id": "word-friday",
+      "english": "Friday",
+      "translation": "星期五",
+      "example": "Friday is one possible day for your weekly appointment. The other choice is Monday.",
+      "exampleTranslation": "星期五是本次每周预约的一个可选日，另一个可选日是星期一。"
+    },
+    {
+      "id": "word-saturday",
+      "english": "Saturday",
+      "translation": "星期六",
+      "example": "Saturday and Sunday have no appointment in this practice calendar.",
+      "exampleTranslation": "这张模拟日历在星期六和星期日没有安排预约会面。"
+    },
+    {
+      "id": "word-sunday",
+      "english": "Sunday",
+      "translation": "星期日",
+      "example": "Saturday and Sunday have no appointment in this practice calendar.",
+      "exampleTranslation": "这张模拟日历在星期六和星期日没有安排预约会面。"
+    },
+    {
+      "id": "word-calendar",
+      "english": "calendar",
+      "translation": "日历",
+      "example": "The calendar shows Monday through Sunday. Choose Monday or Friday for this appointment.",
+      "exampleTranslation": "模拟日历显示星期一到星期日；本次预约从星期一或星期五中选一天。"
+    },
+    {
+      "id": "word-schedule",
+      "english": "schedule",
+      "translation": "日程安排",
+      "example": "The schedule includes an appointment once a week and a group meeting once a month.",
+      "exampleTranslation": "模拟日程包含每周一次的预约会面和每月一次的小组会议。schedule在本课指日程安排。"
+    },
+    {
+      "id": "word-week",
+      "english": "week",
+      "translation": "周；星期",
+      "example": "An appointment once a week; a group meeting once a month.",
+      "exampleTranslation": "预约会面每周一次；小组会议每月一次。"
+    },
+    {
+      "id": "word-month",
+      "english": "month",
+      "translation": "月；月份",
+      "example": "An appointment once a week; a group meeting once a month.",
+      "exampleTranslation": "预约会面每周一次；小组会议每月一次。"
+    },
+    {
+      "id": "word-day",
+      "english": "day",
+      "translation": "一天；白天",
+      "example": "Choose one day: Monday or Friday. Only one appointment is being arranged in this attempt.",
+      "exampleTranslation": "从星期一或星期五中选一天。本次尝试只安排一次预约会面。"
+    },
+    {
+      "id": "word-nine",
+      "english": "nine",
+      "translation": "九",
+      "example": "I'd like an appointment on Monday at nine in the morning. Can I have an appointment on Monday at nine in the morning, please? Could I book an appointment on Monday at nine in the morning, please? My appointment is on Monday at nine in the morning. It lasts five minutes. I have a five-minute appointment on Monday at nine in the morning. My five-minute appointment is on Monday morning at nine. I'd like an appointment on Friday at nine in the morning. Can I have an appointment on Friday at nine in the morning, please? Could I book an appointment on Friday at nine in the morning, please? My appointment is on Friday at nine in the morning. It lasts five minutes. I have a five-minute appointment on Friday at nine in the morning. My five-minute appointment is on Friday morning at nine.",
+      "exampleTranslation": "我想预约星期一上午九点。 可以请你给我预约星期一上午九点吗？ 可以请你帮我预订星期一上午九点的会面吗？ 我的预约是星期一上午九点，持续五分钟。 我在星期一上午九点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期一上午九点。 我想预约星期五上午九点。 可以请你给我预约星期五上午九点吗？ 可以请你帮我预订星期五上午九点的会面吗？ 我的预约是星期五上午九点，持续五分钟。 我在星期五上午九点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期五上午九点。"
+    },
+    {
+      "id": "word-eleven",
+      "english": "eleven",
+      "translation": "十一",
+      "example": "My appointment is on Monday at eleven in the morning. It lasts five minutes. I have a five-minute appointment on Monday at eleven in the morning. My five-minute appointment is on Monday morning at eleven. My appointment is on Friday at eleven in the morning. It lasts five minutes. I have a five-minute appointment on Friday at eleven in the morning. My five-minute appointment is on Friday morning at eleven.",
+      "exampleTranslation": "我的预约是星期一上午十一点，持续五分钟。 我在星期一上午十一点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期一上午十一点。 我的预约是星期五上午十一点，持续五分钟。 我在星期五上午十一点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期五上午十一点。"
+    },
+    {
+      "id": "word-three",
+      "english": "three",
+      "translation": "三",
+      "example": "I'd like an appointment on Monday at three in the afternoon. Can I have an appointment on Monday at three in the afternoon, please? Could I book an appointment on Monday at three in the afternoon, please? My appointment is on Monday at three in the afternoon. It lasts five minutes. I have a five-minute appointment on Monday at three in the afternoon. My five-minute appointment is on Monday afternoon at three. I'd like an appointment on Friday at three in the afternoon. Can I have an appointment on Friday at three in the afternoon, please? Could I book an appointment on Friday at three in the afternoon, please? My appointment is on Friday at three in the afternoon. It lasts five minutes. I have a five-minute appointment on Friday at three in the afternoon. My five-minute appointment is on Friday afternoon at three.",
+      "exampleTranslation": "我想预约星期一下午三点。 可以请你给我预约星期一下午三点吗？ 可以请你帮我预订星期一下午三点的会面吗？ 我的预约是星期一下午三点，持续五分钟。 我在星期一下午三点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期一下午三点。 我想预约星期五下午三点。 可以请你给我预约星期五下午三点吗？ 可以请你帮我预订星期五下午三点的会面吗？ 我的预约是星期五下午三点，持续五分钟。 我在星期五下午三点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期五下午三点。"
+    },
+    {
+      "id": "word-four",
+      "english": "four",
+      "translation": "四",
+      "example": "My appointment is on Monday at four in the afternoon. It lasts five minutes. I have a five-minute appointment on Monday at four in the afternoon. My five-minute appointment is on Monday afternoon at four. My appointment is on Friday at four in the afternoon. It lasts five minutes. I have a five-minute appointment on Friday at four in the afternoon. My five-minute appointment is on Friday afternoon at four.",
+      "exampleTranslation": "我的预约是星期一下午四点，持续五分钟。 我在星期一下午四点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期一下午四点。 我的预约是星期五下午四点，持续五分钟。 我在星期五下午四点有一次五分钟的预约会面。 我的五分钟预约会面安排在星期五下午四点。"
+    },
+    {
+      "id": "word-five",
+      "english": "five",
+      "translation": "五",
+      "example": "Every appointment card in this simulation lasts five minutes. The requested reminder is five minutes before its start.",
+      "exampleTranslation": "本次模拟的每张预约卡都明确持续五分钟；提醒请求为开始前五分钟。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "Start 09:00, finish 09:05: five minutes. Start 11:00, finish 11:05: five minutes. Start 15:00, finish 15:05: five minutes. Start 16:00, finish 16:05: five minutes.",
+      "exampleTranslation": "09:00开始09:05结束：五分钟；11:00开始11:05结束：五分钟；15:00开始15:05结束：五分钟；16:00开始16:05结束：五分钟。它们是互斥时段卡。"
+    },
+    {
+      "id": "word-morning",
+      "english": "morning",
+      "translation": "早晨；上午",
+      "example": "Nine and eleven are in the morning: 09:00 and 11:00.",
+      "exampleTranslation": "九点和十一点在本课指上午：09:00与11:00。"
+    },
+    {
+      "id": "word-afternoon",
+      "english": "afternoon",
+      "translation": "下午",
+      "example": "Three and four are in the afternoon: 15:00 and 16:00.",
+      "exampleTranslation": "三点和四点在本课指下午：15:00与16:00。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "Use the offered time after the reply: 09:00 or 11:00 in the morning; 15:00 or 16:00 in the afternoon.",
+      "exampleTranslation": "回复之后沿用明确提出的时点：上午09:00或11:00；下午15:00或16:00。"
+    },
+    {
+      "id": "word-start",
+      "english": "start",
+      "translation": "开始",
+      "example": "Start 09:00, finish 09:05; start 11:00, finish 11:05; start 15:00, finish 15:05; start 16:00, finish 16:05.",
+      "exampleTranslation": "开始09:00结束09:05；开始11:00结束11:05；开始15:00结束15:05；开始16:00结束16:05。"
+    },
+    {
+      "id": "word-finish",
+      "english": "finish",
+      "translation": "结束；完成",
+      "example": "Each appointment finishes five minutes after it starts.",
+      "exampleTranslation": "本次每个预约会面在开始五分钟后结束。"
+    },
+    {
+      "id": "word-early",
+      "english": "early",
+      "translation": "早的；提前",
+      "example": "08:55 is five minutes early for 09:00. 10:55 is five minutes early for 11:00. 14:55 is five minutes early for 15:00. 15:55 is five minutes early for 16:00.",
+      "exampleTranslation": "08:55比09:00提前五分钟；10:55比11:00提前五分钟；14:55比15:00提前五分钟；15:55比16:00提前五分钟。"
+    },
+    {
+      "id": "word-late",
+      "english": "late",
+      "translation": "晚的；迟到",
+      "example": "09:05 is five minutes late for a 09:00 start. 11:05 is five minutes late for an 11:00 start. 15:05 is five minutes late for a 15:00 start. 16:05 is five minutes late for a 16:00 start.",
+      "exampleTranslation": "09:05比09:00开始晚五分钟；11:05比11:00开始晚五分钟；15:05比15:00开始晚五分钟；16:05比16:00开始晚五分钟。这些仅是用于比较的迟到标签，本次计划选开始前五分钟到达。"
+    },
+    {
+      "id": "word-appointment",
+      "english": "appointment",
+      "translation": "预约；约定的会面",
+      "example": "An appointment once a week; a group meeting once a month. Each appointment in this lesson lasts five minutes.",
+      "exampleTranslation": "预约会面每周一次；小组会议每月一次。本课每次预约会面持续五分钟。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "The busy reply says Sam has a meeting at the requested time. The weekly appointment is a different event.",
+      "exampleTranslation": "忙碌回复说Sam在原申请时点有会议。每周预约会面是另一项活动。"
+    },
+    {
+      "id": "word-available",
+      "english": "available",
+      "translation": "有空的；可用的",
+      "example": "I'm available on Monday at nine in the morning. Your five-minute appointment can start then. I'm busy with a meeting on Monday at nine in the morning. I'm available on Monday at eleven in the morning instead. I'm available on Monday at three in the afternoon. Your five-minute appointment can start then. I'm busy with a meeting on Monday at three in the afternoon. I'm available on Monday at four in the afternoon instead. I'm available on Friday at nine in the morning. Your five-minute appointment can start then. I'm busy with a meeting on Friday at nine in the morning. I'm available on Friday at eleven in the morning instead. I'm available on Friday at three in the afternoon. Your five-minute appointment can start then. I'm busy with a meeting on Friday at three in the afternoon. I'm available on Friday at four in the afternoon instead.",
+      "exampleTranslation": "我在星期一上午九点有空，你的五分钟预约会面可以那时开始。 我在星期一上午九点忙于开会；可以改为星期一上午十一点，我那时有空。 我在星期一下午三点有空，你的五分钟预约会面可以那时开始。 我在星期一下午三点忙于开会；可以改为星期一下午四点，我那时有空。 我在星期五上午九点有空，你的五分钟预约会面可以那时开始。 我在星期五上午九点忙于开会；可以改为星期五上午十一点，我那时有空。 我在星期五下午三点有空，你的五分钟预约会面可以那时开始。 我在星期五下午三点忙于开会；可以改为星期五下午四点，我那时有空。"
+    },
+    {
+      "id": "word-busy",
+      "english": "busy",
+      "translation": "忙的",
+      "example": "I'm busy with a meeting at nine in the morning, but I'm available at eleven on the same day. I'm busy with a meeting at three in the afternoon, but I'm available at four on the same day.",
+      "exampleTranslation": "我上午九点忙于会议，但同一天十一点有空。我下午三点忙于会议，但同一天四点有空。星期一和星期五的忙碌卡都明确遵循这两条本次模拟回复。"
+    },
+    {
+      "id": "word-remind",
+      "english": "remind",
+      "translation": "提醒",
+      "example": "Please remind me five minutes before my appointment. Could you remind me five minutes before my appointment, please? Can you remind me five minutes before my appointment, please?",
+      "exampleTranslation": "请在预约前五分钟提醒我。 可以请你在预约前五分钟提醒我吗？ 可以在预约前五分钟提醒我吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please remind me five minutes before my appointment. Could you remind me five minutes before my appointment, please? Can you remind me five minutes before my appointment, please?",
+      "exampleTranslation": "请在预约前五分钟提醒我。 可以请你在预约前五分钟提醒我吗？ 可以在预约前五分钟提醒我吗？"
+    },
+    {
+      "id": "word-confirm",
+      "english": "confirm",
+      "translation": "确认",
+      "example": "Yes, please confirm my appointment for Monday at nine in the morning. Yes, please confirm my appointment for Monday at eleven in the morning. Yes, please confirm my appointment for Monday at three in the afternoon. Yes, please confirm my appointment for Monday at four in the afternoon. Yes, please confirm my appointment for Friday at nine in the morning. Yes, please confirm my appointment for Friday at eleven in the morning. Yes, please confirm my appointment for Friday at three in the afternoon. Yes, please confirm my appointment for Friday at four in the afternoon.",
+      "exampleTranslation": "好的，请确认我星期一上午九点的预约。 好的，请确认我星期一上午十一点的预约。 好的，请确认我星期一下午三点的预约。 好的，请确认我星期一下午四点的预约。 好的，请确认我星期五上午九点的预约。 好的，请确认我星期五上午十一点的预约。 好的，请确认我星期五下午三点的预约。 好的，请确认我星期五下午四点的预约。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have an appointment on Monday, please? Can I have an appointment on Friday, please?",
+      "exampleTranslation": "可以请你给我预约星期一吗？可以请你给我预约星期五吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-time-day-plan",
+      "title": "模拟一周日历与每周、每月的频次",
+      "wordIds": [
+        "word-monday",
+        "word-tuesday",
+        "word-wednesday",
+        "word-thursday",
+        "word-friday",
+        "word-saturday",
+        "word-sunday",
+        "word-calendar",
+        "word-schedule",
+        "word-week",
+        "word-month",
+        "word-day"
+      ]
+    },
+    {
+      "id": "group-time-day-times",
+      "title": "四个明确钟点和每次五分钟",
+      "wordIds": [
+        "word-nine",
+        "word-eleven",
+        "word-three",
+        "word-four",
+        "word-five",
+        "word-minute",
+        "word-morning",
+        "word-afternoon",
+        "word-time",
+        "word-start",
+        "word-finish",
+        "word-early",
+        "word-late"
+      ]
+    },
+    {
+      "id": "group-time-day-reply",
+      "title": "请求、明确回复、同意和提醒",
+      "wordIds": [
+        "word-appointment",
+        "word-meeting",
+        "word-available",
+        "word-busy",
+        "word-remind",
+        "word-please",
+        "word-confirm",
+        "word-have"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "day",
+      "title": "本次实际选择的预约日",
+      "values": {
+        "monday": "星期一；原时点与替代时点均在同一天",
+        "friday": "星期五；原时点与替代时点均在同一天"
+      }
+    },
+    {
+      "key": "slot",
+      "title": "本次原申请时段",
+      "values": {
+        "morning": "上午09:00；忙碌卡明确改到同一天11:00",
+        "afternoon": "下午15:00；忙碌卡明确改到同一天16:00"
+      }
+    },
+    {
+      "key": "availability",
+      "title": "明确回复与随后模拟确认",
+      "values": {
+        "available": "原申请时点有空，你同意后已模拟确认原时点",
+        "busy": "原申请时点忙于会议，你同意后已模拟确认明确替代时点"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-time-day-teach-plan",
+      "kind": "teach",
+      "title": "先读虚构的一周日历与频次",
+      "prompt": "这是虚构导师Sam的纸质周计划。周二和周四是自主练习日，周三有每月小组会议，周六和周日没有预约。本次只从周一或周五选择一次每周五分钟预约；所有会面、回复与确认均为模拟，不操作真实日历。",
+      "requiresWordIds": [],
+      "groupId": "group-time-day-plan"
+    },
+    {
+      "id": "unit-time-day-choose-day",
+      "kind": "choice",
+      "title": "先选本次星期一或星期五",
+      "prompt": "本次两个日期都可提出预约请求。选择后，原时点与忙碌回复的替代时点都保留同一个星期，不自动改成另一天。",
+      "requiresWordIds": ["word-monday", "word-friday", "word-day", "word-calendar"],
+      "options": [
+        {
+          "id": "time-day-choose-monday",
+          "english": "Monday.",
+          "translation": "星期一。",
+          "wordIds": ["word-monday"],
+          "acceptable": true,
+          "feedback": "已记录本次实际选择的预约日。",
+          "effects": {
+            "day": "monday"
+          }
+        },
+        {
+          "id": "time-day-choose-friday",
+          "english": "Friday.",
+          "translation": "星期五。",
+          "wordIds": ["word-friday"],
+          "acceptable": true,
+          "feedback": "已记录本次实际选择的预约日。",
+          "effects": {
+            "day": "friday"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-teach-times",
+      "kind": "teach",
+      "title": "把原时点、替代时点和五分钟合起来",
+      "prompt": "原申请可选09:00上午或15:00下午。若随后读到忙碌回复，上午明确改同一天11:00，下午明确改同一天16:00。每次都持续五分钟，开始前五分钟到达在这里是提前，不是预约规则。完整请求与最终时间整句都先在卡中提供。",
+      "requiresWordIds": [],
+      "groupId": "group-time-day-times"
+    },
+    {
+      "id": "unit-time-day-choose-slot",
+      "kind": "choice",
+      "title": "选择原想问的上午或下午时段",
+      "prompt": "按偏好选09:00上午时段或15:00下午时段。这一步只记录原申请，导师尚未答复，也尚未确认。",
+      "requiresWordIds": ["word-nine", "word-three", "word-morning", "word-afternoon", "word-time"],
+      "options": [
+        {
+          "id": "time-day-choose-morning",
+          "english": "Nine in the morning.",
+          "translation": "上午九点（09:00）。",
+          "wordIds": ["word-nine", "word-morning"],
+          "acceptable": true,
+          "feedback": "已记录原申请时段，继续先提出请求。",
+          "effects": {
+            "slot": "morning"
+          }
+        },
+        {
+          "id": "time-day-choose-afternoon",
+          "english": "Three in the afternoon.",
+          "translation": "下午三点（15:00）。",
+          "wordIds": ["word-three", "word-afternoon"],
+          "acceptable": true,
+          "feedback": "已记录原申请时段，继续先提出请求。",
+          "effects": {
+            "slot": "afternoon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-teach-reply",
+      "kind": "teach",
+      "title": "先教请求、回复、确认与提醒",
+      "prompt": "Sam的有空卡明确接受原时点；忙碌卡明确给另一时点。先提出请求，后读模拟回复，再同意并得到本次明确模拟确认。提醒只是一项请求，不表示已经创建或收到真实通知。",
+      "requiresWordIds": [],
+      "groupId": "group-time-day-reply"
+    },
+    {
+      "id": "unit-time-day-find-frequency",
+      "kind": "recognize",
+      "title": "分清每周预约与每月会议",
+      "prompt": "按前面的纸质日程，选择两项活动各自的明确频次。",
+      "requiresWordIds": ["word-appointment", "word-meeting", "word-week", "word-month", "word-schedule"],
+      "speaker": "模拟日程朗读员",
+      "line": "An appointment once a week; a group meeting once a month.",
+      "lineTranslation": "预约会面每周一次；小组会议每月一次。",
+      "options": [
+        {
+          "id": "time-day-frequency-correct",
+          "english": "An appointment once a week; a group meeting once a month.",
+          "translation": "预约会面每周一次；小组会议每月一次。",
+          "wordIds": ["word-appointment", "word-week", "word-meeting", "word-month"],
+          "acceptable": true,
+          "feedback": "你保留了本次两项活动不同的频次。"
+        },
+        {
+          "id": "time-day-frequency-swapped",
+          "english": "An appointment once a month; a group meeting once a week.",
+          "translation": "预约会面每月一次；小组会议每周一次。",
+          "wordIds": ["word-appointment", "word-month", "word-meeting", "word-week"],
+          "acceptable": false,
+          "feedback": "本次日程明确是每周预约、每月小组会议，不要调换。"
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-express-request",
+      "kind": "express",
+      "title": "按星期和原时段自己提出预约",
+      "prompt": "向Sam说出实际选择的星期与原申请时段，随后才查看回复。",
+      "requiresWordIds": [
+        "word-appointment",
+        "word-monday",
+        "word-friday",
+        "word-nine",
+        "word-three",
+        "word-morning",
+        "word-afternoon",
+        "word-please",
+        "word-have"
+      ],
+      "speaker": "虚构导师 Sam",
+      "line": "When would you like an appointment?",
+      "lineTranslation": "你想预约什么时候？",
+      "cases": [
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning"
+          },
+          "prompt": "你原想预约星期一09:00。完整提出请求，不把这一步当成确认。",
+          "options": [
+            {
+              "id": "time-day-request-monday-morning",
+              "english": "I'd like an appointment on Monday at nine in the morning.",
+              "translation": "我想预约星期一上午九点。",
+              "wordIds": ["word-appointment", "word-monday", "word-nine", "word-morning"],
+              "acceptable": true,
+              "feedback": "已记录你提出请求这件事，后面才读导师回复。",
+              "accepted": [
+                "I'd like an appointment on Monday at nine in the morning.",
+                "Can I have an appointment on Monday at nine in the morning, please?",
+                "Could I book an appointment on Monday at nine in the morning, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon"
+          },
+          "prompt": "你原想预约星期一15:00。完整提出请求，不把这一步当成确认。",
+          "options": [
+            {
+              "id": "time-day-request-monday-afternoon",
+              "english": "I'd like an appointment on Monday at three in the afternoon.",
+              "translation": "我想预约星期一下午三点。",
+              "wordIds": ["word-appointment", "word-monday", "word-three", "word-afternoon"],
+              "acceptable": true,
+              "feedback": "已记录你提出请求这件事，后面才读导师回复。",
+              "accepted": [
+                "I'd like an appointment on Monday at three in the afternoon.",
+                "Can I have an appointment on Monday at three in the afternoon, please?",
+                "Could I book an appointment on Monday at three in the afternoon, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning"
+          },
+          "prompt": "你原想预约星期五09:00。完整提出请求，不把这一步当成确认。",
+          "options": [
+            {
+              "id": "time-day-request-friday-morning",
+              "english": "I'd like an appointment on Friday at nine in the morning.",
+              "translation": "我想预约星期五上午九点。",
+              "wordIds": ["word-appointment", "word-friday", "word-nine", "word-morning"],
+              "acceptable": true,
+              "feedback": "已记录你提出请求这件事，后面才读导师回复。",
+              "accepted": [
+                "I'd like an appointment on Friday at nine in the morning.",
+                "Can I have an appointment on Friday at nine in the morning, please?",
+                "Could I book an appointment on Friday at nine in the morning, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon"
+          },
+          "prompt": "你原想预约星期五15:00。完整提出请求，不把这一步当成确认。",
+          "options": [
+            {
+              "id": "time-day-request-friday-afternoon",
+              "english": "I'd like an appointment on Friday at three in the afternoon.",
+              "translation": "我想预约星期五下午三点。",
+              "wordIds": ["word-appointment", "word-friday", "word-three", "word-afternoon"],
+              "acceptable": true,
+              "feedback": "已记录你提出请求这件事，后面才读导师回复。",
+              "accepted": [
+                "I'd like an appointment on Friday at three in the afternoon.",
+                "Can I have an appointment on Friday at three in the afternoon, please?",
+                "Could I book an appointment on Friday at three in the afternoon, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Is this appointment confirmed yet?",
+        "translation": "这个预约现在确认了吗？",
+        "reply": "No. I need to check my schedule first.",
+        "replyTranslation": "还没有。我需要先看本次模拟日程。"
+      }
+    },
+    {
+      "id": "unit-time-day-choose-reply",
+      "kind": "choice",
+      "title": "选择本次收到的明确模拟回复",
+      "prompt": "选择原时点有空或原时点忙于会议的回复卡。它与刚才星期、原时段组合成八个可练主情境，后续沿用该卡的明确可用时点。",
+      "requiresWordIds": ["word-available", "word-busy", "word-meeting"],
+      "options": [
+        {
+          "id": "time-day-reply-available",
+          "english": "Sam is available at the requested time.",
+          "translation": "Sam在原申请时点有空。",
+          "wordIds": ["word-available"],
+          "acceptable": true,
+          "feedback": "已记录原申请时点有空的模拟回复。",
+          "effects": {
+            "availability": "available"
+          }
+        },
+        {
+          "id": "time-day-reply-busy",
+          "english": "Sam is busy with a meeting at the requested time.",
+          "translation": "Sam在原申请时点忙于会议。",
+          "wordIds": ["word-busy", "word-meeting"],
+          "acceptable": true,
+          "feedback": "已记录原时点忙碌的模拟回复，下一步查看同一天替代时点。",
+          "effects": {
+            "availability": "busy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-find-reply",
+      "kind": "recognize",
+      "title": "接住原时点或同一天替代时点",
+      "prompt": "按三个实际参数读Sam的回复，保持星期一致。",
+      "requiresWordIds": [
+        "word-monday",
+        "word-friday",
+        "word-nine",
+        "word-eleven",
+        "word-three",
+        "word-four",
+        "word-morning",
+        "word-afternoon",
+        "word-available",
+        "word-busy",
+        "word-meeting",
+        "word-appointment"
+      ],
+      "speaker": "虚构导师 Sam",
+      "cases": [
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "原申请星期一09:00。这张回复明确说原时点有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm available on Monday at nine in the morning. Your five-minute appointment can start then.",
+          "lineTranslation": "我在星期一上午九点有空，你的五分钟预约会面可以那时开始。",
+          "options": [
+            {
+              "id": "time-day-understand-monday-morning-available",
+              "english": "Sam is available on Monday at nine in the morning.",
+              "translation": "Sam在星期一上午九点有空。",
+              "wordIds": ["word-available", "word-monday", "word-nine", "word-morning"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-monday-morning-available",
+              "english": "Sam is busy on Monday at nine in the morning.",
+              "translation": "Sam在原申请时点忙碌。",
+              "wordIds": ["word-busy", "word-monday", "word-nine", "word-morning"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "原申请星期一09:00。这张回复明确说原时点忙于会议、同一天11:00有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm busy with a meeting on Monday at nine in the morning. I'm available on Monday at eleven in the morning instead.",
+          "lineTranslation": "我在星期一上午九点忙于开会；可以改为星期一上午十一点，我那时有空。",
+          "options": [
+            {
+              "id": "time-day-understand-monday-morning-busy",
+              "english": "Sam is available on Monday at eleven in the morning.",
+              "translation": "Sam在星期一上午十一点有空。",
+              "wordIds": ["word-available", "word-monday", "word-eleven", "word-morning"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-monday-morning-busy",
+              "english": "Sam is available on Monday at nine in the morning.",
+              "translation": "Sam在原申请时点有空。",
+              "wordIds": ["word-available", "word-monday", "word-nine", "word-morning"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "原申请星期一15:00。这张回复明确说原时点有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm available on Monday at three in the afternoon. Your five-minute appointment can start then.",
+          "lineTranslation": "我在星期一下午三点有空，你的五分钟预约会面可以那时开始。",
+          "options": [
+            {
+              "id": "time-day-understand-monday-afternoon-available",
+              "english": "Sam is available on Monday at three in the afternoon.",
+              "translation": "Sam在星期一下午三点有空。",
+              "wordIds": ["word-available", "word-monday", "word-three", "word-afternoon"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-monday-afternoon-available",
+              "english": "Sam is busy on Monday at three in the afternoon.",
+              "translation": "Sam在原申请时点忙碌。",
+              "wordIds": ["word-busy", "word-monday", "word-three", "word-afternoon"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "原申请星期一15:00。这张回复明确说原时点忙于会议、同一天16:00有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm busy with a meeting on Monday at three in the afternoon. I'm available on Monday at four in the afternoon instead.",
+          "lineTranslation": "我在星期一下午三点忙于开会；可以改为星期一下午四点，我那时有空。",
+          "options": [
+            {
+              "id": "time-day-understand-monday-afternoon-busy",
+              "english": "Sam is available on Monday at four in the afternoon.",
+              "translation": "Sam在星期一下午四点有空。",
+              "wordIds": ["word-available", "word-monday", "word-four", "word-afternoon"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-monday-afternoon-busy",
+              "english": "Sam is available on Monday at three in the afternoon.",
+              "translation": "Sam在原申请时点有空。",
+              "wordIds": ["word-available", "word-monday", "word-three", "word-afternoon"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "原申请星期五09:00。这张回复明确说原时点有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm available on Friday at nine in the morning. Your five-minute appointment can start then.",
+          "lineTranslation": "我在星期五上午九点有空，你的五分钟预约会面可以那时开始。",
+          "options": [
+            {
+              "id": "time-day-understand-friday-morning-available",
+              "english": "Sam is available on Friday at nine in the morning.",
+              "translation": "Sam在星期五上午九点有空。",
+              "wordIds": ["word-available", "word-friday", "word-nine", "word-morning"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-friday-morning-available",
+              "english": "Sam is busy on Friday at nine in the morning.",
+              "translation": "Sam在原申请时点忙碌。",
+              "wordIds": ["word-busy", "word-friday", "word-nine", "word-morning"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "原申请星期五09:00。这张回复明确说原时点忙于会议、同一天11:00有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm busy with a meeting on Friday at nine in the morning. I'm available on Friday at eleven in the morning instead.",
+          "lineTranslation": "我在星期五上午九点忙于开会；可以改为星期五上午十一点，我那时有空。",
+          "options": [
+            {
+              "id": "time-day-understand-friday-morning-busy",
+              "english": "Sam is available on Friday at eleven in the morning.",
+              "translation": "Sam在星期五上午十一点有空。",
+              "wordIds": ["word-available", "word-friday", "word-eleven", "word-morning"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-friday-morning-busy",
+              "english": "Sam is available on Friday at nine in the morning.",
+              "translation": "Sam在原申请时点有空。",
+              "wordIds": ["word-available", "word-friday", "word-nine", "word-morning"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "原申请星期五15:00。这张回复明确说原时点有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm available on Friday at three in the afternoon. Your five-minute appointment can start then.",
+          "lineTranslation": "我在星期五下午三点有空，你的五分钟预约会面可以那时开始。",
+          "options": [
+            {
+              "id": "time-day-understand-friday-afternoon-available",
+              "english": "Sam is available on Friday at three in the afternoon.",
+              "translation": "Sam在星期五下午三点有空。",
+              "wordIds": ["word-available", "word-friday", "word-three", "word-afternoon"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-friday-afternoon-available",
+              "english": "Sam is busy on Friday at three in the afternoon.",
+              "translation": "Sam在原申请时点忙碌。",
+              "wordIds": ["word-busy", "word-friday", "word-three", "word-afternoon"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "原申请星期五15:00。这张回复明确说原时点忙于会议、同一天16:00有空。选择准确的理解，尚未替你确认。",
+          "line": "I'm busy with a meeting on Friday at three in the afternoon. I'm available on Friday at four in the afternoon instead.",
+          "lineTranslation": "我在星期五下午三点忙于开会；可以改为星期五下午四点，我那时有空。",
+          "options": [
+            {
+              "id": "time-day-understand-friday-afternoon-busy",
+              "english": "Sam is available on Friday at four in the afternoon.",
+              "translation": "Sam在星期五下午四点有空。",
+              "wordIds": ["word-available", "word-friday", "word-four", "word-afternoon"],
+              "acceptable": true,
+              "feedback": "你保留了所选星期与当前回复的明确可用时点。"
+            },
+            {
+              "id": "time-day-understand-wrong-friday-afternoon-busy",
+              "english": "Sam is available on Friday at three in the afternoon.",
+              "translation": "Sam在原申请时点有空。",
+              "wordIds": ["word-available", "word-friday", "word-three", "word-afternoon"],
+              "acceptable": false,
+              "feedback": "请按当前明确回复选时点，不把原申请当成忙碌分支的最终时间。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-confirm-offered-time",
+      "kind": "choice",
+      "title": "同意明确时点，再得到模拟确认",
+      "prompt": "按刚才回复同意时点，随后反馈才给出Sam的明确模拟确认。本步骤不改变星期、原时段或回复参数。",
+      "requiresWordIds": [
+        "word-please",
+        "word-confirm",
+        "word-appointment",
+        "word-monday",
+        "word-friday",
+        "word-nine",
+        "word-eleven",
+        "word-three",
+        "word-four",
+        "word-morning",
+        "word-afternoon"
+      ],
+      "speaker": "虚构导师 Sam",
+      "cases": [
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "Sam已提出星期一09:00。选择同意这个明确时点。",
+          "line": "Would Monday at nine in the morning work for you?",
+          "lineTranslation": "星期一上午九点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-monday-morning-available",
+              "english": "Yes, please confirm my appointment for Monday at nine in the morning.",
+              "translation": "好的，请确认我星期一上午九点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-nine",
+                "word-morning"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Monday at 09:00, for five minutes.”——本次情境已确认星期一09:00–09:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-monday-morning-available",
+              "english": "Yes, please confirm my appointment for Monday at eleven in the morning.",
+              "translation": "好的，请确认我星期一上午十一点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-eleven",
+                "word-morning"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出09:00；本步沿用它，不换成另一张情境卡的11:00。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "Sam已提出星期一11:00。选择同意这个明确时点。",
+          "line": "Would Monday at eleven in the morning work for you?",
+          "lineTranslation": "星期一上午十一点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-monday-morning-busy",
+              "english": "Yes, please confirm my appointment for Monday at eleven in the morning.",
+              "translation": "好的，请确认我星期一上午十一点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-eleven",
+                "word-morning"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Monday at 11:00, for five minutes.”——本次情境已确认星期一11:00–11:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-monday-morning-busy",
+              "english": "Yes, please confirm my appointment for Monday at nine in the morning.",
+              "translation": "好的，请确认我星期一上午九点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-nine",
+                "word-morning"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出11:00；本步沿用它，不换成另一张情境卡的09:00。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "Sam已提出星期一15:00。选择同意这个明确时点。",
+          "line": "Would Monday at three in the afternoon work for you?",
+          "lineTranslation": "星期一下午三点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-monday-afternoon-available",
+              "english": "Yes, please confirm my appointment for Monday at three in the afternoon.",
+              "translation": "好的，请确认我星期一下午三点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-three",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Monday at 15:00, for five minutes.”——本次情境已确认星期一15:00–15:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-monday-afternoon-available",
+              "english": "Yes, please confirm my appointment for Monday at four in the afternoon.",
+              "translation": "好的，请确认我星期一下午四点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-four",
+                "word-afternoon"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出15:00；本步沿用它，不换成另一张情境卡的16:00。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "Sam已提出星期一16:00。选择同意这个明确时点。",
+          "line": "Would Monday at four in the afternoon work for you?",
+          "lineTranslation": "星期一下午四点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-monday-afternoon-busy",
+              "english": "Yes, please confirm my appointment for Monday at four in the afternoon.",
+              "translation": "好的，请确认我星期一下午四点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-four",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Monday at 16:00, for five minutes.”——本次情境已确认星期一16:00–16:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-monday-afternoon-busy",
+              "english": "Yes, please confirm my appointment for Monday at three in the afternoon.",
+              "translation": "好的，请确认我星期一下午三点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-monday",
+                "word-three",
+                "word-afternoon"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出16:00；本步沿用它，不换成另一张情境卡的15:00。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "Sam已提出星期五09:00。选择同意这个明确时点。",
+          "line": "Would Friday at nine in the morning work for you?",
+          "lineTranslation": "星期五上午九点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-friday-morning-available",
+              "english": "Yes, please confirm my appointment for Friday at nine in the morning.",
+              "translation": "好的，请确认我星期五上午九点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-nine",
+                "word-morning"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Friday at 09:00, for five minutes.”——本次情境已确认星期五09:00–09:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-friday-morning-available",
+              "english": "Yes, please confirm my appointment for Friday at eleven in the morning.",
+              "translation": "好的，请确认我星期五上午十一点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-eleven",
+                "word-morning"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出09:00；本步沿用它，不换成另一张情境卡的11:00。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "Sam已提出星期五11:00。选择同意这个明确时点。",
+          "line": "Would Friday at eleven in the morning work for you?",
+          "lineTranslation": "星期五上午十一点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-friday-morning-busy",
+              "english": "Yes, please confirm my appointment for Friday at eleven in the morning.",
+              "translation": "好的，请确认我星期五上午十一点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-eleven",
+                "word-morning"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Friday at 11:00, for five minutes.”——本次情境已确认星期五11:00–11:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-friday-morning-busy",
+              "english": "Yes, please confirm my appointment for Friday at nine in the morning.",
+              "translation": "好的，请确认我星期五上午九点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-nine",
+                "word-morning"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出11:00；本步沿用它，不换成另一张情境卡的09:00。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "Sam已提出星期五15:00。选择同意这个明确时点。",
+          "line": "Would Friday at three in the afternoon work for you?",
+          "lineTranslation": "星期五下午三点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-friday-afternoon-available",
+              "english": "Yes, please confirm my appointment for Friday at three in the afternoon.",
+              "translation": "好的，请确认我星期五下午三点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-three",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Friday at 15:00, for five minutes.”——本次情境已确认星期五15:00–15:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-friday-afternoon-available",
+              "english": "Yes, please confirm my appointment for Friday at four in the afternoon.",
+              "translation": "好的，请确认我星期五下午四点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-four",
+                "word-afternoon"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出15:00；本步沿用它，不换成另一张情境卡的16:00。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "Sam已提出星期五16:00。选择同意这个明确时点。",
+          "line": "Would Friday at four in the afternoon work for you?",
+          "lineTranslation": "星期五下午四点适合你吗？",
+          "options": [
+            {
+              "id": "time-day-confirm-friday-afternoon-busy",
+              "english": "Yes, please confirm my appointment for Friday at four in the afternoon.",
+              "translation": "好的，请确认我星期五下午四点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-four",
+                "word-afternoon"
+              ],
+              "acceptable": true,
+              "feedback": "Sam明确模拟回复：“Confirmed for Friday at 16:00, for five minutes.”——本次情境已确认星期五16:00–16:05，不操作真实日历。"
+            },
+            {
+              "id": "time-day-confirm-wrong-friday-afternoon-busy",
+              "english": "Yes, please confirm my appointment for Friday at three in the afternoon.",
+              "translation": "好的，请确认我星期五下午三点的预约。",
+              "wordIds": [
+                "word-please",
+                "word-confirm",
+                "word-appointment",
+                "word-friday",
+                "word-three",
+                "word-afternoon"
+              ],
+              "acceptable": false,
+              "feedback": "Sam刚才明确提出16:00；本步沿用它，不换成另一张情境卡的15:00。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-find-timing",
+      "kind": "recognize",
+      "title": "核对开始、结束和提前到达",
+      "prompt": "预约已在前面明确模拟确认。按本次时段卡，找出开始、五分钟后的结束，以及开始前五分钟的计划到达；迟到标签只用于比较。",
+      "requiresWordIds": ["word-start", "word-finish", "word-five", "word-minute", "word-early", "word-late"],
+      "speaker": "虚构导师 Sam",
+      "cases": [
+        {
+          "when": {
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "本次预约09:00开始、09:05结束，计划08:55到达。选出准确的时间卡。",
+          "line": "Start: 09:00. Finish: 09:05. Arrive at 08:55, five minutes early.",
+          "lineTranslation": "09:00开始、09:05结束；08:55到达，提前五分钟。",
+          "options": [
+            {
+              "id": "time-day-timing-morning-available",
+              "english": "Start: 09:00. Finish: 09:05. Five minutes. Early arrival: 08:55.",
+              "translation": "09:00开始、09:05结束，持续五分钟；提前到达08:55。",
+              "wordIds": ["word-start", "word-finish", "word-five", "word-minute", "word-early"],
+              "acceptable": true,
+              "feedback": "结束与开始相差五分钟；计划到达比开始提前五分钟。"
+            },
+            {
+              "id": "time-day-timing-wrong-morning-available",
+              "english": "Start: 09:00. Finish: 09:05. Early arrival: 09:05.",
+              "translation": "09:00开始、09:05结束；提前到达09:05。",
+              "wordIds": ["word-start", "word-finish", "word-early"],
+              "acceptable": false,
+              "feedback": "09:05比09:00晚五分钟，是late标签，不是early。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "本次预约11:00开始、11:05结束，计划10:55到达。选出准确的时间卡。",
+          "line": "Start: 11:00. Finish: 11:05. Arrive at 10:55, five minutes early.",
+          "lineTranslation": "11:00开始、11:05结束；10:55到达，提前五分钟。",
+          "options": [
+            {
+              "id": "time-day-timing-morning-busy",
+              "english": "Start: 11:00. Finish: 11:05. Five minutes. Early arrival: 10:55.",
+              "translation": "11:00开始、11:05结束，持续五分钟；提前到达10:55。",
+              "wordIds": ["word-start", "word-finish", "word-five", "word-minute", "word-early"],
+              "acceptable": true,
+              "feedback": "结束与开始相差五分钟；计划到达比开始提前五分钟。"
+            },
+            {
+              "id": "time-day-timing-wrong-morning-busy",
+              "english": "Start: 11:00. Finish: 11:05. Early arrival: 11:05.",
+              "translation": "11:00开始、11:05结束；提前到达11:05。",
+              "wordIds": ["word-start", "word-finish", "word-early"],
+              "acceptable": false,
+              "feedback": "11:05比11:00晚五分钟，是late标签，不是early。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "本次预约15:00开始、15:05结束，计划14:55到达。选出准确的时间卡。",
+          "line": "Start: 15:00. Finish: 15:05. Arrive at 14:55, five minutes early.",
+          "lineTranslation": "15:00开始、15:05结束；14:55到达，提前五分钟。",
+          "options": [
+            {
+              "id": "time-day-timing-afternoon-available",
+              "english": "Start: 15:00. Finish: 15:05. Five minutes. Early arrival: 14:55.",
+              "translation": "15:00开始、15:05结束，持续五分钟；提前到达14:55。",
+              "wordIds": ["word-start", "word-finish", "word-five", "word-minute", "word-early"],
+              "acceptable": true,
+              "feedback": "结束与开始相差五分钟；计划到达比开始提前五分钟。"
+            },
+            {
+              "id": "time-day-timing-wrong-afternoon-available",
+              "english": "Start: 15:00. Finish: 15:05. Early arrival: 15:05.",
+              "translation": "15:00开始、15:05结束；提前到达15:05。",
+              "wordIds": ["word-start", "word-finish", "word-early"],
+              "acceptable": false,
+              "feedback": "15:05比15:00晚五分钟，是late标签，不是early。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "本次预约16:00开始、16:05结束，计划15:55到达。选出准确的时间卡。",
+          "line": "Start: 16:00. Finish: 16:05. Arrive at 15:55, five minutes early.",
+          "lineTranslation": "16:00开始、16:05结束；15:55到达，提前五分钟。",
+          "options": [
+            {
+              "id": "time-day-timing-afternoon-busy",
+              "english": "Start: 16:00. Finish: 16:05. Five minutes. Early arrival: 15:55.",
+              "translation": "16:00开始、16:05结束，持续五分钟；提前到达15:55。",
+              "wordIds": ["word-start", "word-finish", "word-five", "word-minute", "word-early"],
+              "acceptable": true,
+              "feedback": "结束与开始相差五分钟；计划到达比开始提前五分钟。"
+            },
+            {
+              "id": "time-day-timing-wrong-afternoon-busy",
+              "english": "Start: 16:00. Finish: 16:05. Early arrival: 16:05.",
+              "translation": "16:00开始、16:05结束；提前到达16:05。",
+              "wordIds": ["word-start", "word-finish", "word-early"],
+              "acceptable": false,
+              "feedback": "16:05比16:00晚五分钟，是late标签，不是early。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-order-reminder",
+      "kind": "order",
+      "title": "向模拟助手请求提前五分钟提醒",
+      "prompt": "用已教整句提出提醒请求，仍沿用已确认预约。只记录请求，没有设置或收到真实通知。",
+      "requiresWordIds": ["word-please", "word-remind", "word-five", "word-minute", "word-appointment"],
+      "tokens": ["Please", "remind me", "five minutes", "before", "my appointment"],
+      "options": [
+        {
+          "id": "time-day-ask-reminder",
+          "english": "Please remind me five minutes before my appointment.",
+          "translation": "请在预约前五分钟提醒我。",
+          "wordIds": ["word-please", "word-remind", "word-five", "word-minute", "word-appointment"],
+          "acceptable": true,
+          "feedback": "已记录预约开始前五分钟提醒的请求，没有操作真实日历或通知。",
+          "accepted": [
+            "Please remind me five minutes before my appointment.",
+            "Could you remind me five minutes before my appointment, please?",
+            "Can you remind me five minutes before my appointment, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-time-day-express-final-time",
+      "kind": "express",
+      "title": "完整复述最终星期、时点和长度",
+      "prompt": "按三个实际参数复述已经得到明确模拟确认的最终预约。忙碌分支使用同一天替代时点，每次持续五分钟。",
+      "requiresWordIds": [
+        "word-appointment",
+        "word-monday",
+        "word-friday",
+        "word-nine",
+        "word-eleven",
+        "word-three",
+        "word-four",
+        "word-morning",
+        "word-afternoon",
+        "word-five",
+        "word-minute",
+        "word-have"
+      ],
+      "speaker": "虚构导师 Sam",
+      "line": "When is your confirmed appointment, and how long is it?",
+      "lineTranslation": "你已经确认的预约在什么时候，持续多久？",
+      "cases": [
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "最终已模拟确认星期一09:00–09:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-monday-morning-available",
+              "english": "My appointment is on Monday at nine in the morning. It lasts five minutes.",
+              "translation": "我的预约是星期一上午九点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-monday",
+                "word-nine",
+                "word-morning",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Monday at nine in the morning. It lasts five minutes.",
+                "I have a five-minute appointment on Monday at nine in the morning.",
+                "My five-minute appointment is on Monday morning at nine."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "最终已模拟确认星期一11:00–11:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-monday-morning-busy",
+              "english": "My appointment is on Monday at eleven in the morning. It lasts five minutes.",
+              "translation": "我的预约是星期一上午十一点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-monday",
+                "word-eleven",
+                "word-morning",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Monday at eleven in the morning. It lasts five minutes.",
+                "I have a five-minute appointment on Monday at eleven in the morning.",
+                "My five-minute appointment is on Monday morning at eleven."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "最终已模拟确认星期一15:00–15:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-monday-afternoon-available",
+              "english": "My appointment is on Monday at three in the afternoon. It lasts five minutes.",
+              "translation": "我的预约是星期一下午三点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-monday",
+                "word-three",
+                "word-afternoon",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Monday at three in the afternoon. It lasts five minutes.",
+                "I have a five-minute appointment on Monday at three in the afternoon.",
+                "My five-minute appointment is on Monday afternoon at three."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "最终已模拟确认星期一16:00–16:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-monday-afternoon-busy",
+              "english": "My appointment is on Monday at four in the afternoon. It lasts five minutes.",
+              "translation": "我的预约是星期一下午四点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-monday",
+                "word-four",
+                "word-afternoon",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Monday at four in the afternoon. It lasts five minutes.",
+                "I have a five-minute appointment on Monday at four in the afternoon.",
+                "My five-minute appointment is on Monday afternoon at four."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "最终已模拟确认星期五09:00–09:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-friday-morning-available",
+              "english": "My appointment is on Friday at nine in the morning. It lasts five minutes.",
+              "translation": "我的预约是星期五上午九点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-friday",
+                "word-nine",
+                "word-morning",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Friday at nine in the morning. It lasts five minutes.",
+                "I have a five-minute appointment on Friday at nine in the morning.",
+                "My five-minute appointment is on Friday morning at nine."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "最终已模拟确认星期五11:00–11:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-friday-morning-busy",
+              "english": "My appointment is on Friday at eleven in the morning. It lasts five minutes.",
+              "translation": "我的预约是星期五上午十一点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-friday",
+                "word-eleven",
+                "word-morning",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Friday at eleven in the morning. It lasts five minutes.",
+                "I have a five-minute appointment on Friday at eleven in the morning.",
+                "My five-minute appointment is on Friday morning at eleven."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "最终已模拟确认星期五15:00–15:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-friday-afternoon-available",
+              "english": "My appointment is on Friday at three in the afternoon. It lasts five minutes.",
+              "translation": "我的预约是星期五下午三点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-friday",
+                "word-three",
+                "word-afternoon",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Friday at three in the afternoon. It lasts five minutes.",
+                "I have a five-minute appointment on Friday at three in the afternoon.",
+                "My five-minute appointment is on Friday afternoon at three."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "最终已模拟确认星期五16:00–16:05。完整复述星期、时点和五分钟长度。",
+          "options": [
+            {
+              "id": "time-day-say-final-friday-afternoon-busy",
+              "english": "My appointment is on Friday at four in the afternoon. It lasts five minutes.",
+              "translation": "我的预约是星期五下午四点，持续五分钟。",
+              "wordIds": [
+                "word-appointment",
+                "word-friday",
+                "word-four",
+                "word-afternoon",
+                "word-five",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你保留了真实选择与明确回复后的最终时间。",
+              "accepted": [
+                "My appointment is on Friday at four in the afternoon. It lasts five minutes.",
+                "I have a five-minute appointment on Friday at four in the afternoon.",
+                "My five-minute appointment is on Friday afternoon at four."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Which clock times are in the afternoon?",
+        "translation": "哪些钟点属于下午？",
+        "reply": "15:00 is three in the afternoon, and 16:00 is four in the afternoon.",
+        "replyTranslation": "15:00是下午三点，16:00是下午四点。"
+      }
+    },
+    {
+      "id": "unit-time-day-review",
+      "kind": "review",
+      "title": "回顾八种情境中的这一次",
+      "prompt": "保留实际选择的星期、原申请时段与收到的回复，回顾最终确认时点。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "你选择星期一，先请求09:00的每周一次预约。Sam明确回复原时点有空；你同意后本次模拟确认了星期一09:00–09:05的五分钟预约。计划08:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Monday 09:00–09:05.",
+          "lineTranslation": "本次模拟已确认：星期一09:00–09:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "你选择星期一，先请求09:00的每周一次预约。Sam原时点忙于会议，明确给同一天11:00的替代；你同意后本次模拟确认了星期一11:00–11:05的五分钟预约。计划10:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Monday 11:00–11:05.",
+          "lineTranslation": "本次模拟已确认：星期一11:00–11:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "你选择星期一，先请求15:00的每周一次预约。Sam明确回复原时点有空；你同意后本次模拟确认了星期一15:00–15:05的五分钟预约。计划14:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Monday 15:00–15:05.",
+          "lineTranslation": "本次模拟已确认：星期一15:00–15:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "monday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "你选择星期一，先请求15:00的每周一次预约。Sam原时点忙于会议，明确给同一天16:00的替代；你同意后本次模拟确认了星期一16:00–16:05的五分钟预约。计划15:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Monday 16:00–16:05.",
+          "lineTranslation": "本次模拟已确认：星期一16:00–16:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "available"
+          },
+          "prompt": "你选择星期五，先请求09:00的每周一次预约。Sam明确回复原时点有空；你同意后本次模拟确认了星期五09:00–09:05的五分钟预约。计划08:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Friday 09:00–09:05.",
+          "lineTranslation": "本次模拟已确认：星期五09:00–09:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "morning",
+            "availability": "busy"
+          },
+          "prompt": "你选择星期五，先请求09:00的每周一次预约。Sam原时点忙于会议，明确给同一天11:00的替代；你同意后本次模拟确认了星期五11:00–11:05的五分钟预约。计划10:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Friday 11:00–11:05.",
+          "lineTranslation": "本次模拟已确认：星期五11:00–11:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "available"
+          },
+          "prompt": "你选择星期五，先请求15:00的每周一次预约。Sam明确回复原时点有空；你同意后本次模拟确认了星期五15:00–15:05的五分钟预约。计划14:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Friday 15:00–15:05.",
+          "lineTranslation": "本次模拟已确认：星期五15:00–15:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "day": "friday",
+            "slot": "afternoon",
+            "availability": "busy"
+          },
+          "prompt": "你选择星期五，先请求15:00的每周一次预约。Sam原时点忙于会议，明确给同一天16:00的替代；你同意后本次模拟确认了星期五16:00–16:05的五分钟预约。计划15:55提前到达，并请求预约开始前五分钟提醒；提醒没有在真实日历创建。每月一次的小组会议是另一项日程。你想回看词句，还是换一种安排再试？",
+          "line": "Confirmed: Friday 16:00–16:05.",
+          "lineTranslation": "本次模拟已确认：星期五16:00–16:05。",
+          "options": [
+            {
+              "id": "time-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-day-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按回复确认本周一次五分钟会面",
+    "icon": "book",
+    "minutes": 13,
+    "order": 31,
+    "theme": "time"
+  }
+}

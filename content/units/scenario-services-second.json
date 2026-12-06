@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-services-second",
+  "type": "teaching",
+  "title": "表达理发和护理需求",
+  "description": "表达理发和护理需求，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-barber",
+      "english": "barber",
+      "translation": "理发师",
+      "example": "The barber opens the shop at nine.",
+      "exampleTranslation": "理发师九点开店。"
+    },
+    {
+      "id": "word-haircut",
+      "english": "haircut",
+      "translation": "理发；发型",
+      "example": "I would like a haircut, please. I will ask for a haircut. I am going to ask for a haircut. I plan to ask for a haircut.",
+      "exampleTranslation": "我想理发，谢谢。 我会请求理发。 我打算请求理发。 我计划请求理发。"
+    },
+    {
+      "id": "word-trim",
+      "english": "trim",
+      "translation": "修剪；整理",
+      "example": "Could you trim my hair a little?",
+      "exampleTranslation": "你能稍微修剪一下我的头发吗？"
+    },
+    {
+      "id": "word-fringe",
+      "english": "fringe",
+      "translation": "刘海（英式）；边缘",
+      "example": "Please leave my fringe a little longer.",
+      "exampleTranslation": "请把我的刘海留长一点。"
+    },
+    {
+      "id": "word-curl",
+      "english": "curl",
+      "translation": "卷曲；卷发",
+      "example": "There is a curl above my ear.",
+      "exampleTranslation": "我耳朵上方有一缕卷发。"
+    },
+    {
+      "id": "word-curly",
+      "english": "curly",
+      "translation": "卷曲的",
+      "example": "My hair is naturally curly.",
+      "exampleTranslation": "我的头发是自然卷。"
+    },
+    {
+      "id": "word-straightener",
+      "english": "straightener",
+      "translation": "直发器；拉直工具",
+      "example": "The stylist showed me a hair straightener.",
+      "exampleTranslation": "发型师给我看了一台直发器。"
+    },
+    {
+      "id": "word-manicure",
+      "english": "manicure",
+      "translation": "手部及指甲护理",
+      "example": "The salon offers a manicure service. I will ask for a manicure. I am going to ask for a manicure. I plan to ask for a manicure.",
+      "exampleTranslation": "这家美容店提供手部和指甲护理服务。 我会询问手部和指甲护理。 我打算询问手部和指甲护理。 我计划询问手部和指甲护理。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-services-second-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-barber",
+        "word-haircut",
+        "word-trim",
+        "word-fringe",
+        "word-curl",
+        "word-curly",
+        "word-straightener",
+        "word-manicure"
+      ]
+    },
+    {
+      "id": "group-scenario-services-second-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会请求理发。", "b": "我会询问手部和指甲护理。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-services-second-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-services-second-1"
+    },
+    {
+      "id": "unit-scenario-services-second-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-services-second-expressions"
+    },
+    {
+      "id": "unit-scenario-services-second-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 barber 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The barber opens the shop at nine.",
+      "lineTranslation": "理发师九点开店。",
+      "requiresWordIds": ["word-barber", "word-haircut"],
+      "options": [
+        {
+          "id": "unit-scenario-services-second-recognize-1-target",
+          "english": "barber",
+          "translation": "理发师",
+          "wordIds": ["word-barber"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-second-recognize-1-other",
+          "english": "haircut",
+          "translation": "理发；发型",
+          "wordIds": ["word-haircut"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-second-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 trim 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Could you trim my hair a little?.",
+      "lineTranslation": "你能稍微修剪一下我的头发吗？。",
+      "requiresWordIds": ["word-trim", "word-fringe"],
+      "options": [
+        {
+          "id": "unit-scenario-services-second-recognize-2-target",
+          "english": "trim",
+          "translation": "修剪；整理",
+          "wordIds": ["word-trim"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-second-recognize-2-other",
+          "english": "fringe",
+          "translation": "刘海（英式）；边缘",
+          "wordIds": ["word-fringe"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-second-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 curl 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is a curl above my ear.",
+      "lineTranslation": "我耳朵上方有一缕卷发。",
+      "requiresWordIds": ["word-curl", "word-curly"],
+      "options": [
+        {
+          "id": "unit-scenario-services-second-recognize-3-target",
+          "english": "curl",
+          "translation": "卷曲；卷发",
+          "wordIds": ["word-curl"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-second-recognize-3-other",
+          "english": "curly",
+          "translation": "卷曲的",
+          "wordIds": ["word-curly"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-second-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 straightener 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The stylist showed me a hair straightener.",
+      "lineTranslation": "发型师给我看了一台直发器。",
+      "requiresWordIds": ["word-straightener", "word-manicure"],
+      "options": [
+        {
+          "id": "unit-scenario-services-second-recognize-4-target",
+          "english": "straightener",
+          "translation": "直发器；拉直工具",
+          "wordIds": ["word-straightener"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-second-recognize-4-other",
+          "english": "manicure",
+          "translation": "手部及指甲护理",
+          "wordIds": ["word-manicure"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-second-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会请求理发。",
+      "requiresWordIds": ["word-haircut", "word-i"],
+      "tokens": ["I", "will", "ask", "for", "a", "haircut."],
+      "options": [
+        {
+          "id": "unit-scenario-services-second-order-plan",
+          "english": "I will ask for a haircut.",
+          "translation": "我会请求理发。",
+          "wordIds": ["word-haircut", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for a haircut.",
+            "I am going to ask for a haircut.",
+            "I plan to ask for a haircut."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-second-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-haircut",
+        "word-manicure",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-services-second-choose-choice1-a",
+          "english": "I will ask for a haircut.",
+          "translation": "我会请求理发。",
+          "wordIds": ["word-haircut", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for a haircut.",
+            "I am going to ask for a haircut.",
+            "I plan to ask for a haircut."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-services-second-choose-choice1-b",
+          "english": "I will ask for a manicure.",
+          "translation": "我会询问手部和指甲护理。",
+          "wordIds": ["word-manicure", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for a manicure.",
+            "I am going to ask for a manicure.",
+            "I plan to ask for a manicure."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-second-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-haircut",
+        "word-manicure",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-services-second-express-choice1-a",
+              "english": "I will ask for a haircut.",
+              "translation": "我会请求理发。",
+              "wordIds": ["word-haircut", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask for a haircut.",
+                "I am going to ask for a haircut.",
+                "I plan to ask for a haircut."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-services-second-express-choice1-b",
+              "english": "I will ask for a manicure.",
+              "translation": "我会询问手部和指甲护理。",
+              "wordIds": ["word-manicure", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask for a manicure.",
+                "I am going to ask for a manicure.",
+                "I plan to ask for a manicure."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-services-second-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-services-second-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 333,
+    "theme": "social",
+    "summary": "2500词进阶场景 · 社区服务与家庭照护",
+    "minutes": 10
+  }
+}

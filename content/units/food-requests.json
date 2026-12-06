@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-food-requests",
+  "type": "teaching",
+  "title": "在餐厅说清口味和酱汁请求",
+  "description": "先看模拟酱汁标签，分清甜、酸、咸、辣与温度，再选择味道温和或辣的做法，提出不加或多给酱汁的请求。本次模拟厨房明确四种口味与酱汁组合都可选择。",
+  "contextDefaults": {
+    "taste": null,
+    "sauce": null
+  },
+  "words": [
+    {
+      "id": "word-spicy",
+      "english": "spicy",
+      "translation": "辣的",
+      "example": "I would like it spicy, please. Could you make it spicy, please?",
+      "exampleTranslation": "我想要辣的，谢谢。可以请你做辣一些吗？spicy 说辣味。"
+    },
+    {
+      "id": "word-sweet",
+      "english": "sweet",
+      "translation": "甜的",
+      "example": "This sauce is sweet.",
+      "exampleTranslation": "这份模拟标签中的酱汁是甜的。"
+    },
+    {
+      "id": "word-sour",
+      "english": "sour",
+      "translation": "酸的",
+      "example": "This sauce is sour.",
+      "exampleTranslation": "这份模拟标签中的酱汁是酸的。"
+    },
+    {
+      "id": "word-salty",
+      "english": "salty",
+      "translation": "咸的",
+      "example": "This sauce is salty.",
+      "exampleTranslation": "这份模拟标签中的酱汁是咸的。"
+    },
+    {
+      "id": "word-mild",
+      "english": "mild",
+      "translation": "味道温和的；不太辣的",
+      "example": "I would like it mild, please. Could you make it mild, please?",
+      "exampleTranslation": "我想要味道温和、不太辣的，谢谢。可以请你做得不太辣吗？mild 说明辣味较轻。"
+    },
+    {
+      "id": "word-sauce",
+      "english": "sauce",
+      "translation": "酱汁",
+      "example": "This sauce is sweet. Can I have some sauce, please?",
+      "exampleTranslation": "这种酱汁是甜的。可以请你给我一些酱汁吗？sauce 在这些请求中按不可数名词使用。"
+    },
+    {
+      "id": "word-hot",
+      "english": "hot",
+      "translation": "热的",
+      "example": "This food is hot.",
+      "exampleTranslation": "这份食物温度很热。本课 hot 说温度，与 spicy 的辣味分开。"
+    },
+    {
+      "id": "word-cold",
+      "english": "cold",
+      "translation": "冷的",
+      "example": "This food is cold.",
+      "exampleTranslation": "这份食物温度很冷。"
+    },
+    {
+      "id": "word-salt",
+      "english": "salt",
+      "translation": "盐",
+      "example": "Please pass the salt and pepper. Could you pass the salt and pepper, please?",
+      "exampleTranslation": "请把盐和胡椒递给我。可以请你把盐和胡椒递给我吗？"
+    },
+    {
+      "id": "word-pepper",
+      "english": "pepper",
+      "translation": "胡椒",
+      "example": "Please pass the salt and pepper. Could you pass the salt and pepper, please?",
+      "exampleTranslation": "请把盐和胡椒递给我。这里 pepper 指胡椒，不是甜椒；salt 和 pepper 不加 a。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Mild, please. Spicy, please.",
+      "exampleTranslation": "请做得味道温和、不太辣。请做辣的。please 让本课口味请求更礼貌。"
+    },
+    {
+      "id": "word-without",
+      "english": "without",
+      "translation": "没有；不加",
+      "example": "Without sauce, please. I would like it mild, without sauce, please. I would like it spicy, without sauce, please.",
+      "exampleTranslation": "请不加酱汁。我想要味道温和、不加酱汁的，谢谢。我想要辣的、不加酱汁的，谢谢。"
+    },
+    {
+      "id": "word-extra",
+      "english": "extra",
+      "translation": "额外的；另外",
+      "example": "Extra sauce, please. I would like it mild, with extra sauce, please. I would like it spicy, with extra sauce, please.",
+      "exampleTranslation": "请多给一些酱汁。我想要味道温和、多给酱汁的，谢谢。我想要辣的、多给酱汁的，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I would like it mild, please. I would like it spicy, please.",
+      "exampleTranslation": "我想要味道温和、不太辣的，谢谢。我想要辣的，谢谢。would like 在这里用来礼貌地说明想要的做法。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-food-tastes",
+      "title": "看懂味道与温度词",
+      "wordIds": [
+        "word-spicy",
+        "word-sweet",
+        "word-sour",
+        "word-salty",
+        "word-mild",
+        "word-sauce",
+        "word-hot",
+        "word-cold",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-food-seasoning",
+      "title": "礼貌地要盐和胡椒",
+      "wordIds": ["word-salt", "word-pepper"]
+    },
+    {
+      "id": "group-food-requests",
+      "title": "不加与额外的请求",
+      "wordIds": ["word-without", "word-extra", "word-like"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "taste",
+      "title": "本次口味选择",
+      "values": {
+        "mild": "味道温和、不太辣",
+        "spicy": "辣的做法"
+      }
+    },
+    {
+      "key": "sauce",
+      "title": "本次酱汁请求",
+      "values": {
+        "without": "不加酱汁",
+        "extra": "多给酱汁"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-food-requests-teach-tastes",
+      "kind": "teach",
+      "title": "先看味道和温度词卡",
+      "prompt": "先看中英文例句。模拟标签分别写甜、酸、咸；spicy 说辣味，本课 hot 说温度。mild 表示味道温和、不太辣。",
+      "requiresWordIds": [],
+      "groupId": "group-food-tastes"
+    },
+    {
+      "id": "unit-food-requests-find-sweet",
+      "kind": "recognize",
+      "title": "认出甜的味道",
+      "prompt": "模拟标签写着“甜的”。找到对应的英语词。",
+      "requiresWordIds": ["word-sweet", "word-sauce", "word-sour", "word-salty"],
+      "line": "This sauce is sweet.",
+      "lineTranslation": "这种酱汁是甜的。",
+      "speaker": "餐厅工作人员",
+      "options": [
+        {
+          "id": "requests-find-sweet",
+          "english": "sweet",
+          "translation": "甜的",
+          "wordIds": ["word-sweet"],
+          "acceptable": true,
+          "feedback": "你认出了模拟标签中表示甜的的词。"
+        },
+        {
+          "id": "requests-sweet-other-sour",
+          "english": "sour",
+          "translation": "酸的",
+          "wordIds": ["word-sour"],
+          "acceptable": false,
+          "feedback": "这个词表示酸的，再看看当前标签要找的味道。"
+        },
+        {
+          "id": "requests-sweet-other-salty",
+          "english": "salty",
+          "translation": "咸的",
+          "wordIds": ["word-salty"],
+          "acceptable": false,
+          "feedback": "这个词表示咸的，再看看当前标签要找的味道。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-requests-find-sour",
+      "kind": "recognize",
+      "title": "认出酸的味道",
+      "prompt": "模拟标签写着“酸的”。找到对应的英语词。",
+      "requiresWordIds": ["word-sour", "word-sauce", "word-sweet", "word-mild"],
+      "line": "This sauce is sour.",
+      "lineTranslation": "这种酱汁是酸的。",
+      "speaker": "餐厅工作人员",
+      "options": [
+        {
+          "id": "requests-find-sour",
+          "english": "sour",
+          "translation": "酸的",
+          "wordIds": ["word-sour"],
+          "acceptable": true,
+          "feedback": "你认出了模拟标签中表示酸的的词。"
+        },
+        {
+          "id": "requests-sour-other-sweet",
+          "english": "sweet",
+          "translation": "甜的",
+          "wordIds": ["word-sweet"],
+          "acceptable": false,
+          "feedback": "这个词表示甜的，再看看当前标签要找的味道。"
+        },
+        {
+          "id": "requests-sour-other-mild",
+          "english": "mild",
+          "translation": "味道温和的；不太辣的",
+          "wordIds": ["word-mild"],
+          "acceptable": false,
+          "feedback": "这个词表示味道温和的；不太辣的，再看看当前标签要找的味道。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-requests-find-salty",
+      "kind": "recognize",
+      "title": "认出咸的味道",
+      "prompt": "模拟标签写着“咸的”。找到对应的英语词。",
+      "requiresWordIds": ["word-salty", "word-sauce", "word-sweet", "word-spicy"],
+      "line": "This sauce is salty.",
+      "lineTranslation": "这种酱汁是咸的。",
+      "speaker": "餐厅工作人员",
+      "options": [
+        {
+          "id": "requests-find-salty",
+          "english": "salty",
+          "translation": "咸的",
+          "wordIds": ["word-salty"],
+          "acceptable": true,
+          "feedback": "你认出了模拟标签中表示咸的的词。"
+        },
+        {
+          "id": "requests-salty-other-sweet",
+          "english": "sweet",
+          "translation": "甜的",
+          "wordIds": ["word-sweet"],
+          "acceptable": false,
+          "feedback": "这个词表示甜的，再看看当前标签要找的味道。"
+        },
+        {
+          "id": "requests-salty-other-spicy",
+          "english": "spicy",
+          "translation": "辣的",
+          "wordIds": ["word-spicy"],
+          "acceptable": false,
+          "feedback": "这个词表示辣的，再看看当前标签要找的味道。"
+        }
+      ]
+    },
+    {
+      "id": "unit-food-requests-choose-taste",
+      "kind": "choice",
+      "title": "为这次用餐选口味",
+      "prompt": "本次模拟厨房提供同一道菜的两种做法：mild（温和、不太辣）或 spicy（辣）。两种都可选择，请按偏好选一种。",
+      "requiresWordIds": ["word-mild", "word-spicy", "word-please"],
+      "line": "Would you like it mild or spicy?",
+      "lineTranslation": "你想要味道温和的，还是辣的？",
+      "speaker": "餐厅工作人员",
+      "options": [
+        {
+          "id": "requests-choose-mild",
+          "english": "Mild, please.",
+          "translation": "请做得味道温和、不太辣。",
+          "wordIds": ["word-mild", "word-please"],
+          "acceptable": true,
+          "feedback": "已记下本次温和口味选择。",
+          "effects": {
+            "taste": "mild"
+          }
+        },
+        {
+          "id": "requests-choose-spicy",
+          "english": "Spicy, please.",
+          "translation": "请做辣的。",
+          "wordIds": ["word-spicy", "word-please"],
+          "acceptable": true,
+          "feedback": "已记下本次辣味选择。",
+          "effects": {
+            "taste": "spicy"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "What does mild mean?",
+        "translation": "mild 是什么意思？",
+        "reply": "Mild means not very spicy.",
+        "replyTranslation": "mild 表示味道温和、不太辣。"
+      }
+    },
+    {
+      "id": "unit-food-requests-express-taste",
+      "kind": "express",
+      "title": "自己说出刚才选的口味",
+      "prompt": "向工作人员说出本次选择的口味。",
+      "requiresWordIds": ["word-mild", "word-spicy", "word-please"],
+      "line": "How would you like it?",
+      "lineTranslation": "你想要什么做法？",
+      "speaker": "餐厅工作人员",
+      "cases": [
+        {
+          "when": {
+            "taste": "mild"
+          },
+          "prompt": "你选了味道温和、不太辣做法。向工作人员说出这个口味请求。",
+          "options": [
+            {
+              "id": "requests-say-mild",
+              "english": "I would like it mild, please.",
+              "translation": "我想要味道温和、不太辣，谢谢。",
+              "wordIds": ["word-mild", "word-please"],
+              "acceptable": true,
+              "feedback": "你自己说出了刚才选择的口味。",
+              "accepted": [
+                "I would like it mild, please.",
+                "I'd like it mild, please.",
+                "Could you make it mild, please?",
+                "Can I have it mild, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "taste": "spicy"
+          },
+          "prompt": "你选了辣的做法。向工作人员说出这个口味请求。",
+          "options": [
+            {
+              "id": "requests-say-spicy",
+              "english": "I would like it spicy, please.",
+              "translation": "我想要辣的，谢谢。",
+              "wordIds": ["word-spicy", "word-please"],
+              "acceptable": true,
+              "feedback": "你自己说出了刚才选择的口味。",
+              "accepted": [
+                "I would like it spicy, please.",
+                "I'd like it spicy, please.",
+                "Could you make it spicy, please?",
+                "Can I have it spicy, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-requests-teach-seasoning",
+      "kind": "teach",
+      "title": "再看盐和胡椒的请求",
+      "prompt": "看完整例句，练礼貌地请人递盐和胡椒。本课 pepper 指胡椒，salt 和 pepper 在这里是不可数名词。",
+      "requiresWordIds": [],
+      "groupId": "group-food-seasoning"
+    },
+    {
+      "id": "unit-food-requests-order-condiments",
+      "kind": "order",
+      "title": "拼出递盐和胡椒的请求",
+      "prompt": "你想请同伴把盐和胡椒递过来。用这些词块拼出完整请求。",
+      "requiresWordIds": ["word-salt", "word-pepper", "word-please"],
+      "tokens": ["Please", "pass", "the salt", "and", "pepper"],
+      "options": [
+        {
+          "id": "requests-pass-seasoning",
+          "english": "Please pass the salt and pepper.",
+          "translation": "请把盐和胡椒递给我。",
+          "wordIds": ["word-salt", "word-pepper", "word-please"],
+          "acceptable": true,
+          "feedback": "你礼貌地提出了递盐和胡椒的请求。",
+          "accepted": [
+            "Please pass the salt and pepper.",
+            "Could you pass the salt and pepper, please?",
+            "Can you pass the salt and pepper, please?",
+            "May I have the salt and pepper, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-requests-teach-requests",
+      "kind": "teach",
+      "title": "最后看不加与多给酱汁",
+      "prompt": "先看完整句型。本次模拟厨房明确可不加酱汁，也可多给酱汁，刚才的两种口味都能提出这两种请求。without sauce 是不加酱汁；extra sauce 是额外酱汁。",
+      "requiresWordIds": [],
+      "groupId": "group-food-requests"
+    },
+    {
+      "id": "unit-food-requests-choose-sauce",
+      "kind": "choice",
+      "title": "选一种酱汁请求",
+      "prompt": "按本次模拟厨房提供的安排，选择不加酱汁或多给酱汁。两种请求都可选择。",
+      "requiresWordIds": ["word-without", "word-extra", "word-sauce", "word-please"],
+      "line": "Would you like sauce?",
+      "lineTranslation": "你想要酱汁吗？",
+      "speaker": "餐厅工作人员",
+      "options": [
+        {
+          "id": "requests-choose-without",
+          "english": "Without sauce, please.",
+          "translation": "请不加酱汁。",
+          "wordIds": ["word-without", "word-sauce", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求已记为不加酱汁。",
+          "effects": {
+            "sauce": "without"
+          }
+        },
+        {
+          "id": "requests-choose-extra",
+          "english": "Extra sauce, please.",
+          "translation": "请多给一些酱汁。",
+          "wordIds": ["word-extra", "word-sauce", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求已记为多给酱汁。",
+          "effects": {
+            "sauce": "extra"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-food-requests-express-sauce",
+      "kind": "express",
+      "title": "自己说明口味和酱汁安排",
+      "prompt": "根据刚才选择说出两个请求。",
+      "requiresWordIds": [
+        "word-mild",
+        "word-spicy",
+        "word-without",
+        "word-extra",
+        "word-sauce",
+        "word-please"
+      ],
+      "line": "Please tell me how you would like it.",
+      "lineTranslation": "请告诉我你想要什么做法。",
+      "speaker": "餐厅工作人员",
+      "cases": [
+        {
+          "when": {
+            "taste": "mild",
+            "sauce": "without"
+          },
+          "prompt": "刚才你选了味道温和、不太辣、不加酱汁。自己把两个请求说清楚。",
+          "options": [
+            {
+              "id": "requests-confirm-mild-without",
+              "english": "I would like it mild, without sauce, please.",
+              "translation": "我想要味道温和、不太辣、不加酱汁，谢谢。",
+              "wordIds": ["word-mild", "word-without", "word-sauce", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择说明了口味和酱汁请求。",
+              "accepted": [
+                "I would like it mild, without sauce, please.",
+                "I'd like it mild, without sauce, please.",
+                "Could you make it mild, without sauce, please?",
+                "Can I have it mild, without sauce, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "taste": "mild",
+            "sauce": "extra"
+          },
+          "prompt": "刚才你选了味道温和、不太辣、多给酱汁。自己把两个请求说清楚。",
+          "options": [
+            {
+              "id": "requests-confirm-mild-extra",
+              "english": "I would like it mild, with extra sauce, please.",
+              "translation": "我想要味道温和、不太辣、多给酱汁，谢谢。",
+              "wordIds": ["word-mild", "word-extra", "word-sauce", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择说明了口味和酱汁请求。",
+              "accepted": [
+                "I would like it mild, with extra sauce, please.",
+                "I'd like it mild, with extra sauce, please.",
+                "Could you make it mild, with extra sauce, please?",
+                "Can I have it mild, with extra sauce, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "taste": "spicy",
+            "sauce": "without"
+          },
+          "prompt": "刚才你选了辣的、不加酱汁。自己把两个请求说清楚。",
+          "options": [
+            {
+              "id": "requests-confirm-spicy-without",
+              "english": "I would like it spicy, without sauce, please.",
+              "translation": "我想要辣的、不加酱汁，谢谢。",
+              "wordIds": ["word-spicy", "word-without", "word-sauce", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择说明了口味和酱汁请求。",
+              "accepted": [
+                "I would like it spicy, without sauce, please.",
+                "I'd like it spicy, without sauce, please.",
+                "Could you make it spicy, without sauce, please?",
+                "Can I have it spicy, without sauce, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "taste": "spicy",
+            "sauce": "extra"
+          },
+          "prompt": "刚才你选了辣的、多给酱汁。自己把两个请求说清楚。",
+          "options": [
+            {
+              "id": "requests-confirm-spicy-extra",
+              "english": "I would like it spicy, with extra sauce, please.",
+              "translation": "我想要辣的、多给酱汁，谢谢。",
+              "wordIds": ["word-spicy", "word-extra", "word-sauce", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择说明了口味和酱汁请求。",
+              "accepted": [
+                "I would like it spicy, with extra sauce, please.",
+                "I'd like it spicy, with extra sauce, please.",
+                "Could you make it spicy, with extra sauce, please?",
+                "Can I have it spicy, with extra sauce, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-requests-review",
+      "kind": "review",
+      "title": "回顾这次口味请求",
+      "prompt": "按实际选择回顾自己提出的请求。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "taste": "mild",
+            "sauce": "without"
+          },
+          "prompt": "这次你选择了味道温和、不太辣做法，并提出不加酱汁的请求。你想回看词句，还是换一种选择再试？",
+          "line": "Mild, without sauce.",
+          "lineTranslation": "味道温和、不太辣，不加酱汁。",
+          "options": [
+            {
+              "id": "requests-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "requests-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "taste": "mild",
+            "sauce": "extra"
+          },
+          "prompt": "这次你选择了味道温和、不太辣做法，并提出多给酱汁的请求。你想回看词句，还是换一种选择再试？",
+          "line": "Mild, with extra sauce.",
+          "lineTranslation": "味道温和、不太辣，多给酱汁。",
+          "options": [
+            {
+              "id": "requests-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "requests-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "taste": "spicy",
+            "sauce": "without"
+          },
+          "prompt": "这次你选择了辣的做法，并提出不加酱汁的请求。你想回看词句，还是换一种选择再试？",
+          "line": "Spicy, without sauce.",
+          "lineTranslation": "辣的，不加酱汁。",
+          "options": [
+            {
+              "id": "requests-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "requests-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "taste": "spicy",
+            "sauce": "extra"
+          },
+          "prompt": "这次你选择了辣的做法，并提出多给酱汁的请求。你想回看词句，还是换一种选择再试？",
+          "line": "Spicy, with extra sauce.",
+          "lineTranslation": "辣的，多给酱汁。",
+          "options": [
+            {
+              "id": "requests-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "requests-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "餐厅用餐时分清味道与温度，选口味，再提出不加或多给酱汁的请求。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 17,
+    "theme": "food"
+  }
+}

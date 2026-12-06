@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-transport-people",
+  "type": "teaching",
+  "title": "读交通岗位卡，请求联络修理工或值勤人员",
+  "description": "分清交通岗位、行李用品与执照样例，不由岗位名称推断个人资格或服务结果。",
+  "contextDefaults": { "transport-contact": null },
+  "words": [
+    {
+      "id": "word-conductor",
+      "english": "conductor",
+      "translation": "列车员；售票员",
+      "example": "The conductor works on the train; the captain works on the boat.",
+      "exampleTranslation": "列车员在火车上工作；船长在船上工作。"
+    },
+    {
+      "id": "word-captain",
+      "english": "captain",
+      "translation": "船长；机长；队长",
+      "example": "The conductor works on the train; the captain works on the boat.",
+      "exampleTranslation": "列车员在火车上工作；船长在船上工作。"
+    },
+    {
+      "id": "word-mechanic",
+      "english": "mechanic",
+      "translation": "机械修理工",
+      "example": "The mechanic and the attendant are listed on the help card.",
+      "exampleTranslation": "帮助卡列出修理工与值勤人员。"
+    },
+    {
+      "id": "word-attendant",
+      "english": "attendant",
+      "translation": "服务员；值勤人员",
+      "example": "The mechanic and the attendant are listed on the help card. Could I speak to the attendant, please?",
+      "exampleTranslation": "帮助卡列出修理工与值勤人员。 我可以与值勤人员说话吗？"
+    },
+    {
+      "id": "word-porter",
+      "english": "porter",
+      "translation": "行李搬运员",
+      "example": "The porter has a trolley for the luggage.",
+      "exampleTranslation": "搬运员有一辆用于行李的手推车。"
+    },
+    {
+      "id": "word-trolley",
+      "english": "trolley",
+      "translation": "手推车；行李车",
+      "example": "The porter has a trolley for the luggage.",
+      "exampleTranslation": "搬运员有一辆用于行李的手推车。"
+    },
+    {
+      "id": "word-backpack",
+      "english": "backpack",
+      "translation": "背包",
+      "example": "The backpack is beside the helmet in the picture.",
+      "exampleTranslation": "图上背包在头盔旁。"
+    },
+    {
+      "id": "word-helmet",
+      "english": "helmet",
+      "translation": "头盔",
+      "example": "The backpack is beside the helmet in the picture.",
+      "exampleTranslation": "图上背包在头盔旁。"
+    },
+    {
+      "id": "word-license",
+      "english": "license",
+      "translation": "执照；许可证（名词；英式拼写 licence，同一词）",
+      "example": "The license card is separate from the pedestrian information card.",
+      "exampleTranslation": "执照卡与行人信息卡分开。"
+    },
+    {
+      "id": "word-pedestrian",
+      "english": "pedestrian",
+      "translation": "行人",
+      "example": "The license card is separate from the pedestrian information card.",
+      "exampleTranslation": "执照卡与行人信息卡分开。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like to speak to the mechanic, please. May I speak to the mechanic, please?",
+      "exampleTranslation": "我想与修理工说话，谢谢。 我可以与修理工说话吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I speak to the attendant, please? Could I speak to the mechanic, please? May I speak to the attendant, please?",
+      "exampleTranslation": "我可以与值勤人员说话吗？ 我可以与修理工说话吗？ 我可以与值勤人员说话吗？"
+    },
+    {
+      "id": "word-speak",
+      "english": "speak",
+      "translation": "说话；讲（语言）",
+      "example": "May I speak to the mechanic, please? Could I speak to the mechanic, please? I would like to speak to the attendant, please.",
+      "exampleTranslation": "我可以与修理工说话吗？ 我可以与修理工说话吗？ 我可以与值勤人员说话吗？"
+    },
+    {
+      "id": "word-work",
+      "english": "work",
+      "translation": "工作；从事；致力于",
+      "example": "The captain works on the boat.",
+      "exampleTranslation": "这张卡的船长在船上工作。"
+    },
+    {
+      "id": "word-luggage",
+      "english": "luggage",
+      "translation": "行李",
+      "example": "The trolley is for luggage.",
+      "exampleTranslation": "这辆手推车用于行李。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-transport-people-first",
+      "title": "交通岗位与行李服务资料",
+      "wordIds": ["word-conductor", "word-captain", "word-mechanic", "word-attendant", "word-porter"]
+    },
+    {
+      "id": "group-transport-people-second",
+      "title": "搬运用品、执照与行人",
+      "wordIds": ["word-trolley", "word-backpack", "word-helmet", "word-license", "word-pedestrian"]
+    },
+    {
+      "id": "group-transport-people-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-please", "word-speak", "word-work", "word-luggage"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "transport-contact",
+      "title": "选交通资料联络对象",
+      "values": { "mechanic": "修理工", "attendant": "值勤人员" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-transport-people-teach-1",
+      "kind": "teach",
+      "title": "交通岗位与行李服务资料",
+      "prompt": "虚构角色卡明确列车员在火车上、船长在船上，帮助卡列修理工与值勤人员，搬运员卡有行李车。背包与头盔在同一资料图中。样例驾驶执照卡与行人信息卡分开，不说明任何真实人的驾驶资格或修理能力。这里只请求联络人员，不承诺行李搬运或维修完成。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-transport-people-first"
+    },
+    {
+      "id": "unit-transport-people-teach-2",
+      "kind": "teach",
+      "title": "搬运用品、执照与行人",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-transport-people-second"
+    },
+    {
+      "id": "unit-transport-people-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-transport-people-support"
+    },
+    {
+      "id": "unit-transport-people-recognize-1",
+      "kind": "recognize",
+      "title": "读两个岗位所在交通工具",
+      "prompt": "卡A已列岗位与工作场所，没有出发或服务完成消息。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-conductor", "word-captain", "word-work", "word-mechanic", "word-attendant"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The conductor works on the train; the captain works on the boat.",
+      "lineTranslation": "列车员在火车上工作；船长在船上工作。",
+      "options": [
+        {
+          "id": "unit-transport-people-recognize-1-yes",
+          "english": "The conductor works on the train; the captain works on the boat.",
+          "translation": "列车员在火车上工作；船长在船上工作。",
+          "wordIds": ["word-conductor", "word-captain", "word-work"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-people-recognize-1-other",
+          "english": "The mechanic and the attendant are listed on the help card.",
+          "translation": "帮助卡列出修理工与值勤人员。",
+          "wordIds": ["word-mechanic", "word-attendant"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-people-recognize-2",
+      "kind": "recognize",
+      "title": "读两位给定联络对象",
+      "prompt": "卡B只列联络岗位，不能据此证明某个人具备修理资格。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-mechanic", "word-attendant", "word-porter", "word-trolley", "word-luggage"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The mechanic and the attendant are listed on the help card.",
+      "lineTranslation": "帮助卡列出修理工与值勤人员。",
+      "options": [
+        {
+          "id": "unit-transport-people-recognize-2-yes",
+          "english": "The mechanic and the attendant are listed on the help card.",
+          "translation": "帮助卡列出修理工与值勤人员。",
+          "wordIds": ["word-mechanic", "word-attendant"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-people-recognize-2-other",
+          "english": "The porter has a trolley for the luggage.",
+          "translation": "搬运员有一辆用于行李的手推车。",
+          "wordIds": ["word-porter", "word-trolley", "word-luggage"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-people-recognize-3",
+      "kind": "recognize",
+      "title": "分清人员与行李车",
+      "prompt": "卡C明确给搬运员和行李车，不说已经搬完你的行李。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-porter", "word-trolley", "word-luggage", "word-backpack", "word-helmet"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The porter has a trolley for the luggage.",
+      "lineTranslation": "搬运员有一辆用于行李的手推车。",
+      "options": [
+        {
+          "id": "unit-transport-people-recognize-3-yes",
+          "english": "The porter has a trolley for the luggage.",
+          "translation": "搬运员有一辆用于行李的手推车。",
+          "wordIds": ["word-porter", "word-trolley", "word-luggage"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-people-recognize-3-other",
+          "english": "The backpack is beside the helmet in the picture.",
+          "translation": "图上背包在头盔旁。",
+          "wordIds": ["word-backpack", "word-helmet"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-people-recognize-4",
+      "kind": "recognize",
+      "title": "读两件不同用品",
+      "prompt": "卡D只标物品位置，不表示人物正在骑车。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-backpack", "word-helmet", "word-license", "word-pedestrian"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The backpack is beside the helmet in the picture.",
+      "lineTranslation": "图上背包在头盔旁。",
+      "options": [
+        {
+          "id": "unit-transport-people-recognize-4-yes",
+          "english": "The backpack is beside the helmet in the picture.",
+          "translation": "图上背包在头盔旁。",
+          "wordIds": ["word-backpack", "word-helmet"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-people-recognize-4-other",
+          "english": "The license card is separate from the pedestrian information card.",
+          "translation": "执照卡与行人信息卡分开。",
+          "wordIds": ["word-license", "word-pedestrian"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-people-recognize-5",
+      "kind": "recognize",
+      "title": "区分样例证件和行人资料",
+      "prompt": "卡E是无真实效力的样例执照，不能推断任何人可合法驾驶。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-license", "word-pedestrian", "word-conductor", "word-captain", "word-work"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The license card is separate from the pedestrian information card.",
+      "lineTranslation": "执照卡与行人信息卡分开。",
+      "options": [
+        {
+          "id": "unit-transport-people-recognize-5-yes",
+          "english": "The license card is separate from the pedestrian information card.",
+          "translation": "执照卡与行人信息卡分开。",
+          "wordIds": ["word-license", "word-pedestrian"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-transport-people-recognize-5-other",
+          "english": "The conductor works on the train; the captain works on the boat.",
+          "translation": "列车员在火车上工作；船长在船上工作。",
+          "wordIds": ["word-conductor", "word-captain", "word-work"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-people-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我可以与修理工说话吗？”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-mechanic", "word-i", "word-please", "word-speak"],
+      "tokens": ["Could", "I", "speak", "to", "the", "mechanic,", "please?"],
+      "options": [
+        {
+          "id": "unit-transport-people-order-answer",
+          "english": "Could I speak to the mechanic, please?",
+          "translation": "我可以与修理工说话吗？",
+          "wordIds": ["word-mechanic", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Could I speak to the mechanic, please?"]
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-people-choice",
+      "kind": "choice",
+      "title": "选交通资料联络对象",
+      "prompt": "两位角色都可接收本台资料询问；这里只请求说话，不要求真实维修。",
+      "requiresWordIds": ["word-mechanic", "word-i", "word-please", "word-speak", "word-attendant"],
+      "options": [
+        {
+          "id": "unit-transport-people-choose-mechanic",
+          "english": "Could I speak to the mechanic, please?",
+          "translation": "我可以与修理工说话吗？",
+          "wordIds": ["word-mechanic", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "你选择了修理工。接下来用这一项做完整表达。",
+          "effects": { "transport-contact": "mechanic" }
+        },
+        {
+          "id": "unit-transport-people-choose-attendant",
+          "english": "Could I speak to the attendant, please?",
+          "translation": "我可以与值勤人员说话吗？",
+          "wordIds": ["word-attendant", "word-i", "word-please", "word-speak"],
+          "acceptable": true,
+          "feedback": "你选择了值勤人员。接下来用这一项做完整表达。",
+          "effects": { "transport-contact": "attendant" }
+        }
+      ]
+    },
+    {
+      "id": "unit-transport-people-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按所选岗位提出联络请求。",
+      "requiresWordIds": ["word-mechanic", "word-i", "word-please", "word-speak", "word-attendant"],
+      "speaker": "虚构交通联络台 Lin",
+      "line": "Who would you like to speak to?",
+      "lineTranslation": "你想与谁说话？",
+      "cases": [
+        {
+          "when": { "transport-contact": "mechanic" },
+          "prompt": "按所选岗位提出联络请求。",
+          "options": [
+            {
+              "id": "unit-transport-people-express-mechanic",
+              "english": "Could I speak to the mechanic, please?",
+              "translation": "我可以与修理工说话吗？",
+              "wordIds": ["word-mechanic", "word-i", "word-please", "word-speak"],
+              "acceptable": true,
+              "feedback": "你请求与给定修理工联络，没有维修或资格验证结果。",
+              "accepted": [
+                "Could I speak to the mechanic, please?",
+                "I would like to speak to the mechanic, please.",
+                "May I speak to the mechanic, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "transport-contact": "attendant" },
+          "prompt": "按所选岗位提出联络请求。",
+          "options": [
+            {
+              "id": "unit-transport-people-express-attendant",
+              "english": "Could I speak to the attendant, please?",
+              "translation": "我可以与值勤人员说话吗？",
+              "wordIds": ["word-attendant", "word-i", "word-please", "word-speak"],
+              "acceptable": true,
+              "feedback": "你请求与给定值勤人员联络，没有搬运或交通办理结果。",
+              "accepted": [
+                "Could I speak to the attendant, please?",
+                "I would like to speak to the attendant, please.",
+                "May I speak to the attendant, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Who would you like to speak to?",
+        "replyTranslation": "你想与谁说话？"
+      }
+    },
+    {
+      "id": "unit-transport-people-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "transport-contact": "mechanic" },
+          "prompt": "你请求与给定修理工联络，没有维修或资格验证结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-people-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-people-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "transport-contact": "attendant" },
+          "prompt": "你请求与给定值勤人员联络，没有搬运或交通办理结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-transport-people-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-transport-people-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "分清交通岗位、行李用品与执照样例，不由岗位名称推断个人资格或服务结果。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 194,
+    "theme": "travel"
+  }
+}

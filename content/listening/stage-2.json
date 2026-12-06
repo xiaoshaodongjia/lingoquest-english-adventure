@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 2,
+  "tracks": [
+    {
+      "id": "listening-airtravel",
+      "title": "取消航班后改订",
+      "groupTitle": "航班变动与接续行程",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-airtravel-day",
+      "lines": [
+        {
+          "speaker": "旅客",
+          "english": "The announcement says my flight has been cancelled. Can I rebook?",
+          "translation": "广播说我的航班取消了。我可以改订吗？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "Yes. The next available flight leaves at six this evening.",
+          "translation": "可以。下一班有空位的航班今晚六点起飞。"
+        },
+        {
+          "speaker": "旅客",
+          "english": "Will I need to pay for a new ticket?",
+          "translation": "我要付钱买一张新票吗？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "No extra charge. Take this meal voucher while you wait.",
+          "translation": "不用额外付费。等候时请用这张餐食代金券。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-airtravel-q1",
+          "question": "原航班发生了什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "已经提前起飞了"
+            },
+            {
+              "id": "option-2",
+              "label": "取消了"
+            },
+            {
+              "id": "option-3",
+              "label": "更换了座椅"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：广播说我的航班取消了。我可以改订吗？"
+        },
+        {
+          "id": "listening-airtravel-q2",
+          "question": "可改订的航班什么时候起飞？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "明早六点"
+            },
+            {
+              "id": "option-2",
+              "label": "今天中午十二点"
+            },
+            {
+              "id": "option-3",
+              "label": "今晚六点"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。下一班有空位的航班今晚六点起飞。"
+        },
+        {
+          "id": "listening-airtravel-q3",
+          "question": "工作人员给了什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "餐食代金券"
+            },
+            {
+              "id": "option-2",
+              "label": "新的行李箱"
+            },
+            {
+              "id": "option-3",
+              "label": "现金退款"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：不用额外付费。等候时请用这张餐食代金券。"
+        }
+      ]
+    },
+    {
+      "id": "listening-shopping",
+      "title": "故障商品换货",
+      "groupTitle": "网上购物与售后",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-shopping-day",
+      "lines": [
+        {
+          "speaker": "顾客",
+          "english": "The headphones I bought online are faulty. Only one side works.",
+          "translation": "我在网上买的耳机有故障，只有一边能用。"
+        },
+        {
+          "speaker": "客服",
+          "english": "Please send us a photo of the barcode on the box.",
+          "translation": "请给我们发送盒子上条形码的照片。"
+        },
+        {
+          "speaker": "顾客",
+          "english": "Can I get a replacement instead of a refund?",
+          "translation": "我可以换货，不退款吗？"
+        },
+        {
+          "speaker": "客服",
+          "english": "Yes. We will send a replacement after we receive the faulty pair.",
+          "translation": "可以。收到有故障的耳机后，我们会寄出替换品。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-shopping-q1",
+          "question": "耳机有什么问题？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "颜色与照片不同"
+            },
+            {
+              "id": "option-2",
+              "label": "包装没有标签"
+            },
+            {
+              "id": "option-3",
+              "label": "只有一边能用"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我在网上买的耳机有故障，只有一边能用。"
+        },
+        {
+          "id": "listening-shopping-q2",
+          "question": "客服先需要什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "盒子条形码的照片"
+            },
+            {
+              "id": "option-2",
+              "label": "银行密码"
+            },
+            {
+              "id": "option-3",
+              "label": "耳机的录音"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：请给我们发送盒子上条形码的照片。"
+        },
+        {
+          "id": "listening-shopping-q3",
+          "question": "什么时候寄出替换品？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "下单之前"
+            },
+            {
+              "id": "option-2",
+              "label": "收到故障耳机之后"
+            },
+            {
+              "id": "option-3",
+              "label": "顾客发照片之前"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：可以。收到有故障的耳机后，我们会寄出替换品。"
+        }
+      ]
+    },
+    {
+      "id": "listening-banking",
+      "title": "核对陌生交易",
+      "groupTitle": "银行业务与账户安全",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-banking-day",
+      "lines": [
+        {
+          "speaker": "客户",
+          "english": "There is a contactless transaction on my account that I do not recognise.",
+          "translation": "我的账户上有一笔我不认识的非接触式付款交易。"
+        },
+        {
+          "speaker": "银行职员",
+          "english": "What date is shown on the transaction?",
+          "translation": "交易上显示的日期是什么？"
+        },
+        {
+          "speaker": "客户",
+          "english": "The fifteenth of November. I still have my card with me.",
+          "translation": "十一月十五日。我的卡还在身边。"
+        },
+        {
+          "speaker": "银行职员",
+          "english": "We can temporarily freeze the card while we check the transaction.",
+          "translation": "我们核查交易期间可以暂时冻结这张卡。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-banking-q1",
+          "question": "客户想核查什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "一笔陌生付款"
+            },
+            {
+              "id": "option-2",
+              "label": "贷款还款期限"
+            },
+            {
+              "id": "option-3",
+              "label": "取款机的位置"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我的账户上有一笔我不认识的非接触式付款交易。"
+        },
+        {
+          "id": "listening-banking-q2",
+          "question": "客户的银行卡在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "留在取款机里"
+            },
+            {
+              "id": "option-2",
+              "label": "还在客户身边"
+            },
+            {
+              "id": "option-3",
+              "label": "已经寄给银行"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：十一月十五日。我的卡还在身边。"
+        },
+        {
+          "id": "listening-banking-q3",
+          "question": "银行提出怎样处理？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "马上提高付款限额"
+            },
+            {
+              "id": "option-2",
+              "label": "让客户公开密码"
+            },
+            {
+              "id": "option-3",
+              "label": "核查期间暂时冻结卡"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：我们核查交易期间可以暂时冻结这张卡。"
+        }
+      ]
+    },
+    {
+      "id": "listening-digital",
+      "title": "网页故障发送截图",
+      "groupTitle": "手机电脑与数字沟通",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-digital-day",
+      "lines": [
+        {
+          "speaker": "同事",
+          "english": "The meeting link opens a blank tab in my browser.",
+          "translation": "会议链接在我的浏览器里打开了一个空白标签页。"
+        },
+        {
+          "speaker": "技术支持",
+          "english": "Try refreshing that tab once. Do not restart your computer yet.",
+          "translation": "先尝试刷新那个标签页一次。暂时不要重启电脑。"
+        },
+        {
+          "speaker": "同事",
+          "english": "I refreshed it, but the same error appeared.",
+          "translation": "我刷新了，但还是出现同一个错误。"
+        },
+        {
+          "speaker": "技术支持",
+          "english": "Send me a screenshot of the error. I will check the link.",
+          "translation": "给我发送错误截图。我会检查链接。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-digital-q1",
+          "question": "技术支持先让同事做什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "立即重启电脑"
+            },
+            {
+              "id": "option-2",
+              "label": "刷新标签页一次"
+            },
+            {
+              "id": "option-3",
+              "label": "删除所有备份"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：先尝试刷新那个标签页一次。暂时不要重启电脑。"
+        },
+        {
+          "id": "listening-digital-q2",
+          "question": "刷新以后怎样了？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "会议正常打开了"
+            },
+            {
+              "id": "option-2",
+              "label": "电脑自动关机了"
+            },
+            {
+              "id": "option-3",
+              "label": "仍出现相同错误"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：我刷新了，但还是出现同一个错误。"
+        },
+        {
+          "id": "listening-digital-q3",
+          "question": "接下来要提供什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "错误截图"
+            },
+            {
+              "id": "option-2",
+              "label": "会议录音"
+            },
+            {
+              "id": "option-3",
+              "label": "浏览器密码"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：给我发送错误截图。我会检查链接。"
+        }
+      ]
+    }
+  ]
+}

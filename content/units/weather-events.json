@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-weather-events",
+  "type": "teaching",
+  "title": "读天气照片与气候图，再请求雾或彩虹照片",
+  "description": "认识风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹，区分当天照片与长期气候资料。",
+  "contextDefaults": { "weather": null },
+  "words": [
+    {
+      "id": "word-storm",
+      "english": "storm",
+      "translation": "暴风雨；风暴",
+      "example": "This storm has thunder. Photo B shows lightning; photo C shows fog. Photo D shows ice; diagram E shows heat. Photo F shows sunlight and shade. The rainbow is in today's weather photo. The climate chart covers 30 years. Which weather photo would you like? Could you say that again, please?",
+      "exampleTranslation": "这场风暴中有雷声。 B照片显示闪电；C照片显示雾。 D照片显示冰；E示意图显示热量。 F照片显示阳光和阴凉处。 彩虹在当天的天气照片里；气候图覆盖30年。 你想要哪张天气照片？ 可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-thunder",
+      "english": "thunder",
+      "translation": "雷；雷声",
+      "example": "This storm has thunder.",
+      "exampleTranslation": "这场风暴中有雷声。"
+    },
+    {
+      "id": "word-lightning",
+      "english": "lightning",
+      "translation": "闪电",
+      "example": "Photo B shows lightning; photo C shows fog.",
+      "exampleTranslation": "B照片显示闪电；C照片显示雾。"
+    },
+    {
+      "id": "word-fog",
+      "english": "fog",
+      "translation": "雾",
+      "example": "Photo B shows lightning; photo C shows fog. The fog photo, please. I'd like the fog photo, please. Could I have the fog photo, please? May I have the fog photo, please?",
+      "exampleTranslation": "B照片显示闪电；C照片显示雾。 请给我C雾照片。 我想要C雾照片，谢谢。 我想要C雾照片，谢谢。 我想要C雾照片，谢谢。"
+    },
+    {
+      "id": "word-ice",
+      "english": "ice",
+      "translation": "冰",
+      "example": "Photo D shows ice; diagram E shows heat.",
+      "exampleTranslation": "D照片显示冰；E示意图显示热量。"
+    },
+    {
+      "id": "word-heat",
+      "english": "heat",
+      "translation": "热；热量",
+      "example": "Photo D shows ice; diagram E shows heat.",
+      "exampleTranslation": "D照片显示冰；E示意图显示热量。"
+    },
+    {
+      "id": "word-sunlight",
+      "english": "sunlight",
+      "translation": "阳光；日光",
+      "example": "Photo F shows sunlight and shade.",
+      "exampleTranslation": "F照片显示阳光和阴凉处。"
+    },
+    {
+      "id": "word-shade",
+      "english": "shade",
+      "translation": "阴凉处；阴影",
+      "example": "Photo F shows sunlight and shade.",
+      "exampleTranslation": "F照片显示阳光和阴凉处。"
+    },
+    {
+      "id": "word-rainbow",
+      "english": "rainbow",
+      "translation": "彩虹",
+      "example": "The rainbow is in today's weather photo. The climate chart covers 30 years. The rainbow photo, please. I'd like the rainbow photo, please. Could I have the rainbow photo, please? May I have the rainbow photo, please?",
+      "exampleTranslation": "彩虹在当天的天气照片里；气候图覆盖30年。 请给我R彩虹照片。 我想要R彩虹照片，谢谢。 我想要R彩虹照片，谢谢。 我想要R彩虹照片，谢谢。"
+    },
+    {
+      "id": "word-climate",
+      "english": "climate",
+      "translation": "气候",
+      "example": "The rainbow is in today's weather photo. The climate chart covers 30 years.",
+      "exampleTranslation": "彩虹在当天的天气照片里；气候图覆盖30年。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "This storm has thunder.",
+      "exampleTranslation": "这场风暴中有雷声。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "Photo B shows lightning; photo C shows fog. Photo D shows ice; diagram E shows heat. Photo F shows sunlight and shade. The rainbow is in today's weather photo. The climate chart covers 30 years. The fog photo, please. The rainbow photo, please. I'd like the fog photo, please. I'd like the rainbow photo, please.",
+      "exampleTranslation": "B照片显示闪电；C照片显示雾。 D照片显示冰；E示意图显示热量。 F照片显示阳光和阴凉处。 彩虹在当天的天气照片里；气候图覆盖30年。 请给我C雾照片。 请给我R彩虹照片。 我想要C雾照片，谢谢。 我想要R彩虹照片，谢谢。"
+    },
+    {
+      "id": "word-weather",
+      "english": "weather",
+      "translation": "天气",
+      "example": "The rainbow is in today's weather photo. The climate chart covers 30 years.",
+      "exampleTranslation": "彩虹在当天的天气照片里；气候图覆盖30年。"
+    },
+    {
+      "id": "word-year",
+      "english": "year",
+      "translation": "年；年份",
+      "example": "The rainbow is in today's weather photo. The climate chart covers 30 years.",
+      "exampleTranslation": "彩虹在当天的天气照片里；气候图覆盖30年。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The fog photo, please. The rainbow photo, please. I'd like the fog photo, please. I'd like the rainbow photo, please.",
+      "exampleTranslation": "请给我C雾照片。 请给我R彩虹照片。 我想要C雾照片，谢谢。 我想要R彩虹照片，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like the fog photo, please. I'd like the rainbow photo, please.",
+      "exampleTranslation": "我想要C雾照片，谢谢。 我想要R彩虹照片，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-weather-events-1",
+      "title": "风暴雷声、闪电与雾",
+      "wordIds": ["word-storm", "word-thunder", "word-lightning", "word-fog", "word-ice", "word-heat"]
+    },
+    {
+      "id": "group-weather-events-2",
+      "title": "冰热、阳光阴凉和彩虹",
+      "wordIds": ["word-sunlight", "word-shade", "word-rainbow", "word-climate", "word-have", "word-photo"]
+    },
+    {
+      "id": "group-weather-events-3",
+      "title": "气候区别及完整资料请求",
+      "wordIds": ["word-weather", "word-year", "word-please", "word-like"]
+    }
+  ],
+  "resultFields": [
+    { "key": "weather", "title": "选择天气照片", "values": { "fog": "C雾照片", "rainbow": "R彩虹照片" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-weather-events-teach-1",
+      "kind": "teach",
+      "title": "风暴雷声、闪电与雾",
+      "prompt": "室内虚构展台：A风暴资料给定雷声；B照片有闪电，C照片有雾，D照片有冰，E示意图标热量，F树边照片标阳光与阴凉处，R当天公园照片有彩虹。独立气候图用1991至2020年共30年资料表示长期平均；不能用某张当天照片代替气候。最后只请求雾或彩虹照片。 先读本组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-weather-events-1"
+    },
+    {
+      "id": "unit-weather-events-teach-2",
+      "kind": "teach",
+      "title": "冰热、阳光阴凉和彩虹",
+      "prompt": "thunder是声音，lightning是闪光；heat是热或热量，shade是阴凉或阴影。",
+      "requiresWordIds": [],
+      "groupId": "group-weather-events-2"
+    },
+    {
+      "id": "unit-weather-events-teach-3",
+      "kind": "teach",
+      "title": "气候区别及完整资料请求",
+      "prompt": "weather描述当天等短期状况，climate是长期统计特征。照片请求只涉及室内展台资料。",
+      "requiresWordIds": [],
+      "groupId": "group-weather-events-3"
+    },
+    {
+      "id": "unit-weather-events-recognize-1",
+      "kind": "recognize",
+      "title": "读风暴资料A",
+      "prompt": "A资料直接给定风暴中有雷声。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-storm",
+        "word-thunder",
+        "word-have",
+        "word-lightning",
+        "word-fog",
+        "word-photo"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This storm has thunder.",
+      "lineTranslation": "这场风暴中有雷声。",
+      "options": [
+        {
+          "id": "weather-events-recognize-1-match",
+          "english": "This storm has thunder.",
+          "translation": "这场风暴中有雷声。",
+          "wordIds": ["word-storm", "word-thunder", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这场风暴中有雷声。"
+        },
+        {
+          "id": "weather-events-recognize-1-other",
+          "english": "Photo B shows lightning; photo C shows fog.",
+          "translation": "B照片显示闪电；C照片显示雾。",
+          "wordIds": ["word-lightning", "word-fog", "word-photo"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这场风暴中有雷声。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-recognize-2",
+      "kind": "recognize",
+      "title": "分开闪电照片与雾照片",
+      "prompt": "B标闪电，C标雾，两张照片来源分开。 选与本页资料一致的英文。",
+      "requiresWordIds": ["word-lightning", "word-fog", "word-photo", "word-ice", "word-heat"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Photo B shows lightning; photo C shows fog.",
+      "lineTranslation": "B照片显示闪电；C照片显示雾。",
+      "options": [
+        {
+          "id": "weather-events-recognize-2-match",
+          "english": "Photo B shows lightning; photo C shows fog.",
+          "translation": "B照片显示闪电；C照片显示雾。",
+          "wordIds": ["word-lightning", "word-fog", "word-photo"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：B照片显示闪电；C照片显示雾。"
+        },
+        {
+          "id": "weather-events-recognize-2-other",
+          "english": "Photo D shows ice; diagram E shows heat.",
+          "translation": "D照片显示冰；E示意图显示热量。",
+          "wordIds": ["word-ice", "word-heat", "word-photo"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“B照片显示闪电；C照片显示雾。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-recognize-3",
+      "kind": "recognize",
+      "title": "分开冰照片与热量示意",
+      "prompt": "D是冰照片，E是热量示意。 选与本页资料一致的英文。",
+      "requiresWordIds": ["word-ice", "word-heat", "word-photo", "word-sunlight", "word-shade"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Photo D shows ice; diagram E shows heat.",
+      "lineTranslation": "D照片显示冰；E示意图显示热量。",
+      "options": [
+        {
+          "id": "weather-events-recognize-3-match",
+          "english": "Photo D shows ice; diagram E shows heat.",
+          "translation": "D照片显示冰；E示意图显示热量。",
+          "wordIds": ["word-ice", "word-heat", "word-photo"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：D照片显示冰；E示意图显示热量。"
+        },
+        {
+          "id": "weather-events-recognize-3-other",
+          "english": "Photo F shows sunlight and shade.",
+          "translation": "F照片显示阳光和阴凉处。",
+          "wordIds": ["word-sunlight", "word-shade", "word-photo"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“D照片显示冰；E示意图显示热量。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-recognize-4",
+      "kind": "recognize",
+      "title": "读树边照片F",
+      "prompt": "F照片直接标出阳光区域与阴凉区域。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-sunlight",
+        "word-shade",
+        "word-photo",
+        "word-rainbow",
+        "word-weather",
+        "word-climate",
+        "word-year"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "Photo F shows sunlight and shade.",
+      "lineTranslation": "F照片显示阳光和阴凉处。",
+      "options": [
+        {
+          "id": "weather-events-recognize-4-match",
+          "english": "Photo F shows sunlight and shade.",
+          "translation": "F照片显示阳光和阴凉处。",
+          "wordIds": ["word-sunlight", "word-shade", "word-photo"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：F照片显示阳光和阴凉处。"
+        },
+        {
+          "id": "weather-events-recognize-4-other",
+          "english": "The rainbow is in today's weather photo. The climate chart covers 30 years.",
+          "translation": "彩虹在当天的天气照片里；气候图覆盖30年。",
+          "wordIds": ["word-rainbow", "word-weather", "word-photo", "word-climate", "word-year"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“F照片显示阳光和阴凉处。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-recognize-5",
+      "kind": "recognize",
+      "title": "区分彩虹与长期气候",
+      "prompt": "R是当天彩虹照片，气候图覆盖30年。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-rainbow",
+        "word-weather",
+        "word-photo",
+        "word-climate",
+        "word-year",
+        "word-storm",
+        "word-thunder",
+        "word-have"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The rainbow is in today's weather photo. The climate chart covers 30 years.",
+      "lineTranslation": "彩虹在当天的天气照片里；气候图覆盖30年。",
+      "options": [
+        {
+          "id": "weather-events-recognize-5-match",
+          "english": "The rainbow is in today's weather photo. The climate chart covers 30 years.",
+          "translation": "彩虹在当天的天气照片里；气候图覆盖30年。",
+          "wordIds": ["word-rainbow", "word-weather", "word-photo", "word-climate", "word-year"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：彩虹在当天的天气照片里；气候图覆盖30年。"
+        },
+        {
+          "id": "weather-events-recognize-5-other",
+          "english": "This storm has thunder.",
+          "translation": "这场风暴中有雷声。",
+          "wordIds": ["word-storm", "word-thunder", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“彩虹在当天的天气照片里；气候图覆盖30年。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-order",
+      "kind": "order",
+      "title": "拼出已读的完整句子",
+      "prompt": "按已教资料拼出“这场风暴中有雷声。”。",
+      "requiresWordIds": ["word-storm", "word-thunder", "word-have"],
+      "tokens": ["This", "storm", "has", "thunder."],
+      "options": [
+        {
+          "id": "weather-events-order-sentence",
+          "english": "This storm has thunder.",
+          "translation": "这场风暴中有雷声。",
+          "wordIds": ["word-storm", "word-thunder", "word-have"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：这场风暴中有雷声。"
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-choose-weather",
+      "kind": "choice",
+      "title": "选择天气照片",
+      "prompt": "选C雾照片或R彩虹照片，只请求资料。",
+      "requiresWordIds": ["word-fog", "word-photo", "word-please", "word-rainbow"],
+      "options": [
+        {
+          "id": "weather-events-choose-weather-fog",
+          "english": "The fog photo, please.",
+          "translation": "请给我C雾照片。",
+          "wordIds": ["word-fog", "word-photo", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“C雾照片”，后续沿用本次选择表达。",
+          "effects": { "weather": "fog" }
+        },
+        {
+          "id": "weather-events-choose-weather-rainbow",
+          "english": "The rainbow photo, please.",
+          "translation": "请给我R彩虹照片。",
+          "wordIds": ["word-rainbow", "word-photo", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“R彩虹照片”，后续沿用本次选择表达。",
+          "effects": { "weather": "rainbow" }
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-express",
+      "kind": "express",
+      "title": "沿用本次选择，完整表达",
+      "prompt": "只使用刚才选择的资料或计划。",
+      "requiresWordIds": ["word-fog", "word-photo", "word-like", "word-please", "word-rainbow"],
+      "speaker": "模拟资料台 Jo",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which weather photo would you like?",
+        "replyTranslation": "你想要哪张天气照片？"
+      },
+      "cases": [
+        {
+          "when": { "weather": "fog" },
+          "prompt": "本次选择：C雾照片。请用完整句表达。",
+          "line": "Which weather photo would you like?",
+          "lineTranslation": "你想要哪张天气照片？",
+          "options": [
+            {
+              "id": "weather-events-express-fog",
+              "english": "I'd like the fog photo, please.",
+              "translation": "我想要C雾照片，谢谢。",
+              "wordIds": ["word-fog", "word-photo", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了C雾照片。",
+              "accepted": [
+                "I'd like the fog photo, please.",
+                "Could I have the fog photo, please?",
+                "May I have the fog photo, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow" },
+          "prompt": "本次选择：R彩虹照片。请用完整句表达。",
+          "line": "Which weather photo would you like?",
+          "lineTranslation": "你想要哪张天气照片？",
+          "options": [
+            {
+              "id": "weather-events-express-rainbow",
+              "english": "I'd like the rainbow photo, please.",
+              "translation": "我想要R彩虹照片，谢谢。",
+              "wordIds": ["word-rainbow", "word-photo", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了R彩虹照片。",
+              "accepted": [
+                "I'd like the rainbow photo, please.",
+                "Could I have the rainbow photo, please?",
+                "May I have the rainbow photo, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-weather-events-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "weather": "fog" },
+          "prompt": "你按给定资料完整请求了C雾照片。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "weather-events-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "weather-events-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "rainbow" },
+          "prompt": "你按给定资料完整请求了R彩虹照片。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "weather-events-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "weather-events-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识风暴、雷声、闪电、雾、冰、热、阳光、阴凉和彩虹，区分当天照片与长期气候资料。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 180,
+    "theme": "travel"
+  }
+}

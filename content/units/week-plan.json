@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-week-plan",
+  "type": "teaching",
+  "title": "读一周标签，再按钟点和朋友散步",
+  "description": "在一张虚构的一周安排卡中辨认七天：周二与周四散步、周三乘车、周六与周日见朋友；另从周一09:00或周五16:00选择一次同行散步。再选提前十分钟或迟到十分钟的模拟到访卡，按明确的计划时刻判断early和late。",
+  "contextDefaults": { "day": null, "arrival": null },
+  "words": [
+    {
+      "id": "word-monday",
+      "english": "Monday",
+      "translation": "星期一",
+      "example": "I'll walk with my friend on Monday morning at nine. My walk with my friend is on Monday morning at nine. On Monday morning at nine, I'll walk with my friend.",
+      "exampleTranslation": "我会在星期一上午九点和朋友散步。 我和朋友的散步安排在星期一上午九点。 在星期一上午九点，我会和朋友散步。"
+    },
+    {
+      "id": "word-tuesday",
+      "english": "Tuesday",
+      "translation": "星期二",
+      "example": "Our walks are on Tuesday and Thursday.",
+      "exampleTranslation": "本周固定散步安排在星期二和星期四。"
+    },
+    {
+      "id": "word-wednesday",
+      "english": "Wednesday",
+      "translation": "星期三",
+      "example": "My friend takes the bus on Wednesday.",
+      "exampleTranslation": "朋友本周星期三乘公共汽车。"
+    },
+    {
+      "id": "word-thursday",
+      "english": "Thursday",
+      "translation": "星期四",
+      "example": "Our walks are on Tuesday and Thursday.",
+      "exampleTranslation": "本周固定散步安排在星期二和星期四。"
+    },
+    {
+      "id": "word-friday",
+      "english": "Friday",
+      "translation": "星期五",
+      "example": "I'll walk with my friend on Friday afternoon at four. My walk with my friend is on Friday afternoon at four. On Friday afternoon at four, I'll walk with my friend.",
+      "exampleTranslation": "我会在星期五下午四点和朋友散步。 我和朋友的散步安排在星期五下午四点。 在星期五下午四点，我会和朋友散步。"
+    },
+    {
+      "id": "word-saturday",
+      "english": "Saturday",
+      "translation": "星期六",
+      "example": "My friend is here on Saturday and Sunday.",
+      "exampleTranslation": "朋友本周星期六和星期日在这里。"
+    },
+    {
+      "id": "word-sunday",
+      "english": "Sunday",
+      "translation": "星期日",
+      "example": "My friend is here on Saturday and Sunday.",
+      "exampleTranslation": "朋友本周星期六和星期日在这里。"
+    },
+    {
+      "id": "word-day",
+      "english": "day",
+      "translation": "一天；白天",
+      "example": "Monday and Friday are two days of the week.",
+      "exampleTranslation": "星期一和星期五是一周中的两天。"
+    },
+    {
+      "id": "word-week",
+      "english": "week",
+      "translation": "周；星期",
+      "example": "Here is our plan for this week: walks on Tuesday and Thursday.",
+      "exampleTranslation": "这是本周的安排：星期二与星期四散步。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "My friend takes the bus on Wednesday. My friend is here on Saturday and Sunday.",
+      "exampleTranslation": "朋友星期三乘公共汽车。朋友星期六和星期日在这里。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "Our walks are on Tuesday and Thursday. We can also choose Monday or Friday for a walk.",
+      "exampleTranslation": "本周固定散步在星期二和星期四。还可以另选星期一或星期五散一次步。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "My friend takes the bus on Wednesday.",
+      "exampleTranslation": "朋友本周星期三乘公共汽车。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "My friend is here on Saturday and Sunday.",
+      "exampleTranslation": "朋友本周星期六和星期日在这里。"
+    },
+    {
+      "id": "word-nine",
+      "english": "nine",
+      "translation": "九",
+      "example": "Our Monday walk is at nine in the morning: 09:00.",
+      "exampleTranslation": "星期一的散步约在上午九点：09:00。"
+    },
+    {
+      "id": "word-four",
+      "english": "four",
+      "translation": "四",
+      "example": "Our Friday walk is at four in the afternoon: 16:00.",
+      "exampleTranslation": "星期五的散步约在下午四点：16:00。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "08:50 is ten minutes before 09:00. 09:10 is ten minutes after 09:00. 15:50 is ten minutes before 16:00. 16:10 is ten minutes after 16:00.",
+      "exampleTranslation": "08:50比09:00提前十分钟；09:10比09:00晚十分钟。15:50比16:00提前十分钟；16:10比16:00晚十分钟。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "Our arrival cards differ from the planned time by ten minutes.",
+      "exampleTranslation": "两张模拟到访卡分别比计划时刻早或晚十分钟。"
+    },
+    {
+      "id": "word-morning",
+      "english": "morning",
+      "translation": "早晨；上午",
+      "example": "Our Monday walk is at nine in the morning.",
+      "exampleTranslation": "星期一的散步约在上午九点。"
+    },
+    {
+      "id": "word-afternoon",
+      "english": "afternoon",
+      "translation": "下午",
+      "example": "Our Friday walk is at four in the afternoon.",
+      "exampleTranslation": "星期五的散步约在下午四点。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "Planned time: Monday 09:00, or Friday 16:00.",
+      "exampleTranslation": "可选计划时刻：星期一09:00，或星期五16:00。"
+    },
+    {
+      "id": "word-early",
+      "english": "early",
+      "translation": "早的；提前",
+      "example": "I'm ten minutes early. I'm here ten minutes before our walk. I've arrived ten minutes early.",
+      "exampleTranslation": "我提前十分钟到了。 我在散步开始前十分钟到这里了。 我提前十分钟到达了。"
+    },
+    {
+      "id": "word-late",
+      "english": "late",
+      "translation": "晚的；迟到",
+      "example": "I'm ten minutes late. I'm here ten minutes after the planned time. I've arrived ten minutes late.",
+      "exampleTranslation": "我迟到了十分钟。 我在计划时刻之后十分钟到这里了。 我迟了十分钟到达。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-week-plan-days",
+      "title": "七天各有明确的一周安排",
+      "wordIds": [
+        "word-monday",
+        "word-tuesday",
+        "word-wednesday",
+        "word-thursday",
+        "word-friday",
+        "word-saturday",
+        "word-sunday",
+        "word-day",
+        "word-week",
+        "word-friend",
+        "word-walk",
+        "word-bus",
+        "word-here"
+      ]
+    },
+    {
+      "id": "group-week-plan-clock",
+      "title": "约定钟点和十分钟的差值",
+      "wordIds": [
+        "word-nine",
+        "word-four",
+        "word-ten",
+        "word-minute",
+        "word-morning",
+        "word-afternoon",
+        "word-time"
+      ]
+    },
+    {
+      "id": "group-week-plan-arrival",
+      "title": "相对于约定时刻的提前和迟到",
+      "wordIds": ["word-early", "word-late"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "day",
+      "title": "本次另选的同行散步",
+      "values": { "monday": "星期一09:00", "friday": "星期五16:00" }
+    },
+    {
+      "key": "arrival",
+      "title": "本次模拟到访状态",
+      "values": { "early": "比约定提前十分钟", "late": "比约定迟到十分钟，朋友按本次资料等到你到达" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-week-plan-teach-days",
+      "kind": "teach",
+      "title": "先看本周七天各自的标签",
+      "prompt": "本次一周卡有固定安排：星期二和星期四散步，朋友星期三乘车，星期六和星期日在这里。另有一次可选同行散步，接下来选星期一或星期五。每个星期名保留英文首字母大写。",
+      "requiresWordIds": [],
+      "groupId": "group-week-plan-days"
+    },
+    {
+      "id": "unit-week-plan-order-fixed-walks",
+      "kind": "order",
+      "title": "拼出本周两天的固定散步安排",
+      "prompt": "按本周卡拼出星期二和星期四的固定散步安排，两个星期名都要保留。",
+      "requiresWordIds": ["word-walk", "word-tuesday", "word-thursday"],
+      "tokens": ["Our walks", "are", "on Tuesday", "and Thursday"],
+      "options": [
+        {
+          "id": "week-plan-fixed-walk-days",
+          "english": "Our walks are on Tuesday and Thursday.",
+          "translation": "本周固定散步安排在星期二和星期四。",
+          "wordIds": ["word-walk", "word-tuesday", "word-thursday"],
+          "acceptable": true,
+          "feedback": "你保留了这张周计划卡的两个真实安排日。",
+          "accepted": ["Our walks are on Tuesday and Thursday."]
+        }
+      ]
+    },
+    {
+      "id": "unit-week-plan-find-bus-day",
+      "kind": "recognize",
+      "title": "按朋友的乘车卡找到星期三",
+      "prompt": "朋友的本周乘车卡标着Wednesday，选出对应日期。",
+      "requiresWordIds": ["word-friend", "word-bus", "word-wednesday", "word-tuesday"],
+      "speaker": "模拟朋友",
+      "line": "I take the bus on Wednesday.",
+      "lineTranslation": "我星期三乘公共汽车。",
+      "options": [
+        {
+          "id": "week-plan-bus-wednesday",
+          "english": "Wednesday.",
+          "translation": "星期三。",
+          "wordIds": ["word-wednesday"],
+          "acceptable": true,
+          "feedback": "乘车卡给出的是星期三。"
+        },
+        {
+          "id": "week-plan-bus-tuesday",
+          "english": "Tuesday.",
+          "translation": "星期二。",
+          "wordIds": ["word-tuesday"],
+          "acceptable": false,
+          "feedback": "星期二在这张周计划中是固定散步日，乘车在星期三。"
+        }
+      ]
+    },
+    {
+      "id": "unit-week-plan-find-weekend-days",
+      "kind": "recognize",
+      "title": "找到朋友在这里的两个周末日",
+      "prompt": "本周朋友会在这里待星期六和星期日，选出这两个具体日期。",
+      "requiresWordIds": [
+        "word-friend",
+        "word-here",
+        "word-saturday",
+        "word-sunday",
+        "word-tuesday",
+        "word-thursday"
+      ],
+      "speaker": "模拟朋友",
+      "line": "I am here on Saturday and Sunday.",
+      "lineTranslation": "我星期六和星期日在这里。",
+      "options": [
+        {
+          "id": "week-plan-here-weekend",
+          "english": "Saturday and Sunday.",
+          "translation": "星期六和星期日。",
+          "wordIds": ["word-saturday", "word-sunday"],
+          "acceptable": true,
+          "feedback": "你读懂了本次两天的在访卡。"
+        },
+        {
+          "id": "week-plan-here-walk-days",
+          "english": "Tuesday and Thursday.",
+          "translation": "星期二和星期四。",
+          "wordIds": ["word-tuesday", "word-thursday"],
+          "acceptable": false,
+          "feedback": "这是本周固定散步日；朋友的在访卡给出星期六和星期日。"
+        }
+      ]
+    },
+    {
+      "id": "unit-week-plan-teach-clock",
+      "kind": "teach",
+      "title": "把星期和明确钟点合起来",
+      "prompt": "本次可另外选一次同行散步：星期一09:00（上午九点）或星期五16:00（下午四点）。两张到访卡都以该次约定为参照，早十分钟或晚十分钟。",
+      "requiresWordIds": [],
+      "groupId": "group-week-plan-clock"
+    },
+    {
+      "id": "unit-week-plan-choose-day",
+      "kind": "choice",
+      "title": "选择星期一上午或星期五下午",
+      "prompt": "模拟朋友这两个时段都有空，任选一次同行散步。它是本周另加的一次安排，不改动前面的固定周二与周四散步。",
+      "requiresWordIds": [
+        "word-monday",
+        "word-friday",
+        "word-nine",
+        "word-four",
+        "word-morning",
+        "word-afternoon",
+        "word-walk",
+        "word-friend"
+      ],
+      "options": [
+        {
+          "id": "week-plan-choose-monday",
+          "english": "Monday morning at nine.",
+          "translation": "星期一上午九点（09:00）。",
+          "wordIds": ["word-monday", "word-morning", "word-nine"],
+          "acceptable": true,
+          "feedback": "已记录本次同行散步约在星期一09:00。",
+          "effects": { "day": "monday" }
+        },
+        {
+          "id": "week-plan-choose-friday",
+          "english": "Friday afternoon at four.",
+          "translation": "星期五下午四点（16:00）。",
+          "wordIds": ["word-friday", "word-afternoon", "word-four"],
+          "acceptable": true,
+          "feedback": "已记录本次同行散步约在星期五16:00。",
+          "effects": { "day": "friday" }
+        }
+      ]
+    },
+    {
+      "id": "unit-week-plan-express-day",
+      "kind": "express",
+      "title": "说出本次约好的同行散步",
+      "prompt": "向模拟安排员说明你和朋友实际选中的散步日与固定钟点。",
+      "requiresWordIds": [
+        "word-monday",
+        "word-friday",
+        "word-nine",
+        "word-four",
+        "word-morning",
+        "word-afternoon",
+        "word-walk",
+        "word-friend"
+      ],
+      "speaker": "模拟安排员",
+      "line": "When is your walk with your friend?",
+      "lineTranslation": "你和朋友的散步在什么时候？",
+      "cases": [
+        {
+          "when": { "day": "monday" },
+          "prompt": "你选了星期一上午九点，完整说明这次和朋友的散步。",
+          "options": [
+            {
+              "id": "week-plan-say-monday",
+              "english": "I'll walk with my friend on Monday morning at nine.",
+              "translation": "我会在星期一上午九点和朋友散步。",
+              "wordIds": ["word-monday", "word-morning", "word-nine", "word-walk", "word-friend"],
+              "acceptable": true,
+              "feedback": "你说清了实际选择的星期一09:00。",
+              "accepted": [
+                "I'll walk with my friend on Monday morning at nine.",
+                "My walk with my friend is on Monday morning at nine.",
+                "On Monday morning at nine, I'll walk with my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "day": "friday" },
+          "prompt": "你选了星期五下午四点，完整说明这次和朋友的散步。",
+          "options": [
+            {
+              "id": "week-plan-say-friday",
+              "english": "I'll walk with my friend on Friday afternoon at four.",
+              "translation": "我会在星期五下午四点和朋友散步。",
+              "wordIds": ["word-friday", "word-afternoon", "word-four", "word-walk", "word-friend"],
+              "acceptable": true,
+              "feedback": "你说清了实际选择的星期五16:00。",
+              "accepted": [
+                "I'll walk with my friend on Friday afternoon at four.",
+                "My walk with my friend is on Friday afternoon at four.",
+                "On Friday afternoon at four, I'll walk with my friend."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-week-plan-teach-arrival",
+      "kind": "teach",
+      "title": "提前和迟到都要有参照钟点",
+      "prompt": "early与late在这里分别指比本次约定提前或迟到。选择迟到卡时，资料明确说模拟朋友会等到你到达；这是供练习的事实，不是建议迟到，也不是一般等候规则。",
+      "requiresWordIds": [],
+      "groupId": "group-week-plan-arrival"
+    },
+    {
+      "id": "unit-week-plan-choose-arrival",
+      "kind": "choice",
+      "title": "选择一张模拟到访卡",
+      "prompt": "任选提前十分钟或迟到十分钟的到访卡。后面的时间判断与表达沿用这张卡。",
+      "requiresWordIds": ["word-early", "word-late", "word-ten", "word-minute", "word-time"],
+      "cases": [
+        {
+          "when": { "day": "monday" },
+          "prompt": "星期一约定09:00，可选08:50提前到或09:10迟到。模拟朋友按本次资料等到迟到卡的时刻。",
+          "options": [
+            {
+              "id": "week-plan-arrival-monday-early",
+              "english": "08:50: ten minutes early.",
+              "translation": "比约定提前十分钟。",
+              "wordIds": ["word-early", "word-ten", "word-minute"],
+              "acceptable": true,
+              "feedback": "已记录本次模拟到访卡与相对时间。",
+              "effects": { "arrival": "early" }
+            },
+            {
+              "id": "week-plan-arrival-monday-late",
+              "english": "09:10: ten minutes late.",
+              "translation": "比约定迟到十分钟。",
+              "wordIds": ["word-late", "word-ten", "word-minute"],
+              "acceptable": true,
+              "feedback": "已记录本次模拟到访卡与相对时间。",
+              "effects": { "arrival": "late" }
+            }
+          ]
+        },
+        {
+          "when": { "day": "friday" },
+          "prompt": "星期五约定16:00，可选15:50提前到或16:10迟到。模拟朋友按本次资料等到迟到卡的时刻。",
+          "options": [
+            {
+              "id": "week-plan-arrival-friday-early",
+              "english": "15:50: ten minutes early.",
+              "translation": "比约定提前十分钟。",
+              "wordIds": ["word-early", "word-ten", "word-minute"],
+              "acceptable": true,
+              "feedback": "已记录本次模拟到访卡与相对时间。",
+              "effects": { "arrival": "early" }
+            },
+            {
+              "id": "week-plan-arrival-friday-late",
+              "english": "16:10: ten minutes late.",
+              "translation": "比约定迟到十分钟。",
+              "wordIds": ["word-late", "word-ten", "word-minute"],
+              "acceptable": true,
+              "feedback": "已记录本次模拟到访卡与相对时间。",
+              "effects": { "arrival": "late" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-week-plan-find-arrival",
+      "kind": "recognize",
+      "title": "按给定时钟判断提前还是迟到",
+      "prompt": "把你选的到访时刻与已选散步时刻对照。",
+      "requiresWordIds": ["word-early", "word-late", "word-ten", "word-minute", "word-time"],
+      "speaker": "模拟朋友",
+      "cases": [
+        {
+          "when": { "day": "monday", "arrival": "early" },
+          "prompt": "本次约定09:00，到访卡是08:50，选出正确的相对时间。",
+          "line": "Planned time: 09:00. Arrival: 08:50.",
+          "lineTranslation": "约定09:00，到访08:50。",
+          "options": [
+            {
+              "id": "week-plan-arrival-check-monday-early",
+              "english": "Ten minutes early.",
+              "translation": "比约定提前十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-early"],
+              "acceptable": true,
+              "feedback": "判断以已选约定时刻为参照。"
+            },
+            {
+              "id": "week-plan-arrival-check-wrong-monday-early",
+              "english": "Ten minutes late.",
+              "translation": "比约定迟到十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-late"],
+              "acceptable": false,
+              "feedback": "08:50早于09:00十分钟。"
+            }
+          ]
+        },
+        {
+          "when": { "day": "monday", "arrival": "late" },
+          "prompt": "本次约定09:00，到访卡是09:10，选出正确的相对时间。",
+          "line": "Planned time: 09:00. Arrival: 09:10.",
+          "lineTranslation": "约定09:00，到访09:10。",
+          "options": [
+            {
+              "id": "week-plan-arrival-check-monday-late",
+              "english": "Ten minutes late.",
+              "translation": "比约定迟到十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-late"],
+              "acceptable": true,
+              "feedback": "判断以已选约定时刻为参照。"
+            },
+            {
+              "id": "week-plan-arrival-check-wrong-monday-late",
+              "english": "Ten minutes early.",
+              "translation": "比约定提前十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-early"],
+              "acceptable": false,
+              "feedback": "09:10晚于09:00十分钟。"
+            }
+          ]
+        },
+        {
+          "when": { "day": "friday", "arrival": "early" },
+          "prompt": "本次约定16:00，到访卡是15:50，选出正确的相对时间。",
+          "line": "Planned time: 16:00. Arrival: 15:50.",
+          "lineTranslation": "约定16:00，到访15:50。",
+          "options": [
+            {
+              "id": "week-plan-arrival-check-friday-early",
+              "english": "Ten minutes early.",
+              "translation": "比约定提前十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-early"],
+              "acceptable": true,
+              "feedback": "判断以已选约定时刻为参照。"
+            },
+            {
+              "id": "week-plan-arrival-check-wrong-friday-early",
+              "english": "Ten minutes late.",
+              "translation": "比约定迟到十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-late"],
+              "acceptable": false,
+              "feedback": "15:50早于16:00十分钟。"
+            }
+          ]
+        },
+        {
+          "when": { "day": "friday", "arrival": "late" },
+          "prompt": "本次约定16:00，到访卡是16:10，选出正确的相对时间。",
+          "line": "Planned time: 16:00. Arrival: 16:10.",
+          "lineTranslation": "约定16:00，到访16:10。",
+          "options": [
+            {
+              "id": "week-plan-arrival-check-friday-late",
+              "english": "Ten minutes late.",
+              "translation": "比约定迟到十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-late"],
+              "acceptable": true,
+              "feedback": "判断以已选约定时刻为参照。"
+            },
+            {
+              "id": "week-plan-arrival-check-wrong-friday-late",
+              "english": "Ten minutes early.",
+              "translation": "比约定提前十分钟。",
+              "wordIds": ["word-ten", "word-minute", "word-early"],
+              "acceptable": false,
+              "feedback": "16:10晚于16:00十分钟。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-week-plan-express-arrival",
+      "kind": "express",
+      "title": "自己说明实际到访状态",
+      "prompt": "向模拟朋友说明你选的提前或迟到卡。",
+      "requiresWordIds": ["word-early", "word-late", "word-ten", "word-minute", "word-time", "word-walk"],
+      "speaker": "模拟朋友",
+      "line": "Are you early or late for our walk?",
+      "lineTranslation": "你比散步约定提前到了，还是迟到了？",
+      "cases": [
+        {
+          "when": { "arrival": "early" },
+          "prompt": "你的卡比已选约定提前十分钟，按这个关系说明到达状态。",
+          "options": [
+            {
+              "id": "week-plan-say-arrival-early",
+              "english": "I'm ten minutes early.",
+              "translation": "我提前十分钟到了。",
+              "wordIds": ["word-early", "word-ten", "word-minute"],
+              "acceptable": true,
+              "feedback": "你说明了相对于本次约定的真实到访状态。",
+              "accepted": [
+                "I'm ten minutes early.",
+                "I'm here ten minutes before our walk.",
+                "I've arrived ten minutes early."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "arrival": "late" },
+          "prompt": "你的卡比已选约定迟到十分钟，按这个关系说明到达状态。",
+          "options": [
+            {
+              "id": "week-plan-say-arrival-late",
+              "english": "I'm ten minutes late.",
+              "translation": "我迟到了十分钟。",
+              "wordIds": ["word-late", "word-ten", "word-minute"],
+              "acceptable": true,
+              "feedback": "你说明了相对于本次约定的真实到访状态。",
+              "accepted": [
+                "I'm ten minutes late.",
+                "I'm here ten minutes after the planned time.",
+                "I've arrived ten minutes late."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "What does early mean here?",
+        "translation": "这里early是什么意思？",
+        "reply": "It means before our planned time.",
+        "replyTranslation": "这里指比我们的约定时刻提前。"
+      }
+    },
+    {
+      "id": "unit-week-plan-review",
+      "kind": "review",
+      "title": "回顾星期和实际到访卡",
+      "prompt": "回顾这次另选的散步安排与到访状态。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "day": "monday", "arrival": "early" },
+          "prompt": "你保留了本周的周二与周四散步、周三乘车及周六与周日在访标签；另选同行散步是星期一09:00。本次到访卡为08:50，提前十分钟。你想回看词句，还是换一种安排再试？",
+          "line": "Monday 09:00; ten minutes early.",
+          "lineTranslation": "星期一09:00；提前十分钟。",
+          "options": [
+            {
+              "id": "week-plan-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "week-plan-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": { "day": "monday", "arrival": "late" },
+          "prompt": "你保留了本周的周二与周四散步、周三乘车及周六与周日在访标签；另选同行散步是星期一09:00。本次到访卡为09:10，迟到十分钟，朋友按本次资料等到你到达。你想回看词句，还是换一种安排再试？",
+          "line": "Monday 09:00; ten minutes late.",
+          "lineTranslation": "星期一09:00；迟到十分钟。",
+          "options": [
+            {
+              "id": "week-plan-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "week-plan-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": { "day": "friday", "arrival": "early" },
+          "prompt": "你保留了本周的周二与周四散步、周三乘车及周六与周日在访标签；另选同行散步是星期五16:00。本次到访卡为15:50，提前十分钟。你想回看词句，还是换一种安排再试？",
+          "line": "Friday 16:00; ten minutes early.",
+          "lineTranslation": "星期五16:00；提前十分钟。",
+          "options": [
+            {
+              "id": "week-plan-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "week-plan-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": { "day": "friday", "arrival": "late" },
+          "prompt": "你保留了本周的周二与周四散步、周三乘车及周六与周日在访标签；另选同行散步是星期五16:00。本次到访卡为16:10，迟到十分钟，朋友按本次资料等到你到达。你想回看词句，还是换一种安排再试？",
+          "line": "Friday 16:00; ten minutes late.",
+          "lineTranslation": "星期五16:00；迟到十分钟。",
+          "options": [
+            {
+              "id": "week-plan-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "week-plan-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读一周标签，再按钟点和朋友散步",
+    "icon": "book",
+    "minutes": 13,
+    "order": 29,
+    "theme": "time"
+  }
+}

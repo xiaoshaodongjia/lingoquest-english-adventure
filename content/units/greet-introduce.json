@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-greet-introduce",
+  "type": "teaching",
+  "title": "问候、介绍和新朋友",
+  "description": "先分两组认识十二个登记词，区分问候与来处，选择虚构角色名牌，再把自我介绍换成介绍朋友。",
+  "contextDefaults": {
+    "role": null
+  },
+  "words": [
+    {
+      "id": "word-hello",
+      "english": "hello",
+      "translation": "你好",
+      "example": "Hello! My name is Sam.",
+      "exampleTranslation": "你好！我叫 Sam。"
+    },
+    {
+      "id": "word-hi",
+      "english": "hi",
+      "translation": "嗨；你好",
+      "example": "Hi! Nice to meet you.",
+      "exampleTranslation": "嗨！很高兴认识你。"
+    },
+    {
+      "id": "word-goodbye",
+      "english": "goodbye",
+      "translation": "再见",
+      "example": "Goodbye! See you tomorrow.",
+      "exampleTranslation": "再见！明天见。"
+    },
+    {
+      "id": "word-morning",
+      "english": "morning",
+      "translation": "早晨；上午",
+      "example": "Good morning!",
+      "exampleTranslation": "早上好！"
+    },
+    {
+      "id": "word-afternoon",
+      "english": "afternoon",
+      "translation": "下午",
+      "example": "Good afternoon!",
+      "exampleTranslation": "下午好！"
+    },
+    {
+      "id": "word-evening",
+      "english": "evening",
+      "translation": "傍晚；晚上",
+      "example": "Good evening!",
+      "exampleTranslation": "晚上好！"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "My name is Sam.",
+      "exampleTranslation": "我叫 Sam。"
+    },
+    {
+      "id": "word-from",
+      "english": "from",
+      "translation": "来自；从",
+      "example": "I am from China.",
+      "exampleTranslation": "我来自中国。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "This is my friend, Alex.",
+      "exampleTranslation": "这是我的朋友 Alex。"
+    },
+    {
+      "id": "word-meet",
+      "english": "meet",
+      "translation": "遇见；认识",
+      "example": "Nice to meet you.",
+      "exampleTranslation": "很高兴认识你。"
+    },
+    {
+      "id": "word-nice",
+      "english": "nice",
+      "translation": "好的；令人愉快的",
+      "example": "Nice to meet you.",
+      "exampleTranslation": "很高兴认识你。"
+    },
+    {
+      "id": "word-welcome",
+      "english": "welcome",
+      "translation": "欢迎",
+      "example": "Welcome to our hotel.",
+      "exampleTranslation": "欢迎来到我们的酒店。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-greet-times",
+      "title": "见面和道别的问候",
+      "wordIds": ["word-hello", "word-hi", "word-goodbye", "word-morning", "word-afternoon", "word-evening"]
+    },
+    {
+      "id": "group-greet-people",
+      "title": "名字、来处和伙伴",
+      "wordIds": ["word-name", "word-from", "word-friend", "word-meet", "word-nice", "word-welcome"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "role",
+      "title": "本次虚构角色名牌",
+      "values": {
+        "sam": "Sam，同行朋友为 Alex",
+        "alex": "Alex，同行朋友为 Sam"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-greet-introduce-teach-greetings",
+      "kind": "teach",
+      "title": "先认识问候和时间",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-greet-times"
+    },
+    {
+      "id": "unit-greet-introduce-greeting",
+      "kind": "recognize",
+      "title": "上午见面，选一句问候",
+      "prompt": "上午来到活动大厅。选一句适合此时见面的自然问候。",
+      "requiresWordIds": ["word-hello", "word-hi", "word-morning", "word-afternoon", "word-goodbye"],
+      "speaker": "向导米娜",
+      "line": "Good morning!",
+      "lineTranslation": "早上好！",
+      "options": [
+        {
+          "id": "greet-morning",
+          "english": "Good morning!",
+          "translation": "早上好！",
+          "wordIds": ["word-morning"],
+          "acceptable": true,
+          "feedback": "你用上午的问候接住了见面。"
+        },
+        {
+          "id": "greet-hello",
+          "english": "Hello!",
+          "translation": "你好！",
+          "wordIds": ["word-hello"],
+          "acceptable": true,
+          "feedback": "Hello 在这里也是自然的见面问候。"
+        },
+        {
+          "id": "greet-hi",
+          "english": "Hi!",
+          "translation": "嗨！",
+          "wordIds": ["word-hi"],
+          "acceptable": true,
+          "feedback": "Hi 在这里也是自然的见面问候。"
+        },
+        {
+          "id": "greet-afternoon",
+          "english": "Good afternoon!",
+          "translation": "下午好！",
+          "wordIds": ["word-afternoon"],
+          "acceptable": false,
+          "feedback": "现在是上午；Good afternoon 用在下午。"
+        },
+        {
+          "id": "greet-goodbye",
+          "english": "Goodbye!",
+          "translation": "再见！",
+          "wordIds": ["word-goodbye"],
+          "acceptable": false,
+          "feedback": "Goodbye 用在道别；这次刚见面。"
+        }
+      ]
+    },
+    {
+      "id": "unit-greet-introduce-teach-people",
+      "kind": "teach",
+      "title": "再认识名字和伙伴词句",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-greet-people"
+    },
+    {
+      "id": "unit-greet-introduce-from",
+      "kind": "recognize",
+      "title": "区分名字与来处",
+      "prompt": "这次扮演一位来自中国的虚构旅客。伙伴问来自哪里，选择说明来处的那句。China 在这个情境里是“中国”。",
+      "requiresWordIds": ["word-from", "word-name", "word-welcome"],
+      "speaker": "伙伴诺拉",
+      "line": "Where are you from?",
+      "lineTranslation": "你来自哪里？",
+      "options": [
+        {
+          "id": "greet-from-china",
+          "english": "I am from China.",
+          "translation": "我来自中国。",
+          "wordIds": ["word-from"],
+          "acceptable": true,
+          "feedback": "from 在这里说明来自哪里。"
+        },
+        {
+          "id": "greet-name-sam",
+          "english": "My name is Sam.",
+          "translation": "我叫 Sam。",
+          "wordIds": ["word-name"],
+          "acceptable": false,
+          "feedback": "这句说明名字；对方此时问的是来自哪里。"
+        },
+        {
+          "id": "greet-welcome",
+          "english": "Welcome!",
+          "translation": "欢迎！",
+          "wordIds": ["word-welcome"],
+          "acceptable": false,
+          "feedback": "这句欢迎别人，还没有说明你的来处。"
+        }
+      ]
+    },
+    {
+      "id": "unit-greet-introduce-order",
+      "kind": "order",
+      "title": "拼出认识新朋友的一句",
+      "prompt": "用三个词块说“很高兴认识你”。",
+      "requiresWordIds": ["word-nice", "word-meet"],
+      "tokens": ["you", "Nice to", "meet"],
+      "options": [
+        {
+          "id": "greet-order-meet",
+          "english": "Nice to meet you.",
+          "translation": "很高兴认识你。",
+          "wordIds": ["word-nice", "word-meet"],
+          "acceptable": true,
+          "feedback": "你拼出了见面时可以用的一句。",
+          "accepted": ["Nice to meet you.", "It's nice to meet you.", "It's very nice to meet you."]
+        }
+      ],
+      "pitfall": "meet 在这句里表示认识或见到对方。Nice to meet you 是见面表达，不是道别。"
+    },
+    {
+      "id": "unit-greet-introduce-role",
+      "kind": "choice",
+      "title": "选一张虚构角色名牌",
+      "prompt": "本次用虚构名牌参加活动。选 Sam 或 Alex，都可以；不用填写真实姓名。",
+      "requiresWordIds": ["word-name"],
+      "speaker": "向导米娜",
+      "line": "Choose a name for this activity: Sam or Alex.",
+      "lineTranslation": "为这次活动选一个名字：Sam 或 Alex。",
+      "options": [
+        {
+          "id": "greet-role-sam",
+          "english": "My name is Sam.",
+          "translation": "这次我叫 Sam。",
+          "wordIds": ["word-name"],
+          "acceptable": true,
+          "feedback": "你这次选择了 Sam 名牌，诺拉会按这个名字欢迎你。",
+          "effects": {
+            "role": "sam"
+          }
+        },
+        {
+          "id": "greet-role-alex",
+          "english": "My name is Alex.",
+          "translation": "这次我叫 Alex。",
+          "wordIds": ["word-name"],
+          "acceptable": true,
+          "feedback": "你这次选择了 Alex 名牌，诺拉会按这个名字欢迎你。",
+          "effects": {
+            "role": "alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-greet-introduce-express",
+      "kind": "express",
+      "title": "带着名牌介绍自己",
+      "prompt": "向诺拉介绍你刚选的角色名字，可以写一句，也可以先口述后对照。",
+      "requiresWordIds": ["word-hello", "word-hi", "word-name"],
+      "speaker": "伙伴诺拉",
+      "cases": [
+        {
+          "when": {
+            "role": "sam"
+          },
+          "prompt": "你的名牌是 Sam。打个招呼，向诺拉介绍自己。",
+          "line": "What is your name?",
+          "lineTranslation": "你叫什么名字？",
+          "options": [
+            {
+              "id": "greet-express-sam",
+              "english": "Hello! My name is Sam.",
+              "translation": "你好！我叫 Sam。",
+              "wordIds": ["word-hello", "word-name"],
+              "acceptable": true,
+              "feedback": "诺拉这次记住了你的角色名 Sam，并欢迎你加入活动。",
+              "accepted": [
+                "Hello! My name is Sam.",
+                "Hi! I'm Sam.",
+                "My name is Sam.",
+                "Hello, I am Sam.",
+                "Hi, my name is Sam."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "role": "alex"
+          },
+          "prompt": "你的名牌是 Alex。打个招呼，向诺拉介绍自己。",
+          "line": "What is your name?",
+          "lineTranslation": "你叫什么名字？",
+          "options": [
+            {
+              "id": "greet-express-alex",
+              "english": "Hello! My name is Alex.",
+              "translation": "你好！我叫 Alex。",
+              "wordIds": ["word-hello", "word-name"],
+              "acceptable": true,
+              "feedback": "诺拉这次记住了你的角色名 Alex，并欢迎你加入活动。",
+              "accepted": [
+                "Hello! My name is Alex.",
+                "Hi! I'm Alex.",
+                "My name is Alex.",
+                "Hello, I am Alex.",
+                "Hi, my name is Alex."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "My name is… 和 I am… 都能介绍名字。这里使用名牌上的虚构名字，不要求逐字复制示例。"
+    },
+    {
+      "id": "unit-greet-introduce-transfer",
+      "kind": "express",
+      "title": "换到读书角，介绍朋友",
+      "prompt": "来到读书角，介绍同行的朋友。你的角色名牌决定了这次同行的是谁。",
+      "requiresWordIds": ["word-friend", "word-name", "word-meet"],
+      "speaker": "读书角伙伴林林",
+      "cases": [
+        {
+          "when": {
+            "role": "sam"
+          },
+          "prompt": "这次你叫 Sam，同行的朋友叫 Alex。向林林介绍朋友 Alex。",
+          "line": "Who is your friend?",
+          "lineTranslation": "你的朋友是谁？",
+          "options": [
+            {
+              "id": "greet-transfer-sam",
+              "english": "This is my friend, Alex.",
+              "translation": "这是我的朋友 Alex。",
+              "wordIds": ["word-friend"],
+              "acceptable": true,
+              "feedback": "林林这次认识了你介绍的朋友 Alex。",
+              "accepted": [
+                "This is my friend, Alex.",
+                "My friend is Alex.",
+                "My friend's name is Alex.",
+                "Meet my friend, Alex."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "role": "alex"
+          },
+          "prompt": "这次你叫 Alex，同行的朋友叫 Sam。向林林介绍朋友 Sam。",
+          "line": "Who is your friend?",
+          "lineTranslation": "你的朋友是谁？",
+          "options": [
+            {
+              "id": "greet-transfer-alex",
+              "english": "This is my friend, Sam.",
+              "translation": "这是我的朋友 Sam。",
+              "wordIds": ["word-friend"],
+              "acceptable": true,
+              "feedback": "林林这次认识了你介绍的朋友 Sam。",
+              "accepted": [
+                "This is my friend, Sam.",
+                "My friend is Sam.",
+                "My friend's name is Sam.",
+                "Meet my friend, Sam."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-greet-introduce-review",
+      "kind": "review",
+      "title": "回顾这次用到的词句",
+      "prompt": "回顾上午问候、介绍来处、角色名牌和朋友介绍。选择你想做的下一步，不把这个选择当作掌握程度。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "greet-review-new",
+          "english": "想换个情境再试一句",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想在新情境里再用一次。"
+        },
+        {
+          "id": "greet-review-cards",
+          "english": "想先回看词句和示例",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想回看材料；完成页可以再完整练一次。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "选虚构名牌，打招呼并介绍自己和朋友。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 0,
+    "theme": "greetings"
+  }
+}

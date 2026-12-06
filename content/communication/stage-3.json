@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 3,
+  "tracks": [
+    {
+      "id": "communication-clinic",
+      "title": "就诊时描述咳嗽情况",
+      "context": "你咳嗽三天，夜间加重且没有发热，需要向医生说明并确认复诊条件。",
+      "groupTitle": "问诊与健康情况描述",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-clinic-day",
+      "turns": [
+        {
+          "id": "communication-clinic-turn-1",
+          "goal": "说明症状和持续时间",
+          "prompt": {
+            "speaker": "医生",
+            "english": "What brings you in today?",
+            "translation": "今天为什么来就诊？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "It is worse at night, but I have not had a fever.",
+              "translation": "夜间更严重，但我没有发热。",
+              "feedback": "这句是在说明夜间更严重且没有发热；本轮需要说明症状和持续时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I see: worse at night, with no fever. We will discuss follow-up later. First, please describe the cough and how long it has lasted.",
+                "translation": "明白：夜间更严重，没有发热。 稍后说明复诊。请先描述咳嗽和持续时间。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should contact the clinic if I get worse?",
+              "translation": "所以如果症状加重，我应该联系诊所吗？",
+              "feedback": "这句是在确认症状加重时联系诊所；本轮需要说明症状和持续时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, contact the clinic if your symptoms get worse. We will discuss follow-up later. First, please describe the cough and how long it has lasted.",
+                "translation": "对，症状加重时请联系诊所。 稍后说明复诊。请先描述咳嗽和持续时间。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I have had a cough for three days.",
+              "translation": "我已经咳嗽三天了。",
+              "feedback": "这句符合本轮目标：说明症状和持续时间。",
+              "response": {
+                "english": "Thank you. A cough for three days; I will ask a few more questions.",
+                "translation": "谢谢。咳嗽三天；我会再问几个问题。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-clinic-turn-2",
+          "goal": "说明夜间更严重且没有发热",
+          "prompt": {
+            "speaker": "医生",
+            "english": "Is the cough worse at any time, and have you had a fever?",
+            "translation": "什么时候咳嗽更严重？有没有发热？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "It is worse at night, but I have not had a fever.",
+              "translation": "夜间更严重，但我没有发热。",
+              "feedback": "这句符合本轮目标：说明夜间更严重且没有发热。",
+              "response": {
+                "english": "I see: worse at night, with no fever.",
+                "translation": "明白：夜间更严重，没有发热。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I have had a cough for three days.",
+              "translation": "我已经咳嗽三天了。",
+              "feedback": "这句是在说明症状和持续时间；本轮需要说明夜间更严重且没有发热。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thank you. A cough for three days; I will ask a few more questions. I have noted the three-day cough. Now I need to know about night-time symptoms and fever.",
+                "translation": "谢谢。咳嗽三天；我会再问几个问题。 我记下了咳嗽三天。现在需要了解夜间症状和发热情况。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should contact the clinic if I get worse?",
+              "translation": "所以如果症状加重，我应该联系诊所吗？",
+              "feedback": "这句是在确认症状加重时联系诊所；本轮需要说明夜间更严重且没有发热。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, contact the clinic if your symptoms get worse. I have noted the three-day cough. Now I need to know about night-time symptoms and fever.",
+                "translation": "对，症状加重时请联系诊所。 我记下了咳嗽三天。现在需要了解夜间症状和发热情况。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-clinic-turn-3",
+          "goal": "确认症状加重时联系诊所",
+          "prompt": {
+            "speaker": "医生",
+            "english": "Please contact the clinic if your symptoms get worse.",
+            "translation": "如果症状加重，请联系诊所。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I have had a cough for three days.",
+              "translation": "我已经咳嗽三天了。",
+              "feedback": "这句是在说明症状和持续时间；本轮需要确认症状加重时联系诊所。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thank you. A cough for three days; I will ask a few more questions. Your symptoms are recorded. The next step is to contact the clinic if they get worse.",
+                "translation": "谢谢。咳嗽三天；我会再问几个问题。 症状已记下。接下来如果加重，请联系诊所。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should contact the clinic if I get worse?",
+              "translation": "所以如果症状加重，我应该联系诊所吗？",
+              "feedback": "这句符合本轮目标：确认症状加重时联系诊所。",
+              "response": {
+                "english": "Yes, contact the clinic if your symptoms get worse.",
+                "translation": "对，症状加重时请联系诊所。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "It is worse at night, but I have not had a fever.",
+              "translation": "夜间更严重，但我没有发热。",
+              "feedback": "这句是在说明夜间更严重且没有发热；本轮需要确认症状加重时联系诊所。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I see: worse at night, with no fever. Your symptoms are recorded. The next step is to contact the clinic if they get worse.",
+                "translation": "明白：夜间更严重，没有发热。 症状已记下。接下来如果加重，请联系诊所。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-wellbeing",
+      "title": "查看饮料的营养标签",
+      "context": "你想选择添加糖较少的饮料，需要确认标注单位并比较两瓶产品。",
+      "groupTitle": "营养标签与身体感受",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-wellbeing-day",
+      "turns": [
+        {
+          "id": "communication-wellbeing-turn-1",
+          "goal": "询问标签的含糖量单位",
+          "prompt": {
+            "speaker": "店员",
+            "english": "Would you like help reading the nutrition label?",
+            "translation": "需要我帮助看营养标签吗？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is the sugar amount listed per serving or per bottle?",
+              "translation": "含糖量是按每份还是每瓶标注的？",
+              "feedback": "这句符合本轮目标：询问标签的含糖量单位。",
+              "response": {
+                "english": "This label lists the sugar amount per serving.",
+                "translation": "这个标签按每份标注含糖量。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How many servings are there in this bottle?",
+              "translation": "这瓶里有多少份？",
+              "feedback": "这句是在询问整瓶包含多少份；本轮需要询问标签的含糖量单位。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There are two servings in the bottle. We can compare the drinks next. First, this label gives sugar per serving.",
+                "translation": "这瓶有两份。 接下来可以比较饮料。先说明，这个标签标注每份的糖。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Does the other drink have less added sugar?",
+              "translation": "另一款饮料的添加糖更少吗？",
+              "feedback": "这句是在比较两瓶饮料的添加糖；本轮需要询问标签的含糖量单位。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes. The other drink has no added sugar. We can compare the drinks next. First, this label gives sugar per serving.",
+                "translation": "对。另一款饮料没有添加糖。 接下来可以比较饮料。先说明，这个标签标注每份的糖。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-wellbeing-turn-2",
+          "goal": "询问整瓶包含多少份",
+          "prompt": {
+            "speaker": "店员",
+            "english": "The sugar figure is per serving, not per bottle.",
+            "translation": "糖的数值按每份，而不是每瓶。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is the sugar amount listed per serving or per bottle?",
+              "translation": "含糖量是按每份还是每瓶标注的？",
+              "feedback": "这句是在询问标签的含糖量单位；本轮需要询问整瓶包含多少份。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "This label lists the sugar amount per serving. The per-serving figure is clear. To work out the whole bottle, note that it contains two servings.",
+                "translation": "这个标签按每份标注含糖量。 每份的数值已明确。要算整瓶，需要注意它有两份。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How many servings are there in this bottle?",
+              "translation": "这瓶里有多少份？",
+              "feedback": "这句符合本轮目标：询问整瓶包含多少份。",
+              "response": {
+                "english": "There are two servings in the bottle.",
+                "translation": "这瓶有两份。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Does the other drink have less added sugar?",
+              "translation": "另一款饮料的添加糖更少吗？",
+              "feedback": "这句是在比较两瓶饮料的添加糖；本轮需要询问整瓶包含多少份。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes. The other drink has no added sugar. The per-serving figure is clear. To work out the whole bottle, note that it contains two servings.",
+                "translation": "对。另一款饮料没有添加糖。 每份的数值已明确。要算整瓶，需要注意它有两份。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-wellbeing-turn-3",
+          "goal": "比较两瓶饮料的添加糖",
+          "prompt": {
+            "speaker": "店员",
+            "english": "This bottle has two servings. The other drink has no added sugar.",
+            "translation": "这瓶有两份。另一款饮料没有添加糖。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is the sugar amount listed per serving or per bottle?",
+              "translation": "含糖量是按每份还是每瓶标注的？",
+              "feedback": "这句是在询问标签的含糖量单位；本轮需要比较两瓶饮料的添加糖。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "This label lists the sugar amount per serving. We have checked servings. For added sugar, the other drink has none.",
+                "translation": "这个标签按每份标注含糖量。 我们已确认份数。说到添加糖，另一款没有添加糖。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How many servings are there in this bottle?",
+              "translation": "这瓶里有多少份？",
+              "feedback": "这句是在询问整瓶包含多少份；本轮需要比较两瓶饮料的添加糖。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There are two servings in the bottle. We have checked servings. For added sugar, the other drink has none.",
+                "translation": "这瓶有两份。 我们已确认份数。说到添加糖，另一款没有添加糖。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Does the other drink have less added sugar?",
+              "translation": "另一款饮料的添加糖更少吗？",
+              "feedback": "这句符合本轮目标：比较两瓶饮料的添加糖。",
+              "response": {
+                "english": "Yes. The other drink has no added sugar.",
+                "translation": "对。另一款饮料没有添加糖。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-food",
+      "title": "为汤挑选香草",
+      "context": "你想给蔬菜汤买新鲜香草，先确认适合的种类、替代品和加入时间。",
+      "groupTitle": "新食材与香草调味",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-food-day",
+      "turns": [
+        {
+          "id": "communication-food-turn-1",
+          "goal": "询问适合蔬菜汤的香草",
+          "prompt": {
+            "speaker": "摊主",
+            "english": "What are you cooking today?",
+            "translation": "今天要做什么？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What can I use instead of parsley?",
+              "translation": "我可以用什么代替欧芹？",
+              "feedback": "这句是在询问没有欧芹时的替代品；本轮需要询问适合蔬菜汤的香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Chives are another option for this soup. We can discuss alternatives and timing next. For the soup, I recommend fresh parsley.",
+                "translation": "这道汤也可以选用细香葱。 接下来可以说明替代品和时间。做汤我推荐新鲜欧芹。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which herb would you recommend for vegetable soup?",
+              "translation": "做蔬菜汤你推荐哪种香草？",
+              "feedback": "这句符合本轮目标：询问适合蔬菜汤的香草。",
+              "response": {
+                "english": "Fresh parsley works well in vegetable soup.",
+                "translation": "新鲜欧芹很适合蔬菜汤。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "When should I add the fresh herbs?",
+              "translation": "我应该什么时候加入新鲜香草？",
+              "feedback": "这句是在询问何时加入新鲜香草；本轮需要询问适合蔬菜汤的香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Add them near the end of cooking. We can discuss alternatives and timing next. For the soup, I recommend fresh parsley.",
+                "translation": "快煮好时再加入。 接下来可以说明替代品和时间。做汤我推荐新鲜欧芹。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-food-turn-2",
+          "goal": "询问没有欧芹时的替代品",
+          "prompt": {
+            "speaker": "摊主",
+            "english": "Parsley is a good choice, but we have only a little left.",
+            "translation": "欧芹是不错的选择，不过我们只剩一点了。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which herb would you recommend for vegetable soup?",
+              "translation": "做蔬菜汤你推荐哪种香草？",
+              "feedback": "这句是在询问适合蔬菜汤的香草；本轮需要询问没有欧芹时的替代品。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Fresh parsley works well in vegetable soup. We have discussed parsley. If you need an alternative, try chives.",
+                "translation": "新鲜欧芹很适合蔬菜汤。 我们已经说明欧芹。如果需要替代品，可以试试细香葱。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "When should I add the fresh herbs?",
+              "translation": "我应该什么时候加入新鲜香草？",
+              "feedback": "这句是在询问何时加入新鲜香草；本轮需要询问没有欧芹时的替代品。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Add them near the end of cooking. We have discussed parsley. If you need an alternative, try chives.",
+                "translation": "快煮好时再加入。 我们已经说明欧芹。如果需要替代品，可以试试细香葱。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What can I use instead of parsley?",
+              "translation": "我可以用什么代替欧芹？",
+              "feedback": "这句符合本轮目标：询问没有欧芹时的替代品。",
+              "response": {
+                "english": "Chives are another option for this soup.",
+                "translation": "这道汤也可以选用细香葱。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-food-turn-3",
+          "goal": "询问何时加入新鲜香草",
+          "prompt": {
+            "speaker": "摊主",
+            "english": "You can use parsley or chives. Both are fresh.",
+            "translation": "可以用欧芹或细香葱。两种都是新鲜的。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "When should I add the fresh herbs?",
+              "translation": "我应该什么时候加入新鲜香草？",
+              "feedback": "这句符合本轮目标：询问何时加入新鲜香草。",
+              "response": {
+                "english": "Add them near the end of cooking.",
+                "translation": "快煮好时再加入。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which herb would you recommend for vegetable soup?",
+              "translation": "做蔬菜汤你推荐哪种香草？",
+              "feedback": "这句是在询问适合蔬菜汤的香草；本轮需要询问何时加入新鲜香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Fresh parsley works well in vegetable soup. The herb choices are clear. Add the fresh herbs near the end of cooking.",
+                "translation": "新鲜欧芹很适合蔬菜汤。 香草种类已明确。新鲜香草在快煮好时加入。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What can I use instead of parsley?",
+              "translation": "我可以用什么代替欧芹？",
+              "feedback": "这句是在询问没有欧芹时的替代品；本轮需要询问何时加入新鲜香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Chives are another option for this soup. The herb choices are clear. Add the fresh herbs near the end of cooking.",
+                "translation": "这道汤也可以选用细香葱。 香草种类已明确。新鲜香草在快煮好时加入。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-cooking",
+      "title": "按步骤准备蔬菜",
+      "context": "你正在学习做蔬菜料理，需要确认切法、搅拌工具和火力。",
+      "groupTitle": "烹饪动作与厨房工具",
+      "stageNumber": 3,
+      "sourceUnitId": "unit-scenario-cooking-day",
+      "turns": [
+        {
+          "id": "communication-cooking-turn-1",
+          "goal": "询问胡萝卜应该如何切",
+          "prompt": {
+            "speaker": "烹饪老师",
+            "english": "Let us start with the carrots. What would you like to check?",
+            "translation": "我们从胡萝卜开始。你想确认什么？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which tool should I use to stir it?",
+              "translation": "应该用哪个工具搅拌？",
+              "feedback": "这句是在询问用什么工具搅拌；本轮需要询问胡萝卜应该如何切。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the wooden spoon beside the bowl. We will choose a tool and heat next. First, dice the carrots into small pieces.",
+                "translation": "用碗旁边的木勺。 接下来选择工具和火力。先把胡萝卜切成小丁。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should keep it on low heat?",
+              "translation": "所以我应该保持小火吗？",
+              "feedback": "这句是在确认用小火慢煮；本轮需要询问胡萝卜应该如何切。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, low heat will keep it simmering gently. We will choose a tool and heat next. First, dice the carrots into small pieces.",
+                "translation": "对，小火可以让它温和地慢煮。 接下来选择工具和火力。先把胡萝卜切成小丁。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I slice the carrots or dice them?",
+              "translation": "胡萝卜应该切片还是切丁？",
+              "feedback": "这句符合本轮目标：询问胡萝卜应该如何切。",
+              "response": { "english": "Dice them into small pieces.", "translation": "把它们切成小丁。" }
+            }
+          ]
+        },
+        {
+          "id": "communication-cooking-turn-2",
+          "goal": "询问用什么工具搅拌",
+          "prompt": {
+            "speaker": "烹饪老师",
+            "english": "The carrots are diced. Now we need to stir the mixture.",
+            "translation": "胡萝卜切好丁了。现在要搅拌混合物。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which tool should I use to stir it?",
+              "translation": "应该用哪个工具搅拌？",
+              "feedback": "这句符合本轮目标：询问用什么工具搅拌。",
+              "response": {
+                "english": "Use the wooden spoon beside the bowl.",
+                "translation": "用碗旁边的木勺。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Should I slice the carrots or dice them?",
+              "translation": "胡萝卜应该切片还是切丁？",
+              "feedback": "这句是在询问胡萝卜应该如何切；本轮需要询问用什么工具搅拌。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Dice them into small pieces. The carrots are ready. For stirring, use the wooden spoon beside the bowl.",
+                "translation": "把它们切成小丁。 胡萝卜准备好了。搅拌时用碗旁边的木勺。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should keep it on low heat?",
+              "translation": "所以我应该保持小火吗？",
+              "feedback": "这句是在确认用小火慢煮；本轮需要询问用什么工具搅拌。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, low heat will keep it simmering gently. The carrots are ready. For stirring, use the wooden spoon beside the bowl.",
+                "translation": "对，小火可以让它温和地慢煮。 胡萝卜准备好了。搅拌时用碗旁边的木勺。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-cooking-turn-3",
+          "goal": "确认用小火慢煮",
+          "prompt": {
+            "speaker": "烹饪老师",
+            "english": "Use the wooden spoon and let the mixture simmer on low heat.",
+            "translation": "用木勺，并让混合物在小火上慢煮。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Should I slice the carrots or dice them?",
+              "translation": "胡萝卜应该切片还是切丁？",
+              "feedback": "这句是在询问胡萝卜应该如何切；本轮需要确认用小火慢煮。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Dice them into small pieces. The cutting and spoon are sorted. Keep the mixture simmering on low heat.",
+                "translation": "把它们切成小丁。 切法和勺子都确认了。让混合物在小火上慢煮。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should keep it on low heat?",
+              "translation": "所以我应该保持小火吗？",
+              "feedback": "这句符合本轮目标：确认用小火慢煮。",
+              "response": {
+                "english": "Yes, low heat will keep it simmering gently.",
+                "translation": "对，小火可以让它温和地慢煮。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Which tool should I use to stir it?",
+              "translation": "应该用哪个工具搅拌？",
+              "feedback": "这句是在询问用什么工具搅拌；本轮需要确认用小火慢煮。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the wooden spoon beside the bowl. The cutting and spoon are sorted. Keep the mixture simmering on low heat.",
+                "translation": "用碗旁边的木勺。 切法和勺子都确认了。让混合物在小火上慢煮。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-quality-and-use",
+  "type": "teaching",
+  "title": "说品质和用途，再请求地图或指南",
+  "description": "读虚构公园与资料卡的品质和角色状态，选择有用地图或有帮助的纸质指南，再说明角色准备好或对路线有把握。",
+  "contextDefaults": { "material": null, "state": null },
+  "words": [
+    {
+      "id": "word-beautiful",
+      "english": "beautiful",
+      "translation": "美丽的；好看的",
+      "example": "The garden is beautiful.",
+      "exampleTranslation": "这张卡上的花园很美。"
+    },
+    {
+      "id": "word-ugly",
+      "english": "ugly",
+      "translation": "丑的；难看的",
+      "example": "This map is ugly.",
+      "exampleTranslation": "这张卡给地图的外观评价是难看。"
+    },
+    {
+      "id": "word-able",
+      "english": "able",
+      "translation": "能够；有能力的",
+      "example": "I am able to read this map.",
+      "exampleTranslation": "虚构角色能读这张地图。"
+    },
+    {
+      "id": "word-pretty",
+      "english": "pretty",
+      "translation": "漂亮的",
+      "example": "The garden is pretty.",
+      "exampleTranslation": "这张卡上的花园很漂亮。"
+    },
+    {
+      "id": "word-useful",
+      "english": "useful",
+      "translation": "有用的",
+      "example": "This map is useful. I would like a useful map, please. Could I have a useful map, please? Please give me a useful map.",
+      "exampleTranslation": "这张卡上的地图有用。 我想要一张有用地图，谢谢。 可以给我一张有用地图吗？ 请给我一张有用地图。"
+    },
+    {
+      "id": "word-helpful",
+      "english": "helpful",
+      "translation": "有帮助的",
+      "example": "This guide is helpful. I would like a helpful guide, please. Could I have a helpful guide, please? Please give me a helpful guide.",
+      "exampleTranslation": "这张卡上的纸质指南有帮助。 我想要一份有帮助的纸质指南，谢谢。 可以给我一份有帮助的纸质指南吗？ 请给我一份有帮助的纸质指南。"
+    },
+    {
+      "id": "word-ready",
+      "english": "ready",
+      "translation": "准备好的",
+      "example": "I am ready to leave. I am ready to go now. I am prepared to leave.",
+      "exampleTranslation": "虚构角色已经准备好出发。 我现在准备好出发。 我已准备好离开。"
+    },
+    {
+      "id": "word-sure",
+      "english": "sure",
+      "translation": "确定的；有把握的",
+      "example": "I am sure about the route. I feel sure about the route. I am confident about this route.",
+      "exampleTranslation": "虚构角色对卡上路线有把握。 我对路线感到有把握。 我对这条路线有信心。"
+    },
+    {
+      "id": "word-clear",
+      "english": "clear",
+      "translation": "清晰的；清楚的",
+      "example": "This map is clear.",
+      "exampleTranslation": "这张卡上的地图很清晰。"
+    },
+    {
+      "id": "word-possible",
+      "english": "possible",
+      "translation": "可能的；可行的",
+      "example": "It is possible to walk to the park today.",
+      "exampleTranslation": "按本次开放资料，今天步行去公园是可行的。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am able to read this map. The garden is pretty.",
+      "exampleTranslation": "角色能读这张地图，花园漂亮。"
+    },
+    {
+      "id": "word-be",
+      "english": "be",
+      "translation": "是；处于（am/is/are 等词形）",
+      "example": "The garden is beautiful. This map is ugly.",
+      "exampleTranslation": "花园很美；这张外观评价卡上的地图难看。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "The garden is beautiful. This map is ugly.",
+      "exampleTranslation": "花园很美；这张外观评价卡上的地图难看。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The garden is beautiful. This map is ugly.",
+      "exampleTranslation": "花园很美；这张外观评价卡上的地图难看。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The garden is beautiful. This map is ugly.",
+      "exampleTranslation": "花园很美；这张外观评价卡上的地图难看。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I am able to read this map. The garden is pretty.",
+      "exampleTranslation": "角色能读这张地图，花园漂亮。"
+    },
+    {
+      "id": "word-not",
+      "english": "not",
+      "translation": "不；没有（构成否定）",
+      "example": "This guide is not a map.",
+      "exampleTranslation": "这份纸质指南不是地图。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "This map is useful. This guide is helpful.",
+      "exampleTranslation": "这张用途卡的地图有用，纸质指南有帮助。"
+    },
+    {
+      "id": "word-leave",
+      "english": "leave",
+      "translation": "离开；出发",
+      "example": "I am ready to leave. I am sure about the route.",
+      "exampleTranslation": "两张状态卡分别写准备好出发、对路线有把握。"
+    },
+    {
+      "id": "word-about",
+      "english": "about",
+      "translation": "关于；大约",
+      "example": "I am ready to leave. I am sure about the route.",
+      "exampleTranslation": "两张状态卡分别写准备好出发、对路线有把握。"
+    },
+    {
+      "id": "word-the",
+      "english": "the",
+      "translation": "这；那（定冠词，指已明确的对象）",
+      "example": "The garden is beautiful. This map is ugly.",
+      "exampleTranslation": "花园很美；这张外观评价卡上的地图难看。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "I am sure about the route.",
+      "exampleTranslation": "角色对路线有把握。"
+    },
+    {
+      "id": "word-it",
+      "english": "it",
+      "translation": "它（主格与宾格同形；所有格 its）",
+      "example": "This map is clear. It is possible to walk to the park today.",
+      "exampleTranslation": "地图清晰，今天可以步行去公园。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "This map is clear. It is possible to walk to the park today.",
+      "exampleTranslation": "地图清晰，今天可以步行去公园。"
+    },
+    {
+      "id": "word-to",
+      "english": "to",
+      "translation": "到；向",
+      "example": "I am able to read this map. The garden is pretty.",
+      "exampleTranslation": "角色能读这张地图，花园漂亮。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "This map is clear. It is possible to walk to the park today.",
+      "exampleTranslation": "地图清晰，今天可以步行去公园。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "This map is clear. It is possible to walk to the park today.",
+      "exampleTranslation": "地图清晰，今天可以步行去公园。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I would like a useful map, please.",
+      "exampleTranslation": "我想要一张有用地图，谢谢。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Could I have a useful map, please?",
+      "exampleTranslation": "可以给我一张有用地图吗？"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "I would like a useful map, please.",
+      "exampleTranslation": "我想要一张有用地图，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "I would like a useful map, please.",
+      "exampleTranslation": "我想要一张有用地图，谢谢。"
+    },
+    {
+      "id": "word-give",
+      "english": "give",
+      "translation": "给；交给",
+      "example": "Please give me a useful map.",
+      "exampleTranslation": "请给我一张有用地图。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "quality-and-use-group-set-1",
+      "title": "先读本次虚构资料",
+      "wordIds": [
+        "word-beautiful",
+        "word-ugly",
+        "word-able",
+        "word-pretty",
+        "word-useful",
+        "word-helpful",
+        "word-ready",
+        "word-sure",
+        "word-clear",
+        "word-possible",
+        "word-i"
+      ]
+    },
+    {
+      "id": "quality-and-use-group-set-2",
+      "title": "继续看属性与完整词句",
+      "wordIds": [
+        "word-be",
+        "word-this",
+        "word-map",
+        "word-garden",
+        "word-read",
+        "word-not",
+        "word-guide",
+        "word-leave",
+        "word-about",
+        "word-the",
+        "word-route"
+      ]
+    },
+    {
+      "id": "quality-and-use-group-set-3",
+      "title": "先看完整表达，再准备请求",
+      "wordIds": [
+        "word-it",
+        "word-walk",
+        "word-to",
+        "word-park",
+        "word-today",
+        "word-like",
+        "word-have",
+        "word-a",
+        "word-please",
+        "word-give"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "material",
+      "title": "选择请求的资料",
+      "values": { "map": "有用地图", "guide": "有帮助的纸质指南" }
+    },
+    {
+      "key": "state",
+      "title": "选一张角色状态卡",
+      "values": { "ready": "准备好出发", "sure": "对路线有把握" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-quality-and-use-teach-set-1",
+      "kind": "teach",
+      "title": "先读本次虚构资料",
+      "prompt": "本课是互相独立的评价和角色卡：花园美丽而且漂亮，外观评价卡上的地图难看；角色能读地图。用途卡上的地图有用，纸质指南有帮助。状态卡分别写准备好出发或对路线有把握；地图清晰，公园今天开放且步行可行。",
+      "requiresWordIds": [],
+      "groupId": "quality-and-use-group-set-1"
+    },
+    {
+      "id": "unit-quality-and-use-teach-set-2",
+      "kind": "teach",
+      "title": "继续看属性与完整词句",
+      "prompt": "属性和事实直接写在本次资料卡上；按卡片练习，不推断其他人物或物品。",
+      "requiresWordIds": [],
+      "groupId": "quality-and-use-group-set-2"
+    },
+    {
+      "id": "unit-quality-and-use-teach-set-3",
+      "kind": "teach",
+      "title": "先看完整表达，再准备请求",
+      "prompt": "读完整请求与回答例句，后面保留自己的实际选择。",
+      "requiresWordIds": [],
+      "groupId": "quality-and-use-group-set-3"
+    },
+    {
+      "id": "unit-quality-and-use-recognize-1",
+      "kind": "recognize",
+      "title": "读第1张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": ["word-garden", "word-beautiful", "word-this", "word-map", "word-ugly", "word-be"],
+      "speaker": "情境卡",
+      "line": "The garden is beautiful. This map is ugly.",
+      "lineTranslation": "花园很美；这张外观评价卡上的地图难看。",
+      "options": [
+        {
+          "id": "quality-and-use-recognize-1-right",
+          "english": "The garden is beautiful. This map is ugly.",
+          "translation": "花园很美；这张外观评价卡上的地图难看。",
+          "wordIds": ["word-garden", "word-beautiful", "word-this", "word-map", "word-ugly", "word-be"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quality-and-use-recognize-1-other",
+          "english": "The garden is ugly.",
+          "translation": "花园难看。",
+          "wordIds": ["word-garden", "word-ugly", "word-be"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-recognize-2",
+      "kind": "recognize",
+      "title": "读第2张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-i",
+        "word-able",
+        "word-be",
+        "word-read",
+        "word-this",
+        "word-map",
+        "word-garden",
+        "word-pretty",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "I am able to read this map. The garden is pretty.",
+      "lineTranslation": "角色能读这张地图，花园漂亮。",
+      "options": [
+        {
+          "id": "quality-and-use-recognize-2-right",
+          "english": "I am able to read this map. The garden is pretty.",
+          "translation": "角色能读这张地图，花园漂亮。",
+          "wordIds": [
+            "word-i",
+            "word-able",
+            "word-be",
+            "word-read",
+            "word-this",
+            "word-map",
+            "word-garden",
+            "word-pretty"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quality-and-use-recognize-2-other",
+          "english": "I am not able to read this map.",
+          "translation": "角色不能读这张地图。",
+          "wordIds": ["word-i", "word-be", "word-not", "word-able", "word-read", "word-this", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-recognize-3",
+      "kind": "recognize",
+      "title": "读第3张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-this",
+        "word-map",
+        "word-useful",
+        "word-guide",
+        "word-helpful",
+        "word-be",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "This map is useful. This guide is helpful.",
+      "lineTranslation": "这张用途卡的地图有用，纸质指南有帮助。",
+      "options": [
+        {
+          "id": "quality-and-use-recognize-3-right",
+          "english": "This map is useful. This guide is helpful.",
+          "translation": "这张用途卡的地图有用，纸质指南有帮助。",
+          "wordIds": ["word-this", "word-map", "word-useful", "word-guide", "word-helpful", "word-be"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quality-and-use-recognize-3-other",
+          "english": "This guide is not helpful.",
+          "translation": "指南没有帮助。",
+          "wordIds": ["word-this", "word-guide", "word-not", "word-helpful", "word-be"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-recognize-4",
+      "kind": "recognize",
+      "title": "读第4张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-i",
+        "word-be",
+        "word-ready",
+        "word-leave",
+        "word-sure",
+        "word-about",
+        "word-the",
+        "word-route",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "I am ready to leave. I am sure about the route.",
+      "lineTranslation": "两张状态卡分别写准备好出发、对路线有把握。",
+      "options": [
+        {
+          "id": "quality-and-use-recognize-4-right",
+          "english": "I am ready to leave. I am sure about the route.",
+          "translation": "两张状态卡分别写准备好出发、对路线有把握。",
+          "wordIds": [
+            "word-i",
+            "word-be",
+            "word-ready",
+            "word-leave",
+            "word-sure",
+            "word-about",
+            "word-the",
+            "word-route"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quality-and-use-recognize-4-other",
+          "english": "I am not ready to leave.",
+          "translation": "角色没有准备好出发。",
+          "wordIds": ["word-i", "word-be", "word-not", "word-ready", "word-leave"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-recognize-5",
+      "kind": "recognize",
+      "title": "读第5张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-this",
+        "word-map",
+        "word-clear",
+        "word-be",
+        "word-it",
+        "word-possible",
+        "word-walk",
+        "word-to",
+        "word-park",
+        "word-today",
+        "word-not"
+      ],
+      "speaker": "情境卡",
+      "line": "This map is clear. It is possible to walk to the park today.",
+      "lineTranslation": "地图清晰，今天可以步行去公园。",
+      "options": [
+        {
+          "id": "quality-and-use-recognize-5-right",
+          "english": "This map is clear. It is possible to walk to the park today.",
+          "translation": "地图清晰，今天可以步行去公园。",
+          "wordIds": [
+            "word-this",
+            "word-map",
+            "word-clear",
+            "word-be",
+            "word-it",
+            "word-possible",
+            "word-walk",
+            "word-to",
+            "word-park",
+            "word-today"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quality-and-use-recognize-5-other",
+          "english": "This map is not clear.",
+          "translation": "地图不清楚。",
+          "wordIds": ["word-this", "word-map", "word-not", "word-clear", "word-be"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-order-map",
+      "kind": "order",
+      "title": "拼出地图请求",
+      "prompt": "按用途卡请求一张有用地图。",
+      "requiresWordIds": ["word-i", "word-like", "word-a", "word-useful", "word-map", "word-please"],
+      "speaker": "你",
+      "tokens": ["I", "would", "like", "a", "useful", "map,", "please."],
+      "options": [
+        {
+          "id": "quality-and-use-order-map-right",
+          "english": "I would like a useful map, please.",
+          "translation": "我想要一张有用地图，谢谢。",
+          "wordIds": ["word-i", "word-like", "word-a", "word-useful", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-choose-material",
+      "kind": "choice",
+      "title": "选择请求的资料",
+      "prompt": "两份资料都可先提出请求：有用地图或有帮助的纸质指南。",
+      "requiresWordIds": [
+        "word-i",
+        "word-like",
+        "word-a",
+        "word-useful",
+        "word-map",
+        "word-please",
+        "word-helpful",
+        "word-guide"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "quality-and-use-choose-material-map",
+          "english": "I would like a useful map, please.",
+          "translation": "我想要一张有用地图，谢谢。",
+          "wordIds": ["word-i", "word-like", "word-a", "word-useful", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了有用地图，后面会沿用这个选择。",
+          "effects": { "material": "map" }
+        },
+        {
+          "id": "quality-and-use-choose-material-guide",
+          "english": "I would like a helpful guide, please.",
+          "translation": "我想要一份有帮助的纸质指南，谢谢。",
+          "wordIds": ["word-i", "word-like", "word-a", "word-helpful", "word-guide", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了有帮助的纸质指南，后面会沿用这个选择。",
+          "effects": { "material": "guide" }
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-express-material",
+      "kind": "express",
+      "title": "沿用资料请求",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-like",
+        "word-a",
+        "word-useful",
+        "word-map",
+        "word-please",
+        "word-helpful",
+        "word-guide"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "material": "map" },
+          "options": [
+            {
+              "id": "quality-and-use-material-map",
+              "english": "I would like a useful map, please.",
+              "translation": "我想要一张有用地图，谢谢。",
+              "wordIds": ["word-i", "word-like", "word-a", "word-useful", "word-map", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I would like a useful map, please.",
+                "Could I have a useful map, please?",
+                "Please give me a useful map."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "guide" },
+          "options": [
+            {
+              "id": "quality-and-use-material-guide",
+              "english": "I would like a helpful guide, please.",
+              "translation": "我想要一份有帮助的纸质指南，谢谢。",
+              "wordIds": ["word-i", "word-like", "word-a", "word-helpful", "word-guide", "word-please"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I would like a helpful guide, please.",
+                "Could I have a helpful guide, please?",
+                "Please give me a helpful guide."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-choose-state",
+      "kind": "choice",
+      "title": "选一张角色状态卡",
+      "prompt": "两张卡独立给定：准备好出发，或对路线有把握。",
+      "requiresWordIds": [
+        "word-i",
+        "word-be",
+        "word-ready",
+        "word-leave",
+        "word-sure",
+        "word-about",
+        "word-the",
+        "word-route"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "quality-and-use-choose-state-ready",
+          "english": "I am ready to leave.",
+          "translation": "我已经准备好出发。",
+          "wordIds": ["word-i", "word-be", "word-ready", "word-leave"],
+          "acceptable": true,
+          "feedback": "你选择了准备好出发，后面会沿用这个选择。",
+          "effects": { "state": "ready" }
+        },
+        {
+          "id": "quality-and-use-choose-state-sure",
+          "english": "I am sure about the route.",
+          "translation": "我对路线有把握。",
+          "wordIds": ["word-i", "word-be", "word-sure", "word-about", "word-the", "word-route"],
+          "acceptable": true,
+          "feedback": "你选择了对路线有把握，后面会沿用这个选择。",
+          "effects": { "state": "sure" }
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-express-state",
+      "kind": "express",
+      "title": "按角色卡说状态",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-be",
+        "word-ready",
+        "word-leave",
+        "word-sure",
+        "word-about",
+        "word-the",
+        "word-route"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "state": "ready" },
+          "options": [
+            {
+              "id": "quality-and-use-state-ready",
+              "english": "I am ready to leave.",
+              "translation": "我已经准备好出发。",
+              "wordIds": ["word-i", "word-be", "word-ready", "word-leave"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I am ready to leave.", "I am ready to go now.", "I am prepared to leave."]
+            }
+          ]
+        },
+        {
+          "when": { "state": "sure" },
+          "options": [
+            {
+              "id": "quality-and-use-state-sure",
+              "english": "I am sure about the route.",
+              "translation": "我对路线有把握。",
+              "wordIds": ["word-i", "word-be", "word-sure", "word-about", "word-the", "word-route"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I am sure about the route.",
+                "I feel sure about the route.",
+                "I am confident about this route."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-quality-and-use-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "material": "map", "state": "ready" },
+          "prompt": "这次请求有用地图，并报告准备好出发。这里只记录给定角色状态与请求。",
+          "options": [
+            {
+              "id": "quality-and-use-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quality-and-use-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "map", "state": "sure" },
+          "prompt": "这次请求有用地图，并报告对路线有把握。这里只记录给定角色状态与请求。",
+          "options": [
+            {
+              "id": "quality-and-use-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quality-and-use-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "guide", "state": "ready" },
+          "prompt": "这次请求有帮助的纸质指南，并报告准备好出发。这里只记录给定角色状态与请求。",
+          "options": [
+            {
+              "id": "quality-and-use-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quality-and-use-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "guide", "state": "sure" },
+          "prompt": "这次请求有帮助的纸质指南，并报告对路线有把握。这里只记录给定角色状态与请求。",
+          "options": [
+            {
+              "id": "quality-and-use-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quality-and-use-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读虚构公园与资料卡的品质和角色状态，选择有用地图或有帮助的纸质指南，再说明角色准备好或对路线有把握。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 160,
+    "theme": "description"
+  }
+}

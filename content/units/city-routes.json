@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-city-routes",
+  "type": "teaching",
+  "title": "读给定路线、距离、票价和换乘",
+  "description": "用虚构路线卡读方向、十米与一公里、两元票价和换乘衔接，再请求直达或换乘路线的时刻表；所有数值直接给定。",
+  "contextDefaults": {
+    "route": null
+  },
+  "words": [
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "Route one goes in the direction of the museum, not the airport. The distance on route two is one kilometer. The timetable lists a direct route. It has no transfer. The direct route, please. The route with a transfer, please. Can I have the timetable for the direct route, please? Can I have the timetable for the route with a transfer, please?",
+      "exampleTranslation": "一号路线朝博物馆方向行驶，不是机场方向。 二号路线的距离是一公里。 时刻表列出一条直达路线，这条路线没有换乘。 请给我直达路线。 请给我需要一次换乘的路线。 可以请你给我直达路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？"
+    },
+    {
+      "id": "word-direction",
+      "english": "direction",
+      "translation": "方向",
+      "example": "Route one goes in the direction of the museum, not the airport.",
+      "exampleTranslation": "一号路线朝博物馆方向行驶，不是机场方向。"
+    },
+    {
+      "id": "word-distance",
+      "english": "distance",
+      "translation": "距离",
+      "example": "The distance is ten meters. The distance on route two is one kilometer.",
+      "exampleTranslation": "距离是十米。 二号路线的距离是一公里。"
+    },
+    {
+      "id": "word-meter",
+      "english": "meter",
+      "translation": "米",
+      "example": "The distance is ten meters.",
+      "exampleTranslation": "距离是十米。"
+    },
+    {
+      "id": "word-kilometer",
+      "english": "kilometer",
+      "translation": "千米；公里",
+      "example": "The distance on route two is one kilometer.",
+      "exampleTranslation": "二号路线的距离是一公里。"
+    },
+    {
+      "id": "word-fare",
+      "english": "fare",
+      "translation": "票价；车费",
+      "example": "The fare is two yuan.",
+      "exampleTranslation": "票价是两元。"
+    },
+    {
+      "id": "word-transfer",
+      "english": "transfer",
+      "translation": "换乘",
+      "example": "A transfer gives you a connection to the tram. The timetable lists a direct route. It has no transfer. The route with a transfer, please. Can I have the timetable for the route with a transfer, please? Could I have the timetable for the route with a transfer, please? I'd like the timetable for the route with a transfer, please. May I have the timetable for the route with a transfer, please?",
+      "exampleTranslation": "一次换乘让你接上有轨电车。 时刻表列出一条直达路线，这条路线没有换乘。 请给我需要一次换乘的路线。 可以请你给我需要一次换乘的路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？"
+    },
+    {
+      "id": "word-connection",
+      "english": "connection",
+      "translation": "衔接；接续交通",
+      "example": "A transfer gives you a connection to the tram.",
+      "exampleTranslation": "一次换乘让你接上有轨电车。"
+    },
+    {
+      "id": "word-timetable",
+      "english": "timetable",
+      "translation": "时刻表",
+      "example": "The timetable lists a direct route. It has no transfer. Can I have the timetable for the direct route, please? Can I have the timetable for the route with a transfer, please?",
+      "exampleTranslation": "时刻表列出一条直达路线，这条路线没有换乘。 可以请你给我直达路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？"
+    },
+    {
+      "id": "word-direct",
+      "english": "direct",
+      "translation": "直达的",
+      "example": "The timetable lists a direct route. It has no transfer. The direct route, please. Can I have the timetable for the direct route, please? Could I have the timetable for the direct route, please? I'd like the timetable for the direct route, please. May I have the timetable for the direct route, please?",
+      "exampleTranslation": "时刻表列出一条直达路线，这条路线没有换乘。 请给我直达路线。 可以请你给我直达路线的时刻表吗？ 可以请你给我直达路线的时刻表吗？ 可以请你给我直达路线的时刻表吗？ 可以请你给我直达路线的时刻表吗？"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "Route one goes in the direction of the museum, not the airport. The distance on route two is one kilometer.",
+      "exampleTranslation": "一号路线朝博物馆方向行驶，不是机场方向。 二号路线的距离是一公里。"
+    },
+    {
+      "id": "word-go",
+      "english": "go",
+      "translation": "去；前往",
+      "example": "Route one goes in the direction of the museum, not the airport.",
+      "exampleTranslation": "一号路线朝博物馆方向行驶，不是机场方向。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "Route one goes in the direction of the museum, not the airport.",
+      "exampleTranslation": "一号路线朝博物馆方向行驶，不是机场方向。"
+    },
+    {
+      "id": "word-airport",
+      "english": "airport",
+      "translation": "机场",
+      "example": "Route one goes in the direction of the museum, not the airport.",
+      "exampleTranslation": "一号路线朝博物馆方向行驶，不是机场方向。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "The distance is ten meters.",
+      "exampleTranslation": "距离是十米。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "The distance on route two is one kilometer. The fare is two yuan.",
+      "exampleTranslation": "二号路线的距离是一公里。 票价是两元。"
+    },
+    {
+      "id": "word-tram",
+      "english": "tram",
+      "translation": "有轨电车",
+      "example": "A transfer gives you a connection to the tram.",
+      "exampleTranslation": "一次换乘让你接上有轨电车。"
+    },
+    {
+      "id": "word-no",
+      "english": "no",
+      "translation": "不；不要",
+      "example": "The timetable lists a direct route. It has no transfer.",
+      "exampleTranslation": "时刻表列出一条直达路线，这条路线没有换乘。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The direct route, please. The route with a transfer, please. Can I have the timetable for the direct route, please? Can I have the timetable for the route with a transfer, please?",
+      "exampleTranslation": "请给我直达路线。 请给我需要一次换乘的路线。 可以请你给我直达路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have the timetable for the direct route, please? Can I have the timetable for the route with a transfer, please?",
+      "exampleTranslation": "可以请你给我直达路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have the timetable for the direct route, please? Can I have the timetable for the route with a transfer, please?",
+      "exampleTranslation": "可以请你给我直达路线的时刻表吗？ 可以请你给我需要一次换乘的路线的时刻表吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-city-routes-1",
+      "title": "路线、方向与距离",
+      "wordIds": [
+        "word-route",
+        "word-direction",
+        "word-distance",
+        "word-meter",
+        "word-kilometer",
+        "word-fare",
+        "word-transfer"
+      ]
+    },
+    {
+      "id": "group-city-routes-2",
+      "title": "票价、换乘与衔接",
+      "wordIds": [
+        "word-connection",
+        "word-timetable",
+        "word-direct",
+        "word-one",
+        "word-go",
+        "word-museum",
+        "word-airport"
+      ]
+    },
+    {
+      "id": "group-city-routes-3",
+      "title": "时刻表与路线请求",
+      "wordIds": ["word-ten", "word-two", "word-tram", "word-no", "word-please", "word-can", "word-have"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "route",
+      "title": "本次请求的模拟路线时刻表",
+      "values": {
+        "direct": "直达路线时刻表",
+        "transfer": "有一次换乘的路线时刻表"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-city-routes-teach-1",
+      "kind": "teach",
+      "title": "路线、方向与距离",
+      "prompt": "路线卡A/B/C是明确区分的虚构资料；每个数值直接给定，先读完整句子。",
+      "requiresWordIds": [],
+      "groupId": "group-city-routes-1"
+    },
+    {
+      "id": "unit-city-routes-teach-2",
+      "kind": "teach",
+      "title": "票价、换乘与衔接",
+      "prompt": "meter/kilometer 先看基本单数；meters 是复数形式，不要求初学者换算。fare 是给定票价。",
+      "requiresWordIds": [],
+      "groupId": "group-city-routes-2"
+    },
+    {
+      "id": "unit-city-routes-teach-3",
+      "kind": "teach",
+      "title": "时刻表与路线请求",
+      "prompt": "直达与换乘两种时刻表的完整请求先提供，后面的回复按实际选择给卡。",
+      "requiresWordIds": [],
+      "groupId": "group-city-routes-3"
+    },
+    {
+      "id": "unit-city-routes-direction",
+      "kind": "recognize",
+      "title": "看路线朝哪个方向走",
+      "prompt": "路线卡A给定一号路线朝博物馆方向，另一条路线才去机场。",
+      "requiresWordIds": [
+        "word-route",
+        "word-one",
+        "word-go",
+        "word-direction",
+        "word-museum",
+        "word-airport"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "Route one goes in the direction of the museum.",
+      "lineTranslation": "一号路线朝博物馆的方向行驶。",
+      "options": [
+        {
+          "id": "city-routes-direction-match",
+          "english": "Route one goes in the direction of the museum, not the airport.",
+          "translation": "一号路线朝博物馆方向行驶，不是机场方向。",
+          "wordIds": ["word-route", "word-one", "word-go", "word-direction", "word-museum", "word-airport"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：一号路线朝博物馆方向行驶，不是机场方向。"
+        },
+        {
+          "id": "city-routes-direction-other",
+          "english": "Route one goes in the direction of the airport.",
+          "translation": "一号路线朝机场的方向行驶。",
+          "wordIds": ["word-route", "word-one", "word-go", "word-direction", "word-airport"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“一号路线朝博物馆方向行驶，不是机场方向。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-meters",
+      "kind": "recognize",
+      "title": "读十米距离卡",
+      "prompt": "路线卡B直接给出 Distance: ten meters。只读数值，不换算成公里。",
+      "requiresWordIds": ["word-distance", "word-ten", "word-meter", "word-kilometer"],
+      "speaker": "模拟资料卡",
+      "line": "The distance is ten meters.",
+      "lineTranslation": "距离是十米。",
+      "options": [
+        {
+          "id": "city-routes-meters-match",
+          "english": "The distance is ten meters.",
+          "translation": "距离是十米。",
+          "wordIds": ["word-distance", "word-ten", "word-meter"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：距离是十米。"
+        },
+        {
+          "id": "city-routes-meters-other",
+          "english": "The distance is ten kilometers.",
+          "translation": "距离是十公里。",
+          "wordIds": ["word-distance", "word-ten", "word-kilometer"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“距离是十米。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-kilometer",
+      "kind": "recognize",
+      "title": "读一公里路线卡",
+      "prompt": "独立路线卡C写着 Route two / one kilometer。它和上一张十米卡是不同路线。",
+      "requiresWordIds": [
+        "word-distance",
+        "word-route",
+        "word-two",
+        "word-one",
+        "word-kilometer",
+        "word-meter"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The distance on route two is one kilometer.",
+      "lineTranslation": "二号路线的距离是一公里。",
+      "options": [
+        {
+          "id": "city-routes-kilometer-match",
+          "english": "The distance on route two is one kilometer.",
+          "translation": "二号路线的距离是一公里。",
+          "wordIds": ["word-distance", "word-route", "word-two", "word-one", "word-kilometer"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：二号路线的距离是一公里。"
+        },
+        {
+          "id": "city-routes-kilometer-other",
+          "english": "The distance is one meter.",
+          "translation": "距离是一米。",
+          "wordIds": ["word-distance", "word-one", "word-meter"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“二号路线的距离是一公里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-fare",
+      "kind": "recognize",
+      "title": "读直接给定的两元票价",
+      "prompt": "演示票价卡明确写 Fare: two yuan。本题不要求算钱或推测真实城市票价。",
+      "requiresWordIds": ["word-fare", "word-two", "word-ten"],
+      "speaker": "模拟资料卡",
+      "line": "The fare is two yuan.",
+      "lineTranslation": "票价是两元。",
+      "options": [
+        {
+          "id": "city-routes-fare-match",
+          "english": "The fare is two yuan.",
+          "translation": "票价是两元。",
+          "wordIds": ["word-fare", "word-two"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：票价是两元。"
+        },
+        {
+          "id": "city-routes-fare-other",
+          "english": "The fare is ten yuan.",
+          "translation": "票价是十元。",
+          "wordIds": ["word-fare", "word-ten"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“票价是两元。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-connection",
+      "kind": "recognize",
+      "title": "读换乘与衔接",
+      "prompt": "卡D给定在同一个模拟站换乘后接上电车；transfer 是换乘，connection 是这次交通衔接。",
+      "requiresWordIds": [
+        "word-transfer",
+        "word-connection",
+        "word-tram",
+        "word-direct",
+        "word-route",
+        "word-no"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "A transfer gives you a connection to the tram.",
+      "lineTranslation": "一次换乘让你接上有轨电车。",
+      "options": [
+        {
+          "id": "city-routes-connection-match",
+          "english": "A transfer gives you a connection to the tram.",
+          "translation": "一次换乘让你接上有轨电车。",
+          "wordIds": ["word-transfer", "word-connection", "word-tram"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：一次换乘让你接上有轨电车。"
+        },
+        {
+          "id": "city-routes-connection-other",
+          "english": "The direct route has no transfer.",
+          "translation": "直达路线没有换乘。",
+          "wordIds": ["word-direct", "word-route", "word-no", "word-transfer"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“一次换乘让你接上有轨电车。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-timetable",
+      "kind": "recognize",
+      "title": "在时刻表上找直达路线",
+      "prompt": "卡E直接标明 Direct route。选这张时刻表的信息，而不是把换乘卡套进来。",
+      "requiresWordIds": ["word-timetable", "word-direct", "word-route", "word-no", "word-transfer"],
+      "speaker": "模拟资料卡",
+      "line": "The timetable lists a direct route.",
+      "lineTranslation": "时刻表列出一条直达路线。",
+      "options": [
+        {
+          "id": "city-routes-timetable-match",
+          "english": "The timetable lists a direct route. It has no transfer.",
+          "translation": "时刻表列出一条直达路线，这条路线没有换乘。",
+          "wordIds": ["word-timetable", "word-direct", "word-route", "word-no", "word-transfer"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：时刻表列出一条直达路线，这条路线没有换乘。"
+        },
+        {
+          "id": "city-routes-timetable-other",
+          "english": "The timetable lists a route with a transfer.",
+          "translation": "时刻表列出一条需要换乘的路线。",
+          "wordIds": ["word-timetable", "word-route", "word-transfer"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“时刻表列出一条直达路线，这条路线没有换乘。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-order-fare",
+      "kind": "order",
+      "title": "拼出给定的票价",
+      "prompt": "沿用刚才两元票价卡拼句，所有数值都直接给定。",
+      "requiresWordIds": ["word-fare", "word-two"],
+      "tokens": ["The fare", "is", "two yuan"],
+      "options": [
+        {
+          "id": "city-routes-order-fare-sentence",
+          "english": "The fare is two yuan.",
+          "translation": "票价是两元。",
+          "wordIds": ["word-fare", "word-two"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：票价是两元。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-choose-route",
+      "kind": "choice",
+      "title": "选一种路线时刻表",
+      "prompt": "帮助台明确有直达路线与一次换乘路线的演示时刻表。选择本次要看的卡，再自己请求。",
+      "requiresWordIds": ["word-direct", "word-route", "word-please", "word-transfer"],
+      "speaker": "路线帮助台接待员",
+      "line": "We have a direct route and a route with one transfer.",
+      "lineTranslation": "我们有一条直达路线和一条需要一次换乘的路线。",
+      "clarification": {
+        "english": "Does the direct route have a transfer?",
+        "translation": "直达路线需要换乘吗？",
+        "reply": "No. The direct route has no transfer.",
+        "replyTranslation": "不需要，直达路线没有换乘。"
+      },
+      "options": [
+        {
+          "id": "city-routes-choose-route-direct",
+          "english": "The direct route, please.",
+          "translation": "请给我直达路线。",
+          "wordIds": ["word-direct", "word-route", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“直达路线”，后续按这个真实选择表达。",
+          "effects": {
+            "route": "direct"
+          }
+        },
+        {
+          "id": "city-routes-choose-route-transfer",
+          "english": "The route with a transfer, please.",
+          "translation": "请给我需要一次换乘的路线。",
+          "wordIds": ["word-route", "word-transfer", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“换乘路线”，后续按这个真实选择表达。",
+          "effects": {
+            "route": "transfer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-express-timetable",
+      "kind": "express",
+      "title": "请求实际所选路线的时刻表",
+      "prompt": "请按刚才的实际路线选择请求时刻表。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-timetable",
+        "word-route",
+        "word-direct",
+        "word-please",
+        "word-transfer"
+      ],
+      "speaker": "路线帮助台接待员",
+      "cases": [
+        {
+          "when": {
+            "route": "direct"
+          },
+          "prompt": "你选了直达路线。请向接待员请求这条路线的时刻表。",
+          "line": "Which timetable would you like?",
+          "lineTranslation": "你想要哪份时刻表？",
+          "options": [
+            {
+              "id": "city-routes-express-timetable-direct",
+              "english": "Can I have the timetable for the direct route, please?",
+              "translation": "可以请你给我直达路线的时刻表吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-timetable",
+                "word-route",
+                "word-direct",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is the timetable for the direct route.”——这是你所选直达路线的时刻表。现在收到的是演示时刻表，没有真实买票或乘车。",
+              "accepted": [
+                "Could I have the timetable for the direct route, please?",
+                "I'd like the timetable for the direct route, please.",
+                "May I have the timetable for the direct route, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "route": "transfer"
+          },
+          "prompt": "你选了一次换乘路线。请向接待员请求这条路线的时刻表。",
+          "line": "Which timetable would you like?",
+          "lineTranslation": "你想要哪份时刻表？",
+          "options": [
+            {
+              "id": "city-routes-express-timetable-transfer",
+              "english": "Can I have the timetable for the route with a transfer, please?",
+              "translation": "可以请你给我需要一次换乘的路线的时刻表吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-timetable",
+                "word-route",
+                "word-transfer",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is the timetable for the route with a transfer.”——这是你所选换乘路线的时刻表。现在收到的是演示时刻表，没有真实买票或乘车。",
+              "accepted": [
+                "Could I have the timetable for the route with a transfer, please?",
+                "I'd like the timetable for the route with a transfer, please.",
+                "May I have the timetable for the route with a transfer, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-routes-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "route": "direct"
+          },
+          "prompt": "你读了不同卡上的方向、十米、一公里、两元票价和换乘衔接。本次实际选择直达路线，并请求该时刻表；接待员明确给出所选演示时刻表。没有进行距离或钱数换算。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-routes-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-routes-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "route": "transfer"
+          },
+          "prompt": "你读了不同卡上的方向、十米、一公里、两元票价和换乘衔接。本次实际选择需要一次换乘的路线，并请求该时刻表；接待员明确给出所选演示时刻表。没有进行距离或钱数换算。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-routes-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-routes-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构路线卡读方向、十米与一公里、两元票价和换乘衔接，再请求直达或换乘路线的时刻表；所有数值直接给定。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 66,
+    "theme": "travel"
+  }
+}

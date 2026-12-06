@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-parts-and-amounts",
+  "type": "teaching",
+  "title": "读物品、数量、总价与水位卡",
+  "description": "在虚构服务点分辨物品、部分、鞋的一双与两只杯子，直接读三十元总价、一杯水量和低水位；请求杯数不推定交付或水位改变。",
+  "contextDefaults": { "water-request": null, "report-card": null },
+  "words": [
+    {
+      "id": "word-thing",
+      "english": "thing",
+      "translation": "东西；事物",
+      "example": "These things are maps and keys.",
+      "exampleTranslation": "这些东西是地图和钥匙。"
+    },
+    {
+      "id": "word-stuff",
+      "english": "stuff",
+      "translation": "东西；物品（不可数）",
+      "example": "The stuff is in the bag.",
+      "exampleTranslation": "这些东西在包里。stuff在这里是不可数名词。"
+    },
+    {
+      "id": "word-part",
+      "english": "part",
+      "translation": "部分",
+      "example": "This is part of the map.",
+      "exampleTranslation": "这是地图的一部分。"
+    },
+    {
+      "id": "word-piece",
+      "english": "piece",
+      "translation": "一块；一片",
+      "example": "This is a piece of cake.",
+      "exampleTranslation": "这是一块蛋糕。这里指真实食物。"
+    },
+    {
+      "id": "word-pair",
+      "english": "pair",
+      "translation": "一双；一对",
+      "example": "I need a pair of shoes.",
+      "exampleTranslation": "我需要一双鞋。"
+    },
+    {
+      "id": "word-couple",
+      "english": "couple",
+      "translation": "两个；一对",
+      "example": "I need a couple of cups.",
+      "exampleTranslation": "我需要两个杯子。本课卡直接把a couple of cups标为两只杯子。"
+    },
+    {
+      "id": "word-total",
+      "english": "total",
+      "translation": "总数；总计",
+      "example": "The total is thirty yuan. The total price is thirty yuan. Thirty yuan is the total.",
+      "exampleTranslation": "总价是三十元。卡片直接给出此总价。 总价三十元。 总价三十元。"
+    },
+    {
+      "id": "word-amount",
+      "english": "amount",
+      "translation": "量；数量",
+      "example": "The amount of water is one cup. Could I have one cup of water, please? I would like one cup of water, please. Please give me one cup of water. Could I have two cups of water, please? I would like two cups of water, please. Please give me two cups of water.",
+      "exampleTranslation": "水量是一杯。量卡直接给出。 可以给我一杯水吗？ 我想要一杯水，谢谢。 请给我一杯水。 可以给我两杯水吗？ 我想要两杯水，谢谢。 请给我两杯水。"
+    },
+    {
+      "id": "word-sum",
+      "english": "sum",
+      "translation": "总额；合计",
+      "example": "The sum is thirty yuan.",
+      "exampleTranslation": "总额是三十元。总额卡直接给出，不要求做加法。"
+    },
+    {
+      "id": "word-level",
+      "english": "level",
+      "translation": "水平；高度",
+      "example": "The water level is low. The level of the water is low. The water is at a low level.",
+      "exampleTranslation": "水位低。水位卡直接标为低。 水位低。 水位低。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I need a pair of shoes and a couple of cups.",
+      "exampleTranslation": "我需要一双鞋和两个杯子。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "These things are maps and keys. The stuff is in the bag.",
+      "exampleTranslation": "这些东西是地图和钥匙；这些物品在包里。"
+    },
+    {
+      "id": "word-key",
+      "english": "key",
+      "translation": "钥匙；房间钥匙",
+      "example": "These things are maps and keys. The stuff is in the bag.",
+      "exampleTranslation": "这些东西是地图和钥匙；这些物品在包里。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "These things are maps and keys. The stuff is in the bag.",
+      "exampleTranslation": "这些东西是地图和钥匙；这些物品在包里。"
+    },
+    {
+      "id": "word-cake",
+      "english": "cake",
+      "translation": "蛋糕",
+      "example": "This is part of the map. This is a piece of cake.",
+      "exampleTranslation": "这是地图的一部分。这是一块蛋糕。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need a pair of shoes and a couple of cups.",
+      "exampleTranslation": "我需要一双鞋和两个杯子。"
+    },
+    {
+      "id": "word-shoe",
+      "english": "shoe",
+      "translation": "鞋",
+      "example": "I need a pair of shoes and a couple of cups.",
+      "exampleTranslation": "我需要一双鞋和两个杯子。"
+    },
+    {
+      "id": "word-cup",
+      "english": "cup",
+      "translation": "杯子",
+      "example": "I need a pair of shoes and a couple of cups.",
+      "exampleTranslation": "我需要一双鞋和两个杯子。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "The total is thirty yuan. The amount of water is one cup.",
+      "exampleTranslation": "总价三十元。水量一杯。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "The total is thirty yuan. The amount of water is one cup.",
+      "exampleTranslation": "总价三十元。水量一杯。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Could I have two cups of water, please?",
+      "exampleTranslation": "可以给我两杯水吗？这句用two演示请求，并不表示本课实际水量是两杯。"
+    },
+    {
+      "id": "word-thirty",
+      "english": "thirty",
+      "translation": "三十",
+      "example": "The total is thirty yuan. The amount of water is one cup.",
+      "exampleTranslation": "总价三十元。水量一杯。"
+    },
+    {
+      "id": "word-low",
+      "english": "low",
+      "translation": "低的；矮的",
+      "example": "The sum is thirty yuan. The water level is low.",
+      "exampleTranslation": "总额三十元。水位低。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "parts-and-amounts-group-set-1",
+      "title": "读物品与真实的一块蛋糕",
+      "wordIds": [
+        "word-thing",
+        "word-stuff",
+        "word-part",
+        "word-piece",
+        "word-pair",
+        "word-couple",
+        "word-total",
+        "word-amount"
+      ]
+    },
+    {
+      "id": "parts-and-amounts-group-set-2",
+      "title": "一双鞋与两个杯子由标签给定",
+      "wordIds": [
+        "word-sum",
+        "word-level",
+        "word-i",
+        "word-map",
+        "word-key",
+        "word-bag",
+        "word-cake",
+        "word-need"
+      ]
+    },
+    {
+      "id": "parts-and-amounts-group-set-3",
+      "title": "三种量卡分开读，再提出水杯请求",
+      "wordIds": ["word-shoe", "word-cup", "word-water", "word-one", "word-two", "word-thirty", "word-low"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "water-request",
+      "title": "选本次请求的杯数",
+      "values": { "one": "请求一杯水", "two": "请求两杯水" }
+    },
+    {
+      "key": "report-card",
+      "title": "选一张已给定数据卡说明",
+      "values": { "total": "说明印好的三十元总价", "level": "说明给定的低水位" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-parts-and-amounts-teach-set-1",
+      "kind": "teach",
+      "title": "读物品与真实的一块蛋糕",
+      "prompt": "地图和钥匙是卡上具体物品，stuff作为不可数的统称。另有地图的一部分与真实的一块蛋糕；piece of cake在本课不是“轻而易举”的习语。",
+      "requiresWordIds": [],
+      "groupId": "parts-and-amounts-group-set-1"
+    },
+    {
+      "id": "unit-parts-and-amounts-teach-set-2",
+      "kind": "teach",
+      "title": "一双鞋与两个杯子由标签给定",
+      "prompt": "鞋卡标一双，杯卡把a couple of cups明确标成两只。只对本课标签读数，不把couple在所有场合都解释为精确两只。",
+      "requiresWordIds": [],
+      "groupId": "parts-and-amounts-group-set-2"
+    },
+    {
+      "id": "unit-parts-and-amounts-teach-set-3",
+      "kind": "teach",
+      "title": "三种量卡分开读，再提出水杯请求",
+      "prompt": "价格卡直接印总价与总额均三十元，无需相加。另一张水量卡给一杯，独立水位卡标低；不能从水量推导水位。你随后请求一杯或两杯水，没有交付回复。",
+      "requiresWordIds": [],
+      "groupId": "parts-and-amounts-group-set-3"
+    },
+    {
+      "id": "unit-parts-and-amounts-recognize-things",
+      "kind": "recognize",
+      "title": "区分具体物品与不可数统称",
+      "prompt": "物品卡列地图和钥匙，位置卡写这些东西在包里。",
+      "requiresWordIds": ["word-thing", "word-stuff", "word-map", "word-key", "word-bag"],
+      "speaker": "情境卡",
+      "line": "These things are maps and keys. The stuff is in the bag.",
+      "lineTranslation": "这些东西是地图和钥匙；这些物品在包里。",
+      "options": [
+        {
+          "id": "parts-and-amounts-recognize-things-right",
+          "english": "These things are maps and keys. The stuff is in the bag.",
+          "translation": "这些东西是地图和钥匙；这些物品在包里。",
+          "wordIds": ["word-thing", "word-stuff", "word-map", "word-key", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "parts-and-amounts-recognize-things-other",
+          "english": "These things are maps and keys. The stuff is on the table.",
+          "translation": "这些东西是地图和钥匙；这些物品在桌上。",
+          "wordIds": ["word-thing", "word-stuff", "word-map", "word-key"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-recognize-pieces",
+      "kind": "recognize",
+      "title": "区分地图一部分与蛋糕一块",
+      "prompt": "照片分别画地图的一部分与真实蛋糕块。",
+      "requiresWordIds": ["word-part", "word-map", "word-piece", "word-cake"],
+      "speaker": "情境卡",
+      "line": "This is part of the map. This is a piece of cake.",
+      "lineTranslation": "这是地图的一部分。这是一块蛋糕。",
+      "options": [
+        {
+          "id": "parts-and-amounts-recognize-pieces-right",
+          "english": "This is part of the map. This is a piece of cake.",
+          "translation": "这是地图的一部分。这是一块蛋糕。",
+          "wordIds": ["word-part", "word-map", "word-piece", "word-cake"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "parts-and-amounts-recognize-pieces-other",
+          "english": "This is part of the cake. This is a piece of the map.",
+          "translation": "这是蛋糕的一部分。这是一片地图。",
+          "wordIds": ["word-part", "word-cake", "word-piece", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-recognize-pair-couple",
+      "kind": "recognize",
+      "title": "读一双鞋和本课的两只杯子",
+      "prompt": "卡写需要一双鞋，并把a couple of cups标为两只杯子。",
+      "requiresWordIds": ["word-i", "word-need", "word-pair", "word-shoe", "word-couple", "word-cup"],
+      "speaker": "虚拟需求者",
+      "line": "I need a pair of shoes and a couple of cups.",
+      "lineTranslation": "我需要一双鞋和两个杯子。",
+      "options": [
+        {
+          "id": "parts-and-amounts-recognize-pair-couple-right",
+          "english": "I need a pair of shoes and a couple of cups.",
+          "translation": "我需要一双鞋和两个杯子。",
+          "wordIds": ["word-i", "word-need", "word-pair", "word-shoe", "word-couple", "word-cup"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "parts-and-amounts-recognize-pair-couple-other",
+          "english": "I need a pair of shoes and a couple of plates.",
+          "translation": "我需要一双鞋和两个盘子。",
+          "wordIds": ["word-i", "word-need", "word-pair", "word-shoe", "word-couple"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-recognize-total-amount",
+      "kind": "recognize",
+      "title": "直接读总价与另一张水量卡",
+      "prompt": "价格卡三十元，独立水量卡一杯；两项数值都已给。",
+      "requiresWordIds": [
+        "word-total",
+        "word-thirty",
+        "word-amount",
+        "word-water",
+        "word-one",
+        "word-cup",
+        "word-two"
+      ],
+      "speaker": "情境卡",
+      "line": "The total is thirty yuan. The amount of water is one cup.",
+      "lineTranslation": "总价三十元。水量一杯。",
+      "options": [
+        {
+          "id": "parts-and-amounts-recognize-total-amount-right",
+          "english": "The total is thirty yuan. The amount of water is one cup.",
+          "translation": "总价三十元。水量一杯。",
+          "wordIds": ["word-total", "word-thirty", "word-amount", "word-water", "word-one", "word-cup"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "parts-and-amounts-recognize-total-amount-other",
+          "english": "The total is thirty yuan. The amount of water is two cups.",
+          "translation": "总价三十元。水量两杯。",
+          "wordIds": ["word-total", "word-thirty", "word-amount", "word-water", "word-two", "word-cup"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-recognize-sum-level",
+      "kind": "recognize",
+      "title": "总额与水位互不推算",
+      "prompt": "总额卡印三十元；水位卡直接标低。",
+      "requiresWordIds": ["word-sum", "word-thirty", "word-water", "word-level", "word-low"],
+      "speaker": "情境卡",
+      "line": "The sum is thirty yuan. The water level is low.",
+      "lineTranslation": "总额三十元。水位低。",
+      "options": [
+        {
+          "id": "parts-and-amounts-recognize-sum-level-right",
+          "english": "The sum is thirty yuan. The water level is low.",
+          "translation": "总额三十元。水位低。",
+          "wordIds": ["word-sum", "word-thirty", "word-water", "word-level", "word-low"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "parts-and-amounts-recognize-sum-level-other",
+          "english": "The sum is thirty yuan. The water level is high.",
+          "translation": "总额三十元。水位高。",
+          "wordIds": ["word-sum", "word-thirty", "word-water", "word-level"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-order-water",
+      "kind": "order",
+      "title": "拼出一杯水的请求",
+      "prompt": "这是固定请求句练习，没有交付答复。",
+      "requiresWordIds": ["word-i", "word-one", "word-cup", "word-water"],
+      "speaker": "你",
+      "tokens": ["Could", "I", "have", "one", "cup", "of", "water,", "please?"],
+      "options": [
+        {
+          "id": "parts-and-amounts-order-water-right",
+          "english": "Could I have one cup of water, please?",
+          "translation": "可以给我一杯水吗？",
+          "wordIds": ["word-i", "word-one", "word-cup", "word-water"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-choose-water",
+      "kind": "choice",
+      "title": "选本次请求的杯数",
+      "prompt": "一杯或两杯均可作为模拟请求，保留所选数量。",
+      "requiresWordIds": ["word-i", "word-one", "word-cup", "word-water", "word-two"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "parts-and-amounts-choose-water-one",
+          "english": "Could I have one cup of water, please?",
+          "translation": "可以给我一杯水吗？",
+          "wordIds": ["word-i", "word-one", "word-cup", "word-water"],
+          "acceptable": true,
+          "feedback": "你选择了请求一杯水，后面会沿用这个选择。",
+          "effects": { "water-request": "one" }
+        },
+        {
+          "id": "parts-and-amounts-choose-water-two",
+          "english": "Could I have two cups of water, please?",
+          "translation": "可以给我两杯水吗？",
+          "wordIds": ["word-i", "word-two", "word-cup", "word-water"],
+          "acceptable": true,
+          "feedback": "你选择了请求两杯水，后面会沿用这个选择。",
+          "effects": { "water-request": "two" }
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-express-water",
+      "kind": "express",
+      "title": "把杯数保留在水的请求里",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-one", "word-cup", "word-water", "word-two"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "water-request": "one" },
+          "options": [
+            {
+              "id": "parts-and-amounts-water-one",
+              "english": "Could I have one cup of water, please?",
+              "translation": "可以给我一杯水吗？",
+              "wordIds": ["word-i", "word-one", "word-cup", "word-water"],
+              "acceptable": true,
+              "feedback": "你请求了所选杯数的水，尚无交付或水量变化回复。",
+              "accepted": [
+                "Could I have one cup of water, please?",
+                "I would like one cup of water, please.",
+                "Please give me one cup of water."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "water-request": "two" },
+          "options": [
+            {
+              "id": "parts-and-amounts-water-two",
+              "english": "Could I have two cups of water, please?",
+              "translation": "可以给我两杯水吗？",
+              "wordIds": ["word-i", "word-two", "word-cup", "word-water"],
+              "acceptable": true,
+              "feedback": "你请求了所选杯数的水，尚无交付或水量变化回复。",
+              "accepted": [
+                "Could I have two cups of water, please?",
+                "I would like two cups of water, please.",
+                "Please give me two cups of water."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-choose-report",
+      "kind": "choice",
+      "title": "选一张已给定数据卡说明",
+      "prompt": "可说明印好的总价或标好的低水位，不计算合计或推断水位。",
+      "requiresWordIds": ["word-total", "word-thirty", "word-water", "word-level", "word-low"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "parts-and-amounts-choose-report-total",
+          "english": "The total is thirty yuan.",
+          "translation": "总价三十元。",
+          "wordIds": ["word-total", "word-thirty"],
+          "acceptable": true,
+          "feedback": "你选择了说明印好的三十元总价，后面会沿用这个选择。",
+          "effects": { "report-card": "total" }
+        },
+        {
+          "id": "parts-and-amounts-choose-report-level",
+          "english": "The water level is low.",
+          "translation": "水位低。",
+          "wordIds": ["word-water", "word-level", "word-low"],
+          "acceptable": true,
+          "feedback": "你选择了说明给定的低水位，后面会沿用这个选择。",
+          "effects": { "report-card": "level" }
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-express-report",
+      "kind": "express",
+      "title": "按所选卡保留数据类型",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-total", "word-thirty", "word-water", "word-level", "word-low"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "report-card": "total" },
+          "options": [
+            {
+              "id": "parts-and-amounts-report-total",
+              "english": "The total is thirty yuan.",
+              "translation": "总价三十元。",
+              "wordIds": ["word-total", "word-thirty"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The total is thirty yuan.",
+                "The total price is thirty yuan.",
+                "Thirty yuan is the total."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "report-card": "level" },
+          "options": [
+            {
+              "id": "parts-and-amounts-report-level",
+              "english": "The water level is low.",
+              "translation": "水位低。",
+              "wordIds": ["word-water", "word-level", "word-low"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The water level is low.",
+                "The level of the water is low.",
+                "The water is at a low level."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-parts-and-amounts-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "water-request": "one", "report-card": "total" },
+          "prompt": "这次你请求一杯水，并说明卡片已印的三十元总价。没有交付水、计算总额或改变水位的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "parts-and-amounts-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "parts-and-amounts-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "water-request": "one", "report-card": "level" },
+          "prompt": "这次你请求一杯水，并说明独立水位卡已标的低水位。没有交付水、计算总额或改变水位的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "parts-and-amounts-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "parts-and-amounts-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "water-request": "two", "report-card": "total" },
+          "prompt": "这次你请求两杯水，并说明卡片已印的三十元总价。没有交付水、计算总额或改变水位的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "parts-and-amounts-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "parts-and-amounts-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "water-request": "two", "report-card": "level" },
+          "prompt": "这次你请求两杯水，并说明独立水位卡已标的低水位。没有交付水、计算总额或改变水位的结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "parts-and-amounts-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "parts-and-amounts-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构服务点分辨物品、部分、鞋的一双与两只杯子，直接读三十元总价、一杯水量和低水位；请求杯数不推定交付或水位改变。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 116,
+    "theme": "description"
+  }
+}

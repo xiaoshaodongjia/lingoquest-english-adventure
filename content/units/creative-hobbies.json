@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-creative-hobbies",
+  "type": "teaching",
+  "title": "分清画画与手工，再说吉他或钢琴练习计划",
+  "description": "认识绘画、线条画、手工、拼图、玩具、收集和三种乐器，表达后续练习计划。",
+  "contextDefaults": { "instrument": null },
+  "words": [
+    {
+      "id": "word-paint",
+      "english": "paint",
+      "translation": "绘画；涂颜料",
+      "example": "I plan to paint and draw. This craft page has a puzzle. I want to collect toys. The guitar is an instrument. The piano and drum are instruments. Which instrument will you play? Could you say that again, please?",
+      "exampleTranslation": "我计划用颜料绘画和用线条画。 这页手工资料有一幅拼图。 我想收集玩具。 吉他是一种乐器。 钢琴和鼓都是乐器。 你会弹哪种乐器？ 可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-draw",
+      "english": "draw",
+      "translation": "画；绘制",
+      "example": "I plan to paint and draw.",
+      "exampleTranslation": "我计划用颜料绘画和用线条画。"
+    },
+    {
+      "id": "word-craft",
+      "english": "craft",
+      "translation": "手工艺；手工制作（活动）",
+      "example": "This craft page has a puzzle.",
+      "exampleTranslation": "这页手工资料有一幅拼图。"
+    },
+    {
+      "id": "word-puzzle",
+      "english": "puzzle",
+      "translation": "拼图；谜题",
+      "example": "This craft page has a puzzle.",
+      "exampleTranslation": "这页手工资料有一幅拼图。"
+    },
+    {
+      "id": "word-toy",
+      "english": "toy",
+      "translation": "玩具",
+      "example": "I want to collect toys.",
+      "exampleTranslation": "我想收集玩具。"
+    },
+    {
+      "id": "word-collect",
+      "english": "collect",
+      "translation": "收集",
+      "example": "I want to collect toys.",
+      "exampleTranslation": "我想收集玩具。"
+    },
+    {
+      "id": "word-instrument",
+      "english": "instrument",
+      "translation": "乐器；仪器",
+      "example": "The guitar is an instrument. The piano and drum are instruments.",
+      "exampleTranslation": "吉他是一种乐器。 钢琴和鼓都是乐器。"
+    },
+    {
+      "id": "word-guitar",
+      "english": "guitar",
+      "translation": "吉他",
+      "example": "The guitar is an instrument. I will play the guitar. I plan to play the guitar. I'm going to play the guitar.",
+      "exampleTranslation": "吉他是一种乐器。 我计划弹吉他。 我计划弹吉他。 我计划弹吉他。"
+    },
+    {
+      "id": "word-piano",
+      "english": "piano",
+      "translation": "钢琴",
+      "example": "The piano and drum are instruments. I will play the piano. I plan to play the piano. I'm going to play the piano.",
+      "exampleTranslation": "钢琴和鼓都是乐器。 我计划弹钢琴。 我计划弹钢琴。 我计划弹钢琴。"
+    },
+    {
+      "id": "word-drum",
+      "english": "drum",
+      "translation": "鼓（乐器）",
+      "example": "The piano and drum are instruments.",
+      "exampleTranslation": "钢琴和鼓都是乐器。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I plan to paint and draw. I plan to play the guitar. I plan to play the piano.",
+      "exampleTranslation": "我计划用颜料绘画和用线条画。 我计划弹吉他。 我计划弹钢琴。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "This craft page has a puzzle.",
+      "exampleTranslation": "这页手工资料有一幅拼图。"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to collect toys.",
+      "exampleTranslation": "我想收集玩具。"
+    },
+    {
+      "id": "word-play",
+      "english": "play",
+      "translation": "玩；参加（游戏或运动）；演奏",
+      "example": "I will play the guitar. I will play the piano. I plan to play the guitar. I plan to play the piano.",
+      "exampleTranslation": "我会弹吉他。 我会弹钢琴。 我计划弹吉他。 我计划弹钢琴。"
+    },
+    {
+      "id": "word-will",
+      "english": "will",
+      "translation": "将；愿意",
+      "example": "I will play the guitar. I will play the piano.",
+      "exampleTranslation": "我会弹吉他。 我会弹钢琴。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-creative-hobbies-1",
+      "title": "两种画画方式与手工",
+      "wordIds": ["word-paint", "word-draw", "word-craft", "word-puzzle", "word-toy"]
+    },
+    {
+      "id": "group-creative-hobbies-2",
+      "title": "玩具收集与乐器",
+      "wordIds": ["word-collect", "word-instrument", "word-guitar", "word-piano", "word-drum"]
+    },
+    {
+      "id": "group-creative-hobbies-3",
+      "title": "吉他钢琴及完整练习计划",
+      "wordIds": ["word-plan", "word-have", "word-want", "word-play", "word-will"]
+    }
+  ],
+  "resultFields": [
+    { "key": "instrument", "title": "选择课后练习乐器", "values": { "guitar": "弹吉他", "piano": "弹钢琴" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-creative-hobbies-teach-1",
+      "kind": "teach",
+      "title": "两种画画方式与手工",
+      "prompt": "虚构兴趣卡中paint是用颜料绘画，draw是用线条画；手工页有纸拼图，角色Jo想收集玩具。吉他、钢琴和鼓都在乐器图上。展台给定课后吉他或钢琴练习时段；选择只表示计划，没有演奏或创作结果。 先读本组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-creative-hobbies-1"
+    },
+    {
+      "id": "unit-creative-hobbies-teach-2",
+      "kind": "teach",
+      "title": "玩具收集与乐器",
+      "prompt": "craft在本课是手工制作活动，puzzle是纸拼图；collect指收集玩具的意愿。",
+      "requiresWordIds": [],
+      "groupId": "group-creative-hobbies-2"
+    },
+    {
+      "id": "unit-creative-hobbies-teach-3",
+      "kind": "teach",
+      "title": "吉他钢琴及完整练习计划",
+      "prompt": "play the guitar和play the piano使用乐器前的the。先读完整计划，再选择乐器。",
+      "requiresWordIds": [],
+      "groupId": "group-creative-hobbies-3"
+    },
+    {
+      "id": "unit-creative-hobbies-recognize-1",
+      "kind": "recognize",
+      "title": "读画画计划",
+      "prompt": "Jo角色卡写计划用颜料画和用线条画。 选与本页资料一致的英文。",
+      "requiresWordIds": ["word-plan", "word-paint", "word-draw", "word-craft", "word-puzzle", "word-have"],
+      "speaker": "模拟资料员 Jo",
+      "line": "I plan to paint and draw.",
+      "lineTranslation": "我计划用颜料绘画和用线条画。",
+      "options": [
+        {
+          "id": "creative-hobbies-recognize-1-match",
+          "english": "I plan to paint and draw.",
+          "translation": "我计划用颜料绘画和用线条画。",
+          "wordIds": ["word-plan", "word-paint", "word-draw"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我计划用颜料绘画和用线条画。"
+        },
+        {
+          "id": "creative-hobbies-recognize-1-other",
+          "english": "This craft page has a puzzle.",
+          "translation": "这页手工资料有一幅拼图。",
+          "wordIds": ["word-craft", "word-puzzle", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我计划用颜料绘画和用线条画。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-recognize-2",
+      "kind": "recognize",
+      "title": "读手工页",
+      "prompt": "手工资料页上有纸拼图。 选与本页资料一致的英文。",
+      "requiresWordIds": ["word-craft", "word-puzzle", "word-have", "word-want", "word-collect", "word-toy"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This craft page has a puzzle.",
+      "lineTranslation": "这页手工资料有一幅拼图。",
+      "options": [
+        {
+          "id": "creative-hobbies-recognize-2-match",
+          "english": "This craft page has a puzzle.",
+          "translation": "这页手工资料有一幅拼图。",
+          "wordIds": ["word-craft", "word-puzzle", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这页手工资料有一幅拼图。"
+        },
+        {
+          "id": "creative-hobbies-recognize-2-other",
+          "english": "I want to collect toys.",
+          "translation": "我想收集玩具。",
+          "wordIds": ["word-want", "word-collect", "word-toy"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这页手工资料有一幅拼图。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-recognize-3",
+      "kind": "recognize",
+      "title": "读收集玩具意愿",
+      "prompt": "Jo角色卡写想收集玩具，不说已经收集完成。 选与本页资料一致的英文。",
+      "requiresWordIds": ["word-want", "word-collect", "word-toy", "word-guitar", "word-instrument"],
+      "speaker": "模拟资料员 Jo",
+      "line": "I want to collect toys.",
+      "lineTranslation": "我想收集玩具。",
+      "options": [
+        {
+          "id": "creative-hobbies-recognize-3-match",
+          "english": "I want to collect toys.",
+          "translation": "我想收集玩具。",
+          "wordIds": ["word-want", "word-collect", "word-toy"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我想收集玩具。"
+        },
+        {
+          "id": "creative-hobbies-recognize-3-other",
+          "english": "The guitar is an instrument.",
+          "translation": "吉他是一种乐器。",
+          "wordIds": ["word-guitar", "word-instrument"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我想收集玩具。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-recognize-4",
+      "kind": "recognize",
+      "title": "读吉他类别",
+      "prompt": "图注把吉他归为乐器。 选与本页资料一致的英文。",
+      "requiresWordIds": ["word-guitar", "word-instrument", "word-piano", "word-drum"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The guitar is an instrument.",
+      "lineTranslation": "吉他是一种乐器。",
+      "options": [
+        {
+          "id": "creative-hobbies-recognize-4-match",
+          "english": "The guitar is an instrument.",
+          "translation": "吉他是一种乐器。",
+          "wordIds": ["word-guitar", "word-instrument"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：吉他是一种乐器。"
+        },
+        {
+          "id": "creative-hobbies-recognize-4-other",
+          "english": "The piano and drum are instruments.",
+          "translation": "钢琴和鼓都是乐器。",
+          "wordIds": ["word-piano", "word-drum", "word-instrument"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“吉他是一种乐器。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-recognize-5",
+      "kind": "recognize",
+      "title": "读钢琴与鼓",
+      "prompt": "图注把钢琴和鼓归为乐器。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-piano",
+        "word-drum",
+        "word-instrument",
+        "word-plan",
+        "word-paint",
+        "word-draw"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The piano and drum are instruments.",
+      "lineTranslation": "钢琴和鼓都是乐器。",
+      "options": [
+        {
+          "id": "creative-hobbies-recognize-5-match",
+          "english": "The piano and drum are instruments.",
+          "translation": "钢琴和鼓都是乐器。",
+          "wordIds": ["word-piano", "word-drum", "word-instrument"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：钢琴和鼓都是乐器。"
+        },
+        {
+          "id": "creative-hobbies-recognize-5-other",
+          "english": "I plan to paint and draw.",
+          "translation": "我计划用颜料绘画和用线条画。",
+          "wordIds": ["word-plan", "word-paint", "word-draw"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“钢琴和鼓都是乐器。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-order",
+      "kind": "order",
+      "title": "拼出已读的完整句子",
+      "prompt": "按已教资料拼出“吉他是一种乐器。”。",
+      "requiresWordIds": ["word-guitar", "word-instrument"],
+      "tokens": ["The", "guitar", "is", "an", "instrument."],
+      "options": [
+        {
+          "id": "creative-hobbies-order-sentence",
+          "english": "The guitar is an instrument.",
+          "translation": "吉他是一种乐器。",
+          "wordIds": ["word-guitar", "word-instrument"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：吉他是一种乐器。"
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-choose-instrument",
+      "kind": "choice",
+      "title": "选择课后练习乐器",
+      "prompt": "吉他与钢琴练习时段都可选，选一项后说计划。",
+      "requiresWordIds": ["word-play", "word-guitar", "word-will", "word-piano"],
+      "options": [
+        {
+          "id": "creative-hobbies-choose-instrument-guitar",
+          "english": "I will play the guitar.",
+          "translation": "我会弹吉他。",
+          "wordIds": ["word-play", "word-guitar", "word-will"],
+          "acceptable": true,
+          "feedback": "你选择了“弹吉他”，后续沿用本次选择表达。",
+          "effects": { "instrument": "guitar" }
+        },
+        {
+          "id": "creative-hobbies-choose-instrument-piano",
+          "english": "I will play the piano.",
+          "translation": "我会弹钢琴。",
+          "wordIds": ["word-play", "word-piano", "word-will"],
+          "acceptable": true,
+          "feedback": "你选择了“弹钢琴”，后续沿用本次选择表达。",
+          "effects": { "instrument": "piano" }
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-express",
+      "kind": "express",
+      "title": "沿用本次选择，完整表达",
+      "prompt": "只使用刚才选择的资料或计划。",
+      "requiresWordIds": ["word-play", "word-guitar", "word-plan", "word-piano"],
+      "speaker": "模拟资料台 Jo",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which instrument will you play?",
+        "replyTranslation": "你会弹哪种乐器？"
+      },
+      "cases": [
+        {
+          "when": { "instrument": "guitar" },
+          "prompt": "本次选择：弹吉他。请用完整句表达。",
+          "line": "Which instrument will you play?",
+          "lineTranslation": "你会弹哪种乐器？",
+          "options": [
+            {
+              "id": "creative-hobbies-express-guitar",
+              "english": "I plan to play the guitar.",
+              "translation": "我计划弹吉他。",
+              "wordIds": ["word-play", "word-guitar", "word-plan"],
+              "acceptable": true,
+              "feedback": "你说出了弹吉他的后续计划。",
+              "accepted": [
+                "I plan to play the guitar.",
+                "I'm going to play the guitar.",
+                "I will play the guitar."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "instrument": "piano" },
+          "prompt": "本次选择：弹钢琴。请用完整句表达。",
+          "line": "Which instrument will you play?",
+          "lineTranslation": "你会弹哪种乐器？",
+          "options": [
+            {
+              "id": "creative-hobbies-express-piano",
+              "english": "I plan to play the piano.",
+              "translation": "我计划弹钢琴。",
+              "wordIds": ["word-play", "word-piano", "word-plan"],
+              "acceptable": true,
+              "feedback": "你说出了弹钢琴的后续计划。",
+              "accepted": [
+                "I plan to play the piano.",
+                "I'm going to play the piano.",
+                "I will play the piano."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-creative-hobbies-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "instrument": "guitar" },
+          "prompt": "你说出了弹吉他的后续计划。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "creative-hobbies-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "creative-hobbies-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "instrument": "piano" },
+          "prompt": "你说出了弹钢琴的后续计划。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "creative-hobbies-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "creative-hobbies-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识绘画、线条画、手工、拼图、玩具、收集和三种乐器，表达后续练习计划。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 178,
+    "theme": "leisure"
+  }
+}

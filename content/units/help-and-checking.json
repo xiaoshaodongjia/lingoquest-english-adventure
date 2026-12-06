@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-help-and-checking",
+  "type": "teaching",
+  "title": "读警示与核对任务，请求描述或找位置帮助",
+  "description": "区分警示、演练评估和资料核对动作，最后只请求读标志或查地图位置的帮助。",
+  "contextDefaults": { "help-task": null },
+  "words": [
+    {
+      "id": "word-alert",
+      "english": "alert",
+      "translation": "警报；警示消息",
+      "example": "The alert warns visitors about the closed path.",
+      "exampleTranslation": "警示消息提醒访客注意关闭的步道。"
+    },
+    {
+      "id": "word-warn",
+      "english": "warn",
+      "translation": "警告；提醒注意危险",
+      "example": "The alert warns visitors about the closed path.",
+      "exampleTranslation": "警示消息提醒访客注意关闭的步道。"
+    },
+    {
+      "id": "word-escape",
+      "english": "escape",
+      "translation": "逃离；脱险",
+      "example": "The drill card marks an escape route; staff will assess the drill.",
+      "exampleTranslation": "演练卡标出逃离路线；工作人员计划评估演练。"
+    },
+    {
+      "id": "word-assess",
+      "english": "assess",
+      "translation": "评估",
+      "example": "The drill card marks an escape route; staff will assess the drill.",
+      "exampleTranslation": "演练卡标出逃离路线；工作人员计划评估演练。"
+    },
+    {
+      "id": "word-test",
+      "english": "test",
+      "translation": "测试；测验",
+      "example": "Staff will test the sample alarm and inspect its label.",
+      "exampleTranslation": "工作人员计划测试样例警报器，并查看它的标签。"
+    },
+    {
+      "id": "word-inspect",
+      "english": "inspect",
+      "translation": "检查；查看",
+      "example": "Staff will test the sample alarm and inspect its label.",
+      "exampleTranslation": "工作人员计划测试样例警报器，并查看它的标签。"
+    },
+    {
+      "id": "word-verify",
+      "english": "verify",
+      "translation": "核实；验证",
+      "example": "Please verify the label and identify the card number.",
+      "exampleTranslation": "请核对标签，并识别卡片编号。"
+    },
+    {
+      "id": "word-identify",
+      "english": "identify",
+      "translation": "识别；确认是哪一个",
+      "example": "Please verify the label and identify the card number.",
+      "exampleTranslation": "请核对标签，并识别卡片编号。"
+    },
+    {
+      "id": "word-describe",
+      "english": "describe",
+      "translation": "描述",
+      "example": "Please describe the sign and locate it on the map. I would like help describing the sign, please.",
+      "exampleTranslation": "请描述标志，并找出它在地图上的位置。 可以帮我描述这个标志吗？"
+    },
+    {
+      "id": "word-locate",
+      "english": "locate",
+      "translation": "找出位置；定位",
+      "example": "Please describe the sign and locate it on the map. Could you help me locate the information desk, please?",
+      "exampleTranslation": "请描述标志，并找出它在地图上的位置。 可以帮我找出咨询桌的位置吗？"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like help describing the sign, please. Please help me describe the sign.",
+      "exampleTranslation": "我想请人帮我描述这个标志，谢谢。 可以帮我描述这个标志吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you help me locate the information desk, please? Please help me locate the information desk.",
+      "exampleTranslation": "可以帮我找出咨询桌的位置吗？ 可以帮我找出咨询桌的位置吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Please help me describe the sign. Could you help me describe the sign, please? I would like help locating the information desk, please.",
+      "exampleTranslation": "请帮我描述这个标志。 可以帮我描述这个标志吗？ 可以帮我找出咨询桌的位置吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map marks the information desk.",
+      "exampleTranslation": "地图标出咨询桌的位置。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "The card marks the sign on the map.",
+      "exampleTranslation": "卡片标出这个标志在地图上的位置。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-help-and-checking-first",
+      "title": "警示、逃离路线与演练任务",
+      "wordIds": ["word-alert", "word-warn", "word-escape", "word-assess", "word-test"]
+    },
+    {
+      "id": "group-help-and-checking-second",
+      "title": "核对资料、描述与定位",
+      "wordIds": ["word-inspect", "word-verify", "word-identify", "word-describe", "word-locate"]
+    },
+    {
+      "id": "group-help-and-checking-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-please", "word-help", "word-map", "word-card"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "help-task",
+      "title": "选读资料的帮助请求",
+      "values": { "describe": "描述标志", "locate": "找咨询桌位置" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-help-and-checking-teach-1",
+      "kind": "teach",
+      "title": "警示、逃离路线与演练任务",
+      "prompt": "虚构告示警示一条关闭步道；演练地图已标逃离路线，工作人员的任务卡只计划评估演练、测试样例警报器和检查标签。另一张核对卡给相同标签和编号K01，另有带文字描述的标志及已标出的咨询桌。读标签、识别编号与找地图位置不涉及人员身份或事故诊断。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-help-and-checking-first"
+    },
+    {
+      "id": "unit-help-and-checking-teach-2",
+      "kind": "teach",
+      "title": "核对资料、描述与定位",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-help-and-checking-second"
+    },
+    {
+      "id": "unit-help-and-checking-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-help-and-checking-support"
+    },
+    {
+      "id": "unit-help-and-checking-recognize-1",
+      "kind": "recognize",
+      "title": "读已给定警示消息",
+      "prompt": "卡A已给一条关闭步道的告示，不以此推断其他路线安全。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-alert", "word-warn", "word-escape", "word-assess", "word-card"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The alert warns visitors about the closed path.",
+      "lineTranslation": "警示消息提醒访客注意关闭的步道。",
+      "options": [
+        {
+          "id": "unit-help-and-checking-recognize-1-yes",
+          "english": "The alert warns visitors about the closed path.",
+          "translation": "警示消息提醒访客注意关闭的步道。",
+          "wordIds": ["word-alert", "word-warn"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-help-and-checking-recognize-1-other",
+          "english": "The drill card marks an escape route; staff will assess the drill.",
+          "translation": "演练卡标出逃离路线；工作人员计划评估演练。",
+          "wordIds": ["word-escape", "word-assess", "word-card"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-help-and-checking-recognize-2",
+      "kind": "recognize",
+      "title": "分清路线标签与评估计划",
+      "prompt": "卡B是虚构演练图和待执行任务，评估不是事故诊断。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-escape", "word-assess", "word-card", "word-test", "word-inspect"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The drill card marks an escape route; staff will assess the drill.",
+      "lineTranslation": "演练卡标出逃离路线；工作人员计划评估演练。",
+      "options": [
+        {
+          "id": "unit-help-and-checking-recognize-2-yes",
+          "english": "The drill card marks an escape route; staff will assess the drill.",
+          "translation": "演练卡标出逃离路线；工作人员计划评估演练。",
+          "wordIds": ["word-escape", "word-assess", "word-card"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-help-and-checking-recognize-2-other",
+          "english": "Staff will test the sample alarm and inspect its label.",
+          "translation": "工作人员计划测试样例警报器，并查看它的标签。",
+          "wordIds": ["word-test", "word-inspect"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-help-and-checking-recognize-3",
+      "kind": "recognize",
+      "title": "读给定核对任务计划",
+      "prompt": "卡C只是训练任务文字，尚未操作警报器或完成检查。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-test",
+        "word-inspect",
+        "word-verify",
+        "word-identify",
+        "word-please",
+        "word-card"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "Staff will test the sample alarm and inspect its label.",
+      "lineTranslation": "工作人员计划测试样例警报器，并查看它的标签。",
+      "options": [
+        {
+          "id": "unit-help-and-checking-recognize-3-yes",
+          "english": "Staff will test the sample alarm and inspect its label.",
+          "translation": "工作人员计划测试样例警报器，并查看它的标签。",
+          "wordIds": ["word-test", "word-inspect"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-help-and-checking-recognize-3-other",
+          "english": "Please verify the label and identify the card number.",
+          "translation": "请核对标签，并识别卡片编号。",
+          "wordIds": ["word-verify", "word-identify", "word-please", "word-card"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-help-and-checking-recognize-4",
+      "kind": "recognize",
+      "title": "分清核实与识别哪一个",
+      "prompt": "卡D给相同标签和编号K01；核对对象是资料，不是人员身份。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-verify",
+        "word-identify",
+        "word-please",
+        "word-card",
+        "word-describe",
+        "word-locate",
+        "word-map"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "Please verify the label and identify the card number.",
+      "lineTranslation": "请核对标签，并识别卡片编号。",
+      "options": [
+        {
+          "id": "unit-help-and-checking-recognize-4-yes",
+          "english": "Please verify the label and identify the card number.",
+          "translation": "请核对标签，并识别卡片编号。",
+          "wordIds": ["word-verify", "word-identify", "word-please", "word-card"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-help-and-checking-recognize-4-other",
+          "english": "Please describe the sign and locate it on the map.",
+          "translation": "请描述标志，并找出它在地图上的位置。",
+          "wordIds": ["word-describe", "word-locate", "word-please", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-help-and-checking-recognize-5",
+      "kind": "recognize",
+      "title": "分清描述与找位置",
+      "prompt": "卡E已给标志说明和地图位置，最后可以请求其中一种帮助。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-describe",
+        "word-locate",
+        "word-please",
+        "word-map",
+        "word-alert",
+        "word-warn"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "Please describe the sign and locate it on the map.",
+      "lineTranslation": "请描述标志，并找出它在地图上的位置。",
+      "options": [
+        {
+          "id": "unit-help-and-checking-recognize-5-yes",
+          "english": "Please describe the sign and locate it on the map.",
+          "translation": "请描述标志，并找出它在地图上的位置。",
+          "wordIds": ["word-describe", "word-locate", "word-please", "word-map"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-help-and-checking-recognize-5-other",
+          "english": "The alert warns visitors about the closed path.",
+          "translation": "警示消息提醒访客注意关闭的步道。",
+          "wordIds": ["word-alert", "word-warn"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-help-and-checking-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“请帮我描述这个标志。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-describe", "word-i", "word-please", "word-help"],
+      "tokens": ["Please", "help", "me", "describe", "the", "sign."],
+      "options": [
+        {
+          "id": "unit-help-and-checking-order-answer",
+          "english": "Please help me describe the sign.",
+          "translation": "请帮我描述这个标志。",
+          "wordIds": ["word-describe", "word-i", "word-please", "word-help"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Please help me describe the sign."]
+        }
+      ]
+    },
+    {
+      "id": "unit-help-and-checking-choice",
+      "kind": "choice",
+      "title": "选读资料的帮助请求",
+      "prompt": "标志已有描述资料，咨询桌已有地图标记；选请求描述标志或查桌子位置。",
+      "requiresWordIds": ["word-describe", "word-i", "word-please", "word-help", "word-locate"],
+      "options": [
+        {
+          "id": "unit-help-and-checking-choose-describe",
+          "english": "Could you help me describe the sign, please?",
+          "translation": "可以帮我描述这个标志吗？",
+          "wordIds": ["word-describe", "word-i", "word-please", "word-help"],
+          "acceptable": true,
+          "feedback": "你选择了描述标志。接下来用这一项做完整表达。",
+          "effects": { "help-task": "describe" }
+        },
+        {
+          "id": "unit-help-and-checking-choose-locate",
+          "english": "Could you help me locate the information desk, please?",
+          "translation": "可以帮我找出咨询桌的位置吗？",
+          "wordIds": ["word-locate", "word-i", "word-please", "word-help"],
+          "acceptable": true,
+          "feedback": "你选择了找咨询桌位置。接下来用这一项做完整表达。",
+          "effects": { "help-task": "locate" }
+        }
+      ]
+    },
+    {
+      "id": "unit-help-and-checking-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按所选任务提出读资料的帮助请求。",
+      "requiresWordIds": ["word-describe", "word-i", "word-please", "word-help", "word-locate"],
+      "speaker": "虚构资料助手 Lin",
+      "line": "What help would you like with the card?",
+      "lineTranslation": "你想在读卡时得到哪种帮助？",
+      "cases": [
+        {
+          "when": { "help-task": "describe" },
+          "prompt": "按所选任务提出读资料的帮助请求。",
+          "options": [
+            {
+              "id": "unit-help-and-checking-express-describe",
+              "english": "Could you help me describe the sign, please?",
+              "translation": "可以帮我描述这个标志吗？",
+              "wordIds": ["word-describe", "word-i", "word-please", "word-help"],
+              "acceptable": true,
+              "feedback": "你请求描述给定标志的帮助，未报告新检查或诊断完成。",
+              "accepted": [
+                "Could you help me describe the sign, please?",
+                "Please help me describe the sign.",
+                "I would like help describing the sign, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "help-task": "locate" },
+          "prompt": "按所选任务提出读资料的帮助请求。",
+          "options": [
+            {
+              "id": "unit-help-and-checking-express-locate",
+              "english": "Could you help me locate the information desk, please?",
+              "translation": "可以帮我找出咨询桌的位置吗？",
+              "wordIds": ["word-locate", "word-i", "word-please", "word-help"],
+              "acceptable": true,
+              "feedback": "你请求读图找咨询桌的帮助，尚未给出新定位或救援结果。",
+              "accepted": [
+                "Could you help me locate the information desk, please?",
+                "Please help me locate the information desk.",
+                "I would like help locating the information desk, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What help would you like with the card?",
+        "replyTranslation": "你想在读卡时得到哪种帮助？"
+      }
+    },
+    {
+      "id": "unit-help-and-checking-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "help-task": "describe" },
+          "prompt": "你请求描述给定标志的帮助，未报告新检查或诊断完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-help-and-checking-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-help-and-checking-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "help-task": "locate" },
+          "prompt": "你请求读图找咨询桌的帮助，尚未给出新定位或救援结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-help-and-checking-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-help-and-checking-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "区分警示、演练评估和资料核对动作，最后只请求读标志或查地图位置的帮助。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 190,
+    "theme": "health"
+  }
+}

@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-quantity-language",
+  "type": "teaching",
+  "title": "按野餐清单说数量，再询问是否还有物品",
+  "description": "读虚构野餐物品卡，分清一些、任何、全部、两者与数量多少；选固定数量的水果，再提出水或面包的库存问题。",
+  "contextDefaults": { "fruit": null, "question": null },
+  "words": [
+    {
+      "id": "word-that",
+      "english": "that",
+      "translation": "那；那个（远指；复数 those）",
+      "example": "That is the other bag.",
+      "exampleTranslation": "那是另外一个包。that 在本课指远处一个包。"
+    },
+    {
+      "id": "word-some",
+      "english": "some",
+      "translation": "一些；若干",
+      "example": "We have some water.",
+      "exampleTranslation": "我们有一些水。some 在此用于肯定句。"
+    },
+    {
+      "id": "word-any",
+      "english": "any",
+      "translation": "任何；一些（常用于疑问或否定）",
+      "example": "Do we have any bread? Do we have any water? Is there any water for us? Have we got any water? Is there any bread for us? Have we got any bread?",
+      "exampleTranslation": "我们有面包吗？这里 any 用于询问是否有。 我们有水吗？ 有没有给我们的水？ 我们有没有水？ 有没有给我们的面包？ 我们有没有面包？"
+    },
+    {
+      "id": "word-all",
+      "english": "all",
+      "translation": "所有；全部",
+      "example": "All three apples are fresh. I will take all three apples. I'll take all three apples. All three apples will come with me.",
+      "exampleTranslation": "三个苹果全都新鲜。all 在这里包含这三个中的每一个。 我会把三个苹果全带上。 我将把三个苹果全带上。 三个苹果我都会带上。"
+    },
+    {
+      "id": "word-both",
+      "english": "both",
+      "translation": "两个都；两者都",
+      "example": "Both bags are here.",
+      "exampleTranslation": "两个包都在这里。both 只指给定的两个。"
+    },
+    {
+      "id": "word-few",
+      "english": "few",
+      "translation": "少数；少量（可数复数；a few 表示有一些）",
+      "example": "We have a few apples. I will take one apple. I'll take one apple. I am going to take one apple.",
+      "exampleTranslation": "我们有几个苹果。a few 是有一些；few 单独用时强调数量很少。 我会带一个苹果。 我将带一个苹果。 我打算带一个苹果。"
+    },
+    {
+      "id": "word-many",
+      "english": "many",
+      "translation": "许多（用于可数复数）",
+      "example": "We have many bananas.",
+      "exampleTranslation": "我们有许多香蕉。many 修饰可数复数。"
+    },
+    {
+      "id": "word-much",
+      "english": "much",
+      "translation": "许多；大量（用于不可数名词）",
+      "example": "We do not have much water.",
+      "exampleTranslation": "我们的水不多。much 在这里用于否定句，修饰不可数 water。"
+    },
+    {
+      "id": "word-enough",
+      "english": "enough",
+      "translation": "足够的；足够地",
+      "example": "We have enough water for two people.",
+      "exampleTranslation": "我们有足够两个人喝的水。这是本课给定清单的判断。"
+    },
+    {
+      "id": "word-other",
+      "english": "other",
+      "translation": "其他的；另外的",
+      "example": "That is the other bag.",
+      "exampleTranslation": "那是另外一个包。两个包中已说过一个，现在说另外一个。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We have some water. Do we have any bread?",
+      "exampleTranslation": "我们有一些水。我们有面包吗？"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "That is the other bag.",
+      "exampleTranslation": "那是另外一个包。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "We have some water. Do we have any bread?",
+      "exampleTranslation": "我们有一些水。我们有面包吗？"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "We have some water. Do we have any bread?",
+      "exampleTranslation": "我们有一些水。我们有面包吗？"
+    },
+    {
+      "id": "word-apple",
+      "english": "apple",
+      "translation": "苹果",
+      "example": "All three apples are fresh. Both bags are here.",
+      "exampleTranslation": "三个苹果全都新鲜。两个包都在这里。"
+    },
+    {
+      "id": "word-banana",
+      "english": "banana",
+      "translation": "香蕉",
+      "example": "We have many bananas.",
+      "exampleTranslation": "我们有许多香蕉。"
+    },
+    {
+      "id": "word-fresh",
+      "english": "fresh",
+      "translation": "新鲜的",
+      "example": "All three apples are fresh. Both bags are here.",
+      "exampleTranslation": "三个苹果全都新鲜。两个包都在这里。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "I will take one apple.",
+      "exampleTranslation": "我会带一个苹果。"
+    },
+    {
+      "id": "word-three",
+      "english": "three",
+      "translation": "三",
+      "example": "All three apples are fresh. Both bags are here.",
+      "exampleTranslation": "三个苹果全都新鲜。两个包都在这里。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "We do not have much water, but we have enough for two people.",
+      "exampleTranslation": "我们的水不多，但够两个人喝。"
+    },
+    {
+      "id": "word-do",
+      "english": "do",
+      "translation": "做；用于疑问或否定的助动词",
+      "example": "We have some water. Do we have any bread?",
+      "exampleTranslation": "我们有一些水。我们有面包吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "We have some water. Do we have any bread?",
+      "exampleTranslation": "我们有一些水。我们有面包吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "quantity-language-group-set-1",
+      "title": "远处的包和是否有物品",
+      "wordIds": [
+        "word-that",
+        "word-some",
+        "word-any",
+        "word-all",
+        "word-both",
+        "word-few",
+        "word-many",
+        "word-much"
+      ]
+    },
+    {
+      "id": "quantity-language-group-set-2",
+      "title": "全部、两者和可数数量",
+      "wordIds": [
+        "word-enough",
+        "word-other",
+        "word-we",
+        "word-bag",
+        "word-water",
+        "word-bread",
+        "word-apple",
+        "word-banana"
+      ]
+    },
+    {
+      "id": "quantity-language-group-set-3",
+      "title": "水的数量与够不够",
+      "wordIds": ["word-fresh", "word-one", "word-three", "word-two", "word-do", "word-have"]
+    }
+  ],
+  "resultFields": [
+    { "key": "fruit", "title": "选要带的苹果数", "values": { "one": "带一个苹果", "all": "带全部三个苹果" } },
+    {
+      "key": "question",
+      "title": "选要询问的库存物品",
+      "values": { "water": "询问是否还有水", "bread": "询问是否还有面包" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-quantity-language-teach-set-1",
+      "kind": "teach",
+      "title": "远处的包和是否有物品",
+      "prompt": "本课是虚构野餐清单：两个包，三个新鲜苹果，许多香蕉，以及够两个人喝但不多的水。that 指远处那个包；some 用于有一些，any 在这里用来询问库存。",
+      "requiresWordIds": [],
+      "groupId": "quantity-language-group-set-1"
+    },
+    {
+      "id": "unit-quantity-language-teach-set-2",
+      "kind": "teach",
+      "title": "全部、两者和可数数量",
+      "prompt": "all three apples 包含全部三个苹果；both bags 只说两个包。a few apples 表示有几个，many bananas 表示许多。数量变多用 more，变少的可数复数常用 fewer。",
+      "requiresWordIds": [],
+      "groupId": "quantity-language-group-set-2"
+    },
+    {
+      "id": "unit-quantity-language-teach-set-3",
+      "kind": "teach",
+      "title": "水的数量与够不够",
+      "prompt": "water 在本课不可数，much water 表示水量大。not much 与 enough for two people 可以同时成立：水不多，但清单明确够两个人喝。后面的询问不代表已经获得答复。",
+      "requiresWordIds": [],
+      "groupId": "quantity-language-group-set-3"
+    },
+    {
+      "id": "unit-quantity-language-recognize-other",
+      "kind": "recognize",
+      "title": "指远处另外一个包",
+      "prompt": "近处包已经介绍，现指远处那个另外的包。",
+      "requiresWordIds": ["word-that", "word-other", "word-bag", "word-both"],
+      "speaker": "情境卡",
+      "line": "That is the other bag.",
+      "lineTranslation": "那是另外一个包。",
+      "options": [
+        {
+          "id": "quantity-language-recognize-other-right",
+          "english": "That is the other bag.",
+          "translation": "那是另外一个包。",
+          "wordIds": ["word-that", "word-other", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quantity-language-recognize-other-other",
+          "english": "Both bags are here.",
+          "translation": "两个包都在这里。",
+          "wordIds": ["word-both", "word-bag"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-recognize-stock",
+      "kind": "recognize",
+      "title": "分清肯定和库存询问",
+      "prompt": "读清单里已有一些水，再询问是否有面包。",
+      "requiresWordIds": ["word-some", "word-any", "word-water", "word-bread", "word-many", "word-banana"],
+      "speaker": "情境卡",
+      "line": "We have some water. Do we have any bread?",
+      "lineTranslation": "我们有一些水。我们有面包吗？",
+      "options": [
+        {
+          "id": "quantity-language-recognize-stock-right",
+          "english": "We have some water. Do we have any bread?",
+          "translation": "我们有一些水。我们有面包吗？",
+          "wordIds": ["word-some", "word-any", "word-water", "word-bread"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quantity-language-recognize-stock-other",
+          "english": "We have many bananas.",
+          "translation": "我们有许多香蕉。",
+          "wordIds": ["word-many", "word-banana"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-recognize-all-both",
+      "kind": "recognize",
+      "title": "分清全部三个和两个都",
+      "prompt": "清单有三个苹果和两个包，注意 all 与 both 的范围。",
+      "requiresWordIds": ["word-all", "word-both", "word-three", "word-apple", "word-bag", "word-few"],
+      "speaker": "情境卡",
+      "line": "All three apples are fresh. Both bags are here.",
+      "lineTranslation": "三个苹果全都新鲜。两个包都在这里。",
+      "options": [
+        {
+          "id": "quantity-language-recognize-all-both-right",
+          "english": "All three apples are fresh. Both bags are here.",
+          "translation": "三个苹果全都新鲜。两个包都在这里。",
+          "wordIds": ["word-all", "word-both", "word-three", "word-apple", "word-bag"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quantity-language-recognize-all-both-other",
+          "english": "We have a few apples.",
+          "translation": "我们有几个苹果。",
+          "wordIds": ["word-few", "word-apple"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-recognize-countable",
+      "kind": "recognize",
+      "title": "说可数水果的数量",
+      "prompt": "这页说的是几个苹果和许多香蕉。",
+      "requiresWordIds": ["word-few", "word-many", "word-apple", "word-banana", "word-much", "word-water"],
+      "speaker": "情境卡",
+      "line": "We have a few apples and many bananas.",
+      "lineTranslation": "我们有几个苹果和许多香蕉。",
+      "options": [
+        {
+          "id": "quantity-language-recognize-countable-right",
+          "english": "We have a few apples and many bananas.",
+          "translation": "我们有几个苹果和许多香蕉。",
+          "wordIds": ["word-few", "word-many", "word-apple", "word-banana"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quantity-language-recognize-countable-other",
+          "english": "We do not have much water.",
+          "translation": "我们的水不多。",
+          "wordIds": ["word-much", "word-water"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-recognize-water",
+      "kind": "recognize",
+      "title": "水不多但够两个人",
+      "prompt": "按清单给定的水量，选择同时保留两条信息的句子。",
+      "requiresWordIds": ["word-much", "word-enough", "word-water", "word-two", "word-many", "word-banana"],
+      "speaker": "情境卡",
+      "line": "We do not have much water, but we have enough for two people.",
+      "lineTranslation": "我们的水不多，但够两个人喝。",
+      "options": [
+        {
+          "id": "quantity-language-recognize-water-right",
+          "english": "We do not have much water, but we have enough for two people.",
+          "translation": "我们的水不多，但够两个人喝。",
+          "wordIds": ["word-much", "word-enough", "word-water", "word-two"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "quantity-language-recognize-water-other",
+          "english": "We have many bananas.",
+          "translation": "我们有许多香蕉。",
+          "wordIds": ["word-many", "word-banana"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-order-question",
+      "kind": "order",
+      "title": "拼出是否有面包的询问",
+      "prompt": "只提出库存问题，还没有面包库存答复。",
+      "requiresWordIds": ["word-we", "word-have", "word-any", "word-bread"],
+      "speaker": "你",
+      "tokens": ["Do", "we", "have", "any", "bread?"],
+      "options": [
+        {
+          "id": "quantity-language-order-question-right",
+          "english": "Do we have any bread?",
+          "translation": "我们有面包吗？",
+          "wordIds": ["word-we", "word-have", "word-any", "word-bread"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-choose-fruit",
+      "kind": "choice",
+      "title": "选要带的苹果数",
+      "prompt": "虚构清单有三个苹果；你可决定带一个或把三个全带上。",
+      "requiresWordIds": ["word-one", "word-apple", "word-all", "word-three"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "quantity-language-choose-fruit-one",
+          "english": "I will take one apple.",
+          "translation": "我会带一个苹果。",
+          "wordIds": ["word-one", "word-apple"],
+          "acceptable": true,
+          "feedback": "你选择了带一个苹果，后面会沿用这个选择。",
+          "effects": { "fruit": "one" }
+        },
+        {
+          "id": "quantity-language-choose-fruit-all",
+          "english": "I will take all three apples.",
+          "translation": "我会把三个苹果全带上。",
+          "wordIds": ["word-all", "word-three", "word-apple"],
+          "acceptable": true,
+          "feedback": "你选择了带全部三个苹果，后面会沿用这个选择。",
+          "effects": { "fruit": "all" }
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-express-fruit",
+      "kind": "express",
+      "title": "说清这次苹果数量",
+      "prompt": "保持你选择的精确数量。",
+      "requiresWordIds": ["word-one", "word-apple", "word-all", "word-three"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "fruit": "one" },
+          "options": [
+            {
+              "id": "quantity-language-fruit-one",
+              "english": "I will take one apple.",
+              "translation": "我会带一个苹果。",
+              "wordIds": ["word-one", "word-apple"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": ["I will take one apple.", "I'll take one apple.", "I am going to take one apple."]
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "all" },
+          "options": [
+            {
+              "id": "quantity-language-fruit-all",
+              "english": "I will take all three apples.",
+              "translation": "我会把三个苹果全带上。",
+              "wordIds": ["word-all", "word-three", "word-apple"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will take all three apples.",
+                "I'll take all three apples.",
+                "All three apples will come with me."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-choose-question",
+      "kind": "choice",
+      "title": "选要询问的库存物品",
+      "prompt": "水和面包都可以继续询问；本课下一步只记录提出问题。",
+      "requiresWordIds": ["word-any", "word-water", "word-bread"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "quantity-language-choose-question-water",
+          "english": "Do we have any water?",
+          "translation": "我们有水吗？",
+          "wordIds": ["word-any", "word-water"],
+          "acceptable": true,
+          "feedback": "你选择了询问是否还有水，后面会沿用这个选择。",
+          "effects": { "question": "water" }
+        },
+        {
+          "id": "quantity-language-choose-question-bread",
+          "english": "Do we have any bread?",
+          "translation": "我们有面包吗？",
+          "wordIds": ["word-any", "word-bread"],
+          "acceptable": true,
+          "feedback": "你选择了询问是否还有面包，后面会沿用这个选择。",
+          "effects": { "question": "bread" }
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-express-stock",
+      "kind": "express",
+      "title": "向同伴询问库存",
+      "prompt": "按你选的物品，询问是否有；不要改成已经拿到物品。",
+      "requiresWordIds": ["word-any", "word-water", "word-bread"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "question": "water" },
+          "options": [
+            {
+              "id": "quantity-language-stock-water",
+              "english": "Do we have any water?",
+              "translation": "我们有水吗？",
+              "wordIds": ["word-any", "word-water"],
+              "acceptable": true,
+              "feedback": "你提出了库存问题；情境还没有给出新的库存答复。",
+              "accepted": ["Do we have any water?", "Is there any water for us?", "Have we got any water?"]
+            }
+          ]
+        },
+        {
+          "when": { "question": "bread" },
+          "options": [
+            {
+              "id": "quantity-language-stock-bread",
+              "english": "Do we have any bread?",
+              "translation": "我们有面包吗？",
+              "wordIds": ["word-any", "word-bread"],
+              "acceptable": true,
+              "feedback": "你提出了库存问题；情境还没有给出新的库存答复。",
+              "accepted": ["Do we have any bread?", "Is there any bread for us?", "Have we got any bread?"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-quantity-language-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "fruit": "one", "question": "water" },
+          "prompt": "这次你计划带一个苹果，并询问是否有水；这项库存询问还没有新答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "quantity-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quantity-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "one", "question": "bread" },
+          "prompt": "这次你计划带一个苹果，并询问是否有面包；这项库存询问还没有新答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "quantity-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quantity-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "all", "question": "water" },
+          "prompt": "这次你计划把三个苹果全带上，并询问是否有水；这项库存询问还没有新答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "quantity-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quantity-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "fruit": "all", "question": "bread" },
+          "prompt": "这次你计划把三个苹果全带上，并询问是否有面包；这项库存询问还没有新答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "quantity-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "quantity-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读虚构野餐物品卡，分清一些、任何、全部、两者与数量多少；选固定数量的水果，再提出水或面包的库存问题。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 41,
+    "theme": "communication"
+  }
+}

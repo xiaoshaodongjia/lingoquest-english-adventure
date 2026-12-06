@@ -1,0 +1,1053 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-food-day",
+  "type": "application",
+  "title": "逛市场，再到餐厅吃午饭",
+  "description": "先为明天在家用餐选择半公斤西红柿或葡萄，再与朋友到模拟餐厅吃午饭。午餐菜单提供牛肉或鱼肉配米饭；本次温和套餐不加酱汁，辣味套餐多给酱汁。食材、菜肴与口味分别选择，共八种组合。",
+  "contextDefaults": {
+    "produce": null,
+    "dish": null,
+    "taste": null
+  },
+  "words": [
+    {
+      "id": "word-vegetable",
+      "english": "vegetable",
+      "translation": "蔬菜",
+      "example": "I would like some vegetables.",
+      "exampleTranslation": "我想买一些蔬菜。"
+    },
+    {
+      "id": "word-tomato",
+      "english": "tomato",
+      "translation": "西红柿；番茄",
+      "example": "Half a kilo of tomatoes, please. Are these tomatoes fresh?",
+      "exampleTranslation": "请给我半公斤西红柿。这些西红柿新鲜吗？"
+    },
+    {
+      "id": "word-potato",
+      "english": "potato",
+      "translation": "土豆",
+      "example": "Some potatoes, please.",
+      "exampleTranslation": "请给我一些土豆。"
+    },
+    {
+      "id": "word-carrot",
+      "english": "carrot",
+      "translation": "胡萝卜",
+      "example": "Some carrots, please.",
+      "exampleTranslation": "请给我一些胡萝卜。"
+    },
+    {
+      "id": "word-onion",
+      "english": "onion",
+      "translation": "洋葱",
+      "example": "Some onions, please.",
+      "exampleTranslation": "请给我一些洋葱。"
+    },
+    {
+      "id": "word-grape",
+      "english": "grape",
+      "translation": "葡萄",
+      "example": "Half a kilo of grapes, please. Are these grapes ripe?",
+      "exampleTranslation": "请给我半公斤葡萄。这些葡萄成熟了吗？"
+    },
+    {
+      "id": "word-kilo",
+      "english": "kilo",
+      "translation": "千克（公斤）",
+      "example": "Half a kilo, please. Half a kilo of tomatoes, please. Half a kilo of grapes, please.",
+      "exampleTranslation": "请给我半公斤。请给我半公斤西红柿。请给我半公斤葡萄。 kilo 是公斤，half a kilo 是半公斤；本次份量固定，无需换算。"
+    },
+    {
+      "id": "word-half",
+      "english": "half",
+      "translation": "一半；半份",
+      "example": "Half a kilo, please. Half a kilo of tomatoes, please. Half a kilo of grapes, please.",
+      "exampleTranslation": "请给我半公斤。请给我半公斤西红柿。请给我半公斤葡萄。"
+    },
+    {
+      "id": "word-fresh",
+      "english": "fresh",
+      "translation": "新鲜的",
+      "example": "Half a kilo of tomatoes, please. Are these tomatoes fresh?",
+      "exampleTranslation": "请给我半公斤西红柿。这些西红柿新鲜吗？fresh 说新鲜程度。"
+    },
+    {
+      "id": "word-ripe",
+      "english": "ripe",
+      "translation": "成熟的",
+      "example": "Half a kilo of grapes, please. Are these grapes ripe?",
+      "exampleTranslation": "请给我半公斤葡萄。这些葡萄成熟了吗？ripe 说成熟程度，与 fresh 分开。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "Can I have a bag, please?",
+      "exampleTranslation": "可以请你给我一个袋子吗？"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "A table for two, please. Can I have a bowl and a plate, please?",
+      "exampleTranslation": "请安排一张两人餐桌。可以请你给我一个碗和一个盘子吗？"
+    },
+    {
+      "id": "word-waiter",
+      "english": "waiter",
+      "translation": "服务员",
+      "example": "The waiter is Leo.",
+      "exampleTranslation": "这位男服务员叫 Leo（本次模拟角色）。"
+    },
+    {
+      "id": "word-order",
+      "english": "order",
+      "translation": "点餐；订购",
+      "example": "I would like to order, please.",
+      "exampleTranslation": "我想点餐，谢谢。"
+    },
+    {
+      "id": "word-dish",
+      "english": "dish",
+      "translation": "菜肴（一道菜）",
+      "example": "I would like the beef dish with rice. I would like the fish dish with rice.",
+      "exampleTranslation": "我想要牛肉配米饭这道菜。我想要鱼肉配米饭这道菜。dish 在这里是一道菜。"
+    },
+    {
+      "id": "word-beef",
+      "english": "beef",
+      "translation": "牛肉",
+      "example": "I would like the beef dish with rice. Make it mild, without sauce, please. I would like the beef dish with rice. Make it spicy, with extra sauce, please.",
+      "exampleTranslation": "我想要牛肉配米饭这道菜。请做成味道温和、不太辣且不加酱汁的。 我想要牛肉配米饭这道菜。请做成辣的且多给酱汁的。 beef 表示牛肉，不说 a beef。"
+    },
+    {
+      "id": "word-fish",
+      "english": "fish",
+      "translation": "鱼；鱼肉",
+      "example": "I would like the fish dish with rice. Make it mild, without sauce, please. I would like the fish dish with rice. Make it spicy, with extra sauce, please.",
+      "exampleTranslation": "我想要鱼肉配米饭这道菜。请做成味道温和、不太辣且不加酱汁的。 我想要鱼肉配米饭这道菜。请做成辣的且多给酱汁的。 这里 fish 表示鱼肉。"
+    },
+    {
+      "id": "word-pork",
+      "english": "pork",
+      "translation": "猪肉",
+      "example": "Pork with rice, please.",
+      "exampleTranslation": "请给我猪肉配米饭。pork 表示猪肉，不说 a pork。"
+    },
+    {
+      "id": "word-pasta",
+      "english": "pasta",
+      "translation": "意大利面（食物）",
+      "example": "Some pasta, please.",
+      "exampleTranslation": "请给我一些意大利面。pasta 在这里不可数，不说 a pasta。"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "Can I have a bowl and a plate, please?",
+      "exampleTranslation": "可以请你给我一个碗和一个盘子吗？"
+    },
+    {
+      "id": "word-plate",
+      "english": "plate",
+      "translation": "盘子",
+      "example": "Can I have a bowl and a plate, please?",
+      "exampleTranslation": "可以请你给我一个碗和一个盘子吗？"
+    },
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "Can I see the menu, please?",
+      "exampleTranslation": "可以请你给我看菜单吗？"
+    },
+    {
+      "id": "word-rice",
+      "english": "rice",
+      "translation": "米饭；大米",
+      "example": "Rice, please.",
+      "exampleTranslation": "请给我米饭。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A table for two, please. Can I have a bowl and a plate, please?",
+      "exampleTranslation": "请安排一张两人餐桌。可以请你给我一个碗和一个盘子吗？please 让餐厅请求更礼貌。"
+    },
+    {
+      "id": "word-spicy",
+      "english": "spicy",
+      "translation": "辣的",
+      "example": "Make it spicy, with extra sauce, please.",
+      "exampleTranslation": "请做成辣味的，并多给酱汁。本次模拟辣味套餐按给定安排多给酱汁。"
+    },
+    {
+      "id": "word-sweet",
+      "english": "sweet",
+      "translation": "甜的",
+      "example": "This sauce is sweet.",
+      "exampleTranslation": "这种酱汁是甜的。"
+    },
+    {
+      "id": "word-sour",
+      "english": "sour",
+      "translation": "酸的",
+      "example": "This sauce is sour.",
+      "exampleTranslation": "这种酱汁是酸的。"
+    },
+    {
+      "id": "word-salty",
+      "english": "salty",
+      "translation": "咸的",
+      "example": "This soup is salty.",
+      "exampleTranslation": "这份汤是咸的。"
+    },
+    {
+      "id": "word-mild",
+      "english": "mild",
+      "translation": "味道温和的；不太辣的",
+      "example": "Make it mild, without sauce, please.",
+      "exampleTranslation": "请做成味道温和、不加酱汁的。本次模拟温和套餐按给定安排不加酱汁。"
+    },
+    {
+      "id": "word-sauce",
+      "english": "sauce",
+      "translation": "酱汁",
+      "example": "Can I have some sauce, please?",
+      "exampleTranslation": "可以请你给我一些酱汁吗？"
+    },
+    {
+      "id": "word-salt",
+      "english": "salt",
+      "translation": "盐",
+      "example": "Please pass the salt and pepper.",
+      "exampleTranslation": "请把盐和胡椒递给我。"
+    },
+    {
+      "id": "word-pepper",
+      "english": "pepper",
+      "translation": "胡椒",
+      "example": "Please pass the salt and pepper.",
+      "exampleTranslation": "请把盐和胡椒递给我。这里 pepper 指胡椒。"
+    },
+    {
+      "id": "word-without",
+      "english": "without",
+      "translation": "没有；不加",
+      "example": "Make it mild, without sauce, please.",
+      "exampleTranslation": "请做成味道温和、不加酱汁的。本次套餐的固定安排。"
+    },
+    {
+      "id": "word-extra",
+      "english": "extra",
+      "translation": "额外的；另外",
+      "example": "Make it spicy, with extra sauce, please.",
+      "exampleTranslation": "请做成辣的，并多给酱汁。本次套餐的固定安排。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "Can I pay by card, please?",
+      "exampleTranslation": "可以请问我能刷卡付款吗？"
+    },
+    {
+      "id": "word-cash",
+      "english": "cash",
+      "translation": "现金",
+      "example": "Can I pay in cash, please?",
+      "exampleTranslation": "可以请问我能用现金付款吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-food-day-market",
+      "title": "市场食材、份量和状态",
+      "wordIds": [
+        "word-vegetable",
+        "word-tomato",
+        "word-potato",
+        "word-carrot",
+        "word-onion",
+        "word-grape",
+        "word-kilo",
+        "word-half",
+        "word-fresh",
+        "word-ripe",
+        "word-bag"
+      ]
+    },
+    {
+      "id": "group-food-day-restaurant",
+      "title": "餐厅服务与菜肴",
+      "wordIds": [
+        "word-table",
+        "word-waiter",
+        "word-order",
+        "word-dish",
+        "word-beef",
+        "word-fish",
+        "word-pork",
+        "word-pasta",
+        "word-bowl",
+        "word-plate",
+        "word-menu",
+        "word-rice",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-food-day-requests",
+      "title": "口味、酱汁与付款",
+      "wordIds": [
+        "word-spicy",
+        "word-sweet",
+        "word-sour",
+        "word-salty",
+        "word-mild",
+        "word-sauce",
+        "word-salt",
+        "word-pepper",
+        "word-without",
+        "word-extra",
+        "word-card",
+        "word-cash"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "produce",
+      "title": "给明天买的食材",
+      "values": {
+        "tomatoes": "半公斤西红柿",
+        "grapes": "半公斤葡萄"
+      }
+    },
+    {
+      "key": "dish",
+      "title": "本次午饭选择",
+      "values": {
+        "beef": "牛肉配米饭",
+        "fish": "鱼肉配米饭"
+      }
+    },
+    {
+      "key": "taste",
+      "title": "本次模拟套餐做法",
+      "values": {
+        "mild": "味道温和、不加酱汁",
+        "spicy": "辣味、多给酱汁"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-food-day-teach-market",
+      "kind": "teach",
+      "title": "先看市场词句与完整请求",
+      "prompt": "你和朋友在模拟市场为明天在家用餐买食材。摊位有西红柿和葡萄，本次采购份量固定半公斤；蔬菜名和 grapes 在量词后用复数。先看完整采购请求和新鲜／成熟问题。",
+      "requiresWordIds": [],
+      "groupId": "group-food-day-market"
+    },
+    {
+      "id": "unit-food-day-choose-produce",
+      "kind": "choice",
+      "title": "选一种给明天买的食材",
+      "prompt": "为明天在家用餐，按偏好选择半公斤西红柿或葡萄。两种都可选择，随后到餐厅再点今天的午饭。",
+      "requiresWordIds": ["word-tomato", "word-grape", "word-half", "word-kilo"],
+      "line": "Would you like tomatoes or grapes?",
+      "lineTranslation": "你想买西红柿，还是葡萄？",
+      "speaker": "市场摊主",
+      "options": [
+        {
+          "id": "food-day-choose-tomatoes",
+          "english": "Tomatoes, please.",
+          "translation": "请给我西红柿。",
+          "wordIds": ["word-tomato"],
+          "acceptable": true,
+          "feedback": "已记下本次选择西红柿，下一步按半公斤提出请求。",
+          "effects": {
+            "produce": "tomatoes"
+          }
+        },
+        {
+          "id": "food-day-choose-grapes",
+          "english": "Grapes, please.",
+          "translation": "请给我葡萄。",
+          "wordIds": ["word-grape"],
+          "acceptable": true,
+          "feedback": "已记下本次选择葡萄，下一步按半公斤提出请求。",
+          "effects": {
+            "produce": "grapes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-food-day-order-quantity",
+      "kind": "order",
+      "title": "拼出本次半公斤份量",
+      "prompt": "摊主已经知道你选了哪种食材，现在问要多少。按本次固定采购份量说“半公斤，谢谢”。",
+      "requiresWordIds": ["word-half", "word-kilo"],
+      "line": "How much would you like?",
+      "lineTranslation": "你想要多少？",
+      "speaker": "市场摊主",
+      "tokens": ["Half", "a kilo", "please"],
+      "options": [
+        {
+          "id": "food-day-half-kilo",
+          "english": "Half a kilo, please.",
+          "translation": "请给我半公斤。",
+          "wordIds": ["word-half", "word-kilo"],
+          "acceptable": true,
+          "feedback": "你说明了本次固定半公斤的采购份量。",
+          "accepted": [
+            "Half a kilo, please.",
+            "Half a kilo.",
+            "I would like half a kilo, please.",
+            "I'd like half a kilo, please."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-day-express-quality",
+      "kind": "express",
+      "title": "自己说明采购并询问食材状态",
+      "prompt": "按实际食材选择说出份量，再问新鲜或成熟状态。",
+      "requiresWordIds": ["word-half", "word-kilo", "word-tomato", "word-grape", "word-fresh", "word-ripe"],
+      "speaker": "市场摊主",
+      "line": "Which produce would you like, and how much?",
+      "lineTranslation": "你想要哪种食材、多少份量？",
+      "cases": [
+        {
+          "when": {
+            "produce": "tomatoes"
+          },
+          "prompt": "你选了半公斤西红柿。向摊主说明完整份量，并询问这些西红柿是否新鲜。",
+          "options": [
+            {
+              "id": "food-day-quality-tomatoes",
+              "english": "Half a kilo of tomatoes, please. Are these tomatoes fresh?",
+              "translation": "请给我半公斤西红柿。这些西红柿新鲜吗？",
+              "wordIds": ["word-half", "word-kilo", "word-tomato", "word-fresh"],
+              "acceptable": true,
+              "feedback": "你说明了份量，并询问了食材的新鲜状态。",
+              "accepted": [
+                "Half a kilo of tomatoes, please. Are these tomatoes fresh?",
+                "I would like half a kilo of tomatoes, please. Are these tomatoes fresh?",
+                "Can I have half a kilo of tomatoes, please? Are these tomatoes fresh?",
+                "I'd like half a kilo of tomatoes. Are these tomatoes fresh?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes"
+          },
+          "prompt": "你选了半公斤葡萄。向摊主说明完整份量，并询问这些葡萄是否成熟。",
+          "options": [
+            {
+              "id": "food-day-quality-grapes",
+              "english": "Half a kilo of grapes, please. Are these grapes ripe?",
+              "translation": "请给我半公斤葡萄。这些葡萄成熟吗？",
+              "wordIds": ["word-half", "word-kilo", "word-grape", "word-ripe"],
+              "acceptable": true,
+              "feedback": "你说明了份量，并询问了食材的成熟状态。",
+              "accepted": [
+                "Half a kilo of grapes, please. Are these grapes ripe?",
+                "I would like half a kilo of grapes, please. Are these grapes ripe?",
+                "Can I have half a kilo of grapes, please? Are these grapes ripe?",
+                "I'd like half a kilo of grapes. Are these grapes ripe?"
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "What does ripe mean?",
+        "translation": "ripe 是什么意思？",
+        "reply": "Ripe means ready to eat.",
+        "replyTranslation": "这里 ripe 表示水果已经成熟、达到通常可食用的成熟程度。"
+      }
+    },
+    {
+      "id": "unit-food-day-teach-restaurant",
+      "kind": "teach",
+      "title": "再看餐厅词卡和模拟菜单",
+      "prompt": "采购完，你和朋友到餐厅吃午饭。男服务员 Leo 接待两人，本次模拟午餐提供牛肉或鱼肉配米饭。先读双语完整句型；肉类和 pasta 作为食物时按不可数名词理解。",
+      "requiresWordIds": [],
+      "groupId": "group-food-day-restaurant"
+    },
+    {
+      "id": "unit-food-day-order-table",
+      "kind": "order",
+      "title": "拼出两人餐桌请求",
+      "prompt": "你和朋友需要一张两人餐桌。用三个词块提出请求。",
+      "requiresWordIds": ["word-table", "word-please"],
+      "tokens": ["A table", "for two", "please"],
+      "options": [
+        {
+          "id": "food-day-table-two",
+          "english": "A table for two, please.",
+          "translation": "请安排一张两人餐桌。",
+          "wordIds": ["word-table", "word-please"],
+          "acceptable": true,
+          "feedback": "你说清了本次两人餐桌需求。",
+          "accepted": [
+            "A table for two, please.",
+            "Can we have a table for two, please?",
+            "Could we have a table for two, please?",
+            "We'd like a table for two, please."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-day-choose-dish",
+      "kind": "choice",
+      "title": "选一道本次午餐",
+      "prompt": "本次模拟菜单提供牛肉配米饭或鱼肉配米饭。选一种你想吃的午饭，之后再选本次套餐做法。",
+      "requiresWordIds": ["word-beef", "word-fish", "word-rice", "word-dish", "word-please"],
+      "line": "Which dish would you like?",
+      "lineTranslation": "你想要哪一道菜？",
+      "speaker": "男服务员 Leo",
+      "options": [
+        {
+          "id": "food-day-choose-beef",
+          "english": "Beef with rice, please.",
+          "translation": "请给我牛肉配米饭。",
+          "wordIds": ["word-beef", "word-rice", "word-please"],
+          "acceptable": true,
+          "feedback": "本次午餐已选牛肉配米饭。",
+          "effects": {
+            "dish": "beef"
+          }
+        },
+        {
+          "id": "food-day-choose-fish",
+          "english": "Fish with rice, please.",
+          "translation": "请给我鱼肉配米饭。",
+          "wordIds": ["word-fish", "word-rice", "word-please"],
+          "acceptable": true,
+          "feedback": "本次午餐已选鱼肉配米饭。",
+          "effects": {
+            "dish": "fish"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-food-day-teach-requests",
+      "kind": "teach",
+      "title": "最后看本次套餐做法与付款请求",
+      "prompt": "本次模拟菜单提供两种套餐做法：mild 为温和、不加酱汁，spicy 为辣味、多给酱汁，两种都可选择。先读牛肉／鱼肉与两种做法的完整表达，以及递盐和胡椒、刷卡／现金付款的请求。",
+      "requiresWordIds": [],
+      "groupId": "group-food-day-requests"
+    },
+    {
+      "id": "unit-food-day-choose-taste",
+      "kind": "choice",
+      "title": "选本次套餐的做法",
+      "prompt": "根据本次模拟菜单，选味道温和、不加酱汁，或辣味、多给酱汁。你的菜肴选择保留，只选择做法。",
+      "requiresWordIds": [
+        "word-mild",
+        "word-spicy",
+        "word-without",
+        "word-extra",
+        "word-sauce",
+        "word-please"
+      ],
+      "line": "Would you like it mild or spicy?",
+      "lineTranslation": "你想要温和做法，还是辣味做法？",
+      "speaker": "男服务员 Leo",
+      "options": [
+        {
+          "id": "food-day-choose-mild",
+          "english": "Mild, without sauce, please.",
+          "translation": "请做成味道温和、不加酱汁的。",
+          "wordIds": ["word-mild", "word-without", "word-sauce", "word-please"],
+          "acceptable": true,
+          "feedback": "本次按模拟温和套餐的固定安排记下不加酱汁。",
+          "effects": {
+            "taste": "mild"
+          }
+        },
+        {
+          "id": "food-day-choose-spicy",
+          "english": "Spicy, with extra sauce, please.",
+          "translation": "请做成辣味的，并多给酱汁。",
+          "wordIds": ["word-spicy", "word-extra", "word-sauce", "word-please"],
+          "acceptable": true,
+          "feedback": "本次按模拟辣味套餐的固定安排记下多给酱汁。",
+          "effects": {
+            "taste": "spicy"
+          }
+        }
+      ],
+      "clarification": {
+        "english": "What comes with the mild dish?",
+        "translation": "本次温和菜肴配什么安排？",
+        "reply": "For this meal, the mild dish comes without sauce.",
+        "replyTranslation": "按本次模拟套餐，温和菜肴不加酱汁。"
+      }
+    },
+    {
+      "id": "unit-food-day-express-meal",
+      "kind": "express",
+      "title": "自己说清刚才选的午餐",
+      "prompt": "按本次选择，说清菜肴、米饭和套餐做法。",
+      "requiresWordIds": [
+        "word-beef",
+        "word-fish",
+        "word-dish",
+        "word-rice",
+        "word-mild",
+        "word-spicy",
+        "word-without",
+        "word-extra",
+        "word-sauce",
+        "word-please"
+      ],
+      "line": "What would you like to order?",
+      "lineTranslation": "你想点什么？",
+      "speaker": "男服务员 Leo",
+      "cases": [
+        {
+          "when": {
+            "dish": "beef",
+            "taste": "mild"
+          },
+          "prompt": "你选了牛肉配米饭，并选择本次味道温和、不加酱汁套餐。向 Leo 说清菜肴和做法，可以分成两个短句。",
+          "options": [
+            {
+              "id": "food-day-confirm-beef-mild",
+              "english": "I would like the beef dish with rice. Make it mild, without sauce, please.",
+              "translation": "我想要牛肉配米饭这道菜。请做成味道温和、不加酱汁的。",
+              "wordIds": [
+                "word-beef",
+                "word-dish",
+                "word-rice",
+                "word-mild",
+                "word-without",
+                "word-sauce",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你带着实际菜肴与口味选择提出了完整午餐请求，没有替换为别的食材或做法。",
+              "accepted": [
+                "I would like the beef dish with rice. Make it mild, without sauce, please.",
+                "I'd like the beef dish with rice. Make it mild, without sauce, please.",
+                "Can I have the beef dish with rice? Please make it mild, without sauce.",
+                "The beef dish with rice, please. I would like it mild, without sauce."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "beef",
+            "taste": "spicy"
+          },
+          "prompt": "你选了牛肉配米饭，并选择本次辣味、多给酱汁套餐。向 Leo 说清菜肴和做法，可以分成两个短句。",
+          "options": [
+            {
+              "id": "food-day-confirm-beef-spicy",
+              "english": "I would like the beef dish with rice. Make it spicy, with extra sauce, please.",
+              "translation": "我想要牛肉配米饭这道菜。请做成辣味、多给酱汁的。",
+              "wordIds": [
+                "word-beef",
+                "word-dish",
+                "word-rice",
+                "word-spicy",
+                "word-extra",
+                "word-sauce",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你带着实际菜肴与口味选择提出了完整午餐请求，没有替换为别的食材或做法。",
+              "accepted": [
+                "I would like the beef dish with rice. Make it spicy, with extra sauce, please.",
+                "I'd like the beef dish with rice. Make it spicy, with extra sauce, please.",
+                "Can I have the beef dish with rice? Please make it spicy, with extra sauce.",
+                "The beef dish with rice, please. I would like it spicy, with extra sauce."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "fish",
+            "taste": "mild"
+          },
+          "prompt": "你选了鱼肉配米饭，并选择本次味道温和、不加酱汁套餐。向 Leo 说清菜肴和做法，可以分成两个短句。",
+          "options": [
+            {
+              "id": "food-day-confirm-fish-mild",
+              "english": "I would like the fish dish with rice. Make it mild, without sauce, please.",
+              "translation": "我想要鱼肉配米饭这道菜。请做成味道温和、不加酱汁的。",
+              "wordIds": [
+                "word-fish",
+                "word-dish",
+                "word-rice",
+                "word-mild",
+                "word-without",
+                "word-sauce",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你带着实际菜肴与口味选择提出了完整午餐请求，没有替换为别的食材或做法。",
+              "accepted": [
+                "I would like the fish dish with rice. Make it mild, without sauce, please.",
+                "I'd like the fish dish with rice. Make it mild, without sauce, please.",
+                "Can I have the fish dish with rice? Please make it mild, without sauce.",
+                "The fish dish with rice, please. I would like it mild, without sauce."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "dish": "fish",
+            "taste": "spicy"
+          },
+          "prompt": "你选了鱼肉配米饭，并选择本次辣味、多给酱汁套餐。向 Leo 说清菜肴和做法，可以分成两个短句。",
+          "options": [
+            {
+              "id": "food-day-confirm-fish-spicy",
+              "english": "I would like the fish dish with rice. Make it spicy, with extra sauce, please.",
+              "translation": "我想要鱼肉配米饭这道菜。请做成辣味、多给酱汁的。",
+              "wordIds": [
+                "word-fish",
+                "word-dish",
+                "word-rice",
+                "word-spicy",
+                "word-extra",
+                "word-sauce",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "你带着实际菜肴与口味选择提出了完整午餐请求，没有替换为别的食材或做法。",
+              "accepted": [
+                "I would like the fish dish with rice. Make it spicy, with extra sauce, please.",
+                "I'd like the fish dish with rice. Make it spicy, with extra sauce, please.",
+                "Can I have the fish dish with rice? Please make it spicy, with extra sauce.",
+                "The fish dish with rice, please. I would like it spicy, with extra sauce."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-day-order-seasoning",
+      "kind": "order",
+      "title": "拼出递调味品的请求",
+      "prompt": "同伴身旁有盐和胡椒。按词卡句型，请同伴递过来；不推断你一定需要把它们加进食物。",
+      "requiresWordIds": ["word-salt", "word-pepper", "word-please"],
+      "tokens": ["Please", "pass", "the salt", "and", "pepper"],
+      "options": [
+        {
+          "id": "food-day-pass-seasoning",
+          "english": "Please pass the salt and pepper.",
+          "translation": "请把盐和胡椒递给我。",
+          "wordIds": ["word-salt", "word-pepper", "word-please"],
+          "acceptable": true,
+          "feedback": "你礼貌地提出了递调味品的请求。",
+          "accepted": [
+            "Please pass the salt and pepper.",
+            "Could you pass the salt and pepper, please?",
+            "Can you pass the salt and pepper, please?",
+            "May I have the salt and pepper, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-day-express-payment",
+      "kind": "express",
+      "title": "自己问一种付款方式",
+      "prompt": "本次模拟餐厅支持刷卡和现金付款，两种都可选择。自己选一种付款方式向服务员询问。",
+      "requiresWordIds": ["word-card", "word-cash", "word-please"],
+      "line": "How would you like to pay?",
+      "lineTranslation": "你想怎样付款？",
+      "speaker": "男服务员 Leo",
+      "options": [
+        {
+          "id": "food-day-pay-card",
+          "english": "Can I pay by card, please?",
+          "translation": "可以请问我能刷卡付款吗？",
+          "wordIds": ["word-card", "word-please"],
+          "acceptable": true,
+          "feedback": "你礼貌地询问了刷卡付款方式。",
+          "accepted": [
+            "Can I pay by card, please?",
+            "May I pay by card, please?",
+            "Could I pay by card, please?",
+            "I'd like to pay by card, please."
+          ]
+        },
+        {
+          "id": "food-day-pay-cash",
+          "english": "Can I pay in cash, please?",
+          "translation": "可以请问我能用现金付款吗？",
+          "wordIds": ["word-cash", "word-please"],
+          "acceptable": true,
+          "feedback": "你礼貌地询问了现金付款方式。",
+          "accepted": [
+            "Can I pay in cash, please?",
+            "May I pay in cash, please?",
+            "Could I pay in cash, please?",
+            "I'd like to pay in cash, please."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-food-day-review",
+      "kind": "review",
+      "title": "回顾采购与午饭两件小事",
+      "prompt": "按本次三个实际选择回顾采购与点餐。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "produce": "tomatoes",
+            "dish": "beef",
+            "taste": "mild"
+          },
+          "prompt": "这次你为明天用餐选了半公斤西红柿，并询问是否新鲜；午饭选了牛肉配米饭，请求按本次菜单做成味道温和、不加酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of tomatoes. Beef with rice, mild.",
+          "lineTranslation": "半公斤西红柿的采购请求；牛肉配米饭，味道温和、不加酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "tomatoes",
+            "dish": "beef",
+            "taste": "spicy"
+          },
+          "prompt": "这次你为明天用餐选了半公斤西红柿，并询问是否新鲜；午饭选了牛肉配米饭，请求按本次菜单做成辣味、多给酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of tomatoes. Beef with rice, spicy.",
+          "lineTranslation": "半公斤西红柿的采购请求；牛肉配米饭，辣味、多给酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "tomatoes",
+            "dish": "fish",
+            "taste": "mild"
+          },
+          "prompt": "这次你为明天用餐选了半公斤西红柿，并询问是否新鲜；午饭选了鱼肉配米饭，请求按本次菜单做成味道温和、不加酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of tomatoes. Fish with rice, mild.",
+          "lineTranslation": "半公斤西红柿的采购请求；鱼肉配米饭，味道温和、不加酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "tomatoes",
+            "dish": "fish",
+            "taste": "spicy"
+          },
+          "prompt": "这次你为明天用餐选了半公斤西红柿，并询问是否新鲜；午饭选了鱼肉配米饭，请求按本次菜单做成辣味、多给酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of tomatoes. Fish with rice, spicy.",
+          "lineTranslation": "半公斤西红柿的采购请求；鱼肉配米饭，辣味、多给酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "dish": "beef",
+            "taste": "mild"
+          },
+          "prompt": "这次你为明天用餐选了半公斤葡萄，并询问是否成熟；午饭选了牛肉配米饭，请求按本次菜单做成味道温和、不加酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of grapes. Beef with rice, mild.",
+          "lineTranslation": "半公斤葡萄的采购请求；牛肉配米饭，味道温和、不加酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "dish": "beef",
+            "taste": "spicy"
+          },
+          "prompt": "这次你为明天用餐选了半公斤葡萄，并询问是否成熟；午饭选了牛肉配米饭，请求按本次菜单做成辣味、多给酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of grapes. Beef with rice, spicy.",
+          "lineTranslation": "半公斤葡萄的采购请求；牛肉配米饭，辣味、多给酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "dish": "fish",
+            "taste": "mild"
+          },
+          "prompt": "这次你为明天用餐选了半公斤葡萄，并询问是否成熟；午饭选了鱼肉配米饭，请求按本次菜单做成味道温和、不加酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of grapes. Fish with rice, mild.",
+          "lineTranslation": "半公斤葡萄的采购请求；鱼肉配米饭，味道温和、不加酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "dish": "fish",
+            "taste": "spicy"
+          },
+          "prompt": "这次你为明天用餐选了半公斤葡萄，并询问是否成熟；午饭选了鱼肉配米饭，请求按本次菜单做成辣味、多给酱汁的套餐。你想回看词句，还是换一种选择再试？",
+          "line": "Half a kilo of grapes. Fish with rice, spicy.",
+          "lineTranslation": "半公斤葡萄的采购请求；鱼肉配米饭，辣味、多给酱汁。",
+          "options": [
+            {
+              "id": "food-day-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看词句，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "food-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种选择再试；本次记录保留实际选项。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "为明天用餐去市场买食材，再到餐厅选午饭和口味，带着实际选择说明请求。",
+    "icon": "cup",
+    "minutes": 18,
+    "order": 19,
+    "theme": "food"
+  }
+}

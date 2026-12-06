@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-wellbeing-third",
+  "type": "teaching",
+  "title": "核对饮水与食物相关信息",
+  "description": "在核对饮水与食物相关信息的情境里学习新词，听懂例句，并练习说清下一步计划。",
+  "contextDefaults": {
+    "focus": null
+  },
+  "words": [
+    {
+      "id": "word-nutritious",
+      "english": "nutritious",
+      "translation": "有营养的",
+      "example": "We will hydrate before the walk and pack a nutritious meal.",
+      "exampleTranslation": "我们会在步行前补充水分，并带上一份有营养的餐食。"
+    },
+    {
+      "id": "word-hydrate",
+      "english": "hydrate",
+      "translation": "补充水分；使水合",
+      "example": "We will hydrate before the walk and pack a nutritious meal.",
+      "exampleTranslation": "我们会在步行前补充水分，并带上一份有营养的餐食。"
+    },
+    {
+      "id": "word-hydration",
+      "english": "hydration",
+      "translation": "补水；水分补充",
+      "example": "Hydration can help prevent dehydration. I will check the hydration plan. I am going to check the hydration plan. I plan to check the hydration plan.",
+      "exampleTranslation": "补充水分有助于预防脱水。 我会核对补水计划。 我打算核对补水计划。 我计划核对补水计划。"
+    },
+    {
+      "id": "word-dehydration",
+      "english": "dehydration",
+      "translation": "脱水",
+      "example": "Hydration can help prevent dehydration.",
+      "exampleTranslation": "补充水分有助于预防脱水。"
+    },
+    {
+      "id": "word-allergen",
+      "english": "allergen",
+      "translation": "过敏原",
+      "example": "Check whether an allergen or food intolerance is listed on the form. I will check the allergen information. I am going to check the allergen information. I plan to check the allergen information.",
+      "exampleTranslation": "核对表格上是否列有过敏原或食物不耐受情况。 我会核对过敏原信息。 我打算核对过敏原信息。 我计划核对过敏原信息。"
+    },
+    {
+      "id": "word-intolerance",
+      "english": "intolerance",
+      "translation": "不耐受；不能容忍",
+      "example": "Check whether an allergen or food intolerance is listed on the form.",
+      "exampleTranslation": "核对表格上是否列有过敏原或食物不耐受情况。"
+    },
+    {
+      "id": "word-tolerance",
+      "english": "tolerance",
+      "translation": "耐受性；容忍",
+      "example": "Food tolerance varies, so I may not tolerate this ingredient.",
+      "exampleTranslation": "对食物的耐受性各不相同，因此我可能无法耐受这种食材。"
+    },
+    {
+      "id": "word-tolerate",
+      "english": "tolerate",
+      "translation": "耐受；容忍",
+      "example": "Food tolerance varies, so I may not tolerate this ingredient.",
+      "exampleTranslation": "对食物的耐受性各不相同，因此我可能无法耐受这种食材。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will check the allergen information. I will check the hydration plan.",
+      "exampleTranslation": "我会核对过敏原信息。 我会核对补水计划。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the plan.",
+      "exampleTranslation": "我会阅读计划。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the allergen information. I will check the hydration plan.",
+      "exampleTranslation": "我会核对过敏原信息。 我会核对补水计划。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-wellbeing-third-1",
+      "title": "词卡 1",
+      "wordIds": ["word-nutritious", "word-hydrate", "word-hydration", "word-dehydration", "word-allergen"]
+    },
+    {
+      "id": "group-work-wellbeing-third-2",
+      "title": "词卡 2",
+      "wordIds": ["word-intolerance", "word-tolerance", "word-tolerate"]
+    },
+    {
+      "id": "group-work-wellbeing-third-3",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会核对过敏原信息。",
+        "b": "我会核对补水计划。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-wellbeing-third-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-wellbeing-third-1"
+    },
+    {
+      "id": "unit-work-wellbeing-third-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-wellbeing-third-2"
+    },
+    {
+      "id": "unit-work-wellbeing-third-teach-3",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-wellbeing-third-3"
+    },
+    {
+      "id": "unit-work-wellbeing-third-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-nutritious", "word-hydrate", "word-hydration", "word-dehydration"],
+      "speaker": "同事 Jo",
+      "line": "We will hydrate before the walk and pack a nutritious meal.",
+      "lineTranslation": "我们会在步行前补充水分，并带上一份有营养的餐食。",
+      "options": [
+        {
+          "id": "unit-work-wellbeing-third-recognize-1-yes",
+          "english": "We will hydrate before the walk and pack a nutritious meal.",
+          "translation": "我们会在步行前补充水分，并带上一份有营养的餐食。",
+          "wordIds": ["word-nutritious", "word-hydrate"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-wellbeing-third-recognize-1-other",
+          "english": "Hydration can help prevent dehydration.",
+          "translation": "补充水分有助于预防脱水。",
+          "wordIds": ["word-hydration", "word-dehydration"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-wellbeing-third-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-hydration", "word-dehydration", "word-allergen", "word-intolerance"],
+      "speaker": "同事 Jo",
+      "line": "Hydration can help prevent dehydration.",
+      "lineTranslation": "补充水分有助于预防脱水。",
+      "options": [
+        {
+          "id": "unit-work-wellbeing-third-recognize-2-yes",
+          "english": "Hydration can help prevent dehydration.",
+          "translation": "补充水分有助于预防脱水。",
+          "wordIds": ["word-hydration", "word-dehydration"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-wellbeing-third-recognize-2-other",
+          "english": "Check whether an allergen or food intolerance is listed on the form.",
+          "translation": "核对表格上是否列有过敏原或食物不耐受情况。",
+          "wordIds": ["word-allergen", "word-intolerance"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-wellbeing-third-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-allergen", "word-intolerance", "word-tolerance", "word-tolerate"],
+      "speaker": "同事 Jo",
+      "line": "Check whether an allergen or food intolerance is listed on the form.",
+      "lineTranslation": "核对表格上是否列有过敏原或食物不耐受情况。",
+      "options": [
+        {
+          "id": "unit-work-wellbeing-third-recognize-3-yes",
+          "english": "Check whether an allergen or food intolerance is listed on the form.",
+          "translation": "核对表格上是否列有过敏原或食物不耐受情况。",
+          "wordIds": ["word-allergen", "word-intolerance"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-wellbeing-third-recognize-3-other",
+          "english": "Food tolerance varies, so I may not tolerate this ingredient.",
+          "translation": "对食物的耐受性各不相同，因此我可能无法耐受这种食材。",
+          "wordIds": ["word-tolerance", "word-tolerate"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-wellbeing-third-recognize-4",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-tolerance", "word-tolerate", "word-nutritious", "word-hydrate"],
+      "speaker": "同事 Jo",
+      "line": "Food tolerance varies, so I may not tolerate this ingredient.",
+      "lineTranslation": "对食物的耐受性各不相同，因此我可能无法耐受这种食材。",
+      "options": [
+        {
+          "id": "unit-work-wellbeing-third-recognize-4-yes",
+          "english": "Food tolerance varies, so I may not tolerate this ingredient.",
+          "translation": "对食物的耐受性各不相同，因此我可能无法耐受这种食材。",
+          "wordIds": ["word-tolerance", "word-tolerate"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-wellbeing-third-recognize-4-other",
+          "english": "We will hydrate before the walk and pack a nutritious meal.",
+          "translation": "我们会在步行前补充水分，并带上一份有营养的餐食。",
+          "wordIds": ["word-nutritious", "word-hydrate"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-wellbeing-third-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-allergen", "word-i"],
+      "tokens": ["check", "the", "allergen", "information.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-wellbeing-third-order-plan",
+          "english": "I will check the allergen information.",
+          "translation": "我会核对过敏原信息。",
+          "wordIds": ["word-allergen", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will check the allergen information.",
+            "I am going to check the allergen information.",
+            "I plan to check the allergen information."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-wellbeing-third-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-allergen",
+        "word-hydration",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-wellbeing-third-choose-focus-a",
+          "english": "I will check the allergen information.",
+          "translation": "我会核对过敏原信息。",
+          "wordIds": ["word-allergen", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will check the allergen information.",
+            "I am going to check the allergen information.",
+            "I plan to check the allergen information."
+          ]
+        },
+        {
+          "id": "unit-work-wellbeing-third-choose-focus-b",
+          "english": "I will check the hydration plan.",
+          "translation": "我会核对补水计划。",
+          "wordIds": ["word-hydration", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will check the hydration plan.",
+            "I am going to check the hydration plan.",
+            "I plan to check the hydration plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-wellbeing-third-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-allergen",
+        "word-hydration",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-wellbeing-third-express-focus-a",
+              "english": "I will check the allergen information.",
+              "translation": "我会核对过敏原信息。",
+              "wordIds": ["word-allergen", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the allergen information.",
+                "I am going to check the allergen information.",
+                "I plan to check the allergen information."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-wellbeing-third-express-focus-b",
+              "english": "I will check the hydration plan.",
+              "translation": "我会核对补水计划。",
+              "wordIds": ["word-hydration", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the hydration plan.",
+                "I am going to check the hydration plan.",
+                "I plan to check the hydration plan."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-wellbeing-third-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-wellbeing-third-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 262,
+    "theme": "health",
+    "summary": "认识工作负荷与健康支持；读休息、咨询和营养资料；核对饮水与食物相关信息"
+  }
+}

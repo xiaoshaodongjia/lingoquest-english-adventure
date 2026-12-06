@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-education-first",
+  "type": "teaching",
+  "title": "读考试、作业与研究任务",
+  "description": "读考试、作业与研究任务，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-exam",
+      "english": "exam",
+      "translation": "考试",
+      "example": "My English exam is on Friday. I will prepare for the exam. I am going to prepare for the exam. I plan to prepare for the exam.",
+      "exampleTranslation": "我的英语考试在星期五。 我会准备考试。 我打算准备考试。 我计划准备考试。"
+    },
+    {
+      "id": "word-semester",
+      "english": "semester",
+      "translation": "学期",
+      "example": "The new semester starts in September.",
+      "exampleTranslation": "新学期九月开始。"
+    },
+    {
+      "id": "word-essay",
+      "english": "essay",
+      "translation": "短文；论说文",
+      "example": "I need to write an essay about transport.",
+      "exampleTranslation": "我需要写一篇关于交通的短文。"
+    },
+    {
+      "id": "word-assignment",
+      "english": "assignment",
+      "translation": "作业；任务",
+      "example": "The assignment is due on Monday. I will finish the assignment. I am going to finish the assignment. I plan to finish the assignment.",
+      "exampleTranslation": "这份作业星期一截止。 我会完成作业。 我打算完成作业。 我计划完成作业。"
+    },
+    {
+      "id": "word-coursework",
+      "english": "coursework",
+      "translation": "课程作业",
+      "example": "The teacher explained the coursework requirements.",
+      "exampleTranslation": "老师解释了课程作业的要求。"
+    },
+    {
+      "id": "word-dissertation",
+      "english": "dissertation",
+      "translation": "学位论文；专题论文",
+      "example": "She is writing a dissertation about language learning.",
+      "exampleTranslation": "她正在写一篇关于语言学习的学位论文。"
+    },
+    {
+      "id": "word-thesis",
+      "english": "thesis",
+      "translation": "论文；论点",
+      "example": "His thesis is about urban transport.",
+      "exampleTranslation": "他的论文是关于城市交通的。"
+    },
+    {
+      "id": "word-research",
+      "english": "research",
+      "translation": "研究；调查",
+      "example": "I am doing research for my essay.",
+      "exampleTranslation": "我正在为短文做研究。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-education-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-exam",
+        "word-semester",
+        "word-essay",
+        "word-assignment",
+        "word-coursework",
+        "word-dissertation",
+        "word-thesis",
+        "word-research"
+      ]
+    },
+    {
+      "id": "group-scenario-education-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会准备考试。", "b": "我会完成作业。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-education-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-education-first-1"
+    },
+    {
+      "id": "unit-scenario-education-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-education-first-expressions"
+    },
+    {
+      "id": "unit-scenario-education-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 exam 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "My English exam is on Friday.",
+      "lineTranslation": "我的英语考试在星期五。",
+      "requiresWordIds": ["word-exam", "word-semester"],
+      "options": [
+        {
+          "id": "unit-scenario-education-first-recognize-1-target",
+          "english": "exam",
+          "translation": "考试",
+          "wordIds": ["word-exam"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-education-first-recognize-1-other",
+          "english": "semester",
+          "translation": "学期",
+          "wordIds": ["word-semester"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-education-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 essay 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I need to write an essay about transport.",
+      "lineTranslation": "我需要写一篇关于交通的短文。",
+      "requiresWordIds": ["word-essay", "word-assignment"],
+      "options": [
+        {
+          "id": "unit-scenario-education-first-recognize-2-target",
+          "english": "essay",
+          "translation": "短文；论说文",
+          "wordIds": ["word-essay"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-education-first-recognize-2-other",
+          "english": "assignment",
+          "translation": "作业；任务",
+          "wordIds": ["word-assignment"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-education-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 coursework 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The teacher explained the coursework requirements.",
+      "lineTranslation": "老师解释了课程作业的要求。",
+      "requiresWordIds": ["word-coursework", "word-dissertation"],
+      "options": [
+        {
+          "id": "unit-scenario-education-first-recognize-3-target",
+          "english": "coursework",
+          "translation": "课程作业",
+          "wordIds": ["word-coursework"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-education-first-recognize-3-other",
+          "english": "dissertation",
+          "translation": "学位论文；专题论文",
+          "wordIds": ["word-dissertation"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-education-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 thesis 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "His thesis is about urban transport.",
+      "lineTranslation": "他的论文是关于城市交通的。",
+      "requiresWordIds": ["word-thesis", "word-research"],
+      "options": [
+        {
+          "id": "unit-scenario-education-first-recognize-4-target",
+          "english": "thesis",
+          "translation": "论文；论点",
+          "wordIds": ["word-thesis"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-education-first-recognize-4-other",
+          "english": "research",
+          "translation": "研究；调查",
+          "wordIds": ["word-research"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-education-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会准备考试。",
+      "requiresWordIds": ["word-exam", "word-i"],
+      "tokens": ["I", "will", "prepare", "for", "the", "exam."],
+      "options": [
+        {
+          "id": "unit-scenario-education-first-order-plan",
+          "english": "I will prepare for the exam.",
+          "translation": "我会准备考试。",
+          "wordIds": ["word-exam", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will prepare for the exam.",
+            "I am going to prepare for the exam.",
+            "I plan to prepare for the exam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-education-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-exam",
+        "word-assignment",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-education-first-choose-choice1-a",
+          "english": "I will prepare for the exam.",
+          "translation": "我会准备考试。",
+          "wordIds": ["word-exam", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will prepare for the exam.",
+            "I am going to prepare for the exam.",
+            "I plan to prepare for the exam."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-education-first-choose-choice1-b",
+          "english": "I will finish the assignment.",
+          "translation": "我会完成作业。",
+          "wordIds": ["word-assignment", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will finish the assignment.",
+            "I am going to finish the assignment.",
+            "I plan to finish the assignment."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-education-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-exam",
+        "word-assignment",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-education-first-express-choice1-a",
+              "english": "I will prepare for the exam.",
+              "translation": "我会准备考试。",
+              "wordIds": ["word-exam", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will prepare for the exam.",
+                "I am going to prepare for the exam.",
+                "I plan to prepare for the exam."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-education-first-express-choice1-b",
+              "english": "I will finish the assignment.",
+              "translation": "我会完成作业。",
+              "wordIds": ["word-assignment", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will finish the assignment.",
+                "I am going to finish the assignment.",
+                "I plan to finish the assignment."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-education-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-education-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 324,
+    "theme": "communication",
+    "summary": "2500词进阶场景 · 课程报名与学习任务",
+    "minutes": 10
+  }
+}

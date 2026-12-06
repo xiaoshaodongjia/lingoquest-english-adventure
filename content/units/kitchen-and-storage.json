@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-kitchen-and-storage",
+  "type": "teaching",
+  "title": "看模拟户型，找水槽、厨电和储物位置",
+  "description": "在虚构户型卡上认出水槽、水龙头、烤箱、炉灶、微波炉、橱柜、架子、抽屉和镜子。tap与faucet是同一个水龙头的英美名称；按选择请主人指示厨房或浴室的物品。",
+  "contextDefaults": { "area": null },
+  "words": [
+    {
+      "id": "word-sink",
+      "english": "sink",
+      "translation": "水槽；洗涤槽",
+      "example": "The tap is above the sink. Please show me the sink and tap. Could you show me the sink and tap, please? I'd like you to show me the sink and tap.",
+      "exampleTranslation": "水龙头在水槽上方。 请带我看一下水槽和水龙头。 请带我看一下水槽和水龙头。 请带我看一下水槽和水龙头。"
+    },
+    {
+      "id": "word-tap",
+      "english": "tap",
+      "translation": "水龙头（英式用语）",
+      "example": "The tap is above the sink.",
+      "exampleTranslation": "水龙头在水槽上方。"
+    },
+    {
+      "id": "word-faucet",
+      "english": "faucet",
+      "translation": "水龙头（美式用语）",
+      "example": "This is the faucet, and that is the oven.",
+      "exampleTranslation": "这是水龙头，那是烤箱。"
+    },
+    {
+      "id": "word-oven",
+      "english": "oven",
+      "translation": "烤箱",
+      "example": "This is the faucet, and that is the oven.",
+      "exampleTranslation": "这是水龙头，那是烤箱。"
+    },
+    {
+      "id": "word-stove",
+      "english": "stove",
+      "translation": "炉灶",
+      "example": "The stove is beside the microwave.",
+      "exampleTranslation": "炉灶在微波炉旁边。"
+    },
+    {
+      "id": "word-microwave",
+      "english": "microwave",
+      "translation": "微波炉",
+      "example": "The stove is beside the microwave.",
+      "exampleTranslation": "炉灶在微波炉旁边。"
+    },
+    {
+      "id": "word-cupboard",
+      "english": "cupboard",
+      "translation": "橱柜",
+      "example": "There is a shelf in the cupboard.",
+      "exampleTranslation": "橱柜里有一块搁板。"
+    },
+    {
+      "id": "word-shelf",
+      "english": "shelf",
+      "translation": "架子；搁板",
+      "example": "There is a shelf in the cupboard.",
+      "exampleTranslation": "橱柜里有一块搁板。"
+    },
+    {
+      "id": "word-drawer",
+      "english": "drawer",
+      "translation": "抽屉",
+      "example": "The drawer is below the mirror. Please show me the mirror and drawer. Could you show me the mirror and drawer, please? I'd like you to show me the mirror and drawer.",
+      "exampleTranslation": "抽屉在镜子下方。 请带我看一下镜子和抽屉。 请带我看一下镜子和抽屉。 请带我看一下镜子和抽屉。"
+    },
+    {
+      "id": "word-mirror",
+      "english": "mirror",
+      "translation": "镜子",
+      "example": "The drawer is below the mirror.",
+      "exampleTranslation": "抽屉在镜子下方。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please show me the sink.",
+      "exampleTranslation": "请带我看一下水槽。"
+    },
+    {
+      "id": "word-kitchen",
+      "english": "kitchen",
+      "translation": "厨房",
+      "example": "The sink is in the kitchen.",
+      "exampleTranslation": "水槽在厨房。"
+    },
+    {
+      "id": "word-bathroom",
+      "english": "bathroom",
+      "translation": "浴室；卫生间",
+      "example": "The mirror is in the bathroom.",
+      "exampleTranslation": "镜子在浴室。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-kitchen-and-storage-first",
+      "title": "水槽、水龙头与厨电",
+      "wordIds": ["word-sink", "word-tap", "word-faucet", "word-oven", "word-stove"]
+    },
+    {
+      "id": "group-kitchen-and-storage-second",
+      "title": "微波炉、储物与镜子",
+      "wordIds": ["word-microwave", "word-cupboard", "word-shelf", "word-drawer", "word-mirror"]
+    },
+    {
+      "id": "group-kitchen-and-storage-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-kitchen", "word-bathroom"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "area",
+      "title": "本次请求查看的物品",
+      "values": { "sink": "厨房水槽与水龙头", "mirror": "浴室镜子与抽屉" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-kitchen-and-storage-teach-1",
+      "kind": "teach",
+      "title": "水槽、水龙头与厨电",
+      "prompt": "虚构户型卡明确：厨房左侧是带水龙头的水槽，右侧有烤箱，炉灶与微波炉并排，橱柜内有架子；浴室的抽屉在镜子下方。tap和faucet都指本图的同一个水龙头，不是两件设备。本次主人可以带你看厨房水槽，或浴室镜子与抽屉。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-kitchen-and-storage-first"
+    },
+    {
+      "id": "unit-kitchen-and-storage-teach-2",
+      "kind": "teach",
+      "title": "微波炉、储物与镜子",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-kitchen-and-storage-second"
+    },
+    {
+      "id": "unit-kitchen-and-storage-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-kitchen-and-storage-support"
+    },
+    {
+      "id": "unit-kitchen-and-storage-recognize-1",
+      "kind": "recognize",
+      "title": "找水槽上的水龙头",
+      "prompt": "厨房左侧的水龙头在水槽上方。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-sink", "word-tap", "word-faucet", "word-oven"],
+      "speaker": "模拟主人 Lin",
+      "line": "The tap is above the sink.",
+      "lineTranslation": "水龙头在水槽上方。",
+      "options": [
+        {
+          "id": "unit-kitchen-and-storage-recognize-1-yes",
+          "english": "The tap is above the sink.",
+          "translation": "水龙头在水槽上方。",
+          "wordIds": ["word-sink", "word-tap"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-kitchen-and-storage-recognize-1-other",
+          "english": "This is the faucet, and that is the oven.",
+          "translation": "这是水龙头，那是烤箱。",
+          "wordIds": ["word-faucet", "word-oven"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-kitchen-and-storage-recognize-2",
+      "kind": "recognize",
+      "title": "用美式名称认水龙头",
+      "prompt": "本图指向左侧水龙头和右侧烤箱，faucet仍是刚才那只水龙头。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-faucet", "word-oven", "word-stove", "word-microwave"],
+      "speaker": "模拟主人 Lin",
+      "line": "This is the faucet, and that is the oven.",
+      "lineTranslation": "这是水龙头，那是烤箱。",
+      "options": [
+        {
+          "id": "unit-kitchen-and-storage-recognize-2-yes",
+          "english": "This is the faucet, and that is the oven.",
+          "translation": "这是水龙头，那是烤箱。",
+          "wordIds": ["word-faucet", "word-oven"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-kitchen-and-storage-recognize-2-other",
+          "english": "The stove is beside the microwave.",
+          "translation": "炉灶在微波炉旁边。",
+          "wordIds": ["word-stove", "word-microwave"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-kitchen-and-storage-recognize-3",
+      "kind": "recognize",
+      "title": "读厨电的相邻位置",
+      "prompt": "厨房右侧炉灶与微波炉并排。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-stove", "word-microwave", "word-cupboard", "word-shelf"],
+      "speaker": "模拟主人 Lin",
+      "line": "The stove is beside the microwave.",
+      "lineTranslation": "炉灶在微波炉旁边。",
+      "options": [
+        {
+          "id": "unit-kitchen-and-storage-recognize-3-yes",
+          "english": "The stove is beside the microwave.",
+          "translation": "炉灶在微波炉旁边。",
+          "wordIds": ["word-stove", "word-microwave"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-kitchen-and-storage-recognize-3-other",
+          "english": "There is a shelf in the cupboard.",
+          "translation": "橱柜里有一块搁板。",
+          "wordIds": ["word-cupboard", "word-shelf"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-kitchen-and-storage-recognize-4",
+      "kind": "recognize",
+      "title": "分清橱柜和里面的搁板",
+      "prompt": "储物图显示搁板在橱柜内部。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-cupboard", "word-shelf", "word-drawer", "word-mirror"],
+      "speaker": "模拟主人 Lin",
+      "line": "There is a shelf in the cupboard.",
+      "lineTranslation": "橱柜里有一块搁板。",
+      "options": [
+        {
+          "id": "unit-kitchen-and-storage-recognize-4-yes",
+          "english": "There is a shelf in the cupboard.",
+          "translation": "橱柜里有一块搁板。",
+          "wordIds": ["word-cupboard", "word-shelf"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-kitchen-and-storage-recognize-4-other",
+          "english": "The drawer is below the mirror.",
+          "translation": "抽屉在镜子下方。",
+          "wordIds": ["word-drawer", "word-mirror"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-kitchen-and-storage-recognize-5",
+      "kind": "recognize",
+      "title": "找浴室的抽屉",
+      "prompt": "浴室图显示镜子下面有抽屉。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-drawer", "word-mirror", "word-sink", "word-tap"],
+      "speaker": "模拟主人 Lin",
+      "line": "The drawer is below the mirror.",
+      "lineTranslation": "抽屉在镜子下方。",
+      "options": [
+        {
+          "id": "unit-kitchen-and-storage-recognize-5-yes",
+          "english": "The drawer is below the mirror.",
+          "translation": "抽屉在镜子下方。",
+          "wordIds": ["word-drawer", "word-mirror"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-kitchen-and-storage-recognize-5-other",
+          "english": "The tap is above the sink.",
+          "translation": "水龙头在水槽上方。",
+          "wordIds": ["word-sink", "word-tap"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-kitchen-and-storage-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“水龙头在水槽上方。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-sink", "word-tap"],
+      "tokens": ["The", "tap", "is", "above", "the", "sink."],
+      "options": [
+        {
+          "id": "unit-kitchen-and-storage-order-answer",
+          "english": "The tap is above the sink.",
+          "translation": "水龙头在水槽上方。",
+          "wordIds": ["word-sink", "word-tap"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["The tap is above the sink."]
+        }
+      ]
+    },
+    {
+      "id": "unit-kitchen-and-storage-choice",
+      "kind": "choice",
+      "title": "本次请求查看的物品",
+      "prompt": "主人可带你看厨房的水槽与水龙头，或浴室的镜子与抽屉。选择一项位置合理的查看请求。",
+      "requiresWordIds": ["word-sink", "word-tap", "word-please", "word-drawer", "word-mirror"],
+      "options": [
+        {
+          "id": "unit-kitchen-and-storage-choose-sink",
+          "english": "Please show me the sink and tap.",
+          "translation": "请带我看一下水槽和水龙头。",
+          "wordIds": ["word-sink", "word-tap", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了厨房水槽与水龙头。接下来用这一项做完整表达。",
+          "effects": { "area": "sink" }
+        },
+        {
+          "id": "unit-kitchen-and-storage-choose-mirror",
+          "english": "Please show me the mirror and drawer.",
+          "translation": "请带我看一下镜子和抽屉。",
+          "wordIds": ["word-drawer", "word-mirror", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了浴室镜子与抽屉。接下来用这一项做完整表达。",
+          "effects": { "area": "mirror" }
+        }
+      ]
+    },
+    {
+      "id": "unit-kitchen-and-storage-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "请主人带你查看刚选的物品。请求尚没有移动到房间的回复。",
+      "requiresWordIds": ["word-sink", "word-tap", "word-please", "word-drawer", "word-mirror"],
+      "speaker": "模拟主人 Lin",
+      "line": "What would you like me to show you?",
+      "lineTranslation": "你想让我带你看哪些物品？",
+      "cases": [
+        {
+          "when": { "area": "sink" },
+          "prompt": "请主人带你查看刚选的物品。请求尚没有移动到房间的回复。",
+          "options": [
+            {
+              "id": "unit-kitchen-and-storage-express-sink",
+              "english": "Please show me the sink and tap.",
+              "translation": "请带我看一下水槽和水龙头。",
+              "wordIds": ["word-sink", "word-tap", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求查看厨房的水槽与水龙头。",
+              "accepted": [
+                "Please show me the sink and tap.",
+                "Could you show me the sink and tap, please?",
+                "I'd like you to show me the sink and tap."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "area": "mirror" },
+          "prompt": "请主人带你查看刚选的物品。请求尚没有移动到房间的回复。",
+          "options": [
+            {
+              "id": "unit-kitchen-and-storage-express-mirror",
+              "english": "Please show me the mirror and drawer.",
+              "translation": "请带我看一下镜子和抽屉。",
+              "wordIds": ["word-drawer", "word-mirror", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求查看浴室的镜子与抽屉。",
+              "accepted": [
+                "Please show me the mirror and drawer.",
+                "Could you show me the mirror and drawer, please?",
+                "I'd like you to show me the mirror and drawer."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What would you like me to show you?",
+        "replyTranslation": "你想让我带你看哪些物品？"
+      }
+    },
+    {
+      "id": "unit-kitchen-and-storage-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "area": "sink" },
+          "prompt": "你请求查看厨房的水槽与水龙头， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-kitchen-and-storage-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-kitchen-and-storage-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "area": "mirror" },
+          "prompt": "你请求查看浴室的镜子与抽屉， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-kitchen-and-storage-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-kitchen-and-storage-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构户型卡上认出水槽、水龙头、烤箱、炉灶、微波炉、橱柜、架子、抽屉和镜子。tap与faucet是同一个水龙头的英美名称；按选择请主人指示厨房或浴室的物品。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 84,
+    "theme": "home"
+  }
+}

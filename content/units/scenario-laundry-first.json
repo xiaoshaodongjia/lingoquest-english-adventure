@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-laundry-first",
+  "type": "teaching",
+  "title": "读洗涤用品与衣物标签",
+  "description": "读洗涤用品与衣物标签，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-detergent",
+      "english": "detergent",
+      "translation": "洗涤剂",
+      "example": "This detergent is for delicate clothes. I will read the detergent label. I am going to read the detergent label. I plan to read the detergent label.",
+      "exampleTranslation": "这种洗涤剂用于洗精细衣物。 我会阅读洗涤剂标签。 我打算阅读洗涤剂标签。 我计划阅读洗涤剂标签。"
+    },
+    {
+      "id": "word-fabric",
+      "english": "fabric",
+      "translation": "布料；织物",
+      "example": "Check the fabric before you wash the shirt.",
+      "exampleTranslation": "洗衬衫之前先检查布料。"
+    },
+    {
+      "id": "word-bleach",
+      "english": "bleach",
+      "translation": "漂白剂；漂白",
+      "example": "The label says not to use bleach.",
+      "exampleTranslation": "标签上说不要使用漂白剂。"
+    },
+    {
+      "id": "word-stain",
+      "english": "stain",
+      "translation": "污渍；留下污渍",
+      "example": "There is a coffee stain on the sleeve.",
+      "exampleTranslation": "衣袖上有一块咖啡渍。"
+    },
+    {
+      "id": "word-tumble",
+      "english": "tumble",
+      "translation": "翻滚；滚动",
+      "example": "The clothes tumble inside the dryer.",
+      "exampleTranslation": "衣服在烘干机里翻滚。"
+    },
+    {
+      "id": "word-laundry",
+      "english": "laundry",
+      "translation": "待洗衣物；洗衣",
+      "example": "I do the laundry on Saturday.",
+      "exampleTranslation": "我星期六洗衣服。"
+    },
+    {
+      "id": "word-laundrette",
+      "english": "laundrette",
+      "translation": "自助洗衣店",
+      "example": "The laundrette opens at eight.",
+      "exampleTranslation": "自助洗衣店八点开门。"
+    },
+    {
+      "id": "word-rinse",
+      "english": "rinse",
+      "translation": "冲洗；漂洗",
+      "example": "Please rinse the cup with clean water. I will rinse the shirt. I am going to rinse the shirt. I plan to rinse the shirt.",
+      "exampleTranslation": "请用清水冲洗杯子。 我会漂洗衬衫。 我打算漂洗衬衫。 我计划漂洗衬衫。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-laundry-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-detergent",
+        "word-fabric",
+        "word-bleach",
+        "word-stain",
+        "word-tumble",
+        "word-laundry",
+        "word-laundrette",
+        "word-rinse"
+      ]
+    },
+    {
+      "id": "group-scenario-laundry-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会阅读洗涤剂标签。", "b": "我会漂洗衬衫。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-laundry-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-laundry-first-1"
+    },
+    {
+      "id": "unit-scenario-laundry-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-laundry-first-expressions"
+    },
+    {
+      "id": "unit-scenario-laundry-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 detergent 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "This detergent is for delicate clothes.",
+      "lineTranslation": "这种洗涤剂用于洗精细衣物。",
+      "requiresWordIds": ["word-detergent", "word-fabric"],
+      "options": [
+        {
+          "id": "unit-scenario-laundry-first-recognize-1-target",
+          "english": "detergent",
+          "translation": "洗涤剂",
+          "wordIds": ["word-detergent"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-laundry-first-recognize-1-other",
+          "english": "fabric",
+          "translation": "布料；织物",
+          "wordIds": ["word-fabric"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-laundry-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 bleach 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The label says not to use bleach.",
+      "lineTranslation": "标签上说不要使用漂白剂。",
+      "requiresWordIds": ["word-bleach", "word-stain"],
+      "options": [
+        {
+          "id": "unit-scenario-laundry-first-recognize-2-target",
+          "english": "bleach",
+          "translation": "漂白剂；漂白",
+          "wordIds": ["word-bleach"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-laundry-first-recognize-2-other",
+          "english": "stain",
+          "translation": "污渍；留下污渍",
+          "wordIds": ["word-stain"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-laundry-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 tumble 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The clothes tumble inside the dryer.",
+      "lineTranslation": "衣服在烘干机里翻滚。",
+      "requiresWordIds": ["word-tumble", "word-laundry"],
+      "options": [
+        {
+          "id": "unit-scenario-laundry-first-recognize-3-target",
+          "english": "tumble",
+          "translation": "翻滚；滚动",
+          "wordIds": ["word-tumble"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-laundry-first-recognize-3-other",
+          "english": "laundry",
+          "translation": "待洗衣物；洗衣",
+          "wordIds": ["word-laundry"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-laundry-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 laundrette 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The laundrette opens at eight.",
+      "lineTranslation": "自助洗衣店八点开门。",
+      "requiresWordIds": ["word-laundrette", "word-rinse"],
+      "options": [
+        {
+          "id": "unit-scenario-laundry-first-recognize-4-target",
+          "english": "laundrette",
+          "translation": "自助洗衣店",
+          "wordIds": ["word-laundrette"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-laundry-first-recognize-4-other",
+          "english": "rinse",
+          "translation": "冲洗；漂洗",
+          "wordIds": ["word-rinse"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-laundry-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会阅读洗涤剂标签。",
+      "requiresWordIds": ["word-detergent", "word-i"],
+      "tokens": ["I", "will", "read", "the", "detergent", "label."],
+      "options": [
+        {
+          "id": "unit-scenario-laundry-first-order-plan",
+          "english": "I will read the detergent label.",
+          "translation": "我会阅读洗涤剂标签。",
+          "wordIds": ["word-detergent", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will read the detergent label.",
+            "I am going to read the detergent label.",
+            "I plan to read the detergent label."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-laundry-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-detergent",
+        "word-rinse",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-laundry-first-choose-choice1-a",
+          "english": "I will read the detergent label.",
+          "translation": "我会阅读洗涤剂标签。",
+          "wordIds": ["word-detergent", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will read the detergent label.",
+            "I am going to read the detergent label.",
+            "I plan to read the detergent label."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-laundry-first-choose-choice1-b",
+          "english": "I will rinse the shirt.",
+          "translation": "我会漂洗衬衫。",
+          "wordIds": ["word-rinse", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will rinse the shirt.",
+            "I am going to rinse the shirt.",
+            "I plan to rinse the shirt."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-laundry-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-detergent",
+        "word-rinse",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-laundry-first-express-choice1-a",
+              "english": "I will read the detergent label.",
+              "translation": "我会阅读洗涤剂标签。",
+              "wordIds": ["word-detergent", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will read the detergent label.",
+                "I am going to read the detergent label.",
+                "I plan to read the detergent label."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-laundry-first-express-choice1-b",
+              "english": "I will rinse the shirt.",
+              "translation": "我会漂洗衬衫。",
+              "wordIds": ["word-rinse", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will rinse the shirt.",
+                "I am going to rinse the shirt.",
+                "I plan to rinse the shirt."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-laundry-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-laundry-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": { "order": 272, "theme": "home", "summary": "2500词进阶场景 · 洗衣与家务", "minutes": 10 }
+}

@@ -1,0 +1,886 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-nature-outing-day",
+  "type": "application",
+  "title": "综合：选植物、动物和天空图，再请求照片",
+  "description": "按虚构自然图卡选择树或花、狗或兔子、可见太阳或一朵云的天空，再请求包含实际选择的样例照片。",
+  "contextDefaults": { "plant": null, "animal": null, "sky": null },
+  "words": [
+    {
+      "id": "word-root",
+      "english": "root",
+      "translation": "根；植物的根",
+      "example": "The roots are in the soil. The leaves are on the branch.",
+      "exampleTranslation": "根在土壤里；叶子在树枝上。"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The roots are in the soil. The leaves are on the branch. In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky. The seed is in the soil.",
+      "exampleTranslation": "根在土壤里；叶子在树枝上。 图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。 种子在土壤里。"
+    },
+    {
+      "id": "word-soil",
+      "english": "soil",
+      "translation": "土壤",
+      "example": "The roots are in the soil. The leaves are on the branch. The seed is in the soil.",
+      "exampleTranslation": "根在土壤里；叶子在树枝上。 种子在土壤里。"
+    },
+    {
+      "id": "word-leaf",
+      "english": "leaf",
+      "translation": "叶子",
+      "example": "The roots are in the soil. The leaves are on the branch.",
+      "exampleTranslation": "根在土壤里；叶子在树枝上。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The roots are in the soil. The leaves are on the branch.",
+      "exampleTranslation": "根在土壤里；叶子在树枝上。"
+    },
+    {
+      "id": "word-branch",
+      "english": "branch",
+      "translation": "树枝；枝干",
+      "example": "The roots are in the soil. The leaves are on the branch.",
+      "exampleTranslation": "根在土壤里；叶子在树枝上。"
+    },
+    {
+      "id": "word-dog",
+      "english": "dog",
+      "translation": "狗",
+      "example": "The dog and rabbit are pets in this example. A photo of the dog, please. I can see the sun. Can I have a photo of the tree and the dog, please? I can see the sun. Could I have a photo of the tree and the dog, please? I'd like a photo of the tree and the dog, please. I can see the sun. I can see the sun. May I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the dog, please? I can see a cloud. Could I have a photo of the tree and the dog, please? I'd like a photo of the tree and the dog, please. I can see a cloud. I can see a cloud. May I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the flower and the dog, please? I can see the sun. Could I have a photo of the flower and the dog, please? I'd like a photo of the flower and the dog, please. I can see the sun. I can see the sun. May I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see a cloud. Could I have a photo of the flower and the dog, please? I'd like a photo of the flower and the dog, please. I can see a cloud. I can see a cloud. May I have a photo of the flower and the dog, please?",
+      "exampleTranslation": "狗和兔子在本例中都是宠物。 请给我狗的照片。 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？"
+    },
+    {
+      "id": "word-and",
+      "english": "and",
+      "translation": "和；并且",
+      "example": "The dog and rabbit are pets in this example.",
+      "exampleTranslation": "狗和兔子在本例中都是宠物。"
+    },
+    {
+      "id": "word-rabbit",
+      "english": "rabbit",
+      "translation": "兔子",
+      "example": "The dog and rabbit are pets in this example. A photo of the rabbit, please. I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see the sun. Could I have a photo of the tree and the rabbit, please? I'd like a photo of the tree and the rabbit, please. I can see the sun. I can see the sun. May I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Could I have a photo of the tree and the rabbit, please? I'd like a photo of the tree and the rabbit, please. I can see a cloud. I can see a cloud. May I have a photo of the tree and the rabbit, please? I can see the sun. Can I have a photo of the flower and the rabbit, please? I can see the sun. Could I have a photo of the flower and the rabbit, please? I'd like a photo of the flower and the rabbit, please. I can see the sun. I can see the sun. May I have a photo of the flower and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please? I can see a cloud. Could I have a photo of the flower and the rabbit, please? I'd like a photo of the flower and the rabbit, please. I can see a cloud. I can see a cloud. May I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "狗和兔子在本例中都是宠物。 请给我兔子的照片。 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-pet",
+      "english": "pet",
+      "translation": "宠物",
+      "example": "The dog and rabbit are pets in this example.",
+      "exampleTranslation": "狗和兔子在本例中都是宠物。"
+    },
+    {
+      "id": "word-tree",
+      "english": "tree",
+      "translation": "树",
+      "example": "A photo of the tree, please. I can see the sun. Can I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please?",
+      "exampleTranslation": "请给我树的照片。 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-flower",
+      "english": "flower",
+      "translation": "花；花朵",
+      "example": "A photo of the flower, please. I can see the sun. Can I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see the sun. Can I have a photo of the flower and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "请给我花朵的照片。 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky. I can see the sun. I can see a cloud. I can see the sun. Can I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please? I can see the sun. Can I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see the sun. Can I have a photo of the flower and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。 我能看到太阳。 我能看到一朵云。 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-see",
+      "english": "see",
+      "translation": "看见；看到",
+      "example": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky. I can see the sun. I can see a cloud. I can see the sun. Can I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please? I can see the sun. Can I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see the sun. Can I have a photo of the flower and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。 我能看到太阳。 我能看到一朵云。 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-sun",
+      "english": "sun",
+      "translation": "太阳",
+      "example": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky. I can see the sun. I can see the sun. Can I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see the sun. Can I have a photo of the flower and the dog, please? I can see the sun. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。 我能看到太阳。 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-sky",
+      "english": "sky",
+      "translation": "天空",
+      "example": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky.",
+      "exampleTranslation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky. I can see a cloud.",
+      "exampleTranslation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。 我能看到一朵云。"
+    },
+    {
+      "id": "word-cloud",
+      "english": "cloud",
+      "translation": "云",
+      "example": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky. I can see a cloud. I can see a cloud. Can I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。 我能看到一朵云。 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-seed",
+      "english": "seed",
+      "translation": "种子",
+      "example": "The seed is in the soil.",
+      "exampleTranslation": "种子在土壤里。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "A photo of the tree, please. A photo of the flower, please. A photo of the dog, please. A photo of the rabbit, please. I can see the sun. Can I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please? I can see the sun. Can I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see the sun. Can I have a photo of the flower and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "请给我树的照片。 请给我花朵的照片。 请给我狗的照片。 请给我兔子的照片。 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A photo of the tree, please. A photo of the flower, please. A photo of the dog, please. A photo of the rabbit, please. I can see the sun. Can I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please? I can see the sun. Can I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see the sun. Can I have a photo of the flower and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "请给我树的照片。 请给我花朵的照片。 请给我狗的照片。 请给我兔子的照片。 我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "I can see the sun. Can I have a photo of the tree and the dog, please? I can see a cloud. Can I have a photo of the tree and the dog, please? I can see the sun. Can I have a photo of the tree and the rabbit, please? I can see a cloud. Can I have a photo of the tree and the rabbit, please? I can see the sun. Can I have a photo of the flower and the dog, please? I can see a cloud. Can I have a photo of the flower and the dog, please? I can see the sun. Can I have a photo of the flower and the rabbit, please? I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+      "exampleTranslation": "我能看到太阳。可以请你给我树和狗的样例照片吗？ 我能看到一朵云。可以请你给我树和狗的样例照片吗？ 我能看到太阳。可以请你给我树和兔子的样例照片吗？ 我能看到一朵云。可以请你给我树和兔子的样例照片吗？ 我能看到太阳。可以请你给我花和狗的样例照片吗？ 我能看到一朵云。可以请你给我花和狗的样例照片吗？ 我能看到太阳。可以请你给我花和兔子的样例照片吗？ 我能看到一朵云。可以请你给我花和兔子的样例照片吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-nature-outing-day-1",
+      "title": "自然图的植物与部位",
+      "wordIds": [
+        "word-root",
+        "word-in",
+        "word-soil",
+        "word-leaf",
+        "word-on",
+        "word-branch",
+        "word-dog",
+        "word-and"
+      ]
+    },
+    {
+      "id": "group-nature-outing-day-2",
+      "title": "宠物和天空图信息",
+      "wordIds": [
+        "word-rabbit",
+        "word-pet",
+        "word-tree",
+        "word-flower",
+        "word-can",
+        "word-see",
+        "word-sun",
+        "word-sky"
+      ]
+    },
+    {
+      "id": "group-nature-outing-day-3",
+      "title": "结合三项选择完整请求照片",
+      "wordIds": ["word-a", "word-cloud", "word-seed", "word-photo", "word-please", "word-have"]
+    }
+  ],
+  "resultFields": [
+    { "key": "plant", "title": "本次照片的植物", "values": { "tree": "树", "flower": "花朵" } },
+    { "key": "animal", "title": "本次照片的动物", "values": { "dog": "狗", "rabbit": "兔子" } },
+    {
+      "key": "sky",
+      "title": "本次使用的天空示意图",
+      "values": { "sun": "画有可见太阳的图A", "cloud": "画有一朵云的图B" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-nature-outing-day-teach-1",
+      "kind": "teach",
+      "title": "自然图的植物与部位",
+      "prompt": "所有图卡都虚构且给定；roots / leaves 是基本词的复数。先看八种完整说法。",
+      "requiresWordIds": [],
+      "groupId": "group-nature-outing-day-1"
+    },
+    {
+      "id": "unit-nature-outing-day-teach-2",
+      "kind": "teach",
+      "title": "宠物和天空图信息",
+      "prompt": "本例狗和兔子身份明确是宠物。两张天空图分别画太阳或一朵云，数量不改变。",
+      "requiresWordIds": [],
+      "groupId": "group-nature-outing-day-2"
+    },
+    {
+      "id": "unit-nature-outing-day-teach-3",
+      "kind": "teach",
+      "title": "结合三项选择完整请求照片",
+      "prompt": "所有三项选择先完成，最后表达只用实际选择。",
+      "requiresWordIds": [],
+      "groupId": "group-nature-outing-day-3"
+    },
+    {
+      "id": "unit-nature-outing-day-plant-parts",
+      "kind": "recognize",
+      "title": "复习植物部位图",
+      "prompt": "独立树木部位图明确根在土壤里、叶子在树枝上。它只用于本页复习。",
+      "requiresWordIds": ["word-root", "word-in", "word-soil", "word-leaf", "word-on", "word-branch"],
+      "speaker": "模拟资料卡",
+      "line": "The roots are in the soil. The leaves are on the branch.",
+      "lineTranslation": "根在土壤里；叶子在树枝上。",
+      "options": [
+        {
+          "id": "nature-outing-day-plant-parts-match",
+          "english": "The roots are in the soil. The leaves are on the branch.",
+          "translation": "根在土壤里；叶子在树枝上。",
+          "wordIds": ["word-root", "word-in", "word-soil", "word-leaf", "word-on", "word-branch"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：根在土壤里；叶子在树枝上。"
+        },
+        {
+          "id": "nature-outing-day-plant-parts-other",
+          "english": "The roots are on the branch. The leaves are in the soil.",
+          "translation": "根在树枝上；叶子在土壤里。",
+          "wordIds": ["word-root", "word-on", "word-branch", "word-leaf", "word-in", "word-soil"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“根在土壤里；叶子在树枝上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-pet-card",
+      "kind": "recognize",
+      "title": "读本图的两种宠物",
+      "prompt": "家庭样例图明确狗和兔子都是这个虚构家庭的宠物。两种都可进入后面的样例照片。",
+      "requiresWordIds": ["word-dog", "word-and", "word-rabbit", "word-pet", "word-tree", "word-flower"],
+      "speaker": "模拟资料卡",
+      "line": "The dog and rabbit are pets in this example.",
+      "lineTranslation": "狗和兔子在本例中都是宠物。",
+      "options": [
+        {
+          "id": "nature-outing-day-pet-card-match",
+          "english": "The dog and rabbit are pets in this example.",
+          "translation": "狗和兔子在本例中都是宠物。",
+          "wordIds": ["word-dog", "word-and", "word-rabbit", "word-pet"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：狗和兔子在本例中都是宠物。"
+        },
+        {
+          "id": "nature-outing-day-pet-card-other",
+          "english": "The tree and flower are pets in this example.",
+          "translation": "树和花在本例中都是宠物。",
+          "wordIds": ["word-tree", "word-and", "word-flower", "word-pet"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“狗和兔子在本例中都是宠物。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-sky-cards",
+      "kind": "recognize",
+      "title": "读两张不同天空图",
+      "prompt": "图A画太阳，没有云；图B画一朵云，不画太阳。它们只是两张给定示意图，不是实际预报。",
+      "requiresWordIds": ["word-in", "word-can", "word-see", "word-sun", "word-sky", "word-a", "word-cloud"],
+      "speaker": "虚构观察角色",
+      "line": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky.",
+      "lineTranslation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。",
+      "options": [
+        {
+          "id": "nature-outing-day-sky-cards-match",
+          "english": "In picture A, I can see the sun in the sky. In picture B, I can see a cloud in the sky.",
+          "translation": "图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。",
+          "wordIds": ["word-in", "word-can", "word-see", "word-sun", "word-sky", "word-a", "word-cloud"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。"
+        },
+        {
+          "id": "nature-outing-day-sky-cards-other",
+          "english": "In picture A, I can see a cloud. In picture B, I can see the sun.",
+          "translation": "图A中我能看到一朵云；图B中我能看到太阳。",
+          "wordIds": ["word-in", "word-can", "word-see", "word-a", "word-cloud", "word-sun"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“图A中我能看到天空中的太阳；图B中我能看到天空中的一朵云。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-order-soil",
+      "kind": "order",
+      "title": "拼出土壤中的种子",
+      "prompt": "独立种子图给定种子在土壤里。",
+      "requiresWordIds": ["word-seed", "word-in", "word-soil"],
+      "tokens": ["The seed", "is", "in the soil"],
+      "options": [
+        {
+          "id": "nature-outing-day-order-soil-sentence",
+          "english": "The seed is in the soil.",
+          "translation": "种子在土壤里。",
+          "wordIds": ["word-seed", "word-in", "word-soil"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：种子在土壤里。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-choose-plant",
+      "kind": "choice",
+      "title": "选照片中的植物",
+      "prompt": "图卡提供树和花两种植物，选择本次照片里要哪一种。",
+      "requiresWordIds": ["word-photo", "word-tree", "word-please", "word-flower"],
+      "speaker": "模拟自然展示员",
+      "line": "Which plant would you like in your sample photo?",
+      "lineTranslation": "你想要哪种植物出现在样例照片里？",
+      "options": [
+        {
+          "id": "nature-outing-day-choose-plant-tree",
+          "english": "A photo of the tree, please.",
+          "translation": "请给我树的照片。",
+          "wordIds": ["word-photo", "word-tree", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“树”，后续按这个真实选择表达。",
+          "effects": { "plant": "tree" }
+        },
+        {
+          "id": "nature-outing-day-choose-plant-flower",
+          "english": "A photo of the flower, please.",
+          "translation": "请给我花朵的照片。",
+          "wordIds": ["word-photo", "word-flower", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“花朵”，后续按这个真实选择表达。",
+          "effects": { "plant": "flower" }
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-choose-animal",
+      "kind": "choice",
+      "title": "选照片中的动物",
+      "prompt": "选择本图的狗或兔子，后面与所选植物放在同一张样例照片里。",
+      "requiresWordIds": ["word-photo", "word-dog", "word-please", "word-rabbit"],
+      "speaker": "模拟自然展示员",
+      "line": "Which animal would you like in your sample photo?",
+      "lineTranslation": "你想要哪种动物出现在样例照片里？",
+      "options": [
+        {
+          "id": "nature-outing-day-choose-animal-dog",
+          "english": "A photo of the dog, please.",
+          "translation": "请给我狗的照片。",
+          "wordIds": ["word-photo", "word-dog", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“狗”，后续按这个真实选择表达。",
+          "effects": { "animal": "dog" }
+        },
+        {
+          "id": "nature-outing-day-choose-animal-rabbit",
+          "english": "A photo of the rabbit, please.",
+          "translation": "请给我兔子的照片。",
+          "wordIds": ["word-photo", "word-rabbit", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“兔子”，后续按这个真实选择表达。",
+          "effects": { "animal": "rabbit" }
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-choose-sky",
+      "kind": "choice",
+      "title": "选本次使用的天空示意图",
+      "prompt": "图A可见太阳，图B可见一朵云。两张图都能与刚才植物、动物组合，选择一张。",
+      "requiresWordIds": ["word-can", "word-see", "word-sun", "word-a", "word-cloud"],
+      "speaker": "模拟自然展示员",
+      "line": "Which sky picture are you using?",
+      "lineTranslation": "你使用哪张天空图？",
+      "clarification": {
+        "english": "Can either sky picture include my chosen plant and animal?",
+        "translation": "两张天空图都能包含所选植物和动物吗？",
+        "reply": "Yes. Both sample sky pictures can include either plant and either animal.",
+        "replyTranslation": "可以，两张天空样例图都能包含任一种植物和动物。"
+      },
+      "options": [
+        {
+          "id": "nature-outing-day-choose-sky-sun",
+          "english": "I can see the sun.",
+          "translation": "我能看到太阳。",
+          "wordIds": ["word-can", "word-see", "word-sun"],
+          "acceptable": true,
+          "feedback": "你选择了“太阳图A”，后续按这个真实选择表达。",
+          "effects": { "sky": "sun" }
+        },
+        {
+          "id": "nature-outing-day-choose-sky-cloud",
+          "english": "I can see a cloud.",
+          "translation": "我能看到一朵云。",
+          "wordIds": ["word-can", "word-see", "word-a", "word-cloud"],
+          "acceptable": true,
+          "feedback": "你选择了“云图B”，后续按这个真实选择表达。",
+          "effects": { "sky": "cloud" }
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-express-final",
+      "kind": "express",
+      "title": "按三项选择描述天空并请求照片",
+      "prompt": "植物、动物和天空图都已选好。说清可见的天空信息，再请求两个实际所选对象的样例照片。",
+      "requiresWordIds": [
+        "word-can",
+        "word-see",
+        "word-sun",
+        "word-have",
+        "word-photo",
+        "word-tree",
+        "word-dog",
+        "word-please",
+        "word-cloud",
+        "word-rabbit",
+        "word-flower"
+      ],
+      "speaker": "模拟自然展示员",
+      "cases": [
+        {
+          "when": { "plant": "tree", "animal": "dog", "sky": "sun" },
+          "prompt": "你选了树、狗和图A。图中可见太阳，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-tree-dog-sun",
+              "english": "I can see the sun. Can I have a photo of the tree and the dog, please?",
+              "translation": "我能看到太阳。可以请你给我树和狗的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-sun",
+                "word-have",
+                "word-photo",
+                "word-tree",
+                "word-dog",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the tree and the dog in the sun picture.”——这是你的样例照片：太阳图A里的树和狗。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see the sun. Could I have a photo of the tree and the dog, please?",
+                "I'd like a photo of the tree and the dog, please. I can see the sun.",
+                "I can see the sun. May I have a photo of the tree and the dog, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "tree", "animal": "dog", "sky": "cloud" },
+          "prompt": "你选了树、狗和图B。图中可见一朵云，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-tree-dog-cloud",
+              "english": "I can see a cloud. Can I have a photo of the tree and the dog, please?",
+              "translation": "我能看到一朵云。可以请你给我树和狗的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-cloud",
+                "word-have",
+                "word-photo",
+                "word-tree",
+                "word-dog",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the tree and the dog in the cloud picture.”——这是你的样例照片：云图B里的树和狗。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see a cloud. Could I have a photo of the tree and the dog, please?",
+                "I'd like a photo of the tree and the dog, please. I can see a cloud.",
+                "I can see a cloud. May I have a photo of the tree and the dog, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "tree", "animal": "rabbit", "sky": "sun" },
+          "prompt": "你选了树、兔子和图A。图中可见太阳，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-tree-rabbit-sun",
+              "english": "I can see the sun. Can I have a photo of the tree and the rabbit, please?",
+              "translation": "我能看到太阳。可以请你给我树和兔子的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-sun",
+                "word-have",
+                "word-photo",
+                "word-tree",
+                "word-rabbit",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the tree and the rabbit in the sun picture.”——这是你的样例照片：太阳图A里的树和兔子。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see the sun. Could I have a photo of the tree and the rabbit, please?",
+                "I'd like a photo of the tree and the rabbit, please. I can see the sun.",
+                "I can see the sun. May I have a photo of the tree and the rabbit, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "tree", "animal": "rabbit", "sky": "cloud" },
+          "prompt": "你选了树、兔子和图B。图中可见一朵云，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-tree-rabbit-cloud",
+              "english": "I can see a cloud. Can I have a photo of the tree and the rabbit, please?",
+              "translation": "我能看到一朵云。可以请你给我树和兔子的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-cloud",
+                "word-have",
+                "word-photo",
+                "word-tree",
+                "word-rabbit",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the tree and the rabbit in the cloud picture.”——这是你的样例照片：云图B里的树和兔子。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see a cloud. Could I have a photo of the tree and the rabbit, please?",
+                "I'd like a photo of the tree and the rabbit, please. I can see a cloud.",
+                "I can see a cloud. May I have a photo of the tree and the rabbit, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "dog", "sky": "sun" },
+          "prompt": "你选了花、狗和图A。图中可见太阳，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-flower-dog-sun",
+              "english": "I can see the sun. Can I have a photo of the flower and the dog, please?",
+              "translation": "我能看到太阳。可以请你给我花和狗的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-sun",
+                "word-have",
+                "word-photo",
+                "word-flower",
+                "word-dog",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the flower and the dog in the sun picture.”——这是你的样例照片：太阳图A里的花和狗。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see the sun. Could I have a photo of the flower and the dog, please?",
+                "I'd like a photo of the flower and the dog, please. I can see the sun.",
+                "I can see the sun. May I have a photo of the flower and the dog, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "dog", "sky": "cloud" },
+          "prompt": "你选了花、狗和图B。图中可见一朵云，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-flower-dog-cloud",
+              "english": "I can see a cloud. Can I have a photo of the flower and the dog, please?",
+              "translation": "我能看到一朵云。可以请你给我花和狗的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-cloud",
+                "word-have",
+                "word-photo",
+                "word-flower",
+                "word-dog",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the flower and the dog in the cloud picture.”——这是你的样例照片：云图B里的花和狗。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see a cloud. Could I have a photo of the flower and the dog, please?",
+                "I'd like a photo of the flower and the dog, please. I can see a cloud.",
+                "I can see a cloud. May I have a photo of the flower and the dog, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "rabbit", "sky": "sun" },
+          "prompt": "你选了花、兔子和图A。图中可见太阳，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-flower-rabbit-sun",
+              "english": "I can see the sun. Can I have a photo of the flower and the rabbit, please?",
+              "translation": "我能看到太阳。可以请你给我花和兔子的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-sun",
+                "word-have",
+                "word-photo",
+                "word-flower",
+                "word-rabbit",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the flower and the rabbit in the sun picture.”——这是你的样例照片：太阳图A里的花和兔子。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see the sun. Could I have a photo of the flower and the rabbit, please?",
+                "I'd like a photo of the flower and the rabbit, please. I can see the sun.",
+                "I can see the sun. May I have a photo of the flower and the rabbit, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "rabbit", "sky": "cloud" },
+          "prompt": "你选了花、兔子和图B。图中可见一朵云，请按这些选择请求样例照片。",
+          "line": "What can you see in the sky, and which plant and animal would you like a photo of?",
+          "lineTranslation": "你能在天空看到什么，想要哪种植物和动物的照片？",
+          "options": [
+            {
+              "id": "nature-outing-day-express-final-flower-rabbit-cloud",
+              "english": "I can see a cloud. Can I have a photo of the flower and the rabbit, please?",
+              "translation": "我能看到一朵云。可以请你给我花和兔子的样例照片吗？",
+              "wordIds": [
+                "word-can",
+                "word-see",
+                "word-cloud",
+                "word-have",
+                "word-photo",
+                "word-flower",
+                "word-rabbit",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is your sample photo: the flower and the rabbit in the cloud picture.”——这是你的样例照片：云图B里的花和兔子。现在本模拟才确认给出这张所选组合照片。",
+              "accepted": [
+                "I can see a cloud. Could I have a photo of the flower and the rabbit, please?",
+                "I'd like a photo of the flower and the rabbit, please. I can see a cloud.",
+                "I can see a cloud. May I have a photo of the flower and the rabbit, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-nature-outing-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "plant": "tree", "animal": "dog", "sky": "sun" },
+          "prompt": "你本次实际使用可见太阳的图A，选择树与狗。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "tree", "animal": "dog", "sky": "cloud" },
+          "prompt": "你本次实际使用可见一朵云的图B，选择树与狗。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "tree", "animal": "rabbit", "sky": "sun" },
+          "prompt": "你本次实际使用可见太阳的图A，选择树与兔子。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "tree", "animal": "rabbit", "sky": "cloud" },
+          "prompt": "你本次实际使用可见一朵云的图B，选择树与兔子。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "dog", "sky": "sun" },
+          "prompt": "你本次实际使用可见太阳的图A，选择花与狗。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "dog", "sky": "cloud" },
+          "prompt": "你本次实际使用可见一朵云的图B，选择花与狗。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "rabbit", "sky": "sun" },
+          "prompt": "你本次实际使用可见太阳的图A，选择花与兔子。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower", "animal": "rabbit", "sky": "cloud" },
+          "prompt": "你本次实际使用可见一朵云的图B，选择花与兔子。完整请求后，展示员明确给出了这个组合的样例照片。植物部位图只是独立复习资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "nature-outing-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nature-outing-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构自然图卡选择树或花、狗或兔子、可见太阳或一朵云的天空，再请求包含实际选择的样例照片。",
+    "icon": "compass",
+    "minutes": 15,
+    "order": 123,
+    "theme": "nature"
+  }
+}

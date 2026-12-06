@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-regions-and-countries",
+  "type": "teaching",
+  "title": "读虚构区域图，请求首都或小镇地图",
+  "description": "分清国家、首都城市、小镇与各级区域，再请求一张给定地点的地图。",
+  "contextDefaults": { "place-map": null },
+  "words": [
+    {
+      "id": "word-country",
+      "english": "country",
+      "translation": "国家",
+      "example": "This country is called Kora. Kora is a fictional nation.",
+      "exampleTranslation": "这个国家叫Kora。Kora是虚构国家。"
+    },
+    {
+      "id": "word-nation",
+      "english": "nation",
+      "translation": "国家；民族",
+      "example": "This country is called Kora. Kora is a fictional nation.",
+      "exampleTranslation": "这个国家叫Kora。Kora是虚构国家。"
+    },
+    {
+      "id": "word-capital",
+      "english": "capital",
+      "translation": "首都",
+      "example": "Luma is the capital city of Kora. Could I have a map of the capital, please?",
+      "exampleTranslation": "Luma是Kora的首都城市。 可以给我一张首都地图吗？"
+    },
+    {
+      "id": "word-city",
+      "english": "city",
+      "translation": "城市",
+      "example": "Luma is the capital city of Kora.",
+      "exampleTranslation": "Luma是Kora的首都城市。"
+    },
+    {
+      "id": "word-town",
+      "english": "town",
+      "translation": "城镇；小镇",
+      "example": "The town of Pavo is in Delta district. Could I have a map of the town, please?",
+      "exampleTranslation": "Pavo小镇在Delta区。 可以给我一张小镇地图吗？"
+    },
+    {
+      "id": "word-district",
+      "english": "district",
+      "translation": "区；地区",
+      "example": "The town of Pavo is in Delta district.",
+      "exampleTranslation": "Pavo小镇在Delta区。"
+    },
+    {
+      "id": "word-province",
+      "english": "province",
+      "translation": "省",
+      "example": "Mira province is in the Coast region.",
+      "exampleTranslation": "Mira省在Coast区域。"
+    },
+    {
+      "id": "word-region",
+      "english": "region",
+      "translation": "区域；地区",
+      "example": "Mira province is in the Coast region.",
+      "exampleTranslation": "Mira省在Coast区域。"
+    },
+    {
+      "id": "word-continent",
+      "english": "continent",
+      "translation": "洲；大陆",
+      "example": "This continent is marked on the world map.",
+      "exampleTranslation": "这片大陆标在世界地图上。"
+    },
+    {
+      "id": "word-world",
+      "english": "world",
+      "translation": "世界",
+      "example": "This continent is marked on the world map.",
+      "exampleTranslation": "这片大陆标在世界地图上。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like a map of the capital, please. I would like a map of the town, please.",
+      "exampleTranslation": "我想要一张首都地图，谢谢。 可以给我一张小镇地图吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I have a map of the town, please? Please give me a map of the capital. Please give me a map of the town.",
+      "exampleTranslation": "可以给我一张小镇地图吗？ 可以给我一张首都地图吗？ 可以给我一张小镇地图吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map gives the location of Luma. I would like a map of the capital, please.",
+      "exampleTranslation": "地图给出Luma的位置。 可以给我一张首都地图吗？"
+    },
+    {
+      "id": "word-give",
+      "english": "give",
+      "translation": "给；交给",
+      "example": "Please give me a map of the capital.",
+      "exampleTranslation": "请给我一张首都地图。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-regions-and-countries-first",
+      "title": "国家、城市与小镇",
+      "wordIds": ["word-country", "word-nation", "word-capital", "word-city", "word-town"]
+    },
+    {
+      "id": "group-regions-and-countries-second",
+      "title": "区域层级与世界示意图",
+      "wordIds": ["word-district", "word-province", "word-region", "word-continent", "word-world"]
+    },
+    {
+      "id": "group-regions-and-countries-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-please", "word-map", "word-give"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "place-map",
+      "title": "选要请求的地图",
+      "values": { "capital": "首都Luma地图", "town": "小镇Pavo地图" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-regions-and-countries-teach-1",
+      "kind": "teach",
+      "title": "国家、城市与小镇",
+      "prompt": "整组使用虚构地图：国家Kora的首都是城市Luma，小镇Pavo在Delta区，Delta区属于Mira省，Mira省在Coast区域。Kora与另一个国家Bora在同一片虚构大陆上；世界示意图只标这片大陆。nation在这张卡指Kora这个国家，不推断族群。所有地名与关系由标签给定。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-regions-and-countries-first"
+    },
+    {
+      "id": "unit-regions-and-countries-teach-2",
+      "kind": "teach",
+      "title": "区域层级与世界示意图",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-regions-and-countries-second"
+    },
+    {
+      "id": "unit-regions-and-countries-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-regions-and-countries-support"
+    },
+    {
+      "id": "unit-regions-and-countries-recognize-1",
+      "kind": "recognize",
+      "title": "读国家的两个名称",
+      "prompt": "卡A把country和nation用于同一个虚构国家Kora。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-country", "word-nation", "word-capital", "word-city"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "This country is called Kora. Kora is a fictional nation.",
+      "lineTranslation": "这个国家叫Kora。Kora是虚构国家。",
+      "options": [
+        {
+          "id": "unit-regions-and-countries-recognize-1-yes",
+          "english": "This country is called Kora. Kora is a fictional nation.",
+          "translation": "这个国家叫Kora。Kora是虚构国家。",
+          "wordIds": ["word-country", "word-nation"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-regions-and-countries-recognize-1-other",
+          "english": "Luma is the capital city of Kora.",
+          "translation": "Luma是Kora的首都城市。",
+          "wordIds": ["word-capital", "word-city"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-regions-and-countries-recognize-2",
+      "kind": "recognize",
+      "title": "区分首都与城市",
+      "prompt": "卡B直接标Luma为首都和城市，两项不是两个地点。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-capital", "word-city", "word-town", "word-district"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "Luma is the capital city of Kora.",
+      "lineTranslation": "Luma是Kora的首都城市。",
+      "options": [
+        {
+          "id": "unit-regions-and-countries-recognize-2-yes",
+          "english": "Luma is the capital city of Kora.",
+          "translation": "Luma是Kora的首都城市。",
+          "wordIds": ["word-capital", "word-city"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-regions-and-countries-recognize-2-other",
+          "english": "The town of Pavo is in Delta district.",
+          "translation": "Pavo小镇在Delta区。",
+          "wordIds": ["word-town", "word-district"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-regions-and-countries-recognize-3",
+      "kind": "recognize",
+      "title": "读小镇所在的区",
+      "prompt": "卡C标Pavo位于Delta区，没有要求从地址猜区域。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-town", "word-district", "word-province", "word-region"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The town of Pavo is in Delta district.",
+      "lineTranslation": "Pavo小镇在Delta区。",
+      "options": [
+        {
+          "id": "unit-regions-and-countries-recognize-3-yes",
+          "english": "The town of Pavo is in Delta district.",
+          "translation": "Pavo小镇在Delta区。",
+          "wordIds": ["word-town", "word-district"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-regions-and-countries-recognize-3-other",
+          "english": "Mira province is in the Coast region.",
+          "translation": "Mira省在Coast区域。",
+          "wordIds": ["word-province", "word-region"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-regions-and-countries-recognize-4",
+      "kind": "recognize",
+      "title": "读省与区域",
+      "prompt": "卡D印出省与区域的关系；层级只用于本图。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-province", "word-region", "word-continent", "word-world", "word-map"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "Mira province is in the Coast region.",
+      "lineTranslation": "Mira省在Coast区域。",
+      "options": [
+        {
+          "id": "unit-regions-and-countries-recognize-4-yes",
+          "english": "Mira province is in the Coast region.",
+          "translation": "Mira省在Coast区域。",
+          "wordIds": ["word-province", "word-region"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-regions-and-countries-recognize-4-other",
+          "english": "This continent is marked on the world map.",
+          "translation": "这片大陆标在世界地图上。",
+          "wordIds": ["word-continent", "word-world", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-regions-and-countries-recognize-5",
+      "kind": "recognize",
+      "title": "读大陆与世界图",
+      "prompt": "卡E只标一片虚构大陆，不求真实地理知识。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-continent", "word-world", "word-map", "word-country", "word-nation"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "This continent is marked on the world map.",
+      "lineTranslation": "这片大陆标在世界地图上。",
+      "options": [
+        {
+          "id": "unit-regions-and-countries-recognize-5-yes",
+          "english": "This continent is marked on the world map.",
+          "translation": "这片大陆标在世界地图上。",
+          "wordIds": ["word-continent", "word-world", "word-map"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-regions-and-countries-recognize-5-other",
+          "english": "This country is called Kora. Kora is a fictional nation.",
+          "translation": "这个国家叫Kora。Kora是虚构国家。",
+          "wordIds": ["word-country", "word-nation"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-regions-and-countries-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“Luma是Kora的首都城市。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-capital", "word-city"],
+      "tokens": ["Luma", "is", "the", "capital", "city", "of", "Kora."],
+      "options": [
+        {
+          "id": "unit-regions-and-countries-order-answer",
+          "english": "Luma is the capital city of Kora.",
+          "translation": "Luma是Kora的首都城市。",
+          "wordIds": ["word-capital", "word-city"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Luma is the capital city of Kora."]
+        }
+      ]
+    },
+    {
+      "id": "unit-regions-and-countries-choice",
+      "kind": "choice",
+      "title": "选要请求的地图",
+      "prompt": "首都Luma与小镇Pavo各有地图。选一张，只表达索取资料的请求。",
+      "requiresWordIds": ["word-capital", "word-i", "word-please", "word-map", "word-town"],
+      "options": [
+        {
+          "id": "unit-regions-and-countries-choose-capital",
+          "english": "Could I have a map of the capital, please?",
+          "translation": "可以给我一张首都地图吗？",
+          "wordIds": ["word-capital", "word-i", "word-please", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了首都Luma地图。接下来用这一项做完整表达。",
+          "effects": { "place-map": "capital" }
+        },
+        {
+          "id": "unit-regions-and-countries-choose-town",
+          "english": "Could I have a map of the town, please?",
+          "translation": "可以给我一张小镇地图吗？",
+          "wordIds": ["word-town", "word-i", "word-please", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了小镇Pavo地图。接下来用这一项做完整表达。",
+          "effects": { "place-map": "town" }
+        }
+      ]
+    },
+    {
+      "id": "unit-regions-and-countries-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按刚选的地点请求地图。",
+      "requiresWordIds": ["word-capital", "word-i", "word-please", "word-map", "word-town"],
+      "speaker": "虚构地图资料员 Mei",
+      "line": "Which map would you like?",
+      "lineTranslation": "你想要哪一张地图？",
+      "cases": [
+        {
+          "when": { "place-map": "capital" },
+          "prompt": "按刚选的地点请求地图。",
+          "options": [
+            {
+              "id": "unit-regions-and-countries-express-capital",
+              "english": "Could I have a map of the capital, please?",
+              "translation": "可以给我一张首都地图吗？",
+              "wordIds": ["word-capital", "word-i", "word-please", "word-map"],
+              "acceptable": true,
+              "feedback": "你请求首都Luma的地图，没有地图交付或旅行完成答复。",
+              "accepted": [
+                "Could I have a map of the capital, please?",
+                "I would like a map of the capital, please.",
+                "Please give me a map of the capital."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town" },
+          "prompt": "按刚选的地点请求地图。",
+          "options": [
+            {
+              "id": "unit-regions-and-countries-express-town",
+              "english": "Could I have a map of the town, please?",
+              "translation": "可以给我一张小镇地图吗？",
+              "wordIds": ["word-town", "word-i", "word-please", "word-map"],
+              "acceptable": true,
+              "feedback": "你请求小镇Pavo的地图，没有地图交付或旅行完成答复。",
+              "accepted": [
+                "Could I have a map of the town, please?",
+                "I would like a map of the town, please.",
+                "Please give me a map of the town."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which map would you like?",
+        "replyTranslation": "你想要哪一张地图？"
+      }
+    },
+    {
+      "id": "unit-regions-and-countries-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "place-map": "capital" },
+          "prompt": "你请求首都Luma的地图，没有地图交付或旅行完成答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-regions-and-countries-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-regions-and-countries-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "place-map": "town" },
+          "prompt": "你请求小镇Pavo的地图，没有地图交付或旅行完成答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-regions-and-countries-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-regions-and-countries-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "分清国家、首都城市、小镇与各级区域，再请求一张给定地点的地图。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 184,
+    "theme": "travel"
+  }
+}

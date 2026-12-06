@@ -1,0 +1,897 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-airport-help-journey",
+  "type": "application",
+  "title": "综合：带着样例资料报告机场包的问题",
+  "description": "在虚构机场帮助台选择样例资料、包丢失或损坏、航空公司或工作人员帮助，再按三个实际选择提出报告并读明确回复。",
+  "contextDefaults": {
+    "sample": null,
+    "issue": null,
+    "helper": null
+  },
+  "words": [
+    {
+      "id": "word-document",
+      "english": "document",
+      "translation": "文件；证件",
+      "example": "The document is a sample form. Please keep it. Please keep the document.",
+      "exampleTranslation": "这份文件是一张样例表格，请保管它。 请保管这份文件。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "The document is a sample form. Please keep it. I have the sample form. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample form. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "这份文件是一张样例表格，请保管它。 我有那张样例表格。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The document is a sample form. Please keep it. Please keep the document. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample form. Can the officer help me report my broken bag, please? I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "这份文件是一张样例表格，请保管它。 请保管这份文件。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-keep",
+      "english": "keep",
+      "translation": "保留；保管",
+      "example": "The document is a sample form. Please keep it. Please keep the document.",
+      "exampleTranslation": "这份文件是一张样例表格，请保管它。 请保管这份文件。"
+    },
+    {
+      "id": "word-email",
+      "english": "email",
+      "translation": "电子邮件",
+      "example": "I have the sample email. I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "我有那张样例邮件卡。 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-airline",
+      "english": "airline",
+      "translation": "航空公司",
+      "example": "The airline and officer can help me report the problem. I'd like help from the airline. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please?",
+      "exampleTranslation": "航空公司和工作人员可以帮助我报告这个问题。 我想得到航空公司的帮助。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-officer",
+      "english": "officer",
+      "translation": "官员；工作人员",
+      "example": "The airline and officer can help me report the problem. I'd like help from the officer. I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the officer help me report my broken bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "航空公司和工作人员可以帮助我报告这个问题。 我想得到那位工作人员的帮助。 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "The airline and officer can help me report the problem. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample form. Can the officer help me report my broken bag, please? I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "航空公司和工作人员可以帮助我报告这个问题。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "The airline and officer can help me report the problem. I'd like help from the airline. I'd like help from the officer. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample form. Can the officer help me report my broken bag, please? I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "航空公司和工作人员可以帮助我报告这个问题。 我想得到航空公司的帮助。 我想得到那位工作人员的帮助。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-report",
+      "english": "report",
+      "translation": "报告；报告问题",
+      "example": "The airline and officer can help me report the problem. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample form. Can the officer help me report my broken bag, please? I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "航空公司和工作人员可以帮助我报告这个问题。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "I have the sample form. I have the sample email. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample form. Can the officer help me report my broken bag, please? I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "我有那张样例表格。 我有那张样例邮件卡。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "My bag is lost. My bag is broken. I have the sample form. Can the airline help me report my lost bag, please? I have the sample form. Can the officer help me report my lost bag, please? I have the sample form. Can the airline help me report my broken bag, please? I have the sample form. Can the officer help me report my broken bag, please? I have the sample email. Can the airline help me report my lost bag, please? I have the sample email. Can the officer help me report my lost bag, please? I have the sample email. Can the airline help me report my broken bag, please? I have the sample email. Can the officer help me report my broken bag, please?",
+      "exampleTranslation": "我的包丢了。 我的包坏了。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-lose",
+      "english": "lose",
+      "translation": "丢失；失去",
+      "example": "My bag is lost. I have the sample form. Can the airline help me report my lost bag, please? Could the airline help me report my lost bag, please? I have the sample form. I'd like the airline to help me report my lost bag, please. I have the sample form. I have the sample form. May I ask the airline to help me report my lost bag? I have the sample form. Can the officer help me report my lost bag, please? Could the officer help me report my lost bag, please? I have the sample form. I'd like the officer to help me report my lost bag, please. I have the sample form. I have the sample form. May I ask the officer to help me report my lost bag? I have the sample email. Can the airline help me report my lost bag, please? Could the airline help me report my lost bag, please? I have the sample email. I'd like the airline to help me report my lost bag, please. I have the sample email. I have the sample email. May I ask the airline to help me report my lost bag? I have the sample email. Can the officer help me report my lost bag, please? Could the officer help me report my lost bag, please? I have the sample email. I'd like the officer to help me report my lost bag, please. I have the sample email. I have the sample email. May I ask the officer to help me report my lost bag?",
+      "exampleTranslation": "我的包丢了。 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请航空公司帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例表格。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？"
+    },
+    {
+      "id": "word-break",
+      "english": "break",
+      "translation": "损坏；弄坏",
+      "example": "My bag is broken. I have the sample form. Can the airline help me report my broken bag, please? Could the airline help me report my broken bag, please? I have the sample form. I'd like the airline to help me report my broken bag, please. I have the sample form. I have the sample form. May I ask the airline to help me report my broken bag? I have the sample form. Can the officer help me report my broken bag, please? Could the officer help me report my broken bag, please? I have the sample form. I'd like the officer to help me report my broken bag, please. I have the sample form. I have the sample form. May I ask the officer to help me report my broken bag? I have the sample email. Can the airline help me report my broken bag, please? Could the airline help me report my broken bag, please? I have the sample email. I'd like the airline to help me report my broken bag, please. I have the sample email. I have the sample email. May I ask the airline to help me report my broken bag? I have the sample email. Can the officer help me report my broken bag, please? Could the officer help me report my broken bag, please? I have the sample email. I'd like the officer to help me report my broken bag, please. I have the sample email. I have the sample email. May I ask the officer to help me report my broken bag?",
+      "exampleTranslation": "我的包坏了。 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请航空公司帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例表格。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？ 我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like help from the airline. I'd like help from the officer.",
+      "exampleTranslation": "我想得到航空公司的帮助。 我想得到那位工作人员的帮助。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-airport-help-journey-1",
+      "title": "样例资料与保管整句",
+      "wordIds": ["word-document", "word-form", "word-please", "word-keep", "word-email"]
+    },
+    {
+      "id": "group-airport-help-journey-2",
+      "title": "包问题和帮助对象",
+      "wordIds": ["word-airline", "word-officer", "word-can", "word-help", "word-report"]
+    },
+    {
+      "id": "group-airport-help-journey-3",
+      "title": "把三项选择放进报告请求",
+      "wordIds": ["word-have", "word-bag", "word-lose", "word-break", "word-like"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "sample",
+      "title": "本次给定的演示资料",
+      "values": {
+        "form": "样例表格",
+        "email": "样例邮件卡"
+      }
+    },
+    {
+      "key": "issue",
+      "title": "本次报告的问题",
+      "values": {
+        "lost": "报告包丢失",
+        "broken": "报告包损坏"
+      }
+    },
+    {
+      "key": "helper",
+      "title": "本次请求的模拟帮助对象",
+      "values": {
+        "airline": "航空公司帮助台",
+        "officer": "机场帮助台工作人员"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-airport-help-journey-teach-1",
+      "kind": "teach",
+      "title": "样例资料与保管整句",
+      "prompt": "所有资料、角色和报告代码都明确虚构。先看双语词卡与八种完整报告说法。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-help-journey-1"
+    },
+    {
+      "id": "unit-airport-help-journey-teach-2",
+      "kind": "teach",
+      "title": "包问题和帮助对象",
+      "prompt": "lost/broken 对应基本词 lose/break。两种帮助对象的收取报告职责只适用于此练习。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-help-journey-2"
+    },
+    {
+      "id": "unit-airport-help-journey-teach-3",
+      "kind": "teach",
+      "title": "把三项选择放进报告请求",
+      "prompt": "完整报告请求先提供；只有明确回复后才确认报告已收取，不能推成已找回或修好。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-help-journey-3"
+    },
+    {
+      "id": "unit-airport-help-journey-sample-document",
+      "kind": "recognize",
+      "title": "先读公开给定的演示文件",
+      "prompt": "资料卡A明确是一张样例表格，并让角色保管它。另一张邮件卡也是公开给定的演示资料，不是你的私人邮件。",
+      "requiresWordIds": ["word-document", "word-form", "word-please", "word-keep", "word-email"],
+      "speaker": "模拟资料卡",
+      "line": "The document is a sample form. Please keep it.",
+      "lineTranslation": "这份文件是一张样例表格，请保管它。",
+      "options": [
+        {
+          "id": "airport-help-journey-sample-document-match",
+          "english": "The document is a sample form. Please keep it.",
+          "translation": "这份文件是一张样例表格，请保管它。",
+          "wordIds": ["word-document", "word-form", "word-please", "word-keep"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份文件是一张样例表格，请保管它。"
+        },
+        {
+          "id": "airport-help-journey-sample-document-other",
+          "english": "The document is a sample email.",
+          "translation": "这份文件是一张样例邮件。",
+          "wordIds": ["word-document", "word-email"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份文件是一张样例表格，请保管它。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-help-journey-help-capability",
+      "kind": "recognize",
+      "title": "读两个帮助对象的明确职责",
+      "prompt": "本练习给定航空公司帮助台和机场帮助台工作人员都可以收取包问题报告；没有说他们已经找到或修好了包。",
+      "requiresWordIds": ["word-airline", "word-officer", "word-can", "word-help", "word-report"],
+      "speaker": "虚构旅客的资料说明",
+      "line": "The airline and officer can help me report the problem.",
+      "lineTranslation": "航空公司和工作人员可以帮助我报告这个问题。",
+      "options": [
+        {
+          "id": "airport-help-journey-help-capability-match",
+          "english": "The airline and officer can help me report the problem.",
+          "translation": "航空公司和工作人员可以帮助我报告这个问题。",
+          "wordIds": ["word-airline", "word-officer", "word-can", "word-help", "word-report"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：航空公司和工作人员可以帮助我报告这个问题。"
+        },
+        {
+          "id": "airport-help-journey-help-capability-other",
+          "english": "The airline cannot help me report the problem.",
+          "translation": "航空公司不能帮助我报告这个问题。",
+          "wordIds": ["word-airline", "word-can", "word-help", "word-report"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“航空公司和工作人员可以帮助我报告这个问题。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-help-journey-order-keep",
+      "kind": "order",
+      "title": "拼出保管演示文件的整句",
+      "prompt": "按已给定的样例文件卡拼句；不接触真实旅行文件。",
+      "requiresWordIds": ["word-please", "word-keep", "word-document"],
+      "tokens": ["Please", "keep", "the document"],
+      "options": [
+        {
+          "id": "airport-help-journey-order-keep-sentence",
+          "english": "Please keep the document.",
+          "translation": "请保管这份文件。",
+          "wordIds": ["word-please", "word-keep", "word-document"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：请保管这份文件。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-help-journey-choose-sample",
+      "kind": "choice",
+      "title": "选本次给定的资料卡",
+      "prompt": "两张演示资料都已给定。选择本次角色手里有的资料卡，最后报告会沿用它。",
+      "requiresWordIds": ["word-have", "word-form", "word-email"],
+      "speaker": "机场帮助台接待员",
+      "line": "Which sample document do you have?",
+      "lineTranslation": "你有哪张样例文件？",
+      "options": [
+        {
+          "id": "airport-help-journey-choose-sample-form",
+          "english": "I have the sample form.",
+          "translation": "我有那张样例表格。",
+          "wordIds": ["word-have", "word-form"],
+          "acceptable": true,
+          "feedback": "你选择了“样例表格”，后续按这个真实选择表达。",
+          "effects": {
+            "sample": "form"
+          }
+        },
+        {
+          "id": "airport-help-journey-choose-sample-email",
+          "english": "I have the sample email.",
+          "translation": "我有那张样例邮件卡。",
+          "wordIds": ["word-have", "word-email"],
+          "acceptable": true,
+          "feedback": "你选择了“样例邮件”，后续按这个真实选择表达。",
+          "effects": {
+            "sample": "email"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-help-journey-choose-issue",
+      "kind": "choice",
+      "title": "选本次模拟包问题",
+      "prompt": "选择包丢失或包损坏的虚构角色卡；接着按这张问题卡表达。",
+      "requiresWordIds": ["word-bag", "word-lose", "word-break"],
+      "speaker": "机场帮助台接待员",
+      "line": "Is your bag lost or broken?",
+      "lineTranslation": "你的包是丢了，还是坏了？",
+      "options": [
+        {
+          "id": "airport-help-journey-choose-issue-lost",
+          "english": "My bag is lost.",
+          "translation": "我的包丢了。",
+          "wordIds": ["word-bag", "word-lose"],
+          "acceptable": true,
+          "feedback": "你选择了“包丢失”，后续按这个真实选择表达。",
+          "effects": {
+            "issue": "lost"
+          }
+        },
+        {
+          "id": "airport-help-journey-choose-issue-broken",
+          "english": "My bag is broken.",
+          "translation": "我的包坏了。",
+          "wordIds": ["word-bag", "word-break"],
+          "acceptable": true,
+          "feedback": "你选择了“包损坏”，后续按这个真实选择表达。",
+          "effects": {
+            "issue": "broken"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-help-journey-choose-helper",
+      "kind": "choice",
+      "title": "选一个明确可收报告的帮助对象",
+      "prompt": "本模拟机场的航空公司帮助台和机场工作人员都能收取这类报告。选择一个，再自己表达全部需求。",
+      "requiresWordIds": ["word-like", "word-help", "word-airline", "word-officer"],
+      "speaker": "机场帮助台接待员",
+      "line": "Would you like help from the airline or the officer?",
+      "lineTranslation": "你想得到航空公司的帮助还是工作人员的帮助？",
+      "clarification": {
+        "english": "Can both help me report my bag?",
+        "translation": "两者都可以帮助我报告包的问题吗？",
+        "reply": "Yes. Both can record a bag report in this exercise.",
+        "replyTranslation": "可以，本练习中两者都能记录包的问题报告。"
+      },
+      "options": [
+        {
+          "id": "airport-help-journey-choose-helper-airline",
+          "english": "I'd like help from the airline.",
+          "translation": "我想得到航空公司的帮助。",
+          "wordIds": ["word-like", "word-help", "word-airline"],
+          "acceptable": true,
+          "feedback": "你选择了“航空公司帮助台”，后续按这个真实选择表达。",
+          "effects": {
+            "helper": "airline"
+          }
+        },
+        {
+          "id": "airport-help-journey-choose-helper-officer",
+          "english": "I'd like help from the officer.",
+          "translation": "我想得到那位工作人员的帮助。",
+          "wordIds": ["word-like", "word-help", "word-officer"],
+          "acceptable": true,
+          "feedback": "你选择了“机场工作人员”，后续按这个真实选择表达。",
+          "effects": {
+            "helper": "officer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-help-journey-express-final",
+      "kind": "express",
+      "title": "按三个真实选择提出报告",
+      "prompt": "你已选好资料、问题和帮助对象。请把这些信息放进报告请求，再读接待员对这次报告的明确回复。",
+      "requiresWordIds": [
+        "word-have",
+        "word-form",
+        "word-can",
+        "word-airline",
+        "word-help",
+        "word-report",
+        "word-lose",
+        "word-bag",
+        "word-please",
+        "word-officer",
+        "word-break",
+        "word-email"
+      ],
+      "speaker": "机场帮助台接待员",
+      "cases": [
+        {
+          "when": {
+            "sample": "form",
+            "issue": "lost",
+            "helper": "airline"
+          },
+          "prompt": "你有样例表格，包丢失，并选择向航空公司求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-form-lost-airline",
+              "english": "I have the sample form. Can the airline help me report my lost bag, please?",
+              "translation": "我有样例表格。可以请航空公司帮我报告包丢失的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-form",
+                "word-can",
+                "word-airline",
+                "word-help",
+                "word-report",
+                "word-lose",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The airline has recorded your lost-bag report using the sample form. Your report code is DEMO2.”——航空公司已用样例表格记录你的包丢失报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已找到。",
+              "accepted": [
+                "Could the airline help me report my lost bag, please? I have the sample form.",
+                "I'd like the airline to help me report my lost bag, please. I have the sample form.",
+                "I have the sample form. May I ask the airline to help me report my lost bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "form",
+            "issue": "lost",
+            "helper": "officer"
+          },
+          "prompt": "你有样例表格，包丢失，并选择向工作人员求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-form-lost-officer",
+              "english": "I have the sample form. Can the officer help me report my lost bag, please?",
+              "translation": "我有样例表格。可以请工作人员帮我报告包丢失的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-form",
+                "word-can",
+                "word-officer",
+                "word-help",
+                "word-report",
+                "word-lose",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The officer has recorded your lost-bag report using the sample form. Your report code is DEMO2.”——工作人员已用样例表格记录你的包丢失报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已找到。",
+              "accepted": [
+                "Could the officer help me report my lost bag, please? I have the sample form.",
+                "I'd like the officer to help me report my lost bag, please. I have the sample form.",
+                "I have the sample form. May I ask the officer to help me report my lost bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "form",
+            "issue": "broken",
+            "helper": "airline"
+          },
+          "prompt": "你有样例表格，包损坏，并选择向航空公司求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-form-broken-airline",
+              "english": "I have the sample form. Can the airline help me report my broken bag, please?",
+              "translation": "我有样例表格。可以请航空公司帮我报告包损坏的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-form",
+                "word-can",
+                "word-airline",
+                "word-help",
+                "word-report",
+                "word-break",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The airline has recorded your broken-bag report using the sample form. Your report code is DEMO2.”——航空公司已用样例表格记录你的包损坏报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已修好。",
+              "accepted": [
+                "Could the airline help me report my broken bag, please? I have the sample form.",
+                "I'd like the airline to help me report my broken bag, please. I have the sample form.",
+                "I have the sample form. May I ask the airline to help me report my broken bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "form",
+            "issue": "broken",
+            "helper": "officer"
+          },
+          "prompt": "你有样例表格，包损坏，并选择向工作人员求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-form-broken-officer",
+              "english": "I have the sample form. Can the officer help me report my broken bag, please?",
+              "translation": "我有样例表格。可以请工作人员帮我报告包损坏的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-form",
+                "word-can",
+                "word-officer",
+                "word-help",
+                "word-report",
+                "word-break",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The officer has recorded your broken-bag report using the sample form. Your report code is DEMO2.”——工作人员已用样例表格记录你的包损坏报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已修好。",
+              "accepted": [
+                "Could the officer help me report my broken bag, please? I have the sample form.",
+                "I'd like the officer to help me report my broken bag, please. I have the sample form.",
+                "I have the sample form. May I ask the officer to help me report my broken bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "lost",
+            "helper": "airline"
+          },
+          "prompt": "你有样例邮件卡，包丢失，并选择向航空公司求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-email-lost-airline",
+              "english": "I have the sample email. Can the airline help me report my lost bag, please?",
+              "translation": "我有样例邮件卡。可以请航空公司帮我报告包丢失的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-email",
+                "word-can",
+                "word-airline",
+                "word-help",
+                "word-report",
+                "word-lose",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The airline has recorded your lost-bag report using the sample email. Your report code is DEMO2.”——航空公司已用样例邮件卡记录你的包丢失报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已找到。",
+              "accepted": [
+                "Could the airline help me report my lost bag, please? I have the sample email.",
+                "I'd like the airline to help me report my lost bag, please. I have the sample email.",
+                "I have the sample email. May I ask the airline to help me report my lost bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "lost",
+            "helper": "officer"
+          },
+          "prompt": "你有样例邮件卡，包丢失，并选择向工作人员求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-email-lost-officer",
+              "english": "I have the sample email. Can the officer help me report my lost bag, please?",
+              "translation": "我有样例邮件卡。可以请工作人员帮我报告包丢失的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-email",
+                "word-can",
+                "word-officer",
+                "word-help",
+                "word-report",
+                "word-lose",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The officer has recorded your lost-bag report using the sample email. Your report code is DEMO2.”——工作人员已用样例邮件卡记录你的包丢失报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已找到。",
+              "accepted": [
+                "Could the officer help me report my lost bag, please? I have the sample email.",
+                "I'd like the officer to help me report my lost bag, please. I have the sample email.",
+                "I have the sample email. May I ask the officer to help me report my lost bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "broken",
+            "helper": "airline"
+          },
+          "prompt": "你有样例邮件卡，包损坏，并选择向航空公司求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-email-broken-airline",
+              "english": "I have the sample email. Can the airline help me report my broken bag, please?",
+              "translation": "我有样例邮件卡。可以请航空公司帮我报告包损坏的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-email",
+                "word-can",
+                "word-airline",
+                "word-help",
+                "word-report",
+                "word-break",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The airline has recorded your broken-bag report using the sample email. Your report code is DEMO2.”——航空公司已用样例邮件卡记录你的包损坏报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已修好。",
+              "accepted": [
+                "Could the airline help me report my broken bag, please? I have the sample email.",
+                "I'd like the airline to help me report my broken bag, please. I have the sample email.",
+                "I have the sample email. May I ask the airline to help me report my broken bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "broken",
+            "helper": "officer"
+          },
+          "prompt": "你有样例邮件卡，包损坏，并选择向工作人员求助。按这三个实际选择请求报告。",
+          "line": "Please tell me your document, bag problem and chosen helper.",
+          "lineTranslation": "请告诉我你的资料、包的问题和所选帮助对象。",
+          "options": [
+            {
+              "id": "airport-help-journey-express-final-email-broken-officer",
+              "english": "I have the sample email. Can the officer help me report my broken bag, please?",
+              "translation": "我有样例邮件卡。可以请工作人员帮我报告包损坏的问题吗？",
+              "wordIds": [
+                "word-have",
+                "word-email",
+                "word-can",
+                "word-officer",
+                "word-help",
+                "word-report",
+                "word-break",
+                "word-bag",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The officer has recorded your broken-bag report using the sample email. Your report code is DEMO2.”——工作人员已用样例邮件卡记录你的包损坏报告，报告代码是 DEMO2。回复只确认收取报告，没有说包已修好。",
+              "accepted": [
+                "Could the officer help me report my broken bag, please? I have the sample email.",
+                "I'd like the officer to help me report my broken bag, please. I have the sample email.",
+                "I have the sample email. May I ask the officer to help me report my broken bag?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-help-journey-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "sample": "form",
+            "issue": "lost",
+            "helper": "airline"
+          },
+          "prompt": "你本次用样例表格，实际选择包丢失、向航空公司帮助台求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有找到的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "form",
+            "issue": "lost",
+            "helper": "officer"
+          },
+          "prompt": "你本次用样例表格，实际选择包丢失、向机场帮助台工作人员求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有找到的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "form",
+            "issue": "broken",
+            "helper": "airline"
+          },
+          "prompt": "你本次用样例表格，实际选择包损坏、向航空公司帮助台求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有修好的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "form",
+            "issue": "broken",
+            "helper": "officer"
+          },
+          "prompt": "你本次用样例表格，实际选择包损坏、向机场帮助台工作人员求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有修好的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "lost",
+            "helper": "airline"
+          },
+          "prompt": "你本次用样例邮件卡，实际选择包丢失、向航空公司帮助台求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有找到的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "lost",
+            "helper": "officer"
+          },
+          "prompt": "你本次用样例邮件卡，实际选择包丢失、向机场帮助台工作人员求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有找到的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "broken",
+            "helper": "airline"
+          },
+          "prompt": "你本次用样例邮件卡，实际选择包损坏、向航空公司帮助台求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有修好的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "sample": "email",
+            "issue": "broken",
+            "helper": "officer"
+          },
+          "prompt": "你本次用样例邮件卡，实际选择包损坏、向机场帮助台工作人员求助。你按这些选择请求报告，接待员明确确认该对象已使用所选资料收取报告并给出 DEMO2 代码；包没有修好的回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-help-journey-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-help-journey-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构机场帮助台选择样例资料、包丢失或损坏、航空公司或工作人员帮助，再按三个实际选择提出报告并读明确回复。",
+    "icon": "plane",
+    "minutes": 15,
+    "order": 63,
+    "theme": "travel"
+  }
+}

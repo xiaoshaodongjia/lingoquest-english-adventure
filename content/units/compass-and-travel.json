@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-compass-and-travel",
+  "type": "teaching",
+  "title": "读方位与出游范围，选北路或南路计划",
+  "description": "依据有北箭头的虚构图读四方位，区分国际、国外、海外和国内，再保留所选路线计划。",
+  "contextDefaults": { "route-direction": null },
+  "words": [
+    {
+      "id": "word-north",
+      "english": "north",
+      "translation": "北；北方",
+      "example": "The north gate is above the south gate on this map.",
+      "exampleTranslation": "本图北门在南门上方。"
+    },
+    {
+      "id": "word-south",
+      "english": "south",
+      "translation": "南；南方",
+      "example": "The north gate is above the south gate on this map. I am going to follow the south route.",
+      "exampleTranslation": "本图北门在南门上方。 我会沿南路前进。"
+    },
+    {
+      "id": "word-east",
+      "english": "east",
+      "translation": "东；东方",
+      "example": "The east gate is to the right of the west gate on this map.",
+      "exampleTranslation": "本图东门在西门右侧。"
+    },
+    {
+      "id": "word-west",
+      "english": "west",
+      "translation": "西；西方",
+      "example": "The east gate is to the right of the west gate on this map.",
+      "exampleTranslation": "本图东门在西门右侧。"
+    },
+    {
+      "id": "word-central",
+      "english": "central",
+      "translation": "中央的；中心的",
+      "example": "The central station has an international information desk.",
+      "exampleTranslation": "中心车站有国际咨询桌。"
+    },
+    {
+      "id": "word-international",
+      "english": "international",
+      "translation": "国际的",
+      "example": "The central station has an international information desk.",
+      "exampleTranslation": "中心车站有国际咨询桌。"
+    },
+    {
+      "id": "word-foreign",
+      "english": "foreign",
+      "translation": "外国的；来自国外的",
+      "example": "This foreign visitor is from abroad.",
+      "exampleTranslation": "这位外国访客来自国外。"
+    },
+    {
+      "id": "word-abroad",
+      "english": "abroad",
+      "translation": "在国外；到国外",
+      "example": "This foreign visitor is from abroad.",
+      "exampleTranslation": "这位外国访客来自国外。"
+    },
+    {
+      "id": "word-overseas",
+      "english": "overseas",
+      "translation": "在海外；海外的",
+      "example": "The overseas trip crosses the sea; the domestic trip stays in Kora.",
+      "exampleTranslation": "海外行程跨海；国内行程留在Kora境内。"
+    },
+    {
+      "id": "word-domestic",
+      "english": "domestic",
+      "translation": "国内的",
+      "example": "The overseas trip crosses the sea; the domestic trip stays in Kora.",
+      "exampleTranslation": "海外行程跨海；国内行程留在Kora境内。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will follow the north route. I am going to follow the north route.",
+      "exampleTranslation": "我会沿北路前进。 我会沿北路前进。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "Both routes lead to the visitor square. I will follow the south route.",
+      "exampleTranslation": "两条路线都通往游客广场。 我会沿南路前进。"
+    },
+    {
+      "id": "word-follow",
+      "english": "follow",
+      "translation": "沿着；遵循",
+      "example": "I will follow the north route. I am going to follow the north route. I plan to follow the north route. I will follow the south route. I am going to follow the south route. I plan to follow the south route.",
+      "exampleTranslation": "以下分别示范北路或南路的完整计划句，不是同一时刻走两条：我会沿北路前进。我打算沿北路前进。我计划沿北路前进。我会沿南路前进。我打算沿南路前进。我计划沿南路前进。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I plan to follow the north route.",
+      "exampleTranslation": "我计划沿北路前进。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "This map has a north arrow.",
+      "exampleTranslation": "这张地图有北箭头。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-compass-and-travel-first",
+      "title": "四方位与中心位置",
+      "wordIds": ["word-north", "word-south", "word-east", "word-west", "word-central"]
+    },
+    {
+      "id": "group-compass-and-travel-second",
+      "title": "出游范围与参照国家",
+      "wordIds": ["word-international", "word-foreign", "word-abroad", "word-overseas", "word-domestic"]
+    },
+    {
+      "id": "group-compass-and-travel-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-route", "word-follow", "word-plan", "word-map"]
+    }
+  ],
+  "resultFields": [
+    { "key": "route-direction", "title": "选一条路线计划", "values": { "north": "北路", "south": "南路" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-compass-and-travel-teach-1",
+      "kind": "teach",
+      "title": "四方位与中心位置",
+      "prompt": "虚构欢迎区地图V的北箭头朝上，北门在南门上方，东门在西门右侧。中心车站有标为国际咨询的服务桌。来自Bora的访客在Kora卡上称外国访客；abroad相对Kora，overseas示例跨海，domestic示例只在Kora境内。北路与南路均通往同一游客广场。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-compass-and-travel-first"
+    },
+    {
+      "id": "unit-compass-and-travel-teach-2",
+      "kind": "teach",
+      "title": "出游范围与参照国家",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-compass-and-travel-second"
+    },
+    {
+      "id": "unit-compass-and-travel-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-compass-and-travel-support"
+    },
+    {
+      "id": "unit-compass-and-travel-recognize-1",
+      "kind": "recognize",
+      "title": "按箭头读北与南",
+      "prompt": "卡A北箭头朝上，门位置直接标好。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-north", "word-south", "word-map", "word-east", "word-west"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The north gate is above the south gate on this map.",
+      "lineTranslation": "本图北门在南门上方。",
+      "options": [
+        {
+          "id": "unit-compass-and-travel-recognize-1-yes",
+          "english": "The north gate is above the south gate on this map.",
+          "translation": "本图北门在南门上方。",
+          "wordIds": ["word-north", "word-south", "word-map"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-compass-and-travel-recognize-1-other",
+          "english": "The east gate is to the right of the west gate on this map.",
+          "translation": "本图东门在西门右侧。",
+          "wordIds": ["word-east", "word-west", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-compass-and-travel-recognize-2",
+      "kind": "recognize",
+      "title": "按同一图读东与西",
+      "prompt": "卡B仍以朝上的北箭头为准，不把右侧在所有图中都叫东。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-east", "word-west", "word-map", "word-central", "word-international"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The east gate is to the right of the west gate on this map.",
+      "lineTranslation": "本图东门在西门右侧。",
+      "options": [
+        {
+          "id": "unit-compass-and-travel-recognize-2-yes",
+          "english": "The east gate is to the right of the west gate on this map.",
+          "translation": "本图东门在西门右侧。",
+          "wordIds": ["word-east", "word-west", "word-map"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-compass-and-travel-recognize-2-other",
+          "english": "The central station has an international information desk.",
+          "translation": "中心车站有国际咨询桌。",
+          "wordIds": ["word-central", "word-international"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-compass-and-travel-recognize-3",
+      "kind": "recognize",
+      "title": "区分中心位置与国际标签",
+      "prompt": "卡C说明位置和桌子标签，不推断已经办理国际旅行。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-central", "word-international", "word-foreign", "word-abroad"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The central station has an international information desk.",
+      "lineTranslation": "中心车站有国际咨询桌。",
+      "options": [
+        {
+          "id": "unit-compass-and-travel-recognize-3-yes",
+          "english": "The central station has an international information desk.",
+          "translation": "中心车站有国际咨询桌。",
+          "wordIds": ["word-central", "word-international"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-compass-and-travel-recognize-3-other",
+          "english": "This foreign visitor is from abroad.",
+          "translation": "这位外国访客来自国外。",
+          "wordIds": ["word-foreign", "word-abroad"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-compass-and-travel-recognize-4",
+      "kind": "recognize",
+      "title": "保留国外的参照地",
+      "prompt": "卡D访客来自Bora，正在Kora；两词都相对Kora使用。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-foreign", "word-abroad", "word-overseas", "word-domestic"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "This foreign visitor is from abroad.",
+      "lineTranslation": "这位外国访客来自国外。",
+      "options": [
+        {
+          "id": "unit-compass-and-travel-recognize-4-yes",
+          "english": "This foreign visitor is from abroad.",
+          "translation": "这位外国访客来自国外。",
+          "wordIds": ["word-foreign", "word-abroad"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-compass-and-travel-recognize-4-other",
+          "english": "The overseas trip crosses the sea; the domestic trip stays in Kora.",
+          "translation": "海外行程跨海；国内行程留在Kora境内。",
+          "wordIds": ["word-overseas", "word-domestic"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-compass-and-travel-recognize-5",
+      "kind": "recognize",
+      "title": "区分海外与国内范围",
+      "prompt": "卡E直接给跨海与境内两条行程，不由目的地名称猜范围。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-overseas", "word-domestic", "word-north", "word-south", "word-map"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The overseas trip crosses the sea; the domestic trip stays in Kora.",
+      "lineTranslation": "海外行程跨海；国内行程留在Kora境内。",
+      "options": [
+        {
+          "id": "unit-compass-and-travel-recognize-5-yes",
+          "english": "The overseas trip crosses the sea; the domestic trip stays in Kora.",
+          "translation": "海外行程跨海；国内行程留在Kora境内。",
+          "wordIds": ["word-overseas", "word-domestic"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-compass-and-travel-recognize-5-other",
+          "english": "The north gate is above the south gate on this map.",
+          "translation": "本图北门在南门上方。",
+          "wordIds": ["word-north", "word-south", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-compass-and-travel-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我会沿北路前进。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-north", "word-i", "word-route", "word-follow"],
+      "tokens": ["I", "will", "follow", "the", "north", "route."],
+      "options": [
+        {
+          "id": "unit-compass-and-travel-order-answer",
+          "english": "I will follow the north route.",
+          "translation": "我会沿北路前进。",
+          "wordIds": ["word-north", "word-i", "word-route", "word-follow"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I will follow the north route."]
+        }
+      ]
+    },
+    {
+      "id": "unit-compass-and-travel-choice",
+      "kind": "choice",
+      "title": "选一条路线计划",
+      "prompt": "北路和南路都通往同一游客广场；选一条，仅表达下一步计划。",
+      "requiresWordIds": ["word-north", "word-i", "word-route", "word-follow", "word-south"],
+      "options": [
+        {
+          "id": "unit-compass-and-travel-choose-north",
+          "english": "I will follow the north route.",
+          "translation": "我会沿北路前进。",
+          "wordIds": ["word-north", "word-i", "word-route", "word-follow"],
+          "acceptable": true,
+          "feedback": "你选择了北路。接下来用这一项做完整表达。",
+          "effects": { "route-direction": "north" }
+        },
+        {
+          "id": "unit-compass-and-travel-choose-south",
+          "english": "I will follow the south route.",
+          "translation": "我会沿南路前进。",
+          "wordIds": ["word-south", "word-i", "word-route", "word-follow"],
+          "acceptable": true,
+          "feedback": "你选择了南路。接下来用这一项做完整表达。",
+          "effects": { "route-direction": "south" }
+        }
+      ]
+    },
+    {
+      "id": "unit-compass-and-travel-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "把所选方向保留在路线计划中。",
+      "requiresWordIds": ["word-north", "word-i", "word-route", "word-follow", "word-south"],
+      "speaker": "虚构地图搭档 Jo",
+      "line": "Which route will you follow?",
+      "lineTranslation": "你计划沿哪条路线前进？",
+      "cases": [
+        {
+          "when": { "route-direction": "north" },
+          "prompt": "把所选方向保留在路线计划中。",
+          "options": [
+            {
+              "id": "unit-compass-and-travel-express-north",
+              "english": "I will follow the north route.",
+              "translation": "我会沿北路前进。",
+              "wordIds": ["word-north", "word-i", "word-route", "word-follow"],
+              "acceptable": true,
+              "feedback": "你计划沿北路前进，尚未沿路线出发或到达。",
+              "accepted": [
+                "I will follow the north route.",
+                "I am going to follow the north route.",
+                "I plan to follow the north route."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "route-direction": "south" },
+          "prompt": "把所选方向保留在路线计划中。",
+          "options": [
+            {
+              "id": "unit-compass-and-travel-express-south",
+              "english": "I will follow the south route.",
+              "translation": "我会沿南路前进。",
+              "wordIds": ["word-south", "word-i", "word-route", "word-follow"],
+              "acceptable": true,
+              "feedback": "你计划沿南路前进，尚未沿路线出发或到达。",
+              "accepted": [
+                "I will follow the south route.",
+                "I am going to follow the south route.",
+                "I plan to follow the south route."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which route will you follow?",
+        "replyTranslation": "你计划沿哪条路线前进？"
+      }
+    },
+    {
+      "id": "unit-compass-and-travel-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "route-direction": "north" },
+          "prompt": "你计划沿北路前进，尚未沿路线出发或到达。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-compass-and-travel-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-compass-and-travel-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "route-direction": "south" },
+          "prompt": "你计划沿南路前进，尚未沿路线出发或到达。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-compass-and-travel-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-compass-and-travel-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "依据有北箭头的虚构图读四方位，区分国际、国外、海外和国内，再保留所选路线计划。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 185,
+    "theme": "travel"
+  }
+}

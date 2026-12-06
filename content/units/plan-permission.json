@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-plan-permission",
+  "type": "teaching",
+  "title": "分清许可、规则和下一步计划",
+  "description": "按模拟活动室的9:30开放牌询问进入许可，再选在外面等待或稍后回来；分清必须遵守的本次规则和个人习惯建议。",
+  "contextDefaults": { "plan": null, "advice": null },
+  "words": [
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "You can ask for help.",
+      "exampleTranslation": "你可以请求帮助。"
+    },
+    {
+      "id": "word-must",
+      "english": "must",
+      "translation": "必须",
+      "example": "You must not go inside before 9:30.",
+      "exampleTranslation": "你在9:30之前不得进入。本课给定的模拟规则。"
+    },
+    {
+      "id": "word-may",
+      "english": "may",
+      "translation": "可以；用于礼貌询问许可",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-should",
+      "english": "should",
+      "translation": "应该；用于建议",
+      "example": "You should check the time.",
+      "exampleTranslation": "你应该核对时间。这是本课建议。"
+    },
+    {
+      "id": "word-will",
+      "english": "will",
+      "translation": "将；愿意",
+      "example": "I will wait outside until 9:30. I'll wait outside until 9:30. I'm going to wait outside until 9:30. I will come back later, at 9:30. I'll return at 9:30. I'm going to come back at 9:30.",
+      "exampleTranslation": "我会在外面等到9:30。 我将在外面等到9:30。 我打算在外面等到9:30。 我会稍后在9:30回来。 我将在9:30返回。 我打算在9:30回来。"
+    },
+    {
+      "id": "word-later",
+      "english": "later",
+      "translation": "稍后；以后",
+      "example": "I will come back later, at 9:30.",
+      "exampleTranslation": "我会稍后在9:30回来。"
+    },
+    {
+      "id": "word-first",
+      "english": "first",
+      "translation": "首先；第一",
+      "example": "First, check the time. First, check the time. Last, ask for help if you need it.",
+      "exampleTranslation": "首先，核对时间。 首先核对时间。最后，如果需要就求助。"
+    },
+    {
+      "id": "word-last",
+      "english": "last",
+      "translation": "最后；最后一个",
+      "example": "Last, ask for help if you need it.",
+      "exampleTranslation": "最后，如果需要就寻求帮助。这是本次练习清单的顺序。"
+    },
+    {
+      "id": "word-always",
+      "english": "always",
+      "translation": "总是",
+      "example": "I should always ask for help when I'm unsure. I should always check the time before a visit. It's a good idea to check the time before every visit. Before every visit, I should check the time. It's a good idea to ask for help whenever I'm unsure. Whenever I'm unsure, I should ask for help.",
+      "exampleTranslation": "我拿不准时应该总是请求帮助。本课人物选择的个人习惯建议。 我应该总是在到访前核对时间。 每次到访前核对时间是个好主意。 每次到访前，我都应该核对时间。 每当我拿不准时请求帮助是个好主意。 每当我拿不准时，我都应该请求帮助。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I will wait outside until 9:30.",
+      "exampleTranslation": "我会在外面等到9:30。"
+    },
+    {
+      "id": "word-outside",
+      "english": "outside",
+      "translation": "在外面；向外面",
+      "example": "I will wait outside until 9:30.",
+      "exampleTranslation": "我会在外面等到9:30。"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-go",
+      "english": "go",
+      "translation": "去；前往",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-come",
+      "english": "come",
+      "translation": "来；来到",
+      "example": "I will come back later, at 9:30.",
+      "exampleTranslation": "我会稍后在9:30回来。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "You can ask for help.",
+      "exampleTranslation": "你可以请求帮助。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "You should check the time.",
+      "exampleTranslation": "你应该核对时间。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "First, check the time.",
+      "exampleTranslation": "首先，核对时间。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-door",
+      "english": "door",
+      "translation": "门",
+      "example": "The door is closed until 9:30.",
+      "exampleTranslation": "门在9:30之前关闭。本课给定的模拟开放时间。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "plan-permission-group-rules",
+      "title": "许可和本次规则",
+      "wordIds": [
+        "word-can",
+        "word-must",
+        "word-may",
+        "word-wait",
+        "word-outside",
+        "word-inside",
+        "word-door",
+        "word-go",
+        "word-help",
+        "word-please"
+      ]
+    },
+    {
+      "id": "plan-permission-group-plans",
+      "title": "先后和稍后计划",
+      "wordIds": ["word-will", "word-later", "word-first", "word-last", "word-come"]
+    },
+    {
+      "id": "plan-permission-group-advice",
+      "title": "should 表示建议，always 表示总是",
+      "wordIds": ["word-should", "word-always", "word-check", "word-time"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "plan",
+      "title": "到访计划",
+      "values": { "wait": "在外面等到9:30", "return": "稍后在9:30回来" }
+    },
+    {
+      "key": "advice",
+      "title": "个人习惯建议",
+      "values": { "check": "到访前核对时间", "ask": "拿不准时寻求帮助" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-plan-permission-teach-rules",
+      "kind": "teach",
+      "title": "许可和本次规则",
+      "prompt": "现在是本次模拟活动室的9:00。牌子给定：门到9:30才开放，You must not go inside before 9:30；可请求帮助 You can ask for help；May I go inside at 9:30? 是礼貌询问许可。这些是本课模拟信息。",
+      "requiresWordIds": [],
+      "groupId": "plan-permission-group-rules"
+    },
+    {
+      "id": "unit-plan-permission-recognize-rule",
+      "kind": "recognize",
+      "title": "按开放牌听懂规则",
+      "prompt": "现在9:00，门9:30才开放；选择本次工作人员说的规则。",
+      "requiresWordIds": ["word-must", "word-go", "word-inside", "word-can", "word-help"],
+      "speaker": "工作人员",
+      "line": "You must not go inside before 9:30.",
+      "lineTranslation": "你在9:30之前不得进入。",
+      "options": [
+        {
+          "id": "plan-permission-rule-wait",
+          "english": "You must not go inside before 9:30.",
+          "translation": "你在9:30之前不得进入。",
+          "wordIds": ["word-must", "word-go", "word-inside"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "plan-permission-rule-help",
+          "english": "You can ask for help.",
+          "translation": "你可以请求帮助。",
+          "wordIds": ["word-can", "word-help"],
+          "acceptable": false,
+          "feedback": "这是允许求助的说法，本页询问的是开放前的进入规则。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-permission-recognize-can",
+      "kind": "recognize",
+      "title": "听懂可以求助",
+      "prompt": "现在工作人员说明可以请求帮助，选择对应信息。",
+      "requiresWordIds": ["word-can", "word-help", "word-must", "word-go", "word-inside"],
+      "speaker": "工作人员",
+      "line": "You can ask for help.",
+      "lineTranslation": "你可以请求帮助。",
+      "options": [
+        {
+          "id": "plan-permission-can-help",
+          "english": "You can ask for help.",
+          "translation": "你可以请求帮助。",
+          "wordIds": ["word-can", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "plan-permission-can-wait-wrong",
+          "english": "You must not go inside before 9:30.",
+          "translation": "你在9:30之前不得进入。",
+          "wordIds": ["word-must", "word-go", "word-inside"],
+          "acceptable": false,
+          "feedback": "等待是本课另一条规则，这里给出允许求助的信息。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-permission-order-permission",
+      "kind": "order",
+      "title": "问9:30的进入许可",
+      "prompt": "按前面的完整例句，询问9:30可否进去。",
+      "requiresWordIds": ["word-may", "word-go", "word-inside", "word-please"],
+      "tokens": ["May", "I", "go", "inside", "at", "9:30,", "please?"],
+      "options": [
+        {
+          "id": "plan-permission-order-permission-right",
+          "english": "May I go inside at 9:30, please?",
+          "translation": "可以请你允许我在9:30进去吗？",
+          "wordIds": ["word-may", "word-go", "word-inside", "word-please"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-plan-permission-teach-plans",
+      "kind": "teach",
+      "title": "先后和稍后计划",
+      "prompt": "模拟工作人员明确答复：Yes, you may go inside at 9:30. 是的，你可以在9:30进去。现在仍是9:00；可以等在外面，或者稍后9:30回来。练习清单写：First, check the time. Last, ask for help if you need it；first/last 只描述本次清单顺序。",
+      "requiresWordIds": [],
+      "groupId": "plan-permission-group-plans"
+    },
+    {
+      "id": "unit-plan-permission-choose-plan",
+      "kind": "choice",
+      "title": "选进入前的安排",
+      "prompt": "9:30才可进入，现在可以在外面等或稍后回来。",
+      "requiresWordIds": ["word-will", "word-wait", "word-outside", "word-come", "word-later"],
+      "options": [
+        {
+          "id": "plan-permission-plan-wait",
+          "english": "I will wait outside until 9:30.",
+          "translation": "我会在外面等到9:30。",
+          "wordIds": ["word-will", "word-wait", "word-outside"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "plan": "wait" }
+        },
+        {
+          "id": "plan-permission-plan-return",
+          "english": "I will come back later, at 9:30.",
+          "translation": "我会稍后在9:30回来。",
+          "wordIds": ["word-will", "word-come", "word-later"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "plan": "return" }
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-permission-express-plan",
+      "kind": "express",
+      "title": "说清自己的计划",
+      "prompt": "沿用本次等待或返回选择，说清时间。",
+      "requiresWordIds": ["word-will", "word-wait", "word-outside", "word-come", "word-later"],
+      "cases": [
+        {
+          "when": { "plan": "wait" },
+          "options": [
+            {
+              "id": "plan-permission-plan-wait",
+              "english": "I will wait outside until 9:30.",
+              "translation": "我会在外面等到9:30。",
+              "wordIds": ["word-will", "word-wait", "word-outside"],
+              "acceptable": true,
+              "feedback": "你说清了9:30开放前的安排。",
+              "accepted": [
+                "I will wait outside until 9:30.",
+                "I'll wait outside until 9:30.",
+                "I'm going to wait outside until 9:30."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plan": "return" },
+          "options": [
+            {
+              "id": "plan-permission-plan-return",
+              "english": "I will come back later, at 9:30.",
+              "translation": "我会稍后在9:30回来。",
+              "wordIds": ["word-will", "word-come", "word-later"],
+              "acceptable": true,
+              "feedback": "你说清了9:30开放前的安排。",
+              "accepted": [
+                "I will come back later, at 9:30.",
+                "I'll return at 9:30.",
+                "I'm going to come back at 9:30."
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-plan-permission-teach-advice",
+      "kind": "teach",
+      "title": "should 表示建议，always 表示总是",
+      "prompt": "本课人物为自己挑一条习惯建议：每次到访前核对时间，或者每当拿不准时请求帮助。should 表示建议，always 表示总是；这些个人建议与开放牌的 must 规则分开。",
+      "requiresWordIds": [],
+      "groupId": "plan-permission-group-advice"
+    },
+    {
+      "id": "unit-plan-permission-recognize-sequence",
+      "kind": "recognize",
+      "title": "读清单里的先后",
+      "prompt": "本次两项清单先核对时间，最后按需要求助。选择对应顺序。",
+      "requiresWordIds": [
+        "word-first",
+        "word-last",
+        "word-check",
+        "word-time",
+        "word-help",
+        "word-will",
+        "word-wait",
+        "word-outside"
+      ],
+      "speaker": "清单",
+      "line": "First, check the time. Last, ask for help if you need it.",
+      "lineTranslation": "首先核对时间。最后，如果需要就求助。",
+      "options": [
+        {
+          "id": "plan-permission-sequence-right",
+          "english": "First, check the time. Last, ask for help if you need it.",
+          "translation": "首先核对时间。最后，如果需要就求助。",
+          "wordIds": ["word-first", "word-last", "word-check", "word-time", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "plan-permission-sequence-wait",
+          "english": "I will wait outside until 9:30.",
+          "translation": "我会在外面等到9:30。",
+          "wordIds": ["word-will", "word-wait", "word-outside"],
+          "acceptable": false,
+          "feedback": "这是等待计划，本页是两项清单的先后。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-permission-choose-advice",
+      "kind": "choice",
+      "title": "挑一条自己的建议",
+      "prompt": "两条都合理，按你选的习惯继续表达。",
+      "requiresWordIds": ["word-should", "word-check", "word-time", "word-help"],
+      "options": [
+        {
+          "id": "plan-permission-advice-check",
+          "english": "I should check the time.",
+          "translation": "我应该核对时间。",
+          "wordIds": ["word-should", "word-check", "word-time"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "advice": "check" }
+        },
+        {
+          "id": "plan-permission-advice-ask",
+          "english": "I should ask for help.",
+          "translation": "我应该寻求帮助。",
+          "wordIds": ["word-should", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "advice": "ask" }
+        }
+      ]
+    },
+    {
+      "id": "unit-plan-permission-express-advice",
+      "kind": "express",
+      "title": "把建议说成个人习惯",
+      "prompt": "按实际选择说自己的建议。",
+      "requiresWordIds": ["word-should", "word-always", "word-check", "word-time", "word-help"],
+      "cases": [
+        {
+          "when": { "advice": "check" },
+          "options": [
+            {
+              "id": "plan-permission-advice-check",
+              "english": "I should always check the time before a visit.",
+              "translation": "我应该总是在到访前核对时间。",
+              "wordIds": ["word-should", "word-always", "word-check", "word-time"],
+              "acceptable": true,
+              "feedback": "你表达了一条自己选择的习惯建议。",
+              "accepted": [
+                "I should always check the time before a visit.",
+                "It's a good idea to check the time before every visit.",
+                "Before every visit, I should check the time."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "advice": "ask" },
+          "options": [
+            {
+              "id": "plan-permission-advice-ask",
+              "english": "I should always ask for help when I'm unsure.",
+              "translation": "我拿不准时应该总是请求帮助。",
+              "wordIds": ["word-should", "word-always", "word-help"],
+              "acceptable": true,
+              "feedback": "你表达了一条自己选择的习惯建议。",
+              "accepted": [
+                "I should always ask for help when I'm unsure.",
+                "It's a good idea to ask for help whenever I'm unsure.",
+                "Whenever I'm unsure, I should ask for help."
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-plan-permission-review",
+      "kind": "review",
+      "title": "回顾本次沟通",
+      "prompt": "按本次实际选择回顾词句。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "plan": "wait", "advice": "check" },
+          "prompt": "这次你读到工作人员允许9:30进入的模拟回复；计划在外面等到9:30，并建议自己到访前核对时间。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-permission-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "plan-permission-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plan": "wait", "advice": "ask" },
+          "prompt": "这次你读到工作人员允许9:30进入的模拟回复；计划在外面等到9:30，并建议自己拿不准时请求帮助。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-permission-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "plan-permission-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plan": "return", "advice": "check" },
+          "prompt": "这次你读到工作人员允许9:30进入的模拟回复；计划稍后9:30回来，并建议自己到访前核对时间。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-permission-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "plan-permission-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plan": "return", "advice": "ask" },
+          "prompt": "这次你读到工作人员允许9:30进入的模拟回复；计划稍后9:30回来，并建议自己拿不准时请求帮助。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "plan-permission-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "plan-permission-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按模拟活动室的9:30开放牌询问进入许可，再选在外面等待或稍后回来；分清必须遵守的本次规则和个人习惯建议。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 38,
+    "theme": "communication"
+  }
+}

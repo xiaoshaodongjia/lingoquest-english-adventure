@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 4,
+  "tasks": [
+    {
+      "id": "writing-outdoors-1",
+      "title": "到营地后借照明用品",
+      "situation": "你傍晚到达营地，没有带够照明用品，想向管理员借手电筒。",
+      "sourceUnitId": "unit-scenario-outdoors-first",
+      "wordIds": ["word-campsite", "word-torch"],
+      "checks": [
+        { "id": "purpose", "label": "说明到达营地" },
+        { "id": "request", "label": "提出借物请求" },
+        { "id": "detail", "label": "交代照明需求" }
+      ],
+      "examples": [
+        {
+          "english": "We have just arrived at the campsite. Could we borrow a torch?",
+          "translation": "我们刚到营地。可以借一支手电筒吗？"
+        },
+        {
+          "english": "Is there a torch available at the campsite office?",
+          "translation": "营地办公室有可以借用的手电筒吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-campsite", "english": "campsite", "translation": "露营地" },
+        { "id": "word-torch", "english": "torch", "translation": "手电筒（英式）；火把" }
+      ],
+      "groupId": "course-group-scenario-outdoors-day",
+      "groupTitle": "露营徒步与户外活动",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-outdoors-2",
+      "title": "向向导询问景点路线",
+      "situation": "你想从草地走到瀑布，但不熟悉路线，需要向导说明方向。",
+      "sourceUnitId": "unit-scenario-outdoors-second",
+      "wordIds": ["word-waterfall", "word-meadow"],
+      "checks": [
+        { "id": "purpose", "label": "说明起点与目的地" },
+        { "id": "request", "label": "询问行走路线" },
+        { "id": "detail", "label": "请求方向说明" }
+      ],
+      "examples": [
+        {
+          "english": "How do we get from the meadow to the waterfall?",
+          "translation": "我们怎样从草地走到瀑布？"
+        },
+        {
+          "english": "Could you show us the path to the waterfall from this meadow?",
+          "translation": "你能告诉我们从这片草地通往瀑布的路吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-waterfall", "english": "waterfall", "translation": "瀑布" },
+        { "id": "word-meadow", "english": "meadow", "translation": "草地；牧草地" }
+      ],
+      "groupId": "course-group-scenario-outdoors-day",
+      "groupTitle": "露营徒步与户外活动",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-outdoors-3",
+      "title": "向工作人员询问徒步和划船",
+      "situation": "你想先走一段步道，再体验独木舟，需要询问活动位置和安排。",
+      "sourceUnitId": "unit-scenario-outdoors-third",
+      "wordIds": ["word-trail", "word-canoe"],
+      "checks": [
+        { "id": "purpose", "label": "说明两项活动" },
+        { "id": "request", "label": "询问步道" },
+        { "id": "detail", "label": "确认独木舟安排" }
+      ],
+      "examples": [
+        {
+          "english": "Where does the trail start, and can we hire a canoe afterwards?",
+          "translation": "步道从哪里开始？之后我们可以租一条独木舟吗？"
+        },
+        {
+          "english": "Could you recommend a short trail near the canoe rental point?",
+          "translation": "你能推荐独木舟租赁点附近的一条短步道吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-trail", "english": "trail", "translation": "步道；踪迹" },
+        { "id": "word-canoe", "english": "canoe", "translation": "独木舟；划独木舟" }
+      ],
+      "groupId": "course-group-scenario-outdoors-day",
+      "groupTitle": "露营徒步与户外活动",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-environment-1",
+      "title": "讨论社区能源方案",
+      "situation": "社区准备更新能源设施，你想了解太阳能是否有助于减少污染。",
+      "sourceUnitId": "unit-scenario-environment-first",
+      "wordIds": ["word-pollution", "word-solar"],
+      "checks": [
+        { "id": "purpose", "label": "提出社区问题" },
+        { "id": "request", "label": "询问太阳能方案" },
+        { "id": "detail", "label": "联系减少污染目标" }
+      ],
+      "examples": [
+        {
+          "english": "Could solar power help us reduce pollution in this area?",
+          "translation": "太阳能能帮助我们减少这个地区的污染吗？"
+        },
+        {
+          "english": "I would like to learn how solar energy might reduce local pollution.",
+          "translation": "我想了解太阳能可能怎样减少当地污染。"
+        }
+      ],
+      "words": [
+        { "id": "word-pollution", "english": "pollution", "translation": "污染" },
+        { "id": "word-solar", "english": "solar", "translation": "太阳的；太阳能的" }
+      ],
+      "groupId": "course-group-scenario-environment-day",
+      "groupTitle": "环保选择与自然保护",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-environment-2",
+      "title": "向同伴提出环保选择",
+      "situation": "活动现场提供一次性杯子，你想建议改用可重复使用的杯子以节省资源。",
+      "sourceUnitId": "unit-scenario-environment-second",
+      "wordIds": ["word-reusable", "word-conserve"],
+      "checks": [
+        { "id": "purpose", "label": "指出当前用品" },
+        { "id": "request", "label": "提出可重复使用方案" },
+        { "id": "detail", "label": "说明节约目的" }
+      ],
+      "examples": [
+        {
+          "english": "Could we use reusable cups to conserve resources?",
+          "translation": "我们可以用可重复使用的杯子来节约资源吗？"
+        },
+        {
+          "english": "I suggest bringing a reusable bottle so we can conserve water and materials.",
+          "translation": "我建议带一个可重复使用的水瓶，这样我们可以节约水和材料。"
+        }
+      ],
+      "words": [
+        { "id": "word-reusable", "english": "reusable", "translation": "可重复使用的" },
+        { "id": "word-conserve", "english": "conserve", "translation": "节约；保护" }
+      ],
+      "groupId": "course-group-scenario-environment-day",
+      "groupTitle": "环保选择与自然保护",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-environment-3",
+      "title": "为清洁自然区域征求支持",
+      "situation": "公园里出现垃圾，你想邀请邻居参加清理，并说明保护生物多样性的目标。",
+      "sourceUnitId": "unit-scenario-environment-third",
+      "wordIds": ["word-litter", "word-biodiversity"],
+      "checks": [
+        { "id": "purpose", "label": "说明垃圾问题" },
+        { "id": "request", "label": "邀请参加行动" },
+        { "id": "detail", "label": "交代保护目标" }
+      ],
+      "examples": [
+        {
+          "english": "Could you help us pick up litter to protect biodiversity in the park?",
+          "translation": "你能帮我们捡拾垃圾，以保护公园的生物多样性吗？"
+        },
+        {
+          "english": "We want to reduce litter and protect biodiversity. Would you join the clean-up?",
+          "translation": "我们想减少垃圾并保护生物多样性。你愿意参加清理活动吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-litter", "english": "litter", "translation": "乱扔的垃圾；乱扔垃圾" },
+        { "id": "word-biodiversity", "english": "biodiversity", "translation": "生物多样性" }
+      ],
+      "groupId": "course-group-scenario-environment-day",
+      "groupTitle": "环保选择与自然保护",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-education-1",
+      "title": "向老师核对考试和作业时间",
+      "situation": "你担心把两个截止时间记混，想请老师确认考试日期与作业提交时间。",
+      "sourceUnitId": "unit-scenario-education-first",
+      "wordIds": ["word-exam", "word-assignment"],
+      "checks": [
+        { "id": "purpose", "label": "说明时间不确定" },
+        { "id": "request", "label": "核对考试日期" },
+        { "id": "detail", "label": "询问作业截止时间" }
+      ],
+      "examples": [
+        {
+          "english": "Could you confirm the exam date and the deadline for the assignment?",
+          "translation": "你能确认考试日期和作业的截止时间吗？"
+        },
+        {
+          "english": "I am not sure when the exam is or when to hand in the assignment. Could you clarify?",
+          "translation": "我不确定考试时间和作业提交时间。你能说明一下吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-exam", "english": "exam", "translation": "考试" },
+        { "id": "word-assignment", "english": "assignment", "translation": "作业；任务" }
+      ],
+      "groupId": "course-group-scenario-education-day",
+      "groupTitle": "课程报名与学习任务",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-education-2",
+      "title": "向学校询问报名与奖学金",
+      "situation": "你准备报名一门课程，希望了解奖学金是否需要提前申请。",
+      "sourceUnitId": "unit-scenario-education-second",
+      "wordIds": ["word-scholarship", "word-enrol"],
+      "checks": [
+        { "id": "purpose", "label": "说明报名计划" },
+        { "id": "request", "label": "询问奖学金申请" },
+        { "id": "detail", "label": "核对办理顺序" }
+      ],
+      "examples": [
+        {
+          "english": "I would like to enrol in this course. Should I apply for the scholarship first?",
+          "translation": "我想报名这门课程。我应该先申请奖学金吗？"
+        },
+        {
+          "english": "Could you explain how to enrol and whether a scholarship is available?",
+          "translation": "你能说明如何报名，以及是否有奖学金吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-scholarship", "english": "scholarship", "translation": "奖学金" },
+        { "id": "word-enrol", "english": "enrol", "translation": "报名；登记入学（英式）" }
+      ],
+      "groupId": "course-group-scenario-education-day",
+      "groupTitle": "课程报名与学习任务",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-education-3",
+      "title": "请老师指导复习与评分标准",
+      "situation": "你准备用闪卡复习一项任务，希望老师解释评分量表中的要求。",
+      "sourceUnitId": "unit-scenario-education-third",
+      "wordIds": ["word-flashcard", "word-rubric"],
+      "checks": [
+        { "id": "purpose", "label": "说明复习方式" },
+        { "id": "request", "label": "询问评分标准" },
+        { "id": "detail", "label": "请求具体指导" }
+      ],
+      "examples": [
+        {
+          "english": "Could I use a flashcard for each topic in the rubric?",
+          "translation": "我可以为评分量表中的每个主题制作一张闪卡吗？"
+        },
+        {
+          "english": "Could you explain the rubric and suggest what to put on a flashcard?",
+          "translation": "你能解释评分量表，并建议闪卡上应该写些什么吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-flashcard", "english": "flashcard", "translation": "学习用记忆卡" },
+        { "id": "word-rubric", "english": "rubric", "translation": "评分标准；说明规则" }
+      ],
+      "groupId": "course-group-scenario-education-day",
+      "groupTitle": "课程报名与学习任务",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-jobsearch-1",
+      "title": "向招聘人员补充申请材料",
+      "situation": "招聘人员要求补充材料，你想确认是否需要发送简历和推荐信息。",
+      "sourceUnitId": "unit-scenario-jobsearch-first",
+      "wordIds": ["word-resume", "word-reference"],
+      "checks": [
+        { "id": "purpose", "label": "说明申请背景" },
+        { "id": "request", "label": "核对简历" },
+        { "id": "detail", "label": "询问推荐材料" }
+      ],
+      "examples": [
+        {
+          "english": "Should I send my resume and a reference with the application?",
+          "translation": "我应该随申请发送简历和推荐信息吗？"
+        },
+        {
+          "english": "Could you confirm whether you need an updated resume and a reference?",
+          "translation": "你能确认是否需要更新后的简历和推荐信息吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-resume", "english": "resume", "translation": "简历；恢复" },
+        { "id": "word-reference", "english": "reference", "translation": "推荐证明；参考资料" }
+      ],
+      "groupId": "course-group-scenario-jobsearch-day",
+      "groupTitle": "求职面试与职业选择",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-jobsearch-2",
+      "title": "面试时询问工作安排",
+      "situation": "你正在了解一份临时工作，想询问工作时间是否灵活。",
+      "sourceUnitId": "unit-scenario-jobsearch-second",
+      "wordIds": ["word-flexible", "word-temporary"],
+      "checks": [
+        { "id": "purpose", "label": "说明临时岗位" },
+        { "id": "request", "label": "询问时间安排" },
+        { "id": "detail", "label": "核对灵活性" }
+      ],
+      "examples": [
+        {
+          "english": "Is this temporary role suitable for someone who needs flexible hours?",
+          "translation": "这个临时岗位适合需要灵活工作时间的人吗？"
+        },
+        {
+          "english": "Could you tell me whether the hours are flexible and how long the temporary contract lasts?",
+          "translation": "你能告诉我工作时间是否灵活，以及临时合同持续多久吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-flexible", "english": "flexible", "translation": "灵活的；可变通的" },
+        { "id": "word-temporary", "english": "temporary", "translation": "临时的" }
+      ],
+      "groupId": "course-group-scenario-jobsearch-day",
+      "groupTitle": "求职面试与职业选择",
+      "stageNumber": 4
+    },
+    {
+      "id": "writing-jobsearch-3",
+      "title": "展示作品前核对保密要求",
+      "situation": "你想在面试时展示作品集，但其中有客户资料，需要先说明保密限制。",
+      "sourceUnitId": "unit-scenario-jobsearch-third",
+      "wordIds": ["word-portfolio", "word-confidential"],
+      "checks": [
+        { "id": "purpose", "label": "说明作品集内容" },
+        { "id": "request", "label": "指出保密要求" },
+        { "id": "detail", "label": "询问展示范围" }
+      ],
+      "examples": [
+        {
+          "english": "Some work in my portfolio is confidential. May I show only the public examples?",
+          "translation": "我的作品集中有些工作内容是保密的。我可以只展示公开案例吗？"
+        },
+        {
+          "english": "Could you advise me on sharing my portfolio without revealing confidential information?",
+          "translation": "你能建议我如何分享作品集而不泄露保密信息吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-portfolio", "english": "portfolio", "translation": "作品集；投资组合" },
+        { "id": "word-confidential", "english": "confidential", "translation": "机密的；保密的" }
+      ],
+      "groupId": "course-group-scenario-jobsearch-day",
+      "groupTitle": "求职面试与职业选择",
+      "stageNumber": 4
+    }
+  ]
+}

@@ -1,0 +1,831 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-communication-day",
+  "type": "application",
+  "title": "在服务点说需求，问清开放时间",
+  "description": "在模拟信息服务点说需要水或帮助，选重复或慢一点的请求，读清9:30开放回复，再决定等在外面还是稍后回来。",
+  "contextDefaults": { "need": null, "request": null, "plan": null },
+  "words": [
+    {
+      "id": "word-be",
+      "english": "be",
+      "translation": "是；处于（am/is/are 等词形）",
+      "example": "I am here. The information center is here.",
+      "exampleTranslation": "我在这里。信息中心在这里。be 随主语使用 am/is/are。"
+    },
+    {
+      "id": "word-do",
+      "english": "do",
+      "translation": "做；用于疑问或否定的助动词",
+      "example": "Do you need water? I do not understand.",
+      "exampleTranslation": "你需要水吗？我不明白。do 在这里帮助构成疑问和否定。"
+    },
+    {
+      "id": "word-go",
+      "english": "go",
+      "translation": "去；前往",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-come",
+      "english": "come",
+      "translation": "来；来到",
+      "example": "I will come back later, at 9:30.",
+      "exampleTranslation": "我会稍后在9:30回来。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want water. I want help.",
+      "exampleTranslation": "我想要水。我想要帮助。"
+    },
+    {
+      "id": "word-know",
+      "english": "know",
+      "translation": "知道；认识",
+      "example": "I know the time now.",
+      "exampleTranslation": "我现在知道时间了。"
+    },
+    {
+      "id": "word-understand",
+      "english": "understand",
+      "translation": "理解；明白",
+      "example": "I understand the short answer.",
+      "exampleTranslation": "我明白这个简短的回答。"
+    },
+    {
+      "id": "word-remember",
+      "english": "remember",
+      "translation": "记得；记住",
+      "example": "I remember the time: 9:30.",
+      "exampleTranslation": "我记得时间：9:30。"
+    },
+    {
+      "id": "word-say",
+      "english": "say",
+      "translation": "说；说出",
+      "example": "Please say that again.",
+      "exampleTranslation": "请再说一遍。"
+    },
+    {
+      "id": "word-speak",
+      "english": "speak",
+      "translation": "说话；讲（语言）",
+      "example": "Could you speak slowly, please? Please speak more slowly. Would you mind speaking a little slower?",
+      "exampleTranslation": "可以请你说慢一点吗？ 请说得更慢一点。 可以说得稍慢一点吗？"
+    },
+    {
+      "id": "word-tell",
+      "english": "tell",
+      "translation": "告诉；讲述",
+      "example": "Please tell me the time again.",
+      "exampleTranslation": "请再告诉我一次时间。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I can ask for help.",
+      "exampleTranslation": "我可以请求帮助。"
+    },
+    {
+      "id": "word-answer",
+      "english": "answer",
+      "translation": "回答；答案",
+      "example": "The answer is 9:30.",
+      "exampleTranslation": "答案是9:30。"
+    },
+    {
+      "id": "word-repeat",
+      "english": "repeat",
+      "translation": "重复；再说一遍",
+      "example": "Please repeat that. Could you say that again, please? Would you mind saying that again?",
+      "exampleTranslation": "请重复一下。 可以请你再说一遍吗？ 可以再说一遍吗？"
+    },
+    {
+      "id": "word-slow",
+      "english": "slow",
+      "translation": "慢的；slowly 表示慢慢地",
+      "example": "Speak slowly, not fast.",
+      "exampleTranslation": "慢慢说，不要说得快。slow 是形容词，本课说话请求用 slowly。"
+    },
+    {
+      "id": "word-fast",
+      "english": "fast",
+      "translation": "快的；快速地",
+      "example": "Speak slowly, not fast.",
+      "exampleTranslation": "慢慢说，不要说得快。fast 可描述说话速度。"
+    },
+    {
+      "id": "word-again",
+      "english": "again",
+      "translation": "再一次；又",
+      "example": "Please say that again.",
+      "exampleTranslation": "请再说一遍。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "You can ask for help.",
+      "exampleTranslation": "你可以请求帮助。"
+    },
+    {
+      "id": "word-must",
+      "english": "must",
+      "translation": "必须",
+      "example": "You must not go inside before 9:30.",
+      "exampleTranslation": "你在9:30之前不得进入。本课给定的模拟规则。"
+    },
+    {
+      "id": "word-may",
+      "english": "may",
+      "translation": "可以；用于礼貌询问许可",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-should",
+      "english": "should",
+      "translation": "应该；用于建议",
+      "example": "I should check the time.",
+      "exampleTranslation": "我应该核对时间。"
+    },
+    {
+      "id": "word-will",
+      "english": "will",
+      "translation": "将；愿意",
+      "example": "I will wait outside until 9:30. I'll wait outside until 9:30. I'm going to wait outside until 9:30. I will come back later, at 9:30. I'll return at 9:30. I'm going to come back at 9:30.",
+      "exampleTranslation": "我会在外面等到9:30。 我将在外面等到9:30。 我打算在外面等到9:30。 我会稍后在9:30回来。 我将在9:30返回。 我打算在9:30回来。"
+    },
+    {
+      "id": "word-later",
+      "english": "later",
+      "translation": "稍后；以后",
+      "example": "I will come back later, at 9:30.",
+      "exampleTranslation": "我会稍后在9:30回来。"
+    },
+    {
+      "id": "word-first",
+      "english": "first",
+      "translation": "首先；第一",
+      "example": "First, check the time.",
+      "exampleTranslation": "首先，核对时间。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "I need water, please.",
+      "exampleTranslation": "我需要水，谢谢。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "You can ask for help.",
+      "exampleTranslation": "你可以请求帮助。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-information",
+      "english": "information",
+      "translation": "信息",
+      "example": "The information center is here.",
+      "exampleTranslation": "信息中心在这里。"
+    },
+    {
+      "id": "word-center",
+      "english": "center",
+      "translation": "中心",
+      "example": "The information center is here.",
+      "exampleTranslation": "信息中心在这里。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "I am here.",
+      "exampleTranslation": "我在这里。"
+    },
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The entrance opens at 9:30.",
+      "exampleTranslation": "入口在9:30开放。"
+    },
+    {
+      "id": "word-outside",
+      "english": "outside",
+      "translation": "在外面；向外面",
+      "example": "I will wait outside until 9:30.",
+      "exampleTranslation": "我会在外面等到9:30。"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "May I go inside at 9:30, please?",
+      "exampleTranslation": "可以请你允许我在9:30进去吗？"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I will wait outside until 9:30.",
+      "exampleTranslation": "我会在外面等到9:30。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "First, check the time.",
+      "exampleTranslation": "首先，核对时间。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "communication-day-group-needs",
+      "title": "先说自己需要什么",
+      "wordIds": [
+        "word-be",
+        "word-do",
+        "word-need",
+        "word-want",
+        "word-know",
+        "word-understand",
+        "word-remember",
+        "word-water",
+        "word-help",
+        "word-please"
+      ]
+    },
+    {
+      "id": "communication-day-group-request",
+      "title": "先看请求重复和速度的完整句子",
+      "wordIds": [
+        "word-say",
+        "word-speak",
+        "word-repeat",
+        "word-slow",
+        "word-fast",
+        "word-again",
+        "word-information",
+        "word-center",
+        "word-here"
+      ]
+    },
+    {
+      "id": "communication-day-group-reply",
+      "title": "接着读开放信息和问答句型",
+      "wordIds": [
+        "word-tell",
+        "word-ask",
+        "word-answer",
+        "word-entrance",
+        "word-outside",
+        "word-wait",
+        "word-time",
+        "word-must",
+        "word-go",
+        "word-inside"
+      ]
+    },
+    {
+      "id": "communication-day-group-entry",
+      "title": "读清许可和规则，再作计划",
+      "wordIds": ["word-can", "word-may", "word-should", "word-will", "word-later", "word-first", "word-come"]
+    }
+  ],
+  "resultFields": [
+    { "key": "need", "title": "本次需求", "values": { "water": "请求水", "help": "请求帮助" } },
+    { "key": "request", "title": "沟通请求", "values": { "repeat": "请再说一遍", "slower": "请说慢一点" } },
+    { "key": "plan", "title": "到访计划", "values": { "wait": "在外面等到9:30", "return": "稍后在9:30回来" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-communication-day-teach-needs",
+      "kind": "teach",
+      "title": "先说自己需要什么",
+      "prompt": "这是虚构信息服务点，当前9:00。先用完整句型说明需要水或帮助：Do you need water? I am here to help. be 在本课用 am/is/are；do 用于疑问和否定。know/remember/understand 分别是知道、记得和明白。",
+      "requiresWordIds": [],
+      "groupId": "communication-day-group-needs"
+    },
+    {
+      "id": "unit-communication-day-choose-need",
+      "kind": "choice",
+      "title": "选择本次需求",
+      "prompt": "本次服务点提供水和信息帮助，任选一种。",
+      "requiresWordIds": ["word-want", "word-water", "word-help"],
+      "options": [
+        {
+          "id": "communication-day-need-water",
+          "english": "I want water.",
+          "translation": "我想要水。",
+          "wordIds": ["word-want", "word-water"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "need": "water" }
+        },
+        {
+          "id": "communication-day-need-help",
+          "english": "I want help.",
+          "translation": "我想要帮助。",
+          "wordIds": ["word-want", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "need": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-day-express-need",
+      "kind": "express",
+      "title": "礼貌地提出需求",
+      "prompt": "按自己刚才选的需求说一句。",
+      "requiresWordIds": ["word-need", "word-water", "word-please", "word-help"],
+      "cases": [
+        {
+          "when": { "need": "water" },
+          "options": [
+            {
+              "id": "communication-day-need-water",
+              "english": "I need water, please.",
+              "translation": "我需要水，谢谢。",
+              "wordIds": ["word-need", "word-water", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了本次需求，下一页给出模拟回复。",
+              "accepted": [
+                "I need water, please.",
+                "I'd like some water, please.",
+                "Could I have some water, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "need": "help" },
+          "options": [
+            {
+              "id": "communication-day-need-help",
+              "english": "I need help, please.",
+              "translation": "我需要帮助，谢谢。",
+              "wordIds": ["word-need", "word-help", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了本次需求，下一页给出模拟回复。",
+              "accepted": [
+                "I need help, please.",
+                "I'd like some help, please.",
+                "Could you help me, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-communication-day-teach-request",
+      "kind": "teach",
+      "title": "先看请求重复和速度的完整句子",
+      "prompt": "工作人员已明确回应本次请求：需要水时说 Here is your water；需要帮助时说 I can help。可以请再说一遍或说慢一点。slow 是形容词，请求用 speak slowly；fast 也可描述速度。先读完整请求。",
+      "requiresWordIds": [],
+      "groupId": "communication-day-group-request"
+    },
+    {
+      "id": "unit-communication-day-teach-reply",
+      "kind": "teach",
+      "title": "接着读开放信息和问答句型",
+      "prompt": "本次工作人员给出开放信息：The entrance opens at 9:30. You must not go inside before 9:30. 入口9:30开放，在此之前不得进入。先读时间、地点和询问的完整句子，再提出自己的沟通请求。",
+      "requiresWordIds": [],
+      "groupId": "communication-day-group-reply"
+    },
+    {
+      "id": "unit-communication-day-choose-request",
+      "kind": "choice",
+      "title": "选一种沟通请求",
+      "prompt": "根据你的练习意愿，请再说一遍或请说慢一点。",
+      "requiresWordIds": ["word-say", "word-again", "word-repeat", "word-speak", "word-slow"],
+      "options": [
+        {
+          "id": "communication-day-request-repeat",
+          "english": "Please say that again.",
+          "translation": "请再说一遍。",
+          "wordIds": ["word-say", "word-again", "word-repeat"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "request": "repeat" }
+        },
+        {
+          "id": "communication-day-request-slower",
+          "english": "Please speak slowly.",
+          "translation": "请说慢一点。",
+          "wordIds": ["word-speak", "word-slow"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "request": "slower" }
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-day-express-request",
+      "kind": "express",
+      "title": "请工作人员再说清楚",
+      "prompt": "用刚选的方式提出请求。",
+      "requiresWordIds": ["word-say", "word-repeat", "word-again", "word-please", "word-speak", "word-slow"],
+      "cases": [
+        {
+          "when": { "request": "repeat" },
+          "line": "The entrance opens at 9:30. You must not go inside before 9:30.",
+          "lineTranslation": "入口在9:30开放。你在9:30之前不得进入。",
+          "options": [
+            {
+              "id": "communication-day-request-repeat",
+              "english": "Could you say that again, please?",
+              "translation": "可以请你再说一遍吗？",
+              "wordIds": ["word-say", "word-repeat", "word-again", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了请求，后面给出短句文字回复。",
+              "accepted": [
+                "Could you say that again, please?",
+                "Please repeat that.",
+                "Would you mind saying that again?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "request": "slower" },
+          "line": "The entrance opens at 9:30. You must not go inside before 9:30.",
+          "lineTranslation": "入口在9:30开放。你在9:30之前不得进入。",
+          "options": [
+            {
+              "id": "communication-day-request-slower",
+              "english": "Could you speak slowly, please?",
+              "translation": "可以请你说慢一点吗？",
+              "wordIds": ["word-speak", "word-slow", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了请求，后面给出短句文字回复。",
+              "accepted": [
+                "Could you speak slowly, please?",
+                "Please speak more slowly.",
+                "Would you mind speaking a little slower?"
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "工作人员",
+      "clarification": {
+        "english": "Does the entrance open at 9:30?",
+        "translation": "入口是在9:30开放吗？",
+        "reply": "Yes. It opens at 9:30.",
+        "replyTranslation": "是的。它在9:30开放。"
+      }
+    },
+    {
+      "id": "unit-communication-day-order-time",
+      "kind": "order",
+      "title": "请再告诉你一次时间",
+      "prompt": "按材料中的整句，请工作人员再说一次时间。",
+      "requiresWordIds": ["word-tell", "word-time", "word-again"],
+      "tokens": ["Please", "tell", "me", "the", "time", "again."],
+      "options": [
+        {
+          "id": "communication-day-order-time-right",
+          "english": "Please tell me the time again.",
+          "translation": "请再告诉我一次时间。",
+          "wordIds": ["word-tell", "word-time", "word-again"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-communication-day-teach-entry",
+      "kind": "teach",
+      "title": "读清许可和规则，再作计划",
+      "prompt": "本次工作人员明确回复：The entrance opens at 9:30. Wait outside. You may go inside at 9:30. 入口9:30开放，在外面等，你可在9:30进入。可以逐句阅读并确认时间。现在仍是9:00；可等到9:30或稍后9:30回来。should 是建议，must 是本次规则。",
+      "requiresWordIds": [],
+      "groupId": "communication-day-group-entry"
+    },
+    {
+      "id": "unit-communication-day-recognize-permission",
+      "kind": "recognize",
+      "title": "听懂开放前后",
+      "prompt": "按给出的模拟回复，选择许可和等待规则。",
+      "requiresWordIds": [
+        "word-may",
+        "word-go",
+        "word-inside",
+        "word-must",
+        "word-can",
+        "word-ask",
+        "word-help"
+      ],
+      "speaker": "工作人员",
+      "line": "You may go inside at 9:30. You must not go inside before then.",
+      "lineTranslation": "你可以在9:30进去。在那之前不得进入。",
+      "options": [
+        {
+          "id": "communication-day-permission-right",
+          "english": "You may go inside at 9:30. You must not go inside before then.",
+          "translation": "你可以在9:30进去。在那之前不得进入。",
+          "wordIds": ["word-may", "word-go", "word-inside", "word-must"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "communication-day-permission-help",
+          "english": "You can ask for help.",
+          "translation": "你可以请求帮助。",
+          "wordIds": ["word-can", "word-ask", "word-help"],
+          "acceptable": false,
+          "feedback": "允许求助是另一项信息，本页问的是何时可以进入。"
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-day-choose-plan",
+      "kind": "choice",
+      "title": "决定进入前怎么安排",
+      "prompt": "现在仍9:00，请选在外面等或稍后9:30回来。",
+      "requiresWordIds": ["word-will", "word-wait", "word-outside", "word-come", "word-later"],
+      "options": [
+        {
+          "id": "communication-day-plan-wait",
+          "english": "I will wait outside until 9:30.",
+          "translation": "我会在外面等到9:30。",
+          "wordIds": ["word-will", "word-wait", "word-outside"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "plan": "wait" }
+        },
+        {
+          "id": "communication-day-plan-return",
+          "english": "I will come back later, at 9:30.",
+          "translation": "我会稍后在9:30回来。",
+          "wordIds": ["word-will", "word-come", "word-later"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "plan": "return" }
+        }
+      ]
+    },
+    {
+      "id": "unit-communication-day-express-plan",
+      "kind": "express",
+      "title": "说清本次开放前计划",
+      "prompt": "按实际选择说清等待或返回时间。",
+      "requiresWordIds": ["word-will", "word-wait", "word-outside", "word-come", "word-later"],
+      "cases": [
+        {
+          "when": { "plan": "wait" },
+          "options": [
+            {
+              "id": "communication-day-plan-wait",
+              "english": "I will wait outside until 9:30.",
+              "translation": "我会在外面等到9:30。",
+              "wordIds": ["word-will", "word-wait", "word-outside"],
+              "acceptable": true,
+              "feedback": "你按9:30开放回复说清了本次安排。",
+              "accepted": [
+                "I will wait outside until 9:30.",
+                "I'll wait outside until 9:30.",
+                "I'm going to wait outside until 9:30."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plan": "return" },
+          "options": [
+            {
+              "id": "communication-day-plan-return",
+              "english": "I will come back later, at 9:30.",
+              "translation": "我会稍后在9:30回来。",
+              "wordIds": ["word-will", "word-come", "word-later"],
+              "acceptable": true,
+              "feedback": "你按9:30开放回复说清了本次安排。",
+              "accepted": [
+                "I will come back later, at 9:30.",
+                "I'll return at 9:30.",
+                "I'm going to come back at 9:30."
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-communication-day-review",
+      "kind": "review",
+      "title": "回顾本次沟通",
+      "prompt": "按本次实际选择回顾词句。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "need": "water", "request": "repeat", "plan": "wait" },
+          "prompt": "这次你请求水并读到给水回复，请再说一遍，读清本次9:30开放信息；最后计划在外面等到9:30。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "water", "request": "repeat", "plan": "return" },
+          "prompt": "这次你请求水并读到给水回复，请再说一遍，读清本次9:30开放信息；最后计划稍后9:30回来。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "water", "request": "slower", "plan": "wait" },
+          "prompt": "这次你请求水并读到给水回复，请说慢一点，读清本次9:30开放信息；最后计划在外面等到9:30。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "water", "request": "slower", "plan": "return" },
+          "prompt": "这次你请求水并读到给水回复，请说慢一点，读清本次9:30开放信息；最后计划稍后9:30回来。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "help", "request": "repeat", "plan": "wait" },
+          "prompt": "这次你请求帮助并读到愿意帮助的回复，请再说一遍，读清本次9:30开放信息；最后计划在外面等到9:30。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "help", "request": "repeat", "plan": "return" },
+          "prompt": "这次你请求帮助并读到愿意帮助的回复，请再说一遍，读清本次9:30开放信息；最后计划稍后9:30回来。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "help", "request": "slower", "plan": "wait" },
+          "prompt": "这次你请求帮助并读到愿意帮助的回复，请说慢一点，读清本次9:30开放信息；最后计划在外面等到9:30。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "help", "request": "slower", "plan": "return" },
+          "prompt": "这次你请求帮助并读到愿意帮助的回复，请说慢一点，读清本次9:30开放信息；最后计划稍后9:30回来。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "communication-day-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "communication-day-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟信息服务点说需要水或帮助，选重复或慢一点的请求，读清9:30开放回复，再决定等在外面还是稍后回来。",
+    "icon": "hello",
+    "minutes": 15,
+    "order": 39,
+    "theme": "communication"
+  }
+}

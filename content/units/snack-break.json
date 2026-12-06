@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-snack-break",
+  "type": "teaching",
+  "title": "认点心与乳制品，再选一份休息餐",
+  "description": "读给定咖啡店样品标签，辨认奶酪、酸奶、配料、蛋糕和饼干，再请求一块蛋糕或一碗早餐麦片。",
+  "contextDefaults": {
+    "snack": null
+  },
+  "words": [
+    {
+      "id": "word-cheese",
+      "english": "cheese",
+      "translation": "奶酪",
+      "example": "I would like some cheese and yogurt, please. I'd like some cheese, please.",
+      "exampleTranslation": "我想要一些奶酪和酸奶，谢谢。 我想要一些奶酪，谢谢。"
+    },
+    {
+      "id": "word-yogurt",
+      "english": "yogurt",
+      "translation": "酸奶",
+      "example": "I would like some cheese and yogurt, please. Add cream and honey to the yogurt.",
+      "exampleTranslation": "我想要一些奶酪和酸奶，谢谢。 在酸奶里加入奶油和蜂蜜。"
+    },
+    {
+      "id": "word-cream",
+      "english": "cream",
+      "translation": "奶油",
+      "example": "Add cream and honey to the yogurt.",
+      "exampleTranslation": "在酸奶里加入奶油和蜂蜜。"
+    },
+    {
+      "id": "word-honey",
+      "english": "honey",
+      "translation": "蜂蜜",
+      "example": "Add cream and honey to the yogurt.",
+      "exampleTranslation": "在酸奶里加入奶油和蜂蜜。"
+    },
+    {
+      "id": "word-jam",
+      "english": "jam",
+      "translation": "果酱",
+      "example": "The bread has jam; the cake has chocolate.",
+      "exampleTranslation": "面包上有果酱；蛋糕里有巧克力。"
+    },
+    {
+      "id": "word-chocolate",
+      "english": "chocolate",
+      "translation": "巧克力",
+      "example": "The bread has jam; the cake has chocolate.",
+      "exampleTranslation": "面包上有果酱；蛋糕里有巧克力。"
+    },
+    {
+      "id": "word-cake",
+      "english": "cake",
+      "translation": "蛋糕",
+      "example": "The bread has jam; the cake has chocolate. I would like one piece of cake and one cookie, please. A piece of cake, please. Can I have a piece of cake, please? Could I have a piece of cake, please? I'd like a piece of cake, please. May I have a piece of cake, please?",
+      "exampleTranslation": "面包上有果酱；蛋糕里有巧克力。 我想要一块蛋糕和一块曲奇饼干，谢谢。 请给我一块蛋糕。 可以请你给我一块蛋糕吗？ 可以请你给我一块蛋糕吗？ 可以请你给我一块蛋糕吗？ 可以请你给我一块蛋糕吗？"
+    },
+    {
+      "id": "word-cookie",
+      "english": "cookie",
+      "translation": "曲奇饼干",
+      "example": "I would like one piece of cake and one cookie, please.",
+      "exampleTranslation": "我想要一块蛋糕和一块曲奇饼干，谢谢。"
+    },
+    {
+      "id": "word-biscuit",
+      "english": "biscuit",
+      "translation": "饼干（英式常用）",
+      "example": "The labels say biscuit and cereal.",
+      "exampleTranslation": "标签写着饼干和早餐麦片。"
+    },
+    {
+      "id": "word-cereal",
+      "english": "cereal",
+      "translation": "早餐麦片",
+      "example": "The labels say biscuit and cereal. A bowl of cereal, please. Can I have a bowl of cereal, please? Could I have a bowl of cereal, please? I'd like a bowl of cereal, please. May I have a bowl of cereal, please?",
+      "exampleTranslation": "标签写着饼干和早餐麦片。 请给我一碗早餐麦片。 可以请你给我一碗早餐麦片吗？ 可以请你给我一碗早餐麦片吗？ 可以请你给我一碗早餐麦片吗？ 可以请你给我一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I would like some cheese and yogurt, please. I would like one piece of cake and one cookie, please. I'd like some cheese, please.",
+      "exampleTranslation": "我想要一些奶酪和酸奶，谢谢。 我想要一块蛋糕和一块曲奇饼干，谢谢。 我想要一些奶酪，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "I would like some cheese and yogurt, please. I would like one piece of cake and one cookie, please. I'd like some cheese, please. A piece of cake, please. A bowl of cereal, please. Can I have a piece of cake, please? Can I have a bowl of cereal, please?",
+      "exampleTranslation": "我想要一些奶酪和酸奶，谢谢。 我想要一块蛋糕和一块曲奇饼干，谢谢。 我想要一些奶酪，谢谢。 请给我一块蛋糕。 请给我一碗早餐麦片。 可以请你给我一块蛋糕吗？ 可以请你给我一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "The bread has jam; the cake has chocolate.",
+      "exampleTranslation": "面包上有果酱；蛋糕里有巧克力。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The bread has jam; the cake has chocolate. Can I have a piece of cake, please? Can I have a bowl of cereal, please?",
+      "exampleTranslation": "面包上有果酱；蛋糕里有巧克力。 可以请你给我一块蛋糕吗？ 可以请你给我一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "I would like one piece of cake and one cookie, please.",
+      "exampleTranslation": "我想要一块蛋糕和一块曲奇饼干，谢谢。"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "A bowl of cereal, please. Can I have a bowl of cereal, please?",
+      "exampleTranslation": "请给我一碗早餐麦片。 可以请你给我一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a piece of cake, please? Can I have a bowl of cereal, please?",
+      "exampleTranslation": "可以请你给我一块蛋糕吗？ 可以请你给我一碗早餐麦片吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-snack-break-1",
+      "title": "奶酪酸奶与甜配料",
+      "wordIds": ["word-cheese", "word-yogurt", "word-cream", "word-honey", "word-jam", "word-chocolate"]
+    },
+    {
+      "id": "group-snack-break-2",
+      "title": "蛋糕、饼干与麦片",
+      "wordIds": ["word-cake", "word-cookie", "word-biscuit", "word-cereal", "word-like", "word-please"]
+    },
+    {
+      "id": "group-snack-break-3",
+      "title": "按份量请求休息餐",
+      "wordIds": ["word-bread", "word-have", "word-one", "word-bowl", "word-can"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "snack",
+      "title": "本次请求并收到的模拟点心",
+      "values": {
+        "cake": "一块蛋糕",
+        "cereal": "一碗早餐麦片"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-snack-break-teach-1",
+      "kind": "teach",
+      "title": "奶酪酸奶与甜配料",
+      "prompt": "cheese/yogurt/cream/honey/jam/chocolate 在本课按食物物质使用；先看数量表达与整句。",
+      "requiresWordIds": [],
+      "groupId": "group-snack-break-1"
+    },
+    {
+      "id": "unit-snack-break-teach-2",
+      "kind": "teach",
+      "title": "蛋糕、饼干与麦片",
+      "prompt": "a piece of cake / a cookie / a biscuit / a bowl of cereal 分别看清；词卡也提供完整请求说法。",
+      "requiresWordIds": [],
+      "groupId": "group-snack-break-2"
+    },
+    {
+      "id": "unit-snack-break-teach-3",
+      "kind": "teach",
+      "title": "按份量请求休息餐",
+      "prompt": "选择一种给定休息餐，再请求和读明确给餐回复。",
+      "requiresWordIds": [],
+      "groupId": "group-snack-break-3"
+    },
+    {
+      "id": "unit-snack-break-cheese-yogurt",
+      "kind": "recognize",
+      "title": "读奶酪与酸奶的请求",
+      "prompt": "模拟订单A需要一些奶酪和酸奶。两者在此按食物物质使用，不说 a cheese 或 a yogurt 来指这份未标包装的食物。",
+      "requiresWordIds": [
+        "word-like",
+        "word-cheese",
+        "word-yogurt",
+        "word-please",
+        "word-cookie",
+        "word-biscuit"
+      ],
+      "speaker": "虚构顾客",
+      "line": "Some cheese and yogurt, please.",
+      "lineTranslation": "请给我一些奶酪和酸奶。",
+      "options": [
+        {
+          "id": "snack-break-cheese-yogurt-match",
+          "english": "I would like some cheese and yogurt, please.",
+          "translation": "我想要一些奶酪和酸奶，谢谢。",
+          "wordIds": ["word-like", "word-cheese", "word-yogurt", "word-please"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我想要一些奶酪和酸奶，谢谢。"
+        },
+        {
+          "id": "snack-break-cheese-yogurt-other",
+          "english": "I would like a cookie and a biscuit, please.",
+          "translation": "我想要一块曲奇饼干和一块饼干，谢谢。",
+          "wordIds": ["word-like", "word-cookie", "word-biscuit", "word-please"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我想要一些奶酪和酸奶，谢谢。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-cream-honey",
+      "kind": "recognize",
+      "title": "看酸奶里的两种配料",
+      "prompt": "样品B标签明确写 Cream / Honey，不是果酱和巧克力。",
+      "requiresWordIds": ["word-cream", "word-honey", "word-yogurt", "word-jam", "word-chocolate"],
+      "speaker": "模拟资料卡",
+      "line": "Add cream and honey to the yogurt.",
+      "lineTranslation": "在酸奶里加入奶油和蜂蜜。",
+      "options": [
+        {
+          "id": "snack-break-cream-honey-match",
+          "english": "Add cream and honey to the yogurt.",
+          "translation": "在酸奶里加入奶油和蜂蜜。",
+          "wordIds": ["word-cream", "word-honey", "word-yogurt"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：在酸奶里加入奶油和蜂蜜。"
+        },
+        {
+          "id": "snack-break-cream-honey-other",
+          "english": "Add jam and chocolate to the yogurt.",
+          "translation": "在酸奶里加入果酱和巧克力。",
+          "wordIds": ["word-jam", "word-chocolate", "word-yogurt"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“在酸奶里加入奶油和蜂蜜。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-jam-chocolate",
+      "kind": "recognize",
+      "title": "分别读面包和蛋糕的配料",
+      "prompt": "样品C直接给定：面包有果酱，蛋糕有巧克力。只按本样品标签回答。",
+      "requiresWordIds": [
+        "word-bread",
+        "word-have",
+        "word-jam",
+        "word-cake",
+        "word-chocolate",
+        "word-cream",
+        "word-honey"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The bread has jam; the cake has chocolate.",
+      "lineTranslation": "面包上有果酱；蛋糕里有巧克力。",
+      "options": [
+        {
+          "id": "snack-break-jam-chocolate-match",
+          "english": "The bread has jam; the cake has chocolate.",
+          "translation": "面包上有果酱；蛋糕里有巧克力。",
+          "wordIds": ["word-bread", "word-have", "word-jam", "word-cake", "word-chocolate"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：面包上有果酱；蛋糕里有巧克力。"
+        },
+        {
+          "id": "snack-break-jam-chocolate-other",
+          "english": "The bread has cream; the cake has honey.",
+          "translation": "面包上有奶油；蛋糕里有蜂蜜。",
+          "wordIds": ["word-bread", "word-have", "word-cream", "word-cake", "word-honey"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“面包上有果酱；蛋糕里有巧克力。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-cake-cookie",
+      "kind": "recognize",
+      "title": "读一块蛋糕与一块曲奇",
+      "prompt": "订单D明确要 one piece of cake 和 one cookie。cake 用 piece of 表达这一块。",
+      "requiresWordIds": ["word-like", "word-one", "word-cake", "word-cookie", "word-please", "word-biscuit"],
+      "speaker": "虚构顾客",
+      "line": "One piece of cake and one cookie, please.",
+      "lineTranslation": "请给我一块蛋糕和一块曲奇饼干。",
+      "options": [
+        {
+          "id": "snack-break-cake-cookie-match",
+          "english": "I would like one piece of cake and one cookie, please.",
+          "translation": "我想要一块蛋糕和一块曲奇饼干，谢谢。",
+          "wordIds": ["word-like", "word-one", "word-cake", "word-cookie", "word-please"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我想要一块蛋糕和一块曲奇饼干，谢谢。"
+        },
+        {
+          "id": "snack-break-cake-cookie-other",
+          "english": "I would like one piece of cake and one biscuit, please.",
+          "translation": "我想要一块蛋糕和一块饼干，谢谢。",
+          "wordIds": ["word-like", "word-one", "word-cake", "word-biscuit", "word-please"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我想要一块蛋糕和一块曲奇饼干，谢谢。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-biscuit-cereal",
+      "kind": "recognize",
+      "title": "读两张样品标签",
+      "prompt": "这两张标签分别印 Biscuit 和 Cereal。cookie/biscuit 的用法会因地区不同；本题只按给定标签读，不声称它们总是不同食物。",
+      "requiresWordIds": ["word-biscuit", "word-cereal", "word-cookie", "word-yogurt"],
+      "speaker": "模拟资料卡",
+      "line": "The labels say biscuit and cereal.",
+      "lineTranslation": "标签写着饼干和早餐麦片。",
+      "options": [
+        {
+          "id": "snack-break-biscuit-cereal-match",
+          "english": "The labels say biscuit and cereal.",
+          "translation": "标签写着饼干和早餐麦片。",
+          "wordIds": ["word-biscuit", "word-cereal"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：标签写着饼干和早餐麦片。"
+        },
+        {
+          "id": "snack-break-biscuit-cereal-other",
+          "english": "The labels say cookie and yogurt.",
+          "translation": "标签写着曲奇饼干和酸奶。",
+          "wordIds": ["word-cookie", "word-yogurt"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“标签写着饼干和早餐麦片。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-order-cheese",
+      "kind": "order",
+      "title": "拼出要一些奶酪的整句",
+      "prompt": "用已教整句请求一些奶酪，按本课的不可数食物义项使用。",
+      "requiresWordIds": ["word-like", "word-cheese", "word-please"],
+      "tokens": ["I'd like", "some cheese", "please"],
+      "options": [
+        {
+          "id": "snack-break-order-cheese-sentence",
+          "english": "I'd like some cheese, please.",
+          "translation": "我想要一些奶酪，谢谢。",
+          "wordIds": ["word-like", "word-cheese", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：我想要一些奶酪，谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-choose-snack",
+      "kind": "choice",
+      "title": "选择本次的休息餐",
+      "prompt": "模拟店员明确有一块蛋糕和一碗早餐麦片。选一种，下一步再提出完整请求。",
+      "requiresWordIds": ["word-cake", "word-please", "word-bowl", "word-cereal"],
+      "speaker": "模拟店员",
+      "line": "Would you like a piece of cake or a bowl of cereal?",
+      "lineTranslation": "你想要一块蛋糕还是一碗早餐麦片？",
+      "clarification": {
+        "english": "Is the cereal in a bowl?",
+        "translation": "早餐麦片装在碗里吗？",
+        "reply": "Yes. This sample is a bowl of cereal.",
+        "replyTranslation": "是的，这份样品是一碗早餐麦片。"
+      },
+      "options": [
+        {
+          "id": "snack-break-choose-snack-cake",
+          "english": "A piece of cake, please.",
+          "translation": "请给我一块蛋糕。",
+          "wordIds": ["word-cake", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一块蛋糕”，后续按这个真实选择表达。",
+          "effects": {
+            "snack": "cake"
+          }
+        },
+        {
+          "id": "snack-break-choose-snack-cereal",
+          "english": "A bowl of cereal, please.",
+          "translation": "请给我一碗早餐麦片。",
+          "wordIds": ["word-bowl", "word-cereal", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一碗早餐麦片”，后续按这个真实选择表达。",
+          "effects": {
+            "snack": "cereal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-express-snack",
+      "kind": "express",
+      "title": "请求实际所选的休息餐",
+      "prompt": "请向店员请求刚才所选点心，数量沿用给定资料。",
+      "requiresWordIds": ["word-can", "word-have", "word-cake", "word-please", "word-cereal", "word-bowl"],
+      "speaker": "模拟店员",
+      "cases": [
+        {
+          "when": {
+            "snack": "cake"
+          },
+          "prompt": "你实际选择一块蛋糕。请提出完整请求。",
+          "line": "What would you like?",
+          "lineTranslation": "你想要什么？",
+          "options": [
+            {
+              "id": "snack-break-express-snack-cake",
+              "english": "Can I have a piece of cake, please?",
+              "translation": "可以请你给我一块蛋糕吗？",
+              "wordIds": ["word-can", "word-have", "word-cake", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is a piece of cake.”——这是一块蛋糕。现在本练习确认给出了你所选食物，没有真实消费或付款。",
+              "accepted": [
+                "Could I have a piece of cake, please?",
+                "I'd like a piece of cake, please.",
+                "May I have a piece of cake, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal"
+          },
+          "prompt": "你实际选择一碗早餐麦片。请提出完整请求。",
+          "line": "What would you like?",
+          "lineTranslation": "你想要什么？",
+          "options": [
+            {
+              "id": "snack-break-express-snack-cereal",
+              "english": "Can I have a bowl of cereal, please?",
+              "translation": "可以请你给我一碗早餐麦片吗？",
+              "wordIds": ["word-can", "word-have", "word-cereal", "word-bowl", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is a bowl of cereal.”——这是一碗早餐麦片。现在本练习确认给出了你所选食物，没有真实消费或付款。",
+              "accepted": [
+                "Could I have a bowl of cereal, please?",
+                "I'd like a bowl of cereal, please.",
+                "May I have a bowl of cereal, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-snack-break-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "snack": "cake"
+          },
+          "prompt": "你读了乳制品、甜配料和点心标签。本次实际请求一块蛋糕，店员明确给出该份食物。cookie/biscuit 按给定标签辨认，食物份量沿用样品资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "snack-break-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "snack-break-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal"
+          },
+          "prompt": "你读了乳制品、甜配料和点心标签。本次实际请求一碗早餐麦片，店员明确给出该份食物。cookie/biscuit 按给定标签辨认，食物份量沿用样品资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "snack-break-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "snack-break-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读给定咖啡店样品标签，辨认奶酪、酸奶、配料、蛋糕和饼干，再请求一块蛋糕或一碗早餐麦片。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 72,
+    "theme": "food"
+  }
+}

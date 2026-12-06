@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-shops-and-services",
+  "type": "teaching",
+  "title": "认社区商店和服务点，再问面包店或花店",
+  "description": "在虚构社区图上认识商店、超市、市场、面包店、肉商、花店、售货亭、购物中心、银行和办公室，再询问所选店的位置。",
+  "contextDefaults": { "shop": null },
+  "words": [
+    {
+      "id": "word-store",
+      "english": "store",
+      "translation": "商店",
+      "example": "The supermarket is a store.",
+      "exampleTranslation": "超市是一种商店。"
+    },
+    {
+      "id": "word-supermarket",
+      "english": "supermarket",
+      "translation": "超市",
+      "example": "The supermarket is a store.",
+      "exampleTranslation": "超市是一种商店。"
+    },
+    {
+      "id": "word-market",
+      "english": "market",
+      "translation": "市场",
+      "example": "The market is near the bakery.",
+      "exampleTranslation": "市场在面包店附近。"
+    },
+    {
+      "id": "word-bakery",
+      "english": "bakery",
+      "translation": "面包店",
+      "example": "The market is near the bakery. I want to find the bakery. Where is the bakery? Where can I find the bakery? Could you tell me where the bakery is? Can you tell me where the bakery is?",
+      "exampleTranslation": "市场在面包店附近。 我想找到面包店。 面包店在哪里？ 面包店在哪里？ 面包店在哪里？ 面包店在哪里？"
+    },
+    {
+      "id": "word-butcher",
+      "english": "butcher",
+      "translation": "肉商；肉店",
+      "example": "The butcher has meat. The florist has flowers.",
+      "exampleTranslation": "肉商有肉；花商有花。"
+    },
+    {
+      "id": "word-florist",
+      "english": "florist",
+      "translation": "花商；花店",
+      "example": "The butcher has meat. The florist has flowers. I want to find the florist. Where is the florist? Where can I find the florist? Could you tell me where the florist is? Can you tell me where the florist is?",
+      "exampleTranslation": "肉商有肉；花商有花。 我想找到花店。 花店在哪里？ 花店在哪里？ 花店在哪里？ 花店在哪里？"
+    },
+    {
+      "id": "word-kiosk",
+      "english": "kiosk",
+      "translation": "售货亭",
+      "example": "The kiosk is in the mall.",
+      "exampleTranslation": "售货亭在购物中心里。"
+    },
+    {
+      "id": "word-mall",
+      "english": "mall",
+      "translation": "购物中心",
+      "example": "The kiosk is in the mall.",
+      "exampleTranslation": "售货亭在购物中心里。"
+    },
+    {
+      "id": "word-bank",
+      "english": "bank",
+      "translation": "银行",
+      "example": "The bank is near the office.",
+      "exampleTranslation": "银行在办公室旁。"
+    },
+    {
+      "id": "word-office",
+      "english": "office",
+      "translation": "办公室",
+      "example": "The bank is near the office.",
+      "exampleTranslation": "银行在办公室旁。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "The supermarket is a store.",
+      "exampleTranslation": "超市是一种商店。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The market is near the bakery. The bank is near the office.",
+      "exampleTranslation": "市场在面包店附近。 银行在办公室旁。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The butcher has meat. The florist has flowers.",
+      "exampleTranslation": "肉商有肉；花商有花。"
+    },
+    {
+      "id": "word-meat",
+      "english": "meat",
+      "translation": "肉",
+      "example": "The butcher has meat. The florist has flowers.",
+      "exampleTranslation": "肉商有肉；花商有花。"
+    },
+    {
+      "id": "word-flower",
+      "english": "flower",
+      "translation": "花；花朵",
+      "example": "The butcher has meat. The florist has flowers.",
+      "exampleTranslation": "肉商有肉；花商有花。"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The kiosk is in the mall.",
+      "exampleTranslation": "售货亭在购物中心里。"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to find the bakery. I want to find the florist.",
+      "exampleTranslation": "我想找到面包店。 我想找到花店。"
+    },
+    {
+      "id": "word-find",
+      "english": "find",
+      "translation": "找到",
+      "example": "I want to find the bakery. I want to find the florist.",
+      "exampleTranslation": "我想找到面包店。 我想找到花店。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the bakery? Where is the florist?",
+      "exampleTranslation": "面包店在哪里？ 花店在哪里？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-shops-and-services-1",
+      "title": "商店、超市、市场与面包店",
+      "wordIds": [
+        "word-store",
+        "word-supermarket",
+        "word-market",
+        "word-bakery",
+        "word-butcher",
+        "word-florist",
+        "word-kiosk"
+      ]
+    },
+    {
+      "id": "group-shops-and-services-2",
+      "title": "肉商花商、售货亭和购物中心",
+      "wordIds": ["word-mall", "word-bank", "word-office", "word-a", "word-near", "word-have", "word-meat"]
+    },
+    {
+      "id": "group-shops-and-services-3",
+      "title": "银行办公室与完整位置问句",
+      "wordIds": ["word-flower", "word-in", "word-want", "word-find", "word-where"]
+    }
+  ],
+  "resultFields": [
+    { "key": "shop", "title": "本次询问的模拟店铺", "values": { "bakery": "面包店", "florist": "花店" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-shops-and-services-teach-1",
+      "kind": "teach",
+      "title": "商店、超市、市场与面包店",
+      "prompt": "所有地点来自虚构社区图。supermarket 是超市，store 是商店。",
+      "requiresWordIds": [],
+      "groupId": "group-shops-and-services-1"
+    },
+    {
+      "id": "unit-shops-and-services-teach-2",
+      "kind": "teach",
+      "title": "肉商花商、售货亭和购物中心",
+      "prompt": "butcher / florist 可指肉商/花商，也可指相应店铺；本页商品卡与地点图分别说明。",
+      "requiresWordIds": [],
+      "groupId": "group-shops-and-services-2"
+    },
+    {
+      "id": "unit-shops-and-services-teach-3",
+      "kind": "teach",
+      "title": "银行办公室与完整位置问句",
+      "prompt": "bank 是银行，office 是办公室。本课只读图和提问，先看完整位置说法。",
+      "requiresWordIds": [],
+      "groupId": "group-shops-and-services-3"
+    },
+    {
+      "id": "unit-shops-and-services-store-supermarket",
+      "kind": "recognize",
+      "title": "读超市属于商店",
+      "prompt": "图A把 Supermarket 标为商店的一种，不是银行。",
+      "requiresWordIds": ["word-supermarket", "word-a", "word-store", "word-bank"],
+      "speaker": "模拟资料卡",
+      "line": "The supermarket is a store.",
+      "lineTranslation": "超市是一种商店。",
+      "options": [
+        {
+          "id": "shops-and-services-store-supermarket-match",
+          "english": "The supermarket is a store.",
+          "translation": "超市是一种商店。",
+          "wordIds": ["word-supermarket", "word-a", "word-store"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：超市是一种商店。"
+        },
+        {
+          "id": "shops-and-services-store-supermarket-other",
+          "english": "The supermarket is a bank.",
+          "translation": "超市是一家银行。",
+          "wordIds": ["word-supermarket", "word-a", "word-bank"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“超市是一种商店。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-market-bakery",
+      "kind": "recognize",
+      "title": "找到市场附近的面包店",
+      "prompt": "图B给定市场在面包店旁。地点关系只属于这张社区图。",
+      "requiresWordIds": ["word-market", "word-near", "word-bakery", "word-office"],
+      "speaker": "模拟资料卡",
+      "line": "The market is near the bakery.",
+      "lineTranslation": "市场在面包店附近。",
+      "options": [
+        {
+          "id": "shops-and-services-market-bakery-match",
+          "english": "The market is near the bakery.",
+          "translation": "市场在面包店附近。",
+          "wordIds": ["word-market", "word-near", "word-bakery"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：市场在面包店附近。"
+        },
+        {
+          "id": "shops-and-services-market-bakery-other",
+          "english": "The market is near the office.",
+          "translation": "市场在办公室附近。",
+          "wordIds": ["word-market", "word-near", "word-office"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“市场在面包店附近。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-butcher-florist",
+      "kind": "recognize",
+      "title": "读肉商和花商的商品卡",
+      "prompt": "图C中肉商有肉，花商有花。butcher / florist 在这页先指经营这类商品的人。",
+      "requiresWordIds": ["word-butcher", "word-have", "word-meat", "word-florist", "word-flower"],
+      "speaker": "模拟资料卡",
+      "line": "The butcher has meat. The florist has flowers.",
+      "lineTranslation": "肉商有肉；花商有花。",
+      "options": [
+        {
+          "id": "shops-and-services-butcher-florist-match",
+          "english": "The butcher has meat. The florist has flowers.",
+          "translation": "肉商有肉；花商有花。",
+          "wordIds": ["word-butcher", "word-have", "word-meat", "word-florist", "word-flower"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：肉商有肉；花商有花。"
+        },
+        {
+          "id": "shops-and-services-butcher-florist-other",
+          "english": "The butcher has flowers. The florist has meat.",
+          "translation": "肉商有花；花商有肉。",
+          "wordIds": ["word-butcher", "word-have", "word-flower", "word-florist", "word-meat"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“肉商有肉；花商有花。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-kiosk-mall",
+      "kind": "recognize",
+      "title": "读购物中心里的售货亭",
+      "prompt": "图D把小售货亭标在购物中心内，银行在另一张图上。",
+      "requiresWordIds": ["word-kiosk", "word-in", "word-mall", "word-bank"],
+      "speaker": "模拟资料卡",
+      "line": "The kiosk is in the mall.",
+      "lineTranslation": "售货亭在购物中心里。",
+      "options": [
+        {
+          "id": "shops-and-services-kiosk-mall-match",
+          "english": "The kiosk is in the mall.",
+          "translation": "售货亭在购物中心里。",
+          "wordIds": ["word-kiosk", "word-in", "word-mall"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：售货亭在购物中心里。"
+        },
+        {
+          "id": "shops-and-services-kiosk-mall-other",
+          "english": "The kiosk is in the bank.",
+          "translation": "售货亭在银行里。",
+          "wordIds": ["word-kiosk", "word-in", "word-bank"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“售货亭在购物中心里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-bank-office",
+      "kind": "recognize",
+      "title": "读银行与办公室的位置",
+      "prompt": "图E给定银行在办公室旁；这里只读两个地点名，不办理真实金融服务。",
+      "requiresWordIds": ["word-bank", "word-near", "word-office", "word-florist"],
+      "speaker": "模拟资料卡",
+      "line": "The bank is near the office.",
+      "lineTranslation": "银行在办公室旁。",
+      "options": [
+        {
+          "id": "shops-and-services-bank-office-match",
+          "english": "The bank is near the office.",
+          "translation": "银行在办公室旁。",
+          "wordIds": ["word-bank", "word-near", "word-office"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：银行在办公室旁。"
+        },
+        {
+          "id": "shops-and-services-bank-office-other",
+          "english": "The bank is near the florist.",
+          "translation": "银行在花店旁。",
+          "wordIds": ["word-bank", "word-near", "word-florist"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“银行在办公室旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-order-kiosk",
+      "kind": "order",
+      "title": "拼出售货亭的位置",
+      "prompt": "按图D给定的位置拼句。",
+      "requiresWordIds": ["word-kiosk", "word-in", "word-mall"],
+      "tokens": ["The kiosk", "is", "in the mall"],
+      "options": [
+        {
+          "id": "shops-and-services-order-kiosk-sentence",
+          "english": "The kiosk is in the mall.",
+          "translation": "售货亭在购物中心里。",
+          "wordIds": ["word-kiosk", "word-in", "word-mall"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：售货亭在购物中心里。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-choose-shop",
+      "kind": "choice",
+      "title": "选择本次想问的店铺",
+      "prompt": "面包店和花店都在给定社区图中。选择一个，再向接待员询问。",
+      "requiresWordIds": ["word-want", "word-find", "word-bakery", "word-florist"],
+      "speaker": "模拟社区服务台接待员",
+      "line": "Which shop would you like to find?",
+      "lineTranslation": "你想找到哪家店？",
+      "clarification": {
+        "english": "Is the kiosk in the mall?",
+        "translation": "售货亭在购物中心里吗？",
+        "reply": "Yes. The kiosk is in the mall on picture D.",
+        "replyTranslation": "是的，图D的售货亭在购物中心里。"
+      },
+      "options": [
+        {
+          "id": "shops-and-services-choose-shop-bakery",
+          "english": "I want to find the bakery.",
+          "translation": "我想找到面包店。",
+          "wordIds": ["word-want", "word-find", "word-bakery"],
+          "acceptable": true,
+          "feedback": "你选择了“面包店”，后续按这个真实选择表达。",
+          "effects": { "shop": "bakery" }
+        },
+        {
+          "id": "shops-and-services-choose-shop-florist",
+          "english": "I want to find the florist.",
+          "translation": "我想找到花店。",
+          "wordIds": ["word-want", "word-find", "word-florist"],
+          "acceptable": true,
+          "feedback": "你选择了“花店”，后续按这个真实选择表达。",
+          "effects": { "shop": "florist" }
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-express-shop",
+      "kind": "express",
+      "title": "询问实际所选店铺的位置",
+      "prompt": "请问刚才所选店在哪里，接待员会按模拟社区图给出明确位置。",
+      "requiresWordIds": ["word-where", "word-bakery", "word-florist"],
+      "speaker": "模拟社区服务台接待员",
+      "cases": [
+        {
+          "when": { "shop": "bakery" },
+          "prompt": "你选择了面包店。请问它在哪里。",
+          "line": "Which shop are you asking about?",
+          "lineTranslation": "你想问哪家店？",
+          "options": [
+            {
+              "id": "shops-and-services-express-shop-bakery",
+              "english": "Where is the bakery?",
+              "translation": "面包店在哪里？",
+              "wordIds": ["word-where", "word-bakery"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The bakery is near the market.”——面包店在市场旁。这只说明本课虚构社区图的位置。",
+              "accepted": [
+                "Where can I find the bakery?",
+                "Could you tell me where the bakery is?",
+                "Can you tell me where the bakery is?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist" },
+          "prompt": "你选择了花店。请问它在哪里。",
+          "line": "Which shop are you asking about?",
+          "lineTranslation": "你想问哪家店？",
+          "options": [
+            {
+              "id": "shops-and-services-express-shop-florist",
+              "english": "Where is the florist?",
+              "translation": "花店在哪里？",
+              "wordIds": ["word-where", "word-florist"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The florist is near the mall.”——花店在购物中心旁。这只说明本课虚构社区图的位置。",
+              "accepted": [
+                "Where can I find the florist?",
+                "Could you tell me where the florist is?",
+                "Can you tell me where the florist is?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shops-and-services-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "shop": "bakery" },
+          "prompt": "你辨认了社区店铺和服务点。本次实际询问面包店，接待员明确回答它在市场旁。没有办理真实购物、邮递或银行业务。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shops-and-services-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shops-and-services-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist" },
+          "prompt": "你辨认了社区店铺和服务点。本次实际询问花店，接待员明确回答它在购物中心旁。没有办理真实购物、邮递或银行业务。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shops-and-services-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shops-and-services-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构社区图上认识商店、超市、市场、面包店、肉商、花店、售货亭、购物中心、银行和办公室，再询问所选店的位置。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 132,
+    "theme": "shopping"
+  }
+}

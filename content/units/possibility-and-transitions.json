@@ -1,0 +1,825 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-possibility-and-transitions",
+  "type": "teaching",
+  "title": "读可能性、比较与同时计划，保留程度",
+  "description": "用虚构明日天气估计、未填完表格和两条路线比较卡，分清可能、大概、几乎与比较对象；再说明确定路线、否则的风险和两人的同时计划。",
+  "contextDefaults": { "forecast-card": null, "focus-card": null },
+  "words": [
+    {
+      "id": "word-perhaps",
+      "english": "perhaps",
+      "translation": "也许；可能",
+      "example": "Perhaps it will rain tomorrow. Maybe it will rain tomorrow. It is possible that it will rain tomorrow.",
+      "exampleTranslation": "明天也许会下雨。只是可能性。 明天可能下雨。 明天可能下雨。"
+    },
+    {
+      "id": "word-maybe",
+      "english": "maybe",
+      "translation": "也许；可能",
+      "example": "Maybe it will rain tomorrow.",
+      "exampleTranslation": "明天也许会下雨。只是可能性。"
+    },
+    {
+      "id": "word-probably",
+      "english": "probably",
+      "translation": "很可能；大概",
+      "example": "It will probably rain tomorrow. It is likely to rain tomorrow. Rain is likely tomorrow.",
+      "exampleTranslation": "明天很可能下雨。这是较大可能性的估计，不是确定结果。 明天很可能下雨。 明天很可能下雨。"
+    },
+    {
+      "id": "word-almost",
+      "english": "almost",
+      "translation": "几乎；差一点",
+      "example": "I have almost finished the form.",
+      "exampleTranslation": "我差一点就填完表格，但尚未填完。"
+    },
+    {
+      "id": "word-than",
+      "english": "than",
+      "translation": "比；用于比较对象",
+      "example": "Route A is shorter than route B. Route B is longer than route A. Compared with route B, route A is shorter.",
+      "exampleTranslation": "路线A比路线B短。 路线B比路线A长。 和路线B相比，路线A较短。"
+    },
+    {
+      "id": "word-especially",
+      "english": "especially",
+      "translation": "尤其；特别是",
+      "example": "I especially like the garden.",
+      "exampleTranslation": "我尤其喜欢花园。"
+    },
+    {
+      "id": "word-indeed",
+      "english": "indeed",
+      "translation": "确实；的确",
+      "example": "This route is indeed open.",
+      "exampleTranslation": "这条路线的确开放。确认卡明确写出。"
+    },
+    {
+      "id": "word-otherwise",
+      "english": "otherwise",
+      "translation": "否则；不然",
+      "example": "Take an umbrella; otherwise, you might get wet.",
+      "exampleTranslation": "带伞，否则你可能淋湿。不是一定淋湿。"
+    },
+    {
+      "id": "word-anyway",
+      "english": "anyway",
+      "translation": "尽管如此；仍然",
+      "example": "There is a delay, but I will walk anyway.",
+      "exampleTranslation": "虽然有延误，我仍计划步行。"
+    },
+    {
+      "id": "word-meanwhile",
+      "english": "meanwhile",
+      "translation": "与此同时；在这期间",
+      "example": "I will walk to the bench. Meanwhile, my friend will read the map. While I walk to the bench, my friend will read the map. My friend will read the map while I walk to the bench.",
+      "exampleTranslation": "我会走向长椅；与此同时，朋友会读地图。 我走向长椅时，朋友会读图。 朋友会在我走向长椅时读图。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "It will probably rain tomorrow. I have almost finished the form.",
+      "exampleTranslation": "明天很可能下雨。我几乎填完表格。"
+    },
+    {
+      "id": "word-rain",
+      "english": "rain",
+      "translation": "雨；下雨",
+      "example": "Perhaps it will rain tomorrow. Maybe it will rain tomorrow.",
+      "exampleTranslation": "明天也许会下雨。明天可能会下雨。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "Perhaps it will rain tomorrow. Maybe it will rain tomorrow.",
+      "exampleTranslation": "明天也许会下雨。明天可能会下雨。"
+    },
+    {
+      "id": "word-finish",
+      "english": "finish",
+      "translation": "结束；完成",
+      "example": "It will probably rain tomorrow. I have almost finished the form.",
+      "exampleTranslation": "明天很可能下雨。我几乎填完表格。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "It will probably rain tomorrow. I have almost finished the form.",
+      "exampleTranslation": "明天很可能下雨。我几乎填完表格。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "Route A is shorter than route B. I especially like the garden.",
+      "exampleTranslation": "路线A比B短。我尤其喜欢花园。"
+    },
+    {
+      "id": "word-short",
+      "english": "short",
+      "translation": "短的；矮的",
+      "example": "Route A is shorter than route B. I especially like the garden.",
+      "exampleTranslation": "路线A比B短。我尤其喜欢花园。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "Route A is shorter than route B. I especially like the garden.",
+      "exampleTranslation": "路线A比B短。我尤其喜欢花园。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "Route A is shorter than route B. I especially like the garden.",
+      "exampleTranslation": "路线A比B短。我尤其喜欢花园。"
+    },
+    {
+      "id": "word-open",
+      "english": "open",
+      "translation": "开放的；打开；开始营业",
+      "example": "This route is indeed open. Take an umbrella; otherwise, you might get wet.",
+      "exampleTranslation": "这条路线的确开放。带伞，否则可能淋湿。"
+    },
+    {
+      "id": "word-take",
+      "english": "take",
+      "translation": "拿；带走",
+      "example": "This route is indeed open. Take an umbrella; otherwise, you might get wet.",
+      "exampleTranslation": "这条路线的确开放。带伞，否则可能淋湿。"
+    },
+    {
+      "id": "word-umbrella",
+      "english": "umbrella",
+      "translation": "雨伞",
+      "example": "This route is indeed open. Take an umbrella; otherwise, you might get wet.",
+      "exampleTranslation": "这条路线的确开放。带伞，否则可能淋湿。"
+    },
+    {
+      "id": "word-wet",
+      "english": "wet",
+      "translation": "湿的；弄湿",
+      "example": "This route is indeed open. Take an umbrella; otherwise, you might get wet.",
+      "exampleTranslation": "这条路线的确开放。带伞，否则可能淋湿。"
+    },
+    {
+      "id": "word-delay",
+      "english": "delay",
+      "translation": "延误",
+      "example": "There is a delay, but I will walk anyway. Meanwhile, my friend will read the map.",
+      "exampleTranslation": "虽有延误，我仍会步行。与此同时朋友会读图。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "There is a delay, but I will walk anyway. Meanwhile, my friend will read the map.",
+      "exampleTranslation": "虽有延误，我仍会步行。与此同时朋友会读图。"
+    },
+    {
+      "id": "word-bench",
+      "english": "bench",
+      "translation": "长椅",
+      "example": "I will walk to the bench. Meanwhile, my friend will read the map.",
+      "exampleTranslation": "我会走向长椅，朋友同时会读图。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "There is a delay, but I will walk anyway. Meanwhile, my friend will read the map.",
+      "exampleTranslation": "虽有延误，我仍会步行。与此同时朋友会读图。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "There is a delay, but I will walk anyway. Meanwhile, my friend will read the map.",
+      "exampleTranslation": "虽有延误，我仍会步行。与此同时朋友会读图。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "There is a delay, but I will walk anyway. Meanwhile, my friend will read the map.",
+      "exampleTranslation": "虽有延误，我仍会步行。与此同时朋友会读图。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "possibility-and-transitions-group-set-1",
+      "title": "先把可能与大概分开",
+      "wordIds": [
+        "word-perhaps",
+        "word-maybe",
+        "word-probably",
+        "word-almost",
+        "word-than",
+        "word-especially",
+        "word-indeed",
+        "word-otherwise",
+        "word-anyway",
+        "word-meanwhile"
+      ]
+    },
+    {
+      "id": "possibility-and-transitions-group-set-2",
+      "title": "比较对象与偏好焦点直接给定",
+      "wordIds": [
+        "word-i",
+        "word-rain",
+        "word-tomorrow",
+        "word-finish",
+        "word-form",
+        "word-route",
+        "word-short",
+        "word-like",
+        "word-garden",
+        "word-open"
+      ]
+    },
+    {
+      "id": "possibility-and-transitions-group-set-3",
+      "title": "否则仍是风险，同时不是先后",
+      "wordIds": [
+        "word-take",
+        "word-umbrella",
+        "word-wet",
+        "word-delay",
+        "word-walk",
+        "word-bench",
+        "word-friend",
+        "word-read",
+        "word-map"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "forecast-card",
+      "title": "选一张明日估计卡",
+      "values": { "possible": "P：明天可能下雨", "likely": "Q：明天很可能下雨" }
+    },
+    {
+      "key": "focus-card",
+      "title": "选比较或同时计划卡说明",
+      "values": { "comparison": "说明A比B短", "simultaneous": "说明走向长椅时朋友同时读图" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-possibility-and-transitions-teach-set-1",
+      "kind": "teach",
+      "title": "先把可能与大概分开",
+      "prompt": "独立天气卡P只说明天可能下雨，用perhaps或maybe；卡Q估计明天下雨很可能，用probably。两张都是虚构估计，不能换成必然下雨。角色表格几乎填完但仍有空项。",
+      "requiresWordIds": [],
+      "groupId": "possibility-and-transitions-group-set-1"
+    },
+    {
+      "id": "unit-possibility-and-transitions-teach-set-2",
+      "kind": "teach",
+      "title": "比较对象与偏好焦点直接给定",
+      "prompt": "路线卡直接标A比B短，A为400米、B为600米；不用计算长度差，也不换成比较另一条路线。角色卡尤其喜欢花园。另一确认卡明确路线开放。",
+      "requiresWordIds": [],
+      "groupId": "possibility-and-transitions-group-set-2"
+    },
+    {
+      "id": "unit-possibility-and-transitions-teach-set-3",
+      "kind": "teach",
+      "title": "否则仍是风险，同时不是先后",
+      "prompt": "提示卡说不带伞可能淋湿，不保证一定淋湿。独立计划卡有延误但仍计划步行；两人计划在同一时段分别走到长椅、读地图，meanwhile不变成先走完再读。",
+      "requiresWordIds": [],
+      "groupId": "possibility-and-transitions-group-set-3"
+    },
+    {
+      "id": "unit-possibility-and-transitions-recognize-perhaps-maybe",
+      "kind": "recognize",
+      "title": "两种说法都保留可能性",
+      "prompt": "天气卡P只给明天可能下雨，未说确定会下雨。",
+      "requiresWordIds": ["word-perhaps", "word-rain", "word-tomorrow", "word-maybe"],
+      "speaker": "情境卡",
+      "line": "Perhaps it will rain tomorrow. Maybe it will rain tomorrow.",
+      "lineTranslation": "明天也许会下雨。明天可能会下雨。",
+      "options": [
+        {
+          "id": "possibility-and-transitions-recognize-perhaps-maybe-right",
+          "english": "Perhaps it will rain tomorrow. Maybe it will rain tomorrow.",
+          "translation": "明天也许会下雨。明天可能会下雨。",
+          "wordIds": ["word-perhaps", "word-rain", "word-tomorrow", "word-maybe"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "possibility-and-transitions-recognize-perhaps-maybe-other",
+          "english": "It will rain tomorrow.",
+          "translation": "明天会下雨。",
+          "wordIds": ["word-rain", "word-tomorrow"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-recognize-probably-almost",
+      "kind": "recognize",
+      "title": "大概下雨与几乎填完不是确定完成",
+      "prompt": "独立Q卡估计明天很可能下雨；角色表格仍有空项，几乎填完。",
+      "requiresWordIds": [
+        "word-probably",
+        "word-rain",
+        "word-tomorrow",
+        "word-i",
+        "word-almost",
+        "word-finish",
+        "word-form"
+      ],
+      "speaker": "虚拟估计与角色卡",
+      "line": "It will probably rain tomorrow. I have almost finished the form.",
+      "lineTranslation": "明天很可能下雨。我几乎填完表格。",
+      "options": [
+        {
+          "id": "possibility-and-transitions-recognize-probably-almost-right",
+          "english": "It will probably rain tomorrow. I have almost finished the form.",
+          "translation": "明天很可能下雨。我几乎填完表格。",
+          "wordIds": [
+            "word-probably",
+            "word-rain",
+            "word-tomorrow",
+            "word-i",
+            "word-almost",
+            "word-finish",
+            "word-form"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "possibility-and-transitions-recognize-probably-almost-other",
+          "english": "It will rain tomorrow. I have finished the form.",
+          "translation": "明天会下雨。我已经填完表格。",
+          "wordIds": ["word-rain", "word-tomorrow", "word-i", "word-finish", "word-form"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-recognize-than-especially",
+      "kind": "recognize",
+      "title": "保留A和B比较与花园偏好",
+      "prompt": "比较卡A比B短，偏好卡尤其喜欢花园。",
+      "requiresWordIds": [
+        "word-route",
+        "word-short",
+        "word-than",
+        "word-i",
+        "word-especially",
+        "word-like",
+        "word-garden"
+      ],
+      "speaker": "情境卡",
+      "line": "Route A is shorter than route B. I especially like the garden.",
+      "lineTranslation": "路线A比B短。我尤其喜欢花园。",
+      "options": [
+        {
+          "id": "possibility-and-transitions-recognize-than-especially-right",
+          "english": "Route A is shorter than route B. I especially like the garden.",
+          "translation": "路线A比B短。我尤其喜欢花园。",
+          "wordIds": [
+            "word-route",
+            "word-short",
+            "word-than",
+            "word-i",
+            "word-especially",
+            "word-like",
+            "word-garden"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "possibility-and-transitions-recognize-than-especially-other",
+          "english": "Route B is shorter than route A. I especially like the shop.",
+          "translation": "路线B比A短。我尤其喜欢商店。",
+          "wordIds": ["word-route", "word-short", "word-than", "word-i", "word-especially", "word-like"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-recognize-indeed-otherwise",
+      "kind": "recognize",
+      "title": "确认开放，但不带伞只是可能淋湿",
+      "prompt": "开放卡已确认该路线开放；提示卡不带伞有可能淋湿。",
+      "requiresWordIds": [
+        "word-route",
+        "word-indeed",
+        "word-open",
+        "word-take",
+        "word-umbrella",
+        "word-otherwise",
+        "word-wet"
+      ],
+      "speaker": "情境卡",
+      "line": "This route is indeed open. Take an umbrella; otherwise, you might get wet.",
+      "lineTranslation": "这条路线的确开放。带伞，否则可能淋湿。",
+      "options": [
+        {
+          "id": "possibility-and-transitions-recognize-indeed-otherwise-right",
+          "english": "This route is indeed open. Take an umbrella; otherwise, you might get wet.",
+          "translation": "这条路线的确开放。带伞，否则可能淋湿。",
+          "wordIds": [
+            "word-route",
+            "word-indeed",
+            "word-open",
+            "word-take",
+            "word-umbrella",
+            "word-otherwise",
+            "word-wet"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "possibility-and-transitions-recognize-indeed-otherwise-other",
+          "english": "This route is not open. Take an umbrella; otherwise, you will get wet.",
+          "translation": "这条路线不开放。带伞，否则一定会淋湿。",
+          "wordIds": ["word-route", "word-open", "word-take", "word-umbrella", "word-otherwise", "word-wet"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-recognize-anyway-meanwhile",
+      "kind": "recognize",
+      "title": "仍走的计划与两人同一时段动作",
+      "prompt": "虽有延误仍准备走；步行时朋友同时读图，尚未执行。",
+      "requiresWordIds": [
+        "word-delay",
+        "word-i",
+        "word-walk",
+        "word-anyway",
+        "word-meanwhile",
+        "word-friend",
+        "word-read",
+        "word-map",
+        "word-finish"
+      ],
+      "speaker": "虚拟同时计划者",
+      "line": "There is a delay, but I will walk anyway. Meanwhile, my friend will read the map.",
+      "lineTranslation": "虽有延误，我仍会步行。与此同时朋友会读图。",
+      "options": [
+        {
+          "id": "possibility-and-transitions-recognize-anyway-meanwhile-right",
+          "english": "There is a delay, but I will walk anyway. Meanwhile, my friend will read the map.",
+          "translation": "虽有延误，我仍会步行。与此同时朋友会读图。",
+          "wordIds": [
+            "word-delay",
+            "word-i",
+            "word-walk",
+            "word-anyway",
+            "word-meanwhile",
+            "word-friend",
+            "word-read",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "possibility-and-transitions-recognize-anyway-meanwhile-other",
+          "english": "There is a delay, but I will walk anyway. My friend will read the map after I finish the walk.",
+          "translation": "虽有延误，我仍会步行。朋友会在我走完后读图。",
+          "wordIds": [
+            "word-delay",
+            "word-i",
+            "word-walk",
+            "word-anyway",
+            "word-friend",
+            "word-read",
+            "word-map",
+            "word-finish"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-order-than",
+      "kind": "order",
+      "title": "拼出A比B短的明确比较",
+      "prompt": "比较对象是给定的路线A和路线B，不计算长度差。",
+      "requiresWordIds": ["word-route", "word-short", "word-than"],
+      "speaker": "你",
+      "tokens": ["Route", "A", "is", "shorter", "than", "route", "B."],
+      "options": [
+        {
+          "id": "possibility-and-transitions-order-than-right",
+          "english": "Route A is shorter than route B.",
+          "translation": "路线A比路线B短。",
+          "wordIds": ["word-route", "word-short", "word-than"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-choose-forecast",
+      "kind": "choice",
+      "title": "选一张明日估计卡",
+      "prompt": "P只是可能下雨；Q是很可能下雨，两种都不是确定结果。",
+      "requiresWordIds": ["word-perhaps", "word-rain", "word-tomorrow", "word-probably"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "possibility-and-transitions-choose-forecast-possible",
+          "english": "Perhaps it will rain tomorrow.",
+          "translation": "明天可能下雨。",
+          "wordIds": ["word-perhaps", "word-rain", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "你选择了P：明天可能下雨，后面会沿用这个选择。",
+          "effects": { "forecast-card": "possible" }
+        },
+        {
+          "id": "possibility-and-transitions-choose-forecast-likely",
+          "english": "It will probably rain tomorrow.",
+          "translation": "明天很可能下雨。",
+          "wordIds": ["word-probably", "word-rain", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "你选择了Q：明天很可能下雨，后面会沿用这个选择。",
+          "effects": { "forecast-card": "likely" }
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-express-forecast",
+      "kind": "express",
+      "title": "保留可能与大概的程度差别",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": ["word-perhaps", "word-rain", "word-tomorrow", "word-probably"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "forecast-card": "possible" },
+          "options": [
+            {
+              "id": "possibility-and-transitions-forecast-possible",
+              "english": "Perhaps it will rain tomorrow.",
+              "translation": "明天可能下雨。",
+              "wordIds": ["word-perhaps", "word-rain", "word-tomorrow"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Perhaps it will rain tomorrow.",
+                "Maybe it will rain tomorrow.",
+                "It is possible that it will rain tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "forecast-card": "likely" },
+          "options": [
+            {
+              "id": "possibility-and-transitions-forecast-likely",
+              "english": "It will probably rain tomorrow.",
+              "translation": "明天很可能下雨。",
+              "wordIds": ["word-probably", "word-rain", "word-tomorrow"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "It will probably rain tomorrow.",
+                "It is likely to rain tomorrow.",
+                "Rain is likely tomorrow."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-choose-focus",
+      "kind": "choice",
+      "title": "选比较或同时计划卡说明",
+      "prompt": "比较卡A比B短；另一计划卡是你走向长椅、朋友同时读图。",
+      "requiresWordIds": [
+        "word-route",
+        "word-short",
+        "word-than",
+        "word-i",
+        "word-walk",
+        "word-bench",
+        "word-meanwhile",
+        "word-friend",
+        "word-read",
+        "word-map"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "possibility-and-transitions-choose-focus-comparison",
+          "english": "Route A is shorter than route B.",
+          "translation": "路线A比路线B短。",
+          "wordIds": ["word-route", "word-short", "word-than"],
+          "acceptable": true,
+          "feedback": "你选择了说明A比B短，后面会沿用这个选择。",
+          "effects": { "focus-card": "comparison" }
+        },
+        {
+          "id": "possibility-and-transitions-choose-focus-simultaneous",
+          "english": "I will walk to the bench. Meanwhile, my friend will read the map.",
+          "translation": "我会走向长椅，朋友同时会读图。",
+          "wordIds": [
+            "word-i",
+            "word-walk",
+            "word-bench",
+            "word-meanwhile",
+            "word-friend",
+            "word-read",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "你选择了说明走向长椅时朋友同时读图，后面会沿用这个选择。",
+          "effects": { "focus-card": "simultaneous" }
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-express-focus",
+      "kind": "express",
+      "title": "保留比较对象或同时关系",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": [
+        "word-route",
+        "word-short",
+        "word-than",
+        "word-i",
+        "word-walk",
+        "word-bench",
+        "word-meanwhile",
+        "word-friend",
+        "word-read",
+        "word-map"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "focus-card": "comparison" },
+          "options": [
+            {
+              "id": "possibility-and-transitions-focus-comparison",
+              "english": "Route A is shorter than route B.",
+              "translation": "路线A比路线B短。",
+              "wordIds": ["word-route", "word-short", "word-than"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Route A is shorter than route B.",
+                "Route B is longer than route A.",
+                "Compared with route B, route A is shorter."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "focus-card": "simultaneous" },
+          "options": [
+            {
+              "id": "possibility-and-transitions-focus-simultaneous",
+              "english": "I will walk to the bench. Meanwhile, my friend will read the map.",
+              "translation": "我会走向长椅，朋友同时会读图。",
+              "wordIds": [
+                "word-i",
+                "word-walk",
+                "word-bench",
+                "word-meanwhile",
+                "word-friend",
+                "word-read",
+                "word-map"
+              ],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will walk to the bench. Meanwhile, my friend will read the map.",
+                "While I walk to the bench, my friend will read the map.",
+                "My friend will read the map while I walk to the bench."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-possibility-and-transitions-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "forecast-card": "possible", "focus-card": "comparison" },
+          "prompt": "这次明日卡估计可能下雨，并说明路线A比B短，等价于B比A长。没有确定天气、填表完成或计划执行结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "possibility-and-transitions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "possibility-and-transitions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "forecast-card": "possible", "focus-card": "simultaneous" },
+          "prompt": "这次明日卡估计可能下雨，并说明自己走向长椅时朋友同时读图。没有确定天气、填表完成或计划执行结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "possibility-and-transitions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "possibility-and-transitions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "forecast-card": "likely", "focus-card": "comparison" },
+          "prompt": "这次明日卡估计很可能下雨，并说明路线A比B短，等价于B比A长。没有确定天气、填表完成或计划执行结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "possibility-and-transitions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "possibility-and-transitions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "forecast-card": "likely", "focus-card": "simultaneous" },
+          "prompt": "这次明日卡估计很可能下雨，并说明自己走向长椅时朋友同时读图。没有确定天气、填表完成或计划执行结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "possibility-and-transitions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "possibility-and-transitions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构明日天气估计、未填完表格和两条路线比较卡，分清可能、大概、几乎与比较对象；再说明确定路线、否则的风险和两人的同时计划。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 166,
+    "theme": "communication"
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-everyday-feelings",
+  "type": "teaching",
+  "title": "按虚构人物卡说感受，再表达需要",
+  "description": "用明确写出的虚构人物感受练习开心、难过、担心、兴奋等说法；选自己的角色感受，再请求放松或帮助，不从行为猜测情绪。",
+  "contextDefaults": { "feeling": null, "need": null },
+  "words": [
+    {
+      "id": "word-happy",
+      "english": "happy",
+      "translation": "开心的；快乐的",
+      "example": "I am happy about the trip. I feel happy about the trip. The trip makes me happy.",
+      "exampleTranslation": "我对这次出游很开心。这是本课角色卡明确写出的感受。 我对出游感到开心。 这次出游让我开心。"
+    },
+    {
+      "id": "word-sad",
+      "english": "sad",
+      "translation": "难过的；伤心的",
+      "example": "My friend is sad.",
+      "exampleTranslation": "我的朋友很难过。角色卡已经给出这条信息。"
+    },
+    {
+      "id": "word-angry",
+      "english": "angry",
+      "translation": "生气的；愤怒的",
+      "example": "I am angry about the delay.",
+      "exampleTranslation": "我对延误很生气。这是本课另一张角色卡。"
+    },
+    {
+      "id": "word-worry",
+      "english": "worry",
+      "translation": "担心；使担忧（worried 表示担心的）",
+      "example": "I am worried about the trip. I feel worried about the trip. The trip worries me.",
+      "exampleTranslation": "我对这次出游感到担心。worry 是动词，worried 在这里描述感受。 我对出游感到担心。 这次出游让我担心。"
+    },
+    {
+      "id": "word-afraid",
+      "english": "afraid",
+      "translation": "害怕的；担心的",
+      "example": "I am afraid of deep water.",
+      "exampleTranslation": "我害怕深水。这是角色本人明确说出的感受。"
+    },
+    {
+      "id": "word-excite",
+      "english": "excite",
+      "translation": "使兴奋；使激动（excited 表示兴奋的）",
+      "example": "I am excited about the garden.",
+      "exampleTranslation": "我对花园参观感到兴奋。excite 是动词；excited 在这里是人物的感受。"
+    },
+    {
+      "id": "word-bore",
+      "english": "bore",
+      "translation": "使厌烦；使无聊（bored 感到无聊；boring 令人乏味）",
+      "example": "I am bored while we wait.",
+      "exampleTranslation": "我们等待时，我感到无聊。bored 描述人，boring 描述令人乏味的事。"
+    },
+    {
+      "id": "word-calm",
+      "english": "calm",
+      "translation": "平静的；使平静",
+      "example": "My friend is calm. I would like to relax. I'd like to relax. I want to relax.",
+      "exampleTranslation": "我的朋友很平静。本课角色卡明确写出这一感受。 我想放松。 我想放松。 我想放松。"
+    },
+    {
+      "id": "word-lonely",
+      "english": "lonely",
+      "translation": "孤独的；寂寞的",
+      "example": "I feel lonely today.",
+      "exampleTranslation": "我今天感到孤独。这是虚构人物自己说出的感受。"
+    },
+    {
+      "id": "word-proud",
+      "english": "proud",
+      "translation": "自豪的；骄傲的",
+      "example": "I am proud of my photo. I would like some help, please. Could you help me, please? I need help, please.",
+      "exampleTranslation": "我为自己的照片感到自豪。这是人物自己表达的感受。 我想要一些帮助，谢谢。 可以帮我吗？ 我需要帮助，谢谢。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am happy about the trip. My friend is sad.",
+      "exampleTranslation": "我对出游很开心。我的朋友很难过。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "I am happy about the trip. My friend is sad.",
+      "exampleTranslation": "我对出游很开心。我的朋友很难过。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "I feel lonely today, but I am proud of my photo.",
+      "exampleTranslation": "我今天感到孤独，但也为自己的照片感到自豪。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I would like some help.",
+      "exampleTranslation": "我想要一些帮助。"
+    },
+    {
+      "id": "word-relax",
+      "english": "relax",
+      "translation": "放松；休息",
+      "example": "I would like to relax.",
+      "exampleTranslation": "我想放松。"
+    },
+    {
+      "id": "word-be",
+      "english": "be",
+      "translation": "是；处于（am/is/are 等词形）",
+      "example": "I am happy about the trip. My friend is sad.",
+      "exampleTranslation": "我对出游很开心。我的朋友很难过。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "everyday-feelings-group-set-1",
+      "title": "读角色本人明确说出的感受",
+      "wordIds": ["word-happy", "word-sad", "word-angry", "word-worry", "word-afraid", "word-excite"]
+    },
+    {
+      "id": "everyday-feelings-group-set-2",
+      "title": "害怕、兴奋、无聊和平静",
+      "wordIds": ["word-bore", "word-calm", "word-lonely", "word-proud", "word-i", "word-friend"]
+    },
+    {
+      "id": "everyday-feelings-group-set-3",
+      "title": "孤独、自豪和需要什么",
+      "wordIds": ["word-photo", "word-help", "word-relax", "word-be"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "feeling",
+      "title": "选本次扮演的感受",
+      "values": { "happy": "角色对出游开心", "worried": "角色对出游担心" }
+    },
+    { "key": "need", "title": "选接下来想要什么", "values": { "relax": "表示想放松", "help": "请求帮助" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-everyday-feelings-teach-set-1",
+      "kind": "teach",
+      "title": "读角色本人明确说出的感受",
+      "prompt": "本课人物均为虚构。感受来自角色卡文字，不根据表情、动作或选择推断。happy、sad、angry、worried 分别是开心、难过、生气、担心。",
+      "requiresWordIds": [],
+      "groupId": "everyday-feelings-group-set-1"
+    },
+    {
+      "id": "unit-everyday-feelings-teach-set-2",
+      "kind": "teach",
+      "title": "害怕、兴奋、无聊和平静",
+      "prompt": "worry/excite/bore 是基本动词；说人物感受时用 worried/excited/bored。boring 说令人乏味的事；afraid、calm 用完整句型表达。",
+      "requiresWordIds": [],
+      "groupId": "everyday-feelings-group-set-2"
+    },
+    {
+      "id": "unit-everyday-feelings-teach-set-3",
+      "kind": "teach",
+      "title": "孤独、自豪和需要什么",
+      "prompt": "lonely 是感到孤独，proud 是为自己的照片自豪。你可以扮演开心或担心的出游者，接着表达想放松或想求助；本课不提供新的帮助结果。",
+      "requiresWordIds": [],
+      "groupId": "everyday-feelings-group-set-3"
+    },
+    {
+      "id": "unit-everyday-feelings-recognize-happy-sad",
+      "kind": "recognize",
+      "title": "听角色自述与朋友感受",
+      "prompt": "角色卡写本人出游开心，朋友难过。",
+      "requiresWordIds": ["word-happy", "word-sad", "word-i", "word-friend"],
+      "speaker": "虚构角色",
+      "line": "I am happy about the trip. My friend is sad.",
+      "lineTranslation": "我对出游很开心。我的朋友很难过。",
+      "options": [
+        {
+          "id": "everyday-feelings-recognize-happy-sad-right",
+          "english": "I am happy about the trip. My friend is sad.",
+          "translation": "我对出游很开心。我的朋友很难过。",
+          "wordIds": ["word-happy", "word-sad", "word-i", "word-friend"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-feelings-recognize-happy-sad-other",
+          "english": "I am sad about the trip. My friend is happy.",
+          "translation": "我对出游很难过。我的朋友很开心。",
+          "wordIds": ["word-sad", "word-happy", "word-i", "word-friend"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-recognize-angry-worried",
+      "kind": "recognize",
+      "title": "分清生气与担心",
+      "prompt": "另一张角色卡写对延误生气，对时间担心。",
+      "requiresWordIds": ["word-angry", "word-worry", "word-i", "word-calm", "word-friend"],
+      "speaker": "虚构角色",
+      "line": "I am angry about the delay, and I am worried about the time.",
+      "lineTranslation": "我对延误生气，也对时间担心。",
+      "options": [
+        {
+          "id": "everyday-feelings-recognize-angry-worried-right",
+          "english": "I am angry about the delay, and I am worried about the time.",
+          "translation": "我对延误生气，也对时间担心。",
+          "wordIds": ["word-angry", "word-worry", "word-i"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-feelings-recognize-angry-worried-other",
+          "english": "My friend is calm.",
+          "translation": "我的朋友很平静。",
+          "wordIds": ["word-calm", "word-friend"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-recognize-afraid-excited",
+      "kind": "recognize",
+      "title": "害怕深水，又期待花园",
+      "prompt": "角色本人说害怕深水，但对花园参观兴奋。",
+      "requiresWordIds": ["word-afraid", "word-excite", "word-i", "word-bore"],
+      "speaker": "虚构角色",
+      "line": "I am afraid of deep water, but I am excited about the garden.",
+      "lineTranslation": "我害怕深水，但对花园参观兴奋。",
+      "options": [
+        {
+          "id": "everyday-feelings-recognize-afraid-excited-right",
+          "english": "I am afraid of deep water, but I am excited about the garden.",
+          "translation": "我害怕深水，但对花园参观兴奋。",
+          "wordIds": ["word-afraid", "word-excite", "word-i"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-feelings-recognize-afraid-excited-other",
+          "english": "I am bored while we wait.",
+          "translation": "我们等待时我感到无聊。",
+          "wordIds": ["word-bore", "word-i"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-recognize-bored-calm",
+      "kind": "recognize",
+      "title": "无聊的人和平静的朋友",
+      "prompt": "等待时本人无聊，朋友平静；不用 boring 描述本人感受。",
+      "requiresWordIds": ["word-bore", "word-calm", "word-i", "word-friend", "word-excite"],
+      "speaker": "虚构角色",
+      "line": "I am bored while we wait. My friend is calm.",
+      "lineTranslation": "等待时我感到无聊。我的朋友很平静。",
+      "options": [
+        {
+          "id": "everyday-feelings-recognize-bored-calm-right",
+          "english": "I am bored while we wait. My friend is calm.",
+          "translation": "等待时我感到无聊。我的朋友很平静。",
+          "wordIds": ["word-bore", "word-calm", "word-i", "word-friend"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-feelings-recognize-bored-calm-other",
+          "english": "I am excited about the garden.",
+          "translation": "我对花园参观兴奋。",
+          "wordIds": ["word-excite", "word-i"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-recognize-lonely-proud",
+      "kind": "recognize",
+      "title": "两种感受可以同时表达",
+      "prompt": "角色说今天孤独，也为自己的照片感到自豪。",
+      "requiresWordIds": ["word-lonely", "word-proud", "word-i", "word-photo", "word-sad", "word-friend"],
+      "speaker": "虚构角色",
+      "line": "I feel lonely today, but I am proud of my photo.",
+      "lineTranslation": "我今天感到孤独，但也为自己的照片感到自豪。",
+      "options": [
+        {
+          "id": "everyday-feelings-recognize-lonely-proud-right",
+          "english": "I feel lonely today, but I am proud of my photo.",
+          "translation": "我今天感到孤独，但也为自己的照片感到自豪。",
+          "wordIds": ["word-lonely", "word-proud", "word-i", "word-photo"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-feelings-recognize-lonely-proud-other",
+          "english": "My friend is sad.",
+          "translation": "我的朋友很难过。",
+          "wordIds": ["word-sad", "word-friend"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-order-worried",
+      "kind": "order",
+      "title": "拼出对出游担心的自述",
+      "prompt": "用 worried 说人物感受；不是说旅行已经发生。",
+      "requiresWordIds": ["word-i", "word-worry"],
+      "speaker": "你",
+      "tokens": ["I", "am", "worried", "about", "the", "trip."],
+      "options": [
+        {
+          "id": "everyday-feelings-order-worried-right",
+          "english": "I am worried about the trip.",
+          "translation": "我对这次出游感到担心。",
+          "wordIds": ["word-i", "word-worry"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-choose-feeling",
+      "kind": "choice",
+      "title": "选本次扮演的感受",
+      "prompt": "选一张角色卡：对出游开心，或对出游担心。",
+      "requiresWordIds": ["word-i", "word-happy", "word-worry"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-feelings-choose-feeling-happy",
+          "english": "I am happy about the trip.",
+          "translation": "我对出游很开心。",
+          "wordIds": ["word-i", "word-happy"],
+          "acceptable": true,
+          "feedback": "你选择了角色对出游开心，后面会沿用这个选择。",
+          "effects": { "feeling": "happy" }
+        },
+        {
+          "id": "everyday-feelings-choose-feeling-worried",
+          "english": "I am worried about the trip.",
+          "translation": "我对出游感到担心。",
+          "wordIds": ["word-i", "word-worry"],
+          "acceptable": true,
+          "feedback": "你选择了角色对出游担心，后面会沿用这个选择。",
+          "effects": { "feeling": "worried" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-express-feeling",
+      "kind": "express",
+      "title": "把角色感受说出来",
+      "prompt": "沿用你刚选的角色卡，不换成另一种感受。",
+      "requiresWordIds": ["word-i", "word-happy", "word-worry"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "feeling": "happy" },
+          "options": [
+            {
+              "id": "everyday-feelings-feeling-happy",
+              "english": "I am happy about the trip.",
+              "translation": "我对出游很开心。",
+              "wordIds": ["word-i", "word-happy"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I am happy about the trip.",
+                "I feel happy about the trip.",
+                "The trip makes me happy."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried" },
+          "options": [
+            {
+              "id": "everyday-feelings-feeling-worried",
+              "english": "I am worried about the trip.",
+              "translation": "我对出游感到担心。",
+              "wordIds": ["word-i", "word-worry"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I am worried about the trip.",
+                "I feel worried about the trip.",
+                "The trip worries me."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-choose-need",
+      "kind": "choice",
+      "title": "选接下来想要什么",
+      "prompt": "两种角色都可请求放松或求助；这不会改写感受卡。",
+      "requiresWordIds": ["word-i", "word-relax", "word-help"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-feelings-choose-need-relax",
+          "english": "I would like to relax.",
+          "translation": "我想放松。",
+          "wordIds": ["word-i", "word-relax"],
+          "acceptable": true,
+          "feedback": "你选择了表示想放松，后面会沿用这个选择。",
+          "effects": { "need": "relax" }
+        },
+        {
+          "id": "everyday-feelings-choose-need-help",
+          "english": "I would like some help.",
+          "translation": "我想要一些帮助。",
+          "wordIds": ["word-i", "word-help"],
+          "acceptable": true,
+          "feedback": "你选择了请求帮助，后面会沿用这个选择。",
+          "effects": { "need": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-express-need",
+      "kind": "express",
+      "title": "接着表达自己的需要",
+      "prompt": "按所选需要说一句，不假定对方已经帮忙。",
+      "requiresWordIds": ["word-i", "word-relax", "word-help"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "need": "relax" },
+          "options": [
+            {
+              "id": "everyday-feelings-need-relax",
+              "english": "I would like to relax.",
+              "translation": "我想放松。",
+              "wordIds": ["word-i", "word-relax"],
+              "acceptable": true,
+              "feedback": "你说出想放松的需要；没有记录已完成放松。",
+              "accepted": ["I would like to relax.", "I'd like to relax.", "I want to relax."]
+            }
+          ]
+        },
+        {
+          "when": { "need": "help" },
+          "options": [
+            {
+              "id": "everyday-feelings-need-help",
+              "english": "I would like some help, please.",
+              "translation": "我想要一些帮助，谢谢。",
+              "wordIds": ["word-i", "word-help"],
+              "acceptable": true,
+              "feedback": "你提出求助请求；情境还没有给出帮助结果。",
+              "accepted": [
+                "I would like some help, please.",
+                "Could you help me, please?",
+                "I need help, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-feelings-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "feeling": "happy", "need": "relax" },
+          "prompt": "这次角色对出游开心，接着说想放松；没有从行动推断新感受或帮助结果。想回看词句，还是换一种角色选择？",
+          "options": [
+            {
+              "id": "everyday-feelings-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-feelings-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "happy", "need": "help" },
+          "prompt": "这次角色对出游开心，接着请求帮助；没有从行动推断新感受或帮助结果。想回看词句，还是换一种角色选择？",
+          "options": [
+            {
+              "id": "everyday-feelings-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-feelings-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "need": "relax" },
+          "prompt": "这次角色对出游担心，接着说想放松；没有从行动推断新感受或帮助结果。想回看词句，还是换一种角色选择？",
+          "options": [
+            {
+              "id": "everyday-feelings-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-feelings-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "need": "help" },
+          "prompt": "这次角色对出游担心，接着请求帮助；没有从行动推断新感受或帮助结果。想回看词句，还是换一种角色选择？",
+          "options": [
+            {
+              "id": "everyday-feelings-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-feelings-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用明确写出的虚构人物感受练习开心、难过、担心、兴奋等说法；选自己的角色感受，再请求放松或帮助，不从行为猜测情绪。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 52,
+    "theme": "feelings"
+  }
+}

@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-market-produce",
+  "type": "teaching",
+  "title": "在市场买蔬菜和水果",
+  "description": "为明天用餐准备食材，先用固定清单请求土豆、胡萝卜和洋葱，再加选西红柿或葡萄与半公斤或一公斤。模拟摊位可提供两种份量；练习向摊主询问新鲜或成熟状态，再请求袋子带走。",
+  "contextDefaults": {
+    "produce": null,
+    "quantity": null
+  },
+  "words": [
+    {
+      "id": "word-vegetable",
+      "english": "vegetable",
+      "translation": "蔬菜",
+      "example": "Vegetables: tomatoes, potatoes, carrots, onions.",
+      "exampleTranslation": "蔬菜：西红柿、土豆、胡萝卜、洋葱。"
+    },
+    {
+      "id": "word-tomato",
+      "english": "tomato",
+      "translation": "西红柿；番茄",
+      "example": "Tomatoes, please. Some tomatoes, please.",
+      "exampleTranslation": "请给我西红柿。请给我一些西红柿。"
+    },
+    {
+      "id": "word-potato",
+      "english": "potato",
+      "translation": "土豆",
+      "example": "Some potatoes, please.",
+      "exampleTranslation": "请给我一些土豆。"
+    },
+    {
+      "id": "word-carrot",
+      "english": "carrot",
+      "translation": "胡萝卜",
+      "example": "Some carrots, please.",
+      "exampleTranslation": "请给我一些胡萝卜。"
+    },
+    {
+      "id": "word-onion",
+      "english": "onion",
+      "translation": "洋葱",
+      "example": "Some onions, please.",
+      "exampleTranslation": "请给我一些洋葱。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have potatoes, carrots, and onions, please? Potatoes, carrots, and onions, please. I'd like some potatoes, carrots, and onions.",
+      "exampleTranslation": "可以请你给我土豆、胡萝卜和洋葱吗？请给我土豆、胡萝卜和洋葱。我想买一些土豆、胡萝卜和洋葱。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tomatoes, please. Grapes, please.",
+      "exampleTranslation": "请给我西红柿。请给我葡萄。"
+    },
+    {
+      "id": "word-grape",
+      "english": "grape",
+      "translation": "葡萄",
+      "example": "Grapes, please. Some grapes, please. I'd like some grapes.",
+      "exampleTranslation": "请给我葡萄。请给我一些葡萄。我想买一些葡萄。"
+    },
+    {
+      "id": "word-kilo",
+      "english": "kilo",
+      "translation": "千克（公斤）",
+      "example": "A kilo of tomatoes, please. One kilo of tomatoes, please. A kilo of grapes, please. One kilo of grapes, please.",
+      "exampleTranslation": "请给我一公斤西红柿。请给我一公斤西红柿。请给我一公斤葡萄。请给我一公斤葡萄。"
+    },
+    {
+      "id": "word-half",
+      "english": "half",
+      "translation": "一半；半份",
+      "example": "Can I have half a kilo of tomatoes, please? Half a kilo of tomatoes, please. I'd like half a kilo of tomatoes. Can I have half a kilo of grapes, please? Half a kilo of grapes, please. I'd like half a kilo of grapes.",
+      "exampleTranslation": "可以请你给我半公斤西红柿吗？请给我半公斤西红柿。我想买半公斤西红柿。可以请你给我半公斤葡萄吗？请给我半公斤葡萄。我想买半公斤葡萄。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "Can I have one kilo of tomatoes, please? One kilo of tomatoes, please. I'd like one kilo of tomatoes. Can I have one kilo of grapes, please? One kilo of grapes, please. I'd like one kilo of grapes.",
+      "exampleTranslation": "可以请你给我一公斤西红柿吗？请给我一公斤西红柿。我想买一公斤西红柿。可以请你给我一公斤葡萄吗？请给我一公斤葡萄。我想买一公斤葡萄。"
+    },
+    {
+      "id": "word-fresh",
+      "english": "fresh",
+      "translation": "新鲜的",
+      "example": "Are these tomatoes fresh? Are the tomatoes fresh? Could you tell me if these tomatoes are fresh? Are these grapes fresh? Are the grapes fresh? Could you tell me if these grapes are fresh?",
+      "exampleTranslation": "这些西红柿新鲜吗？这些西红柿新鲜吗？可以告诉我这些西红柿是否新鲜吗？这些葡萄新鲜吗？这些葡萄新鲜吗？可以告诉我这些葡萄是否新鲜吗？"
+    },
+    {
+      "id": "word-ripe",
+      "english": "ripe",
+      "translation": "成熟的",
+      "example": "Are these tomatoes ripe? Are the tomatoes ripe? Could you tell me if these tomatoes are ripe? Are these grapes ripe? Are the grapes ripe? Could you tell me if these grapes are ripe?",
+      "exampleTranslation": "这些西红柿成熟了吗？这些西红柿成熟了吗？可以告诉我这些西红柿是否成熟吗？这些葡萄成熟了吗？这些葡萄成熟了吗？可以告诉我这些葡萄是否成熟吗？"
+    },
+    {
+      "id": "word-fruit",
+      "english": "fruit",
+      "translation": "水果",
+      "example": "Grapes and apples are fruit. Fresh and ripe are different.",
+      "exampleTranslation": "葡萄和苹果都是水果。新鲜与成熟是不同的意思。"
+    },
+    {
+      "id": "word-apple",
+      "english": "apple",
+      "translation": "苹果",
+      "example": "Are these apples fresh? Are these apples ripe?",
+      "exampleTranslation": "这些苹果新鲜吗？这些苹果成熟了吗？"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "Can I have a bag, please? Could I have a bag, please? I'd like a bag, please.",
+      "exampleTranslation": "可以请你给我一个袋子吗？可以请你给我一个袋子吗？我想要一个袋子，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-market-produce-vegetables",
+      "title": "先说固定的蔬菜清单",
+      "wordIds": [
+        "word-vegetable",
+        "word-tomato",
+        "word-potato",
+        "word-carrot",
+        "word-onion",
+        "word-have",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-market-produce-quantity",
+      "title": "再选葡萄和半公斤或一公斤",
+      "wordIds": ["word-grape", "word-kilo", "word-half", "word-one"]
+    },
+    {
+      "id": "group-market-produce-quality",
+      "title": "分清新鲜、成熟与带走请求",
+      "wordIds": ["word-fresh", "word-ripe", "word-fruit", "word-apple", "word-bag"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "produce",
+      "title": "本次加选的食材",
+      "values": {
+        "tomatoes": "西红柿；番茄",
+        "grapes": "葡萄"
+      }
+    },
+    {
+      "key": "quantity",
+      "title": "本次选择并表达的份量",
+      "values": {
+        "half": "半公斤",
+        "one": "一公斤"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-market-produce-teach-vegetables",
+      "kind": "teach",
+      "title": "先认蔬菜，再说明固定清单",
+      "prompt": "本次模拟为明天用餐准备食材，固定清单是土豆、胡萝卜和洋葱。先看七张词卡与双语整句；买若干食材时说potatoes、carrots、onions。vegetables在这里是蔬菜这一类别。",
+      "requiresWordIds": [],
+      "groupId": "group-market-produce-vegetables"
+    },
+    {
+      "id": "unit-market-produce-recognize-vegetables",
+      "kind": "recognize",
+      "title": "认出蔬菜这一类别",
+      "prompt": "这块模拟菜区牌先写类别，再列举食材。找到表示“蔬菜”这个类别的词。",
+      "requiresWordIds": ["word-vegetable", "word-tomato", "word-potato", "word-carrot", "word-onion"],
+      "line": "Vegetables: tomatoes, potatoes, carrots, onions.",
+      "lineTranslation": "蔬菜：西红柿、土豆、胡萝卜、洋葱。",
+      "speaker": "模拟市场菜区标识",
+      "options": [
+        {
+          "id": "market-vegetable-category",
+          "english": "Vegetables",
+          "translation": "蔬菜（这一类别）",
+          "wordIds": ["word-vegetable"],
+          "acceptable": true,
+          "feedback": "vegetables表示蔬菜这一类别，后面的词是具体食材。"
+        },
+        {
+          "id": "market-vegetable-tomato",
+          "english": "Tomatoes",
+          "translation": "西红柿",
+          "wordIds": ["word-tomato"],
+          "acceptable": false,
+          "feedback": "tomatoes是具体的西红柿；这一步要找类别词vegetables。"
+        },
+        {
+          "id": "market-vegetable-carrot",
+          "english": "Carrots",
+          "translation": "胡萝卜",
+          "wordIds": ["word-carrot"],
+          "acceptable": false,
+          "feedback": "carrots是具体的胡萝卜；这一步要找类别词vegetables。"
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-order-list",
+      "kind": "order",
+      "title": "把固定清单的请求拼出来",
+      "prompt": "这一步先说明固定清单里的三种蔬菜。用五个词块请求土豆、胡萝卜和洋葱；后面还可以另选西红柿或葡萄。",
+      "requiresWordIds": ["word-potato", "word-carrot", "word-onion", "word-have", "word-please"],
+      "tokens": ["Can I have", "potatoes", "carrots", "and onions", "please"],
+      "options": [
+        {
+          "id": "market-fixed-vegetable-list",
+          "english": "Can I have potatoes, carrots, and onions, please?",
+          "translation": "可以请你给我土豆、胡萝卜和洋葱吗？",
+          "wordIds": ["word-potato", "word-carrot", "word-onion", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "你说明了固定清单中的土豆、胡萝卜和洋葱，接着为明天加选一种食材。",
+          "accepted": [
+            "Potatoes, carrots, and onions, please.",
+            "I'd like some potatoes, carrots, and onions.",
+            "Could I have potatoes, carrots, and onions, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-teach-quantity",
+      "kind": "teach",
+      "title": "先学葡萄和完整的份量请求",
+      "prompt": "grape是登记的基本词，买葡萄时这里用grapes。half a kilo是半公斤；one kilo或a kilo是一公斤。量词后说of tomatoes／of grapes；先看四种食材与份量组合的双语整句，再做选择。",
+      "requiresWordIds": [],
+      "groupId": "group-market-produce-quantity"
+    },
+    {
+      "id": "unit-market-produce-recognize-half",
+      "kind": "recognize",
+      "title": "认出半公斤的说法",
+      "prompt": "这页单独练份量词义。要表示半公斤，应选哪一组词？",
+      "requiresWordIds": ["word-half", "word-kilo", "word-one", "word-grape"],
+      "line": "Half a kilo. One kilo.",
+      "lineTranslation": "半公斤。一公斤。",
+      "speaker": "模拟摊位的份量提示",
+      "options": [
+        {
+          "id": "market-half-kilo",
+          "english": "Half a kilo",
+          "translation": "半公斤",
+          "wordIds": ["word-half", "word-kilo"],
+          "acceptable": true,
+          "feedback": "half a kilo表示半公斤。下一步两种份量都可以按需要选择。"
+        },
+        {
+          "id": "market-one-kilo-word",
+          "english": "One kilo",
+          "translation": "一公斤",
+          "wordIds": ["word-one", "word-kilo"],
+          "acceptable": false,
+          "feedback": "one kilo表示一公斤；这一步先认半公斤。"
+        },
+        {
+          "id": "market-grapes-not-amount",
+          "english": "Grapes",
+          "translation": "葡萄",
+          "wordIds": ["word-grape"],
+          "acceptable": false,
+          "feedback": "grapes是食材名字；half a kilo才说明这一步要找的份量。"
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-choose-produce",
+      "kind": "choice",
+      "title": "在固定清单之外加选一种",
+      "prompt": "土豆、胡萝卜和洋葱的固定清单已经说明。你准备为明天再买西红柿或葡萄；模拟摊位两种都可提供，任选一种。",
+      "requiresWordIds": ["word-tomato", "word-grape", "word-please"],
+      "line": "Would you like tomatoes or grapes as well?",
+      "lineTranslation": "你还想要西红柿或葡萄吗？",
+      "speaker": "模拟摊主林",
+      "options": [
+        {
+          "id": "market-choose-tomatoes",
+          "english": "Tomatoes, please.",
+          "translation": "请再给我西红柿。",
+          "wordIds": ["word-tomato", "word-please"],
+          "acceptable": true,
+          "feedback": "你的加选食材是西红柿，后面的份量与质量问句会跟着它变化。",
+          "effects": {
+            "produce": "tomatoes"
+          }
+        },
+        {
+          "id": "market-choose-grapes",
+          "english": "Grapes, please.",
+          "translation": "请再给我葡萄。",
+          "wordIds": ["word-grape", "word-please"],
+          "acceptable": true,
+          "feedback": "你的加选食材是葡萄，后面的份量与质量问句会跟着它变化。",
+          "effects": {
+            "produce": "grapes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-choose-quantity",
+      "kind": "choice",
+      "title": "按需要选半公斤或一公斤",
+      "prompt": "本次模拟半公斤和一公斤两种份量都可选，选你想买的份量。",
+      "requiresWordIds": ["word-tomato", "word-grape", "word-half", "word-kilo", "word-one", "word-please"],
+      "speaker": "模拟摊主林",
+      "cases": [
+        {
+          "when": {
+            "produce": "tomatoes"
+          },
+          "prompt": "你加选的是西红柿。本次模拟可提供半公斤或一公斤，按需要选一种份量。",
+          "line": "Would you like half a kilo or one kilo of tomatoes?",
+          "lineTranslation": "你想要半公斤还是一公斤西红柿？",
+          "options": [
+            {
+              "id": "market-choose-half-tomatoes",
+              "english": "Half a kilo of tomatoes, please.",
+              "translation": "请给我半公斤西红柿。",
+              "wordIds": ["word-tomato", "word-half", "word-kilo", "word-please"],
+              "acceptable": true,
+              "feedback": "你选择了半公斤西红柿。下一页自己说明这两项选择。",
+              "effects": {
+                "quantity": "half"
+              }
+            },
+            {
+              "id": "market-choose-one-tomatoes",
+              "english": "One kilo of tomatoes, please.",
+              "translation": "请给我一公斤西红柿。",
+              "wordIds": ["word-tomato", "word-one", "word-kilo", "word-please"],
+              "acceptable": true,
+              "feedback": "你选择了一公斤西红柿。下一页自己说明这两项选择。",
+              "effects": {
+                "quantity": "one"
+              }
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes"
+          },
+          "prompt": "你加选的是葡萄。本次模拟可提供半公斤或一公斤，按需要选一种份量。",
+          "line": "Would you like half a kilo or one kilo of grapes?",
+          "lineTranslation": "你想要半公斤还是一公斤葡萄？",
+          "options": [
+            {
+              "id": "market-choose-half-grapes",
+              "english": "Half a kilo of grapes, please.",
+              "translation": "请给我半公斤葡萄。",
+              "wordIds": ["word-grape", "word-half", "word-kilo", "word-please"],
+              "acceptable": true,
+              "feedback": "你选择了半公斤葡萄。下一页自己说明这两项选择。",
+              "effects": {
+                "quantity": "half"
+              }
+            },
+            {
+              "id": "market-choose-one-grapes",
+              "english": "One kilo of grapes, please.",
+              "translation": "请给我一公斤葡萄。",
+              "wordIds": ["word-grape", "word-one", "word-kilo", "word-please"],
+              "acceptable": true,
+              "feedback": "你选择了一公斤葡萄。下一页自己说明这两项选择。",
+              "effects": {
+                "quantity": "one"
+              }
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Can I choose half a kilo or one kilo?",
+        "translation": "我可以选择半公斤或一公斤吗？",
+        "reply": "Yes. Either amount is available in this practice.",
+        "replyTranslation": "可以。本次模拟两种份量都可以选择。"
+      }
+    },
+    {
+      "id": "unit-market-produce-express-quantity",
+      "kind": "express",
+      "title": "自己说明食材与份量",
+      "prompt": "把刚才选的食材与半公斤或一公斤说给模拟摊主，可以参考先前展示的完整句子。",
+      "requiresWordIds": [
+        "word-tomato",
+        "word-grape",
+        "word-half",
+        "word-kilo",
+        "word-one",
+        "word-have",
+        "word-please"
+      ],
+      "speaker": "模拟摊主林",
+      "cases": [
+        {
+          "when": {
+            "produce": "tomatoes",
+            "quantity": "half"
+          },
+          "prompt": "你加选了tomatoes（西红柿），份量是半公斤。向模拟摊主说明这两项选择。",
+          "line": "Please tell me what you would like.",
+          "lineTranslation": "请告诉我你想买什么。",
+          "options": [
+            {
+              "id": "market-request-half-tomatoes",
+              "english": "Can I have half a kilo of tomatoes, please?",
+              "translation": "可以请你给我半公斤西红柿吗？",
+              "wordIds": ["word-tomato", "word-kilo", "word-half", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你说明了半公斤西红柿的请求。这里保留的是你的选择和问话。",
+              "accepted": [
+                "Half a kilo of tomatoes, please.",
+                "I'd like half a kilo of tomatoes.",
+                "Could I have half a kilo of tomatoes, please?",
+                "Half a kilogram of tomatoes, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "tomatoes",
+            "quantity": "one"
+          },
+          "prompt": "你加选了tomatoes（西红柿），份量是一公斤。向模拟摊主说明这两项选择。",
+          "line": "Please tell me what you would like.",
+          "lineTranslation": "请告诉我你想买什么。",
+          "options": [
+            {
+              "id": "market-request-one-tomatoes",
+              "english": "Can I have one kilo of tomatoes, please?",
+              "translation": "可以请你给我一公斤西红柿吗？",
+              "wordIds": ["word-tomato", "word-kilo", "word-one", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你说明了一公斤西红柿的请求。这里保留的是你的选择和问话。",
+              "accepted": [
+                "One kilo of tomatoes, please.",
+                "I'd like one kilo of tomatoes.",
+                "Could I have one kilo of tomatoes, please?",
+                "A kilo of tomatoes, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "quantity": "half"
+          },
+          "prompt": "你加选了grapes（葡萄），份量是半公斤。向模拟摊主说明这两项选择。",
+          "line": "Please tell me what you would like.",
+          "lineTranslation": "请告诉我你想买什么。",
+          "options": [
+            {
+              "id": "market-request-half-grapes",
+              "english": "Can I have half a kilo of grapes, please?",
+              "translation": "可以请你给我半公斤葡萄吗？",
+              "wordIds": ["word-grape", "word-kilo", "word-half", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你说明了半公斤葡萄的请求。这里保留的是你的选择和问话。",
+              "accepted": [
+                "Half a kilo of grapes, please.",
+                "I'd like half a kilo of grapes.",
+                "Could I have half a kilo of grapes, please?",
+                "Half a kilogram of grapes, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "quantity": "one"
+          },
+          "prompt": "你加选了grapes（葡萄），份量是一公斤。向模拟摊主说明这两项选择。",
+          "line": "Please tell me what you would like.",
+          "lineTranslation": "请告诉我你想买什么。",
+          "options": [
+            {
+              "id": "market-request-one-grapes",
+              "english": "Can I have one kilo of grapes, please?",
+              "translation": "可以请你给我一公斤葡萄吗？",
+              "wordIds": ["word-grape", "word-kilo", "word-one", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "你说明了一公斤葡萄的请求。这里保留的是你的选择和问话。",
+              "accepted": [
+                "One kilo of grapes, please.",
+                "I'd like one kilo of grapes.",
+                "Could I have one kilo of grapes, please?",
+                "A kilo of grapes, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-teach-quality",
+      "kind": "teach",
+      "title": "再分清新鲜和成熟的问法",
+      "prompt": "fresh是新鲜，ripe是成熟；新鲜和成熟分别询问。先看西红柿、葡萄和苹果的双语问句，最后也准备向摊主请求袋子的说法。",
+      "requiresWordIds": [],
+      "groupId": "group-market-produce-quality"
+    },
+    {
+      "id": "unit-market-produce-recognize-ripe",
+      "kind": "recognize",
+      "title": "分清问新鲜与问成熟",
+      "prompt": "这页用独立的苹果示例练词义。要询问苹果是否已经成熟，应选哪一句？它不判断你刚才选中的西红柿或葡萄。",
+      "requiresWordIds": ["word-fresh", "word-ripe", "word-apple", "word-fruit"],
+      "line": "Fresh and ripe are different words.",
+      "lineTranslation": "新鲜与成熟是两个不同的意思。",
+      "speaker": "模拟词句练习卡",
+      "options": [
+        {
+          "id": "market-ripe-apples",
+          "english": "Are these apples ripe?",
+          "translation": "这些苹果成熟了吗？",
+          "wordIds": ["word-apple", "word-ripe"],
+          "acceptable": true,
+          "feedback": "ripe对应成熟。下一页可以按需要询问食材是否新鲜或是否成熟。"
+        },
+        {
+          "id": "market-fresh-apples",
+          "english": "Are these apples fresh?",
+          "translation": "这些苹果新鲜吗？",
+          "wordIds": ["word-apple", "word-fresh"],
+          "acceptable": false,
+          "feedback": "fresh对应新鲜；这一步的词义目标是成熟ripe。后面两种询问都可以正常使用。"
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-express-quality",
+      "kind": "express",
+      "title": "按需要询问新鲜或成熟状态",
+      "prompt": "向模拟摊主询问刚才加选的食材，可以问是否新鲜，也可以问是否成熟。",
+      "requiresWordIds": ["word-tomato", "word-grape", "word-fresh", "word-ripe"],
+      "speaker": "模拟摊主林",
+      "cases": [
+        {
+          "when": {
+            "produce": "tomatoes"
+          },
+          "prompt": "你加选的是西红柿。按自己的需求问它们是否新鲜，或是否已经成熟；两种问法都合理，本页没有提供这批食材的质量答复。",
+          "line": "What would you like to ask about these tomatoes?",
+          "lineTranslation": "你想询问这些西红柿什么？",
+          "options": [
+            {
+              "id": "market-ask-tomatoes-fresh",
+              "english": "Are these tomatoes fresh?",
+              "translation": "这些西红柿新鲜吗？",
+              "wordIds": ["word-tomato", "word-fresh"],
+              "acceptable": true,
+              "feedback": "你询问了这些西红柿是否新鲜。回顾保留这次询问，质量状态要等摊主明确回答。",
+              "accepted": [
+                "Are the tomatoes fresh?",
+                "Could you tell me if these tomatoes are fresh?",
+                "Are these tomatoes still fresh?"
+              ]
+            },
+            {
+              "id": "market-ask-tomatoes-ripe",
+              "english": "Are these tomatoes ripe?",
+              "translation": "这些西红柿成熟了吗？",
+              "wordIds": ["word-tomato", "word-ripe"],
+              "acceptable": true,
+              "feedback": "你询问了这些西红柿是否成熟。回顾保留这次询问，质量状态要等摊主明确回答。",
+              "accepted": [
+                "Are the tomatoes ripe?",
+                "Could you tell me if these tomatoes are ripe?",
+                "Are these tomatoes ripe yet?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes"
+          },
+          "prompt": "你加选的是葡萄。按自己的需求问它们是否新鲜，或是否已经成熟；两种问法都合理，本页没有提供这批食材的质量答复。",
+          "line": "What would you like to ask about these grapes?",
+          "lineTranslation": "你想询问这些葡萄什么？",
+          "options": [
+            {
+              "id": "market-ask-grapes-fresh",
+              "english": "Are these grapes fresh?",
+              "translation": "这些葡萄新鲜吗？",
+              "wordIds": ["word-grape", "word-fresh"],
+              "acceptable": true,
+              "feedback": "你询问了这些葡萄是否新鲜。回顾保留这次询问，质量状态要等摊主明确回答。",
+              "accepted": [
+                "Are the grapes fresh?",
+                "Could you tell me if these grapes are fresh?",
+                "Are these grapes still fresh?"
+              ]
+            },
+            {
+              "id": "market-ask-grapes-ripe",
+              "english": "Are these grapes ripe?",
+              "translation": "这些葡萄成熟了吗？",
+              "wordIds": ["word-grape", "word-ripe"],
+              "acceptable": true,
+              "feedback": "你询问了这些葡萄是否成熟。回顾保留这次询问，质量状态要等摊主明确回答。",
+              "accepted": [
+                "Are the grapes ripe?",
+                "Could you tell me if these grapes are ripe?",
+                "Are these grapes ripe yet?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-express-bag",
+      "kind": "express",
+      "title": "请求一个袋子带走",
+      "prompt": "你已经说明食材与份量。现在向模拟摊主请求一个袋子，方便把为明天准备的食材带走。",
+      "requiresWordIds": ["word-bag", "word-have", "word-please"],
+      "line": "What else would you like to ask for?",
+      "lineTranslation": "你还想请求什么？",
+      "speaker": "模拟摊主林",
+      "options": [
+        {
+          "id": "market-request-bag",
+          "english": "Can I have a bag, please?",
+          "translation": "可以请你给我一个袋子吗？",
+          "wordIds": ["word-bag", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "你提出了袋子的请求。接着回顾这次实际选择的食材与份量。",
+          "accepted": ["Could I have a bag, please?", "I'd like a bag, please.", "A bag, please."]
+        }
+      ]
+    },
+    {
+      "id": "unit-market-produce-review",
+      "kind": "review",
+      "title": "回顾明天要用的食材请求",
+      "prompt": "回顾固定清单、实际加选食材和份量，以及你提出的新鲜或成熟问题。",
+      "requiresWordIds": ["word-tomato", "word-grape", "word-half", "word-kilo", "word-one"],
+      "speaker": "模拟摊主林",
+      "cases": [
+        {
+          "when": {
+            "produce": "tomatoes",
+            "quantity": "half"
+          },
+          "prompt": "本次先说明固定清单：土豆、胡萝卜、洋葱；随后加选半公斤西红柿。你还提出了新鲜或成熟的质量问题，本情境没有给出实际质量答复，所以回顾只保留询问。选你接下来想怎样练。",
+          "line": "Your choice: half a kilo of tomatoes.",
+          "lineTranslation": "你的加选：半公斤西红柿。",
+          "options": [
+            {
+              "id": "market-review-transfer-half-tomatoes",
+              "english": "想换一种食材或份量再试",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换食材或份量再试。"
+            },
+            {
+              "id": "market-review-revisit-half-tomatoes",
+              "english": "想先回看份量和质量问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看份量与新鲜、成熟的问句。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "tomatoes",
+            "quantity": "one"
+          },
+          "prompt": "本次先说明固定清单：土豆、胡萝卜、洋葱；随后加选一公斤西红柿。你还提出了新鲜或成熟的质量问题，本情境没有给出实际质量答复，所以回顾只保留询问。选你接下来想怎样练。",
+          "line": "Your choice: one kilo of tomatoes.",
+          "lineTranslation": "你的加选：一公斤西红柿。",
+          "options": [
+            {
+              "id": "market-review-transfer-one-tomatoes",
+              "english": "想换一种食材或份量再试",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换食材或份量再试。"
+            },
+            {
+              "id": "market-review-revisit-one-tomatoes",
+              "english": "想先回看份量和质量问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看份量与新鲜、成熟的问句。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "quantity": "half"
+          },
+          "prompt": "本次先说明固定清单：土豆、胡萝卜、洋葱；随后加选半公斤葡萄。你还提出了新鲜或成熟的质量问题，本情境没有给出实际质量答复，所以回顾只保留询问。选你接下来想怎样练。",
+          "line": "Your choice: half a kilo of grapes.",
+          "lineTranslation": "你的加选：半公斤葡萄。",
+          "options": [
+            {
+              "id": "market-review-transfer-half-grapes",
+              "english": "想换一种食材或份量再试",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换食材或份量再试。"
+            },
+            {
+              "id": "market-review-revisit-half-grapes",
+              "english": "想先回看份量和质量问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看份量与新鲜、成熟的问句。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "produce": "grapes",
+            "quantity": "one"
+          },
+          "prompt": "本次先说明固定清单：土豆、胡萝卜、洋葱；随后加选一公斤葡萄。你还提出了新鲜或成熟的质量问题，本情境没有给出实际质量答复，所以回顾只保留询问。选你接下来想怎样练。",
+          "line": "Your choice: one kilo of grapes.",
+          "lineTranslation": "你的加选：一公斤葡萄。",
+          "options": [
+            {
+              "id": "market-review-transfer-one-grapes",
+              "english": "想换一种食材或份量再试",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换食材或份量再试。"
+            },
+            {
+              "id": "market-review-revisit-one-grapes",
+              "english": "想先回看份量和质量问句",
+              "translation": "这是你自己的下一步选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看份量与新鲜、成熟的问句。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "为明天用餐买食材，选蔬菜或水果和半公斤或一公斤。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 18,
+    "theme": "food"
+  }
+}

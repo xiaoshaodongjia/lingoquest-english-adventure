@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-shopping-fit",
+  "type": "teaching",
+  "title": "选中码衬衫的颜色，再试一试",
+  "description": "在模拟商店选一件中码衬衫，从红、蓝、绿、黑、白五种颜色中挑一种，再请求试穿。本次试穿资料明确给定：你选的衬衫合身；本课只练选择和试穿，还没有付款。",
+  "contextDefaults": {
+    "color": null
+  },
+  "words": [
+    {
+      "id": "word-size",
+      "english": "size",
+      "translation": "尺码；尺寸",
+      "example": "What size would you like?",
+      "exampleTranslation": "你想要什么尺码？"
+    },
+    {
+      "id": "word-medium",
+      "english": "medium",
+      "translation": "中等的；中码的",
+      "example": "I'd like a medium shirt, please.",
+      "exampleTranslation": "我想要一件中码衬衫，谢谢。"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "This shirt is small.",
+      "exampleTranslation": "这件衬衫是小码的。"
+    },
+    {
+      "id": "word-large",
+      "english": "large",
+      "translation": "大的；大码的",
+      "example": "This shirt is large.",
+      "exampleTranslation": "这件衬衫是大码的。"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "This is a shirt.",
+      "exampleTranslation": "这是一件衬衫。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have a medium shirt, please?",
+      "exampleTranslation": "可以请你给我一件中码衬衫吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like a medium shirt, please.",
+      "exampleTranslation": "我想要一件中码衬衫，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A medium shirt, please.",
+      "exampleTranslation": "请给我一件中码衬衫。"
+    },
+    {
+      "id": "word-color",
+      "english": "color",
+      "translation": "颜色",
+      "example": "What color would you like?",
+      "exampleTranslation": "你想要什么颜色？"
+    },
+    {
+      "id": "word-red",
+      "english": "red",
+      "translation": "红色；红色的",
+      "example": "The red shirt, please. I'd like the red shirt, please. Could I have the red shirt, please? Can I have the shirt in red, please?",
+      "exampleTranslation": "请给我那件红色衬衫。 我想要那件红色衬衫，谢谢。 可以给我那件红色衬衫吗？ 可以给我那件红色的衬衫吗？"
+    },
+    {
+      "id": "word-blue",
+      "english": "blue",
+      "translation": "蓝色；蓝色的",
+      "example": "The blue shirt, please. I'd like the blue shirt, please. Could I have the blue shirt, please? Can I have the shirt in blue, please?",
+      "exampleTranslation": "请给我那件蓝色衬衫。 我想要那件蓝色衬衫，谢谢。 可以给我那件蓝色衬衫吗？ 可以给我那件蓝色的衬衫吗？"
+    },
+    {
+      "id": "word-green",
+      "english": "green",
+      "translation": "绿色；绿色的",
+      "example": "The green shirt, please. I'd like the green shirt, please. Could I have the green shirt, please? Can I have the shirt in green, please?",
+      "exampleTranslation": "请给我那件绿色衬衫。 我想要那件绿色衬衫，谢谢。 可以给我那件绿色衬衫吗？ 可以给我那件绿色的衬衫吗？"
+    },
+    {
+      "id": "word-black",
+      "english": "black",
+      "translation": "黑色；黑色的",
+      "example": "The black shirt, please. I'd like the black shirt, please. Could I have the black shirt, please? Can I have the shirt in black, please?",
+      "exampleTranslation": "请给我那件黑色衬衫。 我想要那件黑色衬衫，谢谢。 可以给我那件黑色衬衫吗？ 可以给我那件黑色的衬衫吗？"
+    },
+    {
+      "id": "word-white",
+      "english": "white",
+      "translation": "白色；白色的",
+      "example": "The white shirt, please. I'd like the white shirt, please. Could I have the white shirt, please? Can I have the shirt in white, please?",
+      "exampleTranslation": "请给我那件白色衬衫。 我想要那件白色衬衫，谢谢。 可以给我那件白色衬衫吗？ 可以给我那件白色的衬衫吗？"
+    },
+    {
+      "id": "word-try",
+      "english": "try",
+      "translation": "尝试；try on 表示试穿",
+      "example": "Can I try this shirt on, please? Could I try this shirt on, please? I'd like to try this shirt on, please. May I try this shirt on, please?",
+      "exampleTranslation": "我可以试穿这件衬衫吗？ 可以让我试穿这件衬衫吗？ 我想试穿这件衬衫，谢谢。 我可以试穿这件衬衫吗？"
+    },
+    {
+      "id": "word-fit",
+      "english": "fit",
+      "translation": "合身；适合",
+      "example": "This shirt fits me.",
+      "exampleTranslation": "这件衬衫适合我的尺码，很合身。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-shopping-fit-size",
+      "title": "中码衬衫与尺码问题",
+      "wordIds": [
+        "word-size",
+        "word-medium",
+        "word-small",
+        "word-large",
+        "word-shirt",
+        "word-have",
+        "word-like",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-shopping-fit-colors",
+      "title": "颜色问题与五种颜色",
+      "wordIds": ["word-color", "word-red", "word-blue", "word-green", "word-black", "word-white"]
+    },
+    {
+      "id": "group-shopping-fit-fitting",
+      "title": "请求试穿和说合身",
+      "wordIds": ["word-try", "word-fit"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "color",
+      "title": "本次试穿的中码衬衫颜色",
+      "values": {
+        "red": "红色",
+        "blue": "蓝色",
+        "green": "绿色",
+        "black": "黑色",
+        "white": "白色"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-shopping-fit-teach-size",
+      "kind": "teach",
+      "title": "先看尺码和中码衬衫的完整句子",
+      "prompt": "模拟货架有小码、中码和大码衬衫。你本次需要中码。先看 size、medium 与 small、large 的区别，以及请求中码衬衫的完整句子。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-fit-size"
+    },
+    {
+      "id": "unit-shopping-fit-recognize-size",
+      "kind": "recognize",
+      "title": "认出询问尺码的词",
+      "prompt": "店员在问你想要的尺码。选出表示“尺码”的词。",
+      "requiresWordIds": ["word-size", "word-shirt", "word-medium"],
+      "speaker": "店员",
+      "line": "What size would you like?",
+      "lineTranslation": "你想要什么尺码？",
+      "options": [
+        {
+          "id": "fit-recognize-size",
+          "english": "size",
+          "translation": "尺码",
+          "wordIds": ["word-size"],
+          "acceptable": true,
+          "feedback": "size 在这里是衣服尺码。"
+        },
+        {
+          "id": "fit-size-shirt",
+          "english": "shirt",
+          "translation": "衬衫",
+          "wordIds": ["word-shirt"],
+          "acceptable": false,
+          "feedback": "shirt 是衬衫，不是尺码。"
+        },
+        {
+          "id": "fit-size-medium",
+          "english": "medium",
+          "translation": "中码的",
+          "wordIds": ["word-medium"],
+          "acceptable": false,
+          "feedback": "medium 是一种尺码；题目要找的是表示尺码的 size。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-recognize-medium",
+      "kind": "recognize",
+      "title": "找到本次需要的中码",
+      "prompt": "模拟购物清单规定这次要中码。听店员介绍，选出中码对应的词。",
+      "requiresWordIds": ["word-medium", "word-small", "word-large", "word-shirt"],
+      "speaker": "店员",
+      "line": "This shirt is a medium.",
+      "lineTranslation": "这件衬衫是中码的。",
+      "options": [
+        {
+          "id": "fit-recognize-medium",
+          "english": "medium",
+          "translation": "中码的",
+          "wordIds": ["word-medium"],
+          "acceptable": true,
+          "feedback": "medium 是本次需要的中码。"
+        },
+        {
+          "id": "fit-medium-small",
+          "english": "small",
+          "translation": "小码的",
+          "wordIds": ["word-small"],
+          "acceptable": false,
+          "feedback": "small 是小码，本次清单要中码。"
+        },
+        {
+          "id": "fit-medium-large",
+          "english": "large",
+          "translation": "大码的",
+          "wordIds": ["word-large"],
+          "acceptable": false,
+          "feedback": "large 是大码，本次清单要中码。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-order-size",
+      "kind": "order",
+      "title": "拼出请求中码衬衫的整句",
+      "prompt": "用三个完整词块拼出“我想要一件中码衬衫，谢谢”。此时先确定尺码，下一步再挑颜色。",
+      "requiresWordIds": ["word-like", "word-medium", "word-shirt", "word-please"],
+      "tokens": ["I'd like", "a medium shirt", "please"],
+      "options": [
+        {
+          "id": "fit-order-medium",
+          "english": "I'd like a medium shirt, please.",
+          "translation": "我想要一件中码衬衫，谢谢。",
+          "wordIds": ["word-like", "word-medium", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你提出了中码衬衫的请求，还未选择颜色。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-teach-colors",
+      "kind": "teach",
+      "title": "再看颜色与五种可选衬衫",
+      "prompt": "本次模拟商店的中码衬衫有红、蓝、绿、黑、白五种颜色，五种都可选。color 是颜色；先看各颜色卡上的完整请求，再挑一种。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-fit-colors"
+    },
+    {
+      "id": "unit-shopping-fit-recognize-color",
+      "kind": "recognize",
+      "title": "认出店员问的是颜色",
+      "prompt": "店员已知道你要中码，现在询问颜色。选出表示“颜色”的词。",
+      "requiresWordIds": ["word-color", "word-size", "word-shirt"],
+      "speaker": "店员",
+      "line": "What color would you like?",
+      "lineTranslation": "你想要什么颜色？",
+      "options": [
+        {
+          "id": "fit-recognize-color",
+          "english": "color",
+          "translation": "颜色",
+          "wordIds": ["word-color"],
+          "acceptable": true,
+          "feedback": "color 是颜色，下一页可选你喜欢的一种。"
+        },
+        {
+          "id": "fit-color-size",
+          "english": "size",
+          "translation": "尺码",
+          "wordIds": ["word-size"],
+          "acceptable": false,
+          "feedback": "size 是尺码，本次中码已经给定。"
+        },
+        {
+          "id": "fit-color-shirt",
+          "english": "shirt",
+          "translation": "衬衫",
+          "wordIds": ["word-shirt"],
+          "acceptable": false,
+          "feedback": "shirt 是衬衫，不是颜色。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-choose-color",
+      "kind": "choice",
+      "title": "这次想试哪种颜色的中码衬衫",
+      "prompt": "从本次货架五种颜色中选一种。后面的表达和回顾会沿用你的实际选择。",
+      "requiresWordIds": [
+        "word-shirt",
+        "word-please",
+        "word-red",
+        "word-blue",
+        "word-green",
+        "word-black",
+        "word-white"
+      ],
+      "speaker": "店员",
+      "line": "We have red, blue, green, black and white shirts in medium.",
+      "lineTranslation": "我们的中码衬衫有红、蓝、绿、黑、白五种颜色。",
+      "options": [
+        {
+          "id": "fit-choose-red",
+          "english": "The red shirt, please.",
+          "translation": "请给我那件红色衬衫。",
+          "wordIds": ["word-red", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你选了红色中码衬衫。下一页自己表达这个选择。",
+          "effects": {
+            "color": "red"
+          }
+        },
+        {
+          "id": "fit-choose-blue",
+          "english": "The blue shirt, please.",
+          "translation": "请给我那件蓝色衬衫。",
+          "wordIds": ["word-blue", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你选了蓝色中码衬衫。下一页自己表达这个选择。",
+          "effects": {
+            "color": "blue"
+          }
+        },
+        {
+          "id": "fit-choose-green",
+          "english": "The green shirt, please.",
+          "translation": "请给我那件绿色衬衫。",
+          "wordIds": ["word-green", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你选了绿色中码衬衫。下一页自己表达这个选择。",
+          "effects": {
+            "color": "green"
+          }
+        },
+        {
+          "id": "fit-choose-black",
+          "english": "The black shirt, please.",
+          "translation": "请给我那件黑色衬衫。",
+          "wordIds": ["word-black", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你选了黑色中码衬衫。下一页自己表达这个选择。",
+          "effects": {
+            "color": "black"
+          }
+        },
+        {
+          "id": "fit-choose-white",
+          "english": "The white shirt, please.",
+          "translation": "请给我那件白色衬衫。",
+          "wordIds": ["word-white", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "你选了白色中码衬衫。下一页自己表达这个选择。",
+          "effects": {
+            "color": "white"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-express-color",
+      "kind": "express",
+      "title": "自己说清刚才选的颜色",
+      "prompt": "按刚才实际选择向店员请求那件中码衬衫。本页重点表达颜色；中码已在前面的尺码请求里说明。",
+      "requiresWordIds": [
+        "word-shirt",
+        "word-have",
+        "word-like",
+        "word-please",
+        "word-red",
+        "word-blue",
+        "word-green",
+        "word-black",
+        "word-white"
+      ],
+      "speaker": "店员",
+      "cases": [
+        {
+          "when": {
+            "color": "red"
+          },
+          "prompt": "你选了红色中码衬衫。现在自己向店员请求那件红色衬衫。",
+          "line": "Which shirt would you like?",
+          "lineTranslation": "你想要哪件衬衫？",
+          "options": [
+            {
+              "id": "fit-express-red",
+              "english": "I'd like the red shirt, please.",
+              "translation": "我想要那件红色衬衫，谢谢。",
+              "wordIds": ["word-red", "word-shirt", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求了刚才所选的红色中码衬衫。下一步再提出试穿请求。",
+              "accepted": [
+                "Could I have the red shirt, please?",
+                "Can I have the shirt in red, please?",
+                "The red shirt, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "blue"
+          },
+          "prompt": "你选了蓝色中码衬衫。现在自己向店员请求那件蓝色衬衫。",
+          "line": "Which shirt would you like?",
+          "lineTranslation": "你想要哪件衬衫？",
+          "options": [
+            {
+              "id": "fit-express-blue",
+              "english": "I'd like the blue shirt, please.",
+              "translation": "我想要那件蓝色衬衫，谢谢。",
+              "wordIds": ["word-blue", "word-shirt", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求了刚才所选的蓝色中码衬衫。下一步再提出试穿请求。",
+              "accepted": [
+                "Could I have the blue shirt, please?",
+                "Can I have the shirt in blue, please?",
+                "The blue shirt, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "green"
+          },
+          "prompt": "你选了绿色中码衬衫。现在自己向店员请求那件绿色衬衫。",
+          "line": "Which shirt would you like?",
+          "lineTranslation": "你想要哪件衬衫？",
+          "options": [
+            {
+              "id": "fit-express-green",
+              "english": "I'd like the green shirt, please.",
+              "translation": "我想要那件绿色衬衫，谢谢。",
+              "wordIds": ["word-green", "word-shirt", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求了刚才所选的绿色中码衬衫。下一步再提出试穿请求。",
+              "accepted": [
+                "Could I have the green shirt, please?",
+                "Can I have the shirt in green, please?",
+                "The green shirt, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "black"
+          },
+          "prompt": "你选了黑色中码衬衫。现在自己向店员请求那件黑色衬衫。",
+          "line": "Which shirt would you like?",
+          "lineTranslation": "你想要哪件衬衫？",
+          "options": [
+            {
+              "id": "fit-express-black",
+              "english": "I'd like the black shirt, please.",
+              "translation": "我想要那件黑色衬衫，谢谢。",
+              "wordIds": ["word-black", "word-shirt", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求了刚才所选的黑色中码衬衫。下一步再提出试穿请求。",
+              "accepted": [
+                "Could I have the black shirt, please?",
+                "Can I have the shirt in black, please?",
+                "The black shirt, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "white"
+          },
+          "prompt": "你选了白色中码衬衫。现在自己向店员请求那件白色衬衫。",
+          "line": "Which shirt would you like?",
+          "lineTranslation": "你想要哪件衬衫？",
+          "options": [
+            {
+              "id": "fit-express-white",
+              "english": "I'd like the white shirt, please.",
+              "translation": "我想要那件白色衬衫，谢谢。",
+              "wordIds": ["word-white", "word-shirt", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求了刚才所选的白色中码衬衫。下一步再提出试穿请求。",
+              "accepted": [
+                "Could I have the white shirt, please?",
+                "Can I have the shirt in white, please?",
+                "The white shirt, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-teach-fitting",
+      "kind": "teach",
+      "title": "最后看试穿和合身的说法",
+      "prompt": "try on 表示试穿；fit 表示合身。本次模拟资料规定：店员允许试穿后，你会试穿刚才选的中码衬衫，而且它合身。先看完整句子，再请求试穿。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-fit-fitting"
+    },
+    {
+      "id": "unit-shopping-fit-express-try",
+      "kind": "express",
+      "title": "自己请求试穿所选衬衫",
+      "prompt": "店员已经拿来刚才所选颜色的中码衬衫。现在礼貌地请求试穿；提出请求后，反馈会给出本次明确模拟回复。",
+      "requiresWordIds": ["word-try", "word-shirt", "word-like", "word-please"],
+      "speaker": "店员",
+      "line": "Here is the medium shirt in your chosen color. Would you like to try it on?",
+      "lineTranslation": "这是你所选颜色的中码衬衫。你想试穿吗？",
+      "options": [
+        {
+          "id": "fit-express-try",
+          "english": "Can I try this shirt on, please?",
+          "translation": "我可以试穿这件衬衫吗？",
+          "wordIds": ["word-try", "word-shirt", "word-please"],
+          "acceptable": true,
+          "feedback": "店员明确模拟回复：“Yes. You can try it on here.”——可以，你可以在这里试穿。情境随后推进到你已试穿刚才所选的中码衬衫，本次资料给定它合身。",
+          "accepted": [
+            "Could I try this shirt on, please?",
+            "I'd like to try this shirt on, please.",
+            "May I try this shirt on, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-order-fit",
+      "kind": "order",
+      "title": "试穿后拼出合身的整句",
+      "prompt": "你已按刚才的模拟回复试穿了所选中码衬衫，本次资料明确给定它合身。拼出“这件衬衫很合身”。",
+      "requiresWordIds": ["word-shirt", "word-fit"],
+      "tokens": ["This shirt", "fits", "me"],
+      "options": [
+        {
+          "id": "fit-order-fits",
+          "english": "This shirt fits me.",
+          "translation": "这件衬衫适合我的尺码，很合身。",
+          "wordIds": ["word-shirt", "word-fit"],
+          "acceptable": true,
+          "feedback": "fits 是 fit 在 this shirt 后的形式。你说明了本次给定的合身结果。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-fit-review",
+      "kind": "review",
+      "title": "回顾本次尺码、颜色和试穿",
+      "prompt": "回顾你实际选的颜色、中码请求和店员明确允许后的试穿。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "color": "red"
+          },
+          "prompt": "你选择了红色中码衬衫，表达了颜色并请求试穿。店员明确允许后，你已模拟试穿，资料给定合身；你也拼出了合身的整句。本课还没有付款。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "fit-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "fit-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "blue"
+          },
+          "prompt": "你选择了蓝色中码衬衫，表达了颜色并请求试穿。店员明确允许后，你已模拟试穿，资料给定合身；你也拼出了合身的整句。本课还没有付款。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "fit-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "fit-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "green"
+          },
+          "prompt": "你选择了绿色中码衬衫，表达了颜色并请求试穿。店员明确允许后，你已模拟试穿，资料给定合身；你也拼出了合身的整句。本课还没有付款。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "fit-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "fit-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "black"
+          },
+          "prompt": "你选择了黑色中码衬衫，表达了颜色并请求试穿。店员明确允许后，你已模拟试穿，资料给定合身；你也拼出了合身的整句。本课还没有付款。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "fit-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "fit-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "color": "white"
+          },
+          "prompt": "你选择了白色中码衬衫，表达了颜色并请求试穿。店员明确允许后，你已模拟试穿，资料给定合身；你也拼出了合身的整句。本课还没有付款。选你愿意怎样继续练。",
+          "options": [
+            {
+              "id": "fit-review-revisit",
+              "english": "想先回看本课的词卡与完整句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想回看本课词句的意愿。"
+            },
+            {
+              "id": "fit-review-transfer",
+              "english": "想换一种选择再练一次",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种购物选择再练的意愿。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟商店选一件中码衬衫，从红、蓝、绿、黑、白五种颜色中挑一种，再请求试穿。本次试穿资料明确给定：你选的衬衫合身；本课只练选择和试穿，还没有付款。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 24,
+    "theme": "shopping"
+  }
+}

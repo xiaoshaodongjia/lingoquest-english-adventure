@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-buildings-and-homes",
+  "type": "teaching",
+  "title": "认公寓和房屋结构，再请求样例照片",
+  "description": "在虚构住宅示意图上分清公寓名称、屋顶、墙、天花板、楼梯、台阶、围栏和院子，再请求公寓或住宅的给定照片。",
+  "contextDefaults": { "home": null },
+  "words": [
+    {
+      "id": "word-apartment",
+      "english": "apartment",
+      "translation": "公寓",
+      "example": "An apartment is also called a flat. The apartment photo, please. Can I have a photo of the apartment, please? Could I have a photo of the apartment, please? I'd like a photo of the apartment, please. May I have a photo of the apartment, please?",
+      "exampleTranslation": "公寓也可以叫 flat。 请给我公寓照片。 可以请你给我一张公寓样例照片吗？ 可以请你给我一张公寓样例照片吗？ 可以请你给我一张公寓样例照片吗？ 可以请你给我一张公寓样例照片吗？"
+    },
+    {
+      "id": "word-flat",
+      "english": "flat",
+      "translation": "公寓（英式常用）",
+      "example": "An apartment is also called a flat.",
+      "exampleTranslation": "公寓也可以叫 flat。"
+    },
+    {
+      "id": "word-building",
+      "english": "building",
+      "translation": "建筑；大楼",
+      "example": "The building has a roof and walls.",
+      "exampleTranslation": "建筑有屋顶和墙。"
+    },
+    {
+      "id": "word-roof",
+      "english": "roof",
+      "translation": "屋顶",
+      "example": "The building has a roof and walls.",
+      "exampleTranslation": "建筑有屋顶和墙。"
+    },
+    {
+      "id": "word-wall",
+      "english": "wall",
+      "translation": "墙",
+      "example": "The building has a roof and walls.",
+      "exampleTranslation": "建筑有屋顶和墙。"
+    },
+    {
+      "id": "word-ceiling",
+      "english": "ceiling",
+      "translation": "天花板",
+      "example": "The ceiling is in the room, above the bed.",
+      "exampleTranslation": "天花板在房间里、床的上方。"
+    },
+    {
+      "id": "word-stairs",
+      "english": "stairs",
+      "translation": "楼梯（常用复数形式）",
+      "example": "The stairs have three steps, not two.",
+      "exampleTranslation": "这段楼梯有三级台阶，不是两级。"
+    },
+    {
+      "id": "word-step",
+      "english": "step",
+      "translation": "台阶；脚步",
+      "example": "The stairs have three steps, not two.",
+      "exampleTranslation": "这段楼梯有三级台阶，不是两级。"
+    },
+    {
+      "id": "word-fence",
+      "english": "fence",
+      "translation": "围栏",
+      "example": "The fence is around the yard.",
+      "exampleTranslation": "围栏围着院子。"
+    },
+    {
+      "id": "word-yard",
+      "english": "yard",
+      "translation": "院子",
+      "example": "The fence is around the yard.",
+      "exampleTranslation": "围栏围着院子。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "An apartment is also called a flat.",
+      "exampleTranslation": "公寓也可以叫 flat。"
+    },
+    {
+      "id": "word-also",
+      "english": "also",
+      "translation": "也；还",
+      "example": "An apartment is also called a flat.",
+      "exampleTranslation": "公寓也可以叫 flat。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The building has a roof and walls. The stairs have three steps, not two. Can I have a photo of the apartment, please? Can I have a photo of the house, please?",
+      "exampleTranslation": "建筑有屋顶和墙。 这段楼梯有三级台阶，不是两级。 可以请你给我一张公寓样例照片吗？ 可以请你给我一张住宅样例照片吗？"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The ceiling is in the room, above the bed.",
+      "exampleTranslation": "天花板在房间里、床的上方。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "The ceiling is in the room, above the bed.",
+      "exampleTranslation": "天花板在房间里、床的上方。"
+    },
+    {
+      "id": "word-above",
+      "english": "above",
+      "translation": "在……上方（通常不接触）",
+      "example": "The ceiling is in the room, above the bed.",
+      "exampleTranslation": "天花板在房间里、床的上方。"
+    },
+    {
+      "id": "word-bed",
+      "english": "bed",
+      "translation": "床",
+      "example": "The ceiling is in the room, above the bed.",
+      "exampleTranslation": "天花板在房间里、床的上方。"
+    },
+    {
+      "id": "word-three",
+      "english": "three",
+      "translation": "三",
+      "example": "The stairs have three steps, not two.",
+      "exampleTranslation": "这段楼梯有三级台阶，不是两级。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "The stairs have three steps, not two.",
+      "exampleTranslation": "这段楼梯有三级台阶，不是两级。"
+    },
+    {
+      "id": "word-around",
+      "english": "around",
+      "translation": "围绕；在……周围",
+      "example": "The fence is around the yard.",
+      "exampleTranslation": "围栏围着院子。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "The apartment photo, please. The house photo, please. Can I have a photo of the apartment, please? Can I have a photo of the house, please?",
+      "exampleTranslation": "请给我公寓照片。 请给我住宅照片。 可以请你给我一张公寓样例照片吗？ 可以请你给我一张住宅样例照片吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The apartment photo, please. The house photo, please. Can I have a photo of the apartment, please? Can I have a photo of the house, please?",
+      "exampleTranslation": "请给我公寓照片。 请给我住宅照片。 可以请你给我一张公寓样例照片吗？ 可以请你给我一张住宅样例照片吗？"
+    },
+    {
+      "id": "word-house",
+      "english": "house",
+      "translation": "房子；住宅",
+      "example": "The house photo, please. Can I have a photo of the house, please?",
+      "exampleTranslation": "请给我住宅照片。 可以请你给我一张住宅样例照片吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a photo of the apartment, please? Can I have a photo of the house, please? Could I have a photo of the house, please? I'd like a photo of the house, please. May I have a photo of the house, please?",
+      "exampleTranslation": "可以请你给我一张公寓样例照片吗？ 可以请你给我一张住宅样例照片吗？ 可以请你给我一张住宅样例照片吗？ 可以请你给我一张住宅样例照片吗？ 可以请你给我一张住宅样例照片吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-buildings-and-homes-1",
+      "title": "公寓与建筑外观",
+      "wordIds": [
+        "word-apartment",
+        "word-flat",
+        "word-building",
+        "word-roof",
+        "word-wall",
+        "word-ceiling",
+        "word-stairs",
+        "word-step"
+      ]
+    },
+    {
+      "id": "group-buildings-and-homes-2",
+      "title": "天花板、楼梯和台阶",
+      "wordIds": [
+        "word-fence",
+        "word-yard",
+        "word-a",
+        "word-also",
+        "word-have",
+        "word-in",
+        "word-room",
+        "word-above"
+      ]
+    },
+    {
+      "id": "group-buildings-and-homes-3",
+      "title": "院子围栏与完整照片请求",
+      "wordIds": [
+        "word-bed",
+        "word-three",
+        "word-two",
+        "word-around",
+        "word-photo",
+        "word-please",
+        "word-house",
+        "word-can"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "home",
+      "title": "本次请求并收到的模拟住宅照片",
+      "values": { "apartment": "公寓样例照片", "house": "住宅样例照片" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-buildings-and-homes-teach-1",
+      "kind": "teach",
+      "title": "公寓与建筑外观",
+      "prompt": "apartment / flat 在本课都指公寓；外观图的 roof / wall 与房间的 ceiling 分开。",
+      "requiresWordIds": [],
+      "groupId": "group-buildings-and-homes-1"
+    },
+    {
+      "id": "unit-buildings-and-homes-teach-2",
+      "kind": "teach",
+      "title": "天花板、楼梯和台阶",
+      "prompt": "stairs 是楼梯，three steps 是三阶台阶。两个数值只用于图卡，不需要测量。",
+      "requiresWordIds": [],
+      "groupId": "group-buildings-and-homes-2"
+    },
+    {
+      "id": "unit-buildings-and-homes-teach-3",
+      "kind": "teach",
+      "title": "院子围栏与完整照片请求",
+      "prompt": "先看完整照片请求。这里只请求给定虚构样例，不使用私人住宅资料。",
+      "requiresWordIds": [],
+      "groupId": "group-buildings-and-homes-3"
+    },
+    {
+      "id": "unit-buildings-and-homes-apartment-flat",
+      "kind": "recognize",
+      "title": "读公寓的两个常见名称",
+      "prompt": "同一公寓图标有 Apartment / Flat；flat 在这里是英式常用的公寓名词。",
+      "requiresWordIds": ["word-a", "word-apartment", "word-also", "word-flat", "word-yard"],
+      "speaker": "模拟资料卡",
+      "line": "An apartment is also called a flat.",
+      "lineTranslation": "公寓也可以叫 flat。",
+      "options": [
+        {
+          "id": "buildings-and-homes-apartment-flat-match",
+          "english": "An apartment is also called a flat.",
+          "translation": "公寓也可以叫 flat。",
+          "wordIds": ["word-a", "word-apartment", "word-also", "word-flat"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：公寓也可以叫 flat。"
+        },
+        {
+          "id": "buildings-and-homes-apartment-flat-other",
+          "english": "A flat is a yard.",
+          "translation": "公寓是一个院子。",
+          "wordIds": ["word-a", "word-flat", "word-yard"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“公寓也可以叫 flat。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-building-roof-wall",
+      "kind": "recognize",
+      "title": "读建筑的屋顶和墙",
+      "prompt": "建筑外观图给定屋顶和墙的标注，不与房间内部天花板混淆。",
+      "requiresWordIds": ["word-building", "word-have", "word-roof", "word-wall", "word-fence", "word-yard"],
+      "speaker": "模拟资料卡",
+      "line": "The building has a roof and walls.",
+      "lineTranslation": "建筑有屋顶和墙。",
+      "options": [
+        {
+          "id": "buildings-and-homes-building-roof-wall-match",
+          "english": "The building has a roof and walls.",
+          "translation": "建筑有屋顶和墙。",
+          "wordIds": ["word-building", "word-have", "word-roof", "word-wall"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：建筑有屋顶和墙。"
+        },
+        {
+          "id": "buildings-and-homes-building-roof-wall-other",
+          "english": "The building has a fence and a yard.",
+          "translation": "建筑有围栏和院子。",
+          "wordIds": ["word-building", "word-have", "word-fence", "word-yard"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“建筑有屋顶和墙。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-ceiling",
+      "kind": "recognize",
+      "title": "找到房间内部的天花板",
+      "prompt": "房间图的天花板在床上方；外面的屋顶另有标注。",
+      "requiresWordIds": ["word-ceiling", "word-in", "word-room", "word-above", "word-bed", "word-roof"],
+      "speaker": "模拟资料卡",
+      "line": "The ceiling is above the bed.",
+      "lineTranslation": "天花板在床上方。",
+      "options": [
+        {
+          "id": "buildings-and-homes-ceiling-match",
+          "english": "The ceiling is in the room, above the bed.",
+          "translation": "天花板在房间里、床的上方。",
+          "wordIds": ["word-ceiling", "word-in", "word-room", "word-above", "word-bed"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：天花板在房间里、床的上方。"
+        },
+        {
+          "id": "buildings-and-homes-ceiling-other",
+          "english": "The roof is above the bed.",
+          "translation": "屋顶在床上方。",
+          "wordIds": ["word-roof", "word-above", "word-bed"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“天花板在房间里、床的上方。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-stairs-step",
+      "kind": "recognize",
+      "title": "数给定的三阶楼梯",
+      "prompt": "示意图直接画出三阶。stairs 是楼梯的常用复数词形，step 在此是一阶台阶。",
+      "requiresWordIds": ["word-stairs", "word-have", "word-three", "word-step", "word-two"],
+      "speaker": "模拟资料卡",
+      "line": "The stairs have three steps.",
+      "lineTranslation": "这段楼梯有三级台阶。",
+      "options": [
+        {
+          "id": "buildings-and-homes-stairs-step-match",
+          "english": "The stairs have three steps, not two.",
+          "translation": "这段楼梯有三级台阶，不是两级。",
+          "wordIds": ["word-stairs", "word-have", "word-three", "word-step", "word-two"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这段楼梯有三级台阶，不是两级。"
+        },
+        {
+          "id": "buildings-and-homes-stairs-step-other",
+          "english": "The stairs have two steps.",
+          "translation": "这段楼梯有两级台阶。",
+          "wordIds": ["word-stairs", "word-have", "word-two", "word-step"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这段楼梯有三级台阶，不是两级。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-fence-yard",
+      "kind": "recognize",
+      "title": "读院子周围的围栏",
+      "prompt": "住宅外观图明确画出围栏围着院子。",
+      "requiresWordIds": ["word-fence", "word-around", "word-yard", "word-in", "word-apartment"],
+      "speaker": "模拟资料卡",
+      "line": "The fence is around the yard.",
+      "lineTranslation": "围栏围着院子。",
+      "options": [
+        {
+          "id": "buildings-and-homes-fence-yard-match",
+          "english": "The fence is around the yard.",
+          "translation": "围栏围着院子。",
+          "wordIds": ["word-fence", "word-around", "word-yard"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：围栏围着院子。"
+        },
+        {
+          "id": "buildings-and-homes-fence-yard-other",
+          "english": "The fence is in the apartment.",
+          "translation": "围栏在公寓里。",
+          "wordIds": ["word-fence", "word-in", "word-apartment"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“围栏围着院子。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-order-yard",
+      "kind": "order",
+      "title": "拼出围栏与院子的关系",
+      "prompt": "沿用住宅外观图的给定关系拼句。",
+      "requiresWordIds": ["word-fence", "word-around", "word-yard"],
+      "tokens": ["The fence", "is", "around the yard"],
+      "options": [
+        {
+          "id": "buildings-and-homes-order-yard-sentence",
+          "english": "The fence is around the yard.",
+          "translation": "围栏围着院子。",
+          "wordIds": ["word-fence", "word-around", "word-yard"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：围栏围着院子。"
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-choose-home",
+      "kind": "choice",
+      "title": "选本次想看的住宅样例",
+      "prompt": "模拟展示台提供公寓和住宅两张给定照片。选择一种，不涉及真实租房或住址。",
+      "requiresWordIds": ["word-apartment", "word-photo", "word-please", "word-house"],
+      "speaker": "模拟住宅展示员",
+      "line": "Would you like a photo of the apartment or the house?",
+      "lineTranslation": "你想要公寓照片还是住宅照片？",
+      "clarification": {
+        "english": "Does flat mean apartment here?",
+        "translation": "这里 flat 的意思是公寓吗？",
+        "reply": "Yes. Flat and apartment refer to the same home in this example.",
+        "replyTranslation": "是的，在这个样例中两个词指同一种公寓住宅。"
+      },
+      "options": [
+        {
+          "id": "buildings-and-homes-choose-home-apartment",
+          "english": "The apartment photo, please.",
+          "translation": "请给我公寓照片。",
+          "wordIds": ["word-apartment", "word-photo", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“公寓照片”，后续按这个真实选择表达。",
+          "effects": { "home": "apartment" }
+        },
+        {
+          "id": "buildings-and-homes-choose-home-house",
+          "english": "The house photo, please.",
+          "translation": "请给我住宅照片。",
+          "wordIds": ["word-house", "word-photo", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“住宅照片”，后续按这个真实选择表达。",
+          "effects": { "home": "house" }
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-express-photo",
+      "kind": "express",
+      "title": "请求实际所选的住宅照片",
+      "prompt": "请请求刚才选择的公开样例照片，随后读明确给图回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-photo",
+        "word-apartment",
+        "word-please",
+        "word-house"
+      ],
+      "speaker": "模拟住宅展示员",
+      "cases": [
+        {
+          "when": { "home": "apartment" },
+          "prompt": "你选择公寓样例。请请求该照片。",
+          "line": "Which sample photo would you like?",
+          "lineTranslation": "你想要哪张样例照片？",
+          "options": [
+            {
+              "id": "buildings-and-homes-express-photo-apartment",
+              "english": "Can I have a photo of the apartment, please?",
+              "translation": "可以请你给我一张公寓样例照片吗？",
+              "wordIds": ["word-can", "word-have", "word-photo", "word-apartment", "word-please"],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is a photo of the sample apartment.”——这是公寓的样例照片。现在确认给出的是虚构住宅资料，没有订房或签约。",
+              "accepted": [
+                "Could I have a photo of the apartment, please?",
+                "I'd like a photo of the apartment, please.",
+                "May I have a photo of the apartment, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "home": "house" },
+          "prompt": "你选择住宅样例。请请求该照片。",
+          "line": "Which sample photo would you like?",
+          "lineTranslation": "你想要哪张样例照片？",
+          "options": [
+            {
+              "id": "buildings-and-homes-express-photo-house",
+              "english": "Can I have a photo of the house, please?",
+              "translation": "可以请你给我一张住宅样例照片吗？",
+              "wordIds": ["word-can", "word-have", "word-photo", "word-house", "word-please"],
+              "acceptable": true,
+              "feedback": "展示员明确模拟回复：“Here is a photo of the sample house.”——这是住宅的样例照片。现在确认给出的是虚构住宅资料，没有订房或签约。",
+              "accepted": [
+                "Could I have a photo of the house, please?",
+                "I'd like a photo of the house, please.",
+                "May I have a photo of the house, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-buildings-and-homes-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "home": "apartment" },
+          "prompt": "你辨认了公寓名称与建筑、房间和院子的不同部位。本次实际请求公寓照片，展示员明确给出该样例资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "buildings-and-homes-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "buildings-and-homes-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "home": "house" },
+          "prompt": "你辨认了公寓名称与建筑、房间和院子的不同部位。本次实际请求住宅照片，展示员明确给出该样例资料。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "buildings-and-homes-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "buildings-and-homes-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构住宅示意图上分清公寓名称、屋顶、墙、天花板、楼梯、台阶、围栏和院子，再请求公寓或住宅的给定照片。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 128,
+    "theme": "home"
+  }
+}

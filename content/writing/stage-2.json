@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 2,
+  "tasks": [
+    {
+      "id": "writing-airtravel-1",
+      "title": "航班取消后询问补助",
+      "situation": "你的航班取消了，航空公司安排你等到第二天，你想询问餐食代金券。",
+      "sourceUnitId": "unit-scenario-airtravel-first",
+      "wordIds": ["word-voucher", "word-cancellation"],
+      "checks": [
+        { "id": "purpose", "label": "说明航班取消" },
+        { "id": "request", "label": "提出代金券请求" },
+        { "id": "detail", "label": "说明等待安排" }
+      ],
+      "examples": [
+        {
+          "english": "My flight has been cancelled. Can I get a meal voucher because of the cancellation?",
+          "translation": "我的航班取消了。因为这次取消，我能领取餐食代金券吗？"
+        },
+        {
+          "english": "Could you explain the cancellation and tell me whether a voucher is available?",
+          "translation": "你能说明取消的情况，并告诉我是否可以领取代金券吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-voucher", "english": "voucher", "translation": "代金券；凭证" },
+        { "id": "word-cancellation", "english": "cancellation", "translation": "取消" }
+      ],
+      "groupId": "course-group-scenario-airtravel-day",
+      "groupTitle": "航班变动与接续行程",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-airtravel-2",
+      "title": "听到广播后申请改订",
+      "situation": "广播通知了航班变动，你没有听清下一步，想确认如何重新预订。",
+      "sourceUnitId": "unit-scenario-airtravel-second",
+      "wordIds": ["word-rebook", "word-announcement"],
+      "checks": [
+        { "id": "purpose", "label": "交代广播背景" },
+        { "id": "request", "label": "询问改订方法" },
+        { "id": "detail", "label": "请求明确说明" }
+      ],
+      "examples": [
+        {
+          "english": "I heard the announcement. Could you help me rebook my flight?",
+          "translation": "我听到了广播。你能帮我重新预订航班吗？"
+        },
+        {
+          "english": "Could you repeat the announcement and tell me where I can rebook?",
+          "translation": "你能重复一下广播，并告诉我在哪里可以改订吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-rebook", "english": "rebook", "translation": "重新预订" },
+        { "id": "word-announcement", "english": "announcement", "translation": "公告；广播通知" }
+      ],
+      "groupId": "course-group-scenario-airtravel-day",
+      "groupTitle": "航班变动与接续行程",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-airtravel-3",
+      "title": "核对登机手续和安全带",
+      "situation": "你已经换到了另一个座位，想确认登机凭证是否仍有效，以及安全带如何系好。",
+      "sourceUnitId": "unit-scenario-airtravel-third",
+      "wordIds": ["word-valid", "word-seatbelt"],
+      "checks": [
+        { "id": "purpose", "label": "说明座位变动" },
+        { "id": "request", "label": "核对凭证有效性" },
+        { "id": "detail", "label": "询问安全带用法" }
+      ],
+      "examples": [
+        {
+          "english": "Is my boarding pass still valid for this seat, and could you help me with the seatbelt?",
+          "translation": "我的登机牌在这个座位上仍然有效吗？你能帮我系好安全带吗？"
+        },
+        {
+          "english": "Could you check that my ticket is valid and show me how to fasten the seatbelt?",
+          "translation": "你能核对我的机票是否有效，并示范如何系好安全带吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-valid", "english": "valid", "translation": "有效的" },
+        { "id": "word-seatbelt", "english": "seatbelt", "translation": "安全带" }
+      ],
+      "groupId": "course-group-scenario-airtravel-day",
+      "groupTitle": "航班变动与接续行程",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-shopping-1",
+      "title": "核对优惠券与订阅费用",
+      "situation": "你准备购买一项按月收费的服务，想确认优惠券能否使用以及优惠持续多久。",
+      "sourceUnitId": "unit-scenario-shopping-first",
+      "wordIds": ["word-coupon", "word-subscription"],
+      "checks": [
+        { "id": "purpose", "label": "说明订阅项目" },
+        { "id": "request", "label": "询问优惠券规则" },
+        { "id": "detail", "label": "核对费用安排" }
+      ],
+      "examples": [
+        {
+          "english": "Can I use this coupon for the subscription, and how long does the discount last?",
+          "translation": "我可以用这张优惠券订阅服务吗？优惠能持续多久？"
+        },
+        {
+          "english": "Could you check whether the coupon applies to my monthly subscription?",
+          "translation": "你能核对这张优惠券是否适用于我的月度订阅吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-coupon", "english": "coupon", "translation": "优惠券" },
+        { "id": "word-subscription", "english": "subscription", "translation": "订阅；定期服务" }
+      ],
+      "groupId": "course-group-scenario-shopping-day",
+      "groupTitle": "网上购物与售后",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-shopping-2",
+      "title": "向售后描述故障商品",
+      "situation": "刚收到的商品不能使用，你已准备好包装条码，需要询问退换方式。",
+      "sourceUnitId": "unit-scenario-shopping-second",
+      "wordIds": ["word-faulty", "word-barcode"],
+      "checks": [
+        { "id": "purpose", "label": "说明商品故障" },
+        { "id": "request", "label": "提供条码信息" },
+        { "id": "detail", "label": "询问售后办法" }
+      ],
+      "examples": [
+        {
+          "english": "This item is faulty. Here is the barcode. Could I exchange it?",
+          "translation": "这个商品有故障。这是条码。我可以换货吗？"
+        },
+        {
+          "english": "Could you use the barcode to find my order? The product is faulty.",
+          "translation": "你能用条码查找我的订单吗？这个产品有故障。"
+        }
+      ],
+      "words": [
+        { "id": "word-faulty", "english": "faulty", "translation": "有故障的" },
+        { "id": "word-barcode", "english": "barcode", "translation": "条形码" }
+      ],
+      "groupId": "course-group-scenario-shopping-day",
+      "groupTitle": "网上购物与售后",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-shopping-3",
+      "title": "向客服说明购物车问题",
+      "situation": "网店页面能打开，但你无法把商品加入购物车，需要请客服帮助。",
+      "sourceUnitId": "unit-scenario-shopping-third",
+      "wordIds": ["word-storefront", "word-cart"],
+      "checks": [
+        { "id": "purpose", "label": "说明购物页面" },
+        { "id": "request", "label": "描述购物车问题" },
+        { "id": "detail", "label": "请求技术帮助" }
+      ],
+      "examples": [
+        {
+          "english": "I can open the storefront, but I cannot add anything to the cart. Could you help?",
+          "translation": "我能打开网店页面，但无法把任何东西加入购物车。你能帮忙吗？"
+        },
+        {
+          "english": "Could you check the cart on your storefront? My order will not go through.",
+          "translation": "你能检查网店的购物车吗？我的订单提交不了。"
+        }
+      ],
+      "words": [
+        { "id": "word-storefront", "english": "storefront", "translation": "店面；网上店铺页面" },
+        { "id": "word-cart", "english": "cart", "translation": "购物车；手推车" }
+      ],
+      "groupId": "course-group-scenario-shopping-day",
+      "groupTitle": "网上购物与售后",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-banking-1",
+      "title": "询问取款与还款安排",
+      "situation": "你需要取出部分现金，同时想核对本月还款日期和金额。",
+      "sourceUnitId": "unit-scenario-banking-first",
+      "wordIds": ["word-withdraw", "word-repayment"],
+      "checks": [
+        { "id": "purpose", "label": "说明现金需求" },
+        { "id": "request", "label": "询问取款办法" },
+        { "id": "detail", "label": "核对还款安排" }
+      ],
+      "examples": [
+        {
+          "english": "I would like to withdraw some cash and check this month's repayment.",
+          "translation": "我想取一些现金，并核对这个月的还款。"
+        },
+        {
+          "english": "Could you tell me how much I can withdraw before my next repayment?",
+          "translation": "你能告诉我，在下次还款之前我可以取出多少钱吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-withdraw", "english": "withdraw", "translation": "取款；撤回" },
+        { "id": "word-repayment", "english": "repayment", "translation": "偿还；还款" }
+      ],
+      "groupId": "course-group-scenario-banking-day",
+      "groupTitle": "银行业务与账户安全",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-banking-2",
+      "title": "核对非接触式付款记录",
+      "situation": "你刷卡付款后看到一笔不熟悉的交易，需要请银行确认来源。",
+      "sourceUnitId": "unit-scenario-banking-second",
+      "wordIds": ["word-transaction", "word-contactless"],
+      "checks": [
+        { "id": "purpose", "label": "说明付款方式" },
+        { "id": "request", "label": "指出陌生交易" },
+        { "id": "detail", "label": "请求核对" }
+      ],
+      "examples": [
+        {
+          "english": "I used contactless payment, but I do not recognise this transaction. Could you check it?",
+          "translation": "我使用了非接触式付款，但不认识这笔交易。你能核对一下吗？"
+        },
+        {
+          "english": "Could you tell me which transaction came from my contactless card payment?",
+          "translation": "你能告诉我，哪笔交易来自我的非接触式刷卡付款吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-transaction", "english": "transaction", "translation": "交易；业务办理" },
+        { "id": "word-contactless", "english": "contactless", "translation": "非接触式的" }
+      ],
+      "groupId": "course-group-scenario-banking-day",
+      "groupTitle": "银行业务与账户安全",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-banking-3",
+      "title": "寻找取款机并确认贷款联系人",
+      "situation": "你来到银行网点，既想找取款机，也需要知道贷款事务应该联系谁。",
+      "sourceUnitId": "unit-scenario-banking-third",
+      "wordIds": ["word-lender", "word-cashpoint"],
+      "checks": [
+        { "id": "purpose", "label": "说明两项需求" },
+        { "id": "request", "label": "询问取款机位置" },
+        { "id": "detail", "label": "确认贷款联系人" }
+      ],
+      "examples": [
+        {
+          "english": "Where is the nearest cashpoint, and who should I contact at the lender?",
+          "translation": "最近的取款机在哪里？我应该联系贷款方的哪位工作人员？"
+        },
+        {
+          "english": "Could you direct me to a cashpoint and give me the lender's contact details?",
+          "translation": "你能告诉我取款机的位置，并给我贷款方的联系方式吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-lender", "english": "lender", "translation": "贷款人；出借方" },
+        { "id": "word-cashpoint", "english": "cashpoint", "translation": "自动取款机（英式）" }
+      ],
+      "groupId": "course-group-scenario-banking-day",
+      "groupTitle": "银行业务与账户安全",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-digital-1",
+      "title": "向同事确认网页刷新步骤",
+      "situation": "网页没有更新，你不确定应该刷新当前标签页还是打开新的页面。",
+      "sourceUnitId": "unit-scenario-digital-first",
+      "wordIds": ["word-refresh", "word-tab"],
+      "checks": [
+        { "id": "purpose", "label": "描述网页问题" },
+        { "id": "request", "label": "询问标签页操作" },
+        { "id": "detail", "label": "确认刷新步骤" }
+      ],
+      "examples": [
+        {
+          "english": "Should I refresh this tab, or open a new one?",
+          "translation": "我应该刷新这个标签页，还是打开一个新的？"
+        },
+        {
+          "english": "The page has not changed. Could you show me how to refresh the tab?",
+          "translation": "页面没有变化。你能示范如何刷新标签页吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-refresh", "english": "refresh", "translation": "刷新；使恢复精神" },
+        { "id": "word-tab", "english": "tab", "translation": "浏览器标签页；标签" }
+      ],
+      "groupId": "course-group-scenario-digital-day",
+      "groupTitle": "手机电脑与数字沟通",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-digital-2",
+      "title": "向技术支持发送错误截图",
+      "situation": "应用出现错误，你想先发截图给技术支持，再确认是否需要重启。",
+      "sourceUnitId": "unit-scenario-digital-second",
+      "wordIds": ["word-restart", "word-screenshot"],
+      "checks": [
+        { "id": "purpose", "label": "描述应用故障" },
+        { "id": "request", "label": "提供截图" },
+        { "id": "detail", "label": "询问是否重启" }
+      ],
+      "examples": [
+        {
+          "english": "I can send you a screenshot of the error. Should I restart the app?",
+          "translation": "我可以给你发送错误截图。我应该重启应用吗？"
+        },
+        {
+          "english": "Could you look at this screenshot before I restart the computer?",
+          "translation": "在我重启电脑之前，你能先看一下这张截图吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-restart", "english": "restart", "translation": "重新开始；重新启动" },
+        { "id": "word-screenshot", "english": "screenshot", "translation": "屏幕截图" }
+      ],
+      "groupId": "course-group-scenario-digital-day",
+      "groupTitle": "手机电脑与数字沟通",
+      "stageNumber": 2
+    },
+    {
+      "id": "writing-digital-3",
+      "title": "确认会议静音与文件备份",
+      "situation": "在线会议马上开始，你想确认麦克风已静音，并检查工作文件的备份。",
+      "sourceUnitId": "unit-scenario-digital-third",
+      "wordIds": ["word-mute", "word-backup"],
+      "checks": [
+        { "id": "purpose", "label": "说明会议准备" },
+        { "id": "request", "label": "核对静音状态" },
+        { "id": "detail", "label": "询问备份情况" }
+      ],
+      "examples": [
+        {
+          "english": "Could you check that I am on mute and that the file has a backup?",
+          "translation": "你能检查我是否已静音，以及文件是否有备份吗？"
+        },
+        {
+          "english": "I will mute my microphone. Could you help me make a backup first?",
+          "translation": "我会把麦克风静音。你能先帮我做一份备份吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-mute", "english": "mute", "translation": "静音；使无声" },
+        { "id": "word-backup", "english": "backup", "translation": "备份；备用支持" }
+      ],
+      "groupId": "course-group-scenario-digital-day",
+      "groupTitle": "手机电脑与数字沟通",
+      "stageNumber": 2
+    }
+  ]
+}

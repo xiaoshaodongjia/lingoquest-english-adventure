@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-relative-places",
+  "type": "teaching",
+  "title": "读模拟园区图，说相对位置和行走方向",
+  "description": "按固定园区图与游客桌读位置：上方、下方、下面、桥上、之间和后方；再选择绕湖或穿过花园的路线与会合点。",
+  "contextDefaults": { "route": null, "meet": null },
+  "words": [
+    {
+      "id": "word-above",
+      "english": "above",
+      "translation": "在……上方（通常不接触）",
+      "example": "The photo is above the map.",
+      "exampleTranslation": "照片在地图上方。图板上两者不接触。"
+    },
+    {
+      "id": "word-below",
+      "english": "below",
+      "translation": "在……下方",
+      "example": "The map is below the photo.",
+      "exampleTranslation": "地图在照片下方。"
+    },
+    {
+      "id": "word-under",
+      "english": "under",
+      "translation": "在……下面",
+      "example": "The bag is under the table.",
+      "exampleTranslation": "包在桌子下面。"
+    },
+    {
+      "id": "word-over",
+      "english": "over",
+      "translation": "在……上方；越过",
+      "example": "We will walk over the bridge.",
+      "exampleTranslation": "我们会走过桥。这里 over 表示从桥上越过去。"
+    },
+    {
+      "id": "word-between",
+      "english": "between",
+      "translation": "在……之间",
+      "example": "The bench is between the entrance and the lake. Meet me at the bench between the entrance and the lake. Let's meet at the bench between the entrance and the lake. Could you meet me at the bench between the entrance and the lake?",
+      "exampleTranslation": "长椅在入口和湖之间。两处位置已在本课图上给定。 在入口和湖之间的长椅和我会合。 我们在入口和湖之间的长椅会合吧。 入口和湖之间的长椅是我们的会合点。"
+    },
+    {
+      "id": "word-behind",
+      "english": "behind",
+      "translation": "在……后面",
+      "example": "The garden is behind the museum. Meet me in the garden behind the museum. Let's meet in the garden behind the museum. Could you meet me in the garden behind the museum?",
+      "exampleTranslation": "花园在博物馆后面。这是本课模拟图的位置。 在博物馆后面的花园和我会合。 我们在博物馆后面的花园会合吧。 博物馆后面的花园是我们的会合点。"
+    },
+    {
+      "id": "word-across",
+      "english": "across",
+      "translation": "横过；穿过（表面或开放区域）",
+      "example": "Walk across the road.",
+      "exampleTranslation": "横穿这条路。这里是本课标出的步行穿越处。"
+    },
+    {
+      "id": "word-through",
+      "english": "through",
+      "translation": "穿过（内部或通道）",
+      "example": "Walk through the entrance. We will walk through the garden. We'll take a walk through the garden. We are going to walk through the garden.",
+      "exampleTranslation": "穿过入口。through 表示经过入口通道。 我们会穿过花园走。 我们将穿过花园散步。 我们打算穿过花园走。"
+    },
+    {
+      "id": "word-around",
+      "english": "around",
+      "translation": "围绕；在……周围",
+      "example": "Walk around the lake. We will walk around the lake. We'll take a walk around the lake. We are going to walk around the lake.",
+      "exampleTranslation": "绕着湖走。 我们会绕湖走。 我们将绕湖散步。 我们打算绕湖走。"
+    },
+    {
+      "id": "word-along",
+      "english": "along",
+      "translation": "沿着",
+      "example": "Walk along the road.",
+      "exampleTranslation": "沿着这条路走。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "The photo is above the map. The map is below the photo.",
+      "exampleTranslation": "照片在地图上方。地图在照片下方。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The photo is above the map. The map is below the photo.",
+      "exampleTranslation": "照片在地图上方。地图在照片下方。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "The bag is under the table. We will walk over the bridge.",
+      "exampleTranslation": "包在桌下。我们会走过桥。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "The bag is under the table. We will walk over the bridge.",
+      "exampleTranslation": "包在桌下。我们会走过桥。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "The bag is under the table. We will walk over the bridge.",
+      "exampleTranslation": "包在桌下。我们会走过桥。"
+    },
+    {
+      "id": "word-bridge",
+      "english": "bridge",
+      "translation": "桥",
+      "example": "The bag is under the table. We will walk over the bridge.",
+      "exampleTranslation": "包在桌下。我们会走过桥。"
+    },
+    {
+      "id": "word-bench",
+      "english": "bench",
+      "translation": "长椅",
+      "example": "The bench is between the entrance and the lake. The garden is behind the museum.",
+      "exampleTranslation": "长椅在入口和湖之间。花园在博物馆后面。"
+    },
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The bench is between the entrance and the lake. The garden is behind the museum.",
+      "exampleTranslation": "长椅在入口和湖之间。花园在博物馆后面。"
+    },
+    {
+      "id": "word-lake",
+      "english": "lake",
+      "translation": "湖",
+      "example": "The bench is between the entrance and the lake. The garden is behind the museum.",
+      "exampleTranslation": "长椅在入口和湖之间。花园在博物馆后面。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The garden is behind the museum.",
+      "exampleTranslation": "花园在博物馆后面。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The garden is behind the museum.",
+      "exampleTranslation": "花园在博物馆后面。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "Walk across the road and through the entrance.",
+      "exampleTranslation": "横穿道路，再穿过入口。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "relative-places-group-set-1",
+      "title": "先读图板和游客桌位置",
+      "wordIds": [
+        "word-above",
+        "word-below",
+        "word-under",
+        "word-over",
+        "word-between",
+        "word-behind",
+        "word-across",
+        "word-through"
+      ]
+    },
+    {
+      "id": "relative-places-group-set-2",
+      "title": "读园区固定位置",
+      "wordIds": [
+        "word-around",
+        "word-along",
+        "word-photo",
+        "word-map",
+        "word-bag",
+        "word-table",
+        "word-walk",
+        "word-bridge"
+      ]
+    },
+    {
+      "id": "relative-places-group-set-3",
+      "title": "分清几种走法",
+      "wordIds": ["word-bench", "word-entrance", "word-lake", "word-garden", "word-museum", "word-road"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "route",
+      "title": "选本次步行方式",
+      "values": { "lake": "绕湖步行", "garden": "穿过花园" }
+    },
+    {
+      "key": "meet",
+      "title": "选要说的会合点",
+      "values": { "bench": "入口与湖之间的长椅", "garden": "博物馆后面的花园" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-relative-places-teach-set-1",
+      "kind": "teach",
+      "title": "先读图板和游客桌位置",
+      "prompt": "固定图示：照片在地图上方，地图在照片下方，包在桌下。above/below 说图板相对位置，under 说桌子下面。",
+      "requiresWordIds": [],
+      "groupId": "relative-places-group-set-1"
+    },
+    {
+      "id": "unit-relative-places-teach-set-2",
+      "kind": "teach",
+      "title": "读园区固定位置",
+      "prompt": "本课模拟园区图给定：长椅在入口和湖之间，花园在博物馆后方，步道从桥上通过。这些位置只用于本课。",
+      "requiresWordIds": [],
+      "groupId": "relative-places-group-set-2"
+    },
+    {
+      "id": "unit-relative-places-teach-set-3",
+      "kind": "teach",
+      "title": "分清几种走法",
+      "prompt": "across 是横穿路面，through 是穿过入口或花园内部，around 是绕湖，along 是沿路。这里都是给定步道上的计划或指引，不表示已经走完。",
+      "requiresWordIds": [],
+      "groupId": "relative-places-group-set-3"
+    },
+    {
+      "id": "unit-relative-places-recognize-above-below",
+      "kind": "recognize",
+      "title": "按图板选上方与下方",
+      "prompt": "照片在上，地图在下，两者不接触。",
+      "requiresWordIds": ["word-above", "word-below", "word-photo", "word-map"],
+      "speaker": "情境卡",
+      "line": "The photo is above the map. The map is below the photo.",
+      "lineTranslation": "照片在地图上方。地图在照片下方。",
+      "options": [
+        {
+          "id": "relative-places-recognize-above-below-right",
+          "english": "The photo is above the map. The map is below the photo.",
+          "translation": "照片在地图上方。地图在照片下方。",
+          "wordIds": ["word-above", "word-below", "word-photo", "word-map"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "relative-places-recognize-above-below-other",
+          "english": "The photo is below the map. The map is above the photo.",
+          "translation": "照片在地图下方。地图在照片上方。",
+          "wordIds": ["word-below", "word-above", "word-photo", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-recognize-under-over",
+      "kind": "recognize",
+      "title": "桌下的包与桥上的步道",
+      "prompt": "包放桌下，人物计划从桥上走过。",
+      "requiresWordIds": [
+        "word-under",
+        "word-over",
+        "word-bag",
+        "word-table",
+        "word-walk",
+        "word-bridge",
+        "word-behind",
+        "word-garden",
+        "word-museum"
+      ],
+      "speaker": "情境卡",
+      "line": "The bag is under the table. We will walk over the bridge.",
+      "lineTranslation": "包在桌下。我们会走过桥。",
+      "options": [
+        {
+          "id": "relative-places-recognize-under-over-right",
+          "english": "The bag is under the table. We will walk over the bridge.",
+          "translation": "包在桌下。我们会走过桥。",
+          "wordIds": ["word-under", "word-over", "word-bag", "word-table", "word-walk", "word-bridge"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "relative-places-recognize-under-over-other",
+          "english": "The garden is behind the museum.",
+          "translation": "花园在博物馆后面。",
+          "wordIds": ["word-behind", "word-garden", "word-museum"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-recognize-between-behind",
+      "kind": "recognize",
+      "title": "按园区图读相对位置",
+      "prompt": "长椅在入口和湖之间；花园在博物馆后面。",
+      "requiresWordIds": [
+        "word-between",
+        "word-behind",
+        "word-bench",
+        "word-entrance",
+        "word-lake",
+        "word-garden",
+        "word-museum"
+      ],
+      "speaker": "情境卡",
+      "line": "The bench is between the entrance and the lake. The garden is behind the museum.",
+      "lineTranslation": "长椅在入口和湖之间。花园在博物馆后面。",
+      "options": [
+        {
+          "id": "relative-places-recognize-between-behind-right",
+          "english": "The bench is between the entrance and the lake. The garden is behind the museum.",
+          "translation": "长椅在入口和湖之间。花园在博物馆后面。",
+          "wordIds": [
+            "word-between",
+            "word-behind",
+            "word-bench",
+            "word-entrance",
+            "word-lake",
+            "word-garden",
+            "word-museum"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "relative-places-recognize-between-behind-other",
+          "english": "The bench is behind the museum.",
+          "translation": "长椅在博物馆后面。",
+          "wordIds": ["word-behind", "word-bench", "word-museum"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-recognize-across-through",
+      "kind": "recognize",
+      "title": "路面与入口分别怎么通过",
+      "prompt": "本课指引先横穿标出的路面，再穿过入口通道。",
+      "requiresWordIds": [
+        "word-across",
+        "word-through",
+        "word-walk",
+        "word-road",
+        "word-entrance",
+        "word-along"
+      ],
+      "speaker": "情境卡",
+      "line": "Walk across the road and through the entrance.",
+      "lineTranslation": "横穿道路，再穿过入口。",
+      "options": [
+        {
+          "id": "relative-places-recognize-across-through-right",
+          "english": "Walk across the road and through the entrance.",
+          "translation": "横穿道路，再穿过入口。",
+          "wordIds": ["word-across", "word-through", "word-walk", "word-road", "word-entrance"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "relative-places-recognize-across-through-other",
+          "english": "Walk along the road.",
+          "translation": "沿着道路走。",
+          "wordIds": ["word-along", "word-walk", "word-road"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-recognize-around-along",
+      "kind": "recognize",
+      "title": "绕湖和沿路各怎么说",
+      "prompt": "路线卡给定绕湖，再沿路走。",
+      "requiresWordIds": [
+        "word-around",
+        "word-along",
+        "word-walk",
+        "word-lake",
+        "word-road",
+        "word-through",
+        "word-garden"
+      ],
+      "speaker": "情境卡",
+      "line": "Walk around the lake and along the road.",
+      "lineTranslation": "绕湖走，再沿路走。",
+      "options": [
+        {
+          "id": "relative-places-recognize-around-along-right",
+          "english": "Walk around the lake and along the road.",
+          "translation": "绕湖走，再沿路走。",
+          "wordIds": ["word-around", "word-along", "word-walk", "word-lake", "word-road"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "relative-places-recognize-around-along-other",
+          "english": "Walk through the garden.",
+          "translation": "穿过花园。",
+          "wordIds": ["word-through", "word-walk", "word-garden"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-order-location",
+      "kind": "order",
+      "title": "拼出花园的固定位置",
+      "prompt": "按前面的模拟图说花园在博物馆后方。",
+      "requiresWordIds": ["word-garden", "word-behind", "word-museum"],
+      "speaker": "你",
+      "tokens": ["The", "garden", "is", "behind", "the", "museum."],
+      "options": [
+        {
+          "id": "relative-places-order-location-right",
+          "english": "The garden is behind the museum.",
+          "translation": "花园在博物馆后面。",
+          "wordIds": ["word-garden", "word-behind", "word-museum"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-choose-route",
+      "kind": "choice",
+      "title": "选本次步行方式",
+      "prompt": "本课两段开放步道可选绕湖或穿过花园。",
+      "requiresWordIds": ["word-walk", "word-around", "word-lake", "word-through", "word-garden"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "relative-places-choose-route-lake",
+          "english": "We will walk around the lake.",
+          "translation": "我们会绕湖走。",
+          "wordIds": ["word-walk", "word-around", "word-lake"],
+          "acceptable": true,
+          "feedback": "你选择了绕湖步行，后面会沿用这个选择。",
+          "effects": { "route": "lake" }
+        },
+        {
+          "id": "relative-places-choose-route-garden",
+          "english": "We will walk through the garden.",
+          "translation": "我们会穿过花园。",
+          "wordIds": ["word-walk", "word-through", "word-garden"],
+          "acceptable": true,
+          "feedback": "你选择了穿过花园，后面会沿用这个选择。",
+          "effects": { "route": "garden" }
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-express-route",
+      "kind": "express",
+      "title": "说清所选步道",
+      "prompt": "用 around 或 through 保留你选的路线关系。",
+      "requiresWordIds": ["word-walk", "word-around", "word-lake", "word-through", "word-garden"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "route": "lake" },
+          "options": [
+            {
+              "id": "relative-places-route-lake",
+              "english": "We will walk around the lake.",
+              "translation": "我们会绕湖走。",
+              "wordIds": ["word-walk", "word-around", "word-lake"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will walk around the lake.",
+                "We'll take a walk around the lake.",
+                "We are going to walk around the lake."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "route": "garden" },
+          "options": [
+            {
+              "id": "relative-places-route-garden",
+              "english": "We will walk through the garden.",
+              "translation": "我们会穿过花园走。",
+              "wordIds": ["word-walk", "word-through", "word-garden"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will walk through the garden.",
+                "We'll take a walk through the garden.",
+                "We are going to walk through the garden."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-choose-meet",
+      "kind": "choice",
+      "title": "选要说的会合点",
+      "prompt": "长椅和花园的固定位置已经在图上给定，选一处告诉同伴。",
+      "requiresWordIds": [
+        "word-bench",
+        "word-between",
+        "word-entrance",
+        "word-lake",
+        "word-garden",
+        "word-behind",
+        "word-museum"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "relative-places-choose-meet-bench",
+          "english": "Meet me at the bench between the entrance and the lake.",
+          "translation": "在入口和湖之间的长椅和我会合。",
+          "wordIds": ["word-bench", "word-between", "word-entrance", "word-lake"],
+          "acceptable": true,
+          "feedback": "你选择了入口与湖之间的长椅，后面会沿用这个选择。",
+          "effects": { "meet": "bench" }
+        },
+        {
+          "id": "relative-places-choose-meet-garden",
+          "english": "Meet me in the garden behind the museum.",
+          "translation": "在博物馆后面的花园和我会合。",
+          "wordIds": ["word-garden", "word-behind", "word-museum"],
+          "acceptable": true,
+          "feedback": "你选择了博物馆后面的花园，后面会沿用这个选择。",
+          "effects": { "meet": "garden" }
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-express-meet",
+      "kind": "express",
+      "title": "把会合点说完整",
+      "prompt": "保留给定地点和相对位置，提出会合安排。",
+      "requiresWordIds": [
+        "word-bench",
+        "word-between",
+        "word-entrance",
+        "word-lake",
+        "word-garden",
+        "word-behind",
+        "word-museum"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "meet": "bench" },
+          "options": [
+            {
+              "id": "relative-places-meet-bench",
+              "english": "Meet me at the bench between the entrance and the lake.",
+              "translation": "在入口和湖之间的长椅和我会合。",
+              "wordIds": ["word-bench", "word-between", "word-entrance", "word-lake"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Meet me at the bench between the entrance and the lake.",
+                "Let's meet at the bench between the entrance and the lake.",
+                "Could you meet me at the bench between the entrance and the lake?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "meet": "garden" },
+          "options": [
+            {
+              "id": "relative-places-meet-garden",
+              "english": "Meet me in the garden behind the museum.",
+              "translation": "在博物馆后面的花园和我会合。",
+              "wordIds": ["word-garden", "word-behind", "word-museum"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Meet me in the garden behind the museum.",
+                "Let's meet in the garden behind the museum.",
+                "Could you meet me in the garden behind the museum?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-relative-places-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "route": "lake", "meet": "bench" },
+          "prompt": "这次你计划绕湖步行，并提出在入口和湖之间的长椅会合；没有把计划写成已走完。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "relative-places-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "relative-places-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "route": "lake", "meet": "garden" },
+          "prompt": "这次你计划绕湖步行，并提出在博物馆后面的花园会合；没有把计划写成已走完。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "relative-places-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "relative-places-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "route": "garden", "meet": "bench" },
+          "prompt": "这次你计划穿过花园，并提出在入口和湖之间的长椅会合；没有把计划写成已走完。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "relative-places-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "relative-places-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "route": "garden", "meet": "garden" },
+          "prompt": "这次你计划穿过花园，并提出在博物馆后面的花园会合；没有把计划写成已走完。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "relative-places-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "relative-places-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按固定园区图与游客桌读位置：上方、下方、下面、桥上、之间和后方；再选择绕湖或穿过花园的路线与会合点。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 45,
+    "theme": "communication"
+  }
+}

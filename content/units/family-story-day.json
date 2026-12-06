@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-family-story-day",
+  "type": "application",
+  "title": "综合：选孩子和祖辈，读Lin的姓或出生年份",
+  "description": "根据完整虚构家庭图选择Ben或Nia、祖母Yun或祖父Jun，再报告Lin的姓Zhao或出生年份1990。",
+  "contextDefaults": { "child": null, "grandparent": null, "detail": null },
+  "words": [
+    {
+      "id": "word-man",
+      "english": "man",
+      "translation": "成年男子；男人",
+      "example": "Lin is a man, and Mei is a woman. One man, two men.",
+      "exampleTranslation": "Lin是成年男子，Mei是成年女子。 一位成年男子，两位成年男子。"
+    },
+    {
+      "id": "word-woman",
+      "english": "woman",
+      "translation": "成年女子；女人",
+      "example": "Lin is a man, and Mei is a woman. One woman, two women.",
+      "exampleTranslation": "Lin是成年男子，Mei是成年女子。 一位成年女子，两位成年女子。"
+    },
+    {
+      "id": "word-boy",
+      "english": "boy",
+      "translation": "男孩",
+      "example": "Ben is a boy, and Nia is a girl. Ben is the boy on the card. Yun is his grandmother. Lin's surname is Zhao. The boy on the card is Ben. His grandmother is Yun. Lin's birth was in 1990. The boy on the card is Ben. His grandfather is Jun. Lin's birth was in 1990.",
+      "exampleTranslation": "Ben是男孩，Nia是女孩。 这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的姓Zhao。 这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的出生年份1990。 这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的出生年份1990。"
+    },
+    {
+      "id": "word-girl",
+      "english": "girl",
+      "translation": "女孩",
+      "example": "Ben is a boy, and Nia is a girl. Nia is the girl on the card. Yun is her grandmother. Lin's surname is Zhao. The girl on the card is Nia. Her grandmother is Yun. Zhao is Lin's surname. This card shows Nia, a girl. It shows Yun as her grandmother. Lin's surname is listed as Zhao. This card shows Nia, a girl. It shows Yun as her grandmother. Lin's card gives 1990 as his year of birth. The girl on the card is Nia. Her grandfather is Jun. Lin's birth was in 1990.",
+      "exampleTranslation": "Ben是男孩，Nia是女孩。 这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的姓Zhao。 这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的姓Zhao。 这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的姓Zhao。 这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的出生年份1990。 这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的出生年份1990。"
+    },
+    {
+      "id": "word-baby",
+      "english": "baby",
+      "translation": "婴儿",
+      "example": "Ori is a baby, and Ben is a kid.",
+      "exampleTranslation": "Ori是婴儿，Ben是小孩。"
+    },
+    {
+      "id": "word-kid",
+      "english": "kid",
+      "translation": "孩子；小孩",
+      "example": "Ori is a baby, and Ben is a kid. One kid, two kids.",
+      "exampleTranslation": "Ori是婴儿，Ben是小孩。 一个小孩，两个小孩。"
+    },
+    {
+      "id": "word-teenager",
+      "english": "teenager",
+      "translation": "青少年",
+      "example": "Ari is a teenager, and Tao is his parent.",
+      "exampleTranslation": "Ari是青少年，Tao是他的家长。"
+    },
+    {
+      "id": "word-parent",
+      "english": "parent",
+      "translation": "父亲或母亲；家长",
+      "example": "Ari is a teenager, and Tao is his parent.",
+      "exampleTranslation": "Ari是青少年，Tao是他的家长。"
+    },
+    {
+      "id": "word-relative",
+      "english": "relative",
+      "translation": "亲属",
+      "example": "Ari is my relative and my cousin.",
+      "exampleTranslation": "Ari是我的亲属，也是我的表哥。"
+    },
+    {
+      "id": "word-cousin",
+      "english": "cousin",
+      "translation": "堂兄弟姐妹；表兄弟姐妹",
+      "example": "Ari is my relative and my cousin.",
+      "exampleTranslation": "Ari是我的亲属，也是我的表哥。"
+    },
+    {
+      "id": "word-aunt",
+      "english": "aunt",
+      "translation": "姑母；姨母等",
+      "example": "Tao is my aunt, and Kai is my uncle.",
+      "exampleTranslation": "Tao是我的姑妈，Kai是我的舅舅。"
+    },
+    {
+      "id": "word-uncle",
+      "english": "uncle",
+      "translation": "叔父；舅父等",
+      "example": "Tao is my aunt, and Kai is my uncle.",
+      "exampleTranslation": "Tao是我的姑妈，Kai是我的舅舅。"
+    },
+    {
+      "id": "word-grandmother",
+      "english": "grandmother",
+      "translation": "祖母；外祖母",
+      "example": "Yun is my grandmother, and Jun is my grandfather. This card shows Ben, a boy. It shows Yun as his grandmother. Lin's surname is listed as Zhao. This card shows Ben, a boy. It shows Yun as his grandmother. Lin's card gives 1990 as his year of birth. The girl on the card is Nia. Her grandmother is Yun. Lin's birth was in 1990.",
+      "exampleTranslation": "Yun是我的祖母，Jun是我的祖父。 这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的姓Zhao。 这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的出生年份1990。 这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的出生年份1990。"
+    },
+    {
+      "id": "word-grandfather",
+      "english": "grandfather",
+      "translation": "祖父；外祖父",
+      "example": "Yun is my grandmother, and Jun is my grandfather. Ben is the boy on the card. Jun is his grandfather. Lin's surname is Zhao. This card shows Ben, a boy. It shows Jun as his grandfather. Lin's surname is listed as Zhao. This card shows Ben, a boy. It shows Jun as his grandfather. Lin's card gives 1990 as his year of birth. This card shows Nia, a girl. It shows Jun as her grandfather. Lin's surname is listed as Zhao. This card shows Nia, a girl. It shows Jun as her grandfather. Lin's card gives 1990 as his year of birth.",
+      "exampleTranslation": "Yun是我的祖母，Jun是我的祖父。 这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的姓Zhao。 这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的姓Zhao。 这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的出生年份1990。 这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的姓Zhao。 这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的出生年份1990。"
+    },
+    {
+      "id": "word-grandson",
+      "english": "grandson",
+      "translation": "孙子；外孙",
+      "example": "Ben is my grandson, and Nia is my granddaughter.",
+      "exampleTranslation": "Ben是我的孙子，Nia是我的孙女。"
+    },
+    {
+      "id": "word-granddaughter",
+      "english": "granddaughter",
+      "translation": "孙女；外孙女",
+      "example": "Ben is my grandson, and Nia is my granddaughter.",
+      "exampleTranslation": "Ben是我的孙子，Nia是我的孙女。"
+    },
+    {
+      "id": "word-generation",
+      "english": "generation",
+      "translation": "一代；世代",
+      "example": "The generation chart gives Ben's age as 8.",
+      "exampleTranslation": "分代图给出Ben的年龄是8岁。"
+    },
+    {
+      "id": "word-age",
+      "english": "age",
+      "translation": "年龄",
+      "example": "The generation chart gives Ben's age as 8.",
+      "exampleTranslation": "分代图给出Ben的年龄是8岁。"
+    },
+    {
+      "id": "word-young",
+      "english": "young",
+      "translation": "年轻的；年幼的",
+      "example": "Ben is young, and Yun is old on these cards.",
+      "exampleTranslation": "在这些卡上，Ben年幼，Yun年老。"
+    },
+    {
+      "id": "word-old",
+      "english": "old",
+      "translation": "年老的；旧的；years old 表示年龄",
+      "example": "Ben is young, and Yun is old on these cards.",
+      "exampleTranslation": "在这些卡上，Ben年幼，Yun年老。"
+    },
+    {
+      "id": "word-relationship",
+      "english": "relationship",
+      "translation": "关系",
+      "example": "Lin married Mei in 2016; their relationship is shown here.",
+      "exampleTranslation": "Lin与Mei在2016年结婚；这里显示他们的关系。"
+    },
+    {
+      "id": "word-marry",
+      "english": "marry",
+      "translation": "结婚；与……结婚",
+      "example": "Lin married Mei in 2016; their relationship is shown here. Marry becomes married in this past event.",
+      "exampleTranslation": "Lin与Mei在2016年结婚；这里显示他们的关系。 marry在这件过去事件中使用married形式。"
+    },
+    {
+      "id": "word-wedding",
+      "english": "wedding",
+      "translation": "婚礼",
+      "example": "The wedding was in 2016; Ben's birth was in 2018.",
+      "exampleTranslation": "婚礼在2016年；Ben在2018年出生。"
+    },
+    {
+      "id": "word-birth",
+      "english": "birth",
+      "translation": "出生（名词）",
+      "example": "The wedding was in 2016; Ben's birth was in 2018.",
+      "exampleTranslation": "婚礼在2016年；Ben在2018年出生。"
+    },
+    {
+      "id": "word-born",
+      "english": "born",
+      "translation": "出生的；be born 表示出生",
+      "example": "Lin was born in 1990, and his surname is Zhao. Lin was born in 1990. Ben is the boy on the card. Yun is his grandmother. Lin was born in 1990. Ben is the boy on the card. Jun is his grandfather. Lin was born in 1990. Nia is the girl on the card. Yun is her grandmother. Lin was born in 1990. Nia is the girl on the card. Jun is her grandfather. Lin was born in 1990.",
+      "exampleTranslation": "Lin在1990年出生，他的姓是Zhao。 Lin在1990年出生。 这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的出生年份1990。 这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的出生年份1990。 这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的出生年份1990。 这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的出生年份1990。"
+    },
+    {
+      "id": "word-dead",
+      "english": "dead",
+      "translation": "死的；枯死的；（电池）没电的",
+      "example": "The plant is dead; the exhibit is about life.",
+      "exampleTranslation": "植物枯死了；展板讲的是生命。"
+    },
+    {
+      "id": "word-life",
+      "english": "life",
+      "translation": "生命；生活",
+      "example": "The plant is dead; the exhibit is about life.",
+      "exampleTranslation": "植物枯死了；展板讲的是生命。"
+    },
+    {
+      "id": "word-lifetime",
+      "english": "lifetime",
+      "translation": "一生；毕生",
+      "example": "This exhibit shows a human lifetime.",
+      "exampleTranslation": "这块展板展示人类一生的阶段。"
+    },
+    {
+      "id": "word-human",
+      "english": "human",
+      "translation": "人类的；人",
+      "example": "This exhibit shows a human lifetime.",
+      "exampleTranslation": "这块展板展示人类一生的阶段。"
+    },
+    {
+      "id": "word-surname",
+      "english": "surname",
+      "translation": "姓；姓氏",
+      "example": "Lin was born in 1990, and his surname is Zhao. The boy on the card is Ben. His grandmother is Yun. Zhao is Lin's surname. The boy on the card is Ben. His grandfather is Jun. Zhao is Lin's surname. Nia is the girl on the card. Jun is her grandfather. Lin's surname is Zhao. The girl on the card is Nia. Her grandfather is Jun. Zhao is Lin's surname.",
+      "exampleTranslation": "Lin在1990年出生，他的姓是Zhao。 这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的姓Zhao。 这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的姓Zhao。 这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的姓Zhao。 这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的姓Zhao。"
+    },
+    {
+      "id": "word-family",
+      "english": "family",
+      "translation": "家人；家庭",
+      "example": "This family card is entirely fictional.",
+      "exampleTranslation": "这张家庭卡完全虚构。"
+    },
+    {
+      "id": "word-mother",
+      "english": "mother",
+      "translation": "母亲；妈妈",
+      "example": "Mei is the mother of Ben and Nia.",
+      "exampleTranslation": "Mei是Ben和Nia的母亲。"
+    },
+    {
+      "id": "word-father",
+      "english": "father",
+      "translation": "父亲；爸爸",
+      "example": "Lin is the father of Ben and Nia.",
+      "exampleTranslation": "Lin是Ben和Nia的父亲。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please read Lin's surname.",
+      "exampleTranslation": "请读Lin的姓。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "The full name on the father card is Lin Zhao.",
+      "exampleTranslation": "父亲卡上的全名是Lin Zhao。"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "Ben is eight on this card.",
+      "exampleTranslation": "这张卡写着Ben八岁。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-family-story-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-man",
+        "word-woman",
+        "word-boy",
+        "word-girl",
+        "word-baby",
+        "word-kid",
+        "word-teenager",
+        "word-parent",
+        "word-relative",
+        "word-cousin",
+        "word-family",
+        "word-mother"
+      ]
+    },
+    {
+      "id": "group-family-story-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-aunt",
+        "word-uncle",
+        "word-grandmother",
+        "word-grandfather",
+        "word-grandson",
+        "word-granddaughter",
+        "word-generation",
+        "word-age",
+        "word-young",
+        "word-old",
+        "word-father",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-family-story-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-relationship",
+        "word-marry",
+        "word-wedding",
+        "word-birth",
+        "word-born",
+        "word-dead",
+        "word-life",
+        "word-lifetime",
+        "word-human",
+        "word-surname",
+        "word-name",
+        "word-eight"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "child", "title": "本次读取的孩子", "values": { "ben": "男孩Ben", "nia": "女孩Nia" } },
+    { "key": "grandparent", "title": "本次读取的祖辈", "values": { "yun": "祖母Yun", "jun": "祖父Jun" } },
+    {
+      "key": "detail",
+      "title": "本次读取的Lin资料",
+      "values": { "surname": "Lin姓Zhao", "birth": "Lin出生年份1990" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-family-story-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "本课全部人物都是虚构。2026-11-25角色卡：Lin Zhao（36岁）与Mei Chen（34岁）是父母，Ben（8岁）是男孩，Nia（6岁）是女孩，Ori（1岁）是婴儿。Lin的姐姐Tao是Ben的姑妈，Mei的哥哥Kai是Ben的舅舅；Tao的儿子Ari（15岁）是Ben和Nia的表哥。Yun与Jun是Lin的父母、孩子们的祖父母。 时间线另给Lin出生日期1990-01-01、姓Zhao，2016年与Mei Chen结婚。Ben与Nia都是Lin和Mei的孩子，Yun与Jun都是他们的祖父母。你可选任一孩子、任一祖辈，再读父亲Lin的姓或出生年份；所有信息都来自这份虚构资料，不填你的家庭信息。枯植物图片只用于dead这个词。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-family-story-day-1"
+    },
+    {
+      "id": "unit-family-story-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-family-story-day-2"
+    },
+    {
+      "id": "unit-family-story-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-family-story-day-3"
+    },
+    {
+      "id": "unit-family-story-day-recognize-1",
+      "kind": "recognize",
+      "title": "认出两位成年人",
+      "prompt": "A人物图分别标Lin和Mei是成年男子与成年女子。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-man", "word-woman", "word-aunt", "word-uncle"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Lin is a man, and Mei is a woman.",
+      "lineTranslation": "Lin是成年男子，Mei是成年女子。",
+      "options": [
+        {
+          "id": "unit-family-story-day-recognize-1-yes",
+          "english": "Lin is a man, and Mei is a woman.",
+          "translation": "Lin是成年男子，Mei是成年女子。",
+          "wordIds": ["word-man", "word-woman"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-family-story-day-recognize-1-other",
+          "english": "Tao is my aunt, and Kai is my uncle.",
+          "translation": "Tao是我的姑妈，Kai是我的舅舅。",
+          "wordIds": ["word-aunt", "word-uncle"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-story-day-recognize-2",
+      "kind": "recognize",
+      "title": "读Ben的姑妈与舅舅",
+      "prompt": "Lin的姐姐Tao是Ben姑妈；Mei的哥哥Kai是Ben舅舅。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-aunt", "word-uncle", "word-relationship", "word-marry"],
+      "speaker": "虚构孩子 Ben",
+      "line": "Tao is my aunt, and Kai is my uncle.",
+      "lineTranslation": "Tao是我的姑妈，Kai是我的舅舅。",
+      "options": [
+        {
+          "id": "unit-family-story-day-recognize-2-yes",
+          "english": "Tao is my aunt, and Kai is my uncle.",
+          "translation": "Tao是我的姑妈，Kai是我的舅舅。",
+          "wordIds": ["word-aunt", "word-uncle"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-family-story-day-recognize-2-other",
+          "english": "Lin married Mei in 2016; their relationship is shown here.",
+          "translation": "Lin与Mei在2016年结婚；这里显示他们的关系。",
+          "wordIds": ["word-relationship", "word-marry"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-story-day-recognize-3",
+      "kind": "recognize",
+      "title": "读已给的婚姻关系",
+      "prompt": "A虚构时间线已写明2016年的结婚事件，married是marry的过去形式。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-relationship", "word-marry", "word-man", "word-woman"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Lin married Mei in 2016; their relationship is shown here.",
+      "lineTranslation": "Lin与Mei在2016年结婚；这里显示他们的关系。",
+      "options": [
+        {
+          "id": "unit-family-story-day-recognize-3-yes",
+          "english": "Lin married Mei in 2016; their relationship is shown here.",
+          "translation": "Lin与Mei在2016年结婚；这里显示他们的关系。",
+          "wordIds": ["word-relationship", "word-marry"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-family-story-day-recognize-3-other",
+          "english": "Lin is a man, and Mei is a woman.",
+          "translation": "Lin是成年男子，Mei是成年女子。",
+          "wordIds": ["word-man", "word-woman"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-story-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“Lin在1990年出生。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-born"],
+      "tokens": ["Lin", "was", "born", "in", "1990."],
+      "options": [
+        {
+          "id": "unit-family-story-day-order-answer",
+          "english": "Lin was born in 1990.",
+          "translation": "Lin在1990年出生。",
+          "wordIds": ["word-born"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Lin was born in 1990."]
+        }
+      ]
+    },
+    {
+      "id": "unit-family-story-day-choice-1",
+      "kind": "choice",
+      "title": "本次读取的孩子",
+      "prompt": "家庭卡明给Ben是男孩、Nia是女孩。选一位孩子。",
+      "requiresWordIds": ["word-boy", "word-girl"],
+      "options": [
+        {
+          "id": "unit-family-story-day-choose-1-ben",
+          "english": "Ben is a boy.",
+          "translation": "Ben是男孩。",
+          "wordIds": ["word-boy"],
+          "acceptable": true,
+          "feedback": "本次读取男孩Ben的卡。接下来沿用这一项。",
+          "effects": { "child": "ben" }
+        },
+        {
+          "id": "unit-family-story-day-choose-1-nia",
+          "english": "Nia is a girl.",
+          "translation": "Nia是女孩。",
+          "wordIds": ["word-girl"],
+          "acceptable": true,
+          "feedback": "本次读取女孩Nia的卡。接下来沿用这一项。",
+          "effects": { "child": "nia" }
+        }
+      ]
+    },
+    {
+      "id": "unit-family-story-day-choice-2",
+      "kind": "choice",
+      "title": "本次读取的祖辈",
+      "prompt": "Yun是两孩子的祖母，Jun是两孩子的祖父。任选一位读取。",
+      "requiresWordIds": ["word-grandmother", "word-grandfather"],
+      "options": [
+        {
+          "id": "unit-family-story-day-choose-2-yun",
+          "english": "Yun is the grandmother.",
+          "translation": "Yun是祖母。",
+          "wordIds": ["word-grandmother"],
+          "acceptable": true,
+          "feedback": "本次读取祖母Yun的关系。接下来沿用这一项。",
+          "effects": { "grandparent": "yun" }
+        },
+        {
+          "id": "unit-family-story-day-choose-2-jun",
+          "english": "Jun is the grandfather.",
+          "translation": "Jun是祖父。",
+          "wordIds": ["word-grandfather"],
+          "acceptable": true,
+          "feedback": "本次读取祖父Jun的关系。接下来沿用这一项。",
+          "effects": { "grandparent": "jun" }
+        }
+      ]
+    },
+    {
+      "id": "unit-family-story-day-choice-3",
+      "kind": "choice",
+      "title": "本次读取的Lin资料",
+      "prompt": "Lin卡明给姓Zhao、出生日期1990-01-01。选读姓氏，或只读出生年份1990。",
+      "requiresWordIds": ["word-surname", "word-born"],
+      "options": [
+        {
+          "id": "unit-family-story-day-choose-3-surname",
+          "english": "Lin's surname is Zhao.",
+          "translation": "Lin的姓是Zhao。",
+          "wordIds": ["word-surname"],
+          "acceptable": true,
+          "feedback": "本次读取Lin的姓Zhao。接下来沿用这一项。",
+          "effects": { "detail": "surname" }
+        },
+        {
+          "id": "unit-family-story-day-choose-3-birth",
+          "english": "Lin was born in 1990.",
+          "translation": "Lin在1990年出生。",
+          "wordIds": ["word-born"],
+          "acceptable": true,
+          "feedback": "本次读取Lin的出生年份1990。接下来沿用这一项。",
+          "effects": { "detail": "birth" }
+        }
+      ]
+    },
+    {
+      "id": "unit-family-story-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-boy",
+        "word-grandmother",
+        "word-surname",
+        "word-born",
+        "word-grandfather",
+        "word-girl"
+      ],
+      "speaker": "模拟家庭图讲解员 Jo",
+      "line": "Tell me the child, the grandparent, and the selected fact about Lin.",
+      "lineTranslation": "请说所选孩子、祖辈和Lin的那项资料。",
+      "cases": [
+        {
+          "when": { "child": "ben", "grandparent": "yun", "detail": "surname" },
+          "prompt": "这次选了男孩Ben、祖母Yun、Lin姓Zhao。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-1",
+              "english": "Ben is the boy on the card. Yun is his grandmother. Lin's surname is Zhao.",
+              "translation": "这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的姓Zhao。",
+              "wordIds": ["word-boy", "word-grandmother", "word-surname"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Ben、他的祖母Yun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Ben is the boy on the card. Yun is his grandmother. Lin's surname is Zhao.",
+                "The boy on the card is Ben. His grandmother is Yun. Zhao is Lin's surname.",
+                "This card shows Ben, a boy. It shows Yun as his grandmother. Lin's surname is listed as Zhao."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "child": "ben", "grandparent": "yun", "detail": "birth" },
+          "prompt": "这次选了男孩Ben、祖母Yun、Lin出生年份1990。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-2",
+              "english": "Ben is the boy on the card. Yun is his grandmother. Lin was born in 1990.",
+              "translation": "这张卡上的男孩是Ben。Yun是他的祖母。所读资料是Lin的出生年份1990。",
+              "wordIds": ["word-boy", "word-grandmother", "word-born"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Ben、他的祖母Yun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Ben is the boy on the card. Yun is his grandmother. Lin was born in 1990.",
+                "The boy on the card is Ben. His grandmother is Yun. Lin's birth was in 1990.",
+                "This card shows Ben, a boy. It shows Yun as his grandmother. Lin's card gives 1990 as his year of birth."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "child": "ben", "grandparent": "jun", "detail": "surname" },
+          "prompt": "这次选了男孩Ben、祖父Jun、Lin姓Zhao。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-3",
+              "english": "Ben is the boy on the card. Jun is his grandfather. Lin's surname is Zhao.",
+              "translation": "这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的姓Zhao。",
+              "wordIds": ["word-boy", "word-grandfather", "word-surname"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Ben、他的祖父Jun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Ben is the boy on the card. Jun is his grandfather. Lin's surname is Zhao.",
+                "The boy on the card is Ben. His grandfather is Jun. Zhao is Lin's surname.",
+                "This card shows Ben, a boy. It shows Jun as his grandfather. Lin's surname is listed as Zhao."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "child": "ben", "grandparent": "jun", "detail": "birth" },
+          "prompt": "这次选了男孩Ben、祖父Jun、Lin出生年份1990。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-4",
+              "english": "Ben is the boy on the card. Jun is his grandfather. Lin was born in 1990.",
+              "translation": "这张卡上的男孩是Ben。Jun是他的祖父。所读资料是Lin的出生年份1990。",
+              "wordIds": ["word-boy", "word-grandfather", "word-born"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Ben、他的祖父Jun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Ben is the boy on the card. Jun is his grandfather. Lin was born in 1990.",
+                "The boy on the card is Ben. His grandfather is Jun. Lin's birth was in 1990.",
+                "This card shows Ben, a boy. It shows Jun as his grandfather. Lin's card gives 1990 as his year of birth."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "yun", "detail": "surname" },
+          "prompt": "这次选了女孩Nia、祖母Yun、Lin姓Zhao。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-5",
+              "english": "Nia is the girl on the card. Yun is her grandmother. Lin's surname is Zhao.",
+              "translation": "这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的姓Zhao。",
+              "wordIds": ["word-girl", "word-grandmother", "word-surname"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Nia、她的祖母Yun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Nia is the girl on the card. Yun is her grandmother. Lin's surname is Zhao.",
+                "The girl on the card is Nia. Her grandmother is Yun. Zhao is Lin's surname.",
+                "This card shows Nia, a girl. It shows Yun as her grandmother. Lin's surname is listed as Zhao."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "yun", "detail": "birth" },
+          "prompt": "这次选了女孩Nia、祖母Yun、Lin出生年份1990。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-6",
+              "english": "Nia is the girl on the card. Yun is her grandmother. Lin was born in 1990.",
+              "translation": "这张卡上的女孩是Nia。Yun是她的祖母。所读资料是Lin的出生年份1990。",
+              "wordIds": ["word-girl", "word-grandmother", "word-born"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Nia、她的祖母Yun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Nia is the girl on the card. Yun is her grandmother. Lin was born in 1990.",
+                "The girl on the card is Nia. Her grandmother is Yun. Lin's birth was in 1990.",
+                "This card shows Nia, a girl. It shows Yun as her grandmother. Lin's card gives 1990 as his year of birth."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "jun", "detail": "surname" },
+          "prompt": "这次选了女孩Nia、祖父Jun、Lin姓Zhao。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-7",
+              "english": "Nia is the girl on the card. Jun is her grandfather. Lin's surname is Zhao.",
+              "translation": "这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的姓Zhao。",
+              "wordIds": ["word-girl", "word-grandfather", "word-surname"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Nia、她的祖父Jun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Nia is the girl on the card. Jun is her grandfather. Lin's surname is Zhao.",
+                "The girl on the card is Nia. Her grandfather is Jun. Zhao is Lin's surname.",
+                "This card shows Nia, a girl. It shows Jun as her grandfather. Lin's surname is listed as Zhao."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "jun", "detail": "birth" },
+          "prompt": "这次选了女孩Nia、祖父Jun、Lin出生年份1990。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-family-story-day-final-8",
+              "english": "Nia is the girl on the card. Jun is her grandfather. Lin was born in 1990.",
+              "translation": "这张卡上的女孩是Nia。Jun是她的祖父。所读资料是Lin的出生年份1990。",
+              "wordIds": ["word-girl", "word-grandfather", "word-born"],
+              "acceptable": true,
+              "feedback": "你按虚构家庭图介绍Nia、她的祖父Jun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。",
+              "accepted": [
+                "Nia is the girl on the card. Jun is her grandfather. Lin was born in 1990.",
+                "The girl on the card is Nia. Her grandfather is Jun. Lin's birth was in 1990.",
+                "This card shows Nia, a girl. It shows Jun as her grandfather. Lin's card gives 1990 as his year of birth."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Tell me the child, the grandparent, and the selected fact about Lin.",
+        "replyTranslation": "请说所选孩子、祖辈和Lin的那项资料。"
+      }
+    },
+    {
+      "id": "unit-family-story-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "child": "ben", "grandparent": "yun", "detail": "surname" },
+          "prompt": "你按虚构家庭图介绍Ben、他的祖母Yun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "child": "ben", "grandparent": "yun", "detail": "birth" },
+          "prompt": "你按虚构家庭图介绍Ben、他的祖母Yun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "child": "ben", "grandparent": "jun", "detail": "surname" },
+          "prompt": "你按虚构家庭图介绍Ben、他的祖父Jun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "child": "ben", "grandparent": "jun", "detail": "birth" },
+          "prompt": "你按虚构家庭图介绍Ben、他的祖父Jun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "yun", "detail": "surname" },
+          "prompt": "你按虚构家庭图介绍Nia、她的祖母Yun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "yun", "detail": "birth" },
+          "prompt": "你按虚构家庭图介绍Nia、她的祖母Yun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "jun", "detail": "surname" },
+          "prompt": "你按虚构家庭图介绍Nia、她的祖父Jun，并读取Lin的姓Zhao。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "child": "nia", "grandparent": "jun", "detail": "birth" },
+          "prompt": "你按虚构家庭图介绍Nia、她的祖父Jun，并读取Lin的出生年份1990。这里的名字、关系与日期都不是你的个人家庭资料。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-family-story-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-family-story-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "根据完整虚构家庭图选择Ben或Nia、祖母Yun或祖父Jun，再报告Lin的姓Zhao或出生年份1990。",
+    "icon": "hello",
+    "minutes": 16,
+    "order": 159,
+    "theme": "home"
+  }
+}

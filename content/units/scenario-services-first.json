@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-services-first",
+  "type": "teaching",
+  "title": "找修理、裁缝与护理服务",
+  "description": "找修理、裁缝与护理服务，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-launder",
+      "english": "launder",
+      "translation": "洗涤衣物；洗钱",
+      "example": "This service will launder your towels.",
+      "exampleTranslation": "这项服务会为你洗涤毛巾。"
+    },
+    {
+      "id": "word-cobbler",
+      "english": "cobbler",
+      "translation": "修鞋匠",
+      "example": "The cobbler can repair the heel.",
+      "exampleTranslation": "修鞋匠可以修理鞋跟。"
+    },
+    {
+      "id": "word-locksmith",
+      "english": "locksmith",
+      "translation": "锁匠",
+      "example": "We called a locksmith to repair the lock. I will contact the locksmith. I am going to contact the locksmith. I plan to contact the locksmith.",
+      "exampleTranslation": "我们叫了锁匠来修锁。 我会联系锁匠。 我打算联系锁匠。 我计划联系锁匠。"
+    },
+    {
+      "id": "word-seamstress",
+      "english": "seamstress",
+      "translation": "女裁缝",
+      "example": "The seamstress repaired the dress.",
+      "exampleTranslation": "女裁缝修补了这条连衣裙。"
+    },
+    {
+      "id": "word-tailor",
+      "english": "tailor",
+      "translation": "裁缝；量身制作",
+      "example": "The tailor will shorten the trousers. I will visit the tailor. I am going to visit the tailor. I plan to visit the tailor.",
+      "exampleTranslation": "裁缝会把裤子改短。 我会去找裁缝。 我打算去找裁缝。 我计划去找裁缝。"
+    },
+    {
+      "id": "word-optometry",
+      "english": "optometry",
+      "translation": "验光；视光学",
+      "example": "The centre offers optometry services.",
+      "exampleTranslation": "这个中心提供验光服务。"
+    },
+    {
+      "id": "word-physiotherapy",
+      "english": "physiotherapy",
+      "translation": "物理治疗",
+      "example": "The clinic offers physiotherapy appointments.",
+      "exampleTranslation": "这家诊所可以预约物理治疗。"
+    },
+    {
+      "id": "word-physiotherapist",
+      "english": "physiotherapist",
+      "translation": "物理治疗师",
+      "example": "The physiotherapist asked about my shoulder.",
+      "exampleTranslation": "物理治疗师询问了我的肩部情况。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-services-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-launder",
+        "word-cobbler",
+        "word-locksmith",
+        "word-seamstress",
+        "word-tailor",
+        "word-optometry",
+        "word-physiotherapy",
+        "word-physiotherapist"
+      ]
+    },
+    {
+      "id": "group-scenario-services-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会联系锁匠。", "b": "我会去找裁缝。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-services-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-services-first-1"
+    },
+    {
+      "id": "unit-scenario-services-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-services-first-expressions"
+    },
+    {
+      "id": "unit-scenario-services-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 launder 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "This service will launder your towels.",
+      "lineTranslation": "这项服务会为你洗涤毛巾。",
+      "requiresWordIds": ["word-launder", "word-cobbler"],
+      "options": [
+        {
+          "id": "unit-scenario-services-first-recognize-1-target",
+          "english": "launder",
+          "translation": "洗涤衣物；洗钱",
+          "wordIds": ["word-launder"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-first-recognize-1-other",
+          "english": "cobbler",
+          "translation": "修鞋匠",
+          "wordIds": ["word-cobbler"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 locksmith 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "We called a locksmith to repair the lock.",
+      "lineTranslation": "我们叫了锁匠来修锁。",
+      "requiresWordIds": ["word-locksmith", "word-seamstress"],
+      "options": [
+        {
+          "id": "unit-scenario-services-first-recognize-2-target",
+          "english": "locksmith",
+          "translation": "锁匠",
+          "wordIds": ["word-locksmith"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-first-recognize-2-other",
+          "english": "seamstress",
+          "translation": "女裁缝",
+          "wordIds": ["word-seamstress"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 tailor 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The tailor will shorten the trousers.",
+      "lineTranslation": "裁缝会把裤子改短。",
+      "requiresWordIds": ["word-tailor", "word-optometry"],
+      "options": [
+        {
+          "id": "unit-scenario-services-first-recognize-3-target",
+          "english": "tailor",
+          "translation": "裁缝；量身制作",
+          "wordIds": ["word-tailor"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-first-recognize-3-other",
+          "english": "optometry",
+          "translation": "验光；视光学",
+          "wordIds": ["word-optometry"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 physiotherapy 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The clinic offers physiotherapy appointments.",
+      "lineTranslation": "这家诊所可以预约物理治疗。",
+      "requiresWordIds": ["word-physiotherapy", "word-physiotherapist"],
+      "options": [
+        {
+          "id": "unit-scenario-services-first-recognize-4-target",
+          "english": "physiotherapy",
+          "translation": "物理治疗",
+          "wordIds": ["word-physiotherapy"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-services-first-recognize-4-other",
+          "english": "physiotherapist",
+          "translation": "物理治疗师",
+          "wordIds": ["word-physiotherapist"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会联系锁匠。",
+      "requiresWordIds": ["word-locksmith", "word-i"],
+      "tokens": ["I", "will", "contact", "the", "locksmith."],
+      "options": [
+        {
+          "id": "unit-scenario-services-first-order-plan",
+          "english": "I will contact the locksmith.",
+          "translation": "我会联系锁匠。",
+          "wordIds": ["word-locksmith", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will contact the locksmith.",
+            "I am going to contact the locksmith.",
+            "I plan to contact the locksmith."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-locksmith",
+        "word-tailor",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-services-first-choose-choice1-a",
+          "english": "I will contact the locksmith.",
+          "translation": "我会联系锁匠。",
+          "wordIds": ["word-locksmith", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will contact the locksmith.",
+            "I am going to contact the locksmith.",
+            "I plan to contact the locksmith."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-services-first-choose-choice1-b",
+          "english": "I will visit the tailor.",
+          "translation": "我会去找裁缝。",
+          "wordIds": ["word-tailor", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will visit the tailor.",
+            "I am going to visit the tailor.",
+            "I plan to visit the tailor."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-services-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-locksmith",
+        "word-tailor",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-services-first-express-choice1-a",
+              "english": "I will contact the locksmith.",
+              "translation": "我会联系锁匠。",
+              "wordIds": ["word-locksmith", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will contact the locksmith.",
+                "I am going to contact the locksmith.",
+                "I plan to contact the locksmith."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-services-first-express-choice1-b",
+              "english": "I will visit the tailor.",
+              "translation": "我会去找裁缝。",
+              "wordIds": ["word-tailor", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will visit the tailor.",
+                "I am going to visit the tailor.",
+                "I plan to visit the tailor."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-services-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-services-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 332,
+    "theme": "social",
+    "summary": "2500词进阶场景 · 社区服务与家庭照护",
+    "minutes": 10
+  }
+}

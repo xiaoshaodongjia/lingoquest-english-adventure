@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-family-introduce",
+  "type": "teaching",
+  "title": "在家迎接朋友，介绍虚构家人",
+  "description": "扮演虚构主人 Lin，用明确的家庭关系卡认识九个家人词；选择妹妹 May 或哥哥 Ben 来访，并把实际来访者介绍给朋友 Jo。",
+  "contextDefaults": {
+    "visitor": null
+  },
+  "words": [
+    {
+      "id": "word-family",
+      "english": "family",
+      "translation": "家人；家庭",
+      "example": "This is my family. Hello. This is my family. Hi. My family is here. Hello. Here is my family.",
+      "exampleTranslation": "这是我的家人。 你好。这是我的家人。 嗨。我的家人在这里。 你好。我的家人在这里。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "My name is Lin.",
+      "exampleTranslation": "我叫 Lin（本课虚构主人）。"
+    },
+    {
+      "id": "word-hello",
+      "english": "hello",
+      "translation": "你好",
+      "example": "Hello. This is my family.",
+      "exampleTranslation": "你好。这是我的家人。"
+    },
+    {
+      "id": "word-hi",
+      "english": "hi",
+      "translation": "嗨；你好",
+      "example": "Hi. My family is here.",
+      "exampleTranslation": "嗨。我的家人在这里。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "My family is here. Here is my family.",
+      "exampleTranslation": "我的家人在这里。我的家人在这里。"
+    },
+    {
+      "id": "word-mother",
+      "english": "mother",
+      "translation": "母亲；妈妈",
+      "example": "Eva is Lin's mother. This is my mother, Eva.",
+      "exampleTranslation": "Eva 是 Lin 的母亲。这是我的母亲 Eva（以虚构 Lin 的口吻）。"
+    },
+    {
+      "id": "word-father",
+      "english": "father",
+      "translation": "父亲；爸爸",
+      "example": "Dan is Lin's father. This is my father, Dan.",
+      "exampleTranslation": "Dan 是 Lin 的父亲。这是我的父亲 Dan（以虚构 Lin 的口吻）。"
+    },
+    {
+      "id": "word-sister",
+      "english": "sister",
+      "translation": "姐姐；妹妹",
+      "example": "This is my sister, May. May is my sister. My sister's name is May.",
+      "exampleTranslation": "这是我的妹妹 May。 May 是我的妹妹。 我的妹妹叫 May。"
+    },
+    {
+      "id": "word-brother",
+      "english": "brother",
+      "translation": "哥哥；弟弟",
+      "example": "This is my brother, Ben. Ben is my brother. My brother's name is Ben.",
+      "exampleTranslation": "这是我的哥哥 Ben。 Ben 是我的哥哥。 我的哥哥叫 Ben。"
+    },
+    {
+      "id": "word-husband",
+      "english": "husband",
+      "translation": "丈夫",
+      "example": "Alex is Lin's husband. Lin is Alex's wife.",
+      "exampleTranslation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。"
+    },
+    {
+      "id": "word-wife",
+      "english": "wife",
+      "translation": "妻子",
+      "example": "Alex is Lin's husband. Lin is Alex's wife.",
+      "exampleTranslation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。"
+    },
+    {
+      "id": "word-son",
+      "english": "son",
+      "translation": "儿子",
+      "example": "Sam is Lin and Alex's son.",
+      "exampleTranslation": "Sam 是 Lin 和 Alex 的儿子。"
+    },
+    {
+      "id": "word-daughter",
+      "english": "daughter",
+      "translation": "女儿",
+      "example": "Mia is Lin and Alex's daughter.",
+      "exampleTranslation": "Mia 是 Lin 和 Alex 的女儿。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-family-introduce-welcome",
+      "title": "在家迎接朋友的介绍句",
+      "wordIds": ["word-family", "word-name", "word-hello", "word-hi", "word-here"]
+    },
+    {
+      "id": "group-family-introduce-relatives",
+      "title": "父母与兄弟姐妹",
+      "wordIds": ["word-mother", "word-father", "word-sister", "word-brother"]
+    },
+    {
+      "id": "group-family-introduce-household",
+      "title": "配偶与孩子：关系主语说清楚",
+      "wordIds": ["word-husband", "word-wife", "word-son", "word-daughter"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "visitor",
+      "title": "本次介绍的虚构来访者",
+      "values": {
+        "sister": "Lin 的妹妹 May",
+        "brother": "Lin 的哥哥 Ben"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-family-introduce-teach-welcome",
+      "kind": "teach",
+      "title": "用虚构身份迎接朋友",
+      "prompt": "本课使用虚构的 Lin 家庭关系卡：Lin 是成人，Eva 是 Lin 的母亲，Dan 是 Lin 的父亲；May 是 Lin 的妹妹，Ben 是 Lin 的哥哥；Alex 是 Lin 的丈夫，Lin 是 Alex 的妻子；Sam 是 Lin 和 Alex 的儿子，Mia 是他们的女儿。所有姓名和关系仅用于本课模拟。你在家扮演虚构主人 Lin，朋友 Jo 来看家庭关系卡。先看完整欢迎和介绍句；这里的 my 只指 Lin。",
+      "requiresWordIds": [],
+      "groupId": "group-family-introduce-welcome"
+    },
+    {
+      "id": "unit-family-introduce-order-family",
+      "kind": "order",
+      "title": "拼出一句家人介绍",
+      "prompt": "你向 Jo 展示家庭关系卡，拼出“这是我的家人”。",
+      "requiresWordIds": ["word-family"],
+      "tokens": ["This is", "my", "family."],
+      "options": [
+        {
+          "id": "family-order-intro",
+          "english": "This is my family.",
+          "translation": "这是我的家人。",
+          "wordIds": ["word-family"],
+          "acceptable": true,
+          "feedback": "This is my family 可以介绍自己的家人。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-express-family",
+      "kind": "express",
+      "title": "先向 Jo 问好并介绍家人",
+      "prompt": "以虚构 Lin 的口吻，向来家的朋友 Jo 问好，再介绍关系卡里的家人。",
+      "requiresWordIds": ["word-hello", "word-hi", "word-family", "word-here"],
+      "speaker": "来访朋友 Jo",
+      "line": "Hello, Lin.",
+      "lineTranslation": "你好，Lin。",
+      "options": [
+        {
+          "id": "family-express-intro",
+          "english": "Hello. This is my family.",
+          "translation": "你好。这是我的家人。",
+          "wordIds": ["word-hello", "word-family"],
+          "acceptable": true,
+          "feedback": "你用欢迎和介绍句接住了 Jo 的问候；my 指本课的 Lin。",
+          "accepted": ["Hello. This is my family.", "Hi. My family is here.", "Hello. Here is my family."]
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-teach-relatives",
+      "kind": "teach",
+      "title": "从关系卡认出父母与兄弟姐妹",
+      "prompt": "关系卡明确 Eva 是 Lin 的母亲，Dan 是父亲，May 是妹妹，Ben 是哥哥。sister 可指姐姐或妹妹，brother 可指哥哥或弟弟；本课按卡上明确关系介绍。先读三种完整的妹妹／哥哥介绍句。",
+      "requiresWordIds": [],
+      "groupId": "group-family-introduce-relatives"
+    },
+    {
+      "id": "unit-family-introduce-recognize-mother",
+      "kind": "recognize",
+      "title": "认出 Lin 的母亲",
+      "prompt": "按已展示的虚构关系卡，选出说明 Eva 与 Lin 关系的句子。",
+      "requiresWordIds": ["word-mother", "word-father"],
+      "speaker": "虚构家庭关系卡",
+      "line": "Eva is Lin's mother.",
+      "lineTranslation": "Eva 是 Lin 的母亲。",
+      "options": [
+        {
+          "id": "family-identify-mother",
+          "english": "Eva is Lin's mother.",
+          "translation": "Eva 是 Lin 的母亲。",
+          "wordIds": ["word-mother"],
+          "acceptable": true,
+          "feedback": "mother 是母亲；本课关系卡把 Eva 标为 Lin 的母亲。"
+        },
+        {
+          "id": "family-mother-as-father",
+          "english": "Eva is Lin's father.",
+          "translation": "Eva 是 Lin 的父亲。",
+          "wordIds": ["word-father"],
+          "acceptable": false,
+          "feedback": "这与本课关系卡不同；father 是父亲，卡上父亲是 Dan。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-recognize-father",
+      "kind": "recognize",
+      "title": "认出 Lin 的父亲",
+      "prompt": "仍按同一张关系卡，选出说明 Dan 与 Lin 关系的句子。",
+      "requiresWordIds": ["word-father", "word-mother"],
+      "speaker": "虚构家庭关系卡",
+      "line": "Dan is Lin's father.",
+      "lineTranslation": "Dan 是 Lin 的父亲。",
+      "options": [
+        {
+          "id": "family-identify-father",
+          "english": "Dan is Lin's father.",
+          "translation": "Dan 是 Lin 的父亲。",
+          "wordIds": ["word-father"],
+          "acceptable": true,
+          "feedback": "father 是父亲；这次识别的是明确写在关系卡上的 Dan。"
+        },
+        {
+          "id": "family-father-as-mother",
+          "english": "Dan is Lin's mother.",
+          "translation": "Dan 是 Lin 的母亲。",
+          "wordIds": ["word-mother"],
+          "acceptable": false,
+          "feedback": "这与关系卡不同；mother 是母亲，卡上母亲是 Eva。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-choose-visitor",
+      "kind": "choice",
+      "title": "选择本次来到家里的家人",
+      "prompt": "本次模拟中，May 或 Ben 其中一人来到家里。你选择谁来访，两种都可；随后向 Jo 介绍这位实际选中的家人。",
+      "requiresWordIds": ["word-sister", "word-brother"],
+      "speaker": "本次来访安排卡",
+      "options": [
+        {
+          "id": "family-choose-sister",
+          "english": "My sister, May, is here.",
+          "translation": "我的妹妹 May 来了。",
+          "wordIds": ["word-sister"],
+          "acceptable": true,
+          "feedback": "本次来访者选择为妹妹 May；下一页按这个选择介绍。",
+          "effects": {
+            "visitor": "sister"
+          }
+        },
+        {
+          "id": "family-choose-brother",
+          "english": "My brother, Ben, is here.",
+          "translation": "我的哥哥 Ben 来了。",
+          "wordIds": ["word-brother"],
+          "acceptable": true,
+          "feedback": "本次来访者选择为哥哥 Ben；下一页按这个选择介绍。",
+          "effects": {
+            "visitor": "brother"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-express-visitor",
+      "kind": "express",
+      "title": "介绍你实际选中的家人",
+      "prompt": "以虚构 Lin 的口吻，向 Jo 介绍刚刚选中的来访家人。",
+      "requiresWordIds": ["word-sister", "word-brother", "word-name"],
+      "speaker": "来访朋友 Jo",
+      "line": "Who is here?",
+      "lineTranslation": "谁来了？",
+      "cases": [
+        {
+          "when": {
+            "visitor": "sister"
+          },
+          "prompt": "本次来到家里的是你的妹妹 May。向 Jo 介绍这位家人，my 指虚构 Lin。",
+          "options": [
+            {
+              "id": "family-introduce-sister",
+              "english": "This is my sister, May.",
+              "translation": "这是我的妹妹 May。",
+              "wordIds": ["word-sister", "word-name"],
+              "acceptable": true,
+              "feedback": "你介绍了本次实际选中的家人，关系与虚构家庭卡一致。",
+              "accepted": ["This is my sister, May.", "May is my sister.", "My sister's name is May."]
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "brother"
+          },
+          "prompt": "本次来到家里的是你的哥哥 Ben。向 Jo 介绍这位家人，my 指虚构 Lin。",
+          "options": [
+            {
+              "id": "family-introduce-brother",
+              "english": "This is my brother, Ben.",
+              "translation": "这是我的哥哥 Ben。",
+              "wordIds": ["word-brother", "word-name"],
+              "acceptable": true,
+              "feedback": "你介绍了本次实际选中的家人，关系与虚构家庭卡一致。",
+              "accepted": ["This is my brother, Ben.", "Ben is my brother.", "My brother's name is Ben."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-teach-household",
+      "kind": "teach",
+      "title": "把配偶与孩子的关系说清楚",
+      "prompt": "仍看 Lin 的家庭卡：Alex 是 Lin 的丈夫，Lin 是 Alex 的妻子。Sam 是 Lin 和 Alex 的儿子，Mia 是两人的女儿。每句都写明是谁的关系；不把家庭关系当作任何人的活动能力。",
+      "requiresWordIds": [],
+      "groupId": "group-family-introduce-household"
+    },
+    {
+      "id": "unit-family-introduce-recognize-couple",
+      "kind": "recognize",
+      "title": "确认这一对配偶的关系",
+      "prompt": "按家庭卡选择同时正确说明 Alex 与 Lin 配偶关系的两句。",
+      "requiresWordIds": ["word-husband", "word-wife", "word-father", "word-mother"],
+      "speaker": "虚构家庭关系卡",
+      "line": "Alex is Lin's husband. Lin is Alex's wife.",
+      "lineTranslation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。",
+      "options": [
+        {
+          "id": "family-identify-couple",
+          "english": "Alex is Lin's husband. Lin is Alex's wife.",
+          "translation": "Alex 是 Lin 的丈夫。Lin 是 Alex 的妻子。",
+          "wordIds": ["word-husband", "word-wife"],
+          "acceptable": true,
+          "feedback": "丈夫和妻子的关系主语与对象都说清楚了。"
+        },
+        {
+          "id": "family-couple-as-parents",
+          "english": "Alex is Lin's father. Lin is Alex's mother.",
+          "translation": "Alex 是 Lin 的父亲。Lin 是 Alex 的母亲。",
+          "wordIds": ["word-father", "word-mother"],
+          "acceptable": false,
+          "feedback": "本课这两人是配偶；父母是关系卡中的 Eva 和 Dan。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-recognize-son",
+      "kind": "recognize",
+      "title": "认出这对配偶的儿子",
+      "prompt": "卡上 Sam 是 Lin 和 Alex 的儿子，选出相应的一句。",
+      "requiresWordIds": ["word-son", "word-daughter"],
+      "speaker": "虚构家庭关系卡",
+      "line": "Sam is Lin and Alex's son.",
+      "lineTranslation": "Sam 是 Lin 和 Alex 的儿子。",
+      "options": [
+        {
+          "id": "family-identify-son",
+          "english": "Sam is Lin and Alex's son.",
+          "translation": "Sam 是 Lin 和 Alex 的儿子。",
+          "wordIds": ["word-son"],
+          "acceptable": true,
+          "feedback": "son 表示儿子；这句明确说出了父母 Lin 和 Alex。"
+        },
+        {
+          "id": "family-son-as-daughter",
+          "english": "Sam is Lin and Alex's daughter.",
+          "translation": "Sam 是 Lin 和 Alex 的女儿。",
+          "wordIds": ["word-daughter"],
+          "acceptable": false,
+          "feedback": "这与本课家庭卡不同；女儿是 Mia。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-recognize-daughter",
+      "kind": "recognize",
+      "title": "认出这对配偶的女儿",
+      "prompt": "卡上 Mia 是 Lin 和 Alex 的女儿，选出相应的一句。",
+      "requiresWordIds": ["word-daughter", "word-son"],
+      "speaker": "虚构家庭关系卡",
+      "line": "Mia is Lin and Alex's daughter.",
+      "lineTranslation": "Mia 是 Lin 和 Alex 的女儿。",
+      "options": [
+        {
+          "id": "family-identify-daughter",
+          "english": "Mia is Lin and Alex's daughter.",
+          "translation": "Mia 是 Lin 和 Alex 的女儿。",
+          "wordIds": ["word-daughter"],
+          "acceptable": true,
+          "feedback": "daughter 表示女儿；关系卡明确 Mia 的父母是 Lin 和 Alex。"
+        },
+        {
+          "id": "family-daughter-as-son",
+          "english": "Mia is Lin and Alex's son.",
+          "translation": "Mia 是 Lin 和 Alex 的儿子。",
+          "wordIds": ["word-son"],
+          "acceptable": false,
+          "feedback": "这与本课家庭卡不同；儿子是 Sam。"
+        }
+      ]
+    },
+    {
+      "id": "unit-family-introduce-review",
+      "kind": "review",
+      "title": "回顾这次虚构家人介绍",
+      "prompt": "按本次实际选择回顾来访者和已学的家庭关系。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "visitor": "sister"
+          },
+          "prompt": "你以虚构 Lin 的口吻迎接 Jo，并介绍了本次来家的妹妹 May。你还按同一张卡识别了母亲 Eva、父亲 Dan、配偶 Alex，以及 Lin 和 Alex 的儿子 Sam、女儿 Mia。选择下一次想怎样练习。",
+          "line": "This is my sister, May.",
+          "lineTranslation": "这是我的妹妹 May。",
+          "options": [
+            {
+              "id": "family-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "family-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "brother"
+          },
+          "prompt": "你以虚构 Lin 的口吻迎接 Jo，并介绍了本次来家的哥哥 Ben。你还按同一张卡识别了母亲 Eva、父亲 Dan、配偶 Alex，以及 Lin 和 Alex 的儿子 Sam、女儿 Mia。选择下一次想怎样练习。",
+          "line": "This is my brother, Ben.",
+          "lineTranslation": "这是我的哥哥 Ben。",
+          "options": [
+            {
+              "id": "family-review-repeat",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想回看词句的意愿，可以按自己的节奏再表达。"
+            },
+            {
+              "id": "family-review-change",
+              "english": "想换一种安排再练习",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录你想换一种安排的意愿；这次回顾沿用本次选择。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用九个家人词介绍虚构家庭，再按选择介绍来家的妹妹或哥哥。",
+    "icon": "hello",
+    "minutes": 16,
+    "order": 32,
+    "theme": "home"
+  }
+}

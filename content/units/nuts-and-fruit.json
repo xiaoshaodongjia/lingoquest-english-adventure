@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-nuts-and-fruit",
+  "type": "teaching",
+  "title": "读坚果与水果菜单，再请求一款小碗",
+  "description": "认识花生、扁桃仁、核桃、椰子及六种果实，按菜单请求扁桃仁碗或核桃碗。",
+  "contextDefaults": { "bowl": null },
+  "words": [
+    {
+      "id": "word-peanut",
+      "english": "peanut",
+      "translation": "花生",
+      "example": "The menu has peanuts and almonds. This bowl has walnuts and coconut. The fruit bowl has apricots and plums. This bowl has kiwi and raspberries. The salad has lime and olives. Which bowl would you like? Could you say that again, please?",
+      "exampleTranslation": "菜单有花生和扁桃仁。 这碗里有核桃和椰子。 这份水果碗有杏和李子。 这碗里有猕猴桃和树莓。 沙拉有青柠和橄榄。 你想要哪款小碗？ 可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-almond",
+      "english": "almond",
+      "translation": "扁桃仁；杏仁（通常指扁桃仁）",
+      "example": "The menu has peanuts and almonds. The almond bowl, please. I'd like the almond bowl, please. Could I have the almond bowl, please? May I have the almond bowl, please?",
+      "exampleTranslation": "菜单有花生和扁桃仁。 请给我一份扁桃仁小碗。 我想要一份扁桃仁小碗，谢谢。 我想要一份扁桃仁小碗，谢谢。 我想要一份扁桃仁小碗，谢谢。"
+    },
+    {
+      "id": "word-walnut",
+      "english": "walnut",
+      "translation": "核桃",
+      "example": "This bowl has walnuts and coconut. The walnut bowl, please. I'd like the walnut bowl, please. Could I have the walnut bowl, please? May I have the walnut bowl, please?",
+      "exampleTranslation": "这碗里有核桃和椰子。 请给我一份核桃小碗。 我想要一份核桃小碗，谢谢。 我想要一份核桃小碗，谢谢。 我想要一份核桃小碗，谢谢。"
+    },
+    {
+      "id": "word-coconut",
+      "english": "coconut",
+      "translation": "椰子",
+      "example": "This bowl has walnuts and coconut.",
+      "exampleTranslation": "这碗里有核桃和椰子。"
+    },
+    {
+      "id": "word-apricot",
+      "english": "apricot",
+      "translation": "杏；杏子",
+      "example": "The fruit bowl has apricots and plums.",
+      "exampleTranslation": "这份水果碗有杏和李子。"
+    },
+    {
+      "id": "word-plum",
+      "english": "plum",
+      "translation": "李子",
+      "example": "The fruit bowl has apricots and plums.",
+      "exampleTranslation": "这份水果碗有杏和李子。"
+    },
+    {
+      "id": "word-raspberry",
+      "english": "raspberry",
+      "translation": "覆盆子；树莓",
+      "example": "This bowl has kiwi and raspberries.",
+      "exampleTranslation": "这碗里有猕猴桃和树莓。"
+    },
+    {
+      "id": "word-kiwi",
+      "english": "kiwi",
+      "translation": "猕猴桃；奇异果（水果）",
+      "example": "This bowl has kiwi and raspberries.",
+      "exampleTranslation": "这碗里有猕猴桃和树莓。"
+    },
+    {
+      "id": "word-lime",
+      "english": "lime",
+      "translation": "青柠（水果）",
+      "example": "The salad has lime and olives.",
+      "exampleTranslation": "沙拉有青柠和橄榄。"
+    },
+    {
+      "id": "word-olive",
+      "english": "olive",
+      "translation": "橄榄；橄榄果",
+      "example": "The salad has lime and olives.",
+      "exampleTranslation": "沙拉有青柠和橄榄。"
+    },
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "The menu has peanuts and almonds.",
+      "exampleTranslation": "菜单有花生和扁桃仁。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The menu has peanuts and almonds. This bowl has walnuts and coconut. The fruit bowl has apricots and plums. This bowl has kiwi and raspberries. The salad has lime and olives.",
+      "exampleTranslation": "菜单有花生和扁桃仁。 这碗里有核桃和椰子。 这份水果碗有杏和李子。 这碗里有猕猴桃和树莓。 沙拉有青柠和橄榄。"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "This bowl has walnuts and coconut. The fruit bowl has apricots and plums. This bowl has kiwi and raspberries. The almond bowl, please. The walnut bowl, please. I'd like the almond bowl, please. I'd like the walnut bowl, please.",
+      "exampleTranslation": "这碗里有核桃和椰子。 这份水果碗有杏和李子。 这碗里有猕猴桃和树莓。 请给我一份扁桃仁小碗。 请给我一份核桃小碗。 我想要一份扁桃仁小碗，谢谢。 我想要一份核桃小碗，谢谢。"
+    },
+    {
+      "id": "word-fruit",
+      "english": "fruit",
+      "translation": "水果",
+      "example": "The fruit bowl has apricots and plums.",
+      "exampleTranslation": "这份水果碗有杏和李子。"
+    },
+    {
+      "id": "word-salad",
+      "english": "salad",
+      "translation": "沙拉",
+      "example": "The salad has lime and olives.",
+      "exampleTranslation": "沙拉有青柠和橄榄。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The almond bowl, please. The walnut bowl, please. I'd like the almond bowl, please. I'd like the walnut bowl, please.",
+      "exampleTranslation": "请给我一份扁桃仁小碗。 请给我一份核桃小碗。 我想要一份扁桃仁小碗，谢谢。 我想要一份核桃小碗，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like the almond bowl, please. I'd like the walnut bowl, please.",
+      "exampleTranslation": "我想要一份扁桃仁小碗，谢谢。 我想要一份核桃小碗，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-nuts-and-fruit-1",
+      "title": "小食与两种果实",
+      "wordIds": ["word-peanut", "word-almond", "word-walnut", "word-coconut", "word-apricot", "word-plum"]
+    },
+    {
+      "id": "group-nuts-and-fruit-2",
+      "title": "水果与菜单配料",
+      "wordIds": ["word-raspberry", "word-kiwi", "word-lime", "word-olive", "word-menu", "word-have"]
+    },
+    {
+      "id": "group-nuts-and-fruit-3",
+      "title": "小碗名称及完整请求",
+      "wordIds": ["word-bowl", "word-fruit", "word-salad", "word-please", "word-like"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "bowl",
+      "title": "选择本次小碗",
+      "values": { "almond": "一份扁桃仁小碗", "walnut": "一份核桃小碗" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-nuts-and-fruit-teach-1",
+      "kind": "teach",
+      "title": "小食与两种果实",
+      "prompt": "虚构菜单A列花生与扁桃仁，B列核桃与椰子，C列杏与李子，D列猕猴桃与树莓，E是青柠橄榄沙拉。另有独立的扁桃仁小碗和核桃小碗，各固定一份；后面选一款请求。这里kiwi是水果，lime是青柠，菜单名称不说明任何饮食安全认证。 先读本组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-nuts-and-fruit-1"
+    },
+    {
+      "id": "unit-nuts-and-fruit-teach-2",
+      "kind": "teach",
+      "title": "水果与菜单配料",
+      "prompt": "花生按菜单的小食栏使用，不据此作植物分类。果实名称沿用菜单给定标注。",
+      "requiresWordIds": [],
+      "groupId": "group-nuts-and-fruit-2"
+    },
+    {
+      "id": "unit-nuts-and-fruit-teach-3",
+      "kind": "teach",
+      "title": "小碗名称及完整请求",
+      "prompt": "先读完整请求，再选一款小碗；本次只表达请求。",
+      "requiresWordIds": [],
+      "groupId": "group-nuts-and-fruit-3"
+    },
+    {
+      "id": "unit-nuts-and-fruit-recognize-1",
+      "kind": "recognize",
+      "title": "读小食栏A",
+      "prompt": "小食栏A明列花生与扁桃仁。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-peanut",
+        "word-almond",
+        "word-menu",
+        "word-have",
+        "word-walnut",
+        "word-coconut",
+        "word-bowl"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has peanuts and almonds.",
+      "lineTranslation": "菜单有花生和扁桃仁。",
+      "options": [
+        {
+          "id": "nuts-and-fruit-recognize-1-match",
+          "english": "The menu has peanuts and almonds.",
+          "translation": "菜单有花生和扁桃仁。",
+          "wordIds": ["word-peanut", "word-almond", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有花生和扁桃仁。"
+        },
+        {
+          "id": "nuts-and-fruit-recognize-1-other",
+          "english": "This bowl has walnuts and coconut.",
+          "translation": "这碗里有核桃和椰子。",
+          "wordIds": ["word-walnut", "word-coconut", "word-bowl", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有花生和扁桃仁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-recognize-2",
+      "kind": "recognize",
+      "title": "读配料栏B",
+      "prompt": "配料栏B明列核桃与椰子。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-walnut",
+        "word-coconut",
+        "word-bowl",
+        "word-have",
+        "word-apricot",
+        "word-plum",
+        "word-fruit"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This bowl has walnuts and coconut.",
+      "lineTranslation": "这碗里有核桃和椰子。",
+      "options": [
+        {
+          "id": "nuts-and-fruit-recognize-2-match",
+          "english": "This bowl has walnuts and coconut.",
+          "translation": "这碗里有核桃和椰子。",
+          "wordIds": ["word-walnut", "word-coconut", "word-bowl", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这碗里有核桃和椰子。"
+        },
+        {
+          "id": "nuts-and-fruit-recognize-2-other",
+          "english": "The fruit bowl has apricots and plums.",
+          "translation": "这份水果碗有杏和李子。",
+          "wordIds": ["word-apricot", "word-plum", "word-fruit", "word-bowl", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这碗里有核桃和椰子。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-recognize-3",
+      "kind": "recognize",
+      "title": "读水果栏C",
+      "prompt": "水果栏C分别标杏与李子。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-apricot",
+        "word-plum",
+        "word-fruit",
+        "word-bowl",
+        "word-have",
+        "word-kiwi",
+        "word-raspberry"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The fruit bowl has apricots and plums.",
+      "lineTranslation": "这份水果碗有杏和李子。",
+      "options": [
+        {
+          "id": "nuts-and-fruit-recognize-3-match",
+          "english": "The fruit bowl has apricots and plums.",
+          "translation": "这份水果碗有杏和李子。",
+          "wordIds": ["word-apricot", "word-plum", "word-fruit", "word-bowl", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份水果碗有杏和李子。"
+        },
+        {
+          "id": "nuts-and-fruit-recognize-3-other",
+          "english": "This bowl has kiwi and raspberries.",
+          "translation": "这碗里有猕猴桃和树莓。",
+          "wordIds": ["word-kiwi", "word-raspberry", "word-bowl", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份水果碗有杏和李子。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-recognize-4",
+      "kind": "recognize",
+      "title": "读水果栏D",
+      "prompt": "D碗的配料明确是猕猴桃与树莓。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-kiwi",
+        "word-raspberry",
+        "word-bowl",
+        "word-have",
+        "word-lime",
+        "word-olive",
+        "word-salad"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This bowl has kiwi and raspberries.",
+      "lineTranslation": "这碗里有猕猴桃和树莓。",
+      "options": [
+        {
+          "id": "nuts-and-fruit-recognize-4-match",
+          "english": "This bowl has kiwi and raspberries.",
+          "translation": "这碗里有猕猴桃和树莓。",
+          "wordIds": ["word-kiwi", "word-raspberry", "word-bowl", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这碗里有猕猴桃和树莓。"
+        },
+        {
+          "id": "nuts-and-fruit-recognize-4-other",
+          "english": "The salad has lime and olives.",
+          "translation": "沙拉有青柠和橄榄。",
+          "wordIds": ["word-lime", "word-olive", "word-salad", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这碗里有猕猴桃和树莓。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-recognize-5",
+      "kind": "recognize",
+      "title": "读沙拉栏E",
+      "prompt": "E沙拉配料明确列青柠与橄榄。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-lime",
+        "word-olive",
+        "word-salad",
+        "word-have",
+        "word-peanut",
+        "word-almond",
+        "word-menu"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The salad has lime and olives.",
+      "lineTranslation": "沙拉有青柠和橄榄。",
+      "options": [
+        {
+          "id": "nuts-and-fruit-recognize-5-match",
+          "english": "The salad has lime and olives.",
+          "translation": "沙拉有青柠和橄榄。",
+          "wordIds": ["word-lime", "word-olive", "word-salad", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：沙拉有青柠和橄榄。"
+        },
+        {
+          "id": "nuts-and-fruit-recognize-5-other",
+          "english": "The menu has peanuts and almonds.",
+          "translation": "菜单有花生和扁桃仁。",
+          "wordIds": ["word-peanut", "word-almond", "word-menu", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“沙拉有青柠和橄榄。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-order",
+      "kind": "order",
+      "title": "拼出已读的完整句子",
+      "prompt": "按已教资料拼出“菜单有花生和扁桃仁。”。",
+      "requiresWordIds": ["word-peanut", "word-almond", "word-menu", "word-have"],
+      "tokens": ["The", "menu", "has", "peanuts", "and", "almonds."],
+      "options": [
+        {
+          "id": "nuts-and-fruit-order-sentence",
+          "english": "The menu has peanuts and almonds.",
+          "translation": "菜单有花生和扁桃仁。",
+          "wordIds": ["word-peanut", "word-almond", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：菜单有花生和扁桃仁。"
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-choose-bowl",
+      "kind": "choice",
+      "title": "选择本次小碗",
+      "prompt": "扁桃仁碗和核桃碗是两款独立菜单项。选一款。",
+      "requiresWordIds": ["word-almond", "word-bowl", "word-please", "word-walnut"],
+      "options": [
+        {
+          "id": "nuts-and-fruit-choose-bowl-almond",
+          "english": "The almond bowl, please.",
+          "translation": "请给我一份扁桃仁小碗。",
+          "wordIds": ["word-almond", "word-bowl", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一份扁桃仁小碗”，后续沿用本次选择表达。",
+          "effects": { "bowl": "almond" }
+        },
+        {
+          "id": "nuts-and-fruit-choose-bowl-walnut",
+          "english": "The walnut bowl, please.",
+          "translation": "请给我一份核桃小碗。",
+          "wordIds": ["word-walnut", "word-bowl", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一份核桃小碗”，后续沿用本次选择表达。",
+          "effects": { "bowl": "walnut" }
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-express",
+      "kind": "express",
+      "title": "沿用本次选择，完整表达",
+      "prompt": "只使用刚才选择的资料或计划。",
+      "requiresWordIds": ["word-almond", "word-bowl", "word-like", "word-please", "word-walnut"],
+      "speaker": "模拟资料台 Jo",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which bowl would you like?",
+        "replyTranslation": "你想要哪款小碗？"
+      },
+      "cases": [
+        {
+          "when": { "bowl": "almond" },
+          "prompt": "本次选择：一份扁桃仁小碗。请用完整句表达。",
+          "line": "Which bowl would you like?",
+          "lineTranslation": "你想要哪款小碗？",
+          "options": [
+            {
+              "id": "nuts-and-fruit-express-almond",
+              "english": "I'd like the almond bowl, please.",
+              "translation": "我想要一份扁桃仁小碗，谢谢。",
+              "wordIds": ["word-almond", "word-bowl", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了一份扁桃仁小碗。",
+              "accepted": [
+                "I'd like the almond bowl, please.",
+                "Could I have the almond bowl, please?",
+                "May I have the almond bowl, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "bowl": "walnut" },
+          "prompt": "本次选择：一份核桃小碗。请用完整句表达。",
+          "line": "Which bowl would you like?",
+          "lineTranslation": "你想要哪款小碗？",
+          "options": [
+            {
+              "id": "nuts-and-fruit-express-walnut",
+              "english": "I'd like the walnut bowl, please.",
+              "translation": "我想要一份核桃小碗，谢谢。",
+              "wordIds": ["word-walnut", "word-bowl", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了一份核桃小碗。",
+              "accepted": [
+                "I'd like the walnut bowl, please.",
+                "Could I have the walnut bowl, please?",
+                "May I have the walnut bowl, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-nuts-and-fruit-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "bowl": "almond" },
+          "prompt": "你按给定资料完整请求了一份扁桃仁小碗。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "nuts-and-fruit-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nuts-and-fruit-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "bowl": "walnut" },
+          "prompt": "你按给定资料完整请求了一份核桃小碗。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "nuts-and-fruit-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "nuts-and-fruit-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识花生、扁桃仁、核桃、椰子及六种果实，按菜单请求扁桃仁碗或核桃碗。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 172,
+    "theme": "food"
+  }
+}

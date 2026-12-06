@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-basic-needs",
+  "type": "teaching",
+  "title": "说出需求，确认自己是否明白",
+  "description": "在模拟游客服务点说需要水还是帮助，再说明要去的地点；听清时确认，没听清时继续求助。先学 be 与 do 的完整句型。",
+  "contextDefaults": { "need": null, "understanding": null },
+  "words": [
+    {
+      "id": "word-be",
+      "english": "be",
+      "translation": "是；处于（am/is/are 等词形）",
+      "example": "I am here. You are here. The water is here.",
+      "exampleTranslation": "我在这里。你在这里。水在这里。be 随主语变为 am、are、is。"
+    },
+    {
+      "id": "word-do",
+      "english": "do",
+      "translation": "做；用于疑问或否定的助动词",
+      "example": "Do you need water? I do not understand.",
+      "exampleTranslation": "你需要水吗？我不明白。do 在这里帮助构成疑问和否定。"
+    },
+    {
+      "id": "word-go",
+      "english": "go",
+      "translation": "去；前往",
+      "example": "I want to go to the park.",
+      "exampleTranslation": "我想去公园。"
+    },
+    {
+      "id": "word-come",
+      "english": "come",
+      "translation": "来；来到",
+      "example": "Come here, please.",
+      "exampleTranslation": "请到这里来。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want water. I want help.",
+      "exampleTranslation": "我想要水。我想要帮助。"
+    },
+    {
+      "id": "word-know",
+      "english": "know",
+      "translation": "知道；认识",
+      "example": "I know the park.",
+      "exampleTranslation": "我知道这个公园。"
+    },
+    {
+      "id": "word-understand",
+      "english": "understand",
+      "translation": "理解；明白",
+      "example": "I understand. I do not understand. I understand. Thank you. I understand, thanks. It's clear now. Thank you. I don't understand. Could you help me, please? I do not understand. Please help me. Could you help me? I don't understand.",
+      "exampleTranslation": "我明白。我不明白。 我明白了，谢谢你。 我明白，谢谢。 现在清楚了，谢谢你。 我不明白。可以请你帮我吗？ 我不明白。请帮帮我。 可以帮我吗？我不明白。"
+    },
+    {
+      "id": "word-remember",
+      "english": "remember",
+      "translation": "记得；记住",
+      "example": "I remember the name.",
+      "exampleTranslation": "我记得这个名字。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "I need water, please.",
+      "exampleTranslation": "我需要水，谢谢。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I need help, please.",
+      "exampleTranslation": "我需要帮助，谢谢。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I want to go to the park.",
+      "exampleTranslation": "我想去公园。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "I want to go to the museum.",
+      "exampleTranslation": "我想去博物馆。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "Come here, please.",
+      "exampleTranslation": "请到这里来。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "Today, I want to go to the park.",
+      "exampleTranslation": "今天我想去公园。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you help me, please?",
+      "exampleTranslation": "可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "basic-needs-group-needs",
+      "title": "用完整句型说需求",
+      "wordIds": ["word-be", "word-do", "word-need", "word-want", "word-water", "word-help", "word-please"]
+    },
+    {
+      "id": "basic-needs-group-places",
+      "title": "去和来，方向由说话人决定",
+      "wordIds": ["word-go", "word-come", "word-here", "word-park", "word-museum"]
+    },
+    {
+      "id": "basic-needs-group-understanding",
+      "title": "知道、记得和明白",
+      "wordIds": ["word-know", "word-understand", "word-remember", "word-today"]
+    }
+  ],
+  "resultFields": [
+    { "key": "need", "title": "本次需求", "values": { "water": "需要水", "help": "需要帮助" } },
+    {
+      "key": "understanding",
+      "title": "理解情况",
+      "values": { "clear": "说明已明白", "repeat": "说明不明白并求助" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-basic-needs-teach-needs",
+      "kind": "teach",
+      "title": "用完整句型说需求",
+      "prompt": "这是虚构游客服务点。be 在例句里变为 am/is/are：I am here 表示我在这里；do 帮助构成 Do you need water? 和 I do not understand。先读完整句，再选择自己的需求。",
+      "requiresWordIds": [],
+      "groupId": "basic-needs-group-needs"
+    },
+    {
+      "id": "unit-basic-needs-recognize-question",
+      "kind": "recognize",
+      "title": "听懂对方的问题",
+      "prompt": "服务员问你是否需要水，同时说明自己可以帮忙；选择对应的句子。",
+      "requiresWordIds": ["word-do", "word-be", "word-need", "word-water", "word-help"],
+      "speaker": "服务员",
+      "line": "Do you need water? I am here to help.",
+      "lineTranslation": "你需要水吗？我在这里提供帮助。",
+      "options": [
+        {
+          "id": "basic-needs-question-water",
+          "english": "Do you need water? I am here to help.",
+          "translation": "你需要水吗？我在这里提供帮助。",
+          "wordIds": ["word-do", "word-be", "word-need", "word-water", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "basic-needs-question-help",
+          "english": "Do you need help? The water is here.",
+          "translation": "你需要帮助吗？水在这里。",
+          "wordIds": ["word-do", "word-be", "word-need", "word-help", "word-water"],
+          "acceptable": false,
+          "feedback": "这句先问帮助；本页先问你是否需要水。"
+        }
+      ]
+    },
+    {
+      "id": "unit-basic-needs-choose-need",
+      "kind": "choice",
+      "title": "选择你要说的需求",
+      "prompt": "水和帮助均可选，用本次选择接着表达。",
+      "requiresWordIds": ["word-want", "word-water", "word-help"],
+      "options": [
+        {
+          "id": "basic-needs-need-water",
+          "english": "I want water.",
+          "translation": "我想要水。",
+          "wordIds": ["word-want", "word-water"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "need": "water" }
+        },
+        {
+          "id": "basic-needs-need-help",
+          "english": "I want help.",
+          "translation": "我想要帮助。",
+          "wordIds": ["word-want", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "need": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-basic-needs-express-need",
+      "kind": "express",
+      "title": "礼貌地说出需求",
+      "prompt": "用自己选的需求说一句。",
+      "requiresWordIds": ["word-need", "word-water", "word-please", "word-help"],
+      "cases": [
+        {
+          "when": { "need": "water" },
+          "prompt": "你选了水，请礼貌地说需要水。",
+          "options": [
+            {
+              "id": "basic-needs-express-need-water",
+              "english": "I need water, please.",
+              "translation": "我需要水，谢谢。",
+              "wordIds": ["word-need", "word-water", "word-please"],
+              "acceptable": true,
+              "feedback": "你说清了本次需求，这是提出请求。",
+              "accepted": [
+                "I need water, please.",
+                "I'd like some water, please.",
+                "Could I have some water, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "need": "help" },
+          "prompt": "你选了帮助，请礼貌地求助。",
+          "options": [
+            {
+              "id": "basic-needs-express-need-help",
+              "english": "I need help, please.",
+              "translation": "我需要帮助，谢谢。",
+              "wordIds": ["word-need", "word-help", "word-please"],
+              "acceptable": true,
+              "feedback": "你说清了本次需求，这是提出请求。",
+              "accepted": [
+                "I need help, please.",
+                "I'd like some help, please.",
+                "Could you help me, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-basic-needs-teach-places",
+      "kind": "teach",
+      "title": "去和来，方向由说话人决定",
+      "prompt": "go 表示去某地；come 表示到说话人这里来。本次服务员站在你附近，请你 Come here, please；你想去公园，也可以在另一张标签读到去博物馆。",
+      "requiresWordIds": [],
+      "groupId": "basic-needs-group-places"
+    },
+    {
+      "id": "unit-basic-needs-recognize-destination",
+      "kind": "recognize",
+      "title": "读懂想去的地点",
+      "prompt": "本次游客说想去公园，选择对应句子。",
+      "requiresWordIds": ["word-want", "word-go", "word-park", "word-museum"],
+      "speaker": "游客",
+      "line": "I want to go to the park.",
+      "lineTranslation": "我想去公园。",
+      "options": [
+        {
+          "id": "basic-needs-destination-park",
+          "english": "I want to go to the park.",
+          "translation": "我想去公园。",
+          "wordIds": ["word-want", "word-go", "word-park"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "basic-needs-destination-museum",
+          "english": "I want to go to the museum.",
+          "translation": "我想去博物馆。",
+          "wordIds": ["word-want", "word-go", "word-museum"],
+          "acceptable": false,
+          "feedback": "本次说的是公园，museum 是另一处地点。"
+        }
+      ]
+    },
+    {
+      "id": "unit-basic-needs-order-come",
+      "kind": "order",
+      "title": "请对方到这里来",
+      "prompt": "按前面的完整例句，请同伴到你这里。",
+      "requiresWordIds": ["word-come", "word-here", "word-please"],
+      "tokens": ["Come", "here,", "please."],
+      "options": [
+        {
+          "id": "basic-needs-order-come-right",
+          "english": "Come here, please.",
+          "translation": "请到这里来。",
+          "wordIds": ["word-come", "word-here", "word-please"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-basic-needs-teach-understanding",
+      "kind": "teach",
+      "title": "知道、记得和明白",
+      "prompt": "know 表示知道或认识，remember 表示记得，understand 表示明白。I know the park 和 I remember the name 是本次给定的两项事实；不明白时可以直接说明，再请求帮助。",
+      "requiresWordIds": [],
+      "groupId": "basic-needs-group-understanding"
+    },
+    {
+      "id": "unit-basic-needs-recognize-memory",
+      "kind": "recognize",
+      "title": "分清知道和记得",
+      "prompt": "本次两项事实是知道这个公园、记得它的名字。",
+      "requiresWordIds": ["word-know", "word-park", "word-remember", "word-museum"],
+      "speaker": "游客",
+      "line": "I know the park. I remember the name.",
+      "lineTranslation": "我知道这个公园。我记得这个名字。",
+      "options": [
+        {
+          "id": "basic-needs-memory-park",
+          "english": "I know the park. I remember the name.",
+          "translation": "我知道这个公园。我记得这个名字。",
+          "wordIds": ["word-know", "word-park", "word-remember"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。"
+        },
+        {
+          "id": "basic-needs-memory-museum",
+          "english": "I know the museum. I remember the name.",
+          "translation": "我知道这个博物馆。我记得这个名字。",
+          "wordIds": ["word-know", "word-museum", "word-remember"],
+          "acceptable": false,
+          "feedback": "记得名字的句子相同，但本次地点是公园。"
+        }
+      ]
+    },
+    {
+      "id": "unit-basic-needs-choose-understanding",
+      "kind": "choice",
+      "title": "说明你是否明白",
+      "prompt": "这里按你的练习意愿选择；不明白时继续求助也能完成沟通。",
+      "requiresWordIds": ["word-understand", "word-do"],
+      "options": [
+        {
+          "id": "basic-needs-understanding-clear",
+          "english": "I understand.",
+          "translation": "我明白。",
+          "wordIds": ["word-understand"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "understanding": "clear" }
+        },
+        {
+          "id": "basic-needs-understanding-repeat",
+          "english": "I do not understand.",
+          "translation": "我不明白。",
+          "wordIds": ["word-do", "word-understand"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的信息。",
+          "effects": { "understanding": "repeat" }
+        }
+      ]
+    },
+    {
+      "id": "unit-basic-needs-express-understanding",
+      "kind": "express",
+      "title": "按实际情况回应",
+      "prompt": "明白就确认，不明白就说明并求助。",
+      "requiresWordIds": ["word-understand", "word-do", "word-help", "word-please"],
+      "cases": [
+        {
+          "when": { "understanding": "clear" },
+          "options": [
+            {
+              "id": "basic-needs-understanding-clear",
+              "english": "I understand. Thank you.",
+              "translation": "我明白了，谢谢你。",
+              "wordIds": ["word-understand"],
+              "acceptable": true,
+              "feedback": "你说明了已明白。",
+              "accepted": ["I understand. Thank you.", "I understand, thanks.", "It's clear now. Thank you."]
+            }
+          ]
+        },
+        {
+          "when": { "understanding": "repeat" },
+          "options": [
+            {
+              "id": "basic-needs-understanding-repeat",
+              "english": "I don't understand. Could you help me, please?",
+              "translation": "我不明白。可以请你帮我吗？",
+              "wordIds": ["word-do", "word-understand", "word-help", "word-please"],
+              "acceptable": true,
+              "feedback": "你说明了不明白并提出求助。",
+              "accepted": [
+                "I don't understand. Could you help me, please?",
+                "I do not understand. Please help me.",
+                "Could you help me? I don't understand."
+              ]
+            }
+          ]
+        }
+      ],
+      "speaker": "你"
+    },
+    {
+      "id": "unit-basic-needs-review",
+      "kind": "review",
+      "title": "回顾本次沟通",
+      "prompt": "按本次实际选择回顾词句。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "need": "water", "understanding": "clear" },
+          "prompt": "这次你说需要水，练了到这里来和去公园；最后说明已明白。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "basic-needs-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "basic-needs-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "water", "understanding": "repeat" },
+          "prompt": "这次你说需要水，练了到这里来和去公园；最后说明不明白并继续求助。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "basic-needs-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "basic-needs-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "help", "understanding": "clear" },
+          "prompt": "这次你说需要帮助，练了到这里来和去公园；最后说明已明白。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "basic-needs-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "basic-needs-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "need": "help", "understanding": "repeat" },
+          "prompt": "这次你说需要帮助，练了到这里来和去公园；最后说明不明白并继续求助。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "basic-needs-review-again",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课单词和例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看词卡，再用本次情境表达一次。"
+            },
+            {
+              "id": "basic-needs-review-change",
+              "english": "想换一种选择再试",
+              "translation": "下次换一种选择再练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟游客服务点说需要水还是帮助，再说明要去的地点；听清时确认，没听清时继续求助。先学 be 与 do 的完整句型。",
+    "icon": "hello",
+    "minutes": 12,
+    "order": 36,
+    "theme": "communication"
+  }
+}

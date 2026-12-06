@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-roles-and-tasks",
+  "type": "teaching",
+  "title": "读岗位故事，计划读任务卡或练习样例面试",
+  "description": "按虚构故事分清职位、职业生涯、岗位和同事，只表达接下来的阅读或练习计划。",
+  "contextDefaults": { "study-task": null },
+  "words": [
+    {
+      "id": "word-job",
+      "english": "job",
+      "translation": "工作；职位",
+      "example": "This job is one step in the character's planned career.",
+      "exampleTranslation": "这份工作是角色计划职业生涯中的一步。"
+    },
+    {
+      "id": "word-career",
+      "english": "career",
+      "translation": "职业生涯",
+      "example": "This job is one step in the character's planned career.",
+      "exampleTranslation": "这份工作是角色计划职业生涯中的一步。"
+    },
+    {
+      "id": "word-profession",
+      "english": "profession",
+      "translation": "职业；专业行业",
+      "example": "The form lists the worker's profession.",
+      "exampleTranslation": "表格列出这位工作者的职业。"
+    },
+    {
+      "id": "word-worker",
+      "english": "worker",
+      "translation": "工人；工作者",
+      "example": "The form lists the worker's profession.",
+      "exampleTranslation": "表格列出这位工作者的职业。"
+    },
+    {
+      "id": "word-manager",
+      "english": "manager",
+      "translation": "经理；管理者",
+      "example": "The manager is Lin, and the director is Mei.",
+      "exampleTranslation": "经理是Lin，主管是Mei。"
+    },
+    {
+      "id": "word-director",
+      "english": "director",
+      "translation": "主管；总监；导演",
+      "example": "The manager is Lin, and the director is Mei.",
+      "exampleTranslation": "经理是Lin，主管是Mei。"
+    },
+    {
+      "id": "word-colleague",
+      "english": "colleague",
+      "translation": "同事",
+      "example": "My colleague will join the sample interview.",
+      "exampleTranslation": "我的同事将参加这场样例面试。"
+    },
+    {
+      "id": "word-interview",
+      "english": "interview",
+      "translation": "面试；访谈",
+      "example": "My colleague will join the sample interview. I will practice the sample interview.",
+      "exampleTranslation": "我的同事将参加这场样例面试。 我会练习这场样例面试。"
+    },
+    {
+      "id": "word-task",
+      "english": "task",
+      "translation": "任务",
+      "example": "The task is to practice the sample interview.",
+      "exampleTranslation": "任务是练习这场样例面试。"
+    },
+    {
+      "id": "word-practice",
+      "english": "practice",
+      "translation": "练习；实践",
+      "example": "The task is to practice the sample interview. I plan to practice the sample interview.",
+      "exampleTranslation": "任务是练习这场样例面试。 我会练习这场样例面试。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will read the task card. I am going to read the task card.",
+      "exampleTranslation": "我会读任务卡。 我会读任务卡。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the task card. I plan to read the task card.",
+      "exampleTranslation": "我会读任务卡。 我会读任务卡。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "The card gives a practice task.",
+      "exampleTranslation": "卡片给出一个练习任务。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I plan to practice the sample interview.",
+      "exampleTranslation": "我计划练习这场样例面试。"
+    },
+    {
+      "id": "word-sample",
+      "english": "sample",
+      "translation": "样品；样本",
+      "example": "The interview is a sample role conversation. I am going to practice the sample interview.",
+      "exampleTranslation": "面试是一个样例角色对话。 我会练习这场样例面试。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-roles-and-tasks-first",
+      "title": "工作、职业与岗位称呼",
+      "wordIds": ["word-job", "word-career", "word-profession", "word-worker", "word-manager"]
+    },
+    {
+      "id": "group-roles-and-tasks-second",
+      "title": "主管、同事与练习任务",
+      "wordIds": ["word-director", "word-colleague", "word-interview", "word-task", "word-practice"]
+    },
+    {
+      "id": "group-roles-and-tasks-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-read", "word-card", "word-plan", "word-sample"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "study-task",
+      "title": "选下一步学习任务",
+      "values": { "read": "读任务卡", "practice": "练习样例面试" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-roles-and-tasks-teach-1",
+      "kind": "teach",
+      "title": "工作、职业与岗位称呼",
+      "prompt": "虚构成人角色Lin的职业故事给一个工作及计划职业生涯，工作者表格明列职业。岗位卡直接给经理Lin与主管Mei的称呼，不由称呼推断能力或资格。同事Jo计划参加样例面试，任务是练习该样例。这里的面试只是角色对话，所有阅读与练习尚待执行。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-roles-and-tasks-first"
+    },
+    {
+      "id": "unit-roles-and-tasks-teach-2",
+      "kind": "teach",
+      "title": "主管、同事与练习任务",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-roles-and-tasks-second"
+    },
+    {
+      "id": "unit-roles-and-tasks-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-roles-and-tasks-support"
+    },
+    {
+      "id": "unit-roles-and-tasks-recognize-1",
+      "kind": "recognize",
+      "title": "分清工作与职业生涯",
+      "prompt": "卡A是虚构成人角色故事，不表示你的真实求职结果。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-job", "word-career", "word-plan", "word-profession", "word-worker"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "This job is one step in the character's planned career.",
+      "lineTranslation": "这份工作是角色计划职业生涯中的一步。",
+      "options": [
+        {
+          "id": "unit-roles-and-tasks-recognize-1-yes",
+          "english": "This job is one step in the character's planned career.",
+          "translation": "这份工作是角色计划职业生涯中的一步。",
+          "wordIds": ["word-job", "word-career", "word-plan"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-roles-and-tasks-recognize-1-other",
+          "english": "The form lists the worker's profession.",
+          "translation": "表格列出这位工作者的职业。",
+          "wordIds": ["word-profession", "word-worker"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-roles-and-tasks-recognize-2",
+      "kind": "recognize",
+      "title": "按表格读职业名称",
+      "prompt": "卡B已给职业，不从衣着或个人表现猜职业。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-profession", "word-worker", "word-manager", "word-director"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The form lists the worker's profession.",
+      "lineTranslation": "表格列出这位工作者的职业。",
+      "options": [
+        {
+          "id": "unit-roles-and-tasks-recognize-2-yes",
+          "english": "The form lists the worker's profession.",
+          "translation": "表格列出这位工作者的职业。",
+          "wordIds": ["word-profession", "word-worker"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-roles-and-tasks-recognize-2-other",
+          "english": "The manager is Lin, and the director is Mei.",
+          "translation": "经理是Lin，主管是Mei。",
+          "wordIds": ["word-manager", "word-director"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-roles-and-tasks-recognize-3",
+      "kind": "recognize",
+      "title": "读两个岗位称呼",
+      "prompt": "卡C直接给称呼，不推断谁有更强能力或何种资格。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-manager",
+        "word-director",
+        "word-colleague",
+        "word-interview",
+        "word-i",
+        "word-sample"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The manager is Lin, and the director is Mei.",
+      "lineTranslation": "经理是Lin，主管是Mei。",
+      "options": [
+        {
+          "id": "unit-roles-and-tasks-recognize-3-yes",
+          "english": "The manager is Lin, and the director is Mei.",
+          "translation": "经理是Lin，主管是Mei。",
+          "wordIds": ["word-manager", "word-director"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-roles-and-tasks-recognize-3-other",
+          "english": "My colleague will join the sample interview.",
+          "translation": "我的同事将参加这场样例面试。",
+          "wordIds": ["word-colleague", "word-interview", "word-i", "word-sample"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-roles-and-tasks-recognize-4",
+      "kind": "recognize",
+      "title": "保留同事参加练习的计划",
+      "prompt": "卡D是将进行的角色对话，不是已面试或获得工作的消息。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-colleague",
+        "word-interview",
+        "word-i",
+        "word-sample",
+        "word-task",
+        "word-practice"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "My colleague will join the sample interview.",
+      "lineTranslation": "我的同事将参加这场样例面试。",
+      "options": [
+        {
+          "id": "unit-roles-and-tasks-recognize-4-yes",
+          "english": "My colleague will join the sample interview.",
+          "translation": "我的同事将参加这场样例面试。",
+          "wordIds": ["word-colleague", "word-interview", "word-i", "word-sample"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-roles-and-tasks-recognize-4-other",
+          "english": "The task is to practice the sample interview.",
+          "translation": "任务是练习这场样例面试。",
+          "wordIds": ["word-interview", "word-task", "word-practice", "word-sample"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-roles-and-tasks-recognize-5",
+      "kind": "recognize",
+      "title": "分清任务与练习动作",
+      "prompt": "卡E说明待执行练习任务，不承诺真实面试结果。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-interview",
+        "word-task",
+        "word-practice",
+        "word-sample",
+        "word-job",
+        "word-career",
+        "word-plan"
+      ],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The task is to practice the sample interview.",
+      "lineTranslation": "任务是练习这场样例面试。",
+      "options": [
+        {
+          "id": "unit-roles-and-tasks-recognize-5-yes",
+          "english": "The task is to practice the sample interview.",
+          "translation": "任务是练习这场样例面试。",
+          "wordIds": ["word-interview", "word-task", "word-practice", "word-sample"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-roles-and-tasks-recognize-5-other",
+          "english": "This job is one step in the character's planned career.",
+          "translation": "这份工作是角色计划职业生涯中的一步。",
+          "wordIds": ["word-job", "word-career", "word-plan"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-roles-and-tasks-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我会读任务卡。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-task", "word-i", "word-read", "word-card"],
+      "tokens": ["I", "will", "read", "the", "task", "card."],
+      "options": [
+        {
+          "id": "unit-roles-and-tasks-order-answer",
+          "english": "I will read the task card.",
+          "translation": "我会读任务卡。",
+          "wordIds": ["word-task", "word-i", "word-read", "word-card"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I will read the task card."]
+        }
+      ]
+    },
+    {
+      "id": "unit-roles-and-tasks-choice",
+      "kind": "choice",
+      "title": "选下一步学习任务",
+      "prompt": "可先读已有任务卡，或练习样例面试对话。两项都只是计划。",
+      "requiresWordIds": [
+        "word-task",
+        "word-i",
+        "word-read",
+        "word-card",
+        "word-interview",
+        "word-practice",
+        "word-sample"
+      ],
+      "options": [
+        {
+          "id": "unit-roles-and-tasks-choose-read",
+          "english": "I will read the task card.",
+          "translation": "我会读任务卡。",
+          "wordIds": ["word-task", "word-i", "word-read", "word-card"],
+          "acceptable": true,
+          "feedback": "你选择了读任务卡。接下来用这一项做完整表达。",
+          "effects": { "study-task": "read" }
+        },
+        {
+          "id": "unit-roles-and-tasks-choose-practice",
+          "english": "I will practice the sample interview.",
+          "translation": "我会练习这场样例面试。",
+          "wordIds": ["word-interview", "word-practice", "word-i", "word-sample"],
+          "acceptable": true,
+          "feedback": "你选择了练习样例面试。接下来用这一项做完整表达。",
+          "effects": { "study-task": "practice" }
+        }
+      ]
+    },
+    {
+      "id": "unit-roles-and-tasks-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "把所选阅读或练习保留为下一步计划。",
+      "requiresWordIds": [
+        "word-task",
+        "word-i",
+        "word-read",
+        "word-card",
+        "word-interview",
+        "word-practice",
+        "word-sample"
+      ],
+      "speaker": "虚构练习搭档 Mei",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你计划做什么？",
+      "cases": [
+        {
+          "when": { "study-task": "read" },
+          "prompt": "把所选阅读或练习保留为下一步计划。",
+          "options": [
+            {
+              "id": "unit-roles-and-tasks-express-read",
+              "english": "I will read the task card.",
+              "translation": "我会读任务卡。",
+              "wordIds": ["word-task", "word-i", "word-read", "word-card"],
+              "acceptable": true,
+              "feedback": "你计划读给定任务卡，尚未完成阅读或岗位申请。",
+              "accepted": [
+                "I will read the task card.",
+                "I am going to read the task card.",
+                "I plan to read the task card."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "study-task": "practice" },
+          "prompt": "把所选阅读或练习保留为下一步计划。",
+          "options": [
+            {
+              "id": "unit-roles-and-tasks-express-practice",
+              "english": "I will practice the sample interview.",
+              "translation": "我会练习这场样例面试。",
+              "wordIds": ["word-interview", "word-practice", "word-i", "word-sample"],
+              "acceptable": true,
+              "feedback": "你计划练习虚构样例面试，没有真实面试、任职或录取结果。",
+              "accepted": [
+                "I will practice the sample interview.",
+                "I am going to practice the sample interview.",
+                "I plan to practice the sample interview."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你计划做什么？"
+      }
+    },
+    {
+      "id": "unit-roles-and-tasks-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "study-task": "read" },
+          "prompt": "你计划读给定任务卡，尚未完成阅读或岗位申请。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-roles-and-tasks-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-roles-and-tasks-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "study-task": "practice" },
+          "prompt": "你计划练习虚构样例面试，没有真实面试、任职或录取结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-roles-and-tasks-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-roles-and-tasks-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构故事分清职位、职业生涯、岗位和同事，只表达接下来的阅读或练习计划。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 198,
+    "theme": "social"
+  }
+}

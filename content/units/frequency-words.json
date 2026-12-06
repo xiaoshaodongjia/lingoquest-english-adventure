@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-frequency-words",
+  "type": "teaching",
+  "title": "按习惯与事件卡说频次，保留一次和两次",
+  "description": "用独立虚构人物卡读常常、有时、通常、从不、每周一次或两次，以及突然、立即、终于和最近；表达所选步行习惯与会面频次。",
+  "contextDefaults": { "habit": null, "meeting": null },
+  "words": [
+    {
+      "id": "word-often",
+      "english": "often",
+      "translation": "常常；经常",
+      "example": "Lin often walks to the park.",
+      "exampleTranslation": "Lin常常步行去公园。"
+    },
+    {
+      "id": "word-sometimes",
+      "english": "sometimes",
+      "translation": "有时；偶尔",
+      "example": "Jo sometimes goes by bus. I sometimes walk to the park. I sometimes go to the park on foot. Sometimes, I walk to the park.",
+      "exampleTranslation": "Jo有时乘公共汽车去。 我有时步行去公园。 我有时步行去公园。 我有时步行去公园。"
+    },
+    {
+      "id": "word-usually",
+      "english": "usually",
+      "translation": "通常；一般",
+      "example": "I usually read at night. I usually walk to the park. I usually go to the park on foot. Usually, I walk to the park.",
+      "exampleTranslation": "我通常在晚上阅读。 我通常步行去公园。 我通常步行去公园。 我通常步行去公园。"
+    },
+    {
+      "id": "word-never",
+      "english": "never",
+      "translation": "从不；绝不",
+      "example": "I never watch movies at night.",
+      "exampleTranslation": "我从不在晚上看电影。范围限定晚上，不表示所有时段都不看电影。"
+    },
+    {
+      "id": "word-once",
+      "english": "once",
+      "translation": "一次；曾经",
+      "example": "I meet my friend once a week. My friend and I meet once each week. Once a week, I meet my friend.",
+      "exampleTranslation": "我每周和朋友会面一次。本句once表示一次。 我和朋友每周会面一次。 我每周和朋友会面一次。"
+    },
+    {
+      "id": "word-twice",
+      "english": "twice",
+      "translation": "两次",
+      "example": "I meet my friend twice a week. My friend and I meet twice each week. Twice a week, I meet my friend.",
+      "exampleTranslation": "我每周和朋友会面两次。 我和朋友每周会面两次。 我每周和朋友会面两次。"
+    },
+    {
+      "id": "word-suddenly",
+      "english": "suddenly",
+      "translation": "突然",
+      "example": "The light suddenly went out.",
+      "exampleTranslation": "灯突然熄灭了。事件卡已经明确写出这个变化。"
+    },
+    {
+      "id": "word-immediately",
+      "english": "immediately",
+      "translation": "立即；马上",
+      "example": "I immediately asked for help.",
+      "exampleTranslation": "我立即请求帮助。事件卡明确标为没有等待就求助。"
+    },
+    {
+      "id": "word-eventually",
+      "english": "eventually",
+      "translation": "最终；终于",
+      "example": "I eventually got a reply.",
+      "exampleTranslation": "我终于得到回复。独立事件卡明确写等待后收到回复。"
+    },
+    {
+      "id": "word-recently",
+      "english": "recently",
+      "translation": "最近；近来",
+      "example": "I recently visited the museum.",
+      "exampleTranslation": "我最近参观了博物馆。独立人物卡明确给出这一自述。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I usually read at night. I never watch movies at night.",
+      "exampleTranslation": "我通常晚上阅读，从不晚上看电影。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "Lin often walks to the park. Jo sometimes goes by bus.",
+      "exampleTranslation": "Lin常常步行去公园，Jo有时乘公共汽车。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "Lin often walks to the park. Jo sometimes goes by bus.",
+      "exampleTranslation": "Lin常常步行去公园，Jo有时乘公共汽车。"
+    },
+    {
+      "id": "word-go",
+      "english": "go",
+      "translation": "去；前往",
+      "example": "Lin often walks to the park. Jo sometimes goes by bus.",
+      "exampleTranslation": "Lin常常步行去公园，Jo有时乘公共汽车。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "Lin often walks to the park. Jo sometimes goes by bus.",
+      "exampleTranslation": "Lin常常步行去公园，Jo有时乘公共汽车。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I usually read at night. I never watch movies at night.",
+      "exampleTranslation": "我通常晚上阅读，从不晚上看电影。"
+    },
+    {
+      "id": "word-night",
+      "english": "night",
+      "translation": "夜晚；住宿的一晚",
+      "example": "I usually read at night. I never watch movies at night.",
+      "exampleTranslation": "我通常晚上阅读，从不晚上看电影。"
+    },
+    {
+      "id": "word-watch",
+      "english": "watch",
+      "translation": "观看",
+      "example": "I usually read at night. I never watch movies at night.",
+      "exampleTranslation": "我通常晚上阅读，从不晚上看电影。"
+    },
+    {
+      "id": "word-movie",
+      "english": "movie",
+      "translation": "电影",
+      "example": "I usually read at night. I never watch movies at night.",
+      "exampleTranslation": "我通常晚上阅读，从不晚上看电影。"
+    },
+    {
+      "id": "word-meet",
+      "english": "meet",
+      "translation": "遇见；认识",
+      "example": "I meet my friend once a week.",
+      "exampleTranslation": "我每周和朋友会面一次。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "I meet my friend once a week.",
+      "exampleTranslation": "我每周和朋友会面一次。"
+    },
+    {
+      "id": "word-week",
+      "english": "week",
+      "translation": "周；星期",
+      "example": "Card A says once a week. Card B says twice a week.",
+      "exampleTranslation": "A卡写每周一次，B卡写每周两次。"
+    },
+    {
+      "id": "word-light",
+      "english": "light",
+      "translation": "灯；光",
+      "example": "The light suddenly went out. I immediately asked for help.",
+      "exampleTranslation": "灯突然灭了，我立即请求帮助。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "The light suddenly went out. I immediately asked for help.",
+      "exampleTranslation": "灯突然灭了，我立即请求帮助。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "The light suddenly went out. I immediately asked for help.",
+      "exampleTranslation": "灯突然灭了，我立即请求帮助。"
+    },
+    {
+      "id": "word-get",
+      "english": "get",
+      "translation": "得到；取得",
+      "example": "I eventually got a reply.",
+      "exampleTranslation": "我终于得到回复。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "frequency-words-group-set-1",
+      "title": "读不同人的习惯卡",
+      "wordIds": [
+        "word-often",
+        "word-sometimes",
+        "word-usually",
+        "word-never",
+        "word-once",
+        "word-twice",
+        "word-suddenly",
+        "word-immediately",
+        "word-eventually"
+      ]
+    },
+    {
+      "id": "frequency-words-group-set-2",
+      "title": "每周一次与两次，数量直接给定",
+      "wordIds": [
+        "word-recently",
+        "word-i",
+        "word-walk",
+        "word-park",
+        "word-go",
+        "word-bus",
+        "word-read",
+        "word-night",
+        "word-watch"
+      ]
+    },
+    {
+      "id": "frequency-words-group-set-3",
+      "title": "事件时间关系也由卡明示",
+      "wordIds": [
+        "word-movie",
+        "word-meet",
+        "word-friend",
+        "word-week",
+        "word-light",
+        "word-ask",
+        "word-help",
+        "word-get"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "habit",
+      "title": "选一张步行习惯卡",
+      "values": { "usually": "通常步行去公园", "sometimes": "有时步行去公园" }
+    },
+    {
+      "key": "meeting",
+      "title": "选每周会面次数卡",
+      "values": { "once": "每周会面一次", "twice": "每周会面两次" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-frequency-words-teach-set-1",
+      "kind": "teach",
+      "title": "读不同人的习惯卡",
+      "prompt": "这些都是虚构人物自述。often是常常，sometimes是有时，usually是通常，never是从不；各句的动作与时间范围分别保留，不能把通常改成总是。",
+      "requiresWordIds": [],
+      "groupId": "frequency-words-group-set-1"
+    },
+    {
+      "id": "unit-frequency-words-teach-set-2",
+      "kind": "teach",
+      "title": "每周一次与两次，数量直接给定",
+      "prompt": "两张会面习惯卡直接写每周一次或每周两次，不根据日历计算。后面的三条表达都保留once或twice和每周这个区间。",
+      "requiresWordIds": [],
+      "groupId": "frequency-words-group-set-2"
+    },
+    {
+      "id": "unit-frequency-words-teach-set-3",
+      "kind": "teach",
+      "title": "事件时间关系也由卡明示",
+      "prompt": "一张事件卡写灯突然灭、人物立即求助；另一张写等待后终于收到回复，第三张写最近参观博物馆。这里只读卡片已有事实，再选两种习惯表达。",
+      "requiresWordIds": [],
+      "groupId": "frequency-words-group-set-3"
+    },
+    {
+      "id": "unit-frequency-words-recognize-often-sometimes",
+      "kind": "recognize",
+      "title": "常常和有时各是谁的习惯",
+      "prompt": "Lin常常步行，Jo有时乘公共汽车。",
+      "requiresWordIds": ["word-often", "word-sometimes", "word-walk", "word-park", "word-go", "word-bus"],
+      "speaker": "情境卡",
+      "line": "Lin often walks to the park. Jo sometimes goes by bus.",
+      "lineTranslation": "Lin常常步行去公园，Jo有时乘公共汽车。",
+      "options": [
+        {
+          "id": "frequency-words-recognize-often-sometimes-right",
+          "english": "Lin often walks to the park. Jo sometimes goes by bus.",
+          "translation": "Lin常常步行去公园，Jo有时乘公共汽车。",
+          "wordIds": ["word-often", "word-sometimes", "word-walk", "word-park", "word-go", "word-bus"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "frequency-words-recognize-often-sometimes-other",
+          "english": "Lin sometimes walks to the park. Jo often goes by bus.",
+          "translation": "Lin有时步行去公园，Jo常常乘公共汽车。",
+          "wordIds": ["word-sometimes", "word-often", "word-walk", "word-park", "word-go", "word-bus"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-recognize-usually-never",
+      "kind": "recognize",
+      "title": "保留通常与晚上从不",
+      "prompt": "角色卡通常晚上阅读，从不晚上看电影。",
+      "requiresWordIds": [
+        "word-i",
+        "word-usually",
+        "word-never",
+        "word-read",
+        "word-night",
+        "word-watch",
+        "word-movie"
+      ],
+      "speaker": "虚构习惯卡",
+      "line": "I usually read at night. I never watch movies at night.",
+      "lineTranslation": "我通常晚上阅读，从不晚上看电影。",
+      "options": [
+        {
+          "id": "frequency-words-recognize-usually-never-right",
+          "english": "I usually read at night. I never watch movies at night.",
+          "translation": "我通常晚上阅读，从不晚上看电影。",
+          "wordIds": [
+            "word-i",
+            "word-usually",
+            "word-never",
+            "word-read",
+            "word-night",
+            "word-watch",
+            "word-movie"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "frequency-words-recognize-usually-never-other",
+          "english": "I never read at night. I usually watch movies at night.",
+          "translation": "我从不晚上阅读，通常晚上看电影。",
+          "wordIds": [
+            "word-i",
+            "word-never",
+            "word-usually",
+            "word-read",
+            "word-night",
+            "word-watch",
+            "word-movie"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-recognize-once-twice",
+      "kind": "recognize",
+      "title": "对照每周一次与两次的卡",
+      "prompt": "A卡写每周一次，B卡写每周两次。",
+      "requiresWordIds": ["word-once", "word-twice", "word-week"],
+      "speaker": "情境卡",
+      "line": "Card A says once a week. Card B says twice a week.",
+      "lineTranslation": "A卡写每周一次，B卡写每周两次。",
+      "options": [
+        {
+          "id": "frequency-words-recognize-once-twice-right",
+          "english": "Card A says once a week. Card B says twice a week.",
+          "translation": "A卡写每周一次，B卡写每周两次。",
+          "wordIds": ["word-once", "word-twice", "word-week"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "frequency-words-recognize-once-twice-other",
+          "english": "Card A says twice a week. Card B says once a week.",
+          "translation": "A卡写每周两次，B卡写每周一次。",
+          "wordIds": ["word-twice", "word-once", "word-week"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-recognize-suddenly-immediately",
+      "kind": "recognize",
+      "title": "突然变化后立即求助",
+      "prompt": "事件卡已经写灯突然灭，人物立即求助。",
+      "requiresWordIds": [
+        "word-light",
+        "word-suddenly",
+        "word-i",
+        "word-immediately",
+        "word-ask",
+        "word-help",
+        "word-eventually",
+        "word-get"
+      ],
+      "speaker": "虚构事件卡",
+      "line": "The light suddenly went out. I immediately asked for help.",
+      "lineTranslation": "灯突然灭了，我立即请求帮助。",
+      "options": [
+        {
+          "id": "frequency-words-recognize-suddenly-immediately-right",
+          "english": "The light suddenly went out. I immediately asked for help.",
+          "translation": "灯突然灭了，我立即请求帮助。",
+          "wordIds": ["word-light", "word-suddenly", "word-i", "word-immediately", "word-ask", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "frequency-words-recognize-suddenly-immediately-other",
+          "english": "I eventually got a reply.",
+          "translation": "我终于得到回复。",
+          "wordIds": ["word-i", "word-eventually", "word-get"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-recognize-eventually-recently",
+      "kind": "recognize",
+      "title": "等待后终于与最近参观",
+      "prompt": "两张独立卡写终于得到回复、最近参观博物馆。",
+      "requiresWordIds": [
+        "word-i",
+        "word-eventually",
+        "word-recently",
+        "word-get",
+        "word-immediately",
+        "word-ask",
+        "word-help"
+      ],
+      "speaker": "虚构事件卡",
+      "line": "I eventually got a reply. I recently visited the museum.",
+      "lineTranslation": "我终于得到回复，最近参观了博物馆。",
+      "options": [
+        {
+          "id": "frequency-words-recognize-eventually-recently-right",
+          "english": "I eventually got a reply. I recently visited the museum.",
+          "translation": "我终于得到回复，最近参观了博物馆。",
+          "wordIds": ["word-i", "word-eventually", "word-recently", "word-get"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "frequency-words-recognize-eventually-recently-other",
+          "english": "I immediately asked for help.",
+          "translation": "我立即请求帮助。",
+          "wordIds": ["word-i", "word-immediately", "word-ask", "word-help"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-order-once",
+      "kind": "order",
+      "title": "拼出每周会面一次",
+      "prompt": "保留once和a week这个区间。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week"],
+      "speaker": "你",
+      "tokens": ["I", "meet", "my", "friend", "once", "a", "week."],
+      "options": [
+        {
+          "id": "frequency-words-order-once-right",
+          "english": "I meet my friend once a week.",
+          "translation": "我每周和朋友会面一次。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-choose-habit",
+      "kind": "choice",
+      "title": "选一张步行习惯卡",
+      "prompt": "两张独立习惯卡分别写通常步行去公园、或有时步行去公园。",
+      "requiresWordIds": ["word-i", "word-usually", "word-walk", "word-park", "word-sometimes"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "frequency-words-choose-habit-usually",
+          "english": "I usually walk to the park.",
+          "translation": "我通常步行去公园。",
+          "wordIds": ["word-i", "word-usually", "word-walk", "word-park"],
+          "acceptable": true,
+          "feedback": "你选择了通常步行去公园，后面会沿用这个选择。",
+          "effects": { "habit": "usually" }
+        },
+        {
+          "id": "frequency-words-choose-habit-sometimes",
+          "english": "I sometimes walk to the park.",
+          "translation": "我有时步行去公园。",
+          "wordIds": ["word-i", "word-sometimes", "word-walk", "word-park"],
+          "acceptable": true,
+          "feedback": "你选择了有时步行去公园，后面会沿用这个选择。",
+          "effects": { "habit": "sometimes" }
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-express-habit",
+      "kind": "express",
+      "title": "把通常或有时保留在表达中",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-usually", "word-walk", "word-park", "word-sometimes"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "habit": "usually" },
+          "options": [
+            {
+              "id": "frequency-words-habit-usually",
+              "english": "I usually walk to the park.",
+              "translation": "我通常步行去公园。",
+              "wordIds": ["word-i", "word-usually", "word-walk", "word-park"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I usually walk to the park.",
+                "I usually go to the park on foot.",
+                "Usually, I walk to the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "habit": "sometimes" },
+          "options": [
+            {
+              "id": "frequency-words-habit-sometimes",
+              "english": "I sometimes walk to the park.",
+              "translation": "我有时步行去公园。",
+              "wordIds": ["word-i", "word-sometimes", "word-walk", "word-park"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I sometimes walk to the park.",
+                "I sometimes go to the park on foot.",
+                "Sometimes, I walk to the park."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-choose-meet",
+      "kind": "choice",
+      "title": "选每周会面次数卡",
+      "prompt": "两张卡直接给定每周一次或两次。选一张报告。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week", "word-twice"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "frequency-words-choose-meet-once",
+          "english": "I meet my friend once a week.",
+          "translation": "我每周和朋友会面一次。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week"],
+          "acceptable": true,
+          "feedback": "你选择了每周会面一次，后面会沿用这个选择。",
+          "effects": { "meeting": "once" }
+        },
+        {
+          "id": "frequency-words-choose-meet-twice",
+          "english": "I meet my friend twice a week.",
+          "translation": "我每周和朋友会面两次。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-twice", "word-week"],
+          "acceptable": true,
+          "feedback": "你选择了每周会面两次，后面会沿用这个选择。",
+          "effects": { "meeting": "twice" }
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-express-meet",
+      "kind": "express",
+      "title": "说清每周一次或两次",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week", "word-twice"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "meeting": "once" },
+          "options": [
+            {
+              "id": "frequency-words-meet-once",
+              "english": "I meet my friend once a week.",
+              "translation": "我每周和朋友会面一次。",
+              "wordIds": ["word-i", "word-meet", "word-friend", "word-once", "word-week"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I meet my friend once a week.",
+                "My friend and I meet once each week.",
+                "Once a week, I meet my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "meeting": "twice" },
+          "options": [
+            {
+              "id": "frequency-words-meet-twice",
+              "english": "I meet my friend twice a week.",
+              "translation": "我每周和朋友会面两次。",
+              "wordIds": ["word-i", "word-meet", "word-friend", "word-twice", "word-week"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I meet my friend twice a week.",
+                "My friend and I meet twice each week.",
+                "Twice a week, I meet my friend."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-frequency-words-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "habit": "usually", "meeting": "once" },
+          "prompt": "这次你按习惯卡说通常步行去公园，以及每周和朋友会面一次；频率词和每周范围都保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "frequency-words-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "frequency-words-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "habit": "usually", "meeting": "twice" },
+          "prompt": "这次你按习惯卡说通常步行去公园，以及每周和朋友会面两次；频率词和每周范围都保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "frequency-words-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "frequency-words-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "habit": "sometimes", "meeting": "once" },
+          "prompt": "这次你按习惯卡说有时步行去公园，以及每周和朋友会面一次；频率词和每周范围都保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "frequency-words-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "frequency-words-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "habit": "sometimes", "meeting": "twice" },
+          "prompt": "这次你按习惯卡说有时步行去公园，以及每周和朋友会面两次；频率词和每周范围都保留。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "frequency-words-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "frequency-words-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用独立虚构人物卡读常常、有时、通常、从不、每周一次或两次，以及突然、立即、终于和最近；表达所选步行习惯与会面频次。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 106,
+    "theme": "time"
+  }
+}

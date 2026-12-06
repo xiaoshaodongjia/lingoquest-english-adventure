@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-linking-conditions",
+  "type": "teaching",
+  "title": "读范围和条件卡，保留例外与因果",
+  "description": "在虚构公园资料中分辨边界内外和一组资料中的位置，读今日雨中开放与关闭卡，再说明明天带例外的计划或今日改读地图的原因。",
+  "contextDefaults": { "condition-plan": null, "today-focus": null },
+  "words": [
+    {
+      "id": "word-within",
+      "english": "within",
+      "translation": "在……范围内",
+      "example": "The cafe is within the marked area.",
+      "exampleTranslation": "咖啡馆在标示区域内。"
+    },
+    {
+      "id": "word-beyond",
+      "english": "beyond",
+      "translation": "在……以外；超出",
+      "example": "The lake is beyond the marked area.",
+      "exampleTranslation": "湖在标示区域以外。"
+    },
+    {
+      "id": "word-among",
+      "english": "among",
+      "translation": "在……之中（通常三者或以上）",
+      "example": "The map is among three guides.",
+      "exampleTranslation": "地图在三份纸质指南之中。"
+    },
+    {
+      "id": "word-despite",
+      "english": "despite",
+      "translation": "尽管；即使有",
+      "example": "I will walk despite the rain.",
+      "exampleTranslation": "尽管有雨，我仍计划步行。"
+    },
+    {
+      "id": "word-unless",
+      "english": "unless",
+      "translation": "除非；如果不",
+      "example": "I will walk tomorrow unless it rains. Unless it rains, I will walk tomorrow. I plan to walk tomorrow unless it rains.",
+      "exampleTranslation": "我明天会步行，除非下雨。 除非下雨，我明天会步行。 我计划明天步行，除非下雨。"
+    },
+    {
+      "id": "word-whether",
+      "english": "whether",
+      "translation": "是否",
+      "example": "I do not know whether it will rain tomorrow. I will wait inside tomorrow unless the park opens. Unless the park opens, I will wait inside tomorrow. I plan to wait inside tomorrow unless the park opens.",
+      "exampleTranslation": "我不知道明天是否会下雨。 我明天会在室内等，除非公园开放。 除非公园开放，我明天会在室内等。 我计划明天在室内等，除非公园开放。"
+    },
+    {
+      "id": "word-although",
+      "english": "although",
+      "translation": "虽然；尽管",
+      "example": "Although it is raining today, the park is open.",
+      "exampleTranslation": "虽然今天在下雨，公园仍开放。"
+    },
+    {
+      "id": "word-however",
+      "english": "however",
+      "translation": "然而；不过",
+      "example": "The park is open. However, the lake is closed.",
+      "exampleTranslation": "公园开放，不过湖区关闭。"
+    },
+    {
+      "id": "word-therefore",
+      "english": "therefore",
+      "translation": "因此；所以",
+      "example": "The park is closed today; therefore, I will read inside. The park is closed today. Therefore, I will read the map inside. The park is closed today, so I will read the map inside. Because the park is closed today, I will read the map inside.",
+      "exampleTranslation": "公园今天关闭，因此我会在室内读资料。 公园今天关闭，因此我会在室内读地图。 公园今天关闭，所以我会在室内读地图。 因为公园今天关闭，我会在室内读地图。"
+    },
+    {
+      "id": "word-instead",
+      "english": "instead",
+      "translation": "作为替代；改为",
+      "example": "I will read the map instead of walking today. Instead of walking today, I will read the map. Today I will read the map instead of taking a walk.",
+      "exampleTranslation": "今天我会改读地图，不按原来的步行计划走。 今天我会改读地图而不步行。 今天我会改读地图而不步行。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "The map is among three guides. I will walk despite the rain.",
+      "exampleTranslation": "地图在三份指南之中。我尽管有雨仍会步行。"
+    },
+    {
+      "id": "word-area",
+      "english": "area",
+      "translation": "区域",
+      "example": "The cafe is within the marked area. The lake is beyond the marked area.",
+      "exampleTranslation": "咖啡馆在标示区域内。湖在标示区域外。"
+    },
+    {
+      "id": "word-lake",
+      "english": "lake",
+      "translation": "湖",
+      "example": "The cafe is within the marked area. The lake is beyond the marked area.",
+      "exampleTranslation": "咖啡馆在标示区域内。湖在标示区域外。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map is among three guides. I will walk despite the rain.",
+      "exampleTranslation": "地图在三份指南之中。我尽管有雨仍会步行。"
+    },
+    {
+      "id": "word-three",
+      "english": "three",
+      "translation": "三",
+      "example": "The map is among three guides. I will walk despite the rain.",
+      "exampleTranslation": "地图在三份指南之中。我尽管有雨仍会步行。"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "The map is among three guides. I will walk despite the rain.",
+      "exampleTranslation": "地图在三份指南之中。我尽管有雨仍会步行。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "The map is among three guides. I will walk despite the rain.",
+      "exampleTranslation": "地图在三份指南之中。我尽管有雨仍会步行。"
+    },
+    {
+      "id": "word-rain",
+      "english": "rain",
+      "translation": "雨；下雨",
+      "example": "The map is among three guides. I will walk despite the rain.",
+      "exampleTranslation": "地图在三份指南之中。我尽管有雨仍会步行。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "I will walk tomorrow unless it rains. I do not know whether it will rain tomorrow.",
+      "exampleTranslation": "我明天会步行，除非下雨。我不知道明天是否会下雨。"
+    },
+    {
+      "id": "word-know",
+      "english": "know",
+      "translation": "知道；认识",
+      "example": "I will walk tomorrow unless it rains. I do not know whether it will rain tomorrow.",
+      "exampleTranslation": "我明天会步行，除非下雨。我不知道明天是否会下雨。"
+    },
+    {
+      "id": "word-not",
+      "english": "not",
+      "translation": "不；没有（构成否定）",
+      "example": "I will walk tomorrow unless it rains. I do not know whether it will rain tomorrow.",
+      "exampleTranslation": "我明天会步行，除非下雨。我不知道明天是否会下雨。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "Although it is raining today, the park is open. However, the lake is closed.",
+      "exampleTranslation": "虽然今天下雨，公园开放。不过湖区关闭。"
+    },
+    {
+      "id": "word-open",
+      "english": "open",
+      "translation": "开放的；打开；开始营业",
+      "example": "Although it is raining today, the park is open. However, the lake is closed.",
+      "exampleTranslation": "虽然今天下雨，公园开放。不过湖区关闭。"
+    },
+    {
+      "id": "word-close",
+      "english": "close",
+      "translation": "关闭；结束营业",
+      "example": "Although it is raining today, the park is open. However, the lake is closed.",
+      "exampleTranslation": "虽然今天下雨，公园开放。不过湖区关闭。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "Although it is raining today, the park is open. However, the lake is closed.",
+      "exampleTranslation": "虽然今天下雨，公园开放。不过湖区关闭。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "The park is closed today; therefore, I will read inside. I will read the map instead of walking today.",
+      "exampleTranslation": "公园今天关闭，因此我会在室内读资料。今天我会改读地图而不步行。"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "The park is closed today; therefore, I will read inside. I will read the map instead of walking today.",
+      "exampleTranslation": "公园今天关闭，因此我会在室内读资料。今天我会改读地图而不步行。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I will wait inside tomorrow unless the park opens.",
+      "exampleTranslation": "我明天会在室内等，除非公园开放。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "linking-conditions-group-set-1",
+      "title": "位置图先给范围，不推出通行结果",
+      "wordIds": [
+        "word-within",
+        "word-beyond",
+        "word-among",
+        "word-despite",
+        "word-unless",
+        "word-whether",
+        "word-although",
+        "word-however",
+        "word-therefore",
+        "word-instead"
+      ]
+    },
+    {
+      "id": "linking-conditions-group-set-2",
+      "title": "今日雨中卡与明日条件卡分开",
+      "wordIds": [
+        "word-i",
+        "word-area",
+        "word-lake",
+        "word-map",
+        "word-three",
+        "word-guide",
+        "word-walk",
+        "word-rain",
+        "word-tomorrow",
+        "word-know"
+      ]
+    },
+    {
+      "id": "linking-conditions-group-set-3",
+      "title": "今日另一张关闭卡说明改计划",
+      "wordIds": [
+        "word-not",
+        "word-park",
+        "word-open",
+        "word-close",
+        "word-today",
+        "word-read",
+        "word-inside",
+        "word-wait"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "condition-plan",
+      "title": "选一张明日条件策略卡",
+      "values": { "rain": "计划明天步行，除非下雨", "opening": "计划明天在室内等，除非公园开放" }
+    },
+    {
+      "key": "today-focus",
+      "title": "选怎样说明今日B卡的改计划",
+      "values": {
+        "reason": "说明公园关闭，所以计划室内读图",
+        "alternative": "说明今日改读图，替代原步行计划"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-linking-conditions-teach-set-1",
+      "kind": "teach",
+      "title": "位置图先给范围，不推出通行结果",
+      "prompt": "边界图标咖啡馆在区域内、湖在区域外；另一张资料桌图把地图放在三份指南之中。边界内外和among位置都是直接给定。",
+      "requiresWordIds": [],
+      "groupId": "linking-conditions-group-set-1"
+    },
+    {
+      "id": "unit-linking-conditions-teach-set-2",
+      "kind": "teach",
+      "title": "今日雨中卡与明日条件卡分开",
+      "prompt": "今日A卡明确有雨但公园开放、湖区关闭，并给雨中仍步行的计划。明日天气和开放状态未知：可选“除非下雨才不走”或“除非公园开放，否则在室内等”。两种都是未执行计划。",
+      "requiresWordIds": [],
+      "groupId": "linking-conditions-group-set-2"
+    },
+    {
+      "id": "unit-linking-conditions-teach-set-3",
+      "kind": "teach",
+      "title": "今日另一张关闭卡说明改计划",
+      "prompt": "独立今日B卡写公园关闭，所以改在室内读地图；原提议是步行，现改读地图。therefore给明确原因，instead保留被替代的步行。不要把今日A和B当成同一张状态卡。",
+      "requiresWordIds": [],
+      "groupId": "linking-conditions-group-set-3"
+    },
+    {
+      "id": "unit-linking-conditions-recognize-range",
+      "kind": "recognize",
+      "title": "按标示边界读内外",
+      "prompt": "图写咖啡馆在标示区域内，湖在该区域外。",
+      "requiresWordIds": ["word-within", "word-area", "word-lake", "word-beyond"],
+      "speaker": "情境卡",
+      "line": "The cafe is within the marked area. The lake is beyond the marked area.",
+      "lineTranslation": "咖啡馆在标示区域内。湖在标示区域外。",
+      "options": [
+        {
+          "id": "linking-conditions-recognize-range-right",
+          "english": "The cafe is within the marked area. The lake is beyond the marked area.",
+          "translation": "咖啡馆在标示区域内。湖在标示区域外。",
+          "wordIds": ["word-within", "word-area", "word-lake", "word-beyond"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-conditions-recognize-range-other",
+          "english": "The cafe is beyond the marked area. The lake is within the marked area.",
+          "translation": "咖啡馆在标示区域外。湖在标示区域内。",
+          "wordIds": ["word-beyond", "word-area", "word-lake", "word-within"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-recognize-among-despite",
+      "kind": "recognize",
+      "title": "分开资料位置与今日雨中计划",
+      "prompt": "资料桌的地图在三份指南之中；今日A卡给尽管下雨仍步行的计划。",
+      "requiresWordIds": [
+        "word-map",
+        "word-among",
+        "word-three",
+        "word-guide",
+        "word-i",
+        "word-walk",
+        "word-despite",
+        "word-rain",
+        "word-not"
+      ],
+      "speaker": "虚拟卡片记录者",
+      "line": "The map is among three guides. I will walk despite the rain.",
+      "lineTranslation": "地图在三份指南之中。我尽管有雨仍会步行。",
+      "options": [
+        {
+          "id": "linking-conditions-recognize-among-despite-right",
+          "english": "The map is among three guides. I will walk despite the rain.",
+          "translation": "地图在三份指南之中。我尽管有雨仍会步行。",
+          "wordIds": [
+            "word-map",
+            "word-among",
+            "word-three",
+            "word-guide",
+            "word-i",
+            "word-walk",
+            "word-despite",
+            "word-rain"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-conditions-recognize-among-despite-other",
+          "english": "The map is beside the guides. I will not walk despite the rain.",
+          "translation": "地图在指南旁。我尽管有雨也不会步行。",
+          "wordIds": [
+            "word-map",
+            "word-guide",
+            "word-i",
+            "word-not",
+            "word-walk",
+            "word-despite",
+            "word-rain"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-recognize-unless-whether",
+      "kind": "recognize",
+      "title": "未知天气不覆盖除非下雨的例外",
+      "prompt": "明日卡没有实际天气结果；策略为除非下雨否则步行。",
+      "requiresWordIds": [
+        "word-i",
+        "word-walk",
+        "word-tomorrow",
+        "word-unless",
+        "word-rain",
+        "word-not",
+        "word-know",
+        "word-whether"
+      ],
+      "speaker": "虚拟明日计划者",
+      "line": "I will walk tomorrow unless it rains. I do not know whether it will rain tomorrow.",
+      "lineTranslation": "我明天会步行，除非下雨。我不知道明天是否会下雨。",
+      "options": [
+        {
+          "id": "linking-conditions-recognize-unless-whether-right",
+          "english": "I will walk tomorrow unless it rains. I do not know whether it will rain tomorrow.",
+          "translation": "我明天会步行，除非下雨。我不知道明天是否会下雨。",
+          "wordIds": [
+            "word-i",
+            "word-walk",
+            "word-tomorrow",
+            "word-unless",
+            "word-rain",
+            "word-not",
+            "word-know",
+            "word-whether"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-conditions-recognize-unless-whether-other",
+          "english": "I will walk tomorrow if it rains. I do not know whether it will rain tomorrow.",
+          "translation": "如果明天下雨我就步行。我不知道明天是否会下雨。",
+          "wordIds": [
+            "word-i",
+            "word-walk",
+            "word-tomorrow",
+            "word-rain",
+            "word-not",
+            "word-know",
+            "word-whether"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-recognize-contrast",
+      "kind": "recognize",
+      "title": "今日A卡虽然有雨但公园开放",
+      "prompt": "今日A卡明确有雨、公园开放、湖区关闭。",
+      "requiresWordIds": [
+        "word-although",
+        "word-rain",
+        "word-today",
+        "word-park",
+        "word-open",
+        "word-however",
+        "word-lake",
+        "word-close"
+      ],
+      "speaker": "情境卡",
+      "line": "Although it is raining today, the park is open. However, the lake is closed.",
+      "lineTranslation": "虽然今天下雨，公园开放。不过湖区关闭。",
+      "options": [
+        {
+          "id": "linking-conditions-recognize-contrast-right",
+          "english": "Although it is raining today, the park is open. However, the lake is closed.",
+          "translation": "虽然今天下雨，公园开放。不过湖区关闭。",
+          "wordIds": [
+            "word-although",
+            "word-rain",
+            "word-today",
+            "word-park",
+            "word-open",
+            "word-however",
+            "word-lake",
+            "word-close"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-conditions-recognize-contrast-other",
+          "english": "Although it is raining today, the park is closed. However, the lake is open.",
+          "translation": "虽然今天下雨，公园关闭。不过湖区开放。",
+          "wordIds": [
+            "word-although",
+            "word-rain",
+            "word-today",
+            "word-park",
+            "word-close",
+            "word-however",
+            "word-lake",
+            "word-open"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-recognize-reason-alternative",
+      "kind": "recognize",
+      "title": "按今日B卡保留原因与替代计划",
+      "prompt": "今日B卡公园关闭，原提议步行现改读地图；读图尚未执行。",
+      "requiresWordIds": [
+        "word-park",
+        "word-close",
+        "word-today",
+        "word-therefore",
+        "word-i",
+        "word-read",
+        "word-inside",
+        "word-map",
+        "word-instead",
+        "word-walk"
+      ],
+      "speaker": "虚拟今日B计划者",
+      "line": "The park is closed today; therefore, I will read inside. I will read the map instead of walking today.",
+      "lineTranslation": "公园今天关闭，因此我会在室内读资料。今天我会改读地图而不步行。",
+      "options": [
+        {
+          "id": "linking-conditions-recognize-reason-alternative-right",
+          "english": "The park is closed today; therefore, I will read inside. I will read the map instead of walking today.",
+          "translation": "公园今天关闭，因此我会在室内读资料。今天我会改读地图而不步行。",
+          "wordIds": [
+            "word-park",
+            "word-close",
+            "word-today",
+            "word-therefore",
+            "word-i",
+            "word-read",
+            "word-inside",
+            "word-map",
+            "word-instead",
+            "word-walk"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-conditions-recognize-reason-alternative-other",
+          "english": "The park is closed today; therefore, I will walk outside. I will walk instead of reading the map today.",
+          "translation": "公园今天关闭，因此我会在外面步行。今天我会改步行而不读地图。",
+          "wordIds": [
+            "word-park",
+            "word-close",
+            "word-today",
+            "word-therefore",
+            "word-i",
+            "word-walk",
+            "word-map",
+            "word-instead",
+            "word-read"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-order-unless",
+      "kind": "order",
+      "title": "拼出明天除非下雨的计划",
+      "prompt": "保留明天与下雨例外，不把天气说成已知。",
+      "requiresWordIds": ["word-i", "word-walk", "word-tomorrow", "word-unless", "word-rain"],
+      "speaker": "你",
+      "tokens": ["I", "will", "walk", "tomorrow", "unless", "it", "rains."],
+      "options": [
+        {
+          "id": "linking-conditions-order-unless-right",
+          "english": "I will walk tomorrow unless it rains.",
+          "translation": "我明天会步行，除非下雨。",
+          "wordIds": ["word-i", "word-walk", "word-tomorrow", "word-unless", "word-rain"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-choose-condition",
+      "kind": "choice",
+      "title": "选一张明日条件策略卡",
+      "prompt": "明日天气与开放状态都未知；选除非下雨否则走，或除非公园开放否则在室内等。",
+      "requiresWordIds": [
+        "word-i",
+        "word-walk",
+        "word-tomorrow",
+        "word-unless",
+        "word-rain",
+        "word-wait",
+        "word-inside",
+        "word-park",
+        "word-open"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "linking-conditions-choose-condition-rain",
+          "english": "I will walk tomorrow unless it rains.",
+          "translation": "我明天会步行，除非下雨。",
+          "wordIds": ["word-i", "word-walk", "word-tomorrow", "word-unless", "word-rain"],
+          "acceptable": true,
+          "feedback": "你选择了计划明天步行，除非下雨，后面会沿用这个选择。",
+          "effects": { "condition-plan": "rain" }
+        },
+        {
+          "id": "linking-conditions-choose-condition-opening",
+          "english": "I will wait inside tomorrow unless the park opens.",
+          "translation": "我明天会在室内等，除非公园开放。",
+          "wordIds": [
+            "word-i",
+            "word-wait",
+            "word-inside",
+            "word-tomorrow",
+            "word-unless",
+            "word-park",
+            "word-open"
+          ],
+          "acceptable": true,
+          "feedback": "你选择了计划明天在室内等，除非公园开放，后面会沿用这个选择。",
+          "effects": { "condition-plan": "opening" }
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-express-condition",
+      "kind": "express",
+      "title": "保留所选例外及明天时间",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-walk",
+        "word-tomorrow",
+        "word-unless",
+        "word-rain",
+        "word-wait",
+        "word-inside",
+        "word-park",
+        "word-open"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "condition-plan": "rain" },
+          "options": [
+            {
+              "id": "linking-conditions-condition-rain",
+              "english": "I will walk tomorrow unless it rains.",
+              "translation": "我明天会步行，除非下雨。",
+              "wordIds": ["word-i", "word-walk", "word-tomorrow", "word-unless", "word-rain"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will walk tomorrow unless it rains.",
+                "Unless it rains, I will walk tomorrow.",
+                "I plan to walk tomorrow unless it rains."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "condition-plan": "opening" },
+          "options": [
+            {
+              "id": "linking-conditions-condition-opening",
+              "english": "I will wait inside tomorrow unless the park opens.",
+              "translation": "我明天会在室内等，除非公园开放。",
+              "wordIds": [
+                "word-i",
+                "word-wait",
+                "word-inside",
+                "word-tomorrow",
+                "word-unless",
+                "word-park",
+                "word-open"
+              ],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will wait inside tomorrow unless the park opens.",
+                "Unless the park opens, I will wait inside tomorrow.",
+                "I plan to wait inside tomorrow unless the park opens."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-choose-today",
+      "kind": "choice",
+      "title": "选怎样说明今日B卡的改计划",
+      "prompt": "今日B卡明确关闭；可强调关闭原因，或强调替代原步行计划。",
+      "requiresWordIds": [
+        "word-park",
+        "word-close",
+        "word-today",
+        "word-therefore",
+        "word-i",
+        "word-read",
+        "word-map",
+        "word-inside",
+        "word-instead",
+        "word-walk"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "linking-conditions-choose-today-reason",
+          "english": "The park is closed today. Therefore, I will read the map inside.",
+          "translation": "公园今天关闭，因此我会在室内读地图。",
+          "wordIds": [
+            "word-park",
+            "word-close",
+            "word-today",
+            "word-therefore",
+            "word-i",
+            "word-read",
+            "word-map",
+            "word-inside"
+          ],
+          "acceptable": true,
+          "feedback": "你选择了说明公园关闭，所以计划室内读图，后面会沿用这个选择。",
+          "effects": { "today-focus": "reason" }
+        },
+        {
+          "id": "linking-conditions-choose-today-alternative",
+          "english": "I will read the map instead of walking today.",
+          "translation": "今天我会改读地图而不步行。",
+          "wordIds": ["word-i", "word-read", "word-map", "word-instead", "word-walk", "word-today"],
+          "acceptable": true,
+          "feedback": "你选择了说明今日改读图，替代原步行计划，后面会沿用这个选择。",
+          "effects": { "today-focus": "alternative" }
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-express-today",
+      "kind": "express",
+      "title": "明确原因或原来的替代对象",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": [
+        "word-park",
+        "word-close",
+        "word-today",
+        "word-therefore",
+        "word-i",
+        "word-read",
+        "word-map",
+        "word-inside",
+        "word-instead",
+        "word-walk"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "today-focus": "reason" },
+          "options": [
+            {
+              "id": "linking-conditions-today-reason",
+              "english": "The park is closed today. Therefore, I will read the map inside.",
+              "translation": "公园今天关闭，因此我会在室内读地图。",
+              "wordIds": [
+                "word-park",
+                "word-close",
+                "word-today",
+                "word-therefore",
+                "word-i",
+                "word-read",
+                "word-map",
+                "word-inside"
+              ],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The park is closed today. Therefore, I will read the map inside.",
+                "The park is closed today, so I will read the map inside.",
+                "Because the park is closed today, I will read the map inside."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "today-focus": "alternative" },
+          "options": [
+            {
+              "id": "linking-conditions-today-alternative",
+              "english": "I will read the map instead of walking today.",
+              "translation": "今天我会改读地图而不步行。",
+              "wordIds": ["word-i", "word-read", "word-map", "word-instead", "word-walk", "word-today"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will read the map instead of walking today.",
+                "Instead of walking today, I will read the map.",
+                "Today I will read the map instead of taking a walk."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-conditions-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "condition-plan": "rain", "today-focus": "reason" },
+          "prompt": "这次明日策略为除非下雨，否则步行；今日B卡强调公园关闭，所以计划室内读图。明日结果仍未知，今日读图尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-conditions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-conditions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "condition-plan": "rain", "today-focus": "alternative" },
+          "prompt": "这次明日策略为除非下雨，否则步行；今日B卡强调改读图替代原步行计划。明日结果仍未知，今日读图尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-conditions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-conditions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "condition-plan": "opening", "today-focus": "reason" },
+          "prompt": "这次明日策略为除非公园开放，否则在室内等；今日B卡强调公园关闭，所以计划室内读图。明日结果仍未知，今日读图尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-conditions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-conditions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "condition-plan": "opening", "today-focus": "alternative" },
+          "prompt": "这次明日策略为除非公园开放，否则在室内等；今日B卡强调改读图替代原步行计划。明日结果仍未知，今日读图尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-conditions-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-conditions-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构公园资料中分辨边界内外和一组资料中的位置，读今日雨中开放与关闭卡，再说明明天带例外的计划或今日改读地图的原因。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 165,
+    "theme": "communication"
+  }
+}

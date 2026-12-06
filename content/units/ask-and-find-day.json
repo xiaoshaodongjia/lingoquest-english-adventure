@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-ask-and-find-day",
+  "type": "application",
+  "title": "选目的地和交通，再问清怎么去或在哪里会合",
+  "description": "按模拟园区图复习相对位置，选择湖边或花园、公共汽车或步行，再提出路线问题或会合点问题；八种情境都保留实际选择。",
+  "contextDefaults": { "place": null, "travel": null, "question": null },
+  "words": [
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The map is in the bag.",
+      "exampleTranslation": "本课游客桌的地图在包里。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The ticket is on the table.",
+      "exampleTranslation": "本课游客桌的票在桌面上。"
+    },
+    {
+      "id": "word-at",
+      "english": "at",
+      "translation": "在（具体地点或时点）",
+      "example": "Meet me at the entrance.",
+      "exampleTranslation": "在入口和我会合。"
+    },
+    {
+      "id": "word-to",
+      "english": "to",
+      "translation": "到；向",
+      "example": "We will go to the lake.",
+      "exampleTranslation": "我们会去湖边。"
+    },
+    {
+      "id": "word-for",
+      "english": "for",
+      "translation": "为；给；为了",
+      "example": "This map is for you.",
+      "exampleTranslation": "这张园区图是给你的。"
+    },
+    {
+      "id": "word-with",
+      "english": "with",
+      "translation": "和……一起；带有",
+      "example": "I will walk with you.",
+      "exampleTranslation": "我会和你一起走。"
+    },
+    {
+      "id": "word-of",
+      "english": "of",
+      "translation": "……的；属于",
+      "example": "This is a map of the garden.",
+      "exampleTranslation": "这是一张花园地图。"
+    },
+    {
+      "id": "word-by",
+      "english": "by",
+      "translation": "通过；乘（交通工具）；在……旁",
+      "example": "We will go by bus.",
+      "exampleTranslation": "我们会乘公共汽车去。"
+    },
+    {
+      "id": "word-above",
+      "english": "above",
+      "translation": "在……上方（通常不接触）",
+      "example": "The photo is above the map.",
+      "exampleTranslation": "本课图板的照片在地图上方。"
+    },
+    {
+      "id": "word-below",
+      "english": "below",
+      "translation": "在……下方",
+      "example": "The map is below the photo.",
+      "exampleTranslation": "本课图板的地图在照片下方。"
+    },
+    {
+      "id": "word-under",
+      "english": "under",
+      "translation": "在……下面",
+      "example": "The bag is under the table.",
+      "exampleTranslation": "本课游客桌的包在桌子下面。"
+    },
+    {
+      "id": "word-over",
+      "english": "over",
+      "translation": "在……上方；越过",
+      "example": "We will walk over the bridge.",
+      "exampleTranslation": "我们会沿本课步道走过桥。"
+    },
+    {
+      "id": "word-between",
+      "english": "between",
+      "translation": "在……之间",
+      "example": "The garden is between the entrance and the lake.",
+      "exampleTranslation": "花园在入口和湖之间。"
+    },
+    {
+      "id": "word-behind",
+      "english": "behind",
+      "translation": "在……后面",
+      "example": "The garden is behind the museum.",
+      "exampleTranslation": "花园在博物馆后面。"
+    },
+    {
+      "id": "word-across",
+      "english": "across",
+      "translation": "横过；穿过（表面或开放区域）",
+      "example": "Walk across the road.",
+      "exampleTranslation": "按本课路线在标出的步行穿越处横穿道路。"
+    },
+    {
+      "id": "word-through",
+      "english": "through",
+      "translation": "穿过（内部或通道）",
+      "example": "Walk through the entrance.",
+      "exampleTranslation": "穿过本课园区的入口。"
+    },
+    {
+      "id": "word-around",
+      "english": "around",
+      "translation": "围绕；在……周围",
+      "example": "Walk around the lake.",
+      "exampleTranslation": "绕着本课园区的湖走。"
+    },
+    {
+      "id": "word-along",
+      "english": "along",
+      "translation": "沿着",
+      "example": "Walk along the road.",
+      "exampleTranslation": "沿着本课园区的路走。"
+    },
+    {
+      "id": "word-who",
+      "english": "who",
+      "translation": "谁",
+      "example": "Who is your friend?",
+      "exampleTranslation": "谁是你的朋友？"
+    },
+    {
+      "id": "word-what",
+      "english": "what",
+      "translation": "什么",
+      "example": "What is your friend's name? We will go to the lake by bus. Where can we meet before going to the lake? We'll take the bus to the lake. Where should we meet before we go to the lake? We are going to travel to the lake by bus. Could you tell me where to meet before going to the lake? We will walk to the lake together. Where can we meet before going to the lake? We'll go to the lake on foot together. Where should we meet before we go to the lake? You and I are going to walk to the lake together. Could you tell me where to meet before going to the lake? We will go to the garden by bus. Where can we meet before going to the garden? We'll take the bus to the garden. Where should we meet before we go to the garden? We are going to travel to the garden by bus. Could you tell me where to meet before going to the garden? We will walk to the garden together. Where can we meet before going to the garden? We'll go to the garden on foot together. Where should we meet before we go to the garden? You and I are going to walk to the garden together. Could you tell me where to meet before going to the garden?",
+      "exampleTranslation": "你的朋友叫什么名字？ 我们计划乘公共汽车去湖边。去湖边之前在哪里会合？ 我们计划乘公共汽车去湖边。去湖边之前在哪里会合？ 我们计划乘公共汽车去湖边。去湖边之前在哪里会合？ 我们计划一起步行去湖边。去湖边之前在哪里会合？ 我们计划一起步行去湖边。去湖边之前在哪里会合？ 我们计划一起步行去湖边。去湖边之前在哪里会合？ 我们计划乘公共汽车去花园。去花园之前在哪里会合？ 我们计划乘公共汽车去花园。去花园之前在哪里会合？ 我们计划乘公共汽车去花园。去花园之前在哪里会合？ 我们计划一起步行去花园。去花园之前在哪里会合？ 我们计划一起步行去花园。去花园之前在哪里会合？ 我们计划一起步行去花园。去花园之前在哪里会合？"
+    },
+    {
+      "id": "word-which",
+      "english": "which",
+      "translation": "哪一个；哪些",
+      "example": "Which map do you want?",
+      "exampleTranslation": "你想要哪张地图？"
+    },
+    {
+      "id": "word-why",
+      "english": "why",
+      "translation": "为什么",
+      "example": "Why do you prefer the garden?",
+      "exampleTranslation": "你为什么更喜欢花园？"
+    },
+    {
+      "id": "word-how",
+      "english": "how",
+      "translation": "怎样；如何；多么",
+      "example": "We will go to the lake by bus. How do we get from the entrance to the lake? We'll take the bus to the lake. Could you tell me how to get from the entrance to the lake? We are going to travel to the lake by bus. How can we get to the lake from the entrance? We will walk to the lake together. How do we get from the entrance to the lake? We'll go to the lake on foot together. Could you tell me how to get from the entrance to the lake? You and I are going to walk to the lake together. How can we get to the lake from the entrance? We will go to the garden by bus. How do we get from the entrance to the garden? We'll take the bus to the garden. Could you tell me how to get from the entrance to the garden? We are going to travel to the garden by bus. How can we get to the garden from the entrance? We will walk to the garden together. How do we get from the entrance to the garden? We'll go to the garden on foot together. Could you tell me how to get from the entrance to the garden? You and I are going to walk to the garden together. How can we get to the garden from the entrance?",
+      "exampleTranslation": "我们计划乘公共汽车去湖边。怎样从入口到湖边？ 我们计划乘公共汽车去湖边。怎样从入口到湖边？ 我们计划乘公共汽车去湖边。怎样从入口到湖边？ 我们计划一起步行去湖边。怎样从入口到湖边？ 我们计划一起步行去湖边。怎样从入口到湖边？ 我们计划一起步行去湖边。怎样从入口到湖边？ 我们计划乘公共汽车去花园。怎样从入口到花园？ 我们计划乘公共汽车去花园。怎样从入口到花园？ 我们计划乘公共汽车去花园。怎样从入口到花园？ 我们计划一起步行去花园。怎样从入口到花园？ 我们计划一起步行去花园。怎样从入口到花园？ 我们计划一起步行去花园。怎样从入口到花园？"
+    },
+    {
+      "id": "word-also",
+      "english": "also",
+      "translation": "也；还",
+      "example": "We also need a map.",
+      "exampleTranslation": "我们还需要一张园区图。"
+    },
+    {
+      "id": "word-only",
+      "english": "only",
+      "translation": "只；仅",
+      "example": "Only one entrance is open.",
+      "exampleTranslation": "本课模拟开放牌只有一个入口开放。"
+    },
+    {
+      "id": "word-even",
+      "english": "even",
+      "translation": "甚至；连……也",
+      "example": "Even the small child can read this map.",
+      "exampleTranslation": "连本课的小孩子也能看懂这张图。"
+    },
+    {
+      "id": "word-too",
+      "english": "too",
+      "translation": "也；过于",
+      "example": "I want a map too.",
+      "exampleTranslation": "我也想要一张图。"
+    },
+    {
+      "id": "word-together",
+      "english": "together",
+      "translation": "一起；共同",
+      "example": "We will walk together.",
+      "exampleTranslation": "我们会一起步行。"
+    },
+    {
+      "id": "word-lake",
+      "english": "lake",
+      "translation": "湖",
+      "example": "The garden is between the entrance and the lake.",
+      "exampleTranslation": "花园在入口和湖之间。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The garden is behind the museum.",
+      "exampleTranslation": "花园在博物馆后面。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The garden is behind the museum.",
+      "exampleTranslation": "花园在博物馆后面。"
+    },
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The garden is between the entrance and the lake.",
+      "exampleTranslation": "花园在入口和湖之间。"
+    },
+    {
+      "id": "word-bench",
+      "english": "bench",
+      "translation": "长椅",
+      "example": "The bench is between the entrance and the lake.",
+      "exampleTranslation": "长椅在入口和湖之间。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map is in the bag.",
+      "exampleTranslation": "本课游客桌的地图在包里。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "We will go by bus.",
+      "exampleTranslation": "我们会乘公共汽车去。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "We will walk together.",
+      "exampleTranslation": "我们会一起步行。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "ask-and-find-day-group-position",
+      "title": "固定园区图和游客桌",
+      "wordIds": [
+        "word-in",
+        "word-on",
+        "word-above",
+        "word-below",
+        "word-under",
+        "word-between",
+        "word-behind",
+        "word-lake",
+        "word-garden",
+        "word-museum",
+        "word-entrance",
+        "word-bench",
+        "word-map"
+      ]
+    },
+    {
+      "id": "ask-and-find-day-group-route",
+      "title": "交通方式与路线词",
+      "wordIds": [
+        "word-at",
+        "word-to",
+        "word-for",
+        "word-with",
+        "word-of",
+        "word-by",
+        "word-over",
+        "word-across",
+        "word-through",
+        "word-around",
+        "word-along",
+        "word-bus",
+        "word-walk"
+      ]
+    },
+    {
+      "id": "ask-and-find-day-group-questions",
+      "title": "问人、内容、选择、理由和方法",
+      "wordIds": [
+        "word-who",
+        "word-what",
+        "word-which",
+        "word-why",
+        "word-how",
+        "word-also",
+        "word-only",
+        "word-even",
+        "word-too",
+        "word-together"
+      ]
+    }
+  ],
+  "resultFields": [
+    { "key": "place", "title": "选本次目的地", "values": { "lake": "计划去湖边", "garden": "计划去花园" } },
+    {
+      "key": "travel",
+      "title": "选到园区的交通方式",
+      "values": { "bus": "计划乘公共汽车", "walk": "计划一起步行" }
+    },
+    {
+      "key": "question",
+      "title": "选最后要问的问题",
+      "values": { "route": "询问前往方法", "meet": "询问会合地点" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-ask-and-find-day-teach-position",
+      "kind": "teach",
+      "title": "固定园区图和游客桌",
+      "prompt": "本课模拟图固定：花园在博物馆后面，长椅在入口与湖之间；游客桌的地图在包里，图板照片在地图上方。这里只复习给定位置。",
+      "requiresWordIds": [],
+      "groupId": "ask-and-find-day-group-position"
+    },
+    {
+      "id": "unit-ask-and-find-day-teach-route",
+      "kind": "teach",
+      "title": "交通方式与路线词",
+      "prompt": "去湖边或花园可乘公共汽车或步行；园区道路与步道开放。walk together 包含同行朋友，by bus 表示乘车。路线询问还没有新答复。",
+      "requiresWordIds": [],
+      "groupId": "ask-and-find-day-group-route"
+    },
+    {
+      "id": "unit-ask-and-find-day-teach-questions",
+      "kind": "teach",
+      "title": "问人、内容、选择、理由和方法",
+      "prompt": "who 问人，what 问内容，which 在给定选项中选择，why 问理由，how 问方法。also/too 是也，only 是只，even 是甚至，together 是一起。最后完整句先在词卡中看过。",
+      "requiresWordIds": [],
+      "groupId": "ask-and-find-day-group-questions"
+    },
+    {
+      "id": "unit-ask-and-find-day-recognize-garden",
+      "kind": "recognize",
+      "title": "复习花园位置",
+      "prompt": "固定模拟图的花园在博物馆后方。",
+      "requiresWordIds": [
+        "word-garden",
+        "word-behind",
+        "word-museum",
+        "word-between",
+        "word-entrance",
+        "word-lake"
+      ],
+      "speaker": "情境卡",
+      "line": "The garden is behind the museum.",
+      "lineTranslation": "花园在博物馆后面。",
+      "options": [
+        {
+          "id": "ask-and-find-day-recognize-garden-right",
+          "english": "The garden is behind the museum.",
+          "translation": "花园在博物馆后面。",
+          "wordIds": ["word-garden", "word-behind", "word-museum"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "ask-and-find-day-recognize-garden-other",
+          "english": "The garden is between the entrance and the lake.",
+          "translation": "花园在入口和湖之间。",
+          "wordIds": ["word-garden", "word-between", "word-entrance", "word-lake"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-ask-and-find-day-recognize-bench",
+      "kind": "recognize",
+      "title": "复习长椅位置",
+      "prompt": "固定模拟图的长椅在入口与湖之间。",
+      "requiresWordIds": [
+        "word-bench",
+        "word-between",
+        "word-entrance",
+        "word-lake",
+        "word-behind",
+        "word-museum"
+      ],
+      "speaker": "情境卡",
+      "line": "The bench is between the entrance and the lake.",
+      "lineTranslation": "长椅在入口和湖之间。",
+      "options": [
+        {
+          "id": "ask-and-find-day-recognize-bench-right",
+          "english": "The bench is between the entrance and the lake.",
+          "translation": "长椅在入口和湖之间。",
+          "wordIds": ["word-bench", "word-between", "word-entrance", "word-lake"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "ask-and-find-day-recognize-bench-other",
+          "english": "The bench is behind the museum.",
+          "translation": "长椅在博物馆后面。",
+          "wordIds": ["word-bench", "word-behind", "word-museum"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-ask-and-find-day-choose-place",
+      "kind": "choice",
+      "title": "选本次目的地",
+      "prompt": "模拟图上的湖边和花园都可前往。",
+      "requiresWordIds": ["word-to", "word-lake", "word-garden"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "ask-and-find-day-choose-place-lake",
+          "english": "We will go to the lake.",
+          "translation": "我们会去湖边。",
+          "wordIds": ["word-to", "word-lake"],
+          "acceptable": true,
+          "feedback": "你选择了计划去湖边，后面会沿用这个选择。",
+          "effects": { "place": "lake" }
+        },
+        {
+          "id": "ask-and-find-day-choose-place-garden",
+          "english": "We will go to the garden.",
+          "translation": "我们会去花园。",
+          "wordIds": ["word-to", "word-garden"],
+          "acceptable": true,
+          "feedback": "你选择了计划去花园，后面会沿用这个选择。",
+          "effects": { "place": "garden" }
+        }
+      ]
+    },
+    {
+      "id": "unit-ask-and-find-day-choose-travel",
+      "kind": "choice",
+      "title": "选到园区的交通方式",
+      "prompt": "模拟公共汽车和步行都可用，后面的表达沿用方式。",
+      "requiresWordIds": ["word-by", "word-bus", "word-walk", "word-together"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "ask-and-find-day-choose-travel-bus",
+          "english": "We will go by bus.",
+          "translation": "我们会乘公共汽车去。",
+          "wordIds": ["word-by", "word-bus"],
+          "acceptable": true,
+          "feedback": "你选择了计划乘公共汽车，后面会沿用这个选择。",
+          "effects": { "travel": "bus" }
+        },
+        {
+          "id": "ask-and-find-day-choose-travel-walk",
+          "english": "We will walk together.",
+          "translation": "我们会一起步行。",
+          "wordIds": ["word-walk", "word-together"],
+          "acceptable": true,
+          "feedback": "你选择了计划一起步行，后面会沿用这个选择。",
+          "effects": { "travel": "walk" }
+        }
+      ]
+    },
+    {
+      "id": "unit-ask-and-find-day-choose-question",
+      "kind": "choice",
+      "title": "选最后要问的问题",
+      "prompt": "你可问如何到目的地，或问在哪里与朋友会合；两种都只提出问题。",
+      "requiresWordIds": ["word-how"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "ask-and-find-day-choose-question-route",
+          "english": "How do we get there?",
+          "translation": "我们怎样到那里？",
+          "wordIds": ["word-how"],
+          "acceptable": true,
+          "feedback": "你选择了询问前往方法，后面会沿用这个选择。",
+          "effects": { "question": "route" }
+        },
+        {
+          "id": "ask-and-find-day-choose-question-meet",
+          "english": "Where can we meet?",
+          "translation": "我们可以在哪里会合？",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "你选择了询问会合地点，后面会沿用这个选择。",
+          "effects": { "question": "meet" }
+        }
+      ]
+    },
+    {
+      "id": "unit-ask-and-find-day-order-meeting",
+      "kind": "order",
+      "title": "复习在入口会合的句型",
+      "prompt": "这是固定句型复习，不回答稍后自己提出的会合点问题。",
+      "requiresWordIds": ["word-at", "word-entrance"],
+      "speaker": "你",
+      "tokens": ["Meet", "me", "at", "the", "entrance."],
+      "options": [
+        {
+          "id": "ask-and-find-day-order-meeting-right",
+          "english": "Meet me at the entrance.",
+          "translation": "在入口和我会合。",
+          "wordIds": ["word-at", "word-entrance"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-ask-and-find-day-express-final",
+      "kind": "express",
+      "title": "说交通计划，再提出实际问题",
+      "prompt": "按三项选择保留目的地、交通方式和所选问题。",
+      "requiresWordIds": [
+        "word-to",
+        "word-lake",
+        "word-by",
+        "word-bus",
+        "word-how",
+        "word-entrance",
+        "word-walk",
+        "word-together",
+        "word-garden"
+      ],
+      "speaker": "朋友",
+      "cases": [
+        {
+          "when": { "place": "lake", "travel": "bus", "question": "route" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-lake-bus-route",
+              "english": "We will go to the lake by bus. How do we get from the entrance to the lake?",
+              "translation": "我们计划乘公共汽车去湖边。怎样从入口到湖边？",
+              "wordIds": ["word-to", "word-lake", "word-by", "word-bus", "word-how", "word-entrance"],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will go to the lake by bus. How do we get from the entrance to the lake?",
+                "We'll take the bus to the lake. Could you tell me how to get from the entrance to the lake?",
+                "We are going to travel to the lake by bus. How can we get to the lake from the entrance?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place": "lake", "travel": "bus", "question": "meet" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-lake-bus-meet",
+              "english": "We will go to the lake by bus. Where can we meet before going to the lake?",
+              "translation": "我们计划乘公共汽车去湖边。去湖边之前在哪里会合？",
+              "wordIds": ["word-to", "word-lake", "word-by", "word-bus"],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will go to the lake by bus. Where can we meet before going to the lake?",
+                "We'll take the bus to the lake. Where should we meet before we go to the lake?",
+                "We are going to travel to the lake by bus. Could you tell me where to meet before going to the lake?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place": "lake", "travel": "walk", "question": "route" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-lake-walk-route",
+              "english": "We will walk to the lake together. How do we get from the entrance to the lake?",
+              "translation": "我们计划一起步行去湖边。怎样从入口到湖边？",
+              "wordIds": ["word-to", "word-lake", "word-walk", "word-together", "word-how", "word-entrance"],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will walk to the lake together. How do we get from the entrance to the lake?",
+                "We'll go to the lake on foot together. Could you tell me how to get from the entrance to the lake?",
+                "You and I are going to walk to the lake together. How can we get to the lake from the entrance?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place": "lake", "travel": "walk", "question": "meet" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-lake-walk-meet",
+              "english": "We will walk to the lake together. Where can we meet before going to the lake?",
+              "translation": "我们计划一起步行去湖边。去湖边之前在哪里会合？",
+              "wordIds": ["word-to", "word-lake", "word-walk", "word-together"],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will walk to the lake together. Where can we meet before going to the lake?",
+                "We'll go to the lake on foot together. Where should we meet before we go to the lake?",
+                "You and I are going to walk to the lake together. Could you tell me where to meet before going to the lake?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "bus", "question": "route" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-garden-bus-route",
+              "english": "We will go to the garden by bus. How do we get from the entrance to the garden?",
+              "translation": "我们计划乘公共汽车去花园。怎样从入口到花园？",
+              "wordIds": ["word-to", "word-garden", "word-by", "word-bus", "word-how", "word-entrance"],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will go to the garden by bus. How do we get from the entrance to the garden?",
+                "We'll take the bus to the garden. Could you tell me how to get from the entrance to the garden?",
+                "We are going to travel to the garden by bus. How can we get to the garden from the entrance?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "bus", "question": "meet" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-garden-bus-meet",
+              "english": "We will go to the garden by bus. Where can we meet before going to the garden?",
+              "translation": "我们计划乘公共汽车去花园。去花园之前在哪里会合？",
+              "wordIds": ["word-to", "word-garden", "word-by", "word-bus"],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will go to the garden by bus. Where can we meet before going to the garden?",
+                "We'll take the bus to the garden. Where should we meet before we go to the garden?",
+                "We are going to travel to the garden by bus. Could you tell me where to meet before going to the garden?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "walk", "question": "route" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-garden-walk-route",
+              "english": "We will walk to the garden together. How do we get from the entrance to the garden?",
+              "translation": "我们计划一起步行去花园。怎样从入口到花园？",
+              "wordIds": [
+                "word-to",
+                "word-garden",
+                "word-walk",
+                "word-together",
+                "word-how",
+                "word-entrance"
+              ],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will walk to the garden together. How do we get from the entrance to the garden?",
+                "We'll go to the garden on foot together. Could you tell me how to get from the entrance to the garden?",
+                "You and I are going to walk to the garden together. How can we get to the garden from the entrance?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "walk", "question": "meet" },
+          "options": [
+            {
+              "id": "ask-and-find-day-final-garden-walk-meet",
+              "english": "We will walk to the garden together. Where can we meet before going to the garden?",
+              "translation": "我们计划一起步行去花园。去花园之前在哪里会合？",
+              "wordIds": ["word-to", "word-garden", "word-walk", "word-together"],
+              "acceptable": true,
+              "feedback": "你说清交通计划，并提出所选问题；这项询问尚无新答复。",
+              "accepted": [
+                "We will walk to the garden together. Where can we meet before going to the garden?",
+                "We'll go to the garden on foot together. Where should we meet before we go to the garden?",
+                "You and I are going to walk to the garden together. Could you tell me where to meet before going to the garden?"
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "What is the plan, and what would you like to ask?",
+      "lineTranslation": "计划是什么，你还想问什么？",
+      "clarification": {
+        "english": "Are we using the park map?",
+        "translation": "我们用的是这张园区图吗？",
+        "reply": "Yes, this park map.",
+        "replyTranslation": "是的，这张园区图。"
+      }
+    },
+    {
+      "id": "unit-ask-and-find-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "place": "lake", "travel": "bus", "question": "route" },
+          "prompt": "这次你计划乘公共汽车去湖边，并问怎样从入口到目的地；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "place": "lake", "travel": "bus", "question": "meet" },
+          "prompt": "这次你计划乘公共汽车去湖边，并问前往目的地之前在哪里会合；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "place": "lake", "travel": "walk", "question": "route" },
+          "prompt": "这次你计划一起步行去湖边，并问怎样从入口到目的地；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "place": "lake", "travel": "walk", "question": "meet" },
+          "prompt": "这次你计划一起步行去湖边，并问前往目的地之前在哪里会合；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "bus", "question": "route" },
+          "prompt": "这次你计划乘公共汽车去花园，并问怎样从入口到目的地；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "bus", "question": "meet" },
+          "prompt": "这次你计划乘公共汽车去花园，并问前往目的地之前在哪里会合；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "walk", "question": "route" },
+          "prompt": "这次你计划一起步行去花园，并问怎样从入口到目的地；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "place": "garden", "travel": "walk", "question": "meet" },
+          "prompt": "这次你计划一起步行去花园，并问前往目的地之前在哪里会合；没有新的路线或会合答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "ask-and-find-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "ask-and-find-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按模拟园区图复习相对位置，选择湖边或花园、公共汽车或步行，再提出路线问题或会合点问题；八种情境都保留实际选择。",
+    "icon": "compass",
+    "minutes": 18,
+    "order": 47,
+    "theme": "communication"
+  }
+}

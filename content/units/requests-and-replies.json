@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-requests-and-replies",
+  "type": "teaching",
+  "title": "看请求与答复卡，问许可或建议的含义",
+  "description": "分清请求、答复、反馈、建议、决定、约定与同意，再提出地图拍照许可或建议解释请求。",
+  "contextDefaults": { "request": null },
+  "words": [
+    {
+      "id": "word-permission",
+      "english": "permission",
+      "translation": "许可",
+      "example": "I make a request for permission. Please give me permission to take a photo of this map.",
+      "exampleTranslation": "我提出一个许可请求。 可以请你允许我拍这张地图吗？"
+    },
+    {
+      "id": "word-request",
+      "english": "request",
+      "translation": "请求",
+      "example": "I make a request for permission.",
+      "exampleTranslation": "我提出一个许可请求。"
+    },
+    {
+      "id": "word-response",
+      "english": "response",
+      "translation": "回应；答复",
+      "example": "This response is a reply to my question.",
+      "exampleTranslation": "这条回应是对我问题的答复。"
+    },
+    {
+      "id": "word-reply",
+      "english": "reply",
+      "translation": "回复；答复",
+      "example": "This response is a reply to my question.",
+      "exampleTranslation": "这条回应是对我问题的答复。"
+    },
+    {
+      "id": "word-feedback",
+      "english": "feedback",
+      "translation": "反馈",
+      "example": "The feedback includes advice about the next step.",
+      "exampleTranslation": "反馈包含关于下一步的建议。"
+    },
+    {
+      "id": "word-advice",
+      "english": "advice",
+      "translation": "建议（不可数名词）",
+      "example": "The feedback includes advice about the next step.",
+      "exampleTranslation": "反馈包含关于下一步的建议。"
+    },
+    {
+      "id": "word-suggestion",
+      "english": "suggestion",
+      "translation": "建议；提议（可数名词）",
+      "example": "The suggestion is a morning visit; the decision is an afternoon visit. Could you explain this suggestion, please? I'd like an explanation of this suggestion, please.",
+      "exampleTranslation": "建议是上午参观；决定是下午参观。 可以请你解释这条建议吗？ 可以请你解释这条建议吗？"
+    },
+    {
+      "id": "word-decision",
+      "english": "decision",
+      "translation": "决定",
+      "example": "The suggestion is a morning visit; the decision is an afternoon visit.",
+      "exampleTranslation": "建议是上午参观；决定是下午参观。"
+    },
+    {
+      "id": "word-agreement",
+      "english": "agreement",
+      "translation": "约定；协议",
+      "example": "The agreement says the visitor's consent is needed.",
+      "exampleTranslation": "约定写着需要访客的同意。"
+    },
+    {
+      "id": "word-consent",
+      "english": "consent",
+      "translation": "同意；允许（本课为名词）",
+      "example": "The agreement says the visitor's consent is needed.",
+      "exampleTranslation": "约定写着需要访客的同意。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain this suggestion. Could I have permission to take a photo of this map, please? Please tell me what this suggestion means.",
+      "exampleTranslation": "请解释这条建议。 可以请你允许我拍这张地图吗？ 可以请你解释这条建议吗？"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "I request permission to take a photo of this map. I'd like permission to take a photo of this map, please.",
+      "exampleTranslation": "我请求拍这张地图的许可。 可以请你允许我拍这张地图吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "This map can be photographed in the fictional room.",
+      "exampleTranslation": "这张地图可以在这个虚构资料室里拍照。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-requests-and-replies-first",
+      "title": "许可、请求与答复",
+      "wordIds": ["word-permission", "word-request", "word-response", "word-reply", "word-feedback"]
+    },
+    {
+      "id": "group-requests-and-replies-second",
+      "title": "反馈、建议与同意",
+      "wordIds": ["word-advice", "word-suggestion", "word-decision", "word-agreement", "word-consent"]
+    },
+    {
+      "id": "group-requests-and-replies-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-photo", "word-map"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "request",
+      "title": "本次资料室请求",
+      "values": { "permission": "请求拍地图许可", "suggestion": "请求解释建议" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-requests-and-replies-teach-1",
+      "kind": "teach",
+      "title": "许可、请求与答复",
+      "prompt": "虚构资料室有五张独立对话卡：请求许可、明确答复、下一步建议、先建议上午后共同决定下午、分享角色卡前需角色同意的模拟约定。本室允许拍地图，两位资料员都可接收许可询问；最后只提出许可或解释请求。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-requests-and-replies-first"
+    },
+    {
+      "id": "unit-requests-and-replies-teach-2",
+      "kind": "teach",
+      "title": "反馈、建议与同意",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-requests-and-replies-second"
+    },
+    {
+      "id": "unit-requests-and-replies-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-requests-and-replies-support"
+    },
+    {
+      "id": "unit-requests-and-replies-recognize-1",
+      "kind": "recognize",
+      "title": "分清请求和许可",
+      "prompt": "A卡显示访客在请求许可，不表示许可已经得到。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-permission", "word-request", "word-response", "word-reply"],
+      "speaker": "模拟访客 Lin",
+      "line": "I make a request for permission.",
+      "lineTranslation": "我提出一个许可请求。",
+      "options": [
+        {
+          "id": "unit-requests-and-replies-recognize-1-yes",
+          "english": "I make a request for permission.",
+          "translation": "我提出一个许可请求。",
+          "wordIds": ["word-permission", "word-request"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-requests-and-replies-recognize-1-other",
+          "english": "This response is a reply to my question.",
+          "translation": "这条回应是对我问题的答复。",
+          "wordIds": ["word-response", "word-reply"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-requests-and-replies-recognize-2",
+      "kind": "recognize",
+      "title": "读明给的答复卡",
+      "prompt": "B独立对话卡已给出“可以拍地图”的回复，讲解的是答复这个词。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-response", "word-reply", "word-feedback", "word-advice"],
+      "speaker": "模拟访客 Lin",
+      "line": "This response is a reply to my question.",
+      "lineTranslation": "这条回应是对我问题的答复。",
+      "options": [
+        {
+          "id": "unit-requests-and-replies-recognize-2-yes",
+          "english": "This response is a reply to my question.",
+          "translation": "这条回应是对我问题的答复。",
+          "wordIds": ["word-response", "word-reply"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-requests-and-replies-recognize-2-other",
+          "english": "The feedback includes advice about the next step.",
+          "translation": "反馈包含关于下一步的建议。",
+          "wordIds": ["word-feedback", "word-advice"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-requests-and-replies-recognize-3",
+      "kind": "recognize",
+      "title": "区分反馈与其中建议",
+      "prompt": "C卡的反馈说问题清楚，并建议接着询问时间，advice不可数。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-feedback", "word-advice", "word-suggestion", "word-decision"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The feedback includes advice about the next step.",
+      "lineTranslation": "反馈包含关于下一步的建议。",
+      "options": [
+        {
+          "id": "unit-requests-and-replies-recognize-3-yes",
+          "english": "The feedback includes advice about the next step.",
+          "translation": "反馈包含关于下一步的建议。",
+          "wordIds": ["word-feedback", "word-advice"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-requests-and-replies-recognize-3-other",
+          "english": "The suggestion is a morning visit; the decision is an afternoon visit.",
+          "translation": "建议是上午参观；决定是下午参观。",
+          "wordIds": ["word-suggestion", "word-decision"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-requests-and-replies-recognize-4",
+      "kind": "recognize",
+      "title": "先有建议再有决定",
+      "prompt": "D卡先建议上午，后来双方明确答应下午，才有下午决定。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-suggestion", "word-decision", "word-agreement", "word-consent"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The suggestion is a morning visit; the decision is an afternoon visit.",
+      "lineTranslation": "建议是上午参观；决定是下午参观。",
+      "options": [
+        {
+          "id": "unit-requests-and-replies-recognize-4-yes",
+          "english": "The suggestion is a morning visit; the decision is an afternoon visit.",
+          "translation": "建议是上午参观；决定是下午参观。",
+          "wordIds": ["word-suggestion", "word-decision"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-requests-and-replies-recognize-4-other",
+          "english": "The agreement says the visitor's consent is needed.",
+          "translation": "约定写着需要访客的同意。",
+          "wordIds": ["word-agreement", "word-consent"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-requests-and-replies-recognize-5",
+      "kind": "recognize",
+      "title": "读本卡的分享约定",
+      "prompt": "E模拟约定要求分享虚构角色卡前先得到那个角色同意，不是现实通用政策。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-agreement", "word-consent", "word-permission", "word-request"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The agreement says the visitor's consent is needed.",
+      "lineTranslation": "约定写着需要访客的同意。",
+      "options": [
+        {
+          "id": "unit-requests-and-replies-recognize-5-yes",
+          "english": "The agreement says the visitor's consent is needed.",
+          "translation": "约定写着需要访客的同意。",
+          "wordIds": ["word-agreement", "word-consent"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-requests-and-replies-recognize-5-other",
+          "english": "I make a request for permission.",
+          "translation": "我提出一个许可请求。",
+          "wordIds": ["word-permission", "word-request"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-requests-and-replies-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我提出一个许可请求。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-permission", "word-request"],
+      "tokens": ["I", "make", "a", "request", "for", "permission."],
+      "options": [
+        {
+          "id": "unit-requests-and-replies-order-answer",
+          "english": "I make a request for permission.",
+          "translation": "我提出一个许可请求。",
+          "wordIds": ["word-permission", "word-request"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I make a request for permission."]
+        }
+      ]
+    },
+    {
+      "id": "unit-requests-and-replies-choice",
+      "kind": "choice",
+      "title": "本次资料室请求",
+      "prompt": "选择请求拍地图的许可，或请解释建议卡上的那条建议。",
+      "requiresWordIds": ["word-permission", "word-please", "word-photo", "word-map", "word-suggestion"],
+      "options": [
+        {
+          "id": "unit-requests-and-replies-choose-permission",
+          "english": "Could I have permission to take a photo of this map, please?",
+          "translation": "可以请你允许我拍这张地图吗？",
+          "wordIds": ["word-permission", "word-please", "word-photo", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了请求拍地图许可。接下来用这一项做完整表达。",
+          "effects": { "request": "permission" }
+        },
+        {
+          "id": "unit-requests-and-replies-choose-suggestion",
+          "english": "Could you explain this suggestion, please?",
+          "translation": "可以请你解释这条建议吗？",
+          "wordIds": ["word-suggestion", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了请求解释建议。接下来用这一项做完整表达。",
+          "effects": { "request": "suggestion" }
+        }
+      ]
+    },
+    {
+      "id": "unit-requests-and-replies-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按刚选的询问提出请求。",
+      "requiresWordIds": ["word-permission", "word-please", "word-photo", "word-map", "word-suggestion"],
+      "speaker": "模拟资料员 Jo",
+      "line": "What would you like to ask?",
+      "lineTranslation": "你想询问什么？",
+      "cases": [
+        {
+          "when": { "request": "permission" },
+          "prompt": "按刚选的询问提出请求。",
+          "options": [
+            {
+              "id": "unit-requests-and-replies-express-permission",
+              "english": "Could I have permission to take a photo of this map, please?",
+              "translation": "可以请你允许我拍这张地图吗？",
+              "wordIds": ["word-permission", "word-please", "word-photo", "word-map"],
+              "acceptable": true,
+              "feedback": "你请求拍地图的许可，本次尚未给出许可答复。",
+              "accepted": [
+                "Could I have permission to take a photo of this map, please?",
+                "Please give me permission to take a photo of this map.",
+                "I'd like permission to take a photo of this map, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "request": "suggestion" },
+          "prompt": "按刚选的询问提出请求。",
+          "options": [
+            {
+              "id": "unit-requests-and-replies-express-suggestion",
+              "english": "Could you explain this suggestion, please?",
+              "translation": "可以请你解释这条建议吗？",
+              "wordIds": ["word-suggestion", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求解释给定建议卡上的建议。",
+              "accepted": [
+                "Could you explain this suggestion, please?",
+                "Please tell me what this suggestion means.",
+                "I'd like an explanation of this suggestion, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What would you like to ask?",
+        "replyTranslation": "你想询问什么？"
+      }
+    },
+    {
+      "id": "unit-requests-and-replies-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "request": "permission" },
+          "prompt": "你请求拍地图的许可，本次尚未给出许可答复。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-requests-and-replies-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-requests-and-replies-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "request": "suggestion" },
+          "prompt": "你请求解释给定建议卡上的建议。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-requests-and-replies-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-requests-and-replies-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "分清请求、答复、反馈、建议、决定、约定与同意，再提出地图拍照许可或建议解释请求。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 153,
+    "theme": "communication"
+  }
+}

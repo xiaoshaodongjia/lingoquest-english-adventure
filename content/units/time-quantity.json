@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-time-quantity",
+  "type": "teaching",
+  "title": "看钟点和分钟，选一段步行安排",
+  "description": "查看模拟博物馆9:00–12:00标牌和11:00公共汽车标签，分清钟点与持续分钟。按08:57到9:00的给定时钟练等候，读懂四分钟步行卡，再自己选五或六分钟的公园步行，以及每周或每月一次的个人计划。",
+  "contextDefaults": {
+    "duration": null,
+    "frequency": null
+  },
+  "words": [
+    {
+      "id": "word-nine",
+      "english": "nine",
+      "translation": "九",
+      "example": "The museum opens at nine in the morning.",
+      "exampleTranslation": "本次模拟博物馆上午九点（09:00）开放。"
+    },
+    {
+      "id": "word-eleven",
+      "english": "eleven",
+      "translation": "十一",
+      "example": "The bus leaves at eleven in the morning.",
+      "exampleTranslation": "本次公共汽车上午十一点（11:00）出发。"
+    },
+    {
+      "id": "word-twelve",
+      "english": "twelve",
+      "translation": "十二",
+      "example": "The museum closes at twelve. Opening hours: nine to twelve.",
+      "exampleTranslation": "本次博物馆十二点（12:00）关闭。开放时段：九点到十二点。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "Bus time: eleven in the morning. Museum opening hours: nine to twelve.",
+      "exampleTranslation": "公共汽车时刻：上午十一点。博物馆开放时段：九点到十二点。"
+    },
+    {
+      "id": "word-hour",
+      "english": "hour",
+      "translation": "小时",
+      "example": "Museum opening hours: nine to twelve.",
+      "exampleTranslation": "博物馆开放时段：九点到十二点。hour是小时，opening hours指开放时段。"
+    },
+    {
+      "id": "word-morning",
+      "english": "morning",
+      "translation": "早晨；上午",
+      "example": "The bus leaves at eleven in the morning.",
+      "exampleTranslation": "公共汽车上午十一点出发。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The museum opens at nine and closes at twelve.",
+      "exampleTranslation": "本次模拟博物馆九点开放，十二点关闭。"
+    },
+    {
+      "id": "word-open",
+      "english": "open",
+      "translation": "开放的；打开；开始营业",
+      "example": "The museum opens at nine in the morning.",
+      "exampleTranslation": "本次模拟博物馆上午九点开放。"
+    },
+    {
+      "id": "word-close",
+      "english": "close",
+      "translation": "关闭；结束营业",
+      "example": "The museum closes at twelve.",
+      "exampleTranslation": "本次模拟博物馆十二点关闭。"
+    },
+    {
+      "id": "word-bus",
+      "english": "bus",
+      "translation": "公共汽车",
+      "example": "The bus leaves at eleven in the morning.",
+      "exampleTranslation": "本次公共汽车上午十一点出发。"
+    },
+    {
+      "id": "word-leave",
+      "english": "leave",
+      "translation": "离开；出发",
+      "example": "The bus leaves at eleven in the morning.",
+      "exampleTranslation": "本次公共汽车上午十一点出发。"
+    },
+    {
+      "id": "word-three",
+      "english": "three",
+      "translation": "三",
+      "example": "I'll wait three minutes. It is 08:57 now; the museum opens at 09:00.",
+      "exampleTranslation": "我会等三分钟。现在是08:57；本次博物馆09:00开放。"
+    },
+    {
+      "id": "word-four",
+      "english": "four",
+      "translation": "四",
+      "example": "The walk to the museum takes four minutes.",
+      "exampleTranslation": "资料卡写明：步行到博物馆需要四分钟。"
+    },
+    {
+      "id": "word-five",
+      "english": "five",
+      "translation": "五",
+      "example": "I'll walk for five minutes. I will take a five-minute walk. I'd like to walk for five minutes.",
+      "exampleTranslation": "我会步行五分钟。 我会进行一次五分钟的步行。 我想步行五分钟。"
+    },
+    {
+      "id": "word-six",
+      "english": "six",
+      "translation": "六",
+      "example": "I'll walk for six minutes. I will take a six-minute walk. I'd like to walk for six minutes.",
+      "exampleTranslation": "我会步行六分钟。 我会进行一次六分钟的步行。 我想步行六分钟。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "I'll wait three minutes. The walk to the museum takes four minutes. I'll walk for five minutes. I'll walk for six minutes.",
+      "exampleTranslation": "我会等三分钟。步行到博物馆需要四分钟。我会步行五分钟。我会步行六分钟。minute表示持续的分钟数。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I'll wait three minutes.",
+      "exampleTranslation": "我会等三分钟。这里是从08:57等到09:00。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "The walk to the museum takes four minutes. I will take a five-minute walk. I will take a six-minute walk.",
+      "exampleTranslation": "步行到博物馆需要四分钟。我会进行一次五分钟的步行。我会进行一次六分钟的步行。后两句是可以选择的公园短步行计划。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like to walk for five minutes. I'd like to walk for six minutes.",
+      "exampleTranslation": "我想步行五分钟。我想步行六分钟。"
+    },
+    {
+      "id": "word-week",
+      "english": "week",
+      "translation": "周；星期",
+      "example": "I walk in the park once a week. Once a week, I take a walk in the park. I go for a walk in the park once every week.",
+      "exampleTranslation": "我每周在公园步行一次。 我每周在公园散一次步。 我每周去公园散一次步。"
+    },
+    {
+      "id": "word-month",
+      "english": "month",
+      "translation": "月；月份",
+      "example": "I walk in the park once a month. Once a month, I take a walk in the park. I go for a walk in the park once every month.",
+      "exampleTranslation": "我每月在公园步行一次。 我每月在公园散一次步。 我每月去公园散一次步。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I walk in the park once a week. I walk in the park once a month.",
+      "exampleTranslation": "我每周在公园步行一次。我每月在公园步行一次。这是两种可选的个人计划。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-time-quantity-clock",
+      "title": "钟点标签和开放时段",
+      "wordIds": [
+        "word-nine",
+        "word-eleven",
+        "word-twelve",
+        "word-time",
+        "word-hour",
+        "word-morning",
+        "word-museum",
+        "word-open",
+        "word-close",
+        "word-bus",
+        "word-leave"
+      ]
+    },
+    {
+      "id": "group-time-quantity-duration",
+      "title": "分钟、等候和短步行",
+      "wordIds": [
+        "word-three",
+        "word-four",
+        "word-five",
+        "word-six",
+        "word-minute",
+        "word-wait",
+        "word-walk",
+        "word-like"
+      ]
+    },
+    {
+      "id": "group-time-quantity-frequency",
+      "title": "每周或每月一次的个人计划",
+      "wordIds": ["word-week", "word-month", "word-park"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "duration",
+      "title": "本次选择的公园步行长度",
+      "values": {
+        "five": "每次五分钟",
+        "six": "每次六分钟"
+      }
+    },
+    {
+      "key": "frequency",
+      "title": "本次个人计划的频次",
+      "values": {
+        "week": "每周一次",
+        "month": "每月一次"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-time-quantity-teach-clock",
+      "kind": "teach",
+      "title": "先分清时刻标签和开放时段",
+      "prompt": "读本次两张独立标牌：博物馆09:00–12:00开放，公共汽车11:00出发。nine、eleven、twelve在这里读钟点；公共汽车标签不表示你已经上车。",
+      "requiresWordIds": [],
+      "groupId": "group-time-quantity-clock"
+    },
+    {
+      "id": "unit-time-quantity-find-hours",
+      "kind": "recognize",
+      "title": "读懂九点到十二点的开放标牌",
+      "prompt": "根据标牌选出本次博物馆的完整开放时段，保留两个端点。",
+      "requiresWordIds": [
+        "word-nine",
+        "word-eleven",
+        "word-twelve",
+        "word-hour",
+        "word-museum",
+        "word-open",
+        "word-close"
+      ],
+      "speaker": "模拟标牌朗读员",
+      "line": "Museum opening hours: nine to twelve.",
+      "lineTranslation": "博物馆开放时段：九点到十二点。",
+      "options": [
+        {
+          "id": "time-quantity-hours-nine-twelve",
+          "english": "Opening hours: nine to twelve.",
+          "translation": "开放时段：九点到十二点。",
+          "wordIds": ["word-nine", "word-twelve", "word-hour"],
+          "acceptable": true,
+          "feedback": "九点和十二点分别对应09:00与12:00。"
+        },
+        {
+          "id": "time-quantity-hours-eleven-twelve",
+          "english": "Opening hours: eleven to twelve.",
+          "translation": "开放时段：十一点到十二点。",
+          "wordIds": ["word-eleven", "word-twelve", "word-hour"],
+          "acceptable": false,
+          "feedback": "本次标牌的开始时刻是九点；十一点属于公共汽车出发标签。"
+        }
+      ]
+    },
+    {
+      "id": "unit-time-quantity-find-bus-time",
+      "kind": "recognize",
+      "title": "找到上午十一点的车次标签",
+      "prompt": "本次公共汽车标签写着11:00，选出对应的英语时刻。",
+      "requiresWordIds": ["word-bus", "word-leave", "word-eleven", "word-nine", "word-morning", "word-time"],
+      "speaker": "模拟标牌朗读员",
+      "line": "The bus leaves at eleven in the morning.",
+      "lineTranslation": "公共汽车上午十一点出发。",
+      "options": [
+        {
+          "id": "time-quantity-bus-eleven",
+          "english": "Eleven in the morning.",
+          "translation": "上午十一点（11:00）。",
+          "wordIds": ["word-eleven", "word-morning"],
+          "acceptable": true,
+          "feedback": "eleven对应这张11:00出发卡。"
+        },
+        {
+          "id": "time-quantity-bus-nine",
+          "english": "Nine in the morning.",
+          "translation": "上午九点（09:00）。",
+          "wordIds": ["word-nine", "word-morning"],
+          "acceptable": false,
+          "feedback": "九点是这次博物馆的开放时刻，汽车标签是11:00。"
+        }
+      ]
+    },
+    {
+      "id": "unit-time-quantity-teach-duration",
+      "kind": "teach",
+      "title": "再看持续了几分钟",
+      "prompt": "资料卡给出两个固定信息：步行到馆门需要四分钟；到馆门时钟为08:57，距离09:00开放还要等三分钟。接下来另选五或六分钟的公园步行，分钟长度不当成钟点。",
+      "requiresWordIds": [],
+      "groupId": "group-time-quantity-duration"
+    },
+    {
+      "id": "unit-time-quantity-find-four-minute-walk",
+      "kind": "recognize",
+      "title": "按路线卡选四分钟步行",
+      "prompt": "模拟路线卡写着“到博物馆：步行4分钟”。选出这个持续长度。",
+      "requiresWordIds": ["word-four", "word-three", "word-minute", "word-walk", "word-museum"],
+      "speaker": "模拟路线卡朗读员",
+      "line": "The walk to the museum takes four minutes.",
+      "lineTranslation": "步行到博物馆需要四分钟。",
+      "options": [
+        {
+          "id": "time-quantity-walk-four",
+          "english": "A four-minute walk.",
+          "translation": "四分钟的步行。",
+          "wordIds": ["word-four", "word-minute", "word-walk"],
+          "acceptable": true,
+          "feedback": "four-minute说明路线持续四分钟。"
+        },
+        {
+          "id": "time-quantity-walk-three",
+          "english": "A three-minute walk.",
+          "translation": "三分钟的步行。",
+          "wordIds": ["word-three", "word-minute", "word-walk"],
+          "acceptable": false,
+          "feedback": "路线卡给出四分钟；三分钟是08:57到09:00的等候长度。"
+        }
+      ]
+    },
+    {
+      "id": "unit-time-quantity-order-wait",
+      "kind": "order",
+      "title": "拼出从08:57到09:00的等候",
+      "prompt": "你已到馆门。用前面的整句说明还会等三分钟，本次时钟随后推进到09:00。",
+      "requiresWordIds": ["word-wait", "word-three", "word-minute"],
+      "tokens": ["I'll", "wait", "three", "minutes"],
+      "options": [
+        {
+          "id": "time-quantity-wait-three",
+          "english": "I'll wait three minutes.",
+          "translation": "我会等三分钟。",
+          "wordIds": ["word-wait", "word-three", "word-minute"],
+          "acceptable": true,
+          "feedback": "本次模拟从08:57推进到09:00，等候长度是三分钟。",
+          "accepted": ["I'll wait three minutes."]
+        }
+      ]
+    },
+    {
+      "id": "unit-time-quantity-choose-duration",
+      "kind": "choice",
+      "title": "自己选五或六分钟的公园步行",
+      "prompt": "本次公园短步行卡允许五分钟或六分钟，两种都能完成。选一个每次的持续长度，后面的表达沿用这个选择。",
+      "requiresWordIds": ["word-five", "word-six", "word-minute", "word-walk"],
+      "options": [
+        {
+          "id": "time-quantity-duration-five",
+          "english": "A five-minute walk.",
+          "translation": "五分钟的步行。",
+          "wordIds": ["word-five", "word-minute", "word-walk"],
+          "acceptable": true,
+          "feedback": "已记录这次步行的持续长度。",
+          "effects": {
+            "duration": "five"
+          }
+        },
+        {
+          "id": "time-quantity-duration-six",
+          "english": "A six-minute walk.",
+          "translation": "六分钟的步行。",
+          "wordIds": ["word-six", "word-minute", "word-walk"],
+          "acceptable": true,
+          "feedback": "已记录这次步行的持续长度。",
+          "effects": {
+            "duration": "six"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-quantity-express-duration",
+      "kind": "express",
+      "title": "自己说出选中的步行长度",
+      "prompt": "向模拟同伴说清每次步行持续多久。",
+      "requiresWordIds": ["word-five", "word-six", "word-minute", "word-walk", "word-like"],
+      "speaker": "模拟同行伙伴",
+      "line": "How long will you walk?",
+      "lineTranslation": "你准备步行多久？",
+      "cases": [
+        {
+          "when": {
+            "duration": "five"
+          },
+          "prompt": "你选了五分钟步行，说出这个持续长度。",
+          "options": [
+            {
+              "id": "time-quantity-say-duration-five",
+              "english": "I'll walk for five minutes.",
+              "translation": "我会步行五分钟。",
+              "wordIds": ["word-five", "word-minute", "word-walk"],
+              "acceptable": true,
+              "feedback": "你说明了选择的持续分钟数。",
+              "accepted": [
+                "I'll walk for five minutes.",
+                "I will take a five-minute walk.",
+                "I'd like to walk for five minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "duration": "six"
+          },
+          "prompt": "你选了六分钟步行，说出这个持续长度。",
+          "options": [
+            {
+              "id": "time-quantity-say-duration-six",
+              "english": "I'll walk for six minutes.",
+              "translation": "我会步行六分钟。",
+              "wordIds": ["word-six", "word-minute", "word-walk"],
+              "acceptable": true,
+              "feedback": "你说明了选择的持续分钟数。",
+              "accepted": [
+                "I'll walk for six minutes.",
+                "I will take a six-minute walk.",
+                "I'd like to walk for six minutes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-time-quantity-teach-frequency",
+      "kind": "teach",
+      "title": "读懂每周或每月一次",
+      "prompt": "把刚才的短步行写成个人计划：每周一次，或每月一次。once a week和once a month表示频次，两种都不表示每天；这里没有规定所有人都要这样安排。",
+      "requiresWordIds": [],
+      "groupId": "group-time-quantity-frequency"
+    },
+    {
+      "id": "unit-time-quantity-choose-frequency",
+      "kind": "choice",
+      "title": "选择每周或每月一次",
+      "prompt": "按个人偏好选一个频次。每次仍是前面选中的五或六分钟，不改变长度。",
+      "requiresWordIds": ["word-week", "word-month", "word-walk", "word-park"],
+      "options": [
+        {
+          "id": "time-quantity-frequency-week",
+          "english": "Once a week.",
+          "translation": "每周一次。",
+          "wordIds": ["word-week"],
+          "acceptable": true,
+          "feedback": "已记录个人计划的频次。",
+          "effects": {
+            "frequency": "week"
+          }
+        },
+        {
+          "id": "time-quantity-frequency-month",
+          "english": "Once a month.",
+          "translation": "每月一次。",
+          "wordIds": ["word-month"],
+          "acceptable": true,
+          "feedback": "已记录个人计划的频次。",
+          "effects": {
+            "frequency": "month"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-time-quantity-express-frequency",
+      "kind": "express",
+      "title": "自己说出公园步行的频次",
+      "prompt": "向模拟同伴说出每周或每月一次的实际选择；步行长度仍保留在本次记录中。",
+      "requiresWordIds": ["word-week", "word-month", "word-walk", "word-park"],
+      "speaker": "模拟同行伙伴",
+      "line": "How often do you walk in the park?",
+      "lineTranslation": "你多久在公园步行一次？",
+      "cases": [
+        {
+          "when": {
+            "frequency": "week"
+          },
+          "prompt": "按已选的每周一次，完整说明公园步行计划的频次。",
+          "options": [
+            {
+              "id": "time-quantity-say-frequency-week",
+              "english": "I walk in the park once a week.",
+              "translation": "我每周在公园步行一次。",
+              "wordIds": ["word-week", "word-walk", "word-park"],
+              "acceptable": true,
+              "feedback": "你说明了实际选择的个人频次。",
+              "accepted": [
+                "I walk in the park once a week.",
+                "Once a week, I take a walk in the park.",
+                "I go for a walk in the park once every week."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "frequency": "month"
+          },
+          "prompt": "按已选的每月一次，完整说明公园步行计划的频次。",
+          "options": [
+            {
+              "id": "time-quantity-say-frequency-month",
+              "english": "I walk in the park once a month.",
+              "translation": "我每月在公园步行一次。",
+              "wordIds": ["word-month", "word-walk", "word-park"],
+              "acceptable": true,
+              "feedback": "你说明了实际选择的个人频次。",
+              "accepted": [
+                "I walk in the park once a month.",
+                "Once a month, I take a walk in the park.",
+                "I go for a walk in the park once every month."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "What does once a week mean?",
+        "translation": "once a week是什么意思？",
+        "reply": "It means one time each week.",
+        "replyTranslation": "它表示每周一次。"
+      }
+    },
+    {
+      "id": "unit-time-quantity-review",
+      "kind": "review",
+      "title": "回顾钟点、长度和频次",
+      "prompt": "回顾固定标牌和两项个人选择。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "duration": "five",
+            "frequency": "week"
+          },
+          "prompt": "本次读懂了博物馆09:00–12:00与公共汽车11:00标签，按08:57→09:00等了三分钟，并读懂四分钟路线卡。个人计划是每周一次公园步行，每次五分钟。你想回看词句，还是换一种安排再试？",
+          "line": "A five-minute walk, once a week.",
+          "lineTranslation": "每周一次，每次五分钟步行。",
+          "options": [
+            {
+              "id": "time-quantity-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-quantity-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "duration": "five",
+            "frequency": "month"
+          },
+          "prompt": "本次读懂了博物馆09:00–12:00与公共汽车11:00标签，按08:57→09:00等了三分钟，并读懂四分钟路线卡。个人计划是每月一次公园步行，每次五分钟。你想回看词句，还是换一种安排再试？",
+          "line": "A five-minute walk, once a month.",
+          "lineTranslation": "每月一次，每次五分钟步行。",
+          "options": [
+            {
+              "id": "time-quantity-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-quantity-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "duration": "six",
+            "frequency": "week"
+          },
+          "prompt": "本次读懂了博物馆09:00–12:00与公共汽车11:00标签，按08:57→09:00等了三分钟，并读懂四分钟路线卡。个人计划是每周一次公园步行，每次六分钟。你想回看词句，还是换一种安排再试？",
+          "line": "A six-minute walk, once a week.",
+          "lineTranslation": "每周一次，每次六分钟步行。",
+          "options": [
+            {
+              "id": "time-quantity-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-quantity-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "duration": "six",
+            "frequency": "month"
+          },
+          "prompt": "本次读懂了博物馆09:00–12:00与公共汽车11:00标签，按08:57→09:00等了三分钟，并读懂四分钟路线卡。个人计划是每月一次公园步行，每次六分钟。你想回看词句，还是换一种安排再试？",
+          "line": "A six-minute walk, once a month.",
+          "lineTranslation": "每月一次，每次六分钟步行。",
+          "options": [
+            {
+              "id": "time-quantity-review-revisit",
+              "english": "想回看词句，再表达一次",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想回看词句。"
+            },
+            {
+              "id": "time-quantity-review-change",
+              "english": "想换一种安排再试",
+              "translation": "记录本次回顾意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "已记录想换一种安排。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "看钟点和分钟，选一段步行安排",
+    "icon": "book",
+    "minutes": 13,
+    "order": 28,
+    "theme": "time"
+  }
+}

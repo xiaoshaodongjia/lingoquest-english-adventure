@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-month-names",
+  "type": "teaching",
+  "title": "读2027年月份卡，选会面月与住宿月",
+  "description": "用十张虚构2027年月历卡认识一月至十一月中的十个月份；选择六月或七月会面，再提出十月或十一月的房间请求。",
+  "contextDefaults": { "meeting": null, "room-month": null },
+  "words": [
+    {
+      "id": "word-january",
+      "english": "January",
+      "translation": "一月",
+      "example": "The visit is in January 2027.",
+      "exampleTranslation": "参观安排在2027年一月。"
+    },
+    {
+      "id": "word-february",
+      "english": "February",
+      "translation": "二月",
+      "example": "The meeting is in February 2027.",
+      "exampleTranslation": "会面安排在2027年二月。"
+    },
+    {
+      "id": "word-march",
+      "english": "March",
+      "translation": "三月",
+      "example": "The hotel stay is in March 2027.",
+      "exampleTranslation": "住宿安排在2027年三月。"
+    },
+    {
+      "id": "word-april",
+      "english": "April",
+      "translation": "四月",
+      "example": "The park visit is in April 2027.",
+      "exampleTranslation": "公园参观安排在2027年四月。"
+    },
+    {
+      "id": "word-june",
+      "english": "June",
+      "translation": "六月",
+      "example": "We will meet in June 2027. I would like to meet you in June 2027. Could we meet in June 2027? I'd like us to meet in June 2027.",
+      "exampleTranslation": "我们会在2027年六月会面。 我希望在2027年六月和你会面。 我们可以在2027年六月会面吗？ 我希望我们在2027年六月会面。"
+    },
+    {
+      "id": "word-july",
+      "english": "July",
+      "translation": "七月",
+      "example": "We will walk in July 2027. I would like to meet you in July 2027. Could we meet in July 2027? I'd like us to meet in July 2027.",
+      "exampleTranslation": "我们会在2027年七月散步。 我希望在2027年七月和你会面。 我们可以在2027年七月会面吗？ 我希望我们在2027年七月会面。"
+    },
+    {
+      "id": "word-august",
+      "english": "August",
+      "translation": "八月",
+      "example": "Room A is available in August 2027.",
+      "exampleTranslation": "本课A房间在2027年八月可用。"
+    },
+    {
+      "id": "word-september",
+      "english": "September",
+      "translation": "九月",
+      "example": "Room B is available in September 2027.",
+      "exampleTranslation": "本课B房间在2027年九月可用。"
+    },
+    {
+      "id": "word-october",
+      "english": "October",
+      "translation": "十月",
+      "example": "The course calendar shows October 2027. I would like a room in October 2027, please. Could I have a room in October 2027, please? May I have a room in October 2027, please?",
+      "exampleTranslation": "课程月历卡显示2027年十月。 我想要2027年十月的房间。 可以给我2027年十月的房间吗？ 可以给我2027年十月的房间吗？"
+    },
+    {
+      "id": "word-november",
+      "english": "November",
+      "translation": "十一月",
+      "example": "The hotel calendar shows November 2027. I would like a room in November 2027, please. Could I have a room in November 2027, please? May I have a room in November 2027, please?",
+      "exampleTranslation": "酒店月历卡显示2027年十一月。 我想要2027年十一月的房间。 可以给我2027年十一月的房间吗？ 可以给我2027年十一月的房间吗？"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like to meet you in June 2027.",
+      "exampleTranslation": "我希望在2027年六月和你会面。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "I would like to meet you in June 2027.",
+      "exampleTranslation": "我希望在2027年六月和你会面。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We will meet in June 2027. We will walk in July 2027.",
+      "exampleTranslation": "我们会在2027年六月会面，七月散步。"
+    },
+    {
+      "id": "word-meet",
+      "english": "meet",
+      "translation": "遇见；认识",
+      "example": "The visit is in January 2027. The meeting is in February 2027.",
+      "exampleTranslation": "参观在2027年一月，会面在2027年二月。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "We will meet in June 2027. We will walk in July 2027.",
+      "exampleTranslation": "我们会在2027年六月会面，七月散步。"
+    },
+    {
+      "id": "word-hotel",
+      "english": "hotel",
+      "translation": "酒店",
+      "example": "The hotel stay is in March 2027. The park visit is in April 2027.",
+      "exampleTranslation": "住宿在2027年三月，公园参观在2027年四月。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "The hotel stay is in March 2027. The park visit is in April 2027.",
+      "exampleTranslation": "住宿在2027年三月，公园参观在2027年四月。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "Room A is available in August 2027. Room B is available in September 2027.",
+      "exampleTranslation": "A房2027年八月可用，B房九月可用。"
+    },
+    {
+      "id": "word-available",
+      "english": "available",
+      "translation": "有空的；可用的",
+      "example": "Room A is available in August 2027. Room B is available in September 2027.",
+      "exampleTranslation": "A房2027年八月可用，B房九月可用。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "The visit is in January 2027. The meeting is in February 2027.",
+      "exampleTranslation": "参观在2027年一月，会面在2027年二月。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "month-names-group-set-1",
+      "title": "先读月份英文与活动月历",
+      "wordIds": [
+        "word-january",
+        "word-february",
+        "word-march",
+        "word-april",
+        "word-june",
+        "word-july",
+        "word-august"
+      ]
+    },
+    {
+      "id": "month-names-group-set-2",
+      "title": "六月到九月的给定安排",
+      "wordIds": [
+        "word-september",
+        "word-october",
+        "word-november",
+        "word-i",
+        "word-you",
+        "word-we",
+        "word-meet"
+      ]
+    },
+    {
+      "id": "month-names-group-set-3",
+      "title": "十月和十一月，再准备请求",
+      "wordIds": ["word-walk", "word-hotel", "word-park", "word-room", "word-available", "word-meeting"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "meeting",
+      "title": "选和朋友会面的月份",
+      "values": { "june": "希望2027年六月会面", "july": "希望2027年七月会面" }
+    },
+    {
+      "key": "room-month",
+      "title": "选房间请求月份",
+      "values": { "october": "请求2027年十月房间", "november": "请求2027年十一月房间" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-month-names-teach-set-1",
+      "kind": "teach",
+      "title": "先读月份英文与活动月历",
+      "prompt": "所有日期都来自虚构2027年月历卡。月份英文首字母大写，January、February、March、April 分别是一月、二月、三月、四月。每张卡上的活动各自独立。",
+      "requiresWordIds": [],
+      "groupId": "month-names-group-set-1"
+    },
+    {
+      "id": "unit-month-names-teach-set-2",
+      "kind": "teach",
+      "title": "六月到九月的给定安排",
+      "prompt": "June 是六月，July 是七月，August 是八月，September 是九月。六月、七月均可作为本课朋友的模拟会面月份；卡上A房间八月可用、B房间九月可用。",
+      "requiresWordIds": [],
+      "groupId": "month-names-group-set-2"
+    },
+    {
+      "id": "unit-month-names-teach-set-3",
+      "kind": "teach",
+      "title": "十月和十一月，再准备请求",
+      "prompt": "October 是十月，November 是十一月。最后的房间请求可在十月或十一月提出，还没有房间可用或预订完成的答复。先读含2027年的完整说法。",
+      "requiresWordIds": [],
+      "groupId": "month-names-group-set-3"
+    },
+    {
+      "id": "unit-month-names-recognize-january-february",
+      "kind": "recognize",
+      "title": "分清参观月与会面月",
+      "prompt": "A卡参观在一月，B卡会面在二月。",
+      "requiresWordIds": ["word-january", "word-february", "word-meeting"],
+      "speaker": "情境卡",
+      "line": "The visit is in January 2027. The meeting is in February 2027.",
+      "lineTranslation": "参观在2027年一月，会面在2027年二月。",
+      "options": [
+        {
+          "id": "month-names-recognize-january-february-right",
+          "english": "The visit is in January 2027. The meeting is in February 2027.",
+          "translation": "参观在2027年一月，会面在2027年二月。",
+          "wordIds": ["word-january", "word-february", "word-meeting"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "month-names-recognize-january-february-other",
+          "english": "The visit is in February 2027. The meeting is in January 2027.",
+          "translation": "参观在2027年二月，会面在2027年一月。",
+          "wordIds": ["word-february", "word-january", "word-meeting"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-recognize-march-april",
+      "kind": "recognize",
+      "title": "读住宿和公园参观月份",
+      "prompt": "酒店住宿在三月，公园参观在四月。",
+      "requiresWordIds": ["word-march", "word-april", "word-hotel", "word-park"],
+      "speaker": "情境卡",
+      "line": "The hotel stay is in March 2027. The park visit is in April 2027.",
+      "lineTranslation": "住宿在2027年三月，公园参观在2027年四月。",
+      "options": [
+        {
+          "id": "month-names-recognize-march-april-right",
+          "english": "The hotel stay is in March 2027. The park visit is in April 2027.",
+          "translation": "住宿在2027年三月，公园参观在2027年四月。",
+          "wordIds": ["word-march", "word-april", "word-hotel", "word-park"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "month-names-recognize-march-april-other",
+          "english": "The hotel stay is in April 2027. The park visit is in March 2027.",
+          "translation": "住宿在2027年四月，公园参观在2027年三月。",
+          "wordIds": ["word-april", "word-march", "word-hotel", "word-park"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-recognize-june-july",
+      "kind": "recognize",
+      "title": "读六月和七月的计划",
+      "prompt": "本课卡只写六月会面、七月散步，不据月份推断天气。",
+      "requiresWordIds": ["word-we", "word-june", "word-july", "word-meet", "word-walk"],
+      "speaker": "情境卡",
+      "line": "We will meet in June 2027. We will walk in July 2027.",
+      "lineTranslation": "我们会在2027年六月会面，七月散步。",
+      "options": [
+        {
+          "id": "month-names-recognize-june-july-right",
+          "english": "We will meet in June 2027. We will walk in July 2027.",
+          "translation": "我们会在2027年六月会面，七月散步。",
+          "wordIds": ["word-we", "word-june", "word-july", "word-meet", "word-walk"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "month-names-recognize-june-july-other",
+          "english": "We will meet in July 2027. We will walk in June 2027.",
+          "translation": "我们会在2027年七月会面，六月散步。",
+          "wordIds": ["word-we", "word-july", "word-june", "word-meet", "word-walk"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-recognize-august-september",
+      "kind": "recognize",
+      "title": "把两间房的月份对应好",
+      "prompt": "A房八月可用，B房九月可用，信息来自虚构卡。",
+      "requiresWordIds": ["word-august", "word-september", "word-room", "word-available"],
+      "speaker": "情境卡",
+      "line": "Room A is available in August 2027. Room B is available in September 2027.",
+      "lineTranslation": "A房2027年八月可用，B房九月可用。",
+      "options": [
+        {
+          "id": "month-names-recognize-august-september-right",
+          "english": "Room A is available in August 2027. Room B is available in September 2027.",
+          "translation": "A房2027年八月可用，B房九月可用。",
+          "wordIds": ["word-august", "word-september", "word-room", "word-available"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "month-names-recognize-august-september-other",
+          "english": "Room A is available in September 2027. Room B is available in August 2027.",
+          "translation": "A房2027年九月可用，B房八月可用。",
+          "wordIds": ["word-september", "word-august", "word-room", "word-available"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-recognize-october-november",
+      "kind": "recognize",
+      "title": "读课程与酒店月历",
+      "prompt": "课程卡是十月，酒店卡是十一月。",
+      "requiresWordIds": ["word-october", "word-november", "word-hotel"],
+      "speaker": "情境卡",
+      "line": "The course calendar shows October 2027. The hotel calendar shows November 2027.",
+      "lineTranslation": "课程月历显示2027年十月，酒店月历显示十一月。",
+      "options": [
+        {
+          "id": "month-names-recognize-october-november-right",
+          "english": "The course calendar shows October 2027. The hotel calendar shows November 2027.",
+          "translation": "课程月历显示2027年十月，酒店月历显示十一月。",
+          "wordIds": ["word-october", "word-november", "word-hotel"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "month-names-recognize-october-november-other",
+          "english": "The course calendar shows November 2027. The hotel calendar shows October 2027.",
+          "translation": "课程月历显示2027年十一月，酒店月历显示十月。",
+          "wordIds": ["word-november", "word-october", "word-hotel"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-order-june",
+      "kind": "order",
+      "title": "拼出六月会面计划",
+      "prompt": "保留月份June与给定2027年。",
+      "requiresWordIds": ["word-we", "word-meet", "word-june"],
+      "speaker": "你",
+      "tokens": ["We", "will", "meet", "in", "June", "2027."],
+      "options": [
+        {
+          "id": "month-names-order-june-right",
+          "english": "We will meet in June 2027.",
+          "translation": "我们会在2027年六月会面。",
+          "wordIds": ["word-we", "word-meet", "word-june"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-choose-meeting",
+      "kind": "choice",
+      "title": "选和朋友会面的月份",
+      "prompt": "虚构朋友明确说六月和七月均可安排。选2027年其中一个月份提出会面意愿。",
+      "requiresWordIds": ["word-i", "word-meet", "word-you", "word-june", "word-july"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "month-names-choose-meeting-june",
+          "english": "I would like to meet you in June 2027.",
+          "translation": "我希望在2027年六月和你会面。",
+          "wordIds": ["word-i", "word-meet", "word-you", "word-june"],
+          "acceptable": true,
+          "feedback": "你选择了希望2027年六月会面，后面会沿用这个选择。",
+          "effects": { "meeting": "june" }
+        },
+        {
+          "id": "month-names-choose-meeting-july",
+          "english": "I would like to meet you in July 2027.",
+          "translation": "我希望在2027年七月和你会面。",
+          "wordIds": ["word-i", "word-meet", "word-you", "word-july"],
+          "acceptable": true,
+          "feedback": "你选择了希望2027年七月会面，后面会沿用这个选择。",
+          "effects": { "meeting": "july" }
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-express-meeting",
+      "kind": "express",
+      "title": "把会面月份说完整",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-meet", "word-you", "word-june", "word-july"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "meeting": "june" },
+          "options": [
+            {
+              "id": "month-names-meeting-june",
+              "english": "I would like to meet you in June 2027.",
+              "translation": "我希望在2027年六月和你会面。",
+              "wordIds": ["word-i", "word-meet", "word-you", "word-june"],
+              "acceptable": true,
+              "feedback": "你提出了所选月份的模拟会面意愿。",
+              "accepted": [
+                "I would like to meet you in June 2027.",
+                "Could we meet in June 2027?",
+                "I'd like us to meet in June 2027."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "meeting": "july" },
+          "options": [
+            {
+              "id": "month-names-meeting-july",
+              "english": "I would like to meet you in July 2027.",
+              "translation": "我希望在2027年七月和你会面。",
+              "wordIds": ["word-i", "word-meet", "word-you", "word-july"],
+              "acceptable": true,
+              "feedback": "你提出了所选月份的模拟会面意愿。",
+              "accepted": [
+                "I would like to meet you in July 2027.",
+                "Could we meet in July 2027?",
+                "I'd like us to meet in July 2027."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-choose-room",
+      "kind": "choice",
+      "title": "选房间请求月份",
+      "prompt": "可先提出2027年十月或十一月的房间请求；本课没有确认这两月可用。",
+      "requiresWordIds": ["word-i", "word-room", "word-october", "word-november"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "month-names-choose-room-october",
+          "english": "I would like a room in October 2027, please.",
+          "translation": "我想要2027年十月的房间。",
+          "wordIds": ["word-i", "word-room", "word-october"],
+          "acceptable": true,
+          "feedback": "你选择了请求2027年十月房间，后面会沿用这个选择。",
+          "effects": { "room-month": "october" }
+        },
+        {
+          "id": "month-names-choose-room-november",
+          "english": "I would like a room in November 2027, please.",
+          "translation": "我想要2027年十一月的房间。",
+          "wordIds": ["word-i", "word-room", "word-november"],
+          "acceptable": true,
+          "feedback": "你选择了请求2027年十一月房间，后面会沿用这个选择。",
+          "effects": { "room-month": "november" }
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-express-room",
+      "kind": "express",
+      "title": "请求房间时保留月份与年份",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-room", "word-october", "word-november"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "room-month": "october" },
+          "options": [
+            {
+              "id": "month-names-room-october",
+              "english": "I would like a room in October 2027, please.",
+              "translation": "我想要2027年十月的房间。",
+              "wordIds": ["word-i", "word-room", "word-october"],
+              "acceptable": true,
+              "feedback": "你提出所选月份的房间请求，尚无可用或预订完成答复。",
+              "accepted": [
+                "I would like a room in October 2027, please.",
+                "Could I have a room in October 2027, please?",
+                "May I have a room in October 2027, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room-month": "november" },
+          "options": [
+            {
+              "id": "month-names-room-november",
+              "english": "I would like a room in November 2027, please.",
+              "translation": "我想要2027年十一月的房间。",
+              "wordIds": ["word-i", "word-room", "word-november"],
+              "acceptable": true,
+              "feedback": "你提出所选月份的房间请求，尚无可用或预订完成答复。",
+              "accepted": [
+                "I would like a room in November 2027, please.",
+                "Could I have a room in November 2027, please?",
+                "May I have a room in November 2027, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-month-names-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "meeting": "june", "room-month": "october" },
+          "prompt": "这次你希望2027年六月会面，并请求2027年十月房间；房间请求尚无可用或完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "month-names-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "month-names-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "meeting": "june", "room-month": "november" },
+          "prompt": "这次你希望2027年六月会面，并请求2027年十一月房间；房间请求尚无可用或完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "month-names-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "month-names-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "meeting": "july", "room-month": "october" },
+          "prompt": "这次你希望2027年七月会面，并请求2027年十月房间；房间请求尚无可用或完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "month-names-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "month-names-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "meeting": "july", "room-month": "november" },
+          "prompt": "这次你希望2027年七月会面，并请求2027年十一月房间；房间请求尚无可用或完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "month-names-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "month-names-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用十张虚构2027年月历卡认识一月至十一月中的十个月份；选择六月或七月会面，再提出十月或十一月的房间请求。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 102,
+    "theme": "time"
+  }
+}

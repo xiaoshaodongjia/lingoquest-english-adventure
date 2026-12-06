@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 3,
+  "tasks": [
+    {
+      "id": "writing-clinic-1",
+      "title": "预约牙科与视力检查",
+      "situation": "你需要牙科检查，也想检查眼镜度数，希望前台介绍相应专业人员。",
+      "sourceUnitId": "unit-scenario-clinic-first",
+      "wordIds": ["word-dentist", "word-optician"],
+      "checks": [
+        { "id": "purpose", "label": "说明两类检查" },
+        { "id": "request", "label": "询问预约安排" },
+        { "id": "detail", "label": "明确专业人员" }
+      ],
+      "examples": [
+        {
+          "english": "Could I make appointments with a dentist and an optician?",
+          "translation": "我可以预约牙医和验光师吗？"
+        },
+        {
+          "english": "I need a dentist for a tooth problem and an optician to check my glasses.",
+          "translation": "我需要牙医处理牙齿问题，也需要验光师检查眼镜。"
+        }
+      ],
+      "words": [
+        { "id": "word-dentist", "english": "dentist", "translation": "牙医" },
+        { "id": "word-optician", "english": "optician", "translation": "配镜师；眼镜商" }
+      ],
+      "groupId": "course-group-scenario-clinic-day",
+      "groupTitle": "问诊与健康情况描述",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-clinic-2",
+      "title": "咨询疫苗并补充视力情况",
+      "situation": "你准备预约疫苗接种，同时最近视力有变化，想询问该如何安排检查。",
+      "sourceUnitId": "unit-scenario-clinic-second",
+      "wordIds": ["word-vaccine", "word-eyesight"],
+      "checks": [
+        { "id": "purpose", "label": "说明疫苗需求" },
+        { "id": "request", "label": "补充视力变化" },
+        { "id": "detail", "label": "请求安排建议" }
+      ],
+      "examples": [
+        {
+          "english": "I would like to ask about a vaccine. My eyesight has changed too. Who should I see?",
+          "translation": "我想咨询疫苗。我的视力也有变化。我应该找谁检查？"
+        },
+        {
+          "english": "Could you book a vaccine appointment and a check of my eyesight?",
+          "translation": "你能安排疫苗预约和视力检查吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-vaccine", "english": "vaccine", "translation": "疫苗" },
+        { "id": "word-eyesight", "english": "eyesight", "translation": "视力" }
+      ],
+      "groupId": "course-group-scenario-clinic-day",
+      "groupTitle": "问诊与健康情况描述",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-clinic-3",
+      "title": "描述皮疹并请求医生解释",
+      "situation": "你发现手臂上有皮疹，医生说明了诊断，但你没有完全理解。",
+      "sourceUnitId": "unit-scenario-clinic-third",
+      "wordIds": ["word-rash", "word-diagnosis"],
+      "checks": [
+        { "id": "purpose", "label": "描述皮疹位置" },
+        { "id": "request", "label": "询问诊断含义" },
+        { "id": "detail", "label": "请求易懂说明" }
+      ],
+      "examples": [
+        {
+          "english": "I have a rash on my arm. Could you explain the diagnosis in simple words?",
+          "translation": "我的手臂上有皮疹。你能用简单的话解释诊断吗？"
+        },
+        {
+          "english": "Could you tell me what this rash means and explain your diagnosis?",
+          "translation": "你能告诉我这个皮疹意味着什么，并解释你的诊断吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-rash", "english": "rash", "translation": "皮疹；轻率的" },
+        { "id": "word-diagnosis", "english": "diagnosis", "translation": "诊断；诊断结果" }
+      ],
+      "groupId": "course-group-scenario-clinic-day",
+      "groupTitle": "问诊与健康情况描述",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-wellbeing-1",
+      "title": "询问营养产品的标签",
+      "situation": "你在查看一款补充剂的标签，想知道其中蛋白质含量，并请工作人员解释。",
+      "sourceUnitId": "unit-scenario-wellbeing-first",
+      "wordIds": ["word-protein", "word-supplement"],
+      "checks": [
+        { "id": "purpose", "label": "说明产品类型" },
+        { "id": "request", "label": "询问蛋白质含量" },
+        { "id": "detail", "label": "请求标签说明" }
+      ],
+      "examples": [
+        {
+          "english": "How much protein is in this supplement? Could you explain the label?",
+          "translation": "这种补充剂含多少蛋白质？你能解释一下标签吗？"
+        },
+        {
+          "english": "Could you help me compare the protein in these two supplement products?",
+          "translation": "你能帮我比较这两种补充剂中的蛋白质吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-protein", "english": "protein", "translation": "蛋白质" },
+        { "id": "word-supplement", "english": "supplement", "translation": "补充剂；补充物" }
+      ],
+      "groupId": "course-group-scenario-wellbeing-day",
+      "groupTitle": "营养标签与身体感受",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-wellbeing-2",
+      "title": "向护士补充脚踝和心率情况",
+      "situation": "你来到诊所，脚踝不舒服，想请护士检查并测量脉搏。",
+      "sourceUnitId": "unit-scenario-wellbeing-second",
+      "wordIds": ["word-pulse", "word-ankle"],
+      "checks": [
+        { "id": "purpose", "label": "说明脚踝不适" },
+        { "id": "request", "label": "请求检查" },
+        { "id": "detail", "label": "提出脉搏测量需求" }
+      ],
+      "examples": [
+        {
+          "english": "My ankle hurts. Could you check it and take my pulse?",
+          "translation": "我的脚踝疼。你能检查一下并测量我的脉搏吗？"
+        },
+        {
+          "english": "Could you take my pulse before looking at the swelling around my ankle?",
+          "translation": "你能先测量我的脉搏，再检查脚踝周围的肿胀吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-pulse", "english": "pulse", "translation": "脉搏；脉冲" },
+        { "id": "word-ankle", "english": "ankle", "translation": "脚踝" }
+      ],
+      "groupId": "course-group-scenario-wellbeing-day",
+      "groupTitle": "营养标签与身体感受",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-wellbeing-3",
+      "title": "向教练询问锻炼安排",
+      "situation": "你想参加有氧锻炼，但最近肌肉不舒服，希望教练帮助调整强度。",
+      "sourceUnitId": "unit-scenario-wellbeing-third",
+      "wordIds": ["word-muscle", "word-aerobic"],
+      "checks": [
+        { "id": "purpose", "label": "说明锻炼目标" },
+        { "id": "request", "label": "描述肌肉情况" },
+        { "id": "detail", "label": "请求合适安排" }
+      ],
+      "examples": [
+        {
+          "english": "I have a sore muscle. Could we choose a lighter aerobic exercise today?",
+          "translation": "我的肌肉酸痛。今天可以选择强度轻一些的有氧运动吗？"
+        },
+        {
+          "english": "Could you explain which aerobic activities are suitable when a muscle feels sore?",
+          "translation": "你能说明肌肉酸痛时哪些有氧活动比较合适吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-muscle", "english": "muscle", "translation": "肌肉" },
+        { "id": "word-aerobic", "english": "aerobic", "translation": "有氧的" }
+      ],
+      "groupId": "course-group-scenario-wellbeing-day",
+      "groupTitle": "营养标签与身体感受",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-food-1",
+      "title": "在市场询问两种蔬菜",
+      "situation": "你准备做晚饭，想买茄子和花椰菜，并询问是否可以少量购买。",
+      "sourceUnitId": "unit-scenario-food-first",
+      "wordIds": ["word-aubergine", "word-cauliflower"],
+      "checks": [
+        { "id": "purpose", "label": "说明要买的蔬菜" },
+        { "id": "request", "label": "询问售卖情况" },
+        { "id": "detail", "label": "交代数量需求" }
+      ],
+      "examples": [
+        {
+          "english": "Do you have aubergine and cauliflower? I only need a small amount of each.",
+          "translation": "你这里有茄子和花椰菜吗？每种我只需要少量。"
+        },
+        {
+          "english": "Could I buy one aubergine and half a cauliflower?",
+          "translation": "我可以买一个茄子和半个花椰菜吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-aubergine", "english": "aubergine", "translation": "茄子（英式）" },
+        { "id": "word-cauliflower", "english": "cauliflower", "translation": "菜花；花椰菜" }
+      ],
+      "groupId": "course-group-scenario-food-day",
+      "groupTitle": "新食材与香草调味",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-food-2",
+      "title": "在面包店核对原料",
+      "situation": "你想购买黑麦面包，但需要确认是否含芝麻，请店员查看原料标签。",
+      "sourceUnitId": "unit-scenario-food-second",
+      "wordIds": ["word-rye", "word-sesame"],
+      "checks": [
+        { "id": "purpose", "label": "说明面包类型" },
+        { "id": "request", "label": "询问芝麻成分" },
+        { "id": "detail", "label": "请求核对标签" }
+      ],
+      "examples": [
+        {
+          "english": "Does this rye bread contain sesame? Could you check the ingredients?",
+          "translation": "这个黑麦面包含芝麻吗？你能核对原料吗？"
+        },
+        {
+          "english": "I would like rye bread without sesame. Do you have any?",
+          "translation": "我想要不含芝麻的黑麦面包。你这里有吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-rye", "english": "rye", "translation": "黑麦" },
+        { "id": "word-sesame", "english": "sesame", "translation": "芝麻" }
+      ],
+      "groupId": "course-group-scenario-food-day",
+      "groupTitle": "新食材与香草调味",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-food-3",
+      "title": "请厨师减少腌料中的辣椒",
+      "situation": "你在点菜，担心腌料太辣，想请厨师少放辣椒并说明做法。",
+      "sourceUnitId": "unit-scenario-food-third",
+      "wordIds": ["word-chilli", "word-marinade"],
+      "checks": [
+        { "id": "purpose", "label": "说明口味需求" },
+        { "id": "request", "label": "指出辣椒和腌料" },
+        { "id": "detail", "label": "提出调整请求" }
+      ],
+      "examples": [
+        {
+          "english": "Could you use less chilli in the marinade? I prefer a mild flavour.",
+          "translation": "你能在腌料里少放些辣椒吗？我喜欢温和一点的味道。"
+        },
+        {
+          "english": "Does the marinade contain chilli, and could you make it less spicy?",
+          "translation": "腌料里有辣椒吗？你能把它做得不那么辣吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-chilli", "english": "chilli", "translation": "辣椒（英式拼写）" },
+        { "id": "word-marinade", "english": "marinade", "translation": "腌料；腌汁" }
+      ],
+      "groupId": "course-group-scenario-food-day",
+      "groupTitle": "新食材与香草调味",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-cooking-1",
+      "title": "向朋友确认烹饪动作",
+      "situation": "你第一次按配方做汤，不确定应该小火煨多久，以及是否需要搅打。",
+      "sourceUnitId": "unit-scenario-cooking-first",
+      "wordIds": ["word-simmer", "word-whisk"],
+      "checks": [
+        { "id": "purpose", "label": "说明烹饪任务" },
+        { "id": "request", "label": "询问小火煨制" },
+        { "id": "detail", "label": "确认搅打动作" }
+      ],
+      "examples": [
+        {
+          "english": "How long should I simmer the soup, and do I need to whisk it?",
+          "translation": "我应该把汤小火煨多久？需要搅打吗？"
+        },
+        {
+          "english": "Could you show me when to whisk this mixture and when to let it simmer?",
+          "translation": "你能示范什么时候搅打这个混合物，以及什么时候让它小火慢煨吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-simmer", "english": "simmer", "translation": "小火慢煮" },
+        { "id": "word-whisk", "english": "whisk", "translation": "搅打；打蛋器" }
+      ],
+      "groupId": "course-group-scenario-cooking-day",
+      "groupTitle": "烹饪动作与厨房工具",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-cooking-2",
+      "title": "核对配方中的预热要求",
+      "situation": "你准备烘焙，配方说明不够清楚，你想确认烤箱的预热温度和时间。",
+      "sourceUnitId": "unit-scenario-cooking-second",
+      "wordIds": ["word-preheat", "word-recipe"],
+      "checks": [
+        { "id": "purpose", "label": "说明所用配方" },
+        { "id": "request", "label": "询问预热要求" },
+        { "id": "detail", "label": "请求具体温度时间" }
+      ],
+      "examples": [
+        {
+          "english": "The recipe says to preheat the oven. What temperature should I use?",
+          "translation": "配方说要预热烤箱。我应该用什么温度？"
+        },
+        {
+          "english": "Could you help me read this recipe and tell me how long to preheat the oven?",
+          "translation": "你能帮我读这份配方，并告诉我需要预热烤箱多久吗？"
+        }
+      ],
+      "words": [
+        { "id": "word-preheat", "english": "preheat", "translation": "预热" },
+        { "id": "word-recipe", "english": "recipe", "translation": "食谱；配方" }
+      ],
+      "groupId": "course-group-scenario-cooking-day",
+      "groupTitle": "烹饪动作与厨房工具",
+      "stageNumber": 3
+    },
+    {
+      "id": "writing-cooking-3",
+      "title": "请同伴递厨房用品",
+      "situation": "你正在准备面条，手里拿着食物，需要同伴递滤水篮和围裙。",
+      "sourceUnitId": "unit-scenario-cooking-third",
+      "wordIds": ["word-colander", "word-apron"],
+      "checks": [
+        { "id": "purpose", "label": "交代当前任务" },
+        { "id": "request", "label": "请求两样用品" },
+        { "id": "detail", "label": "使用清楚礼貌表达" }
+      ],
+      "examples": [
+        {
+          "english": "Could you pass me the colander and an apron, please?",
+          "translation": "请把滤水篮和一条围裙递给我好吗？"
+        },
+        {
+          "english": "I need to drain the pasta. Where are the colander and the apron?",
+          "translation": "我需要把意面的水沥干。滤水篮和围裙在哪里？"
+        }
+      ],
+      "words": [
+        { "id": "word-colander", "english": "colander", "translation": "滤水篮；漏盆" },
+        { "id": "word-apron", "english": "apron", "translation": "围裙" }
+      ],
+      "groupId": "course-group-scenario-cooking-day",
+      "groupTitle": "烹饪动作与厨房工具",
+      "stageNumber": 3
+    }
+  ]
+}

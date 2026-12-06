@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-feelings-conversation-day",
+  "type": "application",
+  "title": "说角色感受、最喜欢的地方和下一步需要",
+  "description": "在虚构出游对话中选开心或担心的感受、最喜欢的地点，再选等十分钟或请求帮助；最后完整表达三项实际选择。",
+  "contextDefaults": { "feeling": null, "place": null, "next": null },
+  "words": [
+    {
+      "id": "word-happy",
+      "english": "happy",
+      "translation": "开心的；快乐的",
+      "example": "I feel happy.",
+      "exampleTranslation": "我感到开心。"
+    },
+    {
+      "id": "word-sad",
+      "english": "sad",
+      "translation": "难过的；伤心的",
+      "example": "My friend is sad about the visit.",
+      "exampleTranslation": "本课另一张角色卡说朋友对参观感到难过。"
+    },
+    {
+      "id": "word-worry",
+      "english": "worry",
+      "translation": "担心；使担忧（worried 表示担心的）",
+      "example": "I feel worried.",
+      "exampleTranslation": "我感到担心。"
+    },
+    {
+      "id": "word-calm",
+      "english": "calm",
+      "translation": "平静的；使平静",
+      "example": "My friend feels calm.",
+      "exampleTranslation": "本课朋友明确自述感到平静。"
+    },
+    {
+      "id": "word-proud",
+      "english": "proud",
+      "translation": "自豪的；骄傲的",
+      "example": "I am proud of my photo.",
+      "exampleTranslation": "本课另一张角色卡为自己的照片自豪。"
+    },
+    {
+      "id": "word-love",
+      "english": "love",
+      "translation": "喜爱；爱",
+      "example": "I love the garden.",
+      "exampleTranslation": "本课角色说喜爱花园。"
+    },
+    {
+      "id": "word-enjoy",
+      "english": "enjoy",
+      "translation": "享受；喜欢",
+      "example": "I enjoy walking in the garden.",
+      "exampleTranslation": "本课角色说喜欢在花园散步。"
+    },
+    {
+      "id": "word-hope",
+      "english": "hope",
+      "translation": "希望（常用于可能发生的事）",
+      "example": "I hope it is sunny tomorrow.",
+      "exampleTranslation": "本课角色希望明天天气晴朗。"
+    },
+    {
+      "id": "word-believe",
+      "english": "believe",
+      "translation": "相信；认为",
+      "example": "I believe the museum is open.",
+      "exampleTranslation": "本课角色表达相信博物馆开放的判断。"
+    },
+    {
+      "id": "word-feel",
+      "english": "feel",
+      "translation": "感到；感觉",
+      "example": "I feel happy. The garden is my favorite place. I would like to wait here for ten minutes. I am happy. My favorite place is the garden. Could I wait here for ten minutes? The garden is my favorite place. I feel happy. I want to wait here for ten minutes. I feel happy. The garden is my favorite place. I would like some help, please. I am happy. My favorite place is the garden. Could you help me, please? The garden is my favorite place. I feel happy. I need help, please. I feel happy. The museum is my favorite place. I would like to wait here for ten minutes. I am happy. My favorite place is the museum. Could I wait here for ten minutes? The museum is my favorite place. I feel happy. I want to wait here for ten minutes. I feel happy. The museum is my favorite place. I would like some help, please. I am happy. My favorite place is the museum. Could you help me, please? The museum is my favorite place. I feel happy. I need help, please. I feel worried. The garden is my favorite place. I would like to wait here for ten minutes. I am worried. My favorite place is the garden. Could I wait here for ten minutes? The garden is my favorite place. I feel worried. I want to wait here for ten minutes. I feel worried. The garden is my favorite place. I would like some help, please. I am worried. My favorite place is the garden. Could you help me, please? The garden is my favorite place. I feel worried. I need help, please. I feel worried. The museum is my favorite place. I would like to wait here for ten minutes. I am worried. My favorite place is the museum. Could I wait here for ten minutes? The museum is my favorite place. I feel worried. I want to wait here for ten minutes. I feel worried. The museum is my favorite place. I would like some help, please. I am worried. My favorite place is the museum. Could you help me, please? The museum is my favorite place. I feel worried. I need help, please.",
+      "exampleTranslation": "我感到开心。花园是我最喜欢的地方。我想在这里等十分钟。 我感到开心。花园是我最喜欢的地方。我想在这里等十分钟。 我感到开心。花园是我最喜欢的地方。我想在这里等十分钟。 我感到开心。花园是我最喜欢的地方。我想请求帮助。 我感到开心。花园是我最喜欢的地方。我想请求帮助。 我感到开心。花园是我最喜欢的地方。我想请求帮助。 我感到开心。博物馆是我最喜欢的地方。我想在这里等十分钟。 我感到开心。博物馆是我最喜欢的地方。我想在这里等十分钟。 我感到开心。博物馆是我最喜欢的地方。我想在这里等十分钟。 我感到开心。博物馆是我最喜欢的地方。我想请求帮助。 我感到开心。博物馆是我最喜欢的地方。我想请求帮助。 我感到开心。博物馆是我最喜欢的地方。我想请求帮助。 我感到担心。花园是我最喜欢的地方。我想在这里等十分钟。 我感到担心。花园是我最喜欢的地方。我想在这里等十分钟。 我感到担心。花园是我最喜欢的地方。我想在这里等十分钟。 我感到担心。花园是我最喜欢的地方。我想请求帮助。 我感到担心。花园是我最喜欢的地方。我想请求帮助。 我感到担心。花园是我最喜欢的地方。我想请求帮助。 我感到担心。博物馆是我最喜欢的地方。我想在这里等十分钟。 我感到担心。博物馆是我最喜欢的地方。我想在这里等十分钟。 我感到担心。博物馆是我最喜欢的地方。我想在这里等十分钟。 我感到担心。博物馆是我最喜欢的地方。我想请求帮助。 我感到担心。博物馆是我最喜欢的地方。我想请求帮助。 我感到担心。博物馆是我最喜欢的地方。我想请求帮助。"
+    },
+    {
+      "id": "word-think",
+      "english": "think",
+      "translation": "想；认为",
+      "example": "I think we should wait.",
+      "exampleTranslation": "本课角色表达先等的个人建议。"
+    },
+    {
+      "id": "word-wonder",
+      "english": "wonder",
+      "translation": "想知道；纳闷",
+      "example": "I wonder when the museum opens.",
+      "exampleTranslation": "本课角色想知道博物馆什么时候开放，尚无新答复。"
+    },
+    {
+      "id": "word-favorite",
+      "english": "favorite",
+      "translation": "最喜欢的；最喜欢的人或物",
+      "example": "The garden is my favorite place.",
+      "exampleTranslation": "花园是我最喜欢的地方。"
+    },
+    {
+      "id": "word-choice",
+      "english": "choice",
+      "translation": "选择；所选的人或物",
+      "example": "The garden is my choice for today.",
+      "exampleTranslation": "花园是本课角色今天的选择。"
+    },
+    {
+      "id": "word-option",
+      "english": "option",
+      "translation": "选项；可选的办法",
+      "example": "The museum is another option.",
+      "exampleTranslation": "博物馆是本课另一可选地点。"
+    },
+    {
+      "id": "word-reason",
+      "english": "reason",
+      "translation": "理由；原因",
+      "example": "My reason for going inside is the rain.",
+      "exampleTranslation": "本课雨天角色去室内的理由是下雨。"
+    },
+    {
+      "id": "word-opinion",
+      "english": "opinion",
+      "translation": "意见；看法",
+      "example": "In my opinion, a short walk is a good idea.",
+      "exampleTranslation": "本课角色认为短时间散步是个好主意。"
+    },
+    {
+      "id": "word-idea",
+      "english": "idea",
+      "translation": "想法；主意",
+      "example": "A short walk is a good idea.",
+      "exampleTranslation": "短时间散步是本课角色的主意。"
+    },
+    {
+      "id": "word-mind",
+      "english": "mind",
+      "translation": "介意；头脑",
+      "example": "Do you mind waiting here?",
+      "exampleTranslation": "你介意在这里等吗？这只是征求意见。"
+    },
+    {
+      "id": "word-care",
+      "english": "care",
+      "translation": "在意；关心；照顾",
+      "example": "I care about your comfort.",
+      "exampleTranslation": "本课角色明确说在意同伴是否舒适。"
+    },
+    {
+      "id": "word-trust",
+      "english": "trust",
+      "translation": "信任；相信",
+      "example": "I trust this map.",
+      "exampleTranslation": "本课角色说信任给定的园区图。"
+    },
+    {
+      "id": "word-surprise",
+      "english": "surprise",
+      "translation": "惊喜；意外；使惊讶",
+      "example": "The free ticket is a surprise.",
+      "exampleTranslation": "本课角色对给定的模拟免费票感到惊喜。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I feel worried.",
+      "exampleTranslation": "我感到担心。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The garden is my favorite place.",
+      "exampleTranslation": "花园是我最喜欢的地方。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The museum is my favorite place.",
+      "exampleTranslation": "博物馆是我最喜欢的地方。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I would like some help.",
+      "exampleTranslation": "我想要一些帮助。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I would like to wait here for ten minutes.",
+      "exampleTranslation": "我想在这里等十分钟。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "I would like to wait here for ten minutes.",
+      "exampleTranslation": "我想在这里等十分钟。"
+    },
+    {
+      "id": "word-minute",
+      "english": "minute",
+      "translation": "分钟",
+      "example": "I would like to wait here for ten minutes.",
+      "exampleTranslation": "我想在这里等十分钟。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "feelings-conversation-day-group-set-1",
+      "title": "感受来自角色本人",
+      "wordIds": [
+        "word-happy",
+        "word-sad",
+        "word-worry",
+        "word-calm",
+        "word-proud",
+        "word-love",
+        "word-enjoy",
+        "word-hope"
+      ]
+    },
+    {
+      "id": "feelings-conversation-day-group-set-2",
+      "title": "希望、判断与个人看法",
+      "wordIds": [
+        "word-believe",
+        "word-feel",
+        "word-think",
+        "word-wonder",
+        "word-favorite",
+        "word-choice",
+        "word-option",
+        "word-reason"
+      ]
+    },
+    {
+      "id": "feelings-conversation-day-group-set-3",
+      "title": "最喜欢地点与征求意见",
+      "wordIds": [
+        "word-opinion",
+        "word-idea",
+        "word-mind",
+        "word-care",
+        "word-trust",
+        "word-surprise",
+        "word-i",
+        "word-garden"
+      ]
+    },
+    {
+      "id": "feelings-conversation-day-group-set-4",
+      "title": "把下一步需要说具体",
+      "wordIds": ["word-museum", "word-help", "word-wait", "word-ten", "word-minute"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "feeling",
+      "title": "选角色明确自述的感受",
+      "values": { "happy": "角色感到开心", "worried": "角色感到担心" }
+    },
+    {
+      "key": "place",
+      "title": "选角色最喜欢的地点",
+      "values": { "garden": "最喜欢花园", "museum": "最喜欢博物馆" }
+    },
+    {
+      "key": "next",
+      "title": "选下一步想提出的需要",
+      "values": { "wait": "请求在这里等十分钟", "help": "请求帮助" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-feelings-conversation-day-teach-set-1",
+      "kind": "teach",
+      "title": "感受来自角色本人",
+      "prompt": "你扮演虚构出游者，自己选择角色开心或担心；感受来自角色明确自述。worried 是 worry 的相关词形。",
+      "requiresWordIds": [],
+      "groupId": "feelings-conversation-day-group-set-1"
+    },
+    {
+      "id": "unit-feelings-conversation-day-teach-set-2",
+      "kind": "teach",
+      "title": "希望、判断与个人看法",
+      "prompt": "hope 是希望，believe/think 是判断或看法，wonder 是尚想知道的事。本课不把这些词写成已经获得新的真实答复。",
+      "requiresWordIds": [],
+      "groupId": "feelings-conversation-day-group-set-2"
+    },
+    {
+      "id": "unit-feelings-conversation-day-teach-set-3",
+      "kind": "teach",
+      "title": "最喜欢地点与征求意见",
+      "prompt": "favorite 保留最喜欢的程度；choice/option/reason/opinion/idea 在词卡里以本次出游为情境。mind 用来征求意见，不表示已得到同意。",
+      "requiresWordIds": [],
+      "groupId": "feelings-conversation-day-group-set-3"
+    },
+    {
+      "id": "unit-feelings-conversation-day-teach-set-4",
+      "kind": "teach",
+      "title": "把下一步需要说具体",
+      "prompt": "可以请求在这里等十分钟，或请求帮助。选择等待时，最终完整参考均保留 ten minutes，不改变时长；本课没有新的帮助结果。",
+      "requiresWordIds": [],
+      "groupId": "feelings-conversation-day-group-set-4"
+    },
+    {
+      "id": "unit-feelings-conversation-day-recognize-feeling",
+      "kind": "recognize",
+      "title": "感受卡不混为一类",
+      "prompt": "这张角色卡明确写“担心”，不是“开心”。",
+      "requiresWordIds": ["word-i", "word-feel", "word-worry", "word-happy"],
+      "speaker": "虚构角色",
+      "line": "I feel worried.",
+      "lineTranslation": "我感到担心。",
+      "options": [
+        {
+          "id": "feelings-conversation-day-recognize-feeling-right",
+          "english": "I feel worried.",
+          "translation": "我感到担心。",
+          "wordIds": ["word-i", "word-feel", "word-worry"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "feelings-conversation-day-recognize-feeling-other",
+          "english": "I feel happy.",
+          "translation": "我感到开心。",
+          "wordIds": ["word-i", "word-feel", "word-happy"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-feelings-conversation-day-recognize-duration",
+      "kind": "recognize",
+      "title": "保留完整十分钟请求",
+      "prompt": "请求明确是十分钟，不能换成笼统等一会儿。",
+      "requiresWordIds": ["word-i", "word-wait", "word-ten", "word-minute", "word-help"],
+      "speaker": "虚构角色",
+      "line": "I would like to wait here for ten minutes.",
+      "lineTranslation": "我想在这里等十分钟。",
+      "options": [
+        {
+          "id": "feelings-conversation-day-recognize-duration-right",
+          "english": "I would like to wait here for ten minutes.",
+          "translation": "我想在这里等十分钟。",
+          "wordIds": ["word-i", "word-wait", "word-ten", "word-minute"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "feelings-conversation-day-recognize-duration-other",
+          "english": "I would like some help.",
+          "translation": "我想要一些帮助。",
+          "wordIds": ["word-i", "word-help"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-feelings-conversation-day-choose-feeling",
+      "kind": "choice",
+      "title": "选角色明确自述的感受",
+      "prompt": "角色可对本次参观开心或担心。",
+      "requiresWordIds": ["word-i", "word-feel", "word-happy", "word-worry"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "feelings-conversation-day-choose-feeling-happy",
+          "english": "I feel happy.",
+          "translation": "我感到开心。",
+          "wordIds": ["word-i", "word-feel", "word-happy"],
+          "acceptable": true,
+          "feedback": "你选择了角色感到开心，后面会沿用这个选择。",
+          "effects": { "feeling": "happy" }
+        },
+        {
+          "id": "feelings-conversation-day-choose-feeling-worried",
+          "english": "I feel worried.",
+          "translation": "我感到担心。",
+          "wordIds": ["word-i", "word-feel", "word-worry"],
+          "acceptable": true,
+          "feedback": "你选择了角色感到担心，后面会沿用这个选择。",
+          "effects": { "feeling": "worried" }
+        }
+      ]
+    },
+    {
+      "id": "unit-feelings-conversation-day-choose-place",
+      "kind": "choice",
+      "title": "选角色最喜欢的地点",
+      "prompt": "花园和博物馆都可选作角色最喜欢的地方。",
+      "requiresWordIds": ["word-garden", "word-favorite", "word-museum"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "feelings-conversation-day-choose-place-garden",
+          "english": "The garden is my favorite place.",
+          "translation": "花园是我最喜欢的地方。",
+          "wordIds": ["word-garden", "word-favorite"],
+          "acceptable": true,
+          "feedback": "你选择了最喜欢花园，后面会沿用这个选择。",
+          "effects": { "place": "garden" }
+        },
+        {
+          "id": "feelings-conversation-day-choose-place-museum",
+          "english": "The museum is my favorite place.",
+          "translation": "博物馆是我最喜欢的地方。",
+          "wordIds": ["word-museum", "word-favorite"],
+          "acceptable": true,
+          "feedback": "你选择了最喜欢博物馆，后面会沿用这个选择。",
+          "effects": { "place": "museum" }
+        }
+      ]
+    },
+    {
+      "id": "unit-feelings-conversation-day-choose-next",
+      "kind": "choice",
+      "title": "选下一步想提出的需要",
+      "prompt": "可请求在这里等十分钟，或请求帮助；均没有新的服务结果。",
+      "requiresWordIds": ["word-i", "word-wait", "word-ten", "word-minute", "word-help"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "feelings-conversation-day-choose-next-wait",
+          "english": "I would like to wait here for ten minutes.",
+          "translation": "我想在这里等十分钟。",
+          "wordIds": ["word-i", "word-wait", "word-ten", "word-minute"],
+          "acceptable": true,
+          "feedback": "你选择了请求在这里等十分钟，后面会沿用这个选择。",
+          "effects": { "next": "wait" }
+        },
+        {
+          "id": "feelings-conversation-day-choose-next-help",
+          "english": "I would like some help.",
+          "translation": "我想要一些帮助。",
+          "wordIds": ["word-i", "word-help"],
+          "acceptable": true,
+          "feedback": "你选择了请求帮助，后面会沿用这个选择。",
+          "effects": { "next": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-feelings-conversation-day-order-favorite",
+      "kind": "order",
+      "title": "复习最喜欢地点的句型",
+      "prompt": "固定句型练习不覆盖刚才的地点选择。",
+      "requiresWordIds": ["word-garden", "word-favorite"],
+      "speaker": "你",
+      "tokens": ["The", "garden", "is", "my", "favorite", "place."],
+      "options": [
+        {
+          "id": "feelings-conversation-day-order-favorite-right",
+          "english": "The garden is my favorite place.",
+          "translation": "花园是我最喜欢的地方。",
+          "wordIds": ["word-garden", "word-favorite"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-feelings-conversation-day-express-final",
+      "kind": "express",
+      "title": "回答朋友的完整问题",
+      "prompt": "把实际感受、最喜欢地点与下一步需要都说出来。",
+      "requiresWordIds": [
+        "word-i",
+        "word-feel",
+        "word-happy",
+        "word-garden",
+        "word-favorite",
+        "word-wait",
+        "word-ten",
+        "word-minute",
+        "word-help",
+        "word-museum",
+        "word-worry"
+      ],
+      "speaker": "朋友",
+      "cases": [
+        {
+          "when": { "feeling": "happy", "place": "garden", "next": "wait" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-happy-garden-wait",
+              "english": "I feel happy. The garden is my favorite place. I would like to wait here for ten minutes.",
+              "translation": "我感到开心。花园是我最喜欢的地方。我想在这里等十分钟。",
+              "wordIds": [
+                "word-i",
+                "word-feel",
+                "word-happy",
+                "word-garden",
+                "word-favorite",
+                "word-wait",
+                "word-ten",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel happy. The garden is my favorite place. I would like to wait here for ten minutes.",
+                "I am happy. My favorite place is the garden. Could I wait here for ten minutes?",
+                "The garden is my favorite place. I feel happy. I want to wait here for ten minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "happy", "place": "garden", "next": "help" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-happy-garden-help",
+              "english": "I feel happy. The garden is my favorite place. I would like some help, please.",
+              "translation": "我感到开心。花园是我最喜欢的地方。我想请求帮助。",
+              "wordIds": ["word-i", "word-feel", "word-happy", "word-garden", "word-favorite", "word-help"],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel happy. The garden is my favorite place. I would like some help, please.",
+                "I am happy. My favorite place is the garden. Could you help me, please?",
+                "The garden is my favorite place. I feel happy. I need help, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "happy", "place": "museum", "next": "wait" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-happy-museum-wait",
+              "english": "I feel happy. The museum is my favorite place. I would like to wait here for ten minutes.",
+              "translation": "我感到开心。博物馆是我最喜欢的地方。我想在这里等十分钟。",
+              "wordIds": [
+                "word-i",
+                "word-feel",
+                "word-happy",
+                "word-museum",
+                "word-favorite",
+                "word-wait",
+                "word-ten",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel happy. The museum is my favorite place. I would like to wait here for ten minutes.",
+                "I am happy. My favorite place is the museum. Could I wait here for ten minutes?",
+                "The museum is my favorite place. I feel happy. I want to wait here for ten minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "happy", "place": "museum", "next": "help" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-happy-museum-help",
+              "english": "I feel happy. The museum is my favorite place. I would like some help, please.",
+              "translation": "我感到开心。博物馆是我最喜欢的地方。我想请求帮助。",
+              "wordIds": ["word-i", "word-feel", "word-happy", "word-museum", "word-favorite", "word-help"],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel happy. The museum is my favorite place. I would like some help, please.",
+                "I am happy. My favorite place is the museum. Could you help me, please?",
+                "The museum is my favorite place. I feel happy. I need help, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "garden", "next": "wait" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-worried-garden-wait",
+              "english": "I feel worried. The garden is my favorite place. I would like to wait here for ten minutes.",
+              "translation": "我感到担心。花园是我最喜欢的地方。我想在这里等十分钟。",
+              "wordIds": [
+                "word-i",
+                "word-feel",
+                "word-worry",
+                "word-garden",
+                "word-favorite",
+                "word-wait",
+                "word-ten",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel worried. The garden is my favorite place. I would like to wait here for ten minutes.",
+                "I am worried. My favorite place is the garden. Could I wait here for ten minutes?",
+                "The garden is my favorite place. I feel worried. I want to wait here for ten minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "garden", "next": "help" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-worried-garden-help",
+              "english": "I feel worried. The garden is my favorite place. I would like some help, please.",
+              "translation": "我感到担心。花园是我最喜欢的地方。我想请求帮助。",
+              "wordIds": ["word-i", "word-feel", "word-worry", "word-garden", "word-favorite", "word-help"],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel worried. The garden is my favorite place. I would like some help, please.",
+                "I am worried. My favorite place is the garden. Could you help me, please?",
+                "The garden is my favorite place. I feel worried. I need help, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "museum", "next": "wait" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-worried-museum-wait",
+              "english": "I feel worried. The museum is my favorite place. I would like to wait here for ten minutes.",
+              "translation": "我感到担心。博物馆是我最喜欢的地方。我想在这里等十分钟。",
+              "wordIds": [
+                "word-i",
+                "word-feel",
+                "word-worry",
+                "word-museum",
+                "word-favorite",
+                "word-wait",
+                "word-ten",
+                "word-minute"
+              ],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel worried. The museum is my favorite place. I would like to wait here for ten minutes.",
+                "I am worried. My favorite place is the museum. Could I wait here for ten minutes?",
+                "The museum is my favorite place. I feel worried. I want to wait here for ten minutes."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "museum", "next": "help" },
+          "options": [
+            {
+              "id": "feelings-conversation-day-final-worried-museum-help",
+              "english": "I feel worried. The museum is my favorite place. I would like some help, please.",
+              "translation": "我感到担心。博物馆是我最喜欢的地方。我想请求帮助。",
+              "wordIds": ["word-i", "word-feel", "word-worry", "word-museum", "word-favorite", "word-help"],
+              "acceptable": true,
+              "feedback": "你表达了角色实际选择的感受、最喜欢地点与下一步需要。",
+              "accepted": [
+                "I feel worried. The museum is my favorite place. I would like some help, please.",
+                "I am worried. My favorite place is the museum. Could you help me, please?",
+                "The museum is my favorite place. I feel worried. I need help, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "How do you feel, which place is your favorite, and what would you like next?",
+      "lineTranslation": "你感觉怎样，最喜欢哪个地方，接下来想要什么？",
+      "clarification": {
+        "english": "Are we talking about today's visit?",
+        "translation": "我们说的是今天这次参观吗？",
+        "reply": "Yes, today's visit.",
+        "replyTranslation": "是的，今天这次参观。"
+      }
+    },
+    {
+      "id": "unit-feelings-conversation-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "feeling": "happy", "place": "garden", "next": "wait" },
+          "prompt": "这次角色感到开心，最喜欢花园，接着请求在这里等十分钟；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "happy", "place": "garden", "next": "help" },
+          "prompt": "这次角色感到开心，最喜欢花园，接着请求帮助；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "happy", "place": "museum", "next": "wait" },
+          "prompt": "这次角色感到开心，最喜欢博物馆，接着请求在这里等十分钟；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "happy", "place": "museum", "next": "help" },
+          "prompt": "这次角色感到开心，最喜欢博物馆，接着请求帮助；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "garden", "next": "wait" },
+          "prompt": "这次角色感到担心，最喜欢花园，接着请求在这里等十分钟；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "garden", "next": "help" },
+          "prompt": "这次角色感到担心，最喜欢花园，接着请求帮助；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "museum", "next": "wait" },
+          "prompt": "这次角色感到担心，最喜欢博物馆，接着请求在这里等十分钟；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "feeling": "worried", "place": "museum", "next": "help" },
+          "prompt": "这次角色感到担心，最喜欢博物馆，接着请求帮助；没有推断新感受或服务完成结果。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "feelings-conversation-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "feelings-conversation-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构出游对话中选开心或担心的感受、最喜欢的地点，再选等十分钟或请求帮助；最后完整表达三项实际选择。",
+    "icon": "hello",
+    "minutes": 18,
+    "order": 55,
+    "theme": "feelings"
+  }
+}

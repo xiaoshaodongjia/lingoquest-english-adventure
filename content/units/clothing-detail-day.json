@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-clothing-detail-day",
+  "type": "application",
+  "title": "综合：选衣物、材料和颜色，再请求样品",
+  "description": "在虚构服饰目录中选择围巾或领带、棉或丝、粉色或紫色，八种样品均明确提供，最后按三个选择完整请求。",
+  "contextDefaults": { "item": null, "material": null, "color": null },
+  "words": [
+    {
+      "id": "word-hat",
+      "english": "hat",
+      "translation": "帽子",
+      "example": "The hat is next to the cap.",
+      "exampleTranslation": "宽沿帽在便帽旁。"
+    },
+    {
+      "id": "word-next",
+      "english": "next",
+      "translation": "接下来的；next to 表示在旁边",
+      "example": "The hat is next to the cap.",
+      "exampleTranslation": "宽沿帽在便帽旁。"
+    },
+    {
+      "id": "word-cap",
+      "english": "cap",
+      "translation": "便帽；有帽檐的便帽",
+      "example": "The hat is next to the cap.",
+      "exampleTranslation": "宽沿帽在便帽旁。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The shirt has a button on the sleeve. The zip is metal.",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。"
+    },
+    {
+      "id": "word-sleeve",
+      "english": "sleeve",
+      "translation": "衣袖",
+      "example": "The shirt has a button on the sleeve. The zip is metal.",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "The shirt has a button on the sleeve. The zip is metal.",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The shirt has a button on the sleeve. The zip is metal. Can I have the pink cotton scarf, please? Can I have the purple cotton scarf, please? Can I have the pink silk scarf, please? Can I have the purple silk scarf, please? Can I have the pink cotton tie, please? Can I have the purple cotton tie, please? Can I have the pink silk tie, please? Can I have the purple silk tie, please?",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "The shirt has a button on the sleeve. The zip is metal. Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie.",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。 样品S0是紫色丝围巾；样品T0是粉红色棉领带。"
+    },
+    {
+      "id": "word-button",
+      "english": "button",
+      "translation": "纽扣；按钮",
+      "example": "The shirt has a button on the sleeve. The zip is metal.",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。"
+    },
+    {
+      "id": "word-zip",
+      "english": "zip",
+      "translation": "拉链（英式常用）",
+      "example": "The shirt has a button on the sleeve. The zip is metal. The zip is metal.",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。 拉链是金属的。"
+    },
+    {
+      "id": "word-metal",
+      "english": "metal",
+      "translation": "金属",
+      "example": "The shirt has a button on the sleeve. The zip is metal. The zip is metal.",
+      "exampleTranslation": "衬衫衣袖上有纽扣；拉链是金属的。 拉链是金属的。"
+    },
+    {
+      "id": "word-purple",
+      "english": "purple",
+      "translation": "紫色；紫色的",
+      "example": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie. Purple, please. Can I have the purple cotton scarf, please? Can I have the purple silk scarf, please? Can I have the purple cotton tie, please? Can I have the purple silk tie, please?",
+      "exampleTranslation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。 请给我紫色的。 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件紫色丝领带样品吗？"
+    },
+    {
+      "id": "word-silk",
+      "english": "silk",
+      "translation": "丝；丝绸",
+      "example": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie. Silk, please. Can I have the pink silk scarf, please? Can I have the purple silk scarf, please? Can I have the pink silk tie, please? Can I have the purple silk tie, please?",
+      "exampleTranslation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。 请给我丝的。 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？"
+    },
+    {
+      "id": "word-scarf",
+      "english": "scarf",
+      "translation": "围巾",
+      "example": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie. The scarf, please. Can I have the pink cotton scarf, please? Could I have the pink cotton scarf, please? I'd like the pink cotton scarf, please. May I have the pink cotton scarf, please? Can I have the purple cotton scarf, please? Could I have the purple cotton scarf, please? I'd like the purple cotton scarf, please. May I have the purple cotton scarf, please? Can I have the pink silk scarf, please? Could I have the pink silk scarf, please? I'd like the pink silk scarf, please. May I have the pink silk scarf, please? Can I have the purple silk scarf, please? Could I have the purple silk scarf, please? I'd like the purple silk scarf, please. May I have the purple silk scarf, please?",
+      "exampleTranslation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。 请给我围巾。 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？"
+    },
+    {
+      "id": "word-pink",
+      "english": "pink",
+      "translation": "粉红色；粉红色的",
+      "example": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie. Pink, please. Can I have the pink cotton scarf, please? Can I have the pink silk scarf, please? Can I have the pink cotton tie, please? Can I have the pink silk tie, please?",
+      "exampleTranslation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。 请给我粉红色的。 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？"
+    },
+    {
+      "id": "word-cotton",
+      "english": "cotton",
+      "translation": "棉；棉布",
+      "example": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie. Cotton, please. Can I have the pink cotton scarf, please? Can I have the purple cotton scarf, please? Can I have the pink cotton tie, please? Can I have the purple cotton tie, please?",
+      "exampleTranslation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。 请给我棉的。 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？"
+    },
+    {
+      "id": "word-tie",
+      "english": "tie",
+      "translation": "领带",
+      "example": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie. The tie, please. Can I have the pink cotton tie, please? Could I have the pink cotton tie, please? I'd like the pink cotton tie, please. May I have the pink cotton tie, please? Can I have the purple cotton tie, please? Could I have the purple cotton tie, please? I'd like the purple cotton tie, please. May I have the purple cotton tie, please? Can I have the pink silk tie, please? Could I have the pink silk tie, please? I'd like the pink silk tie, please. May I have the pink silk tie, please? Can I have the purple silk tie, please? Could I have the purple silk tie, please? I'd like the purple silk tie, please. May I have the purple silk tie, please?",
+      "exampleTranslation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。 请给我领带。 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The scarf, please. The tie, please. Cotton, please. Silk, please. Pink, please. Purple, please. Can I have the pink cotton scarf, please? Can I have the purple cotton scarf, please? Can I have the pink silk scarf, please? Can I have the purple silk scarf, please? Can I have the pink cotton tie, please? Can I have the purple cotton tie, please? Can I have the pink silk tie, please? Can I have the purple silk tie, please?",
+      "exampleTranslation": "请给我围巾。 请给我领带。 请给我棉的。 请给我丝的。 请给我粉红色的。 请给我紫色的。 可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have the pink cotton scarf, please? Can I have the purple cotton scarf, please? Can I have the pink silk scarf, please? Can I have the purple silk scarf, please? Can I have the pink cotton tie, please? Can I have the purple cotton tie, please? Can I have the pink silk tie, please? Can I have the purple silk tie, please?",
+      "exampleTranslation": "可以请你给我那件粉红色棉围巾样品吗？ 可以请你给我那件紫色棉围巾样品吗？ 可以请你给我那件粉红色丝围巾样品吗？ 可以请你给我那件紫色丝围巾样品吗？ 可以请你给我那件粉红色棉领带样品吗？ 可以请你给我那件紫色棉领带样品吗？ 可以请你给我那件粉红色丝领带样品吗？ 可以请你给我那件紫色丝领带样品吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-clothing-detail-day-1",
+      "title": "服饰部位与样品标签",
+      "wordIds": ["word-hat", "word-next", "word-cap", "word-on", "word-sleeve", "word-shirt", "word-have"]
+    },
+    {
+      "id": "group-clothing-detail-day-2",
+      "title": "衣物材料颜色的完整说法",
+      "wordIds": ["word-a", "word-button", "word-zip", "word-metal", "word-purple", "word-silk", "word-scarf"]
+    },
+    {
+      "id": "group-clothing-detail-day-3",
+      "title": "按三项选择请求样品",
+      "wordIds": ["word-pink", "word-cotton", "word-tie", "word-please", "word-can"]
+    }
+  ],
+  "resultFields": [
+    { "key": "item", "title": "本次所选样品衣物", "values": { "scarf": "围巾", "tie": "领带" } },
+    { "key": "material", "title": "本次所选样品材料", "values": { "cotton": "棉", "silk": "丝" } },
+    { "key": "color", "title": "本次所选样品颜色", "values": { "pink": "粉红色", "purple": "紫色" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-clothing-detail-day-teach-1",
+      "kind": "teach",
+      "title": "服饰部位与样品标签",
+      "prompt": "先读独立服饰图与八种完整请求。button 本图是纽扣；拉链属于独立夹克图。",
+      "requiresWordIds": [],
+      "groupId": "group-clothing-detail-day-1"
+    },
+    {
+      "id": "unit-clothing-detail-day-teach-2",
+      "kind": "teach",
+      "title": "衣物材料颜色的完整说法",
+      "prompt": "主目录两种衣物、两种材料、两种颜色全部明确提供。色词放在材料词前，如 pink cotton scarf。",
+      "requiresWordIds": [],
+      "groupId": "group-clothing-detail-day-2"
+    },
+    {
+      "id": "unit-clothing-detail-day-teach-3",
+      "kind": "teach",
+      "title": "按三项选择请求样品",
+      "prompt": "三个选择先完成，最后请求只沿用实际所选组合。",
+      "requiresWordIds": [],
+      "groupId": "group-clothing-detail-day-3"
+    },
+    {
+      "id": "unit-clothing-detail-day-hat-cap",
+      "kind": "recognize",
+      "title": "先读独立帽子图",
+      "prompt": "独立帽子样品图仍标明宽沿帽在便帽旁。后面请求的样品另从围巾与领带目录选。",
+      "requiresWordIds": ["word-hat", "word-next", "word-cap", "word-on", "word-sleeve"],
+      "speaker": "模拟资料卡",
+      "line": "The hat is next to the cap.",
+      "lineTranslation": "宽沿帽在便帽旁。",
+      "options": [
+        {
+          "id": "clothing-detail-day-hat-cap-match",
+          "english": "The hat is next to the cap.",
+          "translation": "宽沿帽在便帽旁。",
+          "wordIds": ["word-hat", "word-next", "word-cap"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：宽沿帽在便帽旁。"
+        },
+        {
+          "id": "clothing-detail-day-hat-cap-other",
+          "english": "The cap is on the sleeve.",
+          "translation": "便帽在衣袖上。",
+          "wordIds": ["word-cap", "word-on", "word-sleeve"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“宽沿帽在便帽旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-clothing-parts",
+      "kind": "recognize",
+      "title": "复习衣袖纽扣与拉链材料",
+      "prompt": "独立衣物部位图给定衬衫衣袖上有纽扣、夹克拉链是金属；不是说围巾或领带有拉链。",
+      "requiresWordIds": [
+        "word-shirt",
+        "word-have",
+        "word-a",
+        "word-button",
+        "word-on",
+        "word-sleeve",
+        "word-zip",
+        "word-metal"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The shirt has a button on the sleeve. The zip is metal.",
+      "lineTranslation": "衬衫衣袖上有纽扣；拉链是金属的。",
+      "options": [
+        {
+          "id": "clothing-detail-day-clothing-parts-match",
+          "english": "The shirt has a button on the sleeve. The zip is metal.",
+          "translation": "衬衫衣袖上有纽扣；拉链是金属的。",
+          "wordIds": [
+            "word-shirt",
+            "word-have",
+            "word-a",
+            "word-button",
+            "word-on",
+            "word-sleeve",
+            "word-zip",
+            "word-metal"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：衬衫衣袖上有纽扣；拉链是金属的。"
+        },
+        {
+          "id": "clothing-detail-day-clothing-parts-other",
+          "english": "The shirt has a zip on the sleeve.",
+          "translation": "衬衫衣袖上有拉链。",
+          "wordIds": ["word-shirt", "word-have", "word-a", "word-zip", "word-on", "word-sleeve"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“衬衫衣袖上有纽扣；拉链是金属的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-sample-labels",
+      "kind": "recognize",
+      "title": "读两张明确的材料颜色标签",
+      "prompt": "独立样品S0是紫色丝围巾，T0是粉红色棉领带。主目录另明确两种衣物均提供两种材料和两种颜色，共八种组合。",
+      "requiresWordIds": [
+        "word-a",
+        "word-purple",
+        "word-silk",
+        "word-scarf",
+        "word-pink",
+        "word-cotton",
+        "word-tie"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie.",
+      "lineTranslation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。",
+      "options": [
+        {
+          "id": "clothing-detail-day-sample-labels-match",
+          "english": "Sample S0 is a purple silk scarf. Sample T0 is a pink cotton tie.",
+          "translation": "样品S0是紫色丝围巾；样品T0是粉红色棉领带。",
+          "wordIds": [
+            "word-a",
+            "word-purple",
+            "word-silk",
+            "word-scarf",
+            "word-pink",
+            "word-cotton",
+            "word-tie"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：样品S0是紫色丝围巾；样品T0是粉红色棉领带。"
+        },
+        {
+          "id": "clothing-detail-day-sample-labels-other",
+          "english": "Sample S0 is a pink cotton scarf. Sample T0 is a purple silk tie.",
+          "translation": "样品S0是粉红色棉围巾；样品T0是紫色丝领带。",
+          "wordIds": [
+            "word-a",
+            "word-pink",
+            "word-cotton",
+            "word-scarf",
+            "word-purple",
+            "word-silk",
+            "word-tie"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“样品S0是紫色丝围巾；样品T0是粉红色棉领带。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-order-metal",
+      "kind": "order",
+      "title": "拼出独立拉链样品的材质",
+      "prompt": "沿用衣物部位图的金属拉链信息。",
+      "requiresWordIds": ["word-zip", "word-metal"],
+      "tokens": ["The zip", "is", "metal"],
+      "options": [
+        {
+          "id": "clothing-detail-day-order-metal-sentence",
+          "english": "The zip is metal.",
+          "translation": "拉链是金属的。",
+          "wordIds": ["word-zip", "word-metal"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：拉链是金属的。"
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-choose-item",
+      "kind": "choice",
+      "title": "选择本次请求的衣物",
+      "prompt": "主目录明确围巾和领带都有后面两种材料及两种颜色，选一种衣物。",
+      "requiresWordIds": ["word-scarf", "word-please", "word-tie"],
+      "speaker": "模拟服饰台店员",
+      "line": "Would you like a scarf or a tie sample?",
+      "lineTranslation": "你想要围巾样品还是领带样品？",
+      "options": [
+        {
+          "id": "clothing-detail-day-choose-item-scarf",
+          "english": "The scarf, please.",
+          "translation": "请给我围巾。",
+          "wordIds": ["word-scarf", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“围巾”，后续按这个真实选择表达。",
+          "effects": { "item": "scarf" }
+        },
+        {
+          "id": "clothing-detail-day-choose-item-tie",
+          "english": "The tie, please.",
+          "translation": "请给我领带。",
+          "wordIds": ["word-tie", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“领带”，后续按这个真实选择表达。",
+          "effects": { "item": "tie" }
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-choose-material",
+      "kind": "choice",
+      "title": "选择样品材料",
+      "prompt": "所选衣物可选棉或丝，材料名称按目录给定。",
+      "requiresWordIds": ["word-cotton", "word-please", "word-silk"],
+      "speaker": "模拟服饰台店员",
+      "line": "Would you like cotton or silk?",
+      "lineTranslation": "你想要棉还是丝？",
+      "options": [
+        {
+          "id": "clothing-detail-day-choose-material-cotton",
+          "english": "Cotton, please.",
+          "translation": "请给我棉的。",
+          "wordIds": ["word-cotton", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“棉”，后续按这个真实选择表达。",
+          "effects": { "material": "cotton" }
+        },
+        {
+          "id": "clothing-detail-day-choose-material-silk",
+          "english": "Silk, please.",
+          "translation": "请给我丝的。",
+          "wordIds": ["word-silk", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“丝”，后续按这个真实选择表达。",
+          "effects": { "material": "silk" }
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-choose-color",
+      "kind": "choice",
+      "title": "选择样品颜色",
+      "prompt": "所选衣物与材料均可选粉红或紫色；选择后再说完整请求。",
+      "requiresWordIds": ["word-pink", "word-please", "word-purple"],
+      "speaker": "模拟服饰台店员",
+      "line": "Would you like pink or purple?",
+      "lineTranslation": "你想要粉红色还是紫色？",
+      "clarification": {
+        "english": "Are both colors available for both materials?",
+        "translation": "两种材料都提供两种颜色吗？",
+        "reply": "Yes. Both scarf and tie samples offer cotton or silk in pink or purple.",
+        "replyTranslation": "提供，围巾和领带都可选棉或丝，每种都有粉红色和紫色。"
+      },
+      "options": [
+        {
+          "id": "clothing-detail-day-choose-color-pink",
+          "english": "Pink, please.",
+          "translation": "请给我粉红色的。",
+          "wordIds": ["word-pink", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“粉红色”，后续按这个真实选择表达。",
+          "effects": { "color": "pink" }
+        },
+        {
+          "id": "clothing-detail-day-choose-color-purple",
+          "english": "Purple, please.",
+          "translation": "请给我紫色的。",
+          "wordIds": ["word-purple", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“紫色”，后续按这个真实选择表达。",
+          "effects": { "color": "purple" }
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-express-final",
+      "kind": "express",
+      "title": "把三项实际选择放进样品请求",
+      "prompt": "衣物、材料和颜色都已选好。向店员完整请求这个样品，不替换其中任何一项。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-pink",
+        "word-cotton",
+        "word-scarf",
+        "word-please",
+        "word-purple",
+        "word-silk",
+        "word-tie"
+      ],
+      "speaker": "模拟服饰台店员",
+      "cases": [
+        {
+          "when": { "item": "scarf", "material": "cotton", "color": "pink" },
+          "prompt": "你实际选择粉红色棉围巾。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-scarf-cotton-pink",
+              "english": "Can I have the pink cotton scarf, please?",
+              "translation": "可以请你给我那件粉红色棉围巾样品吗？",
+              "wordIds": ["word-can", "word-have", "word-pink", "word-cotton", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the pink cotton scarf sample.”——这是那件粉红色棉围巾样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the pink cotton scarf, please?",
+                "I'd like the pink cotton scarf, please.",
+                "May I have the pink cotton scarf, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "scarf", "material": "cotton", "color": "purple" },
+          "prompt": "你实际选择紫色棉围巾。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-scarf-cotton-purple",
+              "english": "Can I have the purple cotton scarf, please?",
+              "translation": "可以请你给我那件紫色棉围巾样品吗？",
+              "wordIds": ["word-can", "word-have", "word-purple", "word-cotton", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the purple cotton scarf sample.”——这是那件紫色棉围巾样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the purple cotton scarf, please?",
+                "I'd like the purple cotton scarf, please.",
+                "May I have the purple cotton scarf, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "scarf", "material": "silk", "color": "pink" },
+          "prompt": "你实际选择粉红色丝围巾。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-scarf-silk-pink",
+              "english": "Can I have the pink silk scarf, please?",
+              "translation": "可以请你给我那件粉红色丝围巾样品吗？",
+              "wordIds": ["word-can", "word-have", "word-pink", "word-silk", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the pink silk scarf sample.”——这是那件粉红色丝围巾样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the pink silk scarf, please?",
+                "I'd like the pink silk scarf, please.",
+                "May I have the pink silk scarf, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "scarf", "material": "silk", "color": "purple" },
+          "prompt": "你实际选择紫色丝围巾。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-scarf-silk-purple",
+              "english": "Can I have the purple silk scarf, please?",
+              "translation": "可以请你给我那件紫色丝围巾样品吗？",
+              "wordIds": ["word-can", "word-have", "word-purple", "word-silk", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the purple silk scarf sample.”——这是那件紫色丝围巾样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the purple silk scarf, please?",
+                "I'd like the purple silk scarf, please.",
+                "May I have the purple silk scarf, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "cotton", "color": "pink" },
+          "prompt": "你实际选择粉红色棉领带。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-tie-cotton-pink",
+              "english": "Can I have the pink cotton tie, please?",
+              "translation": "可以请你给我那件粉红色棉领带样品吗？",
+              "wordIds": ["word-can", "word-have", "word-pink", "word-cotton", "word-tie", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the pink cotton tie sample.”——这是那件粉红色棉领带样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the pink cotton tie, please?",
+                "I'd like the pink cotton tie, please.",
+                "May I have the pink cotton tie, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "cotton", "color": "purple" },
+          "prompt": "你实际选择紫色棉领带。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-tie-cotton-purple",
+              "english": "Can I have the purple cotton tie, please?",
+              "translation": "可以请你给我那件紫色棉领带样品吗？",
+              "wordIds": ["word-can", "word-have", "word-purple", "word-cotton", "word-tie", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the purple cotton tie sample.”——这是那件紫色棉领带样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the purple cotton tie, please?",
+                "I'd like the purple cotton tie, please.",
+                "May I have the purple cotton tie, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "silk", "color": "pink" },
+          "prompt": "你实际选择粉红色丝领带。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-tie-silk-pink",
+              "english": "Can I have the pink silk tie, please?",
+              "translation": "可以请你给我那件粉红色丝领带样品吗？",
+              "wordIds": ["word-can", "word-have", "word-pink", "word-silk", "word-tie", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the pink silk tie sample.”——这是那件粉红色丝领带样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the pink silk tie, please?",
+                "I'd like the pink silk tie, please.",
+                "May I have the pink silk tie, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "silk", "color": "purple" },
+          "prompt": "你实际选择紫色丝领带。请按衣物、材料和颜色三个选择提出完整请求。",
+          "line": "Which item, material and color would you like?",
+          "lineTranslation": "你想要哪种衣物、材料和颜色？",
+          "options": [
+            {
+              "id": "clothing-detail-day-express-final-tie-silk-purple",
+              "english": "Can I have the purple silk tie, please?",
+              "translation": "可以请你给我那件紫色丝领带样品吗？",
+              "wordIds": ["word-can", "word-have", "word-purple", "word-silk", "word-tie", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is the purple silk tie sample.”——这是那件紫色丝领带样品。本模拟现在确认给出了你实际所选的组合，没有实际付款。",
+              "accepted": [
+                "Could I have the purple silk tie, please?",
+                "I'd like the purple silk tie, please.",
+                "May I have the purple silk tie, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-clothing-detail-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "item": "scarf", "material": "cotton", "color": "pink" },
+          "prompt": "你本次实际请求粉红色棉围巾样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "scarf", "material": "cotton", "color": "purple" },
+          "prompt": "你本次实际请求紫色棉围巾样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "scarf", "material": "silk", "color": "pink" },
+          "prompt": "你本次实际请求粉红色丝围巾样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "scarf", "material": "silk", "color": "purple" },
+          "prompt": "你本次实际请求紫色丝围巾样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "cotton", "color": "pink" },
+          "prompt": "你本次实际请求粉红色棉领带样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "cotton", "color": "purple" },
+          "prompt": "你本次实际请求紫色棉领带样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "silk", "color": "pink" },
+          "prompt": "你本次实际请求粉红色丝领带样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "item": "tie", "material": "silk", "color": "purple" },
+          "prompt": "你本次实际请求紫色丝领带样品，店员明确给出对应组合。帽子和衣物部位卡是独立复习资料；主目录八种样品都已给定。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "clothing-detail-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "clothing-detail-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构服饰目录中选择围巾或领带、棉或丝、粉色或紫色，八种样品均明确提供，最后按三个选择完整请求。",
+    "icon": "book",
+    "minutes": 15,
+    "order": 127,
+    "theme": "shopping"
+  }
+}

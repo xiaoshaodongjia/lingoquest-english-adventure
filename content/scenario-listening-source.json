@@ -1,0 +1,1825 @@
+{
+  "schemaVersion": 1,
+  "tracks": [
+    {
+      "topicId": "renting",
+      "title": "入住前核对费用",
+      "lines": [
+        {
+          "speaker": "租客",
+          "english": "Is broadband included in the rent?",
+          "translation": "租金包含宽带费用吗？"
+        },
+        {
+          "speaker": "房东",
+          "english": "No. Broadband costs twenty pounds a month.",
+          "translation": "不包含。宽带每月二十英镑。"
+        },
+        {
+          "speaker": "租客",
+          "english": "Who should I contact if the heating stops working?",
+          "translation": "如果暖气不工作，我应该联系谁？"
+        },
+        {
+          "speaker": "房东",
+          "english": "Call the caretaker. Her number is beside the intercom.",
+          "translation": "打电话给楼宇看管员。她的号码就在对讲机旁边。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-renting-q1",
+          "question": "宽带费用怎样支付？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "另付每月二十英镑"
+            },
+            {
+              "id": "option-2",
+              "label": "已经包含在租金中"
+            },
+            {
+              "id": "option-3",
+              "label": "只在入住当天付款"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：不包含。宽带每月二十英镑。"
+        },
+        {
+          "id": "listening-renting-q2",
+          "question": "暖气故障应该联系谁？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "网络服务商"
+            },
+            {
+              "id": "option-2",
+              "label": "楼宇看管员"
+            },
+            {
+              "id": "option-3",
+              "label": "隔壁租客"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：打电话给楼宇看管员。她的号码就在对讲机旁边。"
+        },
+        {
+          "id": "listening-renting-q3",
+          "question": "联系号码在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "租客的车里"
+            },
+            {
+              "id": "option-2",
+              "label": "楼外的邮箱内"
+            },
+            {
+              "id": "option-3",
+              "label": "对讲机旁边"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：打电话给楼宇看管员。她的号码就在对讲机旁边。"
+        }
+      ]
+    },
+    {
+      "topicId": "laundry",
+      "title": "洗衣前听清标签说明",
+      "lines": [
+        {
+          "speaker": "顾客",
+          "english": "Can I wash this duvet here?",
+          "translation": "我可以在这里洗这床厚被子吗？"
+        },
+        {
+          "speaker": "店员",
+          "english": "Yes. Use the large machine, but wash it on its own.",
+          "translation": "可以。用大洗衣机，但要单独洗。"
+        },
+        {
+          "speaker": "顾客",
+          "english": "How much detergent should I use?",
+          "translation": "我应该用多少洗涤剂？"
+        },
+        {
+          "speaker": "店员",
+          "english": "Use one capful. Choose an extra rinse after the wash.",
+          "translation": "用一瓶盖。洗完后选择额外漂洗一次。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-laundry-q1",
+          "question": "厚被子应该放进哪台机器？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "最小的洗衣机"
+            },
+            {
+              "id": "option-2",
+              "label": "大洗衣机"
+            },
+            {
+              "id": "option-3",
+              "label": "烘干机"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。用大洗衣机，但要单独洗。"
+        },
+        {
+          "id": "listening-laundry-q2",
+          "question": "厚被子怎样洗？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "与所有脏衣一起洗"
+            },
+            {
+              "id": "option-2",
+              "label": "不加水清洗"
+            },
+            {
+              "id": "option-3",
+              "label": "单独洗"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。用大洗衣机，但要单独洗。"
+        },
+        {
+          "id": "listening-laundry-q3",
+          "question": "洗涤后还要做什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "额外漂洗一次"
+            },
+            {
+              "id": "option-2",
+              "label": "再加三瓶盖洗涤剂"
+            },
+            {
+              "id": "option-3",
+              "label": "马上浸泡一夜"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：用一瓶盖。洗完后选择额外漂洗一次。"
+        }
+      ]
+    },
+    {
+      "topicId": "home",
+      "title": "安排漏水维修",
+      "lines": [
+        {
+          "speaker": "住户",
+          "english": "The plumbing under the kitchen sink is leaking.",
+          "translation": "厨房水槽下的管道在漏水。"
+        },
+        {
+          "speaker": "服务人员",
+          "english": "A plumber can come tomorrow morning, between nine and eleven.",
+          "translation": "管道工明天上午九点到十一点之间可以来。"
+        },
+        {
+          "speaker": "住户",
+          "english": "Should I leave the front door open?",
+          "translation": "我要把前门开着吗？"
+        },
+        {
+          "speaker": "服务人员",
+          "english": "No. Stay at home and let the plumber in when the buzzer rings.",
+          "translation": "不用。留在家里，门铃响时让管道工进来。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-home-q1",
+          "question": "哪里出了问题？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "卧室的灯泡"
+            },
+            {
+              "id": "option-2",
+              "label": "前门的门锁"
+            },
+            {
+              "id": "option-3",
+              "label": "厨房水槽下的管道"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：厨房水槽下的管道在漏水。"
+        },
+        {
+          "id": "listening-home-q2",
+          "question": "管道工何时来？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "明天上午九点至十一点"
+            },
+            {
+              "id": "option-2",
+              "label": "今天晚上九点"
+            },
+            {
+              "id": "option-3",
+              "label": "下周下午三点"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：管道工明天上午九点到十一点之间可以来。"
+        },
+        {
+          "id": "listening-home-q3",
+          "question": "住户应该怎样配合？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "把前门一直敞开"
+            },
+            {
+              "id": "option-2",
+              "label": "在家等门铃，再让人进来"
+            },
+            {
+              "id": "option-3",
+              "label": "把钥匙留在街上"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：不用。留在家里，门铃响时让管道工进来。"
+        }
+      ]
+    },
+    {
+      "topicId": "road",
+      "title": "路边求助说明位置",
+      "lines": [
+        {
+          "speaker": "司机",
+          "english": "I have a puncture and cannot drive any farther.",
+          "translation": "我的轮胎破了，无法继续开车。"
+        },
+        {
+          "speaker": "接线员",
+          "english": "Are you on the motorway or on a local road?",
+          "translation": "你在高速公路上，还是在地方道路上？"
+        },
+        {
+          "speaker": "司机",
+          "english": "On a local road, beside the petrol station in Green Street.",
+          "translation": "在地方道路上，就在格林街的加油站旁边。"
+        },
+        {
+          "speaker": "接线员",
+          "english": "Help will arrive in about thirty minutes. Please wait away from the traffic.",
+          "translation": "救援大约三十分钟后到。请在远离车流的地方等待。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-road-q1",
+          "question": "司机为什么不能继续行驶？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "轮胎破了"
+            },
+            {
+              "id": "option-2",
+              "label": "导航没电了"
+            },
+            {
+              "id": "option-3",
+              "label": "车灯太亮了"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我的轮胎破了，无法继续开车。"
+        },
+        {
+          "id": "listening-road-q2",
+          "question": "车停在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "高速公路隧道内"
+            },
+            {
+              "id": "option-2",
+              "label": "格林街加油站旁边"
+            },
+            {
+              "id": "option-3",
+              "label": "维修店里面"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：在地方道路上，就在格林街的加油站旁边。"
+        },
+        {
+          "id": "listening-road-q3",
+          "question": "救援到来前应该在哪里等？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "道路中央"
+            },
+            {
+              "id": "option-2",
+              "label": "行驶中的车旁"
+            },
+            {
+              "id": "option-3",
+              "label": "远离车流的地方"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：救援大约三十分钟后到。请在远离车流的地方等待。"
+        }
+      ]
+    },
+    {
+      "topicId": "airtravel",
+      "title": "取消航班后改订",
+      "lines": [
+        {
+          "speaker": "旅客",
+          "english": "The announcement says my flight has been cancelled. Can I rebook?",
+          "translation": "广播说我的航班取消了。我可以改订吗？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "Yes. The next available flight leaves at six this evening.",
+          "translation": "可以。下一班有空位的航班今晚六点起飞。"
+        },
+        {
+          "speaker": "旅客",
+          "english": "Will I need to pay for a new ticket?",
+          "translation": "我要付钱买一张新票吗？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "No extra charge. Take this meal voucher while you wait.",
+          "translation": "不用额外付费。等候时请用这张餐食代金券。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-airtravel-q1",
+          "question": "原航班发生了什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "已经提前起飞了"
+            },
+            {
+              "id": "option-2",
+              "label": "取消了"
+            },
+            {
+              "id": "option-3",
+              "label": "更换了座椅"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：广播说我的航班取消了。我可以改订吗？"
+        },
+        {
+          "id": "listening-airtravel-q2",
+          "question": "可改订的航班什么时候起飞？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "明早六点"
+            },
+            {
+              "id": "option-2",
+              "label": "今天中午十二点"
+            },
+            {
+              "id": "option-3",
+              "label": "今晚六点"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。下一班有空位的航班今晚六点起飞。"
+        },
+        {
+          "id": "listening-airtravel-q3",
+          "question": "工作人员给了什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "餐食代金券"
+            },
+            {
+              "id": "option-2",
+              "label": "新的行李箱"
+            },
+            {
+              "id": "option-3",
+              "label": "现金退款"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：不用额外付费。等候时请用这张餐食代金券。"
+        }
+      ]
+    },
+    {
+      "topicId": "shopping",
+      "title": "故障商品换货",
+      "lines": [
+        {
+          "speaker": "顾客",
+          "english": "The headphones I bought online are faulty. Only one side works.",
+          "translation": "我在网上买的耳机有故障，只有一边能用。"
+        },
+        {
+          "speaker": "客服",
+          "english": "Please send us a photo of the barcode on the box.",
+          "translation": "请给我们发送盒子上条形码的照片。"
+        },
+        {
+          "speaker": "顾客",
+          "english": "Can I get a replacement instead of a refund?",
+          "translation": "我可以换货，不退款吗？"
+        },
+        {
+          "speaker": "客服",
+          "english": "Yes. We will send a replacement after we receive the faulty pair.",
+          "translation": "可以。收到有故障的耳机后，我们会寄出替换品。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-shopping-q1",
+          "question": "耳机有什么问题？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "颜色与照片不同"
+            },
+            {
+              "id": "option-2",
+              "label": "包装没有标签"
+            },
+            {
+              "id": "option-3",
+              "label": "只有一边能用"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我在网上买的耳机有故障，只有一边能用。"
+        },
+        {
+          "id": "listening-shopping-q2",
+          "question": "客服先需要什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "盒子条形码的照片"
+            },
+            {
+              "id": "option-2",
+              "label": "银行密码"
+            },
+            {
+              "id": "option-3",
+              "label": "耳机的录音"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：请给我们发送盒子上条形码的照片。"
+        },
+        {
+          "id": "listening-shopping-q3",
+          "question": "什么时候寄出替换品？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "下单之前"
+            },
+            {
+              "id": "option-2",
+              "label": "收到故障耳机之后"
+            },
+            {
+              "id": "option-3",
+              "label": "顾客发照片之前"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：可以。收到有故障的耳机后，我们会寄出替换品。"
+        }
+      ]
+    },
+    {
+      "topicId": "banking",
+      "title": "核对陌生交易",
+      "lines": [
+        {
+          "speaker": "客户",
+          "english": "There is a contactless transaction on my account that I do not recognise.",
+          "translation": "我的账户上有一笔我不认识的非接触式付款交易。"
+        },
+        {
+          "speaker": "银行职员",
+          "english": "What date is shown on the transaction?",
+          "translation": "交易上显示的日期是什么？"
+        },
+        {
+          "speaker": "客户",
+          "english": "The fifteenth of November. I still have my card with me.",
+          "translation": "十一月十五日。我的卡还在身边。"
+        },
+        {
+          "speaker": "银行职员",
+          "english": "We can temporarily freeze the card while we check the transaction.",
+          "translation": "我们核查交易期间可以暂时冻结这张卡。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-banking-q1",
+          "question": "客户想核查什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "一笔陌生付款"
+            },
+            {
+              "id": "option-2",
+              "label": "贷款还款期限"
+            },
+            {
+              "id": "option-3",
+              "label": "取款机的位置"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我的账户上有一笔我不认识的非接触式付款交易。"
+        },
+        {
+          "id": "listening-banking-q2",
+          "question": "客户的银行卡在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "留在取款机里"
+            },
+            {
+              "id": "option-2",
+              "label": "还在客户身边"
+            },
+            {
+              "id": "option-3",
+              "label": "已经寄给银行"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：十一月十五日。我的卡还在身边。"
+        },
+        {
+          "id": "listening-banking-q3",
+          "question": "银行提出怎样处理？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "马上提高付款限额"
+            },
+            {
+              "id": "option-2",
+              "label": "让客户公开密码"
+            },
+            {
+              "id": "option-3",
+              "label": "核查期间暂时冻结卡"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：我们核查交易期间可以暂时冻结这张卡。"
+        }
+      ]
+    },
+    {
+      "topicId": "digital",
+      "title": "网页故障发送截图",
+      "lines": [
+        {
+          "speaker": "同事",
+          "english": "The meeting link opens a blank tab in my browser.",
+          "translation": "会议链接在我的浏览器里打开了一个空白标签页。"
+        },
+        {
+          "speaker": "技术支持",
+          "english": "Try refreshing that tab once. Do not restart your computer yet.",
+          "translation": "先尝试刷新那个标签页一次。暂时不要重启电脑。"
+        },
+        {
+          "speaker": "同事",
+          "english": "I refreshed it, but the same error appeared.",
+          "translation": "我刷新了，但还是出现同一个错误。"
+        },
+        {
+          "speaker": "技术支持",
+          "english": "Send me a screenshot of the error. I will check the link.",
+          "translation": "给我发送错误截图。我会检查链接。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-digital-q1",
+          "question": "技术支持先让同事做什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "立即重启电脑"
+            },
+            {
+              "id": "option-2",
+              "label": "刷新标签页一次"
+            },
+            {
+              "id": "option-3",
+              "label": "删除所有备份"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：先尝试刷新那个标签页一次。暂时不要重启电脑。"
+        },
+        {
+          "id": "listening-digital-q2",
+          "question": "刷新以后怎样了？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "会议正常打开了"
+            },
+            {
+              "id": "option-2",
+              "label": "电脑自动关机了"
+            },
+            {
+              "id": "option-3",
+              "label": "仍出现相同错误"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：我刷新了，但还是出现同一个错误。"
+        },
+        {
+          "id": "listening-digital-q3",
+          "question": "接下来要提供什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "错误截图"
+            },
+            {
+              "id": "option-2",
+              "label": "会议录音"
+            },
+            {
+              "id": "option-3",
+              "label": "浏览器密码"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：给我发送错误截图。我会检查链接。"
+        }
+      ]
+    },
+    {
+      "topicId": "clinic",
+      "title": "预约两项检查",
+      "lines": [
+        {
+          "speaker": "患者",
+          "english": "I need a dental check and an eyesight test. Can I book both?",
+          "translation": "我需要牙科检查和视力检查。两项都能预约吗？"
+        },
+        {
+          "speaker": "接待员",
+          "english": "The dentist is available on Monday. The optician can see you on Wednesday.",
+          "translation": "牙医周一有空。配镜师周三可以见你。"
+        },
+        {
+          "speaker": "患者",
+          "english": "Can the dental appointment be in the afternoon?",
+          "translation": "牙科预约可以安排在下午吗？"
+        },
+        {
+          "speaker": "接待员",
+          "english": "Yes, at two. The eyesight test will be at ten on Wednesday morning.",
+          "translation": "可以，下午两点。视力检查在周三上午十点。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-clinic-q1",
+          "question": "患者要预约哪些检查？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "皮肤和听力检查"
+            },
+            {
+              "id": "option-2",
+              "label": "疫苗和血液检查"
+            },
+            {
+              "id": "option-3",
+              "label": "牙科和视力检查"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我需要牙科检查和视力检查。两项都能预约吗？"
+        },
+        {
+          "id": "listening-clinic-q2",
+          "question": "牙科检查什么时候？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周一下午两点"
+            },
+            {
+              "id": "option-2",
+              "label": "周三上午十点"
+            },
+            {
+              "id": "option-3",
+              "label": "周一上午十点"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：可以，下午两点。视力检查在周三上午十点。"
+        },
+        {
+          "id": "listening-clinic-q3",
+          "question": "视力检查由谁进行？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "牙医"
+            },
+            {
+              "id": "option-2",
+              "label": "配镜师"
+            },
+            {
+              "id": "option-3",
+              "label": "银行职员"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：牙医周一有空。配镜师周三可以见你。"
+        }
+      ]
+    },
+    {
+      "topicId": "wellbeing",
+      "title": "读营养产品标签",
+      "lines": [
+        {
+          "speaker": "顾客",
+          "english": "How much protein is in one serving of this supplement?",
+          "translation": "这种补充剂每份含多少蛋白质？"
+        },
+        {
+          "speaker": "店员",
+          "english": "The label says ten grams per serving.",
+          "translation": "标签上说每份十克。"
+        },
+        {
+          "speaker": "顾客",
+          "english": "Does it contain milk? I need to avoid it.",
+          "translation": "它含牛奶吗？我需要避开牛奶。"
+        },
+        {
+          "speaker": "店员",
+          "english": "Yes, it contains milk. Let us check another product together.",
+          "translation": "含牛奶。我们一起看看另一款产品吧。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-wellbeing-q1",
+          "question": "标签说明每份有多少蛋白质？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "十克"
+            },
+            {
+              "id": "option-2",
+              "label": "二十克"
+            },
+            {
+              "id": "option-3",
+              "label": "一百克"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：标签上说每份十克。"
+        },
+        {
+          "id": "listening-wellbeing-q2",
+          "question": "顾客需要避开什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "糖"
+            },
+            {
+              "id": "option-2",
+              "label": "牛奶"
+            },
+            {
+              "id": "option-3",
+              "label": "盐"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：它含牛奶吗？我需要避开牛奶。"
+        },
+        {
+          "id": "listening-wellbeing-q3",
+          "question": "店员建议下一步做什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "直接买下这款产品"
+            },
+            {
+              "id": "option-2",
+              "label": "忽略配料标签"
+            },
+            {
+              "id": "option-3",
+              "label": "一起查看另一款产品"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：含牛奶。我们一起看看另一款产品吧。"
+        }
+      ]
+    },
+    {
+      "topicId": "food",
+      "title": "市场里选择新鲜香草",
+      "lines": [
+        {
+          "speaker": "顾客",
+          "english": "I need fresh basil for a tomato salad. Do you have any?",
+          "translation": "我需要新鲜罗勒做番茄沙拉。你们有吗？"
+        },
+        {
+          "speaker": "摊主",
+          "english": "Yes. It is beside the parsley, near the entrance.",
+          "translation": "有。在入口附近，欧芹旁边。"
+        },
+        {
+          "speaker": "顾客",
+          "english": "How much is one bunch?",
+          "translation": "一把多少钱？"
+        },
+        {
+          "speaker": "摊主",
+          "english": "Two pounds. Keep it out of direct sunlight when you get home.",
+          "translation": "两英镑。回家后不要让它被阳光直晒。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-food-q1",
+          "question": "顾客要买什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "冷冻番茄"
+            },
+            {
+              "id": "option-2",
+              "label": "新鲜罗勒"
+            },
+            {
+              "id": "option-3",
+              "label": "干欧芹"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 0,
+          "explanation": "第1句说明：我需要新鲜罗勒做番茄沙拉。你们有吗？"
+        },
+        {
+          "id": "listening-food-q2",
+          "question": "香草在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "收银台下方"
+            },
+            {
+              "id": "option-2",
+              "label": "店外停车场"
+            },
+            {
+              "id": "option-3",
+              "label": "入口附近的欧芹旁边"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：有。在入口附近，欧芹旁边。"
+        },
+        {
+          "id": "listening-food-q3",
+          "question": "回家后怎样保存？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "避免阳光直晒"
+            },
+            {
+              "id": "option-2",
+              "label": "放在阳光下晒干"
+            },
+            {
+              "id": "option-3",
+              "label": "泡在热油里"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：两英镑。回家后不要让它被阳光直晒。"
+        }
+      ]
+    },
+    {
+      "topicId": "cooking",
+      "title": "听清煮汤步骤",
+      "lines": [
+        {
+          "speaker": "学员",
+          "english": "Should I fry the onions before I add the tomatoes?",
+          "translation": "加番茄之前，我应该先炒洋葱吗？"
+        },
+        {
+          "speaker": "老师",
+          "english": "Yes. Fry them gently for five minutes, then add the tomatoes.",
+          "translation": "是的。小火炒五分钟，然后加番茄。"
+        },
+        {
+          "speaker": "学员",
+          "english": "Do I need to boil the soup on high heat?",
+          "translation": "我要用大火煮汤吗？"
+        },
+        {
+          "speaker": "老师",
+          "english": "Bring it to the boil, then turn down the heat and simmer for twenty minutes.",
+          "translation": "先煮开，然后调小火，慢炖二十分钟。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-cooking-q1",
+          "question": "番茄之前先处理什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "米饭"
+            },
+            {
+              "id": "option-2",
+              "label": "奶酪"
+            },
+            {
+              "id": "option-3",
+              "label": "洋葱"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：是的。小火炒五分钟，然后加番茄。"
+        },
+        {
+          "id": "listening-cooking-q2",
+          "question": "洋葱要炒多久？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "五分钟"
+            },
+            {
+              "id": "option-2",
+              "label": "二十分钟"
+            },
+            {
+              "id": "option-3",
+              "label": "一小时"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：是的。小火炒五分钟，然后加番茄。"
+        },
+        {
+          "id": "listening-cooking-q3",
+          "question": "汤煮开后怎样做？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "保持大火煮一小时"
+            },
+            {
+              "id": "option-2",
+              "label": "调小火慢炖二十分钟"
+            },
+            {
+              "id": "option-3",
+              "label": "立刻倒掉汤"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：先煮开，然后调小火，慢炖二十分钟。"
+        }
+      ]
+    },
+    {
+      "topicId": "outdoors",
+      "title": "调整雨天步道",
+      "lines": [
+        {
+          "speaker": "游客",
+          "english": "Is the trail to the waterfall open today?",
+          "translation": "今天去瀑布的步道开放吗？"
+        },
+        {
+          "speaker": "管理员",
+          "english": "The upper trail is closed because of heavy rain.",
+          "translation": "上方步道因大雨关闭了。"
+        },
+        {
+          "speaker": "游客",
+          "english": "Is there another route we can take?",
+          "translation": "我们还有其他路线可以走吗？"
+        },
+        {
+          "speaker": "管理员",
+          "english": "Take the lower trail beside the lake. Turn back before the wooden bridge.",
+          "translation": "走湖边的下方步道。到木桥之前就折返。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-outdoors-q1",
+          "question": "哪条步道关闭了？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "上方步道"
+            },
+            {
+              "id": "option-2",
+              "label": "湖边下方步道"
+            },
+            {
+              "id": "option-3",
+              "label": "所有步道"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：上方步道因大雨关闭了。"
+        },
+        {
+          "id": "listening-outdoors-q2",
+          "question": "为什么关闭？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "门票售完"
+            },
+            {
+              "id": "option-2",
+              "label": "下了大雨"
+            },
+            {
+              "id": "option-3",
+              "label": "木桥太远"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：上方步道因大雨关闭了。"
+        },
+        {
+          "id": "listening-outdoors-q3",
+          "question": "何时需要折返？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "过木桥以后"
+            },
+            {
+              "id": "option-2",
+              "label": "到瀑布以后"
+            },
+            {
+              "id": "option-3",
+              "label": "到木桥之前"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：走湖边的下方步道。到木桥之前就折返。"
+        }
+      ]
+    },
+    {
+      "topicId": "environment",
+      "title": "分类回收容器",
+      "lines": [
+        {
+          "speaker": "居民",
+          "english": "Can this glass jar go in the recycling bin?",
+          "translation": "这个玻璃罐能放进回收箱吗？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "Yes. Rinse it first and remove the lid.",
+          "translation": "可以。先冲洗，并取下盖子。"
+        },
+        {
+          "speaker": "居民",
+          "english": "Which bin should I use for the lid?",
+          "translation": "盖子应该放进哪个箱子？"
+        },
+        {
+          "speaker": "工作人员",
+          "english": "The lid is metal. Put it in the blue bin, not the glass bin.",
+          "translation": "盖子是金属的。放进蓝色箱子，不要放进玻璃回收箱。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-environment-q1",
+          "question": "玻璃罐回收前要做什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "打碎并包在纸里"
+            },
+            {
+              "id": "option-2",
+              "label": "冲洗并取下盖子"
+            },
+            {
+              "id": "option-3",
+              "label": "灌满水"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。先冲洗，并取下盖子。"
+        },
+        {
+          "id": "listening-environment-q2",
+          "question": "盖子是什么材质？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "玻璃"
+            },
+            {
+              "id": "option-2",
+              "label": "纸"
+            },
+            {
+              "id": "option-3",
+              "label": "金属"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：盖子是金属的。放进蓝色箱子，不要放进玻璃回收箱。"
+        },
+        {
+          "id": "listening-environment-q3",
+          "question": "盖子放在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "蓝色箱子"
+            },
+            {
+              "id": "option-2",
+              "label": "玻璃回收箱"
+            },
+            {
+              "id": "option-3",
+              "label": "厨房水槽"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：盖子是金属的。放进蓝色箱子，不要放进玻璃回收箱。"
+        }
+      ]
+    },
+    {
+      "topicId": "education",
+      "title": "调整课程报名",
+      "lines": [
+        {
+          "speaker": "学员",
+          "english": "I would like to enrol in the evening English course.",
+          "translation": "我想报名晚上的英语课。"
+        },
+        {
+          "speaker": "老师",
+          "english": "There are classes on Tuesdays and Thursdays, from seven to eight.",
+          "translation": "周二和周四有课，时间是七点到八点。"
+        },
+        {
+          "speaker": "学员",
+          "english": "I cannot attend on Thursdays. Is there another option?",
+          "translation": "我周四不能参加。还有其他选择吗？"
+        },
+        {
+          "speaker": "老师",
+          "english": "You can take the Saturday morning course instead. It starts at nine.",
+          "translation": "你可以改上周六上午的课程，九点开始。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-education-q1",
+          "question": "晚间课安排在哪两天？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周一和周三"
+            },
+            {
+              "id": "option-2",
+              "label": "周六和周日"
+            },
+            {
+              "id": "option-3",
+              "label": "周二和周四"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：周二和周四有课，时间是七点到八点。"
+        },
+        {
+          "id": "listening-education-q2",
+          "question": "学员哪天不能参加？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四"
+            },
+            {
+              "id": "option-2",
+              "label": "周二"
+            },
+            {
+              "id": "option-3",
+              "label": "周六"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：我周四不能参加。还有其他选择吗？"
+        },
+        {
+          "id": "listening-education-q3",
+          "question": "替代课程何时开始？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四晚上九点"
+            },
+            {
+              "id": "option-2",
+              "label": "周六上午九点"
+            },
+            {
+              "id": "option-3",
+              "label": "周日中午十二点"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：你可以改上周六上午的课程，九点开始。"
+        }
+      ]
+    },
+    {
+      "topicId": "jobsearch",
+      "title": "确认面试安排",
+      "lines": [
+        {
+          "speaker": "应聘者",
+          "english": "Thank you for inviting me to an interview. Where should I go?",
+          "translation": "谢谢邀请我面试。我应该去哪里？"
+        },
+        {
+          "speaker": "招聘人员",
+          "english": "Come to our office on the second floor at ten on Friday.",
+          "translation": "周五十点来我们二楼的办公室。"
+        },
+        {
+          "speaker": "应聘者",
+          "english": "Should I bring a printed copy of my CV?",
+          "translation": "我要带一份打印的简历吗？"
+        },
+        {
+          "speaker": "招聘人员",
+          "english": "Yes, and please prepare a short example of your teamwork experience.",
+          "translation": "是的，还请准备一个简短的团队合作经历例子。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-jobsearch-q1",
+          "question": "面试在哪里？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "二楼办公室"
+            },
+            {
+              "id": "option-2",
+              "label": "一楼餐厅"
+            },
+            {
+              "id": "option-3",
+              "label": "网上聊天室"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：周五十点来我们二楼的办公室。"
+        },
+        {
+          "id": "listening-jobsearch-q2",
+          "question": "面试时间是什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四两点"
+            },
+            {
+              "id": "option-2",
+              "label": "周五十点"
+            },
+            {
+              "id": "option-3",
+              "label": "周六九点"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：周五十点来我们二楼的办公室。"
+        },
+        {
+          "id": "listening-jobsearch-q3",
+          "question": "除简历外还要准备什么？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "银行账户密码"
+            },
+            {
+              "id": "option-2",
+              "label": "一份购物清单"
+            },
+            {
+              "id": "option-3",
+              "label": "团队合作经历例子"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：是的，还请准备一个简短的团队合作经历例子。"
+        }
+      ]
+    },
+    {
+      "topicId": "services",
+      "title": "安排社区照护探访",
+      "lines": [
+        {
+          "speaker": "家属",
+          "english": "My father needs help with shopping. Is a home visit available?",
+          "translation": "我父亲需要有人帮忙购物。能安排上门探访吗？"
+        },
+        {
+          "speaker": "服务人员",
+          "english": "Yes. A care worker can visit on Tuesday afternoon.",
+          "translation": "可以。照护人员周二下午可以上门。"
+        },
+        {
+          "speaker": "家属",
+          "english": "Will the worker prepare meals as well?",
+          "translation": "照护人员也会准备饭菜吗？"
+        },
+        {
+          "speaker": "服务人员",
+          "english": "This visit is for shopping only. We can discuss meal support separately.",
+          "translation": "这次探访只处理购物。餐食支持可以另行商量。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-services-q1",
+          "question": "这次上门主要提供什么帮助？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "修理暖气"
+            },
+            {
+              "id": "option-2",
+              "label": "购物"
+            },
+            {
+              "id": "option-3",
+              "label": "教授英语"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：这次探访只处理购物。餐食支持可以另行商量。"
+        },
+        {
+          "id": "listening-services-q2",
+          "question": "什么时候上门？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周五上午"
+            },
+            {
+              "id": "option-2",
+              "label": "今晚八点"
+            },
+            {
+              "id": "option-3",
+              "label": "周二下午"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。照护人员周二下午可以上门。"
+        },
+        {
+          "id": "listening-services-q3",
+          "question": "餐食支持如何安排？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "另行商量"
+            },
+            {
+              "id": "option-2",
+              "label": "这次已经全部包含"
+            },
+            {
+              "id": "option-3",
+              "label": "永远无法申请"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：这次探访只处理购物。餐食支持可以另行商量。"
+        }
+      ]
+    },
+    {
+      "topicId": "social",
+      "title": "礼貌调整朋友邀约",
+      "lines": [
+        {
+          "speaker": "朋友甲",
+          "english": "Would you like to have dinner with us on Friday?",
+          "translation": "周五你愿意和我们一起吃晚饭吗？"
+        },
+        {
+          "speaker": "朋友乙",
+          "english": "I would love to, but I am working late that evening.",
+          "translation": "我很想去，但那晚要工作到很晚。"
+        },
+        {
+          "speaker": "朋友甲",
+          "english": "How about lunch on Sunday instead?",
+          "translation": "改成周日午餐怎么样？"
+        },
+        {
+          "speaker": "朋友乙",
+          "english": "That works for me. Let us meet outside the cafe at twelve.",
+          "translation": "我可以。我们十二点在咖啡馆外见。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-social-q1",
+          "question": "为什么不能参加周五晚餐？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "不喜欢朋友"
+            },
+            {
+              "id": "option-2",
+              "label": "咖啡馆已经关门"
+            },
+            {
+              "id": "option-3",
+              "label": "那晚要工作到很晚"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：我很想去，但那晚要工作到很晚。"
+        },
+        {
+          "id": "listening-social-q2",
+          "question": "最后约在哪天？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周日"
+            },
+            {
+              "id": "option-2",
+              "label": "周六"
+            },
+            {
+              "id": "option-3",
+              "label": "周五"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：改成周日午餐怎么样？"
+        },
+        {
+          "id": "listening-social-q3",
+          "question": "约定在哪里见？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "办公室内"
+            },
+            {
+              "id": "option-2",
+              "label": "咖啡馆外"
+            },
+            {
+              "id": "option-3",
+              "label": "机场大厅"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：我可以。我们十二点在咖啡馆外见。"
+        }
+      ]
+    },
+    {
+      "topicId": "leisure",
+      "title": "预订音乐活动",
+      "lines": [
+        {
+          "speaker": "听众",
+          "english": "Are there any tickets left for the concert on Saturday?",
+          "translation": "周六的音乐会还有票吗？"
+        },
+        {
+          "speaker": "售票员",
+          "english": "Yes, but only seats in the balcony are available.",
+          "translation": "有，不过只剩楼座的座位。"
+        },
+        {
+          "speaker": "听众",
+          "english": "What time does the performance start?",
+          "translation": "演出几点开始？"
+        },
+        {
+          "speaker": "售票员",
+          "english": "At half past seven. The doors open thirty minutes earlier.",
+          "translation": "七点半。提前三十分钟开放入场。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-leisure-q1",
+          "question": "还有哪个区域的座位？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "楼座"
+            },
+            {
+              "id": "option-2",
+              "label": "第一排"
+            },
+            {
+              "id": "option-3",
+              "label": "舞台上"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：有，不过只剩楼座的座位。"
+        },
+        {
+          "id": "listening-leisure-q2",
+          "question": "演出几点开始？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "七点"
+            },
+            {
+              "id": "option-2",
+              "label": "七点半"
+            },
+            {
+              "id": "option-3",
+              "label": "八点半"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：七点半。提前三十分钟开放入场。"
+        },
+        {
+          "id": "listening-leisure-q3",
+          "question": "什么时候开放入场？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "八点"
+            },
+            {
+              "id": "option-2",
+              "label": "六点"
+            },
+            {
+              "id": "option-3",
+              "label": "七点"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：七点半。提前三十分钟开放入场。"
+        }
+      ]
+    },
+    {
+      "topicId": "communication",
+      "title": "确认团队交接",
+      "lines": [
+        {
+          "speaker": "同事",
+          "english": "Can we move the handover meeting to Friday morning?",
+          "translation": "我们能把交接会议改到周五上午吗？"
+        },
+        {
+          "speaker": "负责人",
+          "english": "Yes, at ten. Please send the updated checklist on Thursday.",
+          "translation": "可以，十点。请在周四发送更新后的检查清单。"
+        },
+        {
+          "speaker": "同事",
+          "english": "Who will explain the remaining tasks at the meeting?",
+          "translation": "谁会在会议上说明剩余任务？"
+        },
+        {
+          "speaker": "负责人",
+          "english": "Maya will explain them. I will send everyone the meeting link.",
+          "translation": "玛雅会说明。我会把会议链接发给大家。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-communication-q1",
+          "question": "会议改到什么时候？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四晚上十点"
+            },
+            {
+              "id": "option-2",
+              "label": "周五上午十点"
+            },
+            {
+              "id": "option-3",
+              "label": "周一上午九点"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以，十点。请在周四发送更新后的检查清单。"
+        },
+        {
+          "id": "listening-communication-q2",
+          "question": "检查清单何时发送？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周五会后"
+            },
+            {
+              "id": "option-2",
+              "label": "下周二"
+            },
+            {
+              "id": "option-3",
+              "label": "周四"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以，十点。请在周四发送更新后的检查清单。"
+        },
+        {
+          "id": "listening-communication-q3",
+          "question": "谁说明剩余任务？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "玛雅"
+            },
+            {
+              "id": "option-2",
+              "label": "所有客户"
+            },
+            {
+              "id": "option-3",
+              "label": "前台接待员"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：玛雅会说明。我会把会议链接发给大家。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,873 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-jobsearch-day",
+  "type": "application",
+  "title": "求职面试与职业选择：综合应用",
+  "description": "在求职面试与职业选择的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-resume",
+      "english": "resume",
+      "translation": "简历；恢复",
+      "example": "Please send your resume with the application. I will send my resume. I am going to send my resume. I plan to send my resume.",
+      "exampleTranslation": "请随申请发送你的简历。 我会发送简历。 我打算发送简历。 我计划发送简历。"
+    },
+    {
+      "id": "word-referee",
+      "english": "referee",
+      "translation": "推荐人；裁判",
+      "example": "The employer asked for a referee.",
+      "exampleTranslation": "雇主要求提供一位推荐人。"
+    },
+    {
+      "id": "word-reference",
+      "english": "reference",
+      "translation": "推荐证明；参考资料",
+      "example": "My former manager will provide a reference. I will ask for a reference. I am going to ask for a reference. I plan to ask for a reference.",
+      "exampleTranslation": "我以前的经理会提供一份推荐证明。 我会请求推荐证明。 我打算请求推荐证明。 我计划请求推荐证明。"
+    },
+    {
+      "id": "word-aptitude",
+      "english": "aptitude",
+      "translation": "天赋；倾向；能力",
+      "example": "The interview includes an aptitude test.",
+      "exampleTranslation": "面试包括一项能力测试。"
+    },
+    {
+      "id": "word-weakness",
+      "english": "weakness",
+      "translation": "不足；弱点",
+      "example": "The interviewer asked about a weakness I want to improve.",
+      "exampleTranslation": "面试官问了一个我想改进的不足。"
+    },
+    {
+      "id": "word-shortlist",
+      "english": "shortlist",
+      "translation": "候选名单；列入候选名单",
+      "example": "The recruiter will shortlist five candidates.",
+      "exampleTranslation": "招聘人员会将五名候选人列入候选名单。"
+    },
+    {
+      "id": "word-negotiable",
+      "english": "negotiable",
+      "translation": "可协商的",
+      "example": "The advertisement says the salary is negotiable.",
+      "exampleTranslation": "招聘广告上说薪资可以协商。"
+    },
+    {
+      "id": "word-permanent",
+      "english": "permanent",
+      "translation": "长期的；永久的",
+      "example": "I am looking for a permanent job.",
+      "exampleTranslation": "我正在找一份长期工作。"
+    },
+    {
+      "id": "word-temporary",
+      "english": "temporary",
+      "translation": "临时的",
+      "example": "This is a temporary position. I will discuss the temporary position. I am going to discuss the temporary position. I plan to discuss the temporary position.",
+      "exampleTranslation": "这是一个临时职位。 我会讨论临时职位。 我打算讨论临时职位。 我计划讨论临时职位。"
+    },
+    {
+      "id": "word-flexible",
+      "english": "flexible",
+      "translation": "灵活的；可变通的",
+      "example": "The company offers flexible working hours. I will ask about flexible hours. I am going to ask about flexible hours. I plan to ask about flexible hours.",
+      "exampleTranslation": "这家公司提供灵活的工作时间。 我会询问灵活工时。 我打算询问灵活工时。 我计划询问灵活工时。"
+    },
+    {
+      "id": "word-freelance",
+      "english": "freelance",
+      "translation": "自由职业的；做自由职业",
+      "example": "She does freelance design work.",
+      "exampleTranslation": "她做自由职业设计工作。"
+    },
+    {
+      "id": "word-freelancer",
+      "english": "freelancer",
+      "translation": "自由职业者",
+      "example": "The freelancer works with several clients.",
+      "exampleTranslation": "这位自由职业者为多个客户工作。"
+    },
+    {
+      "id": "word-redundancy",
+      "english": "redundancy",
+      "translation": "裁员；冗余",
+      "example": "The letter explains the redundancy process.",
+      "exampleTranslation": "这封信解释了裁员流程。"
+    },
+    {
+      "id": "word-redundant",
+      "english": "redundant",
+      "translation": "因职位取消而被裁的；多余的",
+      "example": "The position may become redundant.",
+      "exampleTranslation": "这个职位可能因不再需要而被取消。"
+    },
+    {
+      "id": "word-resign",
+      "english": "resign",
+      "translation": "辞职；辞去",
+      "example": "I plan to resign from this position.",
+      "exampleTranslation": "我计划辞去这个职位。"
+    },
+    {
+      "id": "word-resignation",
+      "english": "resignation",
+      "translation": "辞职；辞职信",
+      "example": "The manager received my resignation.",
+      "exampleTranslation": "经理收到了我的辞职信。"
+    },
+    {
+      "id": "word-severance",
+      "english": "severance",
+      "translation": "离职补偿；关系断绝",
+      "example": "The agreement describes a severance payment.",
+      "exampleTranslation": "协议说明了一笔离职补偿金。"
+    },
+    {
+      "id": "word-unemployment",
+      "english": "unemployment",
+      "translation": "失业；失业状况",
+      "example": "The report discusses unemployment in the town.",
+      "exampleTranslation": "报告讨论了这个镇的失业状况。"
+    },
+    {
+      "id": "word-portfolio",
+      "english": "portfolio",
+      "translation": "作品集；投资组合",
+      "example": "My portfolio includes three design projects. I will prepare my portfolio. I am going to prepare my portfolio. I plan to prepare my portfolio.",
+      "exampleTranslation": "我的作品集包含三个设计项目。 我会准备作品集。 我打算准备作品集。 我计划准备作品集。"
+    },
+    {
+      "id": "word-credential",
+      "english": "credential",
+      "translation": "资质证明；资格证书",
+      "example": "Please bring a credential that confirms your training.",
+      "exampleTranslation": "请带上一份能证明你所受培训的资质证明。"
+    },
+    {
+      "id": "word-resourceful",
+      "english": "resourceful",
+      "translation": "善于解决问题的；足智多谋的",
+      "example": "The team needs a resourceful assistant.",
+      "exampleTranslation": "团队需要一位善于解决问题的助理。"
+    },
+    {
+      "id": "word-ambition",
+      "english": "ambition",
+      "translation": "抱负；志向",
+      "example": "My ambition is to become a teacher.",
+      "exampleTranslation": "我的志向是成为一名教师。"
+    },
+    {
+      "id": "word-professional",
+      "english": "professional",
+      "translation": "专业的；专业人士",
+      "example": "Please use a professional tone in the email.",
+      "exampleTranslation": "请在邮件中使用专业的语气。"
+    },
+    {
+      "id": "word-confidential",
+      "english": "confidential",
+      "translation": "机密的；保密的",
+      "example": "The contract says this information is confidential. I will check the confidential information. I am going to check the confidential information. I plan to check the confidential information.",
+      "exampleTranslation": "合同上说这些信息是保密的。 我会核对保密信息。 我打算核对保密信息。 我计划核对保密信息。"
+    },
+    {
+      "id": "word-enthusiastic",
+      "english": "enthusiastic",
+      "translation": "热情的；积极的",
+      "example": "I am enthusiastic about working with this team.",
+      "exampleTranslation": "我很积极地想与这个团队合作。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-jobsearch-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-resume",
+        "word-referee",
+        "word-reference",
+        "word-aptitude",
+        "word-weakness",
+        "word-shortlist",
+        "word-negotiable",
+        "word-permanent"
+      ]
+    },
+    {
+      "id": "group-scenario-jobsearch-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-temporary",
+        "word-flexible",
+        "word-freelance",
+        "word-freelancer",
+        "word-redundancy",
+        "word-redundant",
+        "word-resign",
+        "word-resignation"
+      ]
+    },
+    {
+      "id": "group-scenario-jobsearch-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-severance",
+        "word-unemployment",
+        "word-portfolio",
+        "word-credential",
+        "word-resourceful",
+        "word-ambition",
+        "word-professional",
+        "word-confidential"
+      ]
+    },
+    { "id": "group-scenario-jobsearch-day-4", "title": "回看本场景词句 4", "wordIds": ["word-enthusiastic"] },
+    {
+      "id": "group-scenario-jobsearch-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会发送简历。", "b": "我会请求推荐证明。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会询问灵活工时。", "b": "我会讨论临时职位。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会准备作品集。", "b": "我会核对保密信息。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-jobsearch-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-jobsearch-day-1"
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-jobsearch-day-2"
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-jobsearch-day-3"
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-jobsearch-day-4"
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-jobsearch-day-expressions"
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 resume 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please send your resume with the application.",
+      "lineTranslation": "请随申请发送你的简历。",
+      "requiresWordIds": ["word-resume", "word-referee"],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-1-target",
+          "english": "resume",
+          "translation": "简历；恢复",
+          "wordIds": ["word-resume"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-1-other",
+          "english": "referee",
+          "translation": "推荐人；裁判",
+          "wordIds": ["word-referee"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 shortlist 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The recruiter will shortlist five candidates.",
+      "lineTranslation": "招聘人员会将五名候选人列入候选名单。",
+      "requiresWordIds": ["word-shortlist", "word-negotiable"],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-2-target",
+          "english": "shortlist",
+          "translation": "候选名单；列入候选名单",
+          "wordIds": ["word-shortlist"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-2-other",
+          "english": "negotiable",
+          "translation": "可协商的",
+          "wordIds": ["word-negotiable"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 temporary 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "This is a temporary position.",
+      "lineTranslation": "这是一个临时职位。",
+      "requiresWordIds": ["word-temporary", "word-flexible"],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-3-target",
+          "english": "temporary",
+          "translation": "临时的",
+          "wordIds": ["word-temporary"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-3-other",
+          "english": "flexible",
+          "translation": "灵活的；可变通的",
+          "wordIds": ["word-flexible"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 redundant 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The position may become redundant.",
+      "lineTranslation": "这个职位可能因不再需要而被取消。",
+      "requiresWordIds": ["word-redundant", "word-resign"],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-4-target",
+          "english": "redundant",
+          "translation": "因职位取消而被裁的；多余的",
+          "wordIds": ["word-redundant"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-4-other",
+          "english": "resign",
+          "translation": "辞职；辞去",
+          "wordIds": ["word-resign"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 severance 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The agreement describes a severance payment.",
+      "lineTranslation": "协议说明了一笔离职补偿金。",
+      "requiresWordIds": ["word-severance", "word-unemployment"],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-5-target",
+          "english": "severance",
+          "translation": "离职补偿；关系断绝",
+          "wordIds": ["word-severance"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-5-other",
+          "english": "unemployment",
+          "translation": "失业；失业状况",
+          "wordIds": ["word-unemployment"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 professional 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please use a professional tone in the email.",
+      "lineTranslation": "请在邮件中使用专业的语气。",
+      "requiresWordIds": ["word-professional", "word-confidential"],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-6-target",
+          "english": "professional",
+          "translation": "专业的；专业人士",
+          "wordIds": ["word-professional"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-recognize-6-other",
+          "english": "confidential",
+          "translation": "机密的；保密的",
+          "wordIds": ["word-confidential"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会发送简历。",
+      "requiresWordIds": ["word-resume", "word-i"],
+      "tokens": ["I", "will", "send", "my", "resume."],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-order-plan",
+          "english": "I will send my resume.",
+          "translation": "我会发送简历。",
+          "wordIds": ["word-resume", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": ["I will send my resume.", "I am going to send my resume.", "I plan to send my resume."]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-resume",
+        "word-reference",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-choose-choice1-a",
+          "english": "I will send my resume.",
+          "translation": "我会发送简历。",
+          "wordIds": ["word-resume", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will send my resume.",
+            "I am going to send my resume.",
+            "I plan to send my resume."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-choose-choice1-b",
+          "english": "I will ask for a reference.",
+          "translation": "我会请求推荐证明。",
+          "wordIds": ["word-reference", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for a reference.",
+            "I am going to ask for a reference.",
+            "I plan to ask for a reference."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-resume",
+        "word-reference",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-jobsearch-day-express-choice1-a",
+              "english": "I will send my resume.",
+              "translation": "我会发送简历。",
+              "wordIds": ["word-resume", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will send my resume.",
+                "I am going to send my resume.",
+                "I plan to send my resume."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-jobsearch-day-express-choice1-b",
+              "english": "I will ask for a reference.",
+              "translation": "我会请求推荐证明。",
+              "wordIds": ["word-reference", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask for a reference.",
+                "I am going to ask for a reference.",
+                "I plan to ask for a reference."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-flexible",
+        "word-temporary",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-choose-choice2-a",
+          "english": "I will ask about flexible hours.",
+          "translation": "我会询问灵活工时。",
+          "wordIds": ["word-flexible", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask about flexible hours.",
+            "I am going to ask about flexible hours.",
+            "I plan to ask about flexible hours."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-choose-choice2-b",
+          "english": "I will discuss the temporary position.",
+          "translation": "我会讨论临时职位。",
+          "wordIds": ["word-temporary", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will discuss the temporary position.",
+            "I am going to discuss the temporary position.",
+            "I plan to discuss the temporary position."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-flexible",
+        "word-temporary",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-jobsearch-day-express-choice2-a",
+              "english": "I will ask about flexible hours.",
+              "translation": "我会询问灵活工时。",
+              "wordIds": ["word-flexible", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask about flexible hours.",
+                "I am going to ask about flexible hours.",
+                "I plan to ask about flexible hours."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-jobsearch-day-express-choice2-b",
+              "english": "I will discuss the temporary position.",
+              "translation": "我会讨论临时职位。",
+              "wordIds": ["word-temporary", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will discuss the temporary position.",
+                "I am going to discuss the temporary position.",
+                "I plan to discuss the temporary position."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-portfolio",
+        "word-confidential",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-choose-choice3-a",
+          "english": "I will prepare my portfolio.",
+          "translation": "我会准备作品集。",
+          "wordIds": ["word-portfolio", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will prepare my portfolio.",
+            "I am going to prepare my portfolio.",
+            "I plan to prepare my portfolio."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-jobsearch-day-choose-choice3-b",
+          "english": "I will check the confidential information.",
+          "translation": "我会核对保密信息。",
+          "wordIds": ["word-confidential", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the confidential information.",
+            "I am going to check the confidential information.",
+            "I plan to check the confidential information."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-portfolio",
+        "word-confidential",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-jobsearch-day-express-choice3-a",
+              "english": "I will prepare my portfolio.",
+              "translation": "我会准备作品集。",
+              "wordIds": ["word-portfolio", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will prepare my portfolio.",
+                "I am going to prepare my portfolio.",
+                "I plan to prepare my portfolio."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-jobsearch-day-express-choice3-b",
+              "english": "I will check the confidential information.",
+              "translation": "我会核对保密信息。",
+              "wordIds": ["word-confidential", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the confidential information.",
+                "I am going to check the confidential information.",
+                "I plan to check the confidential information."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-jobsearch-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-jobsearch-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 331,
+    "theme": "work",
+    "summary": "2500词进阶场景 · 求职面试与职业选择",
+    "minutes": 15
+  }
+}

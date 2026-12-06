@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-linking-ideas",
+  "type": "teaching",
+  "title": "把野餐理由和先后计划连起来",
+  "description": "用虚构午餐与出游计划练习连接词：并列、转折、选择、理由、条件和先后；选择一项行动与准确等待时点。",
+  "contextDefaults": { "action": null, "wait-time": null },
+  "words": [
+    {
+      "id": "word-and",
+      "english": "and",
+      "translation": "和；并且",
+      "example": "I have water and bread.",
+      "exampleTranslation": "我有水和面包。and 连接并列物品。"
+    },
+    {
+      "id": "word-but",
+      "english": "but",
+      "translation": "但是",
+      "example": "I have bread, but I need an apple.",
+      "exampleTranslation": "我有面包，但是我需要一个苹果。but 表示转折。"
+    },
+    {
+      "id": "word-or",
+      "english": "or",
+      "translation": "或者；还是",
+      "example": "We can go to the park or the museum.",
+      "exampleTranslation": "我们可以去公园或者博物馆。or 提供选择。"
+    },
+    {
+      "id": "word-because",
+      "english": "because",
+      "translation": "因为",
+      "example": "I prefer the park because it is sunny.",
+      "exampleTranslation": "我更想去公园，因为天气晴朗。这是本课人物的理由。"
+    },
+    {
+      "id": "word-if",
+      "english": "if",
+      "translation": "如果",
+      "example": "If it rains, we will wait inside.",
+      "exampleTranslation": "如果下雨，我们会在里面等。if 引出条件。"
+    },
+    {
+      "id": "word-when",
+      "english": "when",
+      "translation": "当……时；什么时候",
+      "example": "When the rain stops, we will go outside.",
+      "exampleTranslation": "雨停时，我们会到外面去。这里 when 表示事件发生时。"
+    },
+    {
+      "id": "word-while",
+      "english": "while",
+      "translation": "当……期间；同时",
+      "example": "I will read while you cook.",
+      "exampleTranslation": "你做饭时，我会阅读。两件事在同一段时间发生。"
+    },
+    {
+      "id": "word-before",
+      "english": "before",
+      "translation": "在……之前",
+      "example": "We will wash our hands before lunch. Before lunch, we will wash our hands. We're going to wash our hands before lunch.",
+      "exampleTranslation": "我们会在午饭之前洗手。before 表示更早。 午饭之前，我们会洗手。 我们打算在午饭之前洗手。"
+    },
+    {
+      "id": "word-after",
+      "english": "after",
+      "translation": "在……之后",
+      "example": "After lunch, we will walk. We will walk after lunch. After lunch, we will go for a walk. We're going to take a walk after lunch.",
+      "exampleTranslation": "午饭后，我们会散步。after 表示更晚。 我们会在午饭后散步。 午饭后，我们会去散步。 我们打算在午饭后散步。"
+    },
+    {
+      "id": "word-until",
+      "english": "until",
+      "translation": "直到……为止",
+      "example": "We will wait until 2:00. We'll wait until 2:00. We are going to wait until 2:00. We will wait until 3:00. We'll wait until 3:00. We are going to wait until 3:00.",
+      "exampleTranslation": "我们会一直等到2:00。until 保留明确结束时点。 我们将一直等到2:00。 我们打算一直等到2:00。 我们会一直等到3:00。 我们将一直等到3:00。 我们打算一直等到3:00。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "I have water and bread, but I need an apple.",
+      "exampleTranslation": "我有水和面包，但是我需要一个苹果。"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "I have water and bread, but I need an apple.",
+      "exampleTranslation": "我有水和面包，但是我需要一个苹果。"
+    },
+    {
+      "id": "word-apple",
+      "english": "apple",
+      "translation": "苹果",
+      "example": "I have water and bread, but I need an apple.",
+      "exampleTranslation": "我有水和面包，但是我需要一个苹果。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "We can go to the park or the museum. I prefer the park because it is sunny.",
+      "exampleTranslation": "我们可以去公园或博物馆。我更想去公园，因为天气晴朗。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "We can go to the park or the museum. I prefer the park because it is sunny.",
+      "exampleTranslation": "我们可以去公园或博物馆。我更想去公园，因为天气晴朗。"
+    },
+    {
+      "id": "word-prefer",
+      "english": "prefer",
+      "translation": "更喜欢；更想要",
+      "example": "We can go to the park or the museum. I prefer the park because it is sunny.",
+      "exampleTranslation": "我们可以去公园或博物馆。我更想去公园，因为天气晴朗。"
+    },
+    {
+      "id": "word-sunny",
+      "english": "sunny",
+      "translation": "晴朗的",
+      "example": "We can go to the park or the museum. I prefer the park because it is sunny.",
+      "exampleTranslation": "我们可以去公园或博物馆。我更想去公园，因为天气晴朗。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "We will wait until 2:00.",
+      "exampleTranslation": "我们会一直等到2:00。"
+    },
+    {
+      "id": "word-inside",
+      "english": "inside",
+      "translation": "在里面；向里面",
+      "example": "If it rains, we will wait inside. When the rain stops, we will go outside.",
+      "exampleTranslation": "如果下雨，我们会在里面等。雨停时我们会出去。"
+    },
+    {
+      "id": "word-outside",
+      "english": "outside",
+      "translation": "在外面；向外面",
+      "example": "If it rains, we will wait inside. When the rain stops, we will go outside.",
+      "exampleTranslation": "如果下雨，我们会在里面等。雨停时我们会出去。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read while you cook.",
+      "exampleTranslation": "你做饭时我会阅读。"
+    },
+    {
+      "id": "word-cook",
+      "english": "cook",
+      "translation": "做饭；烹饪",
+      "example": "I will read while you cook.",
+      "exampleTranslation": "你做饭时我会阅读。"
+    },
+    {
+      "id": "word-wash",
+      "english": "wash",
+      "translation": "洗；清洗",
+      "example": "I will read while you cook. We will wash our hands before lunch.",
+      "exampleTranslation": "你做饭时我会阅读。我们会在午饭之前洗手。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "After lunch, we will walk.",
+      "exampleTranslation": "午饭后我们会散步。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We will wait until 2:00.",
+      "exampleTranslation": "我们会一直等到2:00。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "I will read while you cook.",
+      "exampleTranslation": "你做饭时我会阅读。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "linking-ideas-group-set-1",
+      "title": "先读并列、选择和理由",
+      "wordIds": [
+        "word-and",
+        "word-but",
+        "word-or",
+        "word-because",
+        "word-if",
+        "word-when",
+        "word-while",
+        "word-before",
+        "word-after"
+      ]
+    },
+    {
+      "id": "linking-ideas-group-set-2",
+      "title": "读条件和同时发生的事",
+      "wordIds": [
+        "word-until",
+        "word-water",
+        "word-bread",
+        "word-apple",
+        "word-park",
+        "word-museum",
+        "word-prefer",
+        "word-sunny",
+        "word-wait"
+      ]
+    },
+    {
+      "id": "linking-ideas-group-set-3",
+      "title": "把前后与等待时点说完整",
+      "wordIds": [
+        "word-inside",
+        "word-outside",
+        "word-read",
+        "word-cook",
+        "word-wash",
+        "word-walk",
+        "word-we",
+        "word-you"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "action",
+      "title": "选这次要说的先后计划",
+      "values": { "wash": "午饭前洗手", "walk": "午饭后散步" }
+    },
+    {
+      "key": "wait-time",
+      "title": "选等待到几点",
+      "values": { "two": "一直等到2:00", "three": "一直等到3:00" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-linking-ideas-teach-set-1",
+      "kind": "teach",
+      "title": "先读并列、选择和理由",
+      "prompt": "人物有水和面包，但还需要一个苹果；可去公园或博物馆。今天晴朗，人物说自己更想去公园，因为天气晴朗。连接词关系与句中给定的信息一致。",
+      "requiresWordIds": [],
+      "groupId": "linking-ideas-group-set-1"
+    },
+    {
+      "id": "unit-linking-ideas-teach-set-2",
+      "kind": "teach",
+      "title": "读条件和同时发生的事",
+      "prompt": "如果下雨就先在里面等，雨停时再出去。这是条件计划，不能据此说已经下雨或已经出门。阅读和做饭可以同时发生，用 while。",
+      "requiresWordIds": [],
+      "groupId": "linking-ideas-group-set-2"
+    },
+    {
+      "id": "unit-linking-ideas-teach-set-3",
+      "kind": "teach",
+      "title": "把前后与等待时点说完整",
+      "prompt": "本课固定午饭在12:00；洗手在午饭之前，散步在午饭之后。等待可选一直到2:00或一直到3:00，表达变体必须保留选择的准确时点。",
+      "requiresWordIds": [],
+      "groupId": "linking-ideas-group-set-3"
+    },
+    {
+      "id": "unit-linking-ideas-recognize-and-but",
+      "kind": "recognize",
+      "title": "把物品与需求连起来",
+      "prompt": "这页说已有水和面包，但还需要一个苹果。",
+      "requiresWordIds": [
+        "word-and",
+        "word-but",
+        "word-water",
+        "word-bread",
+        "word-apple",
+        "word-until",
+        "word-wait"
+      ],
+      "speaker": "情境卡",
+      "line": "I have water and bread, but I need an apple.",
+      "lineTranslation": "我有水和面包，但是我需要一个苹果。",
+      "options": [
+        {
+          "id": "linking-ideas-recognize-and-but-right",
+          "english": "I have water and bread, but I need an apple.",
+          "translation": "我有水和面包，但是我需要一个苹果。",
+          "wordIds": ["word-and", "word-but", "word-water", "word-bread", "word-apple"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-ideas-recognize-and-but-other",
+          "english": "We will wait until 2:00.",
+          "translation": "我们会一直等到2:00。",
+          "wordIds": ["word-until", "word-wait"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-recognize-or-because",
+      "kind": "recognize",
+      "title": "分清选择和理由",
+      "prompt": "两处都可以去，人物更喜欢公园的理由是天气晴朗。",
+      "requiresWordIds": [
+        "word-or",
+        "word-because",
+        "word-park",
+        "word-museum",
+        "word-sunny",
+        "word-after",
+        "word-walk"
+      ],
+      "speaker": "情境卡",
+      "line": "We can go to the park or the museum. I prefer the park because it is sunny.",
+      "lineTranslation": "我们可以去公园或博物馆。我更想去公园，因为天气晴朗。",
+      "options": [
+        {
+          "id": "linking-ideas-recognize-or-because-right",
+          "english": "We can go to the park or the museum. I prefer the park because it is sunny.",
+          "translation": "我们可以去公园或博物馆。我更想去公园，因为天气晴朗。",
+          "wordIds": ["word-or", "word-because", "word-park", "word-museum", "word-sunny"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-ideas-recognize-or-because-other",
+          "english": "After lunch, we will walk.",
+          "translation": "午饭后我们会散步。",
+          "wordIds": ["word-after", "word-walk"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-recognize-if-when",
+      "kind": "recognize",
+      "title": "听条件与事件时点",
+      "prompt": "计划是在下雨时先等，雨停时出去；这页还没有说雨已经停。",
+      "requiresWordIds": [
+        "word-if",
+        "word-when",
+        "word-wait",
+        "word-inside",
+        "word-outside",
+        "word-while",
+        "word-read",
+        "word-cook"
+      ],
+      "speaker": "情境卡",
+      "line": "If it rains, we will wait inside. When the rain stops, we will go outside.",
+      "lineTranslation": "如果下雨，我们会在里面等。雨停时我们会出去。",
+      "options": [
+        {
+          "id": "linking-ideas-recognize-if-when-right",
+          "english": "If it rains, we will wait inside. When the rain stops, we will go outside.",
+          "translation": "如果下雨，我们会在里面等。雨停时我们会出去。",
+          "wordIds": ["word-if", "word-when", "word-wait", "word-inside", "word-outside"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-ideas-recognize-if-when-other",
+          "english": "I will read while you cook.",
+          "translation": "你做饭时我会阅读。",
+          "wordIds": ["word-while", "word-read", "word-cook"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-recognize-while-before",
+      "kind": "recognize",
+      "title": "同时与之前各怎么说",
+      "prompt": "人物阅读和做饭同时发生，洗手安排在午饭之前。",
+      "requiresWordIds": [
+        "word-while",
+        "word-before",
+        "word-read",
+        "word-cook",
+        "word-wash",
+        "word-after",
+        "word-walk"
+      ],
+      "speaker": "情境卡",
+      "line": "I will read while you cook. We will wash our hands before lunch.",
+      "lineTranslation": "你做饭时我会阅读。我们会在午饭之前洗手。",
+      "options": [
+        {
+          "id": "linking-ideas-recognize-while-before-right",
+          "english": "I will read while you cook. We will wash our hands before lunch.",
+          "translation": "你做饭时我会阅读。我们会在午饭之前洗手。",
+          "wordIds": ["word-while", "word-before", "word-read", "word-cook", "word-wash"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-ideas-recognize-while-before-other",
+          "english": "After lunch, we will walk.",
+          "translation": "午饭后我们会散步。",
+          "wordIds": ["word-after", "word-walk"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-recognize-after-until",
+      "kind": "recognize",
+      "title": "说午饭后与等到几点",
+      "prompt": "散步在午饭之后，另一次等待的结束时点明确为2:00。",
+      "requiresWordIds": ["word-after", "word-until", "word-walk", "word-wait", "word-before", "word-wash"],
+      "speaker": "情境卡",
+      "line": "After lunch, we will walk. We will wait until 2:00.",
+      "lineTranslation": "午饭后我们会散步。我们会一直等到2:00。",
+      "options": [
+        {
+          "id": "linking-ideas-recognize-after-until-right",
+          "english": "After lunch, we will walk. We will wait until 2:00.",
+          "translation": "午饭后我们会散步。我们会一直等到2:00。",
+          "wordIds": ["word-after", "word-until", "word-walk", "word-wait"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "linking-ideas-recognize-after-until-other",
+          "english": "We will wash our hands before lunch.",
+          "translation": "我们会在午饭之前洗手。",
+          "wordIds": ["word-before", "word-wash"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-order-before",
+      "kind": "order",
+      "title": "拼出午饭之前的行动",
+      "prompt": "保留洗手在午饭之前这个顺序。",
+      "requiresWordIds": ["word-we", "word-wash", "word-before"],
+      "speaker": "你",
+      "tokens": ["We", "will", "wash", "our", "hands", "before", "lunch."],
+      "options": [
+        {
+          "id": "linking-ideas-order-before-right",
+          "english": "We will wash our hands before lunch.",
+          "translation": "我们会在午饭之前洗手。",
+          "wordIds": ["word-we", "word-wash", "word-before"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-choose-action",
+      "kind": "choice",
+      "title": "选这次要说的先后计划",
+      "prompt": "你可以练习午饭前洗手，或午饭后散步；两项都是计划。",
+      "requiresWordIds": ["word-before", "word-wash", "word-after", "word-walk"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "linking-ideas-choose-action-wash",
+          "english": "We will wash our hands before lunch.",
+          "translation": "我们会在午饭之前洗手。",
+          "wordIds": ["word-before", "word-wash"],
+          "acceptable": true,
+          "feedback": "你选择了午饭前洗手，后面会沿用这个选择。",
+          "effects": { "action": "wash" }
+        },
+        {
+          "id": "linking-ideas-choose-action-walk",
+          "english": "We will walk after lunch.",
+          "translation": "我们会在午饭后散步。",
+          "wordIds": ["word-after", "word-walk"],
+          "acceptable": true,
+          "feedback": "你选择了午饭后散步，后面会沿用这个选择。",
+          "effects": { "action": "walk" }
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-express-action",
+      "kind": "express",
+      "title": "把行动和先后连起来",
+      "prompt": "沿用你选的行动与午饭前后关系。",
+      "requiresWordIds": ["word-we", "word-before", "word-wash", "word-after", "word-walk"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "action": "wash" },
+          "options": [
+            {
+              "id": "linking-ideas-action-wash",
+              "english": "We will wash our hands before lunch.",
+              "translation": "我们会在午饭之前洗手。",
+              "wordIds": ["word-we", "word-before", "word-wash"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will wash our hands before lunch.",
+                "Before lunch, we will wash our hands.",
+                "We're going to wash our hands before lunch."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "action": "walk" },
+          "options": [
+            {
+              "id": "linking-ideas-action-walk",
+              "english": "We will walk after lunch.",
+              "translation": "我们会在午饭后散步。",
+              "wordIds": ["word-we", "word-after", "word-walk"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will walk after lunch.",
+                "After lunch, we will go for a walk.",
+                "We're going to take a walk after lunch."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-choose-wait",
+      "kind": "choice",
+      "title": "选等待到几点",
+      "prompt": "这次约定等到2:00或3:00；选择后保持准确时点。",
+      "requiresWordIds": ["word-we", "word-wait", "word-until"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "linking-ideas-choose-wait-two",
+          "english": "We will wait until 2:00.",
+          "translation": "我们会一直等到2:00。",
+          "wordIds": ["word-we", "word-wait", "word-until"],
+          "acceptable": true,
+          "feedback": "你选择了一直等到2:00，后面会沿用这个选择。",
+          "effects": { "wait-time": "two" }
+        },
+        {
+          "id": "linking-ideas-choose-wait-three",
+          "english": "We will wait until 3:00.",
+          "translation": "我们会一直等到3:00。",
+          "wordIds": ["word-we", "word-wait", "word-until"],
+          "acceptable": true,
+          "feedback": "你选择了一直等到3:00，后面会沿用这个选择。",
+          "effects": { "wait-time": "three" }
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-express-wait",
+      "kind": "express",
+      "title": "说清等待结束时点",
+      "prompt": "用 until 说清你刚选的时点，不把等待时长放宽。",
+      "requiresWordIds": ["word-we", "word-wait", "word-until"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "wait-time": "two" },
+          "options": [
+            {
+              "id": "linking-ideas-wait-two",
+              "english": "We will wait until 2:00.",
+              "translation": "我们会一直等到2:00。",
+              "wordIds": ["word-we", "word-wait", "word-until"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will wait until 2:00.",
+                "We'll wait until 2:00.",
+                "We are going to wait until 2:00."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "wait-time": "three" },
+          "options": [
+            {
+              "id": "linking-ideas-wait-three",
+              "english": "We will wait until 3:00.",
+              "translation": "我们会一直等到3:00。",
+              "wordIds": ["word-we", "word-wait", "word-until"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will wait until 3:00.",
+                "We'll wait until 3:00.",
+                "We are going to wait until 3:00."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-linking-ideas-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "action": "wash", "wait-time": "two" },
+          "prompt": "这次你说了午饭前洗手的计划，并约定一直等到2:00；这些行动仍是计划。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-ideas-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-ideas-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "action": "wash", "wait-time": "three" },
+          "prompt": "这次你说了午饭前洗手的计划，并约定一直等到3:00；这些行动仍是计划。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-ideas-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-ideas-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "action": "walk", "wait-time": "two" },
+          "prompt": "这次你说了午饭后散步的计划，并约定一直等到2:00；这些行动仍是计划。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-ideas-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-ideas-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "action": "walk", "wait-time": "three" },
+          "prompt": "这次你说了午饭后散步的计划，并约定一直等到3:00；这些行动仍是计划。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "linking-ideas-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "linking-ideas-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构午餐与出游计划练习连接词：并列、转折、选择、理由、条件和先后；选择一项行动与准确等待时点。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 42,
+    "theme": "communication"
+  }
+}

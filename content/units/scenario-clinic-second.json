@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-clinic-second",
+  "type": "teaching",
+  "title": "理解检查与治疗用语",
+  "description": "理解检查与治疗用语，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-eyesight",
+      "english": "eyesight",
+      "translation": "视力",
+      "example": "I would like to have my eyesight checked. I will have my eyesight checked. I am going to have my eyesight checked. I plan to have my eyesight checked.",
+      "exampleTranslation": "我想检查一下视力。 我会检查视力。 我打算检查视力。 我计划检查视力。"
+    },
+    {
+      "id": "word-vision",
+      "english": "vision",
+      "translation": "视力；视觉；愿景",
+      "example": "My vision is blurry today.",
+      "exampleTranslation": "我今天看东西模糊。"
+    },
+    {
+      "id": "word-inject",
+      "english": "inject",
+      "translation": "注射；注入",
+      "example": "The nurse will explain what they need to inject.",
+      "exampleTranslation": "护士会解释需要注射什么。"
+    },
+    {
+      "id": "word-vaccination",
+      "english": "vaccination",
+      "translation": "疫苗接种",
+      "example": "I have a question about the vaccination.",
+      "exampleTranslation": "我有一个关于疫苗接种的问题。"
+    },
+    {
+      "id": "word-vaccine",
+      "english": "vaccine",
+      "translation": "疫苗",
+      "example": "The doctor explained the vaccine information. I will ask about the vaccine. I am going to ask about the vaccine. I plan to ask about the vaccine.",
+      "exampleTranslation": "医生解释了疫苗的相关信息。 我会询问疫苗信息。 我打算询问疫苗信息。 我计划询问疫苗信息。"
+    },
+    {
+      "id": "word-infection",
+      "english": "infection",
+      "translation": "感染",
+      "example": "The doctor is checking for an infection.",
+      "exampleTranslation": "医生正在检查是否有感染。"
+    },
+    {
+      "id": "word-infectious",
+      "english": "infectious",
+      "translation": "有传染性的",
+      "example": "The nurse explained whether the illness is infectious.",
+      "exampleTranslation": "护士解释了这种疾病是否有传染性。"
+    },
+    {
+      "id": "word-inflammation",
+      "english": "inflammation",
+      "translation": "炎症",
+      "example": "The report mentions inflammation in the joint.",
+      "exampleTranslation": "报告提到了关节的炎症。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-clinic-second-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-eyesight",
+        "word-vision",
+        "word-inject",
+        "word-vaccination",
+        "word-vaccine",
+        "word-infection",
+        "word-infectious",
+        "word-inflammation"
+      ]
+    },
+    {
+      "id": "group-scenario-clinic-second-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会询问疫苗信息。", "b": "我会检查视力。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-clinic-second-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-clinic-second-1"
+    },
+    {
+      "id": "unit-scenario-clinic-second-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-clinic-second-expressions"
+    },
+    {
+      "id": "unit-scenario-clinic-second-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 eyesight 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I would like to have my eyesight checked.",
+      "lineTranslation": "我想检查一下视力。",
+      "requiresWordIds": ["word-eyesight", "word-vision"],
+      "options": [
+        {
+          "id": "unit-scenario-clinic-second-recognize-1-target",
+          "english": "eyesight",
+          "translation": "视力",
+          "wordIds": ["word-eyesight"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-clinic-second-recognize-1-other",
+          "english": "vision",
+          "translation": "视力；视觉；愿景",
+          "wordIds": ["word-vision"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-clinic-second-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 inject 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The nurse will explain what they need to inject.",
+      "lineTranslation": "护士会解释需要注射什么。",
+      "requiresWordIds": ["word-inject", "word-vaccination"],
+      "options": [
+        {
+          "id": "unit-scenario-clinic-second-recognize-2-target",
+          "english": "inject",
+          "translation": "注射；注入",
+          "wordIds": ["word-inject"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-clinic-second-recognize-2-other",
+          "english": "vaccination",
+          "translation": "疫苗接种",
+          "wordIds": ["word-vaccination"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-clinic-second-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 vaccine 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The doctor explained the vaccine information.",
+      "lineTranslation": "医生解释了疫苗的相关信息。",
+      "requiresWordIds": ["word-vaccine", "word-infection"],
+      "options": [
+        {
+          "id": "unit-scenario-clinic-second-recognize-3-target",
+          "english": "vaccine",
+          "translation": "疫苗",
+          "wordIds": ["word-vaccine"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-clinic-second-recognize-3-other",
+          "english": "infection",
+          "translation": "感染",
+          "wordIds": ["word-infection"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-clinic-second-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 infectious 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The nurse explained whether the illness is infectious.",
+      "lineTranslation": "护士解释了这种疾病是否有传染性。",
+      "requiresWordIds": ["word-infectious", "word-inflammation"],
+      "options": [
+        {
+          "id": "unit-scenario-clinic-second-recognize-4-target",
+          "english": "infectious",
+          "translation": "有传染性的",
+          "wordIds": ["word-infectious"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-clinic-second-recognize-4-other",
+          "english": "inflammation",
+          "translation": "炎症",
+          "wordIds": ["word-inflammation"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-clinic-second-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会询问疫苗信息。",
+      "requiresWordIds": ["word-vaccine", "word-i"],
+      "tokens": ["I", "will", "ask", "about", "the", "vaccine."],
+      "options": [
+        {
+          "id": "unit-scenario-clinic-second-order-plan",
+          "english": "I will ask about the vaccine.",
+          "translation": "我会询问疫苗信息。",
+          "wordIds": ["word-vaccine", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask about the vaccine.",
+            "I am going to ask about the vaccine.",
+            "I plan to ask about the vaccine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-clinic-second-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-vaccine",
+        "word-eyesight",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-clinic-second-choose-choice1-a",
+          "english": "I will ask about the vaccine.",
+          "translation": "我会询问疫苗信息。",
+          "wordIds": ["word-vaccine", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask about the vaccine.",
+            "I am going to ask about the vaccine.",
+            "I plan to ask about the vaccine."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-clinic-second-choose-choice1-b",
+          "english": "I will have my eyesight checked.",
+          "translation": "我会检查视力。",
+          "wordIds": ["word-eyesight", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will have my eyesight checked.",
+            "I am going to have my eyesight checked.",
+            "I plan to have my eyesight checked."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-clinic-second-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-vaccine",
+        "word-eyesight",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-clinic-second-express-choice1-a",
+              "english": "I will ask about the vaccine.",
+              "translation": "我会询问疫苗信息。",
+              "wordIds": ["word-vaccine", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask about the vaccine.",
+                "I am going to ask about the vaccine.",
+                "I plan to ask about the vaccine."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-clinic-second-express-choice1-b",
+              "english": "I will have my eyesight checked.",
+              "translation": "我会检查视力。",
+              "wordIds": ["word-eyesight", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will have my eyesight checked.",
+                "I am going to have my eyesight checked.",
+                "I plan to have my eyesight checked."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-clinic-second-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-clinic-second-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 301,
+    "theme": "health",
+    "summary": "2500词进阶场景 · 问诊与健康情况描述",
+    "minutes": 10
+  }
+}

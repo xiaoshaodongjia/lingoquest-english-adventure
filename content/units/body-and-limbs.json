@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-body-and-limbs",
+  "type": "teaching",
+  "title": "看身体示意图，找四肢、关节与内脏标签",
+  "description": "用虚构身体图认出手臂、手、手指、腿、脚、膝盖、背、肩膀、胃和心脏。foot的复数feet只作复数形式理解；图中内脏标签用于语言辨认，不作健康判断。",
+  "contextDefaults": { "limbs": null },
+  "words": [
+    {
+      "id": "word-arm",
+      "english": "arm",
+      "translation": "手臂",
+      "example": "The hand is at the end of the arm. Please show me the arm and hand. Could you show me the arm and hand, please? I'd like you to show me the arm and hand.",
+      "exampleTranslation": "手在手臂末端。 请指给我看手臂和手。 请指给我看手臂和手。 请指给我看手臂和手。"
+    },
+    {
+      "id": "word-hand",
+      "english": "hand",
+      "translation": "手",
+      "example": "The hand is at the end of the arm.",
+      "exampleTranslation": "手在手臂末端。"
+    },
+    {
+      "id": "word-finger",
+      "english": "finger",
+      "translation": "手指",
+      "example": "This picture shows a finger and a leg.",
+      "exampleTranslation": "这张图显示一根手指和一条腿。"
+    },
+    {
+      "id": "word-leg",
+      "english": "leg",
+      "translation": "腿",
+      "example": "This picture shows a finger and a leg. Please show me the leg and foot. Could you show me the leg and foot, please? I'd like you to show me the leg and foot.",
+      "exampleTranslation": "这张图显示一根手指和一条腿。 请指给我看腿和脚。 请指给我看腿和脚。 请指给我看腿和脚。"
+    },
+    {
+      "id": "word-foot",
+      "english": "foot",
+      "translation": "脚",
+      "example": "This picture shows a foot and a knee. The plural of foot is feet.",
+      "exampleTranslation": "这张图显示一只脚和一个膝盖。 foot表示一只脚，feet是它的复数形式。"
+    },
+    {
+      "id": "word-knee",
+      "english": "knee",
+      "translation": "膝盖",
+      "example": "This picture shows a foot and a knee.",
+      "exampleTranslation": "这张图显示一只脚和一个膝盖。"
+    },
+    {
+      "id": "word-back",
+      "english": "back",
+      "translation": "背；背部",
+      "example": "This picture shows the back and a shoulder.",
+      "exampleTranslation": "这张图显示背部和一侧肩膀。"
+    },
+    {
+      "id": "word-shoulder",
+      "english": "shoulder",
+      "translation": "肩膀",
+      "example": "This picture shows the back and a shoulder.",
+      "exampleTranslation": "这张图显示背部和一侧肩膀。"
+    },
+    {
+      "id": "word-stomach",
+      "english": "stomach",
+      "translation": "胃；腹部",
+      "example": "The diagram shows the stomach and the heart.",
+      "exampleTranslation": "这张示意图显示胃和心脏。"
+    },
+    {
+      "id": "word-heart",
+      "english": "heart",
+      "translation": "心脏",
+      "example": "The diagram shows the stomach and the heart.",
+      "exampleTranslation": "这张示意图显示胃和心脏。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please show me the arm and hand.",
+      "exampleTranslation": "请指给我看手臂和手。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-body-and-limbs-first",
+      "title": "手臂、手指与腿脚",
+      "wordIds": ["word-arm", "word-hand", "word-finger", "word-leg", "word-foot"]
+    },
+    {
+      "id": "group-body-and-limbs-second",
+      "title": "膝背肩与内脏标签",
+      "wordIds": ["word-knee", "word-back", "word-shoulder", "word-stomach", "word-heart"]
+    },
+    {
+      "id": "group-body-and-limbs-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "limbs",
+      "title": "本次请求查看的四肢部位",
+      "values": { "arm-hand": "手臂与手", "leg-foot": "腿与脚" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-body-and-limbs-teach-1",
+      "kind": "teach",
+      "title": "手臂、手指与腿脚",
+      "prompt": "虚构身体示意图有A手臂与手，B手指与腿，C一只脚与膝盖，D背与肩膀，E胃和心脏位置示意。只认图卡名称，不由图示推断症状。foot是一只脚，feet是多只脚的复数形式。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-body-and-limbs-first"
+    },
+    {
+      "id": "unit-body-and-limbs-teach-2",
+      "kind": "teach",
+      "title": "膝背肩与内脏标签",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-body-and-limbs-second"
+    },
+    {
+      "id": "unit-body-and-limbs-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-body-and-limbs-support"
+    },
+    {
+      "id": "unit-body-and-limbs-recognize-1",
+      "kind": "recognize",
+      "title": "分清手臂与手",
+      "prompt": "A图分别标手臂和末端的手。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-arm", "word-hand", "word-finger", "word-leg"],
+      "speaker": "模拟图卡讲解员 Jo",
+      "line": "The hand is at the end of the arm.",
+      "lineTranslation": "手在手臂末端。",
+      "options": [
+        {
+          "id": "unit-body-and-limbs-recognize-1-yes",
+          "english": "The hand is at the end of the arm.",
+          "translation": "手在手臂末端。",
+          "wordIds": ["word-arm", "word-hand"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-body-and-limbs-recognize-1-other",
+          "english": "This picture shows a finger and a leg.",
+          "translation": "这张图显示一根手指和一条腿。",
+          "wordIds": ["word-finger", "word-leg"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-body-and-limbs-recognize-2",
+      "kind": "recognize",
+      "title": "认出手指与腿",
+      "prompt": "B图标一根手指与一条腿。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-finger", "word-leg", "word-foot", "word-knee"],
+      "speaker": "模拟图卡讲解员 Jo",
+      "line": "This picture shows a finger and a leg.",
+      "lineTranslation": "这张图显示一根手指和一条腿。",
+      "options": [
+        {
+          "id": "unit-body-and-limbs-recognize-2-yes",
+          "english": "This picture shows a finger and a leg.",
+          "translation": "这张图显示一根手指和一条腿。",
+          "wordIds": ["word-finger", "word-leg"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-body-and-limbs-recognize-2-other",
+          "english": "This picture shows a foot and a knee.",
+          "translation": "这张图显示一只脚和一个膝盖。",
+          "wordIds": ["word-foot", "word-knee"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-body-and-limbs-recognize-3",
+      "kind": "recognize",
+      "title": "认出脚与膝盖",
+      "prompt": "C图标一只脚和一个膝盖。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-foot", "word-knee", "word-back", "word-shoulder"],
+      "speaker": "模拟图卡讲解员 Jo",
+      "line": "This picture shows a foot and a knee.",
+      "lineTranslation": "这张图显示一只脚和一个膝盖。",
+      "options": [
+        {
+          "id": "unit-body-and-limbs-recognize-3-yes",
+          "english": "This picture shows a foot and a knee.",
+          "translation": "这张图显示一只脚和一个膝盖。",
+          "wordIds": ["word-foot", "word-knee"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-body-and-limbs-recognize-3-other",
+          "english": "This picture shows the back and a shoulder.",
+          "translation": "这张图显示背部和一侧肩膀。",
+          "wordIds": ["word-back", "word-shoulder"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-body-and-limbs-recognize-4",
+      "kind": "recognize",
+      "title": "认出背与肩",
+      "prompt": "D图从背面标背部和一侧肩膀。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-back", "word-shoulder", "word-stomach", "word-heart"],
+      "speaker": "模拟图卡讲解员 Jo",
+      "line": "This picture shows the back and a shoulder.",
+      "lineTranslation": "这张图显示背部和一侧肩膀。",
+      "options": [
+        {
+          "id": "unit-body-and-limbs-recognize-4-yes",
+          "english": "This picture shows the back and a shoulder.",
+          "translation": "这张图显示背部和一侧肩膀。",
+          "wordIds": ["word-back", "word-shoulder"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-body-and-limbs-recognize-4-other",
+          "english": "The diagram shows the stomach and the heart.",
+          "translation": "这张示意图显示胃和心脏。",
+          "wordIds": ["word-stomach", "word-heart"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-body-and-limbs-recognize-5",
+      "kind": "recognize",
+      "title": "读两个内脏标签",
+      "prompt": "E图只用于识别胃和心脏的英文标签。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-stomach", "word-heart", "word-arm", "word-hand"],
+      "speaker": "模拟图卡讲解员 Jo",
+      "line": "The diagram shows the stomach and the heart.",
+      "lineTranslation": "这张示意图显示胃和心脏。",
+      "options": [
+        {
+          "id": "unit-body-and-limbs-recognize-5-yes",
+          "english": "The diagram shows the stomach and the heart.",
+          "translation": "这张示意图显示胃和心脏。",
+          "wordIds": ["word-stomach", "word-heart"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-body-and-limbs-recognize-5-other",
+          "english": "The hand is at the end of the arm.",
+          "translation": "手在手臂末端。",
+          "wordIds": ["word-arm", "word-hand"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-body-and-limbs-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“手在手臂末端。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-arm", "word-hand"],
+      "tokens": ["The", "hand", "is", "at", "the", "end", "of", "the", "arm."],
+      "options": [
+        {
+          "id": "unit-body-and-limbs-order-answer",
+          "english": "The hand is at the end of the arm.",
+          "translation": "手在手臂末端。",
+          "wordIds": ["word-arm", "word-hand"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["The hand is at the end of the arm."]
+        }
+      ]
+    },
+    {
+      "id": "unit-body-and-limbs-choice",
+      "kind": "choice",
+      "title": "本次请求查看的四肢部位",
+      "prompt": "图卡讲解员可放大手臂与手，或腿与脚。选择一组在图上查看。",
+      "requiresWordIds": ["word-arm", "word-hand", "word-please", "word-leg", "word-foot"],
+      "options": [
+        {
+          "id": "unit-body-and-limbs-choose-arm-hand",
+          "english": "Please show me the arm and hand.",
+          "translation": "请指给我看手臂和手。",
+          "wordIds": ["word-arm", "word-hand", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了手臂与手。接下来用这一项做完整表达。",
+          "effects": { "limbs": "arm-hand" }
+        },
+        {
+          "id": "unit-body-and-limbs-choose-leg-foot",
+          "english": "Please show me the leg and foot.",
+          "translation": "请指给我看腿和脚。",
+          "wordIds": ["word-leg", "word-foot", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了腿与脚。接下来用这一项做完整表达。",
+          "effects": { "limbs": "leg-foot" }
+        }
+      ]
+    },
+    {
+      "id": "unit-body-and-limbs-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "沿用刚选的图上部位提出查看请求，没有任何就诊或治疗事实。",
+      "requiresWordIds": ["word-arm", "word-hand", "word-please", "word-leg", "word-foot"],
+      "speaker": "模拟图卡讲解员 Jo",
+      "line": "Which parts of the diagram would you like to see?",
+      "lineTranslation": "你想看示意图中的哪些部位？",
+      "cases": [
+        {
+          "when": { "limbs": "arm-hand" },
+          "prompt": "沿用刚选的图上部位提出查看请求，没有任何就诊或治疗事实。",
+          "options": [
+            {
+              "id": "unit-body-and-limbs-express-arm-hand",
+              "english": "Please show me the arm and hand.",
+              "translation": "请指给我看手臂和手。",
+              "wordIds": ["word-arm", "word-hand", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求查看图中的手臂与手，没有报告身体不适。",
+              "accepted": [
+                "Please show me the arm and hand.",
+                "Could you show me the arm and hand, please?",
+                "I'd like you to show me the arm and hand."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "limbs": "leg-foot" },
+          "prompt": "沿用刚选的图上部位提出查看请求，没有任何就诊或治疗事实。",
+          "options": [
+            {
+              "id": "unit-body-and-limbs-express-leg-foot",
+              "english": "Please show me the leg and foot.",
+              "translation": "请指给我看腿和脚。",
+              "wordIds": ["word-leg", "word-foot", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求查看图中的腿与脚，没有报告身体不适。",
+              "accepted": [
+                "Please show me the leg and foot.",
+                "Could you show me the leg and foot, please?",
+                "I'd like you to show me the leg and foot."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which parts of the diagram would you like to see?",
+        "replyTranslation": "你想看示意图中的哪些部位？"
+      }
+    },
+    {
+      "id": "unit-body-and-limbs-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "limbs": "arm-hand" },
+          "prompt": "你请求查看图中的手臂与手，没有报告身体不适。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-body-and-limbs-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-body-and-limbs-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "limbs": "leg-foot" },
+          "prompt": "你请求查看图中的腿与脚，没有报告身体不适。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-body-and-limbs-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-body-and-limbs-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构身体图认出手臂、手、手指、腿、脚、膝盖、背、肩膀、胃和心脏。foot的复数feet只作复数形式理解；图中内脏标签用于语言辨认，不作健康判断。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 89,
+    "theme": "health"
+  }
+}

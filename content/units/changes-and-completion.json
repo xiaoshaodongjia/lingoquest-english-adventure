@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-changes-and-completion",
+  "type": "teaching",
+  "title": "读变化卡，说明表格状态与下一步计划",
+  "description": "在虚构服务点分辨已经发生的变化、完成或待完成的表格，并选择继续已开始的步行或调整包带；请求帮助不等于完成表格。",
+  "contextDefaults": { "form-state": null, "next-action": null },
+  "words": [
+    {
+      "id": "word-happen",
+      "english": "happen",
+      "translation": "发生",
+      "example": "A delay happened.",
+      "exampleTranslation": "发生了一次延误。"
+    },
+    {
+      "id": "word-become",
+      "english": "become",
+      "translation": "变成；变得",
+      "example": "The room became quiet.",
+      "exampleTranslation": "房间变安静了。"
+    },
+    {
+      "id": "word-seem",
+      "english": "seem",
+      "translation": "似乎；看起来",
+      "example": "The plan seems simple.",
+      "exampleTranslation": "这个计划看起来简单。"
+    },
+    {
+      "id": "word-appear",
+      "english": "appear",
+      "translation": "出现",
+      "example": "The map appeared on the screen.",
+      "exampleTranslation": "地图出现在屏幕上了。"
+    },
+    {
+      "id": "word-disappear",
+      "english": "disappear",
+      "translation": "消失",
+      "example": "Then the map disappeared.",
+      "exampleTranslation": "随后地图消失了。"
+    },
+    {
+      "id": "word-remain",
+      "english": "remain",
+      "translation": "保持；仍然是",
+      "example": "The door remains closed.",
+      "exampleTranslation": "门仍然关着。"
+    },
+    {
+      "id": "word-continue",
+      "english": "continue",
+      "translation": "继续",
+      "example": "I will continue the walk. I am going to continue the walk. I plan to continue the walk.",
+      "exampleTranslation": "我会继续这段步行。 我打算继续步行。 我计划继续步行。"
+    },
+    {
+      "id": "word-complete",
+      "english": "complete",
+      "translation": "完成；做完",
+      "example": "I have completed the form. I've completed the form. I have finished the form. Could you help me complete the form, please? Please help me complete the form. I'd like you to help me complete the form, please.",
+      "exampleTranslation": "我已经填完表格。 我已经填完表格。 我已经填完表格。 可以帮我填完表格吗？ 请帮我填完表格。 我想请你帮我填完表格。"
+    },
+    {
+      "id": "word-adjust",
+      "english": "adjust",
+      "translation": "调整",
+      "example": "I will adjust the bag strap. I am going to adjust the bag strap. I plan to adjust the bag strap.",
+      "exampleTranslation": "我会调整包带。 我打算调整包带。 我计划调整包带。"
+    },
+    {
+      "id": "word-improve",
+      "english": "improve",
+      "translation": "改进；改善",
+      "example": "I will improve the plan by adding the time.",
+      "exampleTranslation": "我会加上时间来改进计划。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will continue the walk. I have completed the form.",
+      "exampleTranslation": "我会继续步行。我已经填完表格。"
+    },
+    {
+      "id": "word-delay",
+      "english": "delay",
+      "translation": "延误",
+      "example": "A delay happened. The room became quiet.",
+      "exampleTranslation": "发生延误，房间变安静了。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "A delay happened. The room became quiet.",
+      "exampleTranslation": "发生延误，房间变安静了。"
+    },
+    {
+      "id": "word-quiet",
+      "english": "quiet",
+      "translation": "安静的",
+      "example": "A delay happened. The room became quiet.",
+      "exampleTranslation": "发生延误，房间变安静了。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "The plan seems simple. The door remains closed.",
+      "exampleTranslation": "计划看起来简单，门仍关闭。"
+    },
+    {
+      "id": "word-simple",
+      "english": "simple",
+      "translation": "简单的；简明的",
+      "example": "The plan seems simple. The door remains closed.",
+      "exampleTranslation": "计划看起来简单，门仍关闭。"
+    },
+    {
+      "id": "word-door",
+      "english": "door",
+      "translation": "门",
+      "example": "The plan seems simple. The door remains closed.",
+      "exampleTranslation": "计划看起来简单，门仍关闭。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map appeared on the screen. Then it disappeared.",
+      "exampleTranslation": "地图在屏幕上出现，随后它消失了。"
+    },
+    {
+      "id": "word-screen",
+      "english": "screen",
+      "translation": "屏幕",
+      "example": "The map appeared on the screen. Then it disappeared.",
+      "exampleTranslation": "地图在屏幕上出现，随后它消失了。"
+    },
+    {
+      "id": "word-then",
+      "english": "then",
+      "translation": "那时；然后",
+      "example": "The map appeared on the screen. Then it disappeared.",
+      "exampleTranslation": "地图在屏幕上出现，随后它消失了。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I will continue the walk. I have completed the form.",
+      "exampleTranslation": "我会继续步行。我已经填完表格。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "I will continue the walk. I have completed the form.",
+      "exampleTranslation": "我会继续步行。我已经填完表格。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could you help me complete the form, please?",
+      "exampleTranslation": "可以帮我填完表格吗？"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "I will adjust the bag strap. I will improve the plan by adding the time.",
+      "exampleTranslation": "我会调整包带，并加上时间来改进计划。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "I will adjust the bag strap. I will improve the plan by adding the time.",
+      "exampleTranslation": "我会调整包带，并加上时间来改进计划。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "changes-and-completion-group-set-1",
+      "title": "读服务点的五张独立记录卡",
+      "wordIds": [
+        "word-happen",
+        "word-become",
+        "word-seem",
+        "word-appear",
+        "word-disappear",
+        "word-remain",
+        "word-continue",
+        "word-complete",
+        "word-adjust"
+      ]
+    },
+    {
+      "id": "changes-and-completion-group-set-2",
+      "title": "分开已完成事实与帮助请求",
+      "wordIds": [
+        "word-improve",
+        "word-i",
+        "word-delay",
+        "word-room",
+        "word-quiet",
+        "word-plan",
+        "word-simple",
+        "word-door",
+        "word-map"
+      ]
+    },
+    {
+      "id": "changes-and-completion-group-set-3",
+      "title": "读下一步计划的完整说法",
+      "wordIds": ["word-screen", "word-then", "word-walk", "word-form", "word-help", "word-bag", "word-time"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "form-state",
+      "title": "选表格角色卡",
+      "values": { "done": "甲：表格已填完", "help": "乙：请求帮忙填完表格" }
+    },
+    {
+      "key": "next-action",
+      "title": "选暂停后的下一步计划",
+      "values": { "walk": "计划继续步行", "strap": "计划调整包带" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-changes-and-completion-teach-set-1",
+      "kind": "teach",
+      "title": "读服务点的五张独立记录卡",
+      "prompt": "延误已发生，房间随后变安静；计划看起来简单，门仍关闭；屏幕地图先出现后消失。每个变化由独立卡明确写出，不凭感受推断。",
+      "requiresWordIds": [],
+      "groupId": "changes-and-completion-group-set-1"
+    },
+    {
+      "id": "unit-changes-and-completion-teach-set-2",
+      "kind": "teach",
+      "title": "分开已完成事实与帮助请求",
+      "prompt": "表格角色卡有两种：甲已填完；乙尚未填完，需要请求帮助。选择乙只会提出帮助请求，没有填完或工作人员代填的答复。",
+      "requiresWordIds": [],
+      "groupId": "changes-and-completion-group-set-2"
+    },
+    {
+      "id": "unit-changes-and-completion-teach-set-3",
+      "kind": "teach",
+      "title": "读下一步计划的完整说法",
+      "prompt": "步行已经开始，现在暂停。可计划继续步行或调整包带；另一个示范计划尚缺时间，准备加上给定时间来改进它。下一步尚未执行。",
+      "requiresWordIds": [],
+      "groupId": "changes-and-completion-group-set-3"
+    },
+    {
+      "id": "unit-changes-and-completion-recognize-change",
+      "kind": "recognize",
+      "title": "读已发生的延误与房间变化",
+      "prompt": "记录卡明确写：延误发生，房间变安静。",
+      "requiresWordIds": ["word-happen", "word-become", "word-delay", "word-room", "word-quiet"],
+      "speaker": "情境卡",
+      "line": "A delay happened. The room became quiet.",
+      "lineTranslation": "发生延误，房间变安静了。",
+      "options": [
+        {
+          "id": "changes-and-completion-recognize-change-right",
+          "english": "A delay happened. The room became quiet.",
+          "translation": "发生延误，房间变安静了。",
+          "wordIds": ["word-happen", "word-become", "word-delay", "word-room", "word-quiet"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "changes-and-completion-recognize-change-other",
+          "english": "A delay happened. The room became loud.",
+          "translation": "发生延误，房间变吵了。",
+          "wordIds": ["word-happen", "word-become", "word-delay", "word-room"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-recognize-state",
+      "kind": "recognize",
+      "title": "区分看起来简单与仍然关闭",
+      "prompt": "独立卡写计划看起来简单，门仍关着。",
+      "requiresWordIds": ["word-seem", "word-remain", "word-plan", "word-simple", "word-door"],
+      "speaker": "情境卡",
+      "line": "The plan seems simple. The door remains closed.",
+      "lineTranslation": "计划看起来简单，门仍关闭。",
+      "options": [
+        {
+          "id": "changes-and-completion-recognize-state-right",
+          "english": "The plan seems simple. The door remains closed.",
+          "translation": "计划看起来简单，门仍关闭。",
+          "wordIds": ["word-seem", "word-remain", "word-plan", "word-simple", "word-door"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "changes-and-completion-recognize-state-other",
+          "english": "The plan seems difficult. The door remains open.",
+          "translation": "计划看起来困难，门仍开着。",
+          "wordIds": ["word-seem", "word-remain", "word-plan", "word-door"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-recognize-screen",
+      "kind": "recognize",
+      "title": "保留屏幕变化的先后",
+      "prompt": "录像文字记录先出现地图，随后消失。",
+      "requiresWordIds": ["word-appear", "word-disappear", "word-map", "word-screen", "word-then"],
+      "speaker": "情境卡",
+      "line": "The map appeared on the screen. Then it disappeared.",
+      "lineTranslation": "地图在屏幕上出现，随后它消失了。",
+      "options": [
+        {
+          "id": "changes-and-completion-recognize-screen-right",
+          "english": "The map appeared on the screen. Then it disappeared.",
+          "translation": "地图在屏幕上出现，随后它消失了。",
+          "wordIds": ["word-appear", "word-disappear", "word-map", "word-screen", "word-then"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "changes-and-completion-recognize-screen-other",
+          "english": "The map disappeared from the screen. Then it appeared.",
+          "translation": "地图先从屏幕消失，随后出现。",
+          "wordIds": ["word-disappear", "word-appear", "word-map", "word-screen", "word-then"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-recognize-form",
+      "kind": "recognize",
+      "title": "读甲角色卡，保留完成事实",
+      "prompt": "甲卡已填完表格，暂停后准备继续原来的步行。",
+      "requiresWordIds": ["word-i", "word-continue", "word-walk", "word-complete", "word-form"],
+      "speaker": "虚拟甲角色",
+      "line": "I will continue the walk. I have completed the form.",
+      "lineTranslation": "我会继续步行。我已经填完表格。",
+      "options": [
+        {
+          "id": "changes-and-completion-recognize-form-right",
+          "english": "I will continue the walk. I have completed the form.",
+          "translation": "我会继续步行。我已经填完表格。",
+          "wordIds": ["word-i", "word-continue", "word-walk", "word-complete", "word-form"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "changes-and-completion-recognize-form-other",
+          "english": "I have completed the walk. I will continue the form.",
+          "translation": "我已经走完了。我会继续填表。",
+          "wordIds": ["word-i", "word-complete", "word-walk", "word-continue", "word-form"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-recognize-plan",
+      "kind": "recognize",
+      "title": "读包带调整和加时间计划",
+      "prompt": "示范卡准备调整包带，并加上时间来改进计划；两项均待执行。",
+      "requiresWordIds": ["word-i", "word-adjust", "word-bag", "word-improve", "word-plan", "word-time"],
+      "speaker": "虚拟计划者",
+      "line": "I will adjust the bag strap. I will improve the plan by adding the time.",
+      "lineTranslation": "我会调整包带，并加上时间来改进计划。",
+      "options": [
+        {
+          "id": "changes-and-completion-recognize-plan-right",
+          "english": "I will adjust the bag strap. I will improve the plan by adding the time.",
+          "translation": "我会调整包带，并加上时间来改进计划。",
+          "wordIds": ["word-i", "word-adjust", "word-bag", "word-improve", "word-plan", "word-time"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "changes-and-completion-recognize-plan-other",
+          "english": "I adjusted the bag strap. I improved the plan by adding the time.",
+          "translation": "我调整好了包带，也加时间改好了计划。",
+          "wordIds": ["word-i", "word-adjust", "word-bag", "word-improve", "word-plan", "word-time"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-order-continue",
+      "kind": "order",
+      "title": "拼出继续步行的计划",
+      "prompt": "步行已开始并暂停，这句只说下一步。",
+      "requiresWordIds": ["word-i", "word-continue", "word-walk"],
+      "speaker": "你",
+      "tokens": ["I", "will", "continue", "the", "walk."],
+      "options": [
+        {
+          "id": "changes-and-completion-order-continue-right",
+          "english": "I will continue the walk.",
+          "translation": "我会继续步行。",
+          "wordIds": ["word-i", "word-continue", "word-walk"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-choose-form",
+      "kind": "choice",
+      "title": "选表格角色卡",
+      "prompt": "甲已填完，乙未填完需要帮助；选定后保留各自状态。",
+      "requiresWordIds": ["word-i", "word-complete", "word-form", "word-help"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "changes-and-completion-choose-form-done",
+          "english": "I have completed the form.",
+          "translation": "我已经填完表格。",
+          "wordIds": ["word-i", "word-complete", "word-form"],
+          "acceptable": true,
+          "feedback": "你选择了甲：表格已填完，后面会沿用这个选择。",
+          "effects": { "form-state": "done" }
+        },
+        {
+          "id": "changes-and-completion-choose-form-help",
+          "english": "Could you help me complete the form, please?",
+          "translation": "可以帮我填完表格吗？",
+          "wordIds": ["word-i", "word-help", "word-complete", "word-form"],
+          "acceptable": true,
+          "feedback": "你选择了乙：请求帮忙填完表格，后面会沿用这个选择。",
+          "effects": { "form-state": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-express-form",
+      "kind": "express",
+      "title": "按角色卡报告或请求帮助",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-complete", "word-form", "word-help"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "form-state": "done" },
+          "options": [
+            {
+              "id": "changes-and-completion-form-done",
+              "english": "I have completed the form.",
+              "translation": "我已经填完表格。",
+              "wordIds": ["word-i", "word-complete", "word-form"],
+              "acceptable": true,
+              "feedback": "你报告了角色卡明确给出的完成事实。",
+              "accepted": [
+                "I have completed the form.",
+                "I've completed the form.",
+                "I have finished the form."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help" },
+          "options": [
+            {
+              "id": "changes-and-completion-form-help",
+              "english": "Could you help me complete the form, please?",
+              "translation": "可以帮我填完表格吗？",
+              "wordIds": ["word-i", "word-help", "word-complete", "word-form"],
+              "acceptable": true,
+              "feedback": "你提出帮助请求；表格尚未写成已完成。",
+              "accepted": [
+                "Could you help me complete the form, please?",
+                "Please help me complete the form.",
+                "I'd like you to help me complete the form, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-choose-next",
+      "kind": "choice",
+      "title": "选暂停后的下一步计划",
+      "prompt": "继续原来步行或调整包带都合理；本页仅选计划。",
+      "requiresWordIds": ["word-i", "word-continue", "word-walk", "word-adjust", "word-bag"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "changes-and-completion-choose-next-walk",
+          "english": "I will continue the walk.",
+          "translation": "我会继续步行。",
+          "wordIds": ["word-i", "word-continue", "word-walk"],
+          "acceptable": true,
+          "feedback": "你选择了计划继续步行，后面会沿用这个选择。",
+          "effects": { "next-action": "walk" }
+        },
+        {
+          "id": "changes-and-completion-choose-next-strap",
+          "english": "I will adjust the bag strap.",
+          "translation": "我会调整包带。",
+          "wordIds": ["word-i", "word-adjust", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了计划调整包带，后面会沿用这个选择。",
+          "effects": { "next-action": "strap" }
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-express-next",
+      "kind": "express",
+      "title": "把下一步保留为计划",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-continue", "word-walk", "word-adjust", "word-bag"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "next-action": "walk" },
+          "options": [
+            {
+              "id": "changes-and-completion-next-walk",
+              "english": "I will continue the walk.",
+              "translation": "我会继续步行。",
+              "wordIds": ["word-i", "word-continue", "word-walk"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will continue the walk.",
+                "I am going to continue the walk.",
+                "I plan to continue the walk."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "next-action": "strap" },
+          "options": [
+            {
+              "id": "changes-and-completion-next-strap",
+              "english": "I will adjust the bag strap.",
+              "translation": "我会调整包带。",
+              "wordIds": ["word-i", "word-adjust", "word-bag"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will adjust the bag strap.",
+                "I am going to adjust the bag strap.",
+                "I plan to adjust the bag strap."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-changes-and-completion-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "form-state": "done", "next-action": "walk" },
+          "prompt": "这次你报告甲表格已填完，并计划继续已开始的步行。下一步尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "changes-and-completion-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "changes-and-completion-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "done", "next-action": "strap" },
+          "prompt": "这次你报告甲表格已填完，并计划调整包带。下一步尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "changes-and-completion-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "changes-and-completion-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "next-action": "walk" },
+          "prompt": "这次你按乙卡请求帮助填表，表格尚未完成，并计划继续已开始的步行。下一步尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "changes-and-completion-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "changes-and-completion-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "next-action": "strap" },
+          "prompt": "这次你按乙卡请求帮助填表，表格尚未完成，并计划调整包带。下一步尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "changes-and-completion-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "changes-and-completion-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构服务点分辨已经发生的变化、完成或待完成的表格，并选择继续已开始的步行或调整包带；请求帮助不等于完成表格。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 112,
+    "theme": "communication"
+  }
+}

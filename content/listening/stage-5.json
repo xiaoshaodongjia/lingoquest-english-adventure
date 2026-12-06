@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 5,
+  "tracks": [
+    {
+      "id": "listening-services",
+      "title": "安排社区照护探访",
+      "groupTitle": "社区服务与家庭照护",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-services-day",
+      "lines": [
+        {
+          "speaker": "家属",
+          "english": "My father needs help with shopping. Is a home visit available?",
+          "translation": "我父亲需要有人帮忙购物。能安排上门探访吗？"
+        },
+        {
+          "speaker": "服务人员",
+          "english": "Yes. A care worker can visit on Tuesday afternoon.",
+          "translation": "可以。照护人员周二下午可以上门。"
+        },
+        {
+          "speaker": "家属",
+          "english": "Will the worker prepare meals as well?",
+          "translation": "照护人员也会准备饭菜吗？"
+        },
+        {
+          "speaker": "服务人员",
+          "english": "This visit is for shopping only. We can discuss meal support separately.",
+          "translation": "这次探访只处理购物。餐食支持可以另行商量。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-services-q1",
+          "question": "这次上门主要提供什么帮助？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "修理暖气"
+            },
+            {
+              "id": "option-2",
+              "label": "购物"
+            },
+            {
+              "id": "option-3",
+              "label": "教授英语"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：这次探访只处理购物。餐食支持可以另行商量。"
+        },
+        {
+          "id": "listening-services-q2",
+          "question": "什么时候上门？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周五上午"
+            },
+            {
+              "id": "option-2",
+              "label": "今晚八点"
+            },
+            {
+              "id": "option-3",
+              "label": "周二下午"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以。照护人员周二下午可以上门。"
+        },
+        {
+          "id": "listening-services-q3",
+          "question": "餐食支持如何安排？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "另行商量"
+            },
+            {
+              "id": "option-2",
+              "label": "这次已经全部包含"
+            },
+            {
+              "id": "option-3",
+              "label": "永远无法申请"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：这次探访只处理购物。餐食支持可以另行商量。"
+        }
+      ]
+    },
+    {
+      "id": "listening-social",
+      "title": "礼貌调整朋友邀约",
+      "groupTitle": "人际关系与礼貌表达",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-social-day",
+      "lines": [
+        {
+          "speaker": "朋友甲",
+          "english": "Would you like to have dinner with us on Friday?",
+          "translation": "周五你愿意和我们一起吃晚饭吗？"
+        },
+        {
+          "speaker": "朋友乙",
+          "english": "I would love to, but I am working late that evening.",
+          "translation": "我很想去，但那晚要工作到很晚。"
+        },
+        {
+          "speaker": "朋友甲",
+          "english": "How about lunch on Sunday instead?",
+          "translation": "改成周日午餐怎么样？"
+        },
+        {
+          "speaker": "朋友乙",
+          "english": "That works for me. Let us meet outside the cafe at twelve.",
+          "translation": "我可以。我们十二点在咖啡馆外见。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-social-q1",
+          "question": "为什么不能参加周五晚餐？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "不喜欢朋友"
+            },
+            {
+              "id": "option-2",
+              "label": "咖啡馆已经关门"
+            },
+            {
+              "id": "option-3",
+              "label": "那晚要工作到很晚"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：我很想去，但那晚要工作到很晚。"
+        },
+        {
+          "id": "listening-social-q2",
+          "question": "最后约在哪天？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周日"
+            },
+            {
+              "id": "option-2",
+              "label": "周六"
+            },
+            {
+              "id": "option-3",
+              "label": "周五"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 2,
+          "explanation": "第3句说明：改成周日午餐怎么样？"
+        },
+        {
+          "id": "listening-social-q3",
+          "question": "约定在哪里见？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "办公室内"
+            },
+            {
+              "id": "option-2",
+              "label": "咖啡馆外"
+            },
+            {
+              "id": "option-3",
+              "label": "机场大厅"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：我可以。我们十二点在咖啡馆外见。"
+        }
+      ]
+    },
+    {
+      "id": "listening-leisure",
+      "title": "预订音乐活动",
+      "groupTitle": "书影音与音乐活动",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-leisure-day",
+      "lines": [
+        {
+          "speaker": "听众",
+          "english": "Are there any tickets left for the concert on Saturday?",
+          "translation": "周六的音乐会还有票吗？"
+        },
+        {
+          "speaker": "售票员",
+          "english": "Yes, but only seats in the balcony are available.",
+          "translation": "有，不过只剩楼座的座位。"
+        },
+        {
+          "speaker": "听众",
+          "english": "What time does the performance start?",
+          "translation": "演出几点开始？"
+        },
+        {
+          "speaker": "售票员",
+          "english": "At half past seven. The doors open thirty minutes earlier.",
+          "translation": "七点半。提前三十分钟开放入场。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-leisure-q1",
+          "question": "还有哪个区域的座位？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "楼座"
+            },
+            {
+              "id": "option-2",
+              "label": "第一排"
+            },
+            {
+              "id": "option-3",
+              "label": "舞台上"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：有，不过只剩楼座的座位。"
+        },
+        {
+          "id": "listening-leisure-q2",
+          "question": "演出几点开始？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "七点"
+            },
+            {
+              "id": "option-2",
+              "label": "七点半"
+            },
+            {
+              "id": "option-3",
+              "label": "八点半"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：七点半。提前三十分钟开放入场。"
+        },
+        {
+          "id": "listening-leisure-q3",
+          "question": "什么时候开放入场？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "八点"
+            },
+            {
+              "id": "option-2",
+              "label": "六点"
+            },
+            {
+              "id": "option-3",
+              "label": "七点"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：七点半。提前三十分钟开放入场。"
+        }
+      ]
+    },
+    {
+      "id": "listening-communication",
+      "title": "确认团队交接",
+      "groupTitle": "清楚沟通与表达意见",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-communication-day",
+      "lines": [
+        {
+          "speaker": "同事",
+          "english": "Can we move the handover meeting to Friday morning?",
+          "translation": "我们能把交接会议改到周五上午吗？"
+        },
+        {
+          "speaker": "负责人",
+          "english": "Yes, at ten. Please send the updated checklist on Thursday.",
+          "translation": "可以，十点。请在周四发送更新后的检查清单。"
+        },
+        {
+          "speaker": "同事",
+          "english": "Who will explain the remaining tasks at the meeting?",
+          "translation": "谁会在会议上说明剩余任务？"
+        },
+        {
+          "speaker": "负责人",
+          "english": "Maya will explain them. I will send everyone the meeting link.",
+          "translation": "玛雅会说明。我会把会议链接发给大家。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listening-communication-q1",
+          "question": "会议改到什么时候？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周四晚上十点"
+            },
+            {
+              "id": "option-2",
+              "label": "周五上午十点"
+            },
+            {
+              "id": "option-3",
+              "label": "周一上午九点"
+            }
+          ],
+          "correctOptionId": "option-2",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以，十点。请在周四发送更新后的检查清单。"
+        },
+        {
+          "id": "listening-communication-q2",
+          "question": "检查清单何时发送？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "周五会后"
+            },
+            {
+              "id": "option-2",
+              "label": "下周二"
+            },
+            {
+              "id": "option-3",
+              "label": "周四"
+            }
+          ],
+          "correctOptionId": "option-3",
+          "evidenceLine": 1,
+          "explanation": "第2句说明：可以，十点。请在周四发送更新后的检查清单。"
+        },
+        {
+          "id": "listening-communication-q3",
+          "question": "谁说明剩余任务？",
+          "options": [
+            {
+              "id": "option-1",
+              "label": "玛雅"
+            },
+            {
+              "id": "option-2",
+              "label": "所有客户"
+            },
+            {
+              "id": "option-3",
+              "label": "前台接待员"
+            }
+          ],
+          "correctOptionId": "option-1",
+          "evidenceLine": 3,
+          "explanation": "第4句说明：玛雅会说明。我会把会议链接发给大家。"
+        }
+      ]
+    }
+  ]
+}

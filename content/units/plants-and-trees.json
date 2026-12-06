@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-plants-and-trees",
+  "type": "teaching",
+  "title": "认植物、叶子和种子，再问它在哪里",
+  "description": "在虚构植物观察卡上认识树、花、叶子、根、枝、种子、木材和土壤，再选择树或花并询问图上的位置。",
+  "contextDefaults": { "plant": null },
+  "words": [
+    {
+      "id": "word-tree",
+      "english": "tree",
+      "translation": "树",
+      "example": "A tree is a plant. I want to find the tree. Where is the tree? Where can I find the tree? Could you tell me where the tree is? Can you tell me where the tree is?",
+      "exampleTranslation": "树是一种植物。 我想找到图上的树。 树在哪里？ 树在哪里？ 树在哪里？ 树在哪里？"
+    },
+    {
+      "id": "word-plant",
+      "english": "plant",
+      "translation": "植物",
+      "example": "A tree is a plant.",
+      "exampleTranslation": "树是一种植物。"
+    },
+    {
+      "id": "word-flower",
+      "english": "flower",
+      "translation": "花；花朵",
+      "example": "The flower is near the leaf. I want to find the flower. Where is the flower? Where can I find the flower? Could you tell me where the flower is? Can you tell me where the flower is?",
+      "exampleTranslation": "花朵在叶子旁。 我想找到图上的花。 花在哪里？ 花在哪里？ 花在哪里？ 花在哪里？"
+    },
+    {
+      "id": "word-leaf",
+      "english": "leaf",
+      "translation": "叶子",
+      "example": "The flower is near the leaf. The leaves are on the branch.",
+      "exampleTranslation": "花朵在叶子旁。 叶子长在树枝上。"
+    },
+    {
+      "id": "word-grass",
+      "english": "grass",
+      "translation": "草；草地",
+      "example": "The grass has roots.",
+      "exampleTranslation": "草有根。"
+    },
+    {
+      "id": "word-root",
+      "english": "root",
+      "translation": "根；植物的根",
+      "example": "The grass has roots.",
+      "exampleTranslation": "草有根。"
+    },
+    {
+      "id": "word-branch",
+      "english": "branch",
+      "translation": "树枝；枝干",
+      "example": "The branch is made of wood. The leaves are on the branch.",
+      "exampleTranslation": "这根树枝是木质的。 叶子长在树枝上。"
+    },
+    {
+      "id": "word-seed",
+      "english": "seed",
+      "translation": "种子",
+      "example": "The seed is in the soil.",
+      "exampleTranslation": "种子在土壤里。"
+    },
+    {
+      "id": "word-wood",
+      "english": "wood",
+      "translation": "木材；木头",
+      "example": "The branch is made of wood.",
+      "exampleTranslation": "这根树枝是木质的。"
+    },
+    {
+      "id": "word-soil",
+      "english": "soil",
+      "translation": "土壤",
+      "example": "The seed is in the soil.",
+      "exampleTranslation": "种子在土壤里。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The flower is near the leaf.",
+      "exampleTranslation": "花朵在叶子旁。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The grass has roots.",
+      "exampleTranslation": "草有根。"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The seed is in the soil.",
+      "exampleTranslation": "种子在土壤里。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The leaves are on the branch.",
+      "exampleTranslation": "叶子长在树枝上。"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to find the tree. I want to find the flower.",
+      "exampleTranslation": "我想找到图上的树。 我想找到图上的花。"
+    },
+    {
+      "id": "word-find",
+      "english": "find",
+      "translation": "找到",
+      "example": "I want to find the tree. I want to find the flower.",
+      "exampleTranslation": "我想找到图上的树。 我想找到图上的花。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is the tree? Where is the flower?",
+      "exampleTranslation": "树在哪里？ 花在哪里？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-plants-and-trees-1",
+      "title": "树、花、叶和草",
+      "wordIds": ["word-tree", "word-plant", "word-flower", "word-leaf", "word-grass", "word-root"]
+    },
+    {
+      "id": "group-plants-and-trees-2",
+      "title": "根、树枝、种子与材质",
+      "wordIds": ["word-branch", "word-seed", "word-wood", "word-soil", "word-near", "word-have"]
+    },
+    {
+      "id": "group-plants-and-trees-3",
+      "title": "土壤和完整位置询问",
+      "wordIds": ["word-in", "word-on", "word-want", "word-find", "word-where"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "plant",
+      "title": "本次询问的模拟植物",
+      "values": { "tree": "询问树的位置", "flower": "询问花的位置" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-plants-and-trees-teach-1",
+      "kind": "teach",
+      "title": "树、花、叶和草",
+      "prompt": "这些是虚构观察图。tree / plant 分别是树/植物；flower 是花朵，leaf 是一片叶子。",
+      "requiresWordIds": [],
+      "groupId": "group-plants-and-trees-1"
+    },
+    {
+      "id": "unit-plants-and-trees-teach-2",
+      "kind": "teach",
+      "title": "根、树枝、种子与材质",
+      "prompt": "roots / leaves 分别是 root / leaf 的复数；wood、soil 和 grass 在本课按物质或整体使用。",
+      "requiresWordIds": [],
+      "groupId": "group-plants-and-trees-2"
+    },
+    {
+      "id": "unit-plants-and-trees-teach-3",
+      "kind": "teach",
+      "title": "土壤和完整位置询问",
+      "prompt": "先读完整位置问句，再选择图上的树或花。明确回答后才知道所问位置。",
+      "requiresWordIds": [],
+      "groupId": "group-plants-and-trees-3"
+    },
+    {
+      "id": "unit-plants-and-trees-tree-plant",
+      "kind": "recognize",
+      "title": "辨认树是一种植物",
+      "prompt": "图A画了一棵树，并标明它属于植物；不是一朵花。",
+      "requiresWordIds": ["word-tree", "word-plant", "word-flower"],
+      "speaker": "模拟资料卡",
+      "line": "A tree is a plant.",
+      "lineTranslation": "树是一种植物。",
+      "options": [
+        {
+          "id": "plants-and-trees-tree-plant-match",
+          "english": "A tree is a plant.",
+          "translation": "树是一种植物。",
+          "wordIds": ["word-tree", "word-plant"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：树是一种植物。"
+        },
+        {
+          "id": "plants-and-trees-tree-plant-other",
+          "english": "A tree is a flower.",
+          "translation": "树是一朵花。",
+          "wordIds": ["word-tree", "word-flower"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“树是一种植物。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-flower-leaf",
+      "kind": "recognize",
+      "title": "分别找到花朵和叶子",
+      "prompt": "图B把一朵花画在一片叶子旁；花与叶不是同一个部位。",
+      "requiresWordIds": ["word-flower", "word-near", "word-leaf", "word-seed"],
+      "speaker": "模拟资料卡",
+      "line": "The flower is near the leaf.",
+      "lineTranslation": "花朵在叶子旁。",
+      "options": [
+        {
+          "id": "plants-and-trees-flower-leaf-match",
+          "english": "The flower is near the leaf.",
+          "translation": "花朵在叶子旁。",
+          "wordIds": ["word-flower", "word-near", "word-leaf"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：花朵在叶子旁。"
+        },
+        {
+          "id": "plants-and-trees-flower-leaf-other",
+          "english": "The flower is near the seed.",
+          "translation": "花朵在种子旁。",
+          "wordIds": ["word-flower", "word-near", "word-seed"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“花朵在叶子旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-grass-root",
+      "kind": "recognize",
+      "title": "读草和它的根",
+      "prompt": "图C标出草的根。roots 是 root 的复数；grass 在本句按不可数名词使用。",
+      "requiresWordIds": ["word-grass", "word-have", "word-root", "word-flower"],
+      "speaker": "模拟资料卡",
+      "line": "The grass has roots.",
+      "lineTranslation": "草有根。",
+      "options": [
+        {
+          "id": "plants-and-trees-grass-root-match",
+          "english": "The grass has roots.",
+          "translation": "草有根。",
+          "wordIds": ["word-grass", "word-have", "word-root"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：草有根。"
+        },
+        {
+          "id": "plants-and-trees-grass-root-other",
+          "english": "The grass has flowers.",
+          "translation": "草有花。",
+          "wordIds": ["word-grass", "word-have", "word-flower"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“草有根。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-branch-wood",
+      "kind": "recognize",
+      "title": "读木质枝干样品",
+      "prompt": "图D给定这根树枝是木质枝干；只按这张样品图识别材质。",
+      "requiresWordIds": ["word-branch", "word-wood", "word-soil"],
+      "speaker": "模拟资料卡",
+      "line": "The branch is made of wood.",
+      "lineTranslation": "这根树枝是木质的。",
+      "options": [
+        {
+          "id": "plants-and-trees-branch-wood-match",
+          "english": "The branch is made of wood.",
+          "translation": "这根树枝是木质的。",
+          "wordIds": ["word-branch", "word-wood"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这根树枝是木质的。"
+        },
+        {
+          "id": "plants-and-trees-branch-wood-other",
+          "english": "The branch is in the soil.",
+          "translation": "树枝在土壤里。",
+          "wordIds": ["word-branch", "word-soil"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这根树枝是木质的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-seed-soil",
+      "kind": "recognize",
+      "title": "读种子与土壤",
+      "prompt": "图E标出一粒种子在土壤里，另一张枝干图是不同样品。",
+      "requiresWordIds": ["word-seed", "word-in", "word-soil", "word-leaf"],
+      "speaker": "模拟资料卡",
+      "line": "The seed is in the soil.",
+      "lineTranslation": "种子在土壤里。",
+      "options": [
+        {
+          "id": "plants-and-trees-seed-soil-match",
+          "english": "The seed is in the soil.",
+          "translation": "种子在土壤里。",
+          "wordIds": ["word-seed", "word-in", "word-soil"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：种子在土壤里。"
+        },
+        {
+          "id": "plants-and-trees-seed-soil-other",
+          "english": "The seed is on the leaf.",
+          "translation": "种子在叶子上。",
+          "wordIds": ["word-seed", "word-leaf"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“种子在土壤里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-order-leaves",
+      "kind": "order",
+      "title": "拼出树枝上的叶子",
+      "prompt": "独立叶片示意图给定几片叶子长在同一树枝上；leaves 是 leaf 的复数。",
+      "requiresWordIds": ["word-leaf", "word-branch", "word-on"],
+      "tokens": ["The leaves", "are", "on the branch"],
+      "options": [
+        {
+          "id": "plants-and-trees-order-leaves-sentence",
+          "english": "The leaves are on the branch.",
+          "translation": "叶子长在树枝上。",
+          "wordIds": ["word-leaf", "word-branch", "word-on"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：叶子长在树枝上。"
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-choose-plant",
+      "kind": "choice",
+      "title": "选择图上想问的植物",
+      "prompt": "图上树和花都已标好。选择一个，再向模拟观察员询问位置。",
+      "requiresWordIds": ["word-want", "word-find", "word-tree", "word-flower"],
+      "speaker": "模拟观察员",
+      "line": "Which plant are you asking about?",
+      "lineTranslation": "你想问哪种植物？",
+      "clarification": {
+        "english": "Are these leaves on a branch?",
+        "translation": "这些叶子在树枝上吗？",
+        "reply": "Yes. The leaves are on the branch in this picture.",
+        "replyTranslation": "是的，这张图中的叶子在树枝上。"
+      },
+      "options": [
+        {
+          "id": "plants-and-trees-choose-plant-tree",
+          "english": "I want to find the tree.",
+          "translation": "我想找到图上的树。",
+          "wordIds": ["word-want", "word-find", "word-tree"],
+          "acceptable": true,
+          "feedback": "你选择了“树”，后续按这个真实选择表达。",
+          "effects": { "plant": "tree" }
+        },
+        {
+          "id": "plants-and-trees-choose-plant-flower",
+          "english": "I want to find the flower.",
+          "translation": "我想找到图上的花。",
+          "wordIds": ["word-want", "word-find", "word-flower"],
+          "acceptable": true,
+          "feedback": "你选择了“花”，后续按这个真实选择表达。",
+          "effects": { "plant": "flower" }
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-express-location",
+      "kind": "express",
+      "title": "问实际所选植物的位置",
+      "prompt": "按刚才选择询问树或花，随后读观察员对这张模拟图的明确回答。",
+      "requiresWordIds": ["word-where", "word-tree", "word-flower"],
+      "speaker": "模拟观察员",
+      "cases": [
+        {
+          "when": { "plant": "tree" },
+          "prompt": "你选择图上的树。请问它在哪里。",
+          "line": "Which plant would you like to find?",
+          "lineTranslation": "你想找到哪种植物？",
+          "options": [
+            {
+              "id": "plants-and-trees-express-location-tree",
+              "english": "Where is the tree?",
+              "translation": "树在哪里？",
+              "wordIds": ["word-where", "word-tree"],
+              "acceptable": true,
+              "feedback": "观察员明确模拟回复：“The tree is near the bench.”——图上的树在长椅附近。回答只描述给定观察图。",
+              "accepted": [
+                "Where can I find the tree?",
+                "Could you tell me where the tree is?",
+                "Can you tell me where the tree is?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower" },
+          "prompt": "你选择图上的花。请问它在哪里。",
+          "line": "Which plant would you like to find?",
+          "lineTranslation": "你想找到哪种植物？",
+          "options": [
+            {
+              "id": "plants-and-trees-express-location-flower",
+              "english": "Where is the flower?",
+              "translation": "花在哪里？",
+              "wordIds": ["word-where", "word-flower"],
+              "acceptable": true,
+              "feedback": "观察员明确模拟回复：“The flower is near the bench.”——图上的花在长椅附近。回答只描述给定观察图。",
+              "accepted": [
+                "Where can I find the flower?",
+                "Could you tell me where the flower is?",
+                "Can you tell me where the flower is?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-plants-and-trees-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "plant": "tree" },
+          "prompt": "你识别了植物部位、木材和土壤，读了 leaf / leaves。本次实际询问树的位置，观察员明确回答图上它在长椅附近。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "plants-and-trees-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "plants-and-trees-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "plant": "flower" },
+          "prompt": "你识别了植物部位、木材和土壤，读了 leaf / leaves。本次实际询问花的位置，观察员明确回答图上它在长椅附近。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "plants-and-trees-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "plants-and-trees-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构植物观察卡上认识树、花、叶子、根、枝、种子、木材和土壤，再选择树或花并询问图上的位置。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 120,
+    "theme": "nature"
+  }
+}

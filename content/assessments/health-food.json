@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "assessment-health-food",
+  "title": "健康沟通与饮食",
+  "questions": [
+    {
+      "id": "assessment-health-food-q1",
+      "prompt": "The patient asks, 'Could you explain the diagnosis in simple words?'",
+      "question": "病人想问清什么？",
+      "wordId": "word-diagnosis",
+      "sourceUnitId": "unit-scenario-clinic-day",
+      "groupId": "course-group-scenario-clinic-day",
+      "options": [
+        { "id": "assessment-health-food-q1-o1", "label": "诊断结果的含义" },
+        { "id": "assessment-health-food-q1-o2", "label": "银行转账的费用" },
+        { "id": "assessment-health-food-q1-o3", "label": "电影播放的时间" }
+      ],
+      "correctOptionId": "assessment-health-food-q1-o1",
+      "explanation": "diagnosis 是诊断结果；in simple words 是用简单的话解释。"
+    },
+    {
+      "id": "assessment-health-food-q2",
+      "prompt": "I have a rash on my arm, and the spots itch at night.",
+      "question": "病人描述了什么？",
+      "wordId": "word-rash",
+      "sourceUnitId": "unit-scenario-clinic-day",
+      "groupId": "course-group-scenario-clinic-day",
+      "options": [
+        { "id": "assessment-health-food-q2-o2", "label": "牙齿已经完成清洁" },
+        { "id": "assessment-health-food-q2-o3", "label": "手腕没有任何不适" },
+        { "id": "assessment-health-food-q2-o1", "label": "手臂有皮疹，斑点夜里发痒" }
+      ],
+      "correctOptionId": "assessment-health-food-q2-o1",
+      "explanation": "rash 是皮疹，itch 是发痒；题干指明了 arm 手臂。"
+    },
+    {
+      "id": "assessment-health-food-q3",
+      "prompt": "The nurse checked my pulse before the appointment.",
+      "question": "护士检查了什么？",
+      "wordId": "word-pulse",
+      "sourceUnitId": "unit-scenario-wellbeing-day",
+      "groupId": "course-group-scenario-wellbeing-day",
+      "options": [
+        { "id": "assessment-health-food-q3-o3", "label": "食物的味道" },
+        { "id": "assessment-health-food-q3-o1", "label": "脉搏" },
+        { "id": "assessment-health-food-q3-o2", "label": "鞋跟" }
+      ],
+      "correctOptionId": "assessment-health-food-q3-o1",
+      "explanation": "pulse 指脉搏。"
+    },
+    {
+      "id": "assessment-health-food-q4",
+      "prompt": "The label lists 8 grams of protein per portion.",
+      "question": "标签上的八克指什么？",
+      "wordId": "word-protein",
+      "sourceUnitId": "unit-scenario-wellbeing-day",
+      "groupId": "course-group-scenario-wellbeing-day",
+      "options": [
+        { "id": "assessment-health-food-q4-o1", "label": "每份的蛋白质含量" },
+        { "id": "assessment-health-food-q4-o2", "label": "整包食物的价格" },
+        { "id": "assessment-health-food-q4-o3", "label": "每份的食用时间" }
+      ],
+      "correctOptionId": "assessment-health-food-q4-o1",
+      "explanation": "protein 是蛋白质；per portion 表示每份。"
+    },
+    {
+      "id": "assessment-health-food-q5",
+      "prompt": "I like the soup, but could you leave out the coriander?",
+      "question": "当事人请求不放什么？",
+      "wordId": "word-coriander",
+      "sourceUnitId": "unit-scenario-food-day",
+      "groupId": "course-group-scenario-food-day",
+      "options": [
+        { "id": "assessment-health-food-q5-o2", "label": "汤本身" },
+        { "id": "assessment-health-food-q5-o3", "label": "所有蔬菜" },
+        { "id": "assessment-health-food-q5-o1", "label": "香菜" }
+      ],
+      "correctOptionId": "assessment-health-food-q5-o1",
+      "explanation": "leave out the coriander 指不放香菜，并没有要求取消整道汤。"
+    },
+    {
+      "id": "assessment-health-food-q6",
+      "prompt": "The bread has sesame on top. The customer asks for bread without it.",
+      "question": "顾客想要哪一种面包？",
+      "wordId": "word-sesame",
+      "sourceUnitId": "unit-scenario-food-day",
+      "groupId": "course-group-scenario-food-day",
+      "options": [
+        { "id": "assessment-health-food-q6-o3", "label": "没有包装的面包" },
+        { "id": "assessment-health-food-q6-o1", "label": "不含芝麻的面包" },
+        { "id": "assessment-health-food-q6-o2", "label": "额外加芝麻的面包" }
+      ],
+      "correctOptionId": "assessment-health-food-q6-o1",
+      "explanation": "sesame 是芝麻，without it 表示不含芝麻。"
+    },
+    {
+      "id": "assessment-health-food-q7",
+      "prompt": "Put the cooked pasta in the colander to drain the water.",
+      "question": "需要使用什么工具？",
+      "wordId": "word-colander",
+      "sourceUnitId": "unit-scenario-cooking-day",
+      "groupId": "course-group-scenario-cooking-day",
+      "options": [
+        { "id": "assessment-health-food-q7-o1", "label": "能滤水的漏盆" },
+        { "id": "assessment-health-food-q7-o2", "label": "封闭的保温瓶" },
+        { "id": "assessment-health-food-q7-o3", "label": "汽车的仪表盘" }
+      ],
+      "correctOptionId": "assessment-health-food-q7-o1",
+      "explanation": "colander 是滤水篮或漏盆，用来沥去水分。"
+    },
+    {
+      "id": "assessment-health-food-q8",
+      "prompt": "The recipe says to let the soup simmer rather than boil rapidly.",
+      "question": "食谱要求怎样煮汤？",
+      "wordId": "word-simmer",
+      "sourceUnitId": "unit-scenario-cooking-day",
+      "groupId": "course-group-scenario-cooking-day",
+      "options": [
+        { "id": "assessment-health-food-q8-o2", "label": "持续大火猛烈沸腾" },
+        { "id": "assessment-health-food-q8-o3", "label": "把汤倒进冷冻柜" },
+        { "id": "assessment-health-food-q8-o1", "label": "小火慢煮" }
+      ],
+      "correctOptionId": "assessment-health-food-q8-o1",
+      "explanation": "simmer 指小火慢煮，与 boil rapidly 的猛烈沸腾不同。"
+    },
+    {
+      "id": "assessment-health-food-q9",
+      "prompt": "The shopper asks for one aubergine and two carrots.",
+      "question": "顾客想买哪组食材？",
+      "wordId": "word-aubergine",
+      "sourceUnitId": "unit-scenario-food-day",
+      "groupId": "course-group-scenario-food-day",
+      "options": [
+        { "id": "assessment-health-food-q9-o3", "label": "一份黑麦面包和两个苹果" },
+        { "id": "assessment-health-food-q9-o1", "label": "一个茄子和两根胡萝卜" },
+        { "id": "assessment-health-food-q9-o2", "label": "一个花椰菜和两根韭葱" }
+      ],
+      "correctOptionId": "assessment-health-food-q9-o1",
+      "explanation": "aubergine 是茄子，carrot 是胡萝卜。"
+    },
+    {
+      "id": "assessment-health-food-q10",
+      "prompt": "The recipe asks us to preheat the oven before putting in the tray.",
+      "question": "放入烤盘之前要做什么？",
+      "wordId": "word-preheat",
+      "sourceUnitId": "unit-scenario-cooking-day",
+      "groupId": "course-group-scenario-cooking-day",
+      "options": [
+        { "id": "assessment-health-food-q10-o1", "label": "先预热烤箱" },
+        { "id": "assessment-health-food-q10-o2", "label": "先把烤箱冷冻" },
+        { "id": "assessment-health-food-q10-o3", "label": "先将烤箱搬走" }
+      ],
+      "correctOptionId": "assessment-health-food-q10-o1",
+      "explanation": "preheat 是预热；before 明确了操作先后顺序。"
+    }
+  ]
+}

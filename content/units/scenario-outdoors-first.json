@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-outdoors-first",
+  "type": "teaching",
+  "title": "准备露营装备",
+  "description": "准备露营装备，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-campsite",
+      "english": "campsite",
+      "translation": "露营地",
+      "example": "The campsite is beside the lake. I will find the campsite. I am going to find the campsite. I plan to find the campsite.",
+      "exampleTranslation": "露营地在湖边。 我会寻找露营地。 我打算寻找露营地。 我计划寻找露营地。"
+    },
+    {
+      "id": "word-camp",
+      "english": "camp",
+      "translation": "露营；营地",
+      "example": "We plan to camp near the forest.",
+      "exampleTranslation": "我们计划在森林附近露营。"
+    },
+    {
+      "id": "word-tent",
+      "english": "tent",
+      "translation": "帐篷",
+      "example": "The tent is large enough for two people.",
+      "exampleTranslation": "这个帐篷足够容纳两个人。"
+    },
+    {
+      "id": "word-rucksack",
+      "english": "rucksack",
+      "translation": "背包（英式常用）",
+      "example": "My rucksack contains a map and water.",
+      "exampleTranslation": "我的背包里有地图和水。"
+    },
+    {
+      "id": "word-flask",
+      "english": "flask",
+      "translation": "保温瓶；烧瓶",
+      "example": "There is hot tea in the flask.",
+      "exampleTranslation": "保温瓶里有热茶。"
+    },
+    {
+      "id": "word-torch",
+      "english": "torch",
+      "translation": "手电筒（英式）；火把",
+      "example": "I need a torch after dark. I will pack a torch. I am going to pack a torch. I plan to pack a torch.",
+      "exampleTranslation": "天黑后我需要一支手电筒。 我会装一支手电筒。 我打算装一支手电筒。 我计划装一支手电筒。"
+    },
+    {
+      "id": "word-compass",
+      "english": "compass",
+      "translation": "指南针",
+      "example": "Use the compass to find north.",
+      "exampleTranslation": "用指南针找到北方。"
+    },
+    {
+      "id": "word-binoculars",
+      "english": "binoculars",
+      "translation": "双筒望远镜",
+      "example": "I can see the birds through the binoculars.",
+      "exampleTranslation": "我能通过双筒望远镜看到鸟。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-outdoors-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-campsite",
+        "word-camp",
+        "word-tent",
+        "word-rucksack",
+        "word-flask",
+        "word-torch",
+        "word-compass",
+        "word-binoculars"
+      ]
+    },
+    {
+      "id": "group-scenario-outdoors-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会寻找露营地。", "b": "我会装一支手电筒。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-outdoors-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-outdoors-first-1"
+    },
+    {
+      "id": "unit-scenario-outdoors-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-outdoors-first-expressions"
+    },
+    {
+      "id": "unit-scenario-outdoors-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 campsite 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The campsite is beside the lake.",
+      "lineTranslation": "露营地在湖边。",
+      "requiresWordIds": ["word-campsite", "word-camp"],
+      "options": [
+        {
+          "id": "unit-scenario-outdoors-first-recognize-1-target",
+          "english": "campsite",
+          "translation": "露营地",
+          "wordIds": ["word-campsite"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-outdoors-first-recognize-1-other",
+          "english": "camp",
+          "translation": "露营；营地",
+          "wordIds": ["word-camp"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-outdoors-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 tent 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The tent is large enough for two people.",
+      "lineTranslation": "这个帐篷足够容纳两个人。",
+      "requiresWordIds": ["word-tent", "word-rucksack"],
+      "options": [
+        {
+          "id": "unit-scenario-outdoors-first-recognize-2-target",
+          "english": "tent",
+          "translation": "帐篷",
+          "wordIds": ["word-tent"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-outdoors-first-recognize-2-other",
+          "english": "rucksack",
+          "translation": "背包（英式常用）",
+          "wordIds": ["word-rucksack"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-outdoors-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 flask 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is hot tea in the flask.",
+      "lineTranslation": "保温瓶里有热茶。",
+      "requiresWordIds": ["word-flask", "word-torch"],
+      "options": [
+        {
+          "id": "unit-scenario-outdoors-first-recognize-3-target",
+          "english": "flask",
+          "translation": "保温瓶；烧瓶",
+          "wordIds": ["word-flask"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-outdoors-first-recognize-3-other",
+          "english": "torch",
+          "translation": "手电筒（英式）；火把",
+          "wordIds": ["word-torch"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-outdoors-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 compass 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Use the compass to find north.",
+      "lineTranslation": "用指南针找到北方。",
+      "requiresWordIds": ["word-compass", "word-binoculars"],
+      "options": [
+        {
+          "id": "unit-scenario-outdoors-first-recognize-4-target",
+          "english": "compass",
+          "translation": "指南针",
+          "wordIds": ["word-compass"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-outdoors-first-recognize-4-other",
+          "english": "binoculars",
+          "translation": "双筒望远镜",
+          "wordIds": ["word-binoculars"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-outdoors-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会寻找露营地。",
+      "requiresWordIds": ["word-campsite", "word-i"],
+      "tokens": ["I", "will", "find", "the", "campsite."],
+      "options": [
+        {
+          "id": "unit-scenario-outdoors-first-order-plan",
+          "english": "I will find the campsite.",
+          "translation": "我会寻找露营地。",
+          "wordIds": ["word-campsite", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will find the campsite.",
+            "I am going to find the campsite.",
+            "I plan to find the campsite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-outdoors-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-campsite",
+        "word-torch",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-outdoors-first-choose-choice1-a",
+          "english": "I will find the campsite.",
+          "translation": "我会寻找露营地。",
+          "wordIds": ["word-campsite", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will find the campsite.",
+            "I am going to find the campsite.",
+            "I plan to find the campsite."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-outdoors-first-choose-choice1-b",
+          "english": "I will pack a torch.",
+          "translation": "我会装一支手电筒。",
+          "wordIds": ["word-torch", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": ["I will pack a torch.", "I am going to pack a torch.", "I plan to pack a torch."],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-outdoors-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-campsite",
+        "word-torch",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-outdoors-first-express-choice1-a",
+              "english": "I will find the campsite.",
+              "translation": "我会寻找露营地。",
+              "wordIds": ["word-campsite", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will find the campsite.",
+                "I am going to find the campsite.",
+                "I plan to find the campsite."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-outdoors-first-express-choice1-b",
+              "english": "I will pack a torch.",
+              "translation": "我会装一支手电筒。",
+              "wordIds": ["word-torch", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": ["I will pack a torch.", "I am going to pack a torch.", "I plan to pack a torch."]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-outdoors-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-outdoors-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 316,
+    "theme": "nature",
+    "summary": "2500词进阶场景 · 露营徒步与户外活动",
+    "minutes": 10
+  }
+}

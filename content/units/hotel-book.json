@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-hotel-book",
+  "type": "teaching",
+  "title": "预订房间和确认日期",
+  "description": "分两组认识十二个登记词，区分入住日与住宿一晚，选择房型和入住日，再用预订及确认表达完成这次请求。",
+  "contextDefaults": {
+    "roomtype": null,
+    "arrival": null
+  },
+  "words": [
+    {
+      "id": "word-book",
+      "english": "book",
+      "translation": "预订",
+      "example": "I would like to book a room.",
+      "exampleTranslation": "我想预订一个房间。"
+    },
+    {
+      "id": "word-night",
+      "english": "night",
+      "translation": "夜晚；住宿的一晚",
+      "example": "A room for one night, please.",
+      "exampleTranslation": "请给我一个房间，住一晚。"
+    },
+    {
+      "id": "word-day",
+      "english": "day",
+      "translation": "一天；白天",
+      "example": "Have a nice day!",
+      "exampleTranslation": "祝你今天过得愉快！"
+    },
+    {
+      "id": "word-date",
+      "english": "date",
+      "translation": "日期",
+      "example": "What is the date?",
+      "exampleTranslation": "今天是几号？"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "I need a room today.",
+      "exampleTranslation": "我今天需要一个房间。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "I would like a room for tomorrow.",
+      "exampleTranslation": "我想订一个明天入住的房间。"
+    },
+    {
+      "id": "word-guest",
+      "english": "guest",
+      "translation": "客人；住客",
+      "example": "I am a guest here.",
+      "exampleTranslation": "我是这里的住客。"
+    },
+    {
+      "id": "word-single",
+      "english": "single",
+      "translation": "单人的；单个的",
+      "example": "A single room, please.",
+      "exampleTranslation": "请给我一个单人间。"
+    },
+    {
+      "id": "word-double",
+      "english": "double",
+      "translation": "双人的；双倍的",
+      "example": "A double room, please.",
+      "exampleTranslation": "请给我一个双人间。"
+    },
+    {
+      "id": "word-confirm",
+      "english": "confirm",
+      "translation": "确认",
+      "example": "Can you confirm my reservation?",
+      "exampleTranslation": "你可以确认我的预订吗？"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "Your room is ready.",
+      "exampleTranslation": "你的房间准备好了。"
+    },
+    {
+      "id": "word-reservation",
+      "english": "reservation",
+      "translation": "预订",
+      "example": "I have a reservation.",
+      "exampleTranslation": "我有预订。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-hotel-book-date",
+      "title": "预订和入住日",
+      "wordIds": ["word-book", "word-night", "word-date", "word-today", "word-tomorrow", "word-room"]
+    },
+    {
+      "id": "group-hotel-book-confirm",
+      "title": "房型、住客和确认",
+      "wordIds": ["word-day", "word-guest", "word-single", "word-double", "word-confirm", "word-reservation"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "roomtype",
+      "title": "本次房型",
+      "values": {
+        "single": "单人间",
+        "double": "双人间"
+      }
+    },
+    {
+      "key": "arrival",
+      "title": "本次入住日",
+      "values": {
+        "today": "今天",
+        "tomorrow": "明天"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-hotel-book-teach-date",
+      "kind": "teach",
+      "title": "先认识预订和入住日",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-book-date"
+    },
+    {
+      "id": "unit-hotel-book-tomorrow",
+      "kind": "recognize",
+      "title": "区分今天和明天",
+      "prompt": "这次希望明天入住，找到表示“明天”的词。",
+      "requiresWordIds": ["word-today", "word-tomorrow", "word-night"],
+      "speaker": "预订员米卡",
+      "line": "Tomorrow.",
+      "lineTranslation": "明天。",
+      "options": [
+        {
+          "id": "hotel-date-tomorrow",
+          "english": "tomorrow",
+          "translation": "明天",
+          "wordIds": ["word-tomorrow"],
+          "acceptable": true,
+          "feedback": "tomorrow 是明天，符合这次入住日。"
+        },
+        {
+          "id": "hotel-date-today",
+          "english": "today",
+          "translation": "今天",
+          "wordIds": ["word-today"],
+          "acceptable": false,
+          "feedback": "today 是今天；这次想明天入住。"
+        },
+        {
+          "id": "hotel-date-night",
+          "english": "night",
+          "translation": "夜晚；一晚",
+          "wordIds": ["word-night"],
+          "acceptable": false,
+          "feedback": "night 说明夜晚或住一晚，还没有说明哪天入住。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-book-teach-confirm",
+      "kind": "teach",
+      "title": "再认识房型和预订确认",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-book-confirm"
+    },
+    {
+      "id": "unit-hotel-book-reservation",
+      "kind": "recognize",
+      "title": "说明自己已有预订",
+      "prompt": "你已经预订过房间，现在向接待员说明这件事。选一句已有预订的说明。",
+      "requiresWordIds": ["word-reservation", "word-guest", "word-single", "word-room", "word-book"],
+      "speaker": "接待员米卡",
+      "line": "Do you have a reservation?",
+      "lineTranslation": "你有预订吗？",
+      "options": [
+        {
+          "id": "hotel-existing-reservation",
+          "english": "I have a reservation.",
+          "translation": "我有预订。",
+          "wordIds": ["word-reservation"],
+          "acceptable": true,
+          "feedback": "这句说明你已有预订。"
+        },
+        {
+          "id": "hotel-existing-guest",
+          "english": "I am a guest.",
+          "translation": "我是住客。",
+          "wordIds": ["word-guest"],
+          "acceptable": false,
+          "feedback": "这句说明住客身份，但还没说明你已有预订。"
+        },
+        {
+          "id": "hotel-new-booking",
+          "english": "I would like to book a room.",
+          "translation": "我想预订一个房间。",
+          "wordIds": ["word-book", "word-room"],
+          "acceptable": false,
+          "feedback": "这句提出新的预订请求；这次要说明已有预订。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-book-order",
+      "kind": "order",
+      "title": "拼出单人间的预订请求",
+      "prompt": "用四个词块说“我想预订一个单人间”。",
+      "requiresWordIds": ["word-book", "word-single", "word-room"],
+      "tokens": ["room", "I'd like to", "a single", "book"],
+      "options": [
+        {
+          "id": "hotel-order-single",
+          "english": "I'd like to book a single room.",
+          "translation": "我想预订一个单人间。",
+          "wordIds": ["word-book", "word-single", "word-room"],
+          "acceptable": true,
+          "feedback": "你拼出了单人间的预订请求。",
+          "accepted": [
+            "I'd like to book a single room.",
+            "I would like to book a single room.",
+            "Can I book a single room?",
+            "Could I book a single room?"
+          ]
+        }
+      ],
+      "pitfall": "book 在这里是“预订”，不是“书”。single room 与 double room 用来说明这次选择的房型。"
+    },
+    {
+      "id": "unit-hotel-book-booking",
+      "kind": "choice",
+      "title": "选房型和入住日",
+      "prompt": "这次预订练习中，今天和明天都有单人间、双人间可选。你来决定房型和入住日。",
+      "requiresWordIds": ["word-single", "word-double", "word-room", "word-today", "word-tomorrow"],
+      "speaker": "预订员米卡",
+      "line": "Single and double rooms are available today and tomorrow.",
+      "lineTranslation": "今天和明天都有单人间和双人间可选。",
+      "options": [
+        {
+          "id": "hotel-book-single-today",
+          "english": "A single room for today.",
+          "translation": "今天入住的单人间。",
+          "wordIds": ["word-single", "word-room", "word-today"],
+          "acceptable": true,
+          "feedback": "这次预订选择了今天入住的单人间。",
+          "effects": {
+            "roomtype": "single",
+            "arrival": "today"
+          }
+        },
+        {
+          "id": "hotel-book-single-tomorrow",
+          "english": "A single room for tomorrow.",
+          "translation": "明天入住的单人间。",
+          "wordIds": ["word-single", "word-room", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "这次预订选择了明天入住的单人间。",
+          "effects": {
+            "roomtype": "single",
+            "arrival": "tomorrow"
+          }
+        },
+        {
+          "id": "hotel-book-double-today",
+          "english": "A double room for today.",
+          "translation": "今天入住的双人间。",
+          "wordIds": ["word-double", "word-room", "word-today"],
+          "acceptable": true,
+          "feedback": "这次预订选择了今天入住的双人间。",
+          "effects": {
+            "roomtype": "double",
+            "arrival": "today"
+          }
+        },
+        {
+          "id": "hotel-book-double-tomorrow",
+          "english": "A double room for tomorrow.",
+          "translation": "明天入住的双人间。",
+          "wordIds": ["word-double", "word-room", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "这次预订选择了明天入住的双人间。",
+          "effects": {
+            "roomtype": "double",
+            "arrival": "tomorrow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-book-express",
+      "kind": "express",
+      "title": "把你的预订选择说出来",
+      "prompt": "向预订员说明你刚选的房型和入住日。可以先自己试，再按需要看示例。",
+      "requiresWordIds": [
+        "word-book",
+        "word-single",
+        "word-double",
+        "word-room",
+        "word-today",
+        "word-tomorrow"
+      ],
+      "speaker": "预订员米卡",
+      "line": "What would you like to book?",
+      "lineTranslation": "你想预订什么？",
+      "cases": [
+        {
+          "when": {
+            "roomtype": "single",
+            "arrival": "today"
+          },
+          "prompt": "你选了今天入住的单人间。用一句话请求这个房间。",
+          "options": [
+            {
+              "id": "hotel-express-single-today",
+              "english": "I'd like to book a single room for today.",
+              "translation": "我想预订一个今天入住的单人间。",
+              "wordIds": ["word-book", "word-single", "word-room", "word-today"],
+              "acceptable": true,
+              "feedback": "预订员收到了你这次今天入住单人间的请求。",
+              "accepted": [
+                "I'd like to book a single room for today.",
+                "I would like a single room for today.",
+                "Can I book a single room for today?",
+                "Could I book a single room for today?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "roomtype": "single",
+            "arrival": "tomorrow"
+          },
+          "prompt": "你选了明天入住的单人间。用一句话请求这个房间。",
+          "options": [
+            {
+              "id": "hotel-express-single-tomorrow",
+              "english": "I'd like to book a single room for tomorrow.",
+              "translation": "我想预订一个明天入住的单人间。",
+              "wordIds": ["word-book", "word-single", "word-room", "word-tomorrow"],
+              "acceptable": true,
+              "feedback": "预订员收到了你这次明天入住单人间的请求。",
+              "accepted": [
+                "I'd like to book a single room for tomorrow.",
+                "I would like a single room for tomorrow.",
+                "Can I book a single room for tomorrow?",
+                "Could I book a single room for tomorrow?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "roomtype": "double",
+            "arrival": "today"
+          },
+          "prompt": "你选了今天入住的双人间。用一句话请求这个房间。",
+          "options": [
+            {
+              "id": "hotel-express-double-today",
+              "english": "I'd like to book a double room for today.",
+              "translation": "我想预订一个今天入住的双人间。",
+              "wordIds": ["word-book", "word-double", "word-room", "word-today"],
+              "acceptable": true,
+              "feedback": "预订员收到了你这次今天入住双人间的请求。",
+              "accepted": [
+                "I'd like to book a double room for today.",
+                "I would like a double room for today.",
+                "Can I book a double room for today?",
+                "Could I book a double room for today?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "roomtype": "double",
+            "arrival": "tomorrow"
+          },
+          "prompt": "你选了明天入住的双人间。用一句话请求这个房间。",
+          "options": [
+            {
+              "id": "hotel-express-double-tomorrow",
+              "english": "I'd like to book a double room for tomorrow.",
+              "translation": "我想预订一个明天入住的双人间。",
+              "wordIds": ["word-book", "word-double", "word-room", "word-tomorrow"],
+              "acceptable": true,
+              "feedback": "预订员收到了你这次明天入住双人间的请求。",
+              "accepted": [
+                "I'd like to book a double room for tomorrow.",
+                "I would like a double room for tomorrow.",
+                "Can I book a double room for tomorrow?",
+                "Could I book a double room for tomorrow?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-book-transfer",
+      "kind": "express",
+      "title": "换到确认电话，请前台核对",
+      "prompt": "你改用电话联系另一位前台确认预订。刚才选的房型和日期仍在这次预订信息里。",
+      "requiresWordIds": [
+        "word-confirm",
+        "word-reservation",
+        "word-single",
+        "word-double",
+        "word-room",
+        "word-today",
+        "word-tomorrow"
+      ],
+      "speaker": "电话前台诺拉",
+      "cases": [
+        {
+          "when": {
+            "roomtype": "single",
+            "arrival": "today"
+          },
+          "prompt": "前台已看到你选择的今天入住单人间。用一句话请前台确认这次预订。",
+          "line": "Your single room is booked for today.",
+          "lineTranslation": "你预订的是今天入住的单人间。",
+          "options": [
+            {
+              "id": "hotel-transfer-single-today",
+              "english": "Can you confirm my reservation?",
+              "translation": "可以请你确认我的预订吗？",
+              "wordIds": ["word-confirm", "word-reservation"],
+              "acceptable": true,
+              "feedback": "电话前台这次核对了今天入住的单人间预订。",
+              "accepted": [
+                "Can you confirm my reservation?",
+                "Could you confirm my reservation?",
+                "I'd like to confirm my reservation.",
+                "I would like to confirm my reservation."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "roomtype": "single",
+            "arrival": "tomorrow"
+          },
+          "prompt": "前台已看到你选择的明天入住单人间。用一句话请前台确认这次预订。",
+          "line": "Your single room is booked for tomorrow.",
+          "lineTranslation": "你预订的是明天入住的单人间。",
+          "options": [
+            {
+              "id": "hotel-transfer-single-tomorrow",
+              "english": "Can you confirm my reservation?",
+              "translation": "可以请你确认我的预订吗？",
+              "wordIds": ["word-confirm", "word-reservation"],
+              "acceptable": true,
+              "feedback": "电话前台这次核对了明天入住的单人间预订。",
+              "accepted": [
+                "Can you confirm my reservation?",
+                "Could you confirm my reservation?",
+                "I'd like to confirm my reservation.",
+                "I would like to confirm my reservation."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "roomtype": "double",
+            "arrival": "today"
+          },
+          "prompt": "前台已看到你选择的今天入住双人间。用一句话请前台确认这次预订。",
+          "line": "Your double room is booked for today.",
+          "lineTranslation": "你预订的是今天入住的双人间。",
+          "options": [
+            {
+              "id": "hotel-transfer-double-today",
+              "english": "Can you confirm my reservation?",
+              "translation": "可以请你确认我的预订吗？",
+              "wordIds": ["word-confirm", "word-reservation"],
+              "acceptable": true,
+              "feedback": "电话前台这次核对了今天入住的双人间预订。",
+              "accepted": [
+                "Can you confirm my reservation?",
+                "Could you confirm my reservation?",
+                "I'd like to confirm my reservation.",
+                "I would like to confirm my reservation."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "roomtype": "double",
+            "arrival": "tomorrow"
+          },
+          "prompt": "前台已看到你选择的明天入住双人间。用一句话请前台确认这次预订。",
+          "line": "Your double room is booked for tomorrow.",
+          "lineTranslation": "你预订的是明天入住的双人间。",
+          "options": [
+            {
+              "id": "hotel-transfer-double-tomorrow",
+              "english": "Can you confirm my reservation?",
+              "translation": "可以请你确认我的预订吗？",
+              "wordIds": ["word-confirm", "word-reservation"],
+              "acceptable": true,
+              "feedback": "电话前台这次核对了明天入住的双人间预订。",
+              "accepted": [
+                "Can you confirm my reservation?",
+                "Could you confirm my reservation?",
+                "I'd like to confirm my reservation.",
+                "I would like to confirm my reservation."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Please tell me the room type and the date if you need to change them.",
+        "replyTranslation": "如果需要修改，请告诉我房型和日期。"
+      }
+    },
+    {
+      "id": "unit-hotel-book-review",
+      "kind": "review",
+      "title": "回顾这次用到的词句",
+      "prompt": "回顾本次房型、入住日、预订请求和电话确认。今天与明天是这次情境中的选项，完成页会按实际选择展示。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "hotel-book-review-new",
+          "english": "想换个情境再试一句",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想在新情境里再用一次。"
+        },
+        {
+          "id": "hotel-book-review-cards",
+          "english": "想先回看词句和示例",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想回看材料；完成页可以再完整练一次。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "自己选房型和入住日，用预订与确认表达核对。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 4,
+    "theme": "hotel"
+  }
+}

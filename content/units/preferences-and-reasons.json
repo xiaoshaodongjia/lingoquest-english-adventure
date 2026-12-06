@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-preferences-and-reasons",
+  "type": "teaching",
+  "title": "表达最喜欢的地方、理由和征求意见",
+  "description": "用虚构出游卡练习 favorite/choice/reason/opinion 等词，表达地点偏好，再询问同伴是否介意等待或散步；不假定已经得到同意。",
+  "contextDefaults": { "favorite": null, "request": null },
+  "words": [
+    {
+      "id": "word-favorite",
+      "english": "favorite",
+      "translation": "最喜欢的；最喜欢的人或物",
+      "example": "The garden is my favorite place. My favorite place is the garden. The place I like best is the garden. The museum is my favorite place. My favorite place is the museum. The place I like best is the museum.",
+      "exampleTranslation": "花园是我最喜欢的地方。favorite 保留“最喜欢”的程度。 我最喜欢的地方是花园。 我最喜欢的地方是花园。 博物馆是我最喜欢的地方。 我最喜欢的地方是博物馆。 我最喜欢的地方是博物馆。"
+    },
+    {
+      "id": "word-choice",
+      "english": "choice",
+      "translation": "选择；所选的人或物",
+      "example": "The garden is my choice for today.",
+      "exampleTranslation": "花园是我今天的选择。"
+    },
+    {
+      "id": "word-option",
+      "english": "option",
+      "translation": "选项；可选的办法",
+      "example": "The museum is another option.",
+      "exampleTranslation": "博物馆是另一个选项。"
+    },
+    {
+      "id": "word-reason",
+      "english": "reason",
+      "translation": "理由；原因",
+      "example": "My reason for going inside is the rain.",
+      "exampleTranslation": "我想去室内的理由是下雨。这是本课人物给出的理由。"
+    },
+    {
+      "id": "word-opinion",
+      "english": "opinion",
+      "translation": "意见；看法",
+      "example": "In my opinion, a short walk is a good idea.",
+      "exampleTranslation": "在我看来，短时间散步是个好主意。"
+    },
+    {
+      "id": "word-idea",
+      "english": "idea",
+      "translation": "想法；主意",
+      "example": "A short walk is a good idea.",
+      "exampleTranslation": "短时间散步是个好主意。这是人物自己的看法。"
+    },
+    {
+      "id": "word-mind",
+      "english": "mind",
+      "translation": "介意；头脑",
+      "example": "Do you mind waiting here? Would you mind waiting here? Could you tell me whether you mind waiting here? Do you mind going for a walk? Would you mind taking a walk? Could you tell me whether you mind going for a walk?",
+      "exampleTranslation": "你介意在这里等吗？mind 在这里是介意。 你介意在这里等吗？ 你愿意在这里等吗？ 你介意去散步吗？ 你介意散步吗？ 你愿意去散步吗？"
+    },
+    {
+      "id": "word-care",
+      "english": "care",
+      "translation": "在意；关心；照顾",
+      "example": "I care about your comfort.",
+      "exampleTranslation": "我在意你是否舒适。这是人物明确说出的关心。"
+    },
+    {
+      "id": "word-trust",
+      "english": "trust",
+      "translation": "信任；相信",
+      "example": "I trust this map.",
+      "exampleTranslation": "我信任这张地图。这是人物对本课资料的判断。"
+    },
+    {
+      "id": "word-surprise",
+      "english": "surprise",
+      "translation": "惊喜；意外；使惊讶",
+      "example": "The free ticket is a surprise.",
+      "exampleTranslation": "这张免费票是个惊喜。角色卡已经给出模拟免费票。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "The garden is my favorite place. It is my choice for today.",
+      "exampleTranslation": "花园是我最喜欢的地方，也是我今天的选择。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The garden is my favorite place. It is my choice for today.",
+      "exampleTranslation": "花园是我最喜欢的地方，也是我今天的选择。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The museum is another option.",
+      "exampleTranslation": "博物馆是另一个选项。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I trust this map.",
+      "exampleTranslation": "我信任这张地图。"
+    },
+    {
+      "id": "word-free",
+      "english": "free",
+      "translation": "免费的",
+      "example": "The free ticket is a surprise.",
+      "exampleTranslation": "免费票是个惊喜。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "The free ticket is a surprise.",
+      "exampleTranslation": "免费票是个惊喜。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "Do you mind waiting here? I care about your comfort.",
+      "exampleTranslation": "你介意在这里等吗？我在意你是否舒适。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "In my opinion, a short walk is a good idea.",
+      "exampleTranslation": "在我看来，短时间散步是个好主意。"
+    },
+    {
+      "id": "word-good",
+      "english": "good",
+      "translation": "好的；不错的",
+      "example": "In my opinion, a short walk is a good idea.",
+      "exampleTranslation": "在我看来，短时间散步是个好主意。"
+    },
+    {
+      "id": "word-short",
+      "english": "short",
+      "translation": "短的；矮的",
+      "example": "In my opinion, a short walk is a good idea.",
+      "exampleTranslation": "在我看来，短时间散步是个好主意。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "preferences-and-reasons-group-set-1",
+      "title": "最喜欢、已选和可选",
+      "wordIds": [
+        "word-favorite",
+        "word-choice",
+        "word-option",
+        "word-reason",
+        "word-opinion",
+        "word-idea",
+        "word-mind"
+      ]
+    },
+    {
+      "id": "preferences-and-reasons-group-set-2",
+      "title": "理由和看法，用具体情境说",
+      "wordIds": [
+        "word-care",
+        "word-trust",
+        "word-surprise",
+        "word-i",
+        "word-garden",
+        "word-museum",
+        "word-map"
+      ]
+    },
+    {
+      "id": "preferences-and-reasons-group-set-3",
+      "title": "征求意见、关心、信任和惊喜",
+      "wordIds": ["word-free", "word-ticket", "word-wait", "word-walk", "word-good", "word-short"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "favorite",
+      "title": "选角色最喜欢的地方",
+      "values": { "garden": "最喜欢花园", "museum": "最喜欢博物馆" }
+    },
+    {
+      "key": "request",
+      "title": "选要征求意见的行动",
+      "values": { "wait": "询问是否介意在这里等", "walk": "询问是否介意去散步" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-preferences-and-reasons-teach-set-1",
+      "kind": "teach",
+      "title": "最喜欢、已选和可选",
+      "prompt": "favorite 是最喜欢；choice 是自己选的地方；option 是还可考虑的办法。本课花园与博物馆都可选，不替人物推断未表达的偏好。",
+      "requiresWordIds": [],
+      "groupId": "preferences-and-reasons-group-set-1"
+    },
+    {
+      "id": "unit-preferences-and-reasons-teach-set-2",
+      "kind": "teach",
+      "title": "理由和看法，用具体情境说",
+      "prompt": "模拟雨天角色说想去室内，因为下雨；reason 是理由。opinion 是个人看法，idea 是主意。完整句型展示了短时间散步这个想法。",
+      "requiresWordIds": [],
+      "groupId": "preferences-and-reasons-group-set-2"
+    },
+    {
+      "id": "unit-preferences-and-reasons-teach-set-3",
+      "kind": "teach",
+      "title": "征求意见、关心、信任和惊喜",
+      "prompt": "mind 在本课用于询问是否介意，care 是在意同伴舒适，trust 是信任这张给定地图，surprise 是人物对已给定免费票的惊喜。后面的请求尚无同意答复。",
+      "requiresWordIds": [],
+      "groupId": "preferences-and-reasons-group-set-3"
+    },
+    {
+      "id": "unit-preferences-and-reasons-recognize-favorite-choice",
+      "kind": "recognize",
+      "title": "最喜欢与今天的选择",
+      "prompt": "角色卡明确写花园最喜欢，也是今天的选择。",
+      "requiresWordIds": ["word-favorite", "word-choice", "word-garden", "word-museum", "word-option"],
+      "speaker": "虚构角色",
+      "line": "The garden is my favorite place. It is my choice for today.",
+      "lineTranslation": "花园是我最喜欢的地方，也是我今天的选择。",
+      "options": [
+        {
+          "id": "preferences-and-reasons-recognize-favorite-choice-right",
+          "english": "The garden is my favorite place. It is my choice for today.",
+          "translation": "花园是我最喜欢的地方，也是我今天的选择。",
+          "wordIds": ["word-favorite", "word-choice", "word-garden"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "preferences-and-reasons-recognize-favorite-choice-other",
+          "english": "The museum is another option.",
+          "translation": "博物馆是另一个选项。",
+          "wordIds": ["word-museum", "word-option"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-recognize-option-reason",
+      "kind": "recognize",
+      "title": "另一选项与去室内理由",
+      "prompt": "博物馆也是可选办法，角色去室内的理由是下雨。",
+      "requiresWordIds": ["word-option", "word-reason", "word-museum", "word-i", "word-trust", "word-map"],
+      "speaker": "虚构角色",
+      "line": "The museum is another option. My reason for going inside is the rain.",
+      "lineTranslation": "博物馆是另一个选项。我想去室内的理由是下雨。",
+      "options": [
+        {
+          "id": "preferences-and-reasons-recognize-option-reason-right",
+          "english": "The museum is another option. My reason for going inside is the rain.",
+          "translation": "博物馆是另一个选项。我想去室内的理由是下雨。",
+          "wordIds": ["word-option", "word-reason", "word-museum"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "preferences-and-reasons-recognize-option-reason-other",
+          "english": "I trust this map.",
+          "translation": "我信任这张地图。",
+          "wordIds": ["word-i", "word-trust", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-recognize-opinion-idea",
+      "kind": "recognize",
+      "title": "保留个人看法和主意",
+      "prompt": "角色表达短时间散步是个好主意的个人看法。",
+      "requiresWordIds": [
+        "word-opinion",
+        "word-idea",
+        "word-short",
+        "word-walk",
+        "word-good",
+        "word-favorite",
+        "word-garden"
+      ],
+      "speaker": "虚构角色",
+      "line": "In my opinion, a short walk is a good idea.",
+      "lineTranslation": "在我看来，短时间散步是个好主意。",
+      "options": [
+        {
+          "id": "preferences-and-reasons-recognize-opinion-idea-right",
+          "english": "In my opinion, a short walk is a good idea.",
+          "translation": "在我看来，短时间散步是个好主意。",
+          "wordIds": ["word-opinion", "word-idea", "word-short", "word-walk", "word-good"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "preferences-and-reasons-recognize-opinion-idea-other",
+          "english": "The garden is my favorite place.",
+          "translation": "花园是我最喜欢的地方。",
+          "wordIds": ["word-favorite", "word-garden"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-recognize-mind-care",
+      "kind": "recognize",
+      "title": "问是否介意，再说在意舒适",
+      "prompt": "角色问对方是否介意等，并说明自己在意对方的舒适。",
+      "requiresWordIds": [
+        "word-mind",
+        "word-care",
+        "word-wait",
+        "word-i",
+        "word-free",
+        "word-ticket",
+        "word-surprise"
+      ],
+      "speaker": "虚构角色",
+      "line": "Do you mind waiting here? I care about your comfort.",
+      "lineTranslation": "你介意在这里等吗？我在意你是否舒适。",
+      "options": [
+        {
+          "id": "preferences-and-reasons-recognize-mind-care-right",
+          "english": "Do you mind waiting here? I care about your comfort.",
+          "translation": "你介意在这里等吗？我在意你是否舒适。",
+          "wordIds": ["word-mind", "word-care", "word-wait", "word-i"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "preferences-and-reasons-recognize-mind-care-other",
+          "english": "The free ticket is a surprise.",
+          "translation": "免费票是个惊喜。",
+          "wordIds": ["word-free", "word-ticket", "word-surprise"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-recognize-trust-surprise",
+      "kind": "recognize",
+      "title": "信任地图与免费票的惊喜",
+      "prompt": "角色说信任本课给定地图，并对已给定免费票感到惊喜。",
+      "requiresWordIds": [
+        "word-i",
+        "word-trust",
+        "word-surprise",
+        "word-map",
+        "word-free",
+        "word-ticket",
+        "word-mind",
+        "word-wait"
+      ],
+      "speaker": "虚构角色",
+      "line": "I trust this map. The free ticket is a surprise.",
+      "lineTranslation": "我信任这张地图。免费票是个惊喜。",
+      "options": [
+        {
+          "id": "preferences-and-reasons-recognize-trust-surprise-right",
+          "english": "I trust this map. The free ticket is a surprise.",
+          "translation": "我信任这张地图。免费票是个惊喜。",
+          "wordIds": ["word-i", "word-trust", "word-surprise", "word-map", "word-free", "word-ticket"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "preferences-and-reasons-recognize-trust-surprise-other",
+          "english": "Do you mind waiting here?",
+          "translation": "你介意在这里等吗？",
+          "wordIds": ["word-mind", "word-wait"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-order-opinion",
+      "kind": "order",
+      "title": "拼出个人看法",
+      "prompt": "把好主意保留为自己的意见。",
+      "requiresWordIds": ["word-opinion", "word-short", "word-walk", "word-good", "word-idea"],
+      "speaker": "你",
+      "tokens": ["In", "my", "opinion,", "a", "short", "walk", "is", "a", "good", "idea."],
+      "options": [
+        {
+          "id": "preferences-and-reasons-order-opinion-right",
+          "english": "In my opinion, a short walk is a good idea.",
+          "translation": "在我看来，短时间散步是个好主意。",
+          "wordIds": ["word-opinion", "word-short", "word-walk", "word-good", "word-idea"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-choose-favorite",
+      "kind": "choice",
+      "title": "选角色最喜欢的地方",
+      "prompt": "你可给角色选择花园或博物馆作为最喜欢的地方。",
+      "requiresWordIds": ["word-garden", "word-favorite", "word-museum"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "preferences-and-reasons-choose-favorite-garden",
+          "english": "The garden is my favorite place.",
+          "translation": "花园是我最喜欢的地方。",
+          "wordIds": ["word-garden", "word-favorite"],
+          "acceptable": true,
+          "feedback": "你选择了最喜欢花园，后面会沿用这个选择。",
+          "effects": { "favorite": "garden" }
+        },
+        {
+          "id": "preferences-and-reasons-choose-favorite-museum",
+          "english": "The museum is my favorite place.",
+          "translation": "博物馆是我最喜欢的地方。",
+          "wordIds": ["word-museum", "word-favorite"],
+          "acceptable": true,
+          "feedback": "你选择了最喜欢博物馆，后面会沿用这个选择。",
+          "effects": { "favorite": "museum" }
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-express-favorite",
+      "kind": "express",
+      "title": "保留最喜欢的程度",
+      "prompt": "说你所选的最喜欢地点，不能只改为一般喜欢。",
+      "requiresWordIds": ["word-garden", "word-favorite", "word-museum"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "favorite": "garden" },
+          "options": [
+            {
+              "id": "preferences-and-reasons-favorite-garden",
+              "english": "The garden is my favorite place.",
+              "translation": "花园是我最喜欢的地方。",
+              "wordIds": ["word-garden", "word-favorite"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The garden is my favorite place.",
+                "My favorite place is the garden.",
+                "The place I like best is the garden."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "favorite": "museum" },
+          "options": [
+            {
+              "id": "preferences-and-reasons-favorite-museum",
+              "english": "The museum is my favorite place.",
+              "translation": "博物馆是我最喜欢的地方。",
+              "wordIds": ["word-museum", "word-favorite"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The museum is my favorite place.",
+                "My favorite place is the museum.",
+                "The place I like best is the museum."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-choose-request",
+      "kind": "choice",
+      "title": "选要征求意见的行动",
+      "prompt": "可问同伴是否介意在这里等待，或是否介意散步。",
+      "requiresWordIds": ["word-mind", "word-wait", "word-walk"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "preferences-and-reasons-choose-request-wait",
+          "english": "Do you mind waiting here?",
+          "translation": "你介意在这里等吗？",
+          "wordIds": ["word-mind", "word-wait"],
+          "acceptable": true,
+          "feedback": "你选择了询问是否介意在这里等，后面会沿用这个选择。",
+          "effects": { "request": "wait" }
+        },
+        {
+          "id": "preferences-and-reasons-choose-request-walk",
+          "english": "Do you mind going for a walk?",
+          "translation": "你介意去散步吗？",
+          "wordIds": ["word-mind", "word-walk"],
+          "acceptable": true,
+          "feedback": "你选择了询问是否介意去散步，后面会沿用这个选择。",
+          "effects": { "request": "walk" }
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-express-request",
+      "kind": "express",
+      "title": "礼貌地征求同伴意见",
+      "prompt": "沿用所选行动，仅提出询问，不假定已得到同意。",
+      "requiresWordIds": ["word-mind", "word-wait", "word-walk"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "request": "wait" },
+          "options": [
+            {
+              "id": "preferences-and-reasons-request-wait",
+              "english": "Do you mind waiting here?",
+              "translation": "你介意在这里等吗？",
+              "wordIds": ["word-mind", "word-wait"],
+              "acceptable": true,
+              "feedback": "你征求了等待的意见，情境还没有给出同意或拒绝答复。",
+              "accepted": [
+                "Do you mind waiting here?",
+                "Would you mind waiting here?",
+                "Could you tell me whether you mind waiting here?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "request": "walk" },
+          "options": [
+            {
+              "id": "preferences-and-reasons-request-walk",
+              "english": "Do you mind going for a walk?",
+              "translation": "你介意去散步吗？",
+              "wordIds": ["word-mind", "word-walk"],
+              "acceptable": true,
+              "feedback": "你征求了散步的意见，情境还没有给出同意或拒绝答复。",
+              "accepted": [
+                "Do you mind going for a walk?",
+                "Would you mind taking a walk?",
+                "Could you tell me whether you mind going for a walk?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-preferences-and-reasons-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "favorite": "garden", "request": "wait" },
+          "prompt": "这次角色最喜欢花园，并问同伴是否介意在这里等待；这项征求意见还没有同意或拒绝答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "preferences-and-reasons-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "preferences-and-reasons-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "favorite": "garden", "request": "walk" },
+          "prompt": "这次角色最喜欢花园，并问同伴是否介意去散步；这项征求意见还没有同意或拒绝答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "preferences-and-reasons-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "preferences-and-reasons-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "favorite": "museum", "request": "wait" },
+          "prompt": "这次角色最喜欢博物馆，并问同伴是否介意在这里等待；这项征求意见还没有同意或拒绝答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "preferences-and-reasons-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "preferences-and-reasons-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "favorite": "museum", "request": "walk" },
+          "prompt": "这次角色最喜欢博物馆，并问同伴是否介意去散步；这项征求意见还没有同意或拒绝答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "preferences-and-reasons-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "preferences-and-reasons-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构出游卡练习 favorite/choice/reason/opinion 等词，表达地点偏好，再询问同伴是否介意等待或散步；不假定已经得到同意。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 54,
+    "theme": "feelings"
+  }
+}

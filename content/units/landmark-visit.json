@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-landmark-visit",
+  "type": "teaching",
+  "title": "认艺术与城市地标，再请求参观票",
+  "description": "读虚构城市地标图，辨认艺术雕塑、雕像纪念碑、城堡宫殿、教堂寺庙、广场与塔，再选择城堡或寺庙并请求模拟票。",
+  "contextDefaults": {
+    "landmark": null
+  },
+  "words": [
+    {
+      "id": "word-art",
+      "english": "art",
+      "translation": "艺术",
+      "example": "This sculpture is a work of art.",
+      "exampleTranslation": "这件雕塑是一件艺术作品。"
+    },
+    {
+      "id": "word-sculpture",
+      "english": "sculpture",
+      "translation": "雕塑；雕塑作品",
+      "example": "This sculpture is a work of art.",
+      "exampleTranslation": "这件雕塑是一件艺术作品。"
+    },
+    {
+      "id": "word-statue",
+      "english": "statue",
+      "translation": "雕像",
+      "example": "The statue is beside the monument.",
+      "exampleTranslation": "雕像在纪念碑旁。"
+    },
+    {
+      "id": "word-monument",
+      "english": "monument",
+      "translation": "纪念碑；纪念建筑",
+      "example": "The statue is beside the monument.",
+      "exampleTranslation": "雕像在纪念碑旁。"
+    },
+    {
+      "id": "word-castle",
+      "english": "castle",
+      "translation": "城堡",
+      "example": "The castle is near the palace. A castle ticket, please. Can I have a ticket for the castle, please? Could I have a ticket for the castle, please? I'd like a ticket for the castle, please. May I have a ticket for the castle, please?",
+      "exampleTranslation": "城堡在宫殿附近。 请给我一张城堡参观票。 可以请你给我一张城堡参观票吗？ 可以请你给我一张城堡参观票吗？ 可以请你给我一张城堡参观票吗？ 可以请你给我一张城堡参观票吗？"
+    },
+    {
+      "id": "word-palace",
+      "english": "palace",
+      "translation": "宫殿",
+      "example": "The castle is near the palace.",
+      "exampleTranslation": "城堡在宫殿附近。"
+    },
+    {
+      "id": "word-church",
+      "english": "church",
+      "translation": "教堂",
+      "example": "The church and temple are on this map.",
+      "exampleTranslation": "这张地图上有教堂和寺庙。"
+    },
+    {
+      "id": "word-temple",
+      "english": "temple",
+      "translation": "寺庙",
+      "example": "The church and temple are on this map. A temple ticket, please. Can I have a ticket for the temple, please? Could I have a ticket for the temple, please? I'd like a ticket for the temple, please. May I have a ticket for the temple, please?",
+      "exampleTranslation": "这张地图上有教堂和寺庙。 请给我一张寺庙参观票。 可以请你给我一张寺庙参观票吗？ 可以请你给我一张寺庙参观票吗？ 可以请你给我一张寺庙参观票吗？ 可以请你给我一张寺庙参观票吗？"
+    },
+    {
+      "id": "word-square",
+      "english": "square",
+      "translation": "广场",
+      "example": "The tower is in the square.",
+      "exampleTranslation": "塔在广场上。"
+    },
+    {
+      "id": "word-tower",
+      "english": "tower",
+      "translation": "塔",
+      "example": "The tower is in the square.",
+      "exampleTranslation": "塔在广场上。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The castle is near the palace.",
+      "exampleTranslation": "城堡在宫殿附近。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The church and temple are on this map.",
+      "exampleTranslation": "这张地图上有教堂和寺庙。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "A castle ticket, please. A temple ticket, please. Can I have a ticket for the castle, please? Can I have a ticket for the temple, please?",
+      "exampleTranslation": "请给我一张城堡参观票。 请给我一张寺庙参观票。 可以请你给我一张城堡参观票吗？ 可以请你给我一张寺庙参观票吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A castle ticket, please. A temple ticket, please. Can I have a ticket for the castle, please? Can I have a ticket for the temple, please?",
+      "exampleTranslation": "请给我一张城堡参观票。 请给我一张寺庙参观票。 可以请你给我一张城堡参观票吗？ 可以请你给我一张寺庙参观票吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a ticket for the castle, please? Can I have a ticket for the temple, please?",
+      "exampleTranslation": "可以请你给我一张城堡参观票吗？ 可以请你给我一张寺庙参观票吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have a ticket for the castle, please? Can I have a ticket for the temple, please?",
+      "exampleTranslation": "可以请你给我一张城堡参观票吗？ 可以请你给我一张寺庙参观票吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-landmark-visit-1",
+      "title": "艺术作品与纪念地标",
+      "wordIds": ["word-art", "word-sculpture", "word-statue", "word-monument", "word-castle", "word-palace"]
+    },
+    {
+      "id": "group-landmark-visit-2",
+      "title": "城堡宫殿与教堂寺庙",
+      "wordIds": ["word-church", "word-temple", "word-square", "word-tower", "word-near", "word-map"]
+    },
+    {
+      "id": "group-landmark-visit-3",
+      "title": "广场、塔与参观票请求",
+      "wordIds": ["word-ticket", "word-please", "word-can", "word-have"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "landmark",
+      "title": "本次请求并收到的模拟参观票",
+      "values": {
+        "castle": "城堡参观票",
+        "temple": "寺庙参观票"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-landmark-visit-teach-1",
+      "kind": "teach",
+      "title": "艺术作品与纪念地标",
+      "prompt": "这些都是虚构地图和展品卡；art 是艺术，sculpture 在这里是一件雕塑作品。",
+      "requiresWordIds": [],
+      "groupId": "group-landmark-visit-1"
+    },
+    {
+      "id": "unit-landmark-visit-teach-2",
+      "kind": "teach",
+      "title": "城堡宫殿与教堂寺庙",
+      "prompt": "各建筑按图片标注辨认，位置不推广为真实地理事实。",
+      "requiresWordIds": [],
+      "groupId": "group-landmark-visit-2"
+    },
+    {
+      "id": "unit-landmark-visit-teach-3",
+      "kind": "teach",
+      "title": "广场、塔与参观票请求",
+      "prompt": "两种完整参观票请求先提供；明确模拟给票回复后才说收到。",
+      "requiresWordIds": [],
+      "groupId": "group-landmark-visit-3"
+    },
+    {
+      "id": "unit-landmark-visit-art-sculpture",
+      "kind": "recognize",
+      "title": "读艺术与雕塑作品",
+      "prompt": "展品卡A明确是一件雕塑艺术作品。art 在这里按不可数“艺术”理解。",
+      "requiresWordIds": ["word-sculpture", "word-art", "word-monument", "word-castle"],
+      "speaker": "模拟资料卡",
+      "line": "This sculpture is a work of art.",
+      "lineTranslation": "这件雕塑是一件艺术作品。",
+      "options": [
+        {
+          "id": "landmark-visit-art-sculpture-match",
+          "english": "This sculpture is a work of art.",
+          "translation": "这件雕塑是一件艺术作品。",
+          "wordIds": ["word-sculpture", "word-art"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这件雕塑是一件艺术作品。"
+        },
+        {
+          "id": "landmark-visit-art-sculpture-other",
+          "english": "This monument is a castle.",
+          "translation": "这座纪念碑是一座城堡。",
+          "wordIds": ["word-monument", "word-castle"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这件雕塑是一件艺术作品。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-statue-monument",
+      "kind": "recognize",
+      "title": "分清雕像和纪念碑",
+      "prompt": "地图B给定雕像在纪念碑旁；两个标注是不同物件。",
+      "requiresWordIds": ["word-statue", "word-monument", "word-tower"],
+      "speaker": "模拟资料卡",
+      "line": "The statue is beside the monument.",
+      "lineTranslation": "雕像在纪念碑旁。",
+      "options": [
+        {
+          "id": "landmark-visit-statue-monument-match",
+          "english": "The statue is beside the monument.",
+          "translation": "雕像在纪念碑旁。",
+          "wordIds": ["word-statue", "word-monument"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：雕像在纪念碑旁。"
+        },
+        {
+          "id": "landmark-visit-statue-monument-other",
+          "english": "The statue is beside the tower.",
+          "translation": "雕像在塔旁。",
+          "wordIds": ["word-statue", "word-tower"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“雕像在纪念碑旁。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-castle-palace",
+      "kind": "recognize",
+      "title": "读城堡与宫殿的位置",
+      "prompt": "地图C给定城堡在宫殿附近；不是教堂附近。",
+      "requiresWordIds": ["word-castle", "word-near", "word-palace", "word-church"],
+      "speaker": "模拟资料卡",
+      "line": "The castle is near the palace.",
+      "lineTranslation": "城堡在宫殿附近。",
+      "options": [
+        {
+          "id": "landmark-visit-castle-palace-match",
+          "english": "The castle is near the palace.",
+          "translation": "城堡在宫殿附近。",
+          "wordIds": ["word-castle", "word-near", "word-palace"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：城堡在宫殿附近。"
+        },
+        {
+          "id": "landmark-visit-castle-palace-other",
+          "english": "The castle is near the church.",
+          "translation": "城堡在教堂附近。",
+          "wordIds": ["word-castle", "word-near", "word-church"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“城堡在宫殿附近。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-church-temple",
+      "kind": "recognize",
+      "title": "读教堂和寺庙的两个名称",
+      "prompt": "地图D标着 Church / Temple。这里只辨认给定建筑名称。",
+      "requiresWordIds": ["word-church", "word-temple", "word-map", "word-palace", "word-tower"],
+      "speaker": "模拟资料卡",
+      "line": "The church and temple are on this map.",
+      "lineTranslation": "这张地图上有教堂和寺庙。",
+      "options": [
+        {
+          "id": "landmark-visit-church-temple-match",
+          "english": "The church and temple are on this map.",
+          "translation": "这张地图上有教堂和寺庙。",
+          "wordIds": ["word-church", "word-temple", "word-map"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这张地图上有教堂和寺庙。"
+        },
+        {
+          "id": "landmark-visit-church-temple-other",
+          "english": "The palace and tower are on this map.",
+          "translation": "这张地图上有宫殿和塔。",
+          "wordIds": ["word-palace", "word-tower", "word-map"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这张地图上有教堂和寺庙。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-tower-square",
+      "kind": "recognize",
+      "title": "读广场上的塔",
+      "prompt": "地图E把塔标在广场内，宫殿在另一张地图。",
+      "requiresWordIds": ["word-tower", "word-square", "word-palace"],
+      "speaker": "模拟资料卡",
+      "line": "The tower is in the square.",
+      "lineTranslation": "塔在广场上。",
+      "options": [
+        {
+          "id": "landmark-visit-tower-square-match",
+          "english": "The tower is in the square.",
+          "translation": "塔在广场上。",
+          "wordIds": ["word-tower", "word-square"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：塔在广场上。"
+        },
+        {
+          "id": "landmark-visit-tower-square-other",
+          "english": "The tower is in the palace.",
+          "translation": "塔在宫殿里。",
+          "wordIds": ["word-tower", "word-palace"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“塔在广场上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-order-square",
+      "kind": "order",
+      "title": "拼出塔在广场上的整句",
+      "prompt": "按地图E给定位置拼句。",
+      "requiresWordIds": ["word-tower", "word-square"],
+      "tokens": ["The tower", "is", "in the square"],
+      "options": [
+        {
+          "id": "landmark-visit-order-square-sentence",
+          "english": "The tower is in the square.",
+          "translation": "塔在广场上。",
+          "wordIds": ["word-tower", "word-square"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：塔在广场上。"
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-choose-landmark",
+      "kind": "choice",
+      "title": "选本次参观的示例地标",
+      "prompt": "模拟票台明确有城堡和寺庙演示参观票；只适用于本练习，不推广真实建筑的票务规则。",
+      "requiresWordIds": ["word-castle", "word-ticket", "word-please", "word-temple"],
+      "speaker": "模拟票台接待员",
+      "line": "We have sample tickets for the castle and the temple.",
+      "lineTranslation": "我们有城堡和寺庙的演示参观票。",
+      "clarification": {
+        "english": "Is the tower in the square?",
+        "translation": "塔在广场上吗？",
+        "reply": "Yes. The tower is in the square on this map.",
+        "replyTranslation": "是的，这张地图上的塔在广场上。"
+      },
+      "options": [
+        {
+          "id": "landmark-visit-choose-landmark-castle",
+          "english": "A castle ticket, please.",
+          "translation": "请给我一张城堡参观票。",
+          "wordIds": ["word-castle", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“城堡”，后续按这个真实选择表达。",
+          "effects": {
+            "landmark": "castle"
+          }
+        },
+        {
+          "id": "landmark-visit-choose-landmark-temple",
+          "english": "A temple ticket, please.",
+          "translation": "请给我一张寺庙参观票。",
+          "wordIds": ["word-temple", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“寺庙”，后续按这个真实选择表达。",
+          "effects": {
+            "landmark": "temple"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-express-ticket",
+      "kind": "express",
+      "title": "请求实际所选地标的票",
+      "prompt": "请请求刚才选的模拟参观票，随后读明确给票回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-ticket",
+        "word-castle",
+        "word-please",
+        "word-temple"
+      ],
+      "speaker": "模拟票台接待员",
+      "cases": [
+        {
+          "when": {
+            "landmark": "castle"
+          },
+          "prompt": "你选择了城堡。请请求该地标的演示参观票。",
+          "line": "Which sample ticket would you like?",
+          "lineTranslation": "你想要哪种演示参观票？",
+          "options": [
+            {
+              "id": "landmark-visit-express-ticket-castle",
+              "english": "Can I have a ticket for the castle, please?",
+              "translation": "可以请你给我一张城堡参观票吗？",
+              "wordIds": ["word-can", "word-have", "word-ticket", "word-castle", "word-please"],
+              "acceptable": true,
+              "feedback": "票台明确模拟回复：“Here is your sample ticket for the castle.”——这是你的城堡演示参观票。现在模拟给票已确认，没有真实买票或入场。",
+              "accepted": [
+                "Could I have a ticket for the castle, please?",
+                "I'd like a ticket for the castle, please.",
+                "May I have a ticket for the castle, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "landmark": "temple"
+          },
+          "prompt": "你选择了寺庙。请请求该地标的演示参观票。",
+          "line": "Which sample ticket would you like?",
+          "lineTranslation": "你想要哪种演示参观票？",
+          "options": [
+            {
+              "id": "landmark-visit-express-ticket-temple",
+              "english": "Can I have a ticket for the temple, please?",
+              "translation": "可以请你给我一张寺庙参观票吗？",
+              "wordIds": ["word-can", "word-have", "word-ticket", "word-temple", "word-please"],
+              "acceptable": true,
+              "feedback": "票台明确模拟回复：“Here is your sample ticket for the temple.”——这是你的寺庙演示参观票。现在模拟给票已确认，没有真实买票或入场。",
+              "accepted": [
+                "Could I have a ticket for the temple, please?",
+                "I'd like a ticket for the temple, please.",
+                "May I have a ticket for the temple, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-landmark-visit-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "landmark": "castle"
+          },
+          "prompt": "你读了五张艺术与城市地标图。本次实际请求城堡演示参观票，票台明确给出对应票卡；没有真实票价、宗教场所规则或入场承诺。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "landmark-visit-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "landmark-visit-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "landmark": "temple"
+          },
+          "prompt": "你读了五张艺术与城市地标图。本次实际请求寺庙演示参观票，票台明确给出对应票卡；没有真实票价、宗教场所规则或入场承诺。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "landmark-visit-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "landmark-visit-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "读虚构城市地标图，辨认艺术雕塑、雕像纪念碑、城堡宫殿、教堂寺庙、广场与塔，再选择城堡或寺庙并请求模拟票。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 77,
+    "theme": "travel"
+  }
+}

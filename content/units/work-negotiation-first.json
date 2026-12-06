@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-negotiation-first",
+  "type": "teaching",
+  "title": "提出观点并协商安排",
+  "description": "在提出观点并协商安排的情境里学习新词，听懂例句，并练习说清下一步计划。",
+  "contextDefaults": {
+    "focus": null
+  },
+  "words": [
+    {
+      "id": "word-negotiate",
+      "english": "negotiate",
+      "translation": "协商；谈判",
+      "example": "We will negotiate the price during the negotiation. I will negotiate the price. I am going to negotiate the price. I plan to negotiate the price.",
+      "exampleTranslation": "我们会在谈判中协商价格。 我会协商价格。 我打算协商价格。 我计划协商价格。"
+    },
+    {
+      "id": "word-negotiation",
+      "english": "negotiation",
+      "translation": "协商；谈判",
+      "example": "We will negotiate the price during the negotiation.",
+      "exampleTranslation": "我们会在谈判中协商价格。"
+    },
+    {
+      "id": "word-compromise",
+      "english": "compromise",
+      "translation": "折中；妥协",
+      "example": "We hope to persuade both teams to accept a compromise. I will read the compromise plan. I am going to read the compromise plan. I plan to read the compromise plan.",
+      "exampleTranslation": "我们希望说服两个团队接受折中方案。 我会阅读折中方案。 我打算阅读折中方案。 我计划阅读折中方案。"
+    },
+    {
+      "id": "word-persuade",
+      "english": "persuade",
+      "translation": "说服；劝说",
+      "example": "We hope to persuade both teams to accept a compromise.",
+      "exampleTranslation": "我们希望说服两个团队接受折中方案。"
+    },
+    {
+      "id": "word-persuasion",
+      "english": "persuasion",
+      "translation": "说服；劝说过程",
+      "example": "Careful persuasion may convince them to try the plan.",
+      "exampleTranslation": "耐心劝说可能使他们愿意尝试这个计划。"
+    },
+    {
+      "id": "word-convince",
+      "english": "convince",
+      "translation": "使信服；说服",
+      "example": "Careful persuasion may convince them to try the plan.",
+      "exampleTranslation": "耐心劝说可能使他们愿意尝试这个计划。"
+    },
+    {
+      "id": "word-conviction",
+      "english": "conviction",
+      "translation": "坚定信念；确信",
+      "example": "She will assert her view with conviction.",
+      "exampleTranslation": "她会坚定地表明自己的观点。"
+    },
+    {
+      "id": "word-assert",
+      "english": "assert",
+      "translation": "明确主张；断言",
+      "example": "She will assert her view with conviction.",
+      "exampleTranslation": "她会坚定地表明自己的观点。"
+    },
+    {
+      "id": "word-assertion",
+      "english": "assertion",
+      "translation": "明确主张；断言",
+      "example": "Please emphasize the evidence behind this assertion.",
+      "exampleTranslation": "请强调支持这项主张的证据。"
+    },
+    {
+      "id": "word-emphasize",
+      "english": "emphasize",
+      "translation": "强调",
+      "example": "Please emphasize the evidence behind this assertion.",
+      "exampleTranslation": "请强调支持这项主张的证据。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will negotiate the price. I will read the compromise plan.",
+      "exampleTranslation": "我会协商价格。 我会阅读折中方案。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the compromise plan.",
+      "exampleTranslation": "我会阅读折中方案。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the plan.",
+      "exampleTranslation": "我会核对计划。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-negotiation-first-1",
+      "title": "词卡 1",
+      "wordIds": ["word-negotiate", "word-negotiation", "word-compromise", "word-persuade", "word-persuasion"]
+    },
+    {
+      "id": "group-work-negotiation-first-2",
+      "title": "词卡 2",
+      "wordIds": ["word-convince", "word-conviction", "word-assert", "word-assertion", "word-emphasize"]
+    },
+    {
+      "id": "group-work-negotiation-first-3",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会协商价格。",
+        "b": "我会阅读折中方案。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-negotiation-first-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-first-1"
+    },
+    {
+      "id": "unit-work-negotiation-first-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-first-2"
+    },
+    {
+      "id": "unit-work-negotiation-first-teach-3",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-negotiation-first-3"
+    },
+    {
+      "id": "unit-work-negotiation-first-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-negotiate", "word-negotiation", "word-compromise", "word-persuade"],
+      "speaker": "同事 Jo",
+      "line": "We will negotiate the price during the negotiation.",
+      "lineTranslation": "我们会在谈判中协商价格。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-recognize-1-yes",
+          "english": "We will negotiate the price during the negotiation.",
+          "translation": "我们会在谈判中协商价格。",
+          "wordIds": ["word-negotiate", "word-negotiation"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-first-recognize-1-other",
+          "english": "We hope to persuade both teams to accept a compromise.",
+          "translation": "我们希望说服两个团队接受折中方案。",
+          "wordIds": ["word-compromise", "word-persuade"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-first-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-compromise", "word-persuade", "word-persuasion", "word-convince"],
+      "speaker": "同事 Jo",
+      "line": "We hope to persuade both teams to accept a compromise.",
+      "lineTranslation": "我们希望说服两个团队接受折中方案。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-recognize-2-yes",
+          "english": "We hope to persuade both teams to accept a compromise.",
+          "translation": "我们希望说服两个团队接受折中方案。",
+          "wordIds": ["word-compromise", "word-persuade"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-first-recognize-2-other",
+          "english": "Careful persuasion may convince them to try the plan.",
+          "translation": "耐心劝说可能使他们愿意尝试这个计划。",
+          "wordIds": ["word-persuasion", "word-convince"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-first-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-persuasion", "word-convince", "word-conviction", "word-assert"],
+      "speaker": "同事 Jo",
+      "line": "Careful persuasion may convince them to try the plan.",
+      "lineTranslation": "耐心劝说可能使他们愿意尝试这个计划。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-recognize-3-yes",
+          "english": "Careful persuasion may convince them to try the plan.",
+          "translation": "耐心劝说可能使他们愿意尝试这个计划。",
+          "wordIds": ["word-persuasion", "word-convince"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-first-recognize-3-other",
+          "english": "She will assert her view with conviction.",
+          "translation": "她会坚定地表明自己的观点。",
+          "wordIds": ["word-conviction", "word-assert"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-first-recognize-4",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-conviction", "word-assert", "word-assertion", "word-emphasize"],
+      "speaker": "同事 Jo",
+      "line": "She will assert her view with conviction.",
+      "lineTranslation": "她会坚定地表明自己的观点。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-recognize-4-yes",
+          "english": "She will assert her view with conviction.",
+          "translation": "她会坚定地表明自己的观点。",
+          "wordIds": ["word-conviction", "word-assert"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-first-recognize-4-other",
+          "english": "Please emphasize the evidence behind this assertion.",
+          "translation": "请强调支持这项主张的证据。",
+          "wordIds": ["word-assertion", "word-emphasize"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-first-recognize-5",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-assertion", "word-emphasize", "word-negotiate", "word-negotiation"],
+      "speaker": "同事 Jo",
+      "line": "Please emphasize the evidence behind this assertion.",
+      "lineTranslation": "请强调支持这项主张的证据。",
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-recognize-5-yes",
+          "english": "Please emphasize the evidence behind this assertion.",
+          "translation": "请强调支持这项主张的证据。",
+          "wordIds": ["word-assertion", "word-emphasize"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-negotiation-first-recognize-5-other",
+          "english": "We will negotiate the price during the negotiation.",
+          "translation": "我们会在谈判中协商价格。",
+          "wordIds": ["word-negotiate", "word-negotiation"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-first-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-negotiate", "word-i"],
+      "tokens": ["negotiate", "the", "price.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-order-plan",
+          "english": "I will negotiate the price.",
+          "translation": "我会协商价格。",
+          "wordIds": ["word-negotiate", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will negotiate the price.",
+            "I am going to negotiate the price.",
+            "I plan to negotiate the price."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-first-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-negotiate",
+        "word-compromise",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-choose-focus-a",
+          "english": "I will negotiate the price.",
+          "translation": "我会协商价格。",
+          "wordIds": ["word-negotiate", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will negotiate the price.",
+            "I am going to negotiate the price.",
+            "I plan to negotiate the price."
+          ]
+        },
+        {
+          "id": "unit-work-negotiation-first-choose-focus-b",
+          "english": "I will read the compromise plan.",
+          "translation": "我会阅读折中方案。",
+          "wordIds": ["word-compromise", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will read the compromise plan.",
+            "I am going to read the compromise plan.",
+            "I plan to read the compromise plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-negotiation-first-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-negotiate",
+        "word-compromise",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-first-express-focus-a",
+              "english": "I will negotiate the price.",
+              "translation": "我会协商价格。",
+              "wordIds": ["word-negotiate", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will negotiate the price.",
+                "I am going to negotiate the price.",
+                "I plan to negotiate the price."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-negotiation-first-express-focus-b",
+              "english": "I will read the compromise plan.",
+              "translation": "我会阅读折中方案。",
+              "wordIds": ["word-compromise", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the compromise plan.",
+                "I am going to read the compromise plan.",
+                "I plan to read the compromise plan."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-negotiation-first-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-negotiation-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 236,
+    "theme": "work",
+    "summary": "提出观点并协商安排；澄清理由并回应提议；处理不同意见并寻求建议"
+  }
+}

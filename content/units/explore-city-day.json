@@ -1,0 +1,899 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-explore-city-day",
+  "type": "application",
+  "title": "综合：选自然地点、地标和活动",
+  "description": "按虚构城市路线卡选择海滩或高山、城堡或寺庙、音乐会或节庆，三个选择都有给定可行安排，最后表达活动前的两个地点。",
+  "contextDefaults": {
+    "outdoor": null,
+    "landmark": null,
+    "event": null
+  },
+  "words": [
+    {
+      "id": "word-beach",
+      "english": "beach",
+      "translation": "海滩",
+      "example": "The beach is beside the sea. The mountain has a view of the forest. I want to go to the beach. I'll go to the beach and the castle before the concert. I'll go to the beach and the castle before the festival. I'll go to the beach and the temple before the concert. I'll go to the beach and the temple before the festival.",
+      "exampleTranslation": "海滩在海边，从高山上能看到森林。 我想去海滩。 我会在音乐会前去海滩和城堡。 我会在节庆活动前去海滩和城堡。 我会在音乐会前去海滩和寺庙。 我会在节庆活动前去海滩和寺庙。"
+    },
+    {
+      "id": "word-sea",
+      "english": "sea",
+      "translation": "海",
+      "example": "The beach is beside the sea. The mountain has a view of the forest.",
+      "exampleTranslation": "海滩在海边，从高山上能看到森林。"
+    },
+    {
+      "id": "word-mountain",
+      "english": "mountain",
+      "translation": "山；高山",
+      "example": "The beach is beside the sea. The mountain has a view of the forest. I want to go to the mountain. I'll go to the mountain and the castle before the concert. I'll go to the mountain and the castle before the festival. I'll go to the mountain and the temple before the concert. I'll go to the mountain and the temple before the festival.",
+      "exampleTranslation": "海滩在海边，从高山上能看到森林。 我想去高山。 我会在音乐会前去高山和城堡。 我会在节庆活动前去高山和城堡。 我会在音乐会前去高山和寺庙。 我会在节庆活动前去高山和寺庙。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The beach is beside the sea. The mountain has a view of the forest. The concert is at the theater. The festival has a show. Can I have a map, please?",
+      "exampleTranslation": "海滩在海边，从高山上能看到森林。 音乐会在剧院，节庆里有一场演出。 可以请你给我一张地图吗？"
+    },
+    {
+      "id": "word-view",
+      "english": "view",
+      "translation": "景色；视野",
+      "example": "The beach is beside the sea. The mountain has a view of the forest.",
+      "exampleTranslation": "海滩在海边，从高山上能看到森林。"
+    },
+    {
+      "id": "word-forest",
+      "english": "forest",
+      "translation": "森林",
+      "example": "The beach is beside the sea. The mountain has a view of the forest.",
+      "exampleTranslation": "海滩在海边，从高山上能看到森林。"
+    },
+    {
+      "id": "word-castle",
+      "english": "castle",
+      "translation": "城堡",
+      "example": "The castle is near the temple. The tower is in the square. I want to go to the castle. I'll go to the beach and the castle before the concert. I'll go to the beach and the castle before the festival. I'll go to the mountain and the castle before the concert. I'll go to the mountain and the castle before the festival.",
+      "exampleTranslation": "城堡在寺庙附近，塔在广场上。 我想去城堡。 我会在音乐会前去海滩和城堡。 我会在节庆活动前去海滩和城堡。 我会在音乐会前去高山和城堡。 我会在节庆活动前去高山和城堡。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The castle is near the temple. The tower is in the square.",
+      "exampleTranslation": "城堡在寺庙附近，塔在广场上。"
+    },
+    {
+      "id": "word-temple",
+      "english": "temple",
+      "translation": "寺庙",
+      "example": "The castle is near the temple. The tower is in the square. I want to go to the temple. I'll go to the beach and the temple before the concert. I'll go to the beach and the temple before the festival. I'll go to the mountain and the temple before the concert. I'll go to the mountain and the temple before the festival.",
+      "exampleTranslation": "城堡在寺庙附近，塔在广场上。 我想去寺庙。 我会在音乐会前去海滩和寺庙。 我会在节庆活动前去海滩和寺庙。 我会在音乐会前去高山和寺庙。 我会在节庆活动前去高山和寺庙。"
+    },
+    {
+      "id": "word-tower",
+      "english": "tower",
+      "translation": "塔",
+      "example": "The castle is near the temple. The tower is in the square.",
+      "exampleTranslation": "城堡在寺庙附近，塔在广场上。"
+    },
+    {
+      "id": "word-square",
+      "english": "square",
+      "translation": "广场",
+      "example": "The castle is near the temple. The tower is in the square.",
+      "exampleTranslation": "城堡在寺庙附近，塔在广场上。"
+    },
+    {
+      "id": "word-concert",
+      "english": "concert",
+      "translation": "音乐会",
+      "example": "The concert is at the theater. The festival has a show. I want to go to the concert. I'll go to the beach and the castle before the concert. Before the concert, I'll go to the beach and the castle. I'll go to both the beach and the castle before the concert. The beach and the castle are where I'll go before the concert. I'll go to the beach and the temple before the concert. Before the concert, I'll go to the beach and the temple. I'll go to both the beach and the temple before the concert. The beach and the temple are where I'll go before the concert. I'll go to the mountain and the castle before the concert. Before the concert, I'll go to the mountain and the castle. I'll go to both the mountain and the castle before the concert. The mountain and the castle are where I'll go before the concert. I'll go to the mountain and the temple before the concert. Before the concert, I'll go to the mountain and the temple. I'll go to both the mountain and the temple before the concert. The mountain and the temple are where I'll go before the concert.",
+      "exampleTranslation": "音乐会在剧院，节庆里有一场演出。 我想去音乐会。 我会在音乐会前去海滩和城堡。 我会在音乐会前去海滩和城堡。 我会在音乐会前去海滩和城堡。 我会在音乐会前去海滩和城堡。 我会在音乐会前去海滩和寺庙。 我会在音乐会前去海滩和寺庙。 我会在音乐会前去海滩和寺庙。 我会在音乐会前去海滩和寺庙。 我会在音乐会前去高山和城堡。 我会在音乐会前去高山和城堡。 我会在音乐会前去高山和城堡。 我会在音乐会前去高山和城堡。 我会在音乐会前去高山和寺庙。 我会在音乐会前去高山和寺庙。 我会在音乐会前去高山和寺庙。 我会在音乐会前去高山和寺庙。"
+    },
+    {
+      "id": "word-theater",
+      "english": "theater",
+      "translation": "剧院",
+      "example": "The concert is at the theater. The festival has a show.",
+      "exampleTranslation": "音乐会在剧院，节庆里有一场演出。"
+    },
+    {
+      "id": "word-festival",
+      "english": "festival",
+      "translation": "节庆活动；节日庆典",
+      "example": "The concert is at the theater. The festival has a show. I want to go to the festival. I'll go to the beach and the castle before the festival. Before the festival, I'll go to the beach and the castle. I'll go to both the beach and the castle before the festival. The beach and the castle are where I'll go before the festival. I'll go to the beach and the temple before the festival. Before the festival, I'll go to the beach and the temple. I'll go to both the beach and the temple before the festival. The beach and the temple are where I'll go before the festival. I'll go to the mountain and the castle before the festival. Before the festival, I'll go to the mountain and the castle. I'll go to both the mountain and the castle before the festival. The mountain and the castle are where I'll go before the festival. I'll go to the mountain and the temple before the festival. Before the festival, I'll go to the mountain and the temple. I'll go to both the mountain and the temple before the festival. The mountain and the temple are where I'll go before the festival.",
+      "exampleTranslation": "音乐会在剧院，节庆里有一场演出。 我想去节庆活动。 我会在节庆活动前去海滩和城堡。 我会在节庆活动前去海滩和城堡。 我会在节庆活动前去海滩和城堡。 我会在节庆活动前去海滩和城堡。 我会在节庆活动前去海滩和寺庙。 我会在节庆活动前去海滩和寺庙。 我会在节庆活动前去海滩和寺庙。 我会在节庆活动前去海滩和寺庙。 我会在节庆活动前去高山和城堡。 我会在节庆活动前去高山和城堡。 我会在节庆活动前去高山和城堡。 我会在节庆活动前去高山和城堡。 我会在节庆活动前去高山和寺庙。 我会在节庆活动前去高山和寺庙。 我会在节庆活动前去高山和寺庙。 我会在节庆活动前去高山和寺庙。"
+    },
+    {
+      "id": "word-show",
+      "english": "show",
+      "translation": "演出；节目",
+      "example": "The concert is at the theater. The festival has a show.",
+      "exampleTranslation": "音乐会在剧院，节庆里有一场演出。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a map, please?",
+      "exampleTranslation": "可以请你给我一张地图吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "Can I have a map, please?",
+      "exampleTranslation": "可以请你给我一张地图吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can I have a map, please?",
+      "exampleTranslation": "可以请你给我一张地图吗？"
+    },
+    {
+      "id": "word-want",
+      "english": "want",
+      "translation": "想要；想",
+      "example": "I want to go to the beach. I want to go to the mountain. I want to go to the castle. I want to go to the temple. I want to go to the concert. I want to go to the festival.",
+      "exampleTranslation": "我想去海滩。 我想去高山。 我想去城堡。 我想去寺庙。 我想去音乐会。 我想去节庆活动。"
+    },
+    {
+      "id": "word-go",
+      "english": "go",
+      "translation": "去；前往",
+      "example": "I want to go to the beach. I want to go to the mountain. I want to go to the castle. I want to go to the temple. I want to go to the concert. I want to go to the festival. I'll go to the beach and the castle before the concert. I'll go to the beach and the castle before the festival. I'll go to the beach and the temple before the concert. I'll go to the beach and the temple before the festival. I'll go to the mountain and the castle before the concert. I'll go to the mountain and the castle before the festival. I'll go to the mountain and the temple before the concert. I'll go to the mountain and the temple before the festival.",
+      "exampleTranslation": "我想去海滩。 我想去高山。 我想去城堡。 我想去寺庙。 我想去音乐会。 我想去节庆活动。 我会在音乐会前去海滩和城堡。 我会在节庆活动前去海滩和城堡。 我会在音乐会前去海滩和寺庙。 我会在节庆活动前去海滩和寺庙。 我会在音乐会前去高山和城堡。 我会在节庆活动前去高山和城堡。 我会在音乐会前去高山和寺庙。 我会在节庆活动前去高山和寺庙。"
+    },
+    {
+      "id": "word-will",
+      "english": "will",
+      "translation": "将；愿意",
+      "example": "I'll go to the beach and the castle before the concert. I'll go to the beach and the castle before the festival. I'll go to the beach and the temple before the concert. I'll go to the beach and the temple before the festival. I'll go to the mountain and the castle before the concert. I'll go to the mountain and the castle before the festival. I'll go to the mountain and the temple before the concert. I'll go to the mountain and the temple before the festival.",
+      "exampleTranslation": "我会在音乐会前去海滩和城堡。 我会在节庆活动前去海滩和城堡。 我会在音乐会前去海滩和寺庙。 我会在节庆活动前去海滩和寺庙。 我会在音乐会前去高山和城堡。 我会在节庆活动前去高山和城堡。 我会在音乐会前去高山和寺庙。 我会在节庆活动前去高山和寺庙。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-explore-city-day-1",
+      "title": "自然地点与地标图",
+      "wordIds": [
+        "word-beach",
+        "word-sea",
+        "word-mountain",
+        "word-have",
+        "word-view",
+        "word-forest",
+        "word-castle"
+      ]
+    },
+    {
+      "id": "group-explore-city-day-2",
+      "title": "文化活动与完整游览说法",
+      "wordIds": [
+        "word-near",
+        "word-temple",
+        "word-tower",
+        "word-square",
+        "word-concert",
+        "word-theater",
+        "word-festival"
+      ]
+    },
+    {
+      "id": "group-explore-city-day-3",
+      "title": "按三项选择安排活动前的地点",
+      "wordIds": ["word-show", "word-can", "word-map", "word-please", "word-want", "word-go", "word-will"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "outdoor",
+      "title": "本次模拟自然地点",
+      "values": {
+        "beach": "海滩",
+        "mountain": "高山"
+      }
+    },
+    {
+      "key": "landmark",
+      "title": "本次模拟城市地标",
+      "values": {
+        "castle": "城堡",
+        "temple": "寺庙"
+      }
+    },
+    {
+      "key": "event",
+      "title": "本次模拟活动",
+      "values": {
+        "concert": "音乐会",
+        "festival": "节庆活动"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-explore-city-day-teach-1",
+      "kind": "teach",
+      "title": "自然地点与地标图",
+      "prompt": "先看虚构地图和八种完整游览说法。所有关系都由给定图卡说明。",
+      "requiresWordIds": [],
+      "groupId": "group-explore-city-day-1"
+    },
+    {
+      "id": "unit-explore-city-day-teach-2",
+      "kind": "teach",
+      "title": "文化活动与完整游览说法",
+      "prompt": "路线卡明确八种组合都可在活动前完成；不让初学者推算距离、时刻或真实入场规则。",
+      "requiresWordIds": [],
+      "groupId": "group-explore-city-day-2"
+    },
+    {
+      "id": "unit-explore-city-day-teach-3",
+      "kind": "teach",
+      "title": "按三项选择安排活动前的地点",
+      "prompt": "先提供完整句子，最后表达只用此前的三个选择。",
+      "requiresWordIds": [],
+      "groupId": "group-explore-city-day-3"
+    },
+    {
+      "id": "unit-explore-city-day-outdoor",
+      "kind": "recognize",
+      "title": "先读自然地点地图",
+      "prompt": "地图直接给定海滩在海边，高山上能看到森林。这些只是本模拟图的地点关系。",
+      "requiresWordIds": ["word-beach", "word-sea", "word-mountain", "word-have", "word-view", "word-forest"],
+      "speaker": "模拟资料卡",
+      "line": "The beach is beside the sea. The mountain has a view of the forest.",
+      "lineTranslation": "海滩在海边，从高山上能看到森林。",
+      "options": [
+        {
+          "id": "explore-city-day-outdoor-match",
+          "english": "The beach is beside the sea. The mountain has a view of the forest.",
+          "translation": "海滩在海边，从高山上能看到森林。",
+          "wordIds": ["word-beach", "word-sea", "word-mountain", "word-have", "word-view", "word-forest"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：海滩在海边，从高山上能看到森林。"
+        },
+        {
+          "id": "explore-city-day-outdoor-other",
+          "english": "The mountain is beside the sea. The beach has a view of the forest.",
+          "translation": "高山在海边，从海滩上能看到森林。",
+          "wordIds": ["word-mountain", "word-sea", "word-beach", "word-have", "word-view", "word-forest"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“海滩在海边，从高山上能看到森林。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-landmarks",
+      "kind": "recognize",
+      "title": "读地标图的两个给定关系",
+      "prompt": "地标图给定城堡在寺庙附近，塔在广场上；两个图点明确分开。",
+      "requiresWordIds": ["word-castle", "word-near", "word-temple", "word-tower", "word-square"],
+      "speaker": "模拟资料卡",
+      "line": "The castle is near the temple. The tower is in the square.",
+      "lineTranslation": "城堡在寺庙附近，塔在广场上。",
+      "options": [
+        {
+          "id": "explore-city-day-landmarks-match",
+          "english": "The castle is near the temple. The tower is in the square.",
+          "translation": "城堡在寺庙附近，塔在广场上。",
+          "wordIds": ["word-castle", "word-near", "word-temple", "word-tower", "word-square"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：城堡在寺庙附近，塔在广场上。"
+        },
+        {
+          "id": "explore-city-day-landmarks-other",
+          "english": "The temple is near the tower. The castle is in the square.",
+          "translation": "寺庙在塔附近，城堡在广场上。",
+          "wordIds": ["word-temple", "word-near", "word-tower", "word-castle", "word-square"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“城堡在寺庙附近，塔在广场上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-events",
+      "kind": "recognize",
+      "title": "读音乐会和节庆的场所信息",
+      "prompt": "活动卡给定音乐会在剧院，节庆里有一场演出。本课不操作真实订票。",
+      "requiresWordIds": ["word-concert", "word-theater", "word-festival", "word-have", "word-show"],
+      "speaker": "模拟资料卡",
+      "line": "The concert is at the theater. The festival has a show.",
+      "lineTranslation": "音乐会在剧院，节庆里有一场演出。",
+      "options": [
+        {
+          "id": "explore-city-day-events-match",
+          "english": "The concert is at the theater. The festival has a show.",
+          "translation": "音乐会在剧院，节庆里有一场演出。",
+          "wordIds": ["word-concert", "word-theater", "word-festival", "word-have", "word-show"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：音乐会在剧院，节庆里有一场演出。"
+        },
+        {
+          "id": "explore-city-day-events-other",
+          "english": "The festival is at the theater. The concert has a show.",
+          "translation": "节庆在剧院，音乐会里有一场演出。",
+          "wordIds": ["word-festival", "word-theater", "word-concert", "word-have", "word-show"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“音乐会在剧院，节庆里有一场演出。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-order-map",
+      "kind": "order",
+      "title": "拼出请求路线地图的整句",
+      "prompt": "先练一次请求给定地图的句子。接下来的模拟路线卡直接给出所有组合都能在活动前完成两个地点的安排。",
+      "requiresWordIds": ["word-can", "word-have", "word-map", "word-please"],
+      "tokens": ["Can I have", "a map", "please"],
+      "options": [
+        {
+          "id": "explore-city-day-order-map-sentence",
+          "english": "Can I have a map, please?",
+          "translation": "可以请你给我一张地图吗？",
+          "wordIds": ["word-can", "word-have", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：可以请你给我一张地图吗？"
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-choose-outdoor",
+      "kind": "choice",
+      "title": "选择本次的自然地点",
+      "prompt": "路线卡明确海滩和高山两种示例安排都能完成。选择一个自然地点。",
+      "requiresWordIds": ["word-want", "word-go", "word-beach", "word-mountain"],
+      "speaker": "游客帮助台接待员",
+      "line": "Would you like the beach or the mountain?",
+      "lineTranslation": "你想去海滩还是高山？",
+      "options": [
+        {
+          "id": "explore-city-day-choose-outdoor-beach",
+          "english": "I want to go to the beach.",
+          "translation": "我想去海滩。",
+          "wordIds": ["word-want", "word-go", "word-beach"],
+          "acceptable": true,
+          "feedback": "你选择了“海滩”，后续按这个真实选择表达。",
+          "effects": {
+            "outdoor": "beach"
+          }
+        },
+        {
+          "id": "explore-city-day-choose-outdoor-mountain",
+          "english": "I want to go to the mountain.",
+          "translation": "我想去高山。",
+          "wordIds": ["word-want", "word-go", "word-mountain"],
+          "acceptable": true,
+          "feedback": "你选择了“高山”，后续按这个真实选择表达。",
+          "effects": {
+            "outdoor": "mountain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-choose-landmark",
+      "kind": "choice",
+      "title": "选择本次的城市地标",
+      "prompt": "给定路线卡的城堡或寺庙都可与所选自然地点组合；不需要自行算距离或时间。",
+      "requiresWordIds": ["word-want", "word-go", "word-castle", "word-temple"],
+      "speaker": "游客帮助台接待员",
+      "line": "Would you like the castle or the temple?",
+      "lineTranslation": "你想去城堡还是寺庙？",
+      "options": [
+        {
+          "id": "explore-city-day-choose-landmark-castle",
+          "english": "I want to go to the castle.",
+          "translation": "我想去城堡。",
+          "wordIds": ["word-want", "word-go", "word-castle"],
+          "acceptable": true,
+          "feedback": "你选择了“城堡”，后续按这个真实选择表达。",
+          "effects": {
+            "landmark": "castle"
+          }
+        },
+        {
+          "id": "explore-city-day-choose-landmark-temple",
+          "english": "I want to go to the temple.",
+          "translation": "我想去寺庙。",
+          "wordIds": ["word-want", "word-go", "word-temple"],
+          "acceptable": true,
+          "feedback": "你选择了“寺庙”，后续按这个真实选择表达。",
+          "effects": {
+            "landmark": "temple"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-choose-event",
+      "kind": "choice",
+      "title": "选择两个地点之后的活动",
+      "prompt": "模拟路线卡明确任意两个所选地点都能在音乐会或节庆前完成，活动均给定可参与。选择本次活动。",
+      "requiresWordIds": ["word-want", "word-go", "word-concert", "word-festival"],
+      "speaker": "游客帮助台接待员",
+      "line": "Would you like the concert or the festival after both places?",
+      "lineTranslation": "到过两个地点后，你想去音乐会还是节庆活动？",
+      "clarification": {
+        "english": "Can I go to both places before the event?",
+        "translation": "我可以在活动前去这两个地点吗？",
+        "reply": "Yes. The sample route card allows both visits before either event.",
+        "replyTranslation": "可以，示例路线卡给定两个地点都能在任一活动前完成。"
+      },
+      "options": [
+        {
+          "id": "explore-city-day-choose-event-concert",
+          "english": "I want to go to the concert.",
+          "translation": "我想去音乐会。",
+          "wordIds": ["word-want", "word-go", "word-concert"],
+          "acceptable": true,
+          "feedback": "你选择了“音乐会”，后续按这个真实选择表达。",
+          "effects": {
+            "event": "concert"
+          }
+        },
+        {
+          "id": "explore-city-day-choose-event-festival",
+          "english": "I want to go to the festival.",
+          "translation": "我想去节庆活动。",
+          "wordIds": ["word-want", "word-go", "word-festival"],
+          "acceptable": true,
+          "feedback": "你选择了“节庆活动”，后续按这个真实选择表达。",
+          "effects": {
+            "event": "festival"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-express-final",
+      "kind": "express",
+      "title": "表达三项选择组成的游览安排",
+      "prompt": "自然地点、地标与活动都已选好。请说出在所选活动前去两个所选地点的安排；两地点之间不要求先后顺序。",
+      "requiresWordIds": [
+        "word-will",
+        "word-go",
+        "word-beach",
+        "word-castle",
+        "word-concert",
+        "word-festival",
+        "word-temple",
+        "word-mountain"
+      ],
+      "speaker": "游客帮助台接待员",
+      "cases": [
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "castle",
+            "event": "concert"
+          },
+          "prompt": "你选择了海滩、城堡和音乐会。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-beach-castle-concert",
+              "english": "I'll go to the beach and the castle before the concert.",
+              "translation": "我会在音乐会前去海滩和城堡。",
+              "wordIds": ["word-will", "word-go", "word-beach", "word-castle", "word-concert"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the beach and the castle before the concert.”——你的示例路线是在音乐会前去海滩和城堡。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the concert, I'll go to the beach and the castle.",
+                "I'll go to both the beach and the castle before the concert.",
+                "The beach and the castle are where I'll go before the concert."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "castle",
+            "event": "festival"
+          },
+          "prompt": "你选择了海滩、城堡和节庆活动。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-beach-castle-festival",
+              "english": "I'll go to the beach and the castle before the festival.",
+              "translation": "我会在节庆活动前去海滩和城堡。",
+              "wordIds": ["word-will", "word-go", "word-beach", "word-castle", "word-festival"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the beach and the castle before the festival.”——你的示例路线是在节庆活动前去海滩和城堡。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the festival, I'll go to the beach and the castle.",
+                "I'll go to both the beach and the castle before the festival.",
+                "The beach and the castle are where I'll go before the festival."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "temple",
+            "event": "concert"
+          },
+          "prompt": "你选择了海滩、寺庙和音乐会。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-beach-temple-concert",
+              "english": "I'll go to the beach and the temple before the concert.",
+              "translation": "我会在音乐会前去海滩和寺庙。",
+              "wordIds": ["word-will", "word-go", "word-beach", "word-temple", "word-concert"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the beach and the temple before the concert.”——你的示例路线是在音乐会前去海滩和寺庙。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the concert, I'll go to the beach and the temple.",
+                "I'll go to both the beach and the temple before the concert.",
+                "The beach and the temple are where I'll go before the concert."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "temple",
+            "event": "festival"
+          },
+          "prompt": "你选择了海滩、寺庙和节庆活动。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-beach-temple-festival",
+              "english": "I'll go to the beach and the temple before the festival.",
+              "translation": "我会在节庆活动前去海滩和寺庙。",
+              "wordIds": ["word-will", "word-go", "word-beach", "word-temple", "word-festival"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the beach and the temple before the festival.”——你的示例路线是在节庆活动前去海滩和寺庙。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the festival, I'll go to the beach and the temple.",
+                "I'll go to both the beach and the temple before the festival.",
+                "The beach and the temple are where I'll go before the festival."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "castle",
+            "event": "concert"
+          },
+          "prompt": "你选择了高山、城堡和音乐会。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-mountain-castle-concert",
+              "english": "I'll go to the mountain and the castle before the concert.",
+              "translation": "我会在音乐会前去高山和城堡。",
+              "wordIds": ["word-will", "word-go", "word-mountain", "word-castle", "word-concert"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the mountain and the castle before the concert.”——你的示例路线是在音乐会前去高山和城堡。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the concert, I'll go to the mountain and the castle.",
+                "I'll go to both the mountain and the castle before the concert.",
+                "The mountain and the castle are where I'll go before the concert."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "castle",
+            "event": "festival"
+          },
+          "prompt": "你选择了高山、城堡和节庆活动。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-mountain-castle-festival",
+              "english": "I'll go to the mountain and the castle before the festival.",
+              "translation": "我会在节庆活动前去高山和城堡。",
+              "wordIds": ["word-will", "word-go", "word-mountain", "word-castle", "word-festival"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the mountain and the castle before the festival.”——你的示例路线是在节庆活动前去高山和城堡。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the festival, I'll go to the mountain and the castle.",
+                "I'll go to both the mountain and the castle before the festival.",
+                "The mountain and the castle are where I'll go before the festival."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "temple",
+            "event": "concert"
+          },
+          "prompt": "你选择了高山、寺庙和音乐会。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-mountain-temple-concert",
+              "english": "I'll go to the mountain and the temple before the concert.",
+              "translation": "我会在音乐会前去高山和寺庙。",
+              "wordIds": ["word-will", "word-go", "word-mountain", "word-temple", "word-concert"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the mountain and the temple before the concert.”——你的示例路线是在音乐会前去高山和寺庙。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the concert, I'll go to the mountain and the temple.",
+                "I'll go to both the mountain and the temple before the concert.",
+                "The mountain and the temple are where I'll go before the concert."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "temple",
+            "event": "festival"
+          },
+          "prompt": "你选择了高山、寺庙和节庆活动。给定路线允许先去这两个地点，再去活动；按实际选择表达。",
+          "line": "Which two places will you go to before your event?",
+          "lineTranslation": "你会在所选活动前去哪两个地点？",
+          "options": [
+            {
+              "id": "explore-city-day-express-final-mountain-temple-festival",
+              "english": "I'll go to the mountain and the temple before the festival.",
+              "translation": "我会在节庆活动前去高山和寺庙。",
+              "wordIds": ["word-will", "word-go", "word-mountain", "word-temple", "word-festival"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Your sample route goes to the mountain and the temple before the festival.”——你的示例路线是在节庆活动前去高山和寺庙。回复核对了这份给定模拟安排，尚未进行真实游览或入场。",
+              "accepted": [
+                "Before the festival, I'll go to the mountain and the temple.",
+                "I'll go to both the mountain and the temple before the festival.",
+                "The mountain and the temple are where I'll go before the festival."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-explore-city-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "castle",
+            "event": "concert"
+          },
+          "prompt": "你本次实际选择海滩、城堡、音乐会，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "castle",
+            "event": "festival"
+          },
+          "prompt": "你本次实际选择海滩、城堡、节庆活动，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "temple",
+            "event": "concert"
+          },
+          "prompt": "你本次实际选择海滩、寺庙、音乐会，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "beach",
+            "landmark": "temple",
+            "event": "festival"
+          },
+          "prompt": "你本次实际选择海滩、寺庙、节庆活动，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "castle",
+            "event": "concert"
+          },
+          "prompt": "你本次实际选择高山、城堡、音乐会，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "castle",
+            "event": "festival"
+          },
+          "prompt": "你本次实际选择高山、城堡、节庆活动，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "temple",
+            "event": "concert"
+          },
+          "prompt": "你本次实际选择高山、寺庙、音乐会，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "outdoor": "mountain",
+            "landmark": "temple",
+            "event": "festival"
+          },
+          "prompt": "你本次实际选择高山、寺庙、节庆活动，并表达在所选活动前去两个所选地点的模拟安排。接待员按给定路线卡核对了这三个选择；自然地点与地标之间不要求先后顺序。这是一份已明确资料的练习安排。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "explore-city-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "explore-city-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构城市路线卡选择海滩或高山、城堡或寺庙、音乐会或节庆，三个选择都有给定可行安排，最后表达活动前的两个地点。",
+    "icon": "compass",
+    "minutes": 15,
+    "order": 79,
+    "theme": "travel"
+  }
+}

@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-airport-boarding",
+  "type": "teaching",
+  "title": "看懂登机口与航班变化",
+  "description": "在模拟机场屏幕中分清出发与到达、延误与取消，练习等待、登机和向工作人员问清最新登机口。选择一种模拟变化后，后续回应与本次行动会随它改变，再换一个航班练问话。",
+  "contextDefaults": {
+    "status": null,
+    "gate": null,
+    "action": null
+  },
+  "words": [
+    {
+      "id": "word-gate",
+      "english": "gate",
+      "translation": "登机口",
+      "example": "Where is gate two? Is gate two the current gate for my flight? Is there a gate for my flight now?",
+      "exampleTranslation": "二号登机口在哪里？二号口是我的航班现在的登机口吗？我的航班现在有登机口吗？"
+    },
+    {
+      "id": "word-screen",
+      "english": "screen",
+      "translation": "屏幕",
+      "example": "The gate is on the screen.",
+      "exampleTranslation": "屏幕上显示了登机口。"
+    },
+    {
+      "id": "word-number",
+      "english": "number",
+      "translation": "号码；数字",
+      "example": "Flight number ten.",
+      "exampleTranslation": "十号航班。"
+    },
+    {
+      "id": "word-terminal",
+      "english": "terminal",
+      "translation": "航站楼",
+      "example": "Gate two is in terminal one.",
+      "exampleTranslation": "二号登机口在一号航站楼。"
+    },
+    {
+      "id": "word-flight",
+      "english": "flight",
+      "translation": "航班",
+      "example": "My flight number is ten.",
+      "exampleTranslation": "我的航班号是十。"
+    },
+    {
+      "id": "word-where",
+      "english": "where",
+      "translation": "在哪里",
+      "example": "Where is gate two?",
+      "exampleTranslation": "二号登机口在哪里？"
+    },
+    {
+      "id": "word-departure",
+      "english": "departure",
+      "translation": "出发；离港",
+      "example": "The departure time may change.",
+      "exampleTranslation": "出发时间可能会变。"
+    },
+    {
+      "id": "word-arrival",
+      "english": "arrival",
+      "translation": "到达；抵达",
+      "example": "Departure time and arrival time are different.",
+      "exampleTranslation": "出发时间和到达时间不一样。"
+    },
+    {
+      "id": "word-delay",
+      "english": "delay",
+      "translation": "延误",
+      "example": "There is a delay. The flight is not canceled.",
+      "exampleTranslation": "航班延误了，没有取消。"
+    },
+    {
+      "id": "word-cancel",
+      "english": "cancel",
+      "translation": "取消",
+      "example": "They canceled the flight.",
+      "exampleTranslation": "他们取消了这个航班。"
+    },
+    {
+      "id": "word-board",
+      "english": "board",
+      "translation": "登上（飞机等）",
+      "example": "We can board now.",
+      "exampleTranslation": "现在可以登机了。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "What is the new departure time?",
+      "exampleTranslation": "新的出发时间是几点？"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I'll wait here.",
+      "exampleTranslation": "我会在这里等候。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "Terminal one.",
+      "exampleTranslation": "一号航站楼。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Gate two.",
+      "exampleTranslation": "二号登机口。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "Flight number ten is at gate ten. I'll go to gate ten in terminal one.",
+      "exampleTranslation": "十号航班的登机口是十号口。我会前往一号航站楼的十号登机口。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Could you help me, please? Could you help me find another flight?",
+      "exampleTranslation": "可以请你帮我吗？可以请你帮我找另一班航班吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can you confirm the gate, please?",
+      "exampleTranslation": "可以请你确认一下登机口吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-airport-boarding-location",
+      "title": "找航班与登机口",
+      "wordIds": ["word-gate", "word-screen", "word-number", "word-terminal", "word-flight", "word-where"]
+    },
+    {
+      "id": "group-airport-boarding-status",
+      "title": "分清时间与航班状态",
+      "wordIds": ["word-departure", "word-arrival", "word-delay", "word-cancel", "word-board", "word-time"]
+    },
+    {
+      "id": "group-airport-boarding-confirm",
+      "title": "等候与礼貌核对",
+      "wordIds": ["word-wait", "word-one", "word-two", "word-ten", "word-help", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "status",
+      "title": "本次练习的模拟航班信息",
+      "values": {
+        "delayed": "航班延误；没有宣布取消或可以登机",
+        "boarding": "工作人员明确表示现在可以登机",
+        "canceled": "航班已经取消；当前不能登这班航班"
+      }
+    },
+    {
+      "key": "gate",
+      "title": "工作人员提供的模拟最新登机口",
+      "values": {
+        "gate-two": "一号航站楼的二号登机口",
+        "gate-ten": "一号航站楼的十号登机口",
+        "no-gate": "此模拟航班当前没有可供登机的登机口"
+      }
+    },
+    {
+      "key": "action",
+      "title": "本次选择的下一步",
+      "values": {
+        "wait": "先等候更新",
+        "ask-time": "询问更新后的出发时间",
+        "go-gate": "前往最新登机口",
+        "confirm-gate": "先向工作人员核对登机口",
+        "ask-help": "向工作人员寻求帮助",
+        "ask-flight": "询问其他航班的情况"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-airport-boarding-teach-location",
+      "kind": "teach",
+      "title": "先认屏幕上的地点与号码",
+      "prompt": "这是模拟机场练习，航班号、登机口和航站楼是不同信息。先看六张双语词卡与整句示例，也可以点朗读；例句里的数字稍后会再分组练。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-boarding-location"
+    },
+    {
+      "id": "unit-airport-boarding-find-flight-number",
+      "kind": "recognize",
+      "title": "先找到自己的航班信息",
+      "prompt": "模拟出发屏幕上有航班号、登机口和航站楼。要先确认是哪一班航班，应找哪一项？",
+      "requiresWordIds": ["word-flight", "word-number", "word-screen", "word-gate", "word-terminal"],
+      "line": "Your flight number is on the screen.",
+      "lineTranslation": "屏幕上有你的航班号。",
+      "speaker": "模拟出发屏幕",
+      "options": [
+        {
+          "id": "airport-boarding-flight-number",
+          "english": "Flight number on the screen",
+          "translation": "屏幕上的航班号",
+          "wordIds": ["word-flight", "word-number", "word-screen"],
+          "acceptable": true,
+          "feedback": "先看 flight number，确认航班；gate 和 terminal 是不同的地点信息。"
+        },
+        {
+          "id": "airport-boarding-number-gate",
+          "english": "Gate",
+          "translation": "登机口",
+          "wordIds": ["word-gate"],
+          "acceptable": false,
+          "feedback": "gate 是登机口。先核对航班号，再找这班航班对应的地点。"
+        },
+        {
+          "id": "airport-boarding-number-terminal",
+          "english": "Terminal",
+          "translation": "航站楼",
+          "wordIds": ["word-terminal"],
+          "acceptable": false,
+          "feedback": "terminal 是航站楼，不是航班号。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-teach-status",
+      "kind": "teach",
+      "title": "再分清出发、到达和状态",
+      "prompt": "这些双语整句是彼此独立的示例：departure 是出发，arrival 是到达；a delay／delayed 表示延误，canceled 表示已取消，We can board now. 表示现在可以登机。它们不表示同一航班同时处于三种状态。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-boarding-status"
+    },
+    {
+      "id": "unit-airport-boarding-find-departure",
+      "kind": "recognize",
+      "title": "分清出发时间和到达时间",
+      "prompt": "这页单独练屏幕栏名。你要知道航班几点离港，应看出发时间，而不是到达目的地的时间。选对应的栏名。",
+      "requiresWordIds": ["word-departure", "word-arrival", "word-time", "word-flight", "word-number"],
+      "line": "Departure time / Arrival time",
+      "lineTranslation": "出发时间 / 到达时间",
+      "speaker": "模拟屏幕的栏名",
+      "options": [
+        {
+          "id": "airport-boarding-departure-time",
+          "english": "Departure time",
+          "translation": "出发时间",
+          "wordIds": ["word-departure", "word-time"],
+          "acceptable": true,
+          "feedback": "departure time 是出发时间；它和到达时间分别核对。"
+        },
+        {
+          "id": "airport-boarding-arrival-time",
+          "english": "Arrival time",
+          "translation": "到达时间",
+          "wordIds": ["word-arrival", "word-time"],
+          "acceptable": false,
+          "feedback": "arrival time 是抵达目的地的时间，这一步问的是离港出发。"
+        },
+        {
+          "id": "airport-boarding-time-number",
+          "english": "Flight number",
+          "translation": "航班号",
+          "wordIds": ["word-flight", "word-number"],
+          "acceptable": false,
+          "feedback": "flight number 是航班号，不是几点出发。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-find-arrival",
+      "kind": "recognize",
+      "title": "再找到抵达目的地的时间",
+      "prompt": "仍是独立的屏幕栏名练习。现在你想知道航班几点抵达目的地，不是几点离港。应该看哪一栏？",
+      "requiresWordIds": ["word-arrival", "word-departure", "word-time", "word-flight", "word-number"],
+      "line": "Arrival time / Departure time",
+      "lineTranslation": "到达时间 / 出发时间",
+      "speaker": "模拟屏幕的栏名",
+      "options": [
+        {
+          "id": "airport-boarding-arrival-column",
+          "english": "Arrival time",
+          "translation": "到达时间",
+          "wordIds": ["word-arrival", "word-time"],
+          "acceptable": true,
+          "feedback": "arrival time 是到达目的地的时间；它与离港出发的 departure time 分别查看。"
+        },
+        {
+          "id": "airport-boarding-arrival-departure",
+          "english": "Departure time",
+          "translation": "出发时间",
+          "wordIds": ["word-departure", "word-time"],
+          "acceptable": false,
+          "feedback": "departure time 是离港出发的时间；这一步问的是抵达目的地。"
+        },
+        {
+          "id": "airport-boarding-arrival-number",
+          "english": "Flight number",
+          "translation": "航班号",
+          "wordIds": ["word-flight", "word-number"],
+          "acceptable": false,
+          "feedback": "flight number 是航班号，不能代替到达时间。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-recognize-delay",
+      "kind": "recognize",
+      "title": "延误没有宣布取消",
+      "prompt": "这是一条独立的模拟通知。先看或听整句，再选与通知意思一致的信息。",
+      "requiresWordIds": ["word-delay", "word-cancel", "word-flight", "word-board"],
+      "line": "There is a delay. The flight is not canceled.",
+      "lineTranslation": "航班延误了，没有取消。",
+      "speaker": "模拟工作人员安娜",
+      "options": [
+        {
+          "id": "airport-boarding-delay-meaning",
+          "english": "There is a delay.",
+          "translation": "航班有延误。",
+          "wordIds": ["word-delay"],
+          "acceptable": true,
+          "feedback": "delay 表示延误。通知明确说没有取消，也没有说现在可以登机。"
+        },
+        {
+          "id": "airport-boarding-delay-canceled",
+          "english": "The flight is canceled.",
+          "translation": "航班已经取消。",
+          "wordIds": ["word-flight", "word-cancel"],
+          "acceptable": false,
+          "feedback": "这条通知说 not canceled，即没有取消。延误与取消要分开。"
+        },
+        {
+          "id": "airport-boarding-delay-board",
+          "english": "We can board now.",
+          "translation": "现在可以登机了。",
+          "wordIds": ["word-board"],
+          "acceptable": false,
+          "feedback": "通知只说明延误，并没有允许现在登机。可以等候或再向工作人员问清。"
+        }
+      ],
+      "clarification": {
+        "english": "Does a delay mean the flight is canceled?",
+        "translation": "延误就是航班取消了吗？",
+        "reply": "No. There is a delay, but the flight is not canceled.",
+        "replyTranslation": "不是。航班有延误，但没有取消。"
+      },
+      "pitfall": "a delay／delayed 是延误；canceled 是已经取消。We can board now. 才是明确说现在可以登机。问清信息是合理做法。"
+    },
+    {
+      "id": "unit-airport-boarding-teach-confirm",
+      "kind": "teach",
+      "title": "准备等候和核对的问话",
+      "prompt": "先看等候、数字和礼貌请求的双语整句。one、two、ten 分别是一、二、十；Can you confirm the gate, please? 是请工作人员核对登机口的完整示例。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-boarding-confirm"
+    },
+    {
+      "id": "unit-airport-boarding-order-gate",
+      "kind": "order",
+      "title": "拼出询问二号登机口的句子",
+      "prompt": "这页单独练问地点，不决定后面的模拟航班状态。用四个词块问：二号登机口在哪里？",
+      "requiresWordIds": ["word-where", "word-gate", "word-two"],
+      "tokens": ["Where", "is", "gate", "two"],
+      "options": [
+        {
+          "id": "airport-boarding-gate-question",
+          "english": "Where is gate two?",
+          "translation": "二号登机口在哪里？",
+          "wordIds": ["word-where", "word-gate", "word-two"],
+          "acceptable": true,
+          "feedback": "你拼出了询问登机口位置的句子。下一页会另选一条模拟航班信息。",
+          "accepted": [
+            "Where's gate two?",
+            "Could you tell me where gate two is?",
+            "Where can I find gate two?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-choose-status",
+      "kind": "choice",
+      "title": "选一条模拟航班变化来练",
+      "prompt": "下面三条都是可练的模拟信息，选择不会操作真实航班。你选哪一条，后续工作人员的回应、最新登机口和本次行动就跟着它变化。",
+      "requiresWordIds": [
+        "word-flight",
+        "word-number",
+        "word-ten",
+        "word-screen",
+        "word-delay",
+        "word-cancel",
+        "word-board"
+      ],
+      "line": "Flight number ten. Check the screen.",
+      "lineTranslation": "十号航班。查看屏幕。（本页信息为模拟。）",
+      "speaker": "模拟机场屏幕",
+      "options": [
+        {
+          "id": "airport-boarding-simulate-delay",
+          "english": "There is a delay.",
+          "translation": "选择练习：航班延误了。",
+          "wordIds": ["word-delay"],
+          "acceptable": true,
+          "feedback": "本次模拟十号航班延误了，没有宣布取消。接下来练等待或询问更新时间。",
+          "effects": {
+            "status": "delayed",
+            "gate": "gate-two"
+          }
+        },
+        {
+          "id": "airport-boarding-simulate-board",
+          "english": "We can board now.",
+          "translation": "选择练习：现在可以登机了。",
+          "wordIds": ["word-board"],
+          "acceptable": true,
+          "feedback": "本次模拟工作人员明确说现在可以登机。接下来练前往或再次核对最新登机口。",
+          "effects": {
+            "status": "boarding",
+            "gate": "gate-ten"
+          }
+        },
+        {
+          "id": "airport-boarding-simulate-cancel",
+          "english": "They canceled the flight.",
+          "translation": "选择练习：航班已经取消了。",
+          "wordIds": ["word-cancel", "word-flight"],
+          "acceptable": true,
+          "feedback": "本次模拟十号航班已经取消，当前没有可供登机的登机口。接下来向工作人员寻求帮助；没有承诺其他航班一定可用。",
+          "effects": {
+            "status": "canceled",
+            "gate": "no-gate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-choose-next-action",
+      "kind": "choice",
+      "title": "根据当前信息选合理下一步",
+      "prompt": "根据刚才选定的模拟信息行动。等候、询问更新或再次核对都是合理路径，不把问清楚判为错误。",
+      "requiresWordIds": [
+        "word-flight",
+        "word-delay",
+        "word-cancel",
+        "word-board",
+        "word-wait",
+        "word-gate",
+        "word-one",
+        "word-ten",
+        "word-terminal",
+        "word-help",
+        "word-departure",
+        "word-time",
+        "word-please"
+      ],
+      "speaker": "模拟工作人员安娜",
+      "cases": [
+        {
+          "when": {
+            "status": "delayed"
+          },
+          "prompt": "你选择了延误情境。工作人员只说有延误，并请你等候；没有宣布取消或现在可以登机。选一个合理的下一步。",
+          "line": "There is a delay. Please wait here.",
+          "lineTranslation": "航班延误了。请在这里等候。",
+          "options": [
+            {
+              "id": "airport-boarding-action-wait",
+              "english": "I'll wait here.",
+              "translation": "我先在这里等候。",
+              "wordIds": ["word-wait"],
+              "acceptable": true,
+              "feedback": "先等候更新是合理选择。下一页练把愿意等候说给工作人员。",
+              "effects": {
+                "action": "wait"
+              }
+            },
+            {
+              "id": "airport-boarding-action-ask-time",
+              "english": "I'll ask about the new departure time.",
+              "translation": "我先询问更新后的出发时间。",
+              "wordIds": ["word-departure", "word-time"],
+              "acceptable": true,
+              "feedback": "询问新的出发时间也合理；不因为主动问清楚而判错。",
+              "effects": {
+                "action": "ask-time"
+              }
+            },
+            {
+              "id": "airport-boarding-action-delay-board",
+              "english": "I'll board this flight now.",
+              "translation": "我现在就登这班航班。",
+              "wordIds": ["word-board", "word-flight"],
+              "acceptable": false,
+              "feedback": "当前信息没有表示可以登机。可以先等候，也可以问清新的时间。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "boarding"
+          },
+          "prompt": "你选择了可以登机的情境。工作人员明确给出最新地点：一号航站楼的十号口。选一个合理的下一步。",
+          "line": "We can board now. Gate ten, terminal one.",
+          "lineTranslation": "现在可以登机了。十号登机口，一号航站楼。",
+          "options": [
+            {
+              "id": "airport-boarding-action-go-gate",
+              "english": "I'll go to gate ten in terminal one.",
+              "translation": "我前往一号航站楼的十号登机口。",
+              "wordIds": ["word-gate", "word-ten", "word-terminal", "word-one"],
+              "acceptable": true,
+              "feedback": "你选择按最新信息前往十号登机口。下一页练向工作人员说明。",
+              "effects": {
+                "action": "go-gate"
+              }
+            },
+            {
+              "id": "airport-boarding-action-confirm-gate",
+              "english": "I'll confirm the gate with staff.",
+              "translation": "我先向工作人员核对登机口。",
+              "wordIds": ["word-gate"],
+              "acceptable": true,
+              "feedback": "再次核对登机口是合理澄清。下一页练礼貌地确认。",
+              "effects": {
+                "action": "confirm-gate"
+              }
+            },
+            {
+              "id": "airport-boarding-action-old-gate",
+              "english": "I'll go to gate one instead.",
+              "translation": "我改去一号登机口。",
+              "wordIds": ["word-gate", "word-one"],
+              "acceptable": false,
+              "feedback": "本次最新信息明确是十号口，不是一号口。仍不清楚时可以先向工作人员核对。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "canceled"
+          },
+          "prompt": "你选择了已经取消的情境。这班模拟航班现在不能登机。工作人员可以帮你询问后续情况，未承诺其他航班一定可用。选一个合理的下一步。",
+          "line": "They canceled the flight. Please ask the staff for help.",
+          "lineTranslation": "航班已取消。请向工作人员寻求帮助。",
+          "options": [
+            {
+              "id": "airport-boarding-action-ask-help",
+              "english": "I'll ask the staff for help.",
+              "translation": "我向工作人员寻求帮助。",
+              "wordIds": ["word-help"],
+              "acceptable": true,
+              "feedback": "向工作人员寻求帮助是合理选择。下一页练把需求说出来。",
+              "effects": {
+                "action": "ask-help"
+              }
+            },
+            {
+              "id": "airport-boarding-action-ask-flight",
+              "english": "I'll ask about another flight.",
+              "translation": "我询问其他航班的情况。",
+              "wordIds": ["word-flight"],
+              "acceptable": true,
+              "feedback": "询问其他航班也合理；这一步只记录询问，不保证能改到另一班。",
+              "effects": {
+                "action": "ask-flight"
+              }
+            },
+            {
+              "id": "airport-boarding-action-canceled-board",
+              "english": "I'll board this flight now.",
+              "translation": "我现在就登这班航班。",
+              "wordIds": ["word-board", "word-flight"],
+              "acceptable": false,
+              "feedback": "这班模拟航班已取消，当前不能登机。可以寻求帮助或询问后续情况。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-express-next-action",
+      "kind": "express",
+      "title": "把刚才选择的下一步说出来",
+      "prompt": "先看或听工作人员的回应，再用一句英语表达你刚才选择的下一步。可以参考双语整句，也可以先口述后按意思自查。",
+      "requiresWordIds": [
+        "word-delay",
+        "word-cancel",
+        "word-flight",
+        "word-wait",
+        "word-departure",
+        "word-time",
+        "word-board",
+        "word-gate",
+        "word-ten",
+        "word-terminal",
+        "word-one",
+        "word-help",
+        "word-please"
+      ],
+      "speaker": "模拟工作人员安娜",
+      "cases": [
+        {
+          "when": {
+            "status": "delayed",
+            "action": "wait"
+          },
+          "prompt": "这班航班延误了，你选了先等候。告诉工作人员你会在这里等候。",
+          "line": "There is a delay. Please wait here.",
+          "lineTranslation": "航班延误了。请在这里等候。",
+          "options": [
+            {
+              "id": "airport-boarding-say-wait",
+              "english": "I'll wait here.",
+              "translation": "我会在这里等候。",
+              "wordIds": ["word-wait"],
+              "acceptable": true,
+              "feedback": "你表达了愿意在这里等候。没有把延误说成取消或开始登机。",
+              "accepted": ["I will wait here.", "I can wait here.", "I'll stay here and wait."]
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "delayed",
+            "action": "ask-time"
+          },
+          "prompt": "这班航班延误了，你选了问更新时间。向工作人员询问新的出发时间，当前信息并未给出这个时间。",
+          "line": "There is a delay. The departure time may change.",
+          "lineTranslation": "航班延误了。出发时间可能会变。",
+          "options": [
+            {
+              "id": "airport-boarding-say-ask-time",
+              "english": "What is the new departure time?",
+              "translation": "新的出发时间是几点？",
+              "wordIds": ["word-departure", "word-time"],
+              "acceptable": true,
+              "feedback": "你询问了新的出发时间。这里记录的是问话，没有替工作人员编造时间。",
+              "accepted": [
+                "What's the new departure time?",
+                "Could you tell me the new departure time?",
+                "Do you know the new departure time?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "boarding",
+            "action": "go-gate"
+          },
+          "prompt": "工作人员已明确表示现在可以登机，地点是十号口。你选了前往那里，向工作人员说明你的行动。",
+          "line": "We can board now. Gate ten, terminal one.",
+          "lineTranslation": "现在可以登机了。十号登机口，一号航站楼。",
+          "options": [
+            {
+              "id": "airport-boarding-say-go-gate",
+              "english": "I'll go to gate ten in terminal one.",
+              "translation": "我会前往一号航站楼的十号登机口。",
+              "wordIds": ["word-gate", "word-ten", "word-terminal", "word-one"],
+              "acceptable": true,
+              "feedback": "你说出了前往最新登机口的行动。",
+              "accepted": [
+                "I will go to gate ten in terminal one.",
+                "I'm going to gate ten in terminal one.",
+                "I'll go to gate number ten in terminal one.",
+                "I'll go to gate ten."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "boarding",
+            "action": "confirm-gate"
+          },
+          "prompt": "工作人员说现在可以在十号口登机。你选了再次核对，礼貌地确认登机口。",
+          "line": "We can board now. Gate ten, terminal one.",
+          "lineTranslation": "现在可以登机了。十号登机口，一号航站楼。",
+          "options": [
+            {
+              "id": "airport-boarding-say-confirm-gate",
+              "english": "Can you confirm the gate, please?",
+              "translation": "可以请你确认一下登机口吗？",
+              "wordIds": ["word-gate", "word-please"],
+              "acceptable": true,
+              "feedback": "你再次核对了登机口。重复确认是正常的澄清，不是错误。",
+              "accepted": [
+                "Could you confirm the gate for me, please?",
+                "Is gate ten the right gate?",
+                "Can you check the gate number for me?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "canceled",
+            "action": "ask-help"
+          },
+          "prompt": "这班模拟航班已取消，你选了寻求帮助。礼貌地向工作人员提出请求。",
+          "line": "How can I help with your canceled flight?",
+          "lineTranslation": "关于你已取消的航班，我能帮你什么？",
+          "options": [
+            {
+              "id": "airport-boarding-say-ask-help",
+              "english": "Could you help me, please?",
+              "translation": "可以请你帮我吗？",
+              "wordIds": ["word-help", "word-please"],
+              "acceptable": true,
+              "feedback": "你提出了帮助请求。还没有假定其他航班的安排已经确定。",
+              "accepted": [
+                "Can you help me, please?",
+                "Please help me with my flight.",
+                "I need help with my canceled flight."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "canceled",
+            "action": "ask-flight"
+          },
+          "prompt": "这班模拟航班已取消，你选了询问其他航班的情况。请工作人员帮助你了解其他航班，不把询问当作已经完成改签。",
+          "line": "How can I help with your canceled flight?",
+          "lineTranslation": "关于你已取消的航班，我能帮你什么？",
+          "options": [
+            {
+              "id": "airport-boarding-say-ask-flight",
+              "english": "Could you help me find another flight?",
+              "translation": "可以请你帮我找另一班航班吗？",
+              "wordIds": ["word-help", "word-flight"],
+              "acceptable": true,
+              "feedback": "你询问了其他航班。是否有可用航班仍需工作人员确认，这一步没有作保证。",
+              "accepted": [
+                "Can you help me find another flight, please?",
+                "Could you tell me about another flight?",
+                "I need help finding another flight."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-confirm-latest-gate",
+      "kind": "express",
+      "title": "问清这班航班的最新登机口",
+      "prompt": "换到登机口服务处。工作人员给出当前模拟信息；即使文字已显示，也可以用一句问话再次核对最新登机口。",
+      "requiresWordIds": [
+        "word-flight",
+        "word-number",
+        "word-ten",
+        "word-gate",
+        "word-two",
+        "word-terminal",
+        "word-one",
+        "word-delay",
+        "word-cancel",
+        "word-board",
+        "word-wait",
+        "word-please"
+      ],
+      "speaker": "模拟登机口工作人员乔",
+      "cases": [
+        {
+          "when": {
+            "status": "delayed"
+          },
+          "prompt": "十号航班延误了。工作人员说应在一号航站楼的二号口等候。用一句问话核对：二号口是不是这班航班现在的登机口？",
+          "line": "The flight is delayed. Please wait at gate two in terminal one.",
+          "lineTranslation": "航班延误了。请在一号航站楼的二号登机口等候。",
+          "options": [
+            {
+              "id": "airport-boarding-confirm-delayed-gate",
+              "english": "Is gate two the current gate for my flight?",
+              "translation": "二号口是我的航班最新的登机口吗？",
+              "wordIds": ["word-gate", "word-two", "word-flight"],
+              "acceptable": true,
+              "feedback": "你核对了延误航班当前的二号登机口。延误期间仍可正常问清楚。",
+              "accepted": [
+                "Is my flight at gate two now?",
+                "Can you confirm gate two for flight ten?",
+                "Is gate two still the gate for flight ten?",
+                "Is gate two the latest gate for my flight?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "boarding"
+          },
+          "prompt": "十号航班现在可以登机，工作人员给出的最新地点是十号口。用一句问话核对这班航班现在的登机口。",
+          "line": "We can board now at gate ten in terminal one.",
+          "lineTranslation": "现在可以在一号航站楼的十号登机口登机。",
+          "options": [
+            {
+              "id": "airport-boarding-confirm-boarding-gate",
+              "english": "Is gate ten the current gate for my flight?",
+              "translation": "十号口是我的航班最新的登机口吗？",
+              "wordIds": ["word-gate", "word-ten", "word-flight"],
+              "acceptable": true,
+              "feedback": "你核对了当前可登机航班的十号口；重复确认也合理。",
+              "accepted": [
+                "Is my flight at gate ten now?",
+                "Can you confirm gate ten for flight ten?",
+                "Is gate ten still the gate for flight ten?",
+                "Is gate ten the latest gate for my flight?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "status": "canceled"
+          },
+          "prompt": "十号模拟航班已取消，工作人员说明目前没有可供这班航班登机的登机口。你仍可以礼貌核对“现在是否有登机口”，不会因合理澄清被判错。",
+          "line": "The flight is canceled. There is no boarding gate for it now.",
+          "lineTranslation": "航班已经取消，目前没有可供这班航班登机的登机口。",
+          "options": [
+            {
+              "id": "airport-boarding-confirm-canceled-gate",
+              "english": "Is there a gate for my flight now?",
+              "translation": "我的航班现在有登机口吗？",
+              "wordIds": ["word-gate", "word-flight"],
+              "acceptable": true,
+              "feedback": "你核对了现在是否有登机口。当前模拟回答仍是没有；问话没有把取消说成可以登机。",
+              "accepted": [
+                "Does my flight have a gate now?",
+                "Can you confirm whether my flight has a gate?",
+                "Is there a boarding gate for flight ten now?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-transfer-other-flight",
+      "kind": "express",
+      "title": "换到另一班航班，再问清一次",
+      "prompt": "这是一条独立的新模拟信息，不改变前面十号航班的选择。现在看二号航班：它延误了，请在一号口等候。向另一位工作人员核对二号航班最新的登机口。",
+      "requiresWordIds": [
+        "word-flight",
+        "word-number",
+        "word-two",
+        "word-delay",
+        "word-wait",
+        "word-gate",
+        "word-one",
+        "word-please"
+      ],
+      "line": "Flight number two. There is a delay. Please wait at gate one.",
+      "lineTranslation": "二号航班有延误。请在一号登机口等候。（独立的新模拟情境。）",
+      "speaker": "另一位模拟工作人员丽娜",
+      "options": [
+        {
+          "id": "airport-boarding-transfer-confirm",
+          "english": "Is gate one the current gate for flight two?",
+          "translation": "一号口是二号航班最新的登机口吗？",
+          "wordIds": ["word-gate", "word-one", "word-flight", "word-two"],
+          "acceptable": true,
+          "feedback": "你把核对问话换到了二号航班的一号登机口。这项练习没有改写前面十号航班的模拟结果。",
+          "accepted": [
+            "Can you confirm gate one for flight two?",
+            "Is flight two at gate one now?",
+            "Could you check the gate for flight two, please?",
+            "Is gate one the latest gate for flight two?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-boarding-review",
+      "kind": "review",
+      "title": "回顾这次看懂并问清的信息",
+      "prompt": "departure 与 arrival 分别是出发、到达；flight number、terminal 和 gate 是不同信息。延误没有自动变成取消，也没有自动表示可以登机。等候、询问新时间和再次核对都可以是合理下一步。最后一页二号航班是独立迁移练习，完成页仍回顾你前面选择的十号模拟航班。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "airport-boarding-review-transfer",
+          "english": "想换一个航班再试着问清楚",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你愿意换一个航班情境再试问话。"
+        },
+        {
+          "id": "airport-boarding-review-revisit",
+          "english": "想先回看状态词和双语例句",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你想先回看词句。可以在完成页重新打开这组。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟机场屏幕中分清航班状态，合理等候或登机，再核对当前登机口。",
+    "icon": "plane",
+    "minutes": 16,
+    "order": 13,
+    "theme": "travel"
+  }
+}

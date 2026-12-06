@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-tours-and-scenery",
+  "type": "teaching",
+  "title": "读游览宣传册，选河上乘船或花园观光",
+  "description": "认识不同游览安排、领队、纪念品与行程资料，再选择一个上午活动。",
+  "contextDefaults": { "tour": null },
+  "words": [
+    {
+      "id": "word-tour",
+      "english": "tour",
+      "translation": "游览行程；观光游",
+      "example": "This tour includes a cruise. I would like to take the garden tour.",
+      "exampleTranslation": "这个游览行程包括一次乘船游览。 我想参加花园观光。"
+    },
+    {
+      "id": "word-cruise",
+      "english": "cruise",
+      "translation": "乘船游览；邮轮旅行",
+      "example": "This tour includes a cruise. I'd like a river cruise. I want to join the river cruise.",
+      "exampleTranslation": "这个游览行程包括一次乘船游览。 我想参加河上乘船游览。 我想参加河上乘船游览。"
+    },
+    {
+      "id": "word-excursion",
+      "english": "excursion",
+      "translation": "短途游览；短途旅行",
+      "example": "This excursion is a small adventure.",
+      "exampleTranslation": "这次短途游览是一次小小的冒险经历。"
+    },
+    {
+      "id": "word-adventure",
+      "english": "adventure",
+      "translation": "冒险经历；探险",
+      "example": "This excursion is a small adventure.",
+      "exampleTranslation": "这次短途游览是一次小小的冒险经历。"
+    },
+    {
+      "id": "word-leader",
+      "english": "leader",
+      "translation": "领队；领导者",
+      "example": "The leader shows us a souvenir.",
+      "exampleTranslation": "领队给我们看一件纪念品。"
+    },
+    {
+      "id": "word-souvenir",
+      "english": "souvenir",
+      "translation": "纪念品",
+      "example": "The leader shows us a souvenir.",
+      "exampleTranslation": "领队给我们看一件纪念品。"
+    },
+    {
+      "id": "word-sightseeing",
+      "english": "sightseeing",
+      "translation": "观光；游览",
+      "example": "Sightseeing is on this itinerary.",
+      "exampleTranslation": "这个行程安排上有观光活动。"
+    },
+    {
+      "id": "word-itinerary",
+      "english": "itinerary",
+      "translation": "行程安排；旅行路线",
+      "example": "Sightseeing is on this itinerary.",
+      "exampleTranslation": "这个行程安排上有观光活动。"
+    },
+    {
+      "id": "word-brochure",
+      "english": "brochure",
+      "translation": "宣传册",
+      "example": "The brochure shows the river scenery.",
+      "exampleTranslation": "宣传册展示河流的风景。"
+    },
+    {
+      "id": "word-scenery",
+      "english": "scenery",
+      "translation": "风景；景色",
+      "example": "The brochure shows the river scenery.",
+      "exampleTranslation": "宣传册展示河流的风景。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please show me the itinerary.",
+      "exampleTranslation": "请给我看行程安排。"
+    },
+    {
+      "id": "word-river",
+      "english": "river",
+      "translation": "河流",
+      "example": "I would like a river cruise. I would like to take the river cruise.",
+      "exampleTranslation": "我想参加河上乘船游览。 我想参加河上乘船游览。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "I would like a garden tour. I'd like a garden tour. I want to join the garden tour.",
+      "exampleTranslation": "我想参加花园观光。 我想参加花园观光。 我想参加花园观光。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-tours-and-scenery-first",
+      "title": "游览类型与领队",
+      "wordIds": ["word-tour", "word-cruise", "word-excursion", "word-adventure", "word-leader"]
+    },
+    {
+      "id": "group-tours-and-scenery-second",
+      "title": "纪念品、行程与风景",
+      "wordIds": ["word-souvenir", "word-sightseeing", "word-itinerary", "word-brochure", "word-scenery"]
+    },
+    {
+      "id": "group-tours-and-scenery-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-river", "word-garden"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "tour",
+      "title": "本次上午游览意向",
+      "values": { "cruise": "河上乘船游览", "garden": "花园观光" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-tours-and-scenery-teach-1",
+      "kind": "teach",
+      "title": "游览类型与领队",
+      "prompt": "虚构宣传册有两项上午活动：河上乘船游览、花园观光，均从欢迎点出发。另有短途游览故事、领队展示纪念品的照片和印有河景的宣传册。leader指带队的人；纸质guide仍是指南，不拿它作人员名称。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-tours-and-scenery-first"
+    },
+    {
+      "id": "unit-tours-and-scenery-teach-2",
+      "kind": "teach",
+      "title": "纪念品、行程与风景",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-tours-and-scenery-second"
+    },
+    {
+      "id": "unit-tours-and-scenery-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-tours-and-scenery-support"
+    },
+    {
+      "id": "unit-tours-and-scenery-recognize-1",
+      "kind": "recognize",
+      "title": "区分行程与乘船活动",
+      "prompt": "A行程把乘船游览作为其中一个活动。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-tour", "word-cruise", "word-excursion", "word-adventure"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This tour includes a cruise.",
+      "lineTranslation": "这个游览行程包括一次乘船游览。",
+      "options": [
+        {
+          "id": "unit-tours-and-scenery-recognize-1-yes",
+          "english": "This tour includes a cruise.",
+          "translation": "这个游览行程包括一次乘船游览。",
+          "wordIds": ["word-tour", "word-cruise"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-tours-and-scenery-recognize-1-other",
+          "english": "This excursion is a small adventure.",
+          "translation": "这次短途游览是一次小小的冒险经历。",
+          "wordIds": ["word-excursion", "word-adventure"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-tours-and-scenery-recognize-2",
+      "kind": "recognize",
+      "title": "读短途游览故事",
+      "prompt": "B故事卡明确把这次短途活动描述为小小的冒险经历。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-excursion", "word-adventure", "word-leader", "word-souvenir"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This excursion is a small adventure.",
+      "lineTranslation": "这次短途游览是一次小小的冒险经历。",
+      "options": [
+        {
+          "id": "unit-tours-and-scenery-recognize-2-yes",
+          "english": "This excursion is a small adventure.",
+          "translation": "这次短途游览是一次小小的冒险经历。",
+          "wordIds": ["word-excursion", "word-adventure"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-tours-and-scenery-recognize-2-other",
+          "english": "The leader shows us a souvenir.",
+          "translation": "领队给我们看一件纪念品。",
+          "wordIds": ["word-leader", "word-souvenir"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-tours-and-scenery-recognize-3",
+      "kind": "recognize",
+      "title": "分清人和纪念物",
+      "prompt": "C照片的领队正在展示纪念品，没有交货或购买情节。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-leader", "word-souvenir", "word-sightseeing", "word-itinerary"],
+      "speaker": "模拟游览参加者 Jo",
+      "line": "The leader shows us a souvenir.",
+      "lineTranslation": "领队给我们看一件纪念品。",
+      "options": [
+        {
+          "id": "unit-tours-and-scenery-recognize-3-yes",
+          "english": "The leader shows us a souvenir.",
+          "translation": "领队给我们看一件纪念品。",
+          "wordIds": ["word-leader", "word-souvenir"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-tours-and-scenery-recognize-3-other",
+          "english": "Sightseeing is on this itinerary.",
+          "translation": "这个行程安排上有观光活动。",
+          "wordIds": ["word-sightseeing", "word-itinerary"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-tours-and-scenery-recognize-4",
+      "kind": "recognize",
+      "title": "读行程中的观光项目",
+      "prompt": "D行程卡有一个sightseeing项目。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": [
+        "word-sightseeing",
+        "word-itinerary",
+        "word-brochure",
+        "word-scenery",
+        "word-river"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "Sightseeing is on this itinerary.",
+      "lineTranslation": "这个行程安排上有观光活动。",
+      "options": [
+        {
+          "id": "unit-tours-and-scenery-recognize-4-yes",
+          "english": "Sightseeing is on this itinerary.",
+          "translation": "这个行程安排上有观光活动。",
+          "wordIds": ["word-sightseeing", "word-itinerary"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-tours-and-scenery-recognize-4-other",
+          "english": "The brochure shows the river scenery.",
+          "translation": "宣传册展示河流的风景。",
+          "wordIds": ["word-brochure", "word-scenery", "word-river"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-tours-and-scenery-recognize-5",
+      "kind": "recognize",
+      "title": "读纸质宣传册的内容",
+      "prompt": "E宣传册上是河景，scenery在这里不可数。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-brochure", "word-scenery", "word-river", "word-tour", "word-cruise"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The brochure shows the river scenery.",
+      "lineTranslation": "宣传册展示河流的风景。",
+      "options": [
+        {
+          "id": "unit-tours-and-scenery-recognize-5-yes",
+          "english": "The brochure shows the river scenery.",
+          "translation": "宣传册展示河流的风景。",
+          "wordIds": ["word-brochure", "word-scenery", "word-river"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-tours-and-scenery-recognize-5-other",
+          "english": "This tour includes a cruise.",
+          "translation": "这个游览行程包括一次乘船游览。",
+          "wordIds": ["word-tour", "word-cruise"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-tours-and-scenery-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这个行程安排上有观光活动。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-sightseeing", "word-itinerary"],
+      "tokens": ["Sightseeing", "is", "on", "this", "itinerary."],
+      "options": [
+        {
+          "id": "unit-tours-and-scenery-order-answer",
+          "english": "Sightseeing is on this itinerary.",
+          "translation": "这个行程安排上有观光活动。",
+          "wordIds": ["word-sightseeing", "word-itinerary"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Sightseeing is on this itinerary."]
+        }
+      ]
+    },
+    {
+      "id": "unit-tours-and-scenery-choice",
+      "kind": "choice",
+      "title": "本次上午游览意向",
+      "prompt": "两项上午活动都可选，领队会带队；这里先表达想参加哪项。",
+      "requiresWordIds": ["word-cruise", "word-river", "word-tour", "word-garden"],
+      "options": [
+        {
+          "id": "unit-tours-and-scenery-choose-cruise",
+          "english": "I'd like a river cruise.",
+          "translation": "我想参加河上乘船游览。",
+          "wordIds": ["word-cruise", "word-river"],
+          "acceptable": true,
+          "feedback": "你选择了河上乘船游览。接下来用这一项做完整表达。",
+          "effects": { "tour": "cruise" }
+        },
+        {
+          "id": "unit-tours-and-scenery-choose-garden",
+          "english": "I'd like a garden tour.",
+          "translation": "我想参加花园观光。",
+          "wordIds": ["word-tour", "word-garden"],
+          "acceptable": true,
+          "feedback": "你选择了花园观光。接下来用这一项做完整表达。",
+          "effects": { "tour": "garden" }
+        }
+      ]
+    },
+    {
+      "id": "unit-tours-and-scenery-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按宣传册所选活动表达意向。",
+      "requiresWordIds": ["word-cruise", "word-river", "word-tour", "word-garden"],
+      "speaker": "模拟活动接待员 Mei",
+      "line": "Which morning activity would you like?",
+      "lineTranslation": "你想参加哪项上午活动？",
+      "cases": [
+        {
+          "when": { "tour": "cruise" },
+          "prompt": "按宣传册所选活动表达意向。",
+          "options": [
+            {
+              "id": "unit-tours-and-scenery-express-cruise",
+              "english": "I'd like a river cruise.",
+              "translation": "我想参加河上乘船游览。",
+              "wordIds": ["word-cruise", "word-river"],
+              "acceptable": true,
+              "feedback": "你表达了参加上午河上乘船游览的意向。",
+              "accepted": [
+                "I'd like a river cruise.",
+                "I would like to take the river cruise.",
+                "I want to join the river cruise."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden" },
+          "prompt": "按宣传册所选活动表达意向。",
+          "options": [
+            {
+              "id": "unit-tours-and-scenery-express-garden",
+              "english": "I'd like a garden tour.",
+              "translation": "我想参加花园观光。",
+              "wordIds": ["word-tour", "word-garden"],
+              "acceptable": true,
+              "feedback": "你表达了参加上午花园观光的意向。",
+              "accepted": [
+                "I'd like a garden tour.",
+                "I would like to take the garden tour.",
+                "I want to join the garden tour."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which morning activity would you like?",
+        "replyTranslation": "你想参加哪项上午活动？"
+      }
+    },
+    {
+      "id": "unit-tours-and-scenery-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "tour": "cruise" },
+          "prompt": "你表达了参加上午河上乘船游览的意向。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-tours-and-scenery-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-tours-and-scenery-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "tour": "garden" },
+          "prompt": "你表达了参加上午花园观光的意向。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-tours-and-scenery-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-tours-and-scenery-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识不同游览安排、领队、纪念品与行程资料，再选择一个上午活动。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 141,
+    "theme": "travel"
+  }
+}

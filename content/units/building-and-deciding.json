@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-building-and-deciding",
+  "type": "teaching",
+  "title": "读创建与申请卡，区分提供、要求和决定",
+  "description": "在虚构模型活动中计划建模型桥或做地图，读表格提供能力、姓名要求和已给的存在证明；选择申请活动或先考虑计划，空间影响决定但申请不等于接受。",
+  "contextDefaults": { "activity-plan": null, "project-plan": null },
+  "words": [
+    {
+      "id": "word-build",
+      "english": "build",
+      "translation": "建造；搭建",
+      "example": "I will build a model bridge. I am going to build a model bridge. I plan to build a model bridge.",
+      "exampleTranslation": "我会搭建一座模型桥。 我打算搭建一座模型桥。 我计划搭建一座模型桥。"
+    },
+    {
+      "id": "word-create",
+      "english": "create",
+      "translation": "创建；制作",
+      "example": "I will create a sample map. I am going to create a sample map. I plan to create a sample map.",
+      "exampleTranslation": "我会制作一张样品地图。 我打算制作一张样品地图。 我计划制作一张样品地图。"
+    },
+    {
+      "id": "word-provide",
+      "english": "provide",
+      "translation": "提供",
+      "example": "The staff can provide a sample form.",
+      "exampleTranslation": "工作人员可以提供一张样例表格。这里只说明给定能力。"
+    },
+    {
+      "id": "word-accept",
+      "english": "accept",
+      "translation": "接受；接收",
+      "example": "I will accept the sample form.",
+      "exampleTranslation": "我会接受这张样例表格。"
+    },
+    {
+      "id": "word-require",
+      "english": "require",
+      "translation": "要求；需要",
+      "example": "This sample form requires a name.",
+      "exampleTranslation": "这张样例表格要求填写名字。"
+    },
+    {
+      "id": "word-consider",
+      "english": "consider",
+      "translation": "考虑",
+      "example": "I will consider the plan. I am going to consider the plan. I plan to consider the plan.",
+      "exampleTranslation": "我会考虑这个计划。 我打算考虑这个计划。 我计划考虑这个计划。"
+    },
+    {
+      "id": "word-prove",
+      "english": "prove",
+      "translation": "证明",
+      "example": "The given photo proves that the model exists.",
+      "exampleTranslation": "给定证明卡确认：这张照片证明该模型存在。"
+    },
+    {
+      "id": "word-exist",
+      "english": "exist",
+      "translation": "存在",
+      "example": "The model exists.",
+      "exampleTranslation": "该模型存在。这是独立证明卡明确给出的结论。"
+    },
+    {
+      "id": "word-apply",
+      "english": "apply",
+      "translation": "申请",
+      "example": "I will apply for the sample activity. I am going to apply for the sample activity. I plan to apply for the sample activity.",
+      "exampleTranslation": "我会申请参加样例活动。 我打算申请样例活动。 我计划申请样例活动。"
+    },
+    {
+      "id": "word-depend",
+      "english": "depend",
+      "translation": "取决于；依赖",
+      "example": "The decision will depend on the space available.",
+      "exampleTranslation": "决定将取决于可用空间。这里不是已接受的决定。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will build a model bridge. I will create a sample map.",
+      "exampleTranslation": "我会搭模型桥。我会制作样品地图。"
+    },
+    {
+      "id": "word-model",
+      "english": "model",
+      "translation": "型号；模型",
+      "example": "I will build a model bridge. I will create a sample map.",
+      "exampleTranslation": "我会搭模型桥。我会制作样品地图。"
+    },
+    {
+      "id": "word-bridge",
+      "english": "bridge",
+      "translation": "桥",
+      "example": "I will build a model bridge. I will create a sample map.",
+      "exampleTranslation": "我会搭模型桥。我会制作样品地图。"
+    },
+    {
+      "id": "word-sample",
+      "english": "sample",
+      "translation": "样品；样本",
+      "example": "I will build a model bridge. I will create a sample map.",
+      "exampleTranslation": "我会搭模型桥。我会制作样品地图。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will build a model bridge. I will create a sample map.",
+      "exampleTranslation": "我会搭模型桥。我会制作样品地图。"
+    },
+    {
+      "id": "word-staff",
+      "english": "staff",
+      "translation": "工作人员（集合）",
+      "example": "The staff can provide a sample form. I will accept the sample form.",
+      "exampleTranslation": "工作人员可以提供表格。我会接受表格。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "The staff can provide a sample form. I will accept the sample form.",
+      "exampleTranslation": "工作人员可以提供表格。我会接受表格。"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "This sample form requires a name. I will consider the plan.",
+      "exampleTranslation": "这张表格要求名字。我会考虑计划。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "This sample form requires a name. I will consider the plan.",
+      "exampleTranslation": "这张表格要求名字。我会考虑计划。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "The given photo proves that the model exists.",
+      "exampleTranslation": "给定照片证明该模型存在。"
+    },
+    {
+      "id": "word-decision",
+      "english": "decision",
+      "translation": "决定",
+      "example": "I will apply for the sample activity. The decision will depend on the space available.",
+      "exampleTranslation": "我会申请样例活动。决定将取决于可用空间。"
+    },
+    {
+      "id": "word-space",
+      "english": "space",
+      "translation": "空间",
+      "example": "I will apply for the sample activity. The decision will depend on the space available.",
+      "exampleTranslation": "我会申请样例活动。决定将取决于可用空间。"
+    },
+    {
+      "id": "word-available",
+      "english": "available",
+      "translation": "有空的；可用的",
+      "example": "I will apply for the sample activity. The decision will depend on the space available.",
+      "exampleTranslation": "我会申请样例活动。决定将取决于可用空间。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "building-and-deciding-group-set-1",
+      "title": "新建计划与已存在模型分开",
+      "wordIds": [
+        "word-build",
+        "word-create",
+        "word-provide",
+        "word-accept",
+        "word-require",
+        "word-consider",
+        "word-prove",
+        "word-exist"
+      ]
+    },
+    {
+      "id": "building-and-deciding-group-set-2",
+      "title": "能提供表格、接收表格和姓名要求分开",
+      "wordIds": [
+        "word-apply",
+        "word-depend",
+        "word-i",
+        "word-model",
+        "word-bridge",
+        "word-sample",
+        "word-map",
+        "word-staff"
+      ]
+    },
+    {
+      "id": "building-and-deciding-group-set-3",
+      "title": "申请或考虑都不代替接受结果",
+      "wordIds": [
+        "word-form",
+        "word-name",
+        "word-plan",
+        "word-photo",
+        "word-decision",
+        "word-space",
+        "word-available"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "activity-plan",
+      "title": "选活动相关的下一步计划",
+      "values": { "apply": "计划申请样例活动", "consider": "计划先考虑方案" }
+    },
+    {
+      "key": "project-plan",
+      "title": "选另一张新项目计划卡",
+      "values": { "bridge": "计划搭建模型桥", "map": "计划制作样品地图" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-building-and-deciding-teach-set-1",
+      "kind": "teach",
+      "title": "新建计划与已存在模型分开",
+      "prompt": "新项目可计划搭建模型桥或制作样品地图，均未动手。独立证明卡中的模型M0已存在，卡明确确认照片作为该存在结论的证明；不要把M0当成刚建好的新模型。",
+      "requiresWordIds": [],
+      "groupId": "building-and-deciding-group-set-1"
+    },
+    {
+      "id": "unit-building-and-deciding-teach-set-2",
+      "kind": "teach",
+      "title": "能提供表格、接收表格和姓名要求分开",
+      "prompt": "模拟工作人员可以提供样例表格；角色准备接受表格，没有已经交付的答复。这张表格明确要求名字，要求填写名字不等于已经填完或获准活动。",
+      "requiresWordIds": [],
+      "groupId": "building-and-deciding-group-set-2"
+    },
+    {
+      "id": "unit-building-and-deciding-teach-set-3",
+      "kind": "teach",
+      "title": "申请或考虑都不代替接受结果",
+      "prompt": "可计划申请样例活动，或先考虑计划。可用空间尚未知，活动决定会取决于空间；本课没有申请提交、获准或完成创建的答复。完整未来计划先展示。",
+      "requiresWordIds": [],
+      "groupId": "building-and-deciding-group-set-3"
+    },
+    {
+      "id": "unit-building-and-deciding-recognize-build-create",
+      "kind": "recognize",
+      "title": "两项新项目都仍是计划",
+      "prompt": "角色准备搭模型桥或做样品地图，尚未开始。",
+      "requiresWordIds": [
+        "word-i",
+        "word-build",
+        "word-model",
+        "word-bridge",
+        "word-create",
+        "word-sample",
+        "word-map"
+      ],
+      "speaker": "虚拟新项目计划者",
+      "line": "I will build a model bridge. I will create a sample map.",
+      "lineTranslation": "我会搭模型桥。我会制作样品地图。",
+      "options": [
+        {
+          "id": "building-and-deciding-recognize-build-create-right",
+          "english": "I will build a model bridge. I will create a sample map.",
+          "translation": "我会搭模型桥。我会制作样品地图。",
+          "wordIds": [
+            "word-i",
+            "word-build",
+            "word-model",
+            "word-bridge",
+            "word-create",
+            "word-sample",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "building-and-deciding-recognize-build-create-other",
+          "english": "I built a model bridge. I created a sample map.",
+          "translation": "我搭好了模型桥。我制作了样品地图。",
+          "wordIds": [
+            "word-i",
+            "word-build",
+            "word-model",
+            "word-bridge",
+            "word-create",
+            "word-sample",
+            "word-map"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-recognize-provide-accept",
+      "kind": "recognize",
+      "title": "能力与接收计划不等于交付",
+      "prompt": "工作人员可以提供表格；角色准备接收，尚未交付。",
+      "requiresWordIds": ["word-staff", "word-provide", "word-sample", "word-form", "word-i", "word-accept"],
+      "speaker": "虚拟提供与接收卡",
+      "line": "The staff can provide a sample form. I will accept the sample form.",
+      "lineTranslation": "工作人员可以提供表格。我会接受表格。",
+      "options": [
+        {
+          "id": "building-and-deciding-recognize-provide-accept-right",
+          "english": "The staff can provide a sample form. I will accept the sample form.",
+          "translation": "工作人员可以提供表格。我会接受表格。",
+          "wordIds": ["word-staff", "word-provide", "word-sample", "word-form", "word-i", "word-accept"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "building-and-deciding-recognize-provide-accept-other",
+          "english": "The staff provided a sample form. I accepted the sample form.",
+          "translation": "工作人员提供了表格。我接收了表格。",
+          "wordIds": ["word-staff", "word-provide", "word-sample", "word-form", "word-i", "word-accept"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-recognize-require-consider",
+      "kind": "recognize",
+      "title": "姓名要求与考虑计划保留",
+      "prompt": "本张样例表格要求名字；角色下一步先考虑计划。",
+      "requiresWordIds": [
+        "word-sample",
+        "word-form",
+        "word-require",
+        "word-name",
+        "word-i",
+        "word-consider",
+        "word-plan",
+        "word-accept"
+      ],
+      "speaker": "虚拟规则与计划卡",
+      "line": "This sample form requires a name. I will consider the plan.",
+      "lineTranslation": "这张表格要求名字。我会考虑计划。",
+      "options": [
+        {
+          "id": "building-and-deciding-recognize-require-consider-right",
+          "english": "This sample form requires a name. I will consider the plan.",
+          "translation": "这张表格要求名字。我会考虑计划。",
+          "wordIds": [
+            "word-sample",
+            "word-form",
+            "word-require",
+            "word-name",
+            "word-i",
+            "word-consider",
+            "word-plan"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "building-and-deciding-recognize-require-consider-other",
+          "english": "This sample form requires no name. I have accepted the plan.",
+          "translation": "这张表格不要求名字。我已经接受计划。",
+          "wordIds": [
+            "word-sample",
+            "word-form",
+            "word-require",
+            "word-name",
+            "word-i",
+            "word-accept",
+            "word-plan"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-recognize-prove-exist",
+      "kind": "recognize",
+      "title": "只复述独立M0证明卡的存在结论",
+      "prompt": "M0证明卡明确确认模型存在、给定照片证明此结论；不检查新项目。",
+      "requiresWordIds": ["word-photo", "word-prove", "word-model", "word-exist"],
+      "speaker": "情境卡",
+      "line": "The given photo proves that the model exists.",
+      "lineTranslation": "给定照片证明该模型存在。",
+      "options": [
+        {
+          "id": "building-and-deciding-recognize-prove-exist-right",
+          "english": "The given photo proves that the model exists.",
+          "translation": "给定照片证明该模型存在。",
+          "wordIds": ["word-photo", "word-prove", "word-model", "word-exist"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "building-and-deciding-recognize-prove-exist-other",
+          "english": "The given photo proves that the model does not exist.",
+          "translation": "给定照片证明该模型不存在。",
+          "wordIds": ["word-photo", "word-prove", "word-model", "word-exist"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-recognize-apply-depend",
+      "kind": "recognize",
+      "title": "申请是计划，决定仍取决于空间",
+      "prompt": "准备申请；可用空间未知，没有获准或提交答复。",
+      "requiresWordIds": [
+        "word-i",
+        "word-apply",
+        "word-sample",
+        "word-decision",
+        "word-depend",
+        "word-space",
+        "word-available"
+      ],
+      "speaker": "虚拟活动计划者",
+      "line": "I will apply for the sample activity. The decision will depend on the space available.",
+      "lineTranslation": "我会申请样例活动。决定将取决于可用空间。",
+      "options": [
+        {
+          "id": "building-and-deciding-recognize-apply-depend-right",
+          "english": "I will apply for the sample activity. The decision will depend on the space available.",
+          "translation": "我会申请样例活动。决定将取决于可用空间。",
+          "wordIds": [
+            "word-i",
+            "word-apply",
+            "word-sample",
+            "word-decision",
+            "word-depend",
+            "word-space",
+            "word-available"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "building-and-deciding-recognize-apply-depend-other",
+          "english": "I have applied for the sample activity. The decision does not depend on the space available.",
+          "translation": "我已经申请样例活动。决定不取决于可用空间。",
+          "wordIds": [
+            "word-i",
+            "word-apply",
+            "word-sample",
+            "word-decision",
+            "word-depend",
+            "word-space",
+            "word-available"
+          ],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-order-accept",
+      "kind": "order",
+      "title": "拼出接收样例表格的计划",
+      "prompt": "只说准备接收，不写成工作人员已交付。",
+      "requiresWordIds": ["word-i", "word-accept", "word-sample", "word-form"],
+      "speaker": "你",
+      "tokens": ["I", "will", "accept", "the", "sample", "form."],
+      "options": [
+        {
+          "id": "building-and-deciding-order-accept-right",
+          "english": "I will accept the sample form.",
+          "translation": "我会接受这张样例表格。",
+          "wordIds": ["word-i", "word-accept", "word-sample", "word-form"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-choose-process",
+      "kind": "choice",
+      "title": "选活动相关的下一步计划",
+      "prompt": "可计划申请活动，或先考虑计划；都没有提交或接受结果。",
+      "requiresWordIds": ["word-i", "word-apply", "word-sample", "word-consider", "word-plan"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "building-and-deciding-choose-process-apply",
+          "english": "I will apply for the sample activity.",
+          "translation": "我会申请样例活动。",
+          "wordIds": ["word-i", "word-apply", "word-sample"],
+          "acceptable": true,
+          "feedback": "你选择了计划申请样例活动，后面会沿用这个选择。",
+          "effects": { "activity-plan": "apply" }
+        },
+        {
+          "id": "building-and-deciding-choose-process-consider",
+          "english": "I will consider the plan.",
+          "translation": "我会考虑这个计划。",
+          "wordIds": ["word-i", "word-consider", "word-plan"],
+          "acceptable": true,
+          "feedback": "你选择了计划先考虑方案，后面会沿用这个选择。",
+          "effects": { "activity-plan": "consider" }
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-express-process",
+      "kind": "express",
+      "title": "保留申请或考虑的未完成状态",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": ["word-i", "word-apply", "word-sample", "word-consider", "word-plan"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "activity-plan": "apply" },
+          "options": [
+            {
+              "id": "building-and-deciding-process-apply",
+              "english": "I will apply for the sample activity.",
+              "translation": "我会申请样例活动。",
+              "wordIds": ["word-i", "word-apply", "word-sample"],
+              "acceptable": true,
+              "feedback": "你表达了申请计划，尚未提交，也没有获准答复。",
+              "accepted": [
+                "I will apply for the sample activity.",
+                "I am going to apply for the sample activity.",
+                "I plan to apply for the sample activity."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider" },
+          "options": [
+            {
+              "id": "building-and-deciding-process-consider",
+              "english": "I will consider the plan.",
+              "translation": "我会考虑这个计划。",
+              "wordIds": ["word-i", "word-consider", "word-plan"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will consider the plan.",
+                "I am going to consider the plan.",
+                "I plan to consider the plan."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-choose-project",
+      "kind": "choice",
+      "title": "选另一张新项目计划卡",
+      "prompt": "模型桥与样品地图都可作为下一项创建计划，不是证明卡里的M0。",
+      "requiresWordIds": [
+        "word-i",
+        "word-build",
+        "word-model",
+        "word-bridge",
+        "word-create",
+        "word-sample",
+        "word-map"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "building-and-deciding-choose-project-bridge",
+          "english": "I will build a model bridge.",
+          "translation": "我会搭建一座模型桥。",
+          "wordIds": ["word-i", "word-build", "word-model", "word-bridge"],
+          "acceptable": true,
+          "feedback": "你选择了计划搭建模型桥，后面会沿用这个选择。",
+          "effects": { "project-plan": "bridge" }
+        },
+        {
+          "id": "building-and-deciding-choose-project-map",
+          "english": "I will create a sample map.",
+          "translation": "我会制作一张样品地图。",
+          "wordIds": ["word-i", "word-create", "word-sample", "word-map"],
+          "acceptable": true,
+          "feedback": "你选择了计划制作样品地图，后面会沿用这个选择。",
+          "effects": { "project-plan": "map" }
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-express-project",
+      "kind": "express",
+      "title": "把新建项目保留为计划",
+      "prompt": "沿用刚才的实际选择，保留给定的动作、对象、否定、条件、可能性与时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-build",
+        "word-model",
+        "word-bridge",
+        "word-create",
+        "word-sample",
+        "word-map"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "project-plan": "bridge" },
+          "options": [
+            {
+              "id": "building-and-deciding-project-bridge",
+              "english": "I will build a model bridge.",
+              "translation": "我会搭建一座模型桥。",
+              "wordIds": ["word-i", "word-build", "word-model", "word-bridge"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will build a model bridge.",
+                "I am going to build a model bridge.",
+                "I plan to build a model bridge."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "project-plan": "map" },
+          "options": [
+            {
+              "id": "building-and-deciding-project-map",
+              "english": "I will create a sample map.",
+              "translation": "我会制作一张样品地图。",
+              "wordIds": ["word-i", "word-create", "word-sample", "word-map"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will create a sample map.",
+                "I am going to create a sample map.",
+                "I plan to create a sample map."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-building-and-deciding-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "activity-plan": "apply", "project-plan": "bridge" },
+          "prompt": "这次你计划申请样例活动，另计划搭建一座新的模型桥。没有提交、获准、交付或创建完成答复；已存在M0只属于独立证明卡。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "building-and-deciding-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "building-and-deciding-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "apply", "project-plan": "map" },
+          "prompt": "这次你计划申请样例活动，另计划制作样品地图。没有提交、获准、交付或创建完成答复；已存在M0只属于独立证明卡。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "building-and-deciding-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "building-and-deciding-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "project-plan": "bridge" },
+          "prompt": "这次你计划先考虑方案，另计划搭建一座新的模型桥。没有提交、获准、交付或创建完成答复；已存在M0只属于独立证明卡。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "building-and-deciding-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "building-and-deciding-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "activity-plan": "consider", "project-plan": "map" },
+          "prompt": "这次你计划先考虑方案，另计划制作样品地图。没有提交、获准、交付或创建完成答复；已存在M0只属于独立证明卡。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "building-and-deciding-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "building-and-deciding-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构模型活动中计划建模型桥或做地图，读表格提供能力、姓名要求和已给的存在证明；选择申请活动或先考虑计划，空间影响决定但申请不等于接受。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 169,
+    "theme": "communication"
+  }
+}

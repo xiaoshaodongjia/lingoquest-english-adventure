@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-seasons-and-days",
+  "type": "teaching",
+  "title": "读虚拟季节卡，分清昨天、中午和今晚",
+  "description": "按虚拟2027年季节与旅客卡读十二月、四季、年份、昨天、不久、今晚和中午；季节、温度与天气分别由卡片明示。",
+  "contextDefaults": { "calendar": null, "plan": null },
+  "words": [
+    {
+      "id": "word-december",
+      "english": "December",
+      "translation": "十二月",
+      "example": "The last month of 2027 is December. December is the last month of 2027. 2027's final month is December.",
+      "exampleTranslation": "2027年的最后一个月是十二月。 十二月是2027年最后一个月。 2027年最后一个月是十二月。"
+    },
+    {
+      "id": "word-spring",
+      "english": "spring",
+      "translation": "春季；春天",
+      "example": "The spring card says rainy.",
+      "exampleTranslation": "这张春季卡标为下雨。"
+    },
+    {
+      "id": "word-summer",
+      "english": "summer",
+      "translation": "夏季；夏天",
+      "example": "The summer card says cloudy.",
+      "exampleTranslation": "这张夏季卡标为多云。"
+    },
+    {
+      "id": "word-autumn",
+      "english": "autumn",
+      "translation": "秋季；秋天",
+      "example": "The autumn card says sunny.",
+      "exampleTranslation": "这张秋季卡标为晴朗。"
+    },
+    {
+      "id": "word-winter",
+      "english": "winter",
+      "translation": "冬季；冬天",
+      "example": "The winter card says rainy.",
+      "exampleTranslation": "这张冬季卡标为下雨。"
+    },
+    {
+      "id": "word-year",
+      "english": "year",
+      "translation": "年；年份",
+      "example": "This calendar is for the year 2027. The year on this calendar is 2027. 2027 is the year on this calendar.",
+      "exampleTranslation": "这本日历对应2027年。 这本日历上的年份是2027。 2027是这本日历的年份。"
+    },
+    {
+      "id": "word-yesterday",
+      "english": "yesterday",
+      "translation": "昨天",
+      "example": "I arrived yesterday.",
+      "exampleTranslation": "我昨天到达。这张旅客卡的虚拟今天是2027年4月2日，昨天是4月1日。"
+    },
+    {
+      "id": "word-soon",
+      "english": "soon",
+      "translation": "不久；很快",
+      "example": "I will leave soon.",
+      "exampleTranslation": "我不久就会离开。这是旅客卡给定的下一步计划。"
+    },
+    {
+      "id": "word-tonight",
+      "english": "tonight",
+      "translation": "今晚；今天晚上",
+      "example": "I will walk tonight. I'll go for a walk tonight. Tonight, I plan to go for a walk.",
+      "exampleTranslation": "我今晚会散步。指虚拟2027年4月2日晚上。 我今晚将去散步。 我计划今晚去散步。"
+    },
+    {
+      "id": "word-noon",
+      "english": "noon",
+      "translation": "中午；正午",
+      "example": "I will meet my friend at noon today. I'll meet my friend at noon today. Today, I plan to meet my friend at noon.",
+      "exampleTranslation": "我今天中午会和朋友会面。noon在本卡是12:00。 我今天中午将和朋友会面。 我计划今天中午和朋友会面。"
+    },
+    {
+      "id": "word-calendar",
+      "english": "calendar",
+      "translation": "日历",
+      "example": "This calendar is for the year 2027. The last month is December.",
+      "exampleTranslation": "日历对应2027年，最后一个月是十二月。"
+    },
+    {
+      "id": "word-month",
+      "english": "month",
+      "translation": "月；月份",
+      "example": "This calendar is for the year 2027. The last month is December.",
+      "exampleTranslation": "日历对应2027年，最后一个月是十二月。"
+    },
+    {
+      "id": "word-last",
+      "english": "last",
+      "translation": "最后；最后一个",
+      "example": "This calendar is for the year 2027. The last month is December.",
+      "exampleTranslation": "日历对应2027年，最后一个月是十二月。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I arrived yesterday. I will leave soon.",
+      "exampleTranslation": "我昨天到达，我不久会离开。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "I will meet my friend at noon today. I will walk tonight.",
+      "exampleTranslation": "我今天中午会见朋友，今晚会散步。"
+    },
+    {
+      "id": "word-meet",
+      "english": "meet",
+      "translation": "遇见；认识",
+      "example": "I will meet my friend at noon today. I will walk tonight.",
+      "exampleTranslation": "我今天中午会见朋友，今晚会散步。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "I will meet my friend at noon today. I will walk tonight.",
+      "exampleTranslation": "我今天中午会见朋友，今晚会散步。"
+    },
+    {
+      "id": "word-rainy",
+      "english": "rainy",
+      "translation": "下雨的",
+      "example": "The spring card says rainy. The summer card says cloudy.",
+      "exampleTranslation": "春季卡标下雨，夏季卡标多云。"
+    },
+    {
+      "id": "word-cloudy",
+      "english": "cloudy",
+      "translation": "多云的",
+      "example": "The spring card says rainy. The summer card says cloudy.",
+      "exampleTranslation": "春季卡标下雨，夏季卡标多云。"
+    },
+    {
+      "id": "word-sunny",
+      "english": "sunny",
+      "translation": "晴朗的",
+      "example": "The autumn card says sunny. The winter card says rainy.",
+      "exampleTranslation": "秋季卡标晴朗，冬季卡标下雨。"
+    },
+    {
+      "id": "word-leave",
+      "english": "leave",
+      "translation": "离开；出发",
+      "example": "I arrived yesterday. I will leave soon.",
+      "exampleTranslation": "我昨天到达，我不久会离开。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "seasons-and-days-group-set-1",
+      "title": "年份与四张独立季节卡",
+      "wordIds": [
+        "word-december",
+        "word-spring",
+        "word-summer",
+        "word-autumn",
+        "word-winter",
+        "word-year",
+        "word-yesterday"
+      ]
+    },
+    {
+      "id": "seasons-and-days-group-set-2",
+      "title": "旅客卡的昨天与不久",
+      "wordIds": [
+        "word-soon",
+        "word-tonight",
+        "word-noon",
+        "word-calendar",
+        "word-month",
+        "word-last",
+        "word-i"
+      ]
+    },
+    {
+      "id": "seasons-and-days-group-set-3",
+      "title": "同一天的中午和今晚",
+      "wordIds": [
+        "word-friend",
+        "word-meet",
+        "word-walk",
+        "word-rainy",
+        "word-cloudy",
+        "word-sunny",
+        "word-leave"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "calendar",
+      "title": "选要报告的日历信息",
+      "values": { "year": "报告日历年份2027", "december": "报告2027年最后一个月是十二月" }
+    },
+    {
+      "key": "plan",
+      "title": "选一张当天计划卡",
+      "values": { "noon": "说明今天中午会面", "tonight": "说明今晚散步" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-seasons-and-days-teach-set-1",
+      "kind": "teach",
+      "title": "年份与四张独立季节卡",
+      "prompt": "本课用虚拟2027年资料。四张旅行卡直接标明：春季18°C下雨，夏季26°C多云，秋季20°C晴朗，冬季12°C下雨；季节与天气不是自动对应的规则。",
+      "requiresWordIds": [],
+      "groupId": "seasons-and-days-group-set-1"
+    },
+    {
+      "id": "unit-seasons-and-days-teach-set-2",
+      "kind": "teach",
+      "title": "旅客卡的昨天与不久",
+      "prompt": "旅客卡的今天是2027年4月2日，卡上明确写4月1日已到达、离开计划为“不久”。yesterday是昨天，soon是不久；不把计划写成已离开。",
+      "requiresWordIds": [],
+      "groupId": "seasons-and-days-group-set-2"
+    },
+    {
+      "id": "unit-seasons-and-days-teach-set-3",
+      "kind": "teach",
+      "title": "同一天的中午和今晚",
+      "prompt": "两张独立计划卡可选：4月2日12:00中午会面，或4月2日晚上散步。先读整句；日历卡的年份和十二月也可作为报告内容。",
+      "requiresWordIds": [],
+      "groupId": "seasons-and-days-group-set-3"
+    },
+    {
+      "id": "unit-seasons-and-days-recognize-year-december",
+      "kind": "recognize",
+      "title": "读年份和最后一个月",
+      "prompt": "日历卡明确为2027年，最后一个月标December。",
+      "requiresWordIds": ["word-year", "word-december", "word-calendar", "word-month", "word-last"],
+      "speaker": "情境卡",
+      "line": "This calendar is for the year 2027. The last month is December.",
+      "lineTranslation": "日历对应2027年，最后一个月是十二月。",
+      "options": [
+        {
+          "id": "seasons-and-days-recognize-year-december-right",
+          "english": "This calendar is for the year 2027. The last month is December.",
+          "translation": "日历对应2027年，最后一个月是十二月。",
+          "wordIds": ["word-year", "word-december", "word-calendar", "word-month", "word-last"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "seasons-and-days-recognize-year-december-other",
+          "english": "This calendar is for the year 2026.",
+          "translation": "这本日历对应2026年。",
+          "wordIds": ["word-year", "word-calendar"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-recognize-spring-summer",
+      "kind": "recognize",
+      "title": "按卡读春季与夏季天气",
+      "prompt": "两张卡分别明示春季下雨、夏季多云。",
+      "requiresWordIds": ["word-spring", "word-summer", "word-rainy", "word-cloudy"],
+      "speaker": "情境卡",
+      "line": "The spring card says rainy. The summer card says cloudy.",
+      "lineTranslation": "春季卡标下雨，夏季卡标多云。",
+      "options": [
+        {
+          "id": "seasons-and-days-recognize-spring-summer-right",
+          "english": "The spring card says rainy. The summer card says cloudy.",
+          "translation": "春季卡标下雨，夏季卡标多云。",
+          "wordIds": ["word-spring", "word-summer", "word-rainy", "word-cloudy"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "seasons-and-days-recognize-spring-summer-other",
+          "english": "The spring card says cloudy. The summer card says rainy.",
+          "translation": "春季卡标多云，夏季卡标下雨。",
+          "wordIds": ["word-spring", "word-summer", "word-cloudy", "word-rainy"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-recognize-autumn-winter",
+      "kind": "recognize",
+      "title": "按卡读秋季与冬季天气",
+      "prompt": "两张卡分别明示秋季晴朗、冬季下雨。",
+      "requiresWordIds": ["word-autumn", "word-winter", "word-sunny", "word-rainy"],
+      "speaker": "情境卡",
+      "line": "The autumn card says sunny. The winter card says rainy.",
+      "lineTranslation": "秋季卡标晴朗，冬季卡标下雨。",
+      "options": [
+        {
+          "id": "seasons-and-days-recognize-autumn-winter-right",
+          "english": "The autumn card says sunny. The winter card says rainy.",
+          "translation": "秋季卡标晴朗，冬季卡标下雨。",
+          "wordIds": ["word-autumn", "word-winter", "word-sunny", "word-rainy"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "seasons-and-days-recognize-autumn-winter-other",
+          "english": "The autumn card says rainy. The winter card says sunny.",
+          "translation": "秋季卡标下雨，冬季卡标晴朗。",
+          "wordIds": ["word-autumn", "word-winter", "word-rainy", "word-sunny"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-recognize-yesterday-soon",
+      "kind": "recognize",
+      "title": "昨天已到达，不久将离开",
+      "prompt": "虚拟旅客卡明确4月1日已到，4月2日说不久离开。",
+      "requiresWordIds": ["word-i", "word-yesterday", "word-soon", "word-leave"],
+      "speaker": "卡上的虚构旅客",
+      "line": "I arrived yesterday. I will leave soon.",
+      "lineTranslation": "我昨天到达，我不久会离开。",
+      "options": [
+        {
+          "id": "seasons-and-days-recognize-yesterday-soon-right",
+          "english": "I arrived yesterday. I will leave soon.",
+          "translation": "我昨天到达，我不久会离开。",
+          "wordIds": ["word-i", "word-yesterday", "word-soon", "word-leave"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "seasons-and-days-recognize-yesterday-soon-other",
+          "english": "I will arrive soon.",
+          "translation": "我不久将到达。",
+          "wordIds": ["word-i", "word-soon"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-recognize-noon-tonight",
+      "kind": "recognize",
+      "title": "分清同一天两项计划",
+      "prompt": "独立卡分别写中午会面、今晚散步。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-noon", "word-walk", "word-tonight"],
+      "speaker": "模拟计划卡",
+      "line": "I will meet my friend at noon today. I will walk tonight.",
+      "lineTranslation": "我今天中午会见朋友，今晚会散步。",
+      "options": [
+        {
+          "id": "seasons-and-days-recognize-noon-tonight-right",
+          "english": "I will meet my friend at noon today. I will walk tonight.",
+          "translation": "我今天中午会见朋友，今晚会散步。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-noon", "word-walk", "word-tonight"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "seasons-and-days-recognize-noon-tonight-other",
+          "english": "I will meet my friend tonight.",
+          "translation": "我今晚会见朋友。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-tonight"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-order-noon",
+      "kind": "order",
+      "title": "拼出中午会面计划",
+      "prompt": "noon对应本课虚拟当天12:00。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-noon"],
+      "speaker": "你",
+      "tokens": ["I", "will", "meet", "my", "friend", "at", "noon", "today."],
+      "options": [
+        {
+          "id": "seasons-and-days-order-noon-right",
+          "english": "I will meet my friend at noon today.",
+          "translation": "我今天中午会和朋友会面。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-noon"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-choose-calendar",
+      "kind": "choice",
+      "title": "选要报告的日历信息",
+      "prompt": "可以说明年份2027，或说明2027年最后一个月是十二月。",
+      "requiresWordIds": ["word-year", "word-calendar", "word-last", "word-month", "word-december"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "seasons-and-days-choose-calendar-year",
+          "english": "This calendar is for the year 2027.",
+          "translation": "这本日历对应2027年。",
+          "wordIds": ["word-year", "word-calendar"],
+          "acceptable": true,
+          "feedback": "你选择了报告日历年份2027，后面会沿用这个选择。",
+          "effects": { "calendar": "year" }
+        },
+        {
+          "id": "seasons-and-days-choose-calendar-december",
+          "english": "The last month of 2027 is December.",
+          "translation": "2027年最后一个月是十二月。",
+          "wordIds": ["word-last", "word-month", "word-december"],
+          "acceptable": true,
+          "feedback": "你选择了报告2027年最后一个月是十二月，后面会沿用这个选择。",
+          "effects": { "calendar": "december" }
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-express-calendar",
+      "kind": "express",
+      "title": "把日历信息说完整",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-year", "word-calendar", "word-last", "word-month", "word-december"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "calendar": "year" },
+          "options": [
+            {
+              "id": "seasons-and-days-calendar-year",
+              "english": "This calendar is for the year 2027.",
+              "translation": "这本日历对应2027年。",
+              "wordIds": ["word-year", "word-calendar"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "This calendar is for the year 2027.",
+                "The year on this calendar is 2027.",
+                "2027 is the year on this calendar."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "calendar": "december" },
+          "options": [
+            {
+              "id": "seasons-and-days-calendar-december",
+              "english": "The last month of 2027 is December.",
+              "translation": "2027年最后一个月是十二月。",
+              "wordIds": ["word-last", "word-month", "word-december"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "The last month of 2027 is December.",
+                "December is the last month of 2027.",
+                "2027's final month is December."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-choose-plan",
+      "kind": "choice",
+      "title": "选一张当天计划卡",
+      "prompt": "两张计划卡分别为虚拟4月2日中午会面、或当晚散步。选一张说明。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-noon", "word-walk", "word-tonight"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "seasons-and-days-choose-plan-noon",
+          "english": "I will meet my friend at noon today.",
+          "translation": "我今天中午会和朋友会面。",
+          "wordIds": ["word-i", "word-meet", "word-friend", "word-noon"],
+          "acceptable": true,
+          "feedback": "你选择了说明今天中午会面，后面会沿用这个选择。",
+          "effects": { "plan": "noon" }
+        },
+        {
+          "id": "seasons-and-days-choose-plan-tonight",
+          "english": "I will walk tonight.",
+          "translation": "我今晚会散步。",
+          "wordIds": ["word-i", "word-walk", "word-tonight"],
+          "acceptable": true,
+          "feedback": "你选择了说明今晚散步，后面会沿用这个选择。",
+          "effects": { "plan": "tonight" }
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-express-plan",
+      "kind": "express",
+      "title": "保留中午或今晚的计划时段",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-i", "word-meet", "word-friend", "word-noon", "word-walk", "word-tonight"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "plan": "noon" },
+          "options": [
+            {
+              "id": "seasons-and-days-plan-noon",
+              "english": "I will meet my friend at noon today.",
+              "translation": "我今天中午会和朋友会面。",
+              "wordIds": ["word-i", "word-meet", "word-friend", "word-noon"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will meet my friend at noon today.",
+                "I'll meet my friend at noon today.",
+                "Today, I plan to meet my friend at noon."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "plan": "tonight" },
+          "options": [
+            {
+              "id": "seasons-and-days-plan-tonight",
+              "english": "I will walk tonight.",
+              "translation": "我今晚会散步。",
+              "wordIds": ["word-i", "word-walk", "word-tonight"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I will walk tonight.",
+                "I'll go for a walk tonight.",
+                "Tonight, I plan to go for a walk."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-seasons-and-days-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "calendar": "year", "plan": "noon" },
+          "prompt": "这次你报告日历年份2027，并说明虚拟4月2日中午会面的计划。季节天气均按卡片读取。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "seasons-and-days-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "seasons-and-days-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "calendar": "year", "plan": "tonight" },
+          "prompt": "这次你报告日历年份2027，并说明虚拟4月2日晚上散步的计划。季节天气均按卡片读取。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "seasons-and-days-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "seasons-and-days-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "calendar": "december", "plan": "noon" },
+          "prompt": "这次你报告2027年最后一个月是十二月，并说明虚拟4月2日中午会面的计划。季节天气均按卡片读取。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "seasons-and-days-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "seasons-and-days-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "calendar": "december", "plan": "tonight" },
+          "prompt": "这次你报告2027年最后一个月是十二月，并说明虚拟4月2日晚上散步的计划。季节天气均按卡片读取。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "seasons-and-days-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "seasons-and-days-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚拟2027年季节与旅客卡读十二月、四季、年份、昨天、不久、今晚和中午；季节、温度与天气分别由卡片明示。",
+    "icon": "book",
+    "minutes": 14,
+    "order": 104,
+    "theme": "time"
+  }
+}

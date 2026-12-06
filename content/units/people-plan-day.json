@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-people-plan-day",
+  "type": "application",
+  "title": "介绍同行家人，安排午饭后的出游",
+  "description": "你扮演虚构学生林：选哥哥或姐姐同行、带一些水或面包，再计划午饭后去公园或博物馆；最后把三项实际选择一起说清。",
+  "contextDefaults": { "company": null, "supply": null, "place": null },
+  "words": [
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。本课你扮演虚构学生林。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。林对同行朋友说。"
+    },
+    {
+      "id": "word-he",
+      "english": "he",
+      "translation": "他（主格；宾格 him、所有格 his 属于词形教学）",
+      "example": "He is my brother. She is my sister.",
+      "exampleTranslation": "他是我的哥哥。她是我的姐姐。"
+    },
+    {
+      "id": "word-she",
+      "english": "she",
+      "translation": "她（主格；宾格 her、所有格 her 属于词形教学）",
+      "example": "He is my brother. She is my sister.",
+      "exampleTranslation": "他是我的哥哥。她是我的姐姐。"
+    },
+    {
+      "id": "word-it",
+      "english": "it",
+      "translation": "它（主格与宾格同形；所有格 its）",
+      "example": "It is my bag.",
+      "exampleTranslation": "它是我的包。it 指本次的一个包。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "We will go to the park after lunch.",
+      "exampleTranslation": "我们会在午饭后去公园。"
+    },
+    {
+      "id": "word-they",
+      "english": "they",
+      "translation": "他们；她们；它们（主格；宾格 them、所有格 their）",
+      "example": "They are guests.",
+      "exampleTranslation": "他们是客人。指本课另外两位来访者。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。"
+    },
+    {
+      "id": "word-the",
+      "english": "the",
+      "translation": "这；那（定冠词，指已明确的对象）",
+      "example": "We will go to the park after lunch.",
+      "exampleTranslation": "我们会在午饭后去公园。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "This is the water for our trip.",
+      "exampleTranslation": "这是为这次出游准备的水。"
+    },
+    {
+      "id": "word-that",
+      "english": "that",
+      "translation": "那；那个（远指；复数 those）",
+      "example": "That is the other bag.",
+      "exampleTranslation": "那是另外一个包。"
+    },
+    {
+      "id": "word-some",
+      "english": "some",
+      "translation": "一些；若干",
+      "example": "We will take some water.",
+      "exampleTranslation": "我们会带一些水。"
+    },
+    {
+      "id": "word-any",
+      "english": "any",
+      "translation": "任何；一些（常用于疑问或否定）",
+      "example": "Do we have any bread?",
+      "exampleTranslation": "我们有面包吗？这只是库存询问。"
+    },
+    {
+      "id": "word-all",
+      "english": "all",
+      "translation": "所有；全部",
+      "example": "All three apples are fresh.",
+      "exampleTranslation": "本次清单中的三个苹果全都新鲜。"
+    },
+    {
+      "id": "word-both",
+      "english": "both",
+      "translation": "两个都；两者都",
+      "example": "Both bags are here.",
+      "exampleTranslation": "本次两个包都在这里。"
+    },
+    {
+      "id": "word-few",
+      "english": "few",
+      "translation": "少数；少量（可数复数；a few 表示有一些）",
+      "example": "We have a few apples.",
+      "exampleTranslation": "本次清单有几个苹果。"
+    },
+    {
+      "id": "word-many",
+      "english": "many",
+      "translation": "许多（用于可数复数）",
+      "example": "We have many bananas.",
+      "exampleTranslation": "本次清单有许多香蕉。"
+    },
+    {
+      "id": "word-much",
+      "english": "much",
+      "translation": "许多；大量（用于不可数名词）",
+      "example": "We do not have much water.",
+      "exampleTranslation": "本次清单的水不多。"
+    },
+    {
+      "id": "word-enough",
+      "english": "enough",
+      "translation": "足够的；足够地",
+      "example": "We have enough water for two people.",
+      "exampleTranslation": "本次清单的水足够两个人喝。"
+    },
+    {
+      "id": "word-other",
+      "english": "other",
+      "translation": "其他的；另外的",
+      "example": "That is the other bag.",
+      "exampleTranslation": "那是另外一个包。"
+    },
+    {
+      "id": "word-and",
+      "english": "and",
+      "translation": "和；并且",
+      "example": "We will take water and bread.",
+      "exampleTranslation": "我们会带水和面包。这是词卡复习的另一项计划。"
+    },
+    {
+      "id": "word-but",
+      "english": "but",
+      "translation": "但是",
+      "example": "We have bread, but we need water.",
+      "exampleTranslation": "我们有面包，但是还需要水。"
+    },
+    {
+      "id": "word-or",
+      "english": "or",
+      "translation": "或者；还是",
+      "example": "We can go to the park or the museum.",
+      "exampleTranslation": "我们可以去公园或博物馆。"
+    },
+    {
+      "id": "word-because",
+      "english": "because",
+      "translation": "因为",
+      "example": "I prefer the park because it is sunny.",
+      "exampleTranslation": "我更想去公园，因为天气晴朗。这是给定人物的理由。"
+    },
+    {
+      "id": "word-if",
+      "english": "if",
+      "translation": "如果",
+      "example": "If it rains, we will wait inside.",
+      "exampleTranslation": "如果下雨，我们会在里面等。"
+    },
+    {
+      "id": "word-when",
+      "english": "when",
+      "translation": "当……时；什么时候",
+      "example": "When the rain stops, we will go outside.",
+      "exampleTranslation": "雨停时，我们会出去。"
+    },
+    {
+      "id": "word-while",
+      "english": "while",
+      "translation": "当……期间；同时",
+      "example": "I will read while you cook.",
+      "exampleTranslation": "你做饭时，我会阅读。"
+    },
+    {
+      "id": "word-before",
+      "english": "before",
+      "translation": "在……之前",
+      "example": "We will go to the park before lunch.",
+      "exampleTranslation": "我们会在午饭前去公园。"
+    },
+    {
+      "id": "word-after",
+      "english": "after",
+      "translation": "在……之后",
+      "example": "He is my brother. We will take some water. We will go to the park after lunch. Ben is my brother. After lunch, we will go to the park. We will take some water. He is my brother. We are going to take some water. After lunch, we are going to go to the park. He is my brother. We will take some water. We will go to the museum after lunch. Ben is my brother. After lunch, we will go to the museum. We will take some water. He is my brother. We are going to take some water. After lunch, we are going to go to the museum. He is my brother. We will take some bread. We will go to the park after lunch. Ben is my brother. After lunch, we will go to the park. We will take some bread. He is my brother. We are going to take some bread. After lunch, we are going to go to the park. He is my brother. We will take some bread. We will go to the museum after lunch. Ben is my brother. After lunch, we will go to the museum. We will take some bread. He is my brother. We are going to take some bread. After lunch, we are going to go to the museum. She is my sister. We will take some water. We will go to the park after lunch. May is my sister. After lunch, we will go to the park. We will take some water. She is my sister. We are going to take some water. After lunch, we are going to go to the park. She is my sister. We will take some water. We will go to the museum after lunch. May is my sister. After lunch, we will go to the museum. We will take some water. She is my sister. We are going to take some water. After lunch, we are going to go to the museum. She is my sister. We will take some bread. We will go to the park after lunch. May is my sister. After lunch, we will go to the park. We will take some bread. She is my sister. We are going to take some bread. After lunch, we are going to go to the park. She is my sister. We will take some bread. We will go to the museum after lunch. May is my sister. After lunch, we will go to the museum. We will take some bread. She is my sister. We are going to take some bread. After lunch, we are going to go to the museum.",
+      "exampleTranslation": "他是我的哥哥。我们会带一些水。我们会在午饭后去公园。 Ben是我的哥哥。午饭后我们会去公园。我们会带一些水。 他是我的哥哥。我们打算带一些水。午饭后我们打算去公园。 他是我的哥哥。我们会带一些水。我们会在午饭后去博物馆。 Ben是我的哥哥。午饭后我们会去博物馆。我们会带一些水。 他是我的哥哥。我们打算带一些水。午饭后我们打算去博物馆。 他是我的哥哥。我们会带一些面包。我们会在午饭后去公园。 Ben是我的哥哥。午饭后我们会去公园。我们会带一些面包。 他是我的哥哥。我们打算带一些面包。午饭后我们打算去公园。 他是我的哥哥。我们会带一些面包。我们会在午饭后去博物馆。 Ben是我的哥哥。午饭后我们会去博物馆。我们会带一些面包。 他是我的哥哥。我们打算带一些面包。午饭后我们打算去博物馆。 她是我的姐姐。我们会带一些水。我们会在午饭后去公园。 May是我的姐姐。午饭后我们会去公园。我们会带一些水。 她是我的姐姐。我们打算带一些水。午饭后我们打算去公园。 她是我的姐姐。我们会带一些水。我们会在午饭后去博物馆。 May是我的姐姐。午饭后我们会去博物馆。我们会带一些水。 她是我的姐姐。我们打算带一些水。午饭后我们打算去博物馆。 她是我的姐姐。我们会带一些面包。我们会在午饭后去公园。 May是我的姐姐。午饭后我们会去公园。我们会带一些面包。 她是我的姐姐。我们打算带一些面包。午饭后我们打算去公园。 她是我的姐姐。我们会带一些面包。我们会在午饭后去博物馆。 May是我的姐姐。午饭后我们会去博物馆。我们会带一些面包。 她是我的姐姐。我们打算带一些面包。午饭后我们打算去博物馆。"
+    },
+    {
+      "id": "word-until",
+      "english": "until",
+      "translation": "直到……为止",
+      "example": "We will wait until 2:00.",
+      "exampleTranslation": "我们会一直等到2:00。这是固定的时间句型复习。"
+    },
+    {
+      "id": "word-brother",
+      "english": "brother",
+      "translation": "哥哥；弟弟",
+      "example": "He is my brother. She is my sister.",
+      "exampleTranslation": "他是我的哥哥。她是我的姐姐。"
+    },
+    {
+      "id": "word-sister",
+      "english": "sister",
+      "translation": "姐姐；妹妹",
+      "example": "He is my brother. She is my sister.",
+      "exampleTranslation": "他是我的哥哥。她是我的姐姐。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "We will take some water.",
+      "exampleTranslation": "我们会带一些水。"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "We will take some bread.",
+      "exampleTranslation": "我们会带一些面包。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "We will go to the park after lunch.",
+      "exampleTranslation": "我们会在午饭后去公园。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "We will go to the museum after lunch.",
+      "exampleTranslation": "我们会在午饭后去博物馆。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "people-plan-day-group-set-1",
+      "title": "人物与具体对象",
+      "wordIds": [
+        "word-i",
+        "word-you",
+        "word-he",
+        "word-she",
+        "word-it",
+        "word-we",
+        "word-they",
+        "word-a",
+        "word-the"
+      ]
+    },
+    {
+      "id": "people-plan-day-group-set-2",
+      "title": "读野餐物品与数量",
+      "wordIds": [
+        "word-this",
+        "word-that",
+        "word-some",
+        "word-any",
+        "word-all",
+        "word-both",
+        "word-few",
+        "word-many",
+        "word-much"
+      ]
+    },
+    {
+      "id": "people-plan-day-group-set-3",
+      "title": "读理由和先后关系",
+      "wordIds": [
+        "word-enough",
+        "word-other",
+        "word-and",
+        "word-but",
+        "word-or",
+        "word-because",
+        "word-if",
+        "word-when",
+        "word-while"
+      ]
+    },
+    {
+      "id": "people-plan-day-group-set-4",
+      "title": "准备把三项选择合起来说",
+      "wordIds": [
+        "word-before",
+        "word-after",
+        "word-until",
+        "word-brother",
+        "word-sister",
+        "word-water",
+        "word-bread",
+        "word-park",
+        "word-museum"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "company",
+      "title": "选同行家人",
+      "values": { "brother": "哥哥 Ben 同行", "sister": "姐姐 May 同行" }
+    },
+    {
+      "key": "supply",
+      "title": "选要带一些什么",
+      "values": { "water": "计划带一些水", "bread": "计划带一些面包" }
+    },
+    {
+      "key": "place",
+      "title": "选午饭后去哪里",
+      "values": { "park": "午饭后去公园", "museum": "午饭后去博物馆" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-people-plan-day-teach-set-1",
+      "kind": "teach",
+      "title": "人物与具体对象",
+      "prompt": "虚构人物 Ben 是你的哥哥，May 是你的姐姐。用 he/she 介绍所选人物，用 we 说包含自己的同行者。a/an、the、this/that 按具体对象理解。",
+      "requiresWordIds": [],
+      "groupId": "people-plan-day-group-set-1"
+    },
+    {
+      "id": "unit-people-plan-day-teach-set-2",
+      "kind": "teach",
+      "title": "读野餐物品与数量",
+      "prompt": "可以计划带一些水，也可以带一些面包；some 不表示精确数量。all/both/few/many/much/enough 等在词卡完整例句中继续复习。",
+      "requiresWordIds": [],
+      "groupId": "people-plan-day-group-set-2"
+    },
+    {
+      "id": "unit-people-plan-day-teach-set-3",
+      "kind": "teach",
+      "title": "读理由和先后关系",
+      "prompt": "本课午饭12:00，出游安排在午饭之后。公园与博物馆都可选；出游仍是计划。if/when/while/before/after/until 在材料中分别保持条件和时间关系。",
+      "requiresWordIds": [],
+      "groupId": "people-plan-day-group-set-3"
+    },
+    {
+      "id": "unit-people-plan-day-teach-set-4",
+      "kind": "teach",
+      "title": "准备把三项选择合起来说",
+      "prompt": "先选同行家人，再选物品，最后选地点。最终完整参考会保留实际选择的家人、some 数量和 after lunch 的时间关系。",
+      "requiresWordIds": [],
+      "groupId": "people-plan-day-group-set-4"
+    },
+    {
+      "id": "unit-people-plan-day-recognize-company",
+      "kind": "recognize",
+      "title": "读虚构人物指代",
+      "prompt": "林指 Ben 和 May；Ben 是哥哥，May 是姐姐。",
+      "requiresWordIds": ["word-he", "word-she", "word-brother", "word-sister", "word-they"],
+      "speaker": "情境卡",
+      "line": "He is my brother. She is my sister.",
+      "lineTranslation": "他是我的哥哥。她是我的姐姐。",
+      "options": [
+        {
+          "id": "people-plan-day-recognize-company-right",
+          "english": "He is my brother. She is my sister.",
+          "translation": "他是我的哥哥。她是我的姐姐。",
+          "wordIds": ["word-he", "word-she", "word-brother", "word-sister"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "people-plan-day-recognize-company-other",
+          "english": "They are my sisters.",
+          "translation": "她们是我的姐姐。",
+          "wordIds": ["word-they", "word-sister"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-plan-day-recognize-after",
+      "kind": "recognize",
+      "title": "确认午饭后的计划",
+      "prompt": "这页表示出游在午饭之后，尚未发生。",
+      "requiresWordIds": ["word-we", "word-park", "word-after", "word-before"],
+      "speaker": "情境卡",
+      "line": "We will go to the park after lunch.",
+      "lineTranslation": "我们会在午饭后去公园。",
+      "options": [
+        {
+          "id": "people-plan-day-recognize-after-right",
+          "english": "We will go to the park after lunch.",
+          "translation": "我们会在午饭后去公园。",
+          "wordIds": ["word-we", "word-park", "word-after"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "people-plan-day-recognize-after-other",
+          "english": "We will go to the park before lunch.",
+          "translation": "我们会在午饭前去公园。",
+          "wordIds": ["word-we", "word-park", "word-before"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-plan-day-choose-company",
+      "kind": "choice",
+      "title": "选同行家人",
+      "prompt": "Ben 与 May 都愿意在本课模拟计划中同行，选一位介绍。",
+      "requiresWordIds": ["word-he", "word-brother", "word-she", "word-sister"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "people-plan-day-choose-company-brother",
+          "english": "He is my brother.",
+          "translation": "他是我的哥哥。",
+          "wordIds": ["word-he", "word-brother"],
+          "acceptable": true,
+          "feedback": "你选择了哥哥 Ben 同行，后面会沿用这个选择。",
+          "effects": { "company": "brother" }
+        },
+        {
+          "id": "people-plan-day-choose-company-sister",
+          "english": "She is my sister.",
+          "translation": "她是我的姐姐。",
+          "wordIds": ["word-she", "word-sister"],
+          "acceptable": true,
+          "feedback": "你选择了姐姐 May 同行，后面会沿用这个选择。",
+          "effects": { "company": "sister" }
+        }
+      ]
+    },
+    {
+      "id": "unit-people-plan-day-choose-supply",
+      "kind": "choice",
+      "title": "选要带一些什么",
+      "prompt": "水和面包都可作为本次携带计划，不给它们推断精确数量。",
+      "requiresWordIds": ["word-we", "word-some", "word-water", "word-bread"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "people-plan-day-choose-supply-water",
+          "english": "We will take some water.",
+          "translation": "我们会带一些水。",
+          "wordIds": ["word-we", "word-some", "word-water"],
+          "acceptable": true,
+          "feedback": "你选择了计划带一些水，后面会沿用这个选择。",
+          "effects": { "supply": "water" }
+        },
+        {
+          "id": "people-plan-day-choose-supply-bread",
+          "english": "We will take some bread.",
+          "translation": "我们会带一些面包。",
+          "wordIds": ["word-we", "word-some", "word-bread"],
+          "acceptable": true,
+          "feedback": "你选择了计划带一些面包，后面会沿用这个选择。",
+          "effects": { "supply": "bread" }
+        }
+      ]
+    },
+    {
+      "id": "unit-people-plan-day-choose-place",
+      "kind": "choice",
+      "title": "选午饭后去哪里",
+      "prompt": "午饭12:00，公园与博物馆都可在午饭后前往。",
+      "requiresWordIds": ["word-we", "word-the", "word-park", "word-after", "word-museum"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "people-plan-day-choose-place-park",
+          "english": "We will go to the park after lunch.",
+          "translation": "我们会在午饭后去公园。",
+          "wordIds": ["word-we", "word-the", "word-park", "word-after"],
+          "acceptable": true,
+          "feedback": "你选择了午饭后去公园，后面会沿用这个选择。",
+          "effects": { "place": "park" }
+        },
+        {
+          "id": "people-plan-day-choose-place-museum",
+          "english": "We will go to the museum after lunch.",
+          "translation": "我们会在午饭后去博物馆。",
+          "wordIds": ["word-we", "word-the", "word-museum", "word-after"],
+          "acceptable": true,
+          "feedback": "你选择了午饭后去博物馆，后面会沿用这个选择。",
+          "effects": { "place": "museum" }
+        }
+      ]
+    },
+    {
+      "id": "unit-people-plan-day-order-supply",
+      "kind": "order",
+      "title": "复习带一些水的句型",
+      "prompt": "这是固定句型复习，不覆盖刚才的物品选择。",
+      "requiresWordIds": ["word-we", "word-some", "word-water"],
+      "speaker": "你",
+      "tokens": ["We", "will", "take", "some", "water."],
+      "options": [
+        {
+          "id": "people-plan-day-order-supply-right",
+          "english": "We will take some water.",
+          "translation": "我们会带一些水。",
+          "wordIds": ["word-we", "word-some", "word-water"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-people-plan-day-express-final",
+      "kind": "express",
+      "title": "说清完整午饭后计划",
+      "prompt": "向朋友介绍实际选择的家人、要带的物品和午饭后目的地。",
+      "requiresWordIds": [
+        "word-he",
+        "word-brother",
+        "word-we",
+        "word-some",
+        "word-water",
+        "word-the",
+        "word-park",
+        "word-after",
+        "word-museum",
+        "word-bread",
+        "word-she",
+        "word-sister"
+      ],
+      "speaker": "朋友",
+      "cases": [
+        {
+          "when": { "company": "brother", "supply": "water", "place": "park" },
+          "options": [
+            {
+              "id": "people-plan-day-final-brother-water-park",
+              "english": "He is my brother. We will take some water. We will go to the park after lunch.",
+              "translation": "他是我的哥哥。我们会带一些水。我们会在午饭后去公园。",
+              "wordIds": [
+                "word-he",
+                "word-brother",
+                "word-we",
+                "word-some",
+                "word-water",
+                "word-the",
+                "word-park",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "He is my brother. We will take some water. We will go to the park after lunch.",
+                "Ben is my brother. After lunch, we will go to the park. We will take some water.",
+                "He is my brother. We are going to take some water. After lunch, we are going to go to the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "brother", "supply": "water", "place": "museum" },
+          "options": [
+            {
+              "id": "people-plan-day-final-brother-water-museum",
+              "english": "He is my brother. We will take some water. We will go to the museum after lunch.",
+              "translation": "他是我的哥哥。我们会带一些水。我们会在午饭后去博物馆。",
+              "wordIds": [
+                "word-he",
+                "word-brother",
+                "word-we",
+                "word-some",
+                "word-water",
+                "word-the",
+                "word-museum",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "He is my brother. We will take some water. We will go to the museum after lunch.",
+                "Ben is my brother. After lunch, we will go to the museum. We will take some water.",
+                "He is my brother. We are going to take some water. After lunch, we are going to go to the museum."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "brother", "supply": "bread", "place": "park" },
+          "options": [
+            {
+              "id": "people-plan-day-final-brother-bread-park",
+              "english": "He is my brother. We will take some bread. We will go to the park after lunch.",
+              "translation": "他是我的哥哥。我们会带一些面包。我们会在午饭后去公园。",
+              "wordIds": [
+                "word-he",
+                "word-brother",
+                "word-we",
+                "word-some",
+                "word-bread",
+                "word-the",
+                "word-park",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "He is my brother. We will take some bread. We will go to the park after lunch.",
+                "Ben is my brother. After lunch, we will go to the park. We will take some bread.",
+                "He is my brother. We are going to take some bread. After lunch, we are going to go to the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "brother", "supply": "bread", "place": "museum" },
+          "options": [
+            {
+              "id": "people-plan-day-final-brother-bread-museum",
+              "english": "He is my brother. We will take some bread. We will go to the museum after lunch.",
+              "translation": "他是我的哥哥。我们会带一些面包。我们会在午饭后去博物馆。",
+              "wordIds": [
+                "word-he",
+                "word-brother",
+                "word-we",
+                "word-some",
+                "word-bread",
+                "word-the",
+                "word-museum",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "He is my brother. We will take some bread. We will go to the museum after lunch.",
+                "Ben is my brother. After lunch, we will go to the museum. We will take some bread.",
+                "He is my brother. We are going to take some bread. After lunch, we are going to go to the museum."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "water", "place": "park" },
+          "options": [
+            {
+              "id": "people-plan-day-final-sister-water-park",
+              "english": "She is my sister. We will take some water. We will go to the park after lunch.",
+              "translation": "她是我的姐姐。我们会带一些水。我们会在午饭后去公园。",
+              "wordIds": [
+                "word-she",
+                "word-sister",
+                "word-we",
+                "word-some",
+                "word-water",
+                "word-the",
+                "word-park",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "She is my sister. We will take some water. We will go to the park after lunch.",
+                "May is my sister. After lunch, we will go to the park. We will take some water.",
+                "She is my sister. We are going to take some water. After lunch, we are going to go to the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "water", "place": "museum" },
+          "options": [
+            {
+              "id": "people-plan-day-final-sister-water-museum",
+              "english": "She is my sister. We will take some water. We will go to the museum after lunch.",
+              "translation": "她是我的姐姐。我们会带一些水。我们会在午饭后去博物馆。",
+              "wordIds": [
+                "word-she",
+                "word-sister",
+                "word-we",
+                "word-some",
+                "word-water",
+                "word-the",
+                "word-museum",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "She is my sister. We will take some water. We will go to the museum after lunch.",
+                "May is my sister. After lunch, we will go to the museum. We will take some water.",
+                "She is my sister. We are going to take some water. After lunch, we are going to go to the museum."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "bread", "place": "park" },
+          "options": [
+            {
+              "id": "people-plan-day-final-sister-bread-park",
+              "english": "She is my sister. We will take some bread. We will go to the park after lunch.",
+              "translation": "她是我的姐姐。我们会带一些面包。我们会在午饭后去公园。",
+              "wordIds": [
+                "word-she",
+                "word-sister",
+                "word-we",
+                "word-some",
+                "word-bread",
+                "word-the",
+                "word-park",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "She is my sister. We will take some bread. We will go to the park after lunch.",
+                "May is my sister. After lunch, we will go to the park. We will take some bread.",
+                "She is my sister. We are going to take some bread. After lunch, we are going to go to the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "bread", "place": "museum" },
+          "options": [
+            {
+              "id": "people-plan-day-final-sister-bread-museum",
+              "english": "She is my sister. We will take some bread. We will go to the museum after lunch.",
+              "translation": "她是我的姐姐。我们会带一些面包。我们会在午饭后去博物馆。",
+              "wordIds": [
+                "word-she",
+                "word-sister",
+                "word-we",
+                "word-some",
+                "word-bread",
+                "word-the",
+                "word-museum",
+                "word-after"
+              ],
+              "acceptable": true,
+              "feedback": "你介绍了所选家人，并说清携带物品与午饭后出游计划。",
+              "accepted": [
+                "She is my sister. We will take some bread. We will go to the museum after lunch.",
+                "May is my sister. After lunch, we will go to the museum. We will take some bread.",
+                "She is my sister. We are going to take some bread. After lunch, we are going to go to the museum."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "Who is this, and what is the plan after lunch?",
+      "lineTranslation": "这位是谁，午饭后的计划是什么？",
+      "clarification": {
+        "english": "Do you mean after lunch?",
+        "translation": "你指午饭之后吗？",
+        "reply": "Yes, after lunch.",
+        "replyTranslation": "是的，午饭之后。"
+      }
+    },
+    {
+      "id": "unit-people-plan-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "company": "brother", "supply": "water", "place": "park" },
+          "prompt": "这次你介绍哥哥 Ben同行，计划带一些水，午饭后去公园。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "company": "brother", "supply": "water", "place": "museum" },
+          "prompt": "这次你介绍哥哥 Ben同行，计划带一些水，午饭后去博物馆。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "company": "brother", "supply": "bread", "place": "park" },
+          "prompt": "这次你介绍哥哥 Ben同行，计划带一些面包，午饭后去公园。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "company": "brother", "supply": "bread", "place": "museum" },
+          "prompt": "这次你介绍哥哥 Ben同行，计划带一些面包，午饭后去博物馆。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "water", "place": "park" },
+          "prompt": "这次你介绍姐姐 May同行，计划带一些水，午饭后去公园。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "water", "place": "museum" },
+          "prompt": "这次你介绍姐姐 May同行，计划带一些水，午饭后去博物馆。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "bread", "place": "park" },
+          "prompt": "这次你介绍姐姐 May同行，计划带一些面包，午饭后去公园。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "company": "sister", "supply": "bread", "place": "museum" },
+          "prompt": "这次你介绍姐姐 May同行，计划带一些面包，午饭后去博物馆。这是虚构出游计划，没有声称已经到达。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "people-plan-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "people-plan-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "你扮演虚构学生林：选哥哥或姐姐同行、带一些水或面包，再计划午饭后去公园或博物馆；最后把三项实际选择一起说清。",
+    "icon": "compass",
+    "minutes": 18,
+    "order": 43,
+    "theme": "communication"
+  }
+}

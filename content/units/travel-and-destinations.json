@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-travel-and-destinations",
+  "type": "teaching",
+  "title": "读出游卡，选博物馆或公园的参观意向",
+  "description": "区分旅途、一次旅行、旅行活动、假期、游客与目的地，再说想参观的地点。",
+  "contextDefaults": { "destination": null },
+  "words": [
+    {
+      "id": "word-journey",
+      "english": "journey",
+      "translation": "旅程；旅途",
+      "example": "The train journey is part of our weekend trip.",
+      "exampleTranslation": "火车旅程是我们这次周末旅行的一部分。"
+    },
+    {
+      "id": "word-trip",
+      "english": "trip",
+      "translation": "一次旅行；出游",
+      "example": "The train journey is part of our weekend trip.",
+      "exampleTranslation": "火车旅程是我们这次周末旅行的一部分。"
+    },
+    {
+      "id": "word-travel",
+      "english": "travel",
+      "translation": "旅行；出行",
+      "example": "We travel to the city and visit the museum.",
+      "exampleTranslation": "我们去这座城市旅行，并参观博物馆。"
+    },
+    {
+      "id": "word-visit",
+      "english": "visit",
+      "translation": "参观；访问；一次参观",
+      "example": "We travel to the city and visit the museum. I would like to visit the museum. I'd like a visit to the museum.",
+      "exampleTranslation": "我们去这座城市旅行，并参观博物馆。 我想参观博物馆。 我想参观博物馆。"
+    },
+    {
+      "id": "word-vacation",
+      "english": "vacation",
+      "translation": "假期；度假",
+      "example": "This vacation is a one-week holiday.",
+      "exampleTranslation": "这次度假是一周的假期。"
+    },
+    {
+      "id": "word-holiday",
+      "english": "holiday",
+      "translation": "假期；节假日",
+      "example": "This vacation is a one-week holiday.",
+      "exampleTranslation": "这次度假是一周的假期。"
+    },
+    {
+      "id": "word-tourism",
+      "english": "tourism",
+      "translation": "旅游业；旅游",
+      "example": "Tourism brings tourists to this town.",
+      "exampleTranslation": "旅游业使游客来到这个小镇。"
+    },
+    {
+      "id": "word-tourist",
+      "english": "tourist",
+      "translation": "游客",
+      "example": "Tourism brings tourists to this town.",
+      "exampleTranslation": "旅游业使游客来到这个小镇。"
+    },
+    {
+      "id": "word-destination",
+      "english": "destination",
+      "translation": "目的地",
+      "example": "The museum is our destination; its location is on this map.",
+      "exampleTranslation": "博物馆是我们的目的地；它的位置在这张地图上。"
+    },
+    {
+      "id": "word-location",
+      "english": "location",
+      "translation": "地点；位置",
+      "example": "The museum is our destination; its location is on this map.",
+      "exampleTranslation": "博物馆是我们的目的地；它的位置在这张地图上。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please tell me the location of the museum.",
+      "exampleTranslation": "请告诉我博物馆的位置。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "I would like to visit the museum. We travel to the city and visit the museum. I want to visit the museum.",
+      "exampleTranslation": "我想参观博物馆。 我们去这座城市旅行，并参观博物馆。 我想参观博物馆。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I would like to visit the park. I'd like a visit to the park. I want to visit the park.",
+      "exampleTranslation": "我想游览公园。 我想游览公园。 我想游览公园。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-travel-and-destinations-first",
+      "title": "旅途、旅行与假期",
+      "wordIds": ["word-journey", "word-trip", "word-travel", "word-visit", "word-vacation"]
+    },
+    {
+      "id": "group-travel-and-destinations-second",
+      "title": "假期、游客与地点",
+      "wordIds": ["word-holiday", "word-tourism", "word-tourist", "word-destination", "word-location"]
+    },
+    {
+      "id": "group-travel-and-destinations-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-museum", "word-park"]
+    }
+  ],
+  "resultFields": [
+    { "key": "destination", "title": "本次参观意向", "values": { "museum": "博物馆", "park": "公园" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-travel-and-destinations-teach-1",
+      "kind": "teach",
+      "title": "旅途、旅行与假期",
+      "prompt": "虚构一周假期里有一次周末出游。火车旅程是这次周末旅行的一部分；vacation和holiday指同一周假期。小镇旅游介绍卡上有游客，地图标明博物馆与公园的位置；两处都可作为下午参观地点。这里表达意向，尚未出发。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-and-destinations-first"
+    },
+    {
+      "id": "unit-travel-and-destinations-teach-2",
+      "kind": "teach",
+      "title": "假期、游客与地点",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-and-destinations-second"
+    },
+    {
+      "id": "unit-travel-and-destinations-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-travel-and-destinations-support"
+    },
+    {
+      "id": "unit-travel-and-destinations-recognize-1",
+      "kind": "recognize",
+      "title": "区分旅途与一次旅行",
+      "prompt": "卡A把火车这一段旅途放在整次周末旅行中。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-journey", "word-trip", "word-travel", "word-visit", "word-museum"],
+      "speaker": "模拟出游搭档 Jo",
+      "line": "The train journey is part of our weekend trip.",
+      "lineTranslation": "火车旅程是我们这次周末旅行的一部分。",
+      "options": [
+        {
+          "id": "unit-travel-and-destinations-recognize-1-yes",
+          "english": "The train journey is part of our weekend trip.",
+          "translation": "火车旅程是我们这次周末旅行的一部分。",
+          "wordIds": ["word-journey", "word-trip"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-and-destinations-recognize-1-other",
+          "english": "We travel to the city and visit the museum.",
+          "translation": "我们去这座城市旅行，并参观博物馆。",
+          "wordIds": ["word-travel", "word-visit", "word-museum"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-and-destinations-recognize-2",
+      "kind": "recognize",
+      "title": "区分旅行与参观动作",
+      "prompt": "卡B给出到城市旅行、在城里参观博物馆两个动作。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-travel", "word-visit", "word-museum", "word-vacation", "word-holiday"],
+      "speaker": "模拟出游搭档 Jo",
+      "line": "We travel to the city and visit the museum.",
+      "lineTranslation": "我们去这座城市旅行，并参观博物馆。",
+      "options": [
+        {
+          "id": "unit-travel-and-destinations-recognize-2-yes",
+          "english": "We travel to the city and visit the museum.",
+          "translation": "我们去这座城市旅行，并参观博物馆。",
+          "wordIds": ["word-travel", "word-visit", "word-museum"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-and-destinations-recognize-2-other",
+          "english": "This vacation is a one-week holiday.",
+          "translation": "这次度假是一周的假期。",
+          "wordIds": ["word-vacation", "word-holiday"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-and-destinations-recognize-3",
+      "kind": "recognize",
+      "title": "读假期的两个名称",
+      "prompt": "卡C用vacation和holiday说明同一周假期，不是两次假期。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-vacation", "word-holiday", "word-tourism", "word-tourist"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This vacation is a one-week holiday.",
+      "lineTranslation": "这次度假是一周的假期。",
+      "options": [
+        {
+          "id": "unit-travel-and-destinations-recognize-3-yes",
+          "english": "This vacation is a one-week holiday.",
+          "translation": "这次度假是一周的假期。",
+          "wordIds": ["word-vacation", "word-holiday"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-and-destinations-recognize-3-other",
+          "english": "Tourism brings tourists to this town.",
+          "translation": "旅游业使游客来到这个小镇。",
+          "wordIds": ["word-tourism", "word-tourist"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-and-destinations-recognize-4",
+      "kind": "recognize",
+      "title": "区分旅游业与游客",
+      "prompt": "卡D说明小镇旅游活动和来访的游客，tourists是复数。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-tourism", "word-tourist", "word-destination", "word-location", "word-museum"],
+      "speaker": "模拟资料员 Jo",
+      "line": "Tourism brings tourists to this town.",
+      "lineTranslation": "旅游业使游客来到这个小镇。",
+      "options": [
+        {
+          "id": "unit-travel-and-destinations-recognize-4-yes",
+          "english": "Tourism brings tourists to this town.",
+          "translation": "旅游业使游客来到这个小镇。",
+          "wordIds": ["word-tourism", "word-tourist"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-and-destinations-recognize-4-other",
+          "english": "The museum is our destination; its location is on this map.",
+          "translation": "博物馆是我们的目的地；它的位置在这张地图上。",
+          "wordIds": ["word-destination", "word-location", "word-museum"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-and-destinations-recognize-5",
+      "kind": "recognize",
+      "title": "分清目的地与位置",
+      "prompt": "卡E用目的地说明想去哪里，用位置说明地图上在哪里。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-destination", "word-location", "word-museum", "word-journey", "word-trip"],
+      "speaker": "模拟资料员 Jo",
+      "line": "The museum is our destination; its location is on this map.",
+      "lineTranslation": "博物馆是我们的目的地；它的位置在这张地图上。",
+      "options": [
+        {
+          "id": "unit-travel-and-destinations-recognize-5-yes",
+          "english": "The museum is our destination; its location is on this map.",
+          "translation": "博物馆是我们的目的地；它的位置在这张地图上。",
+          "wordIds": ["word-destination", "word-location", "word-museum"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-travel-and-destinations-recognize-5-other",
+          "english": "The train journey is part of our weekend trip.",
+          "translation": "火车旅程是我们这次周末旅行的一部分。",
+          "wordIds": ["word-journey", "word-trip"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-and-destinations-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我们去这座城市旅行，并参观博物馆。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-travel", "word-visit", "word-museum"],
+      "tokens": ["We", "travel", "to", "the", "city", "and", "visit", "the", "museum."],
+      "options": [
+        {
+          "id": "unit-travel-and-destinations-order-answer",
+          "english": "We travel to the city and visit the museum.",
+          "translation": "我们去这座城市旅行，并参观博物馆。",
+          "wordIds": ["word-travel", "word-visit", "word-museum"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["We travel to the city and visit the museum."]
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-and-destinations-choice",
+      "kind": "choice",
+      "title": "本次参观意向",
+      "prompt": "两处均可参观。选博物馆或公园，说想去的地点。",
+      "requiresWordIds": ["word-visit", "word-museum", "word-park"],
+      "options": [
+        {
+          "id": "unit-travel-and-destinations-choose-museum",
+          "english": "I would like to visit the museum.",
+          "translation": "我想参观博物馆。",
+          "wordIds": ["word-visit", "word-museum"],
+          "acceptable": true,
+          "feedback": "你选择了博物馆。接下来用这一项做完整表达。",
+          "effects": { "destination": "museum" }
+        },
+        {
+          "id": "unit-travel-and-destinations-choose-park",
+          "english": "I would like to visit the park.",
+          "translation": "我想游览公园。",
+          "wordIds": ["word-visit", "word-park"],
+          "acceptable": true,
+          "feedback": "你选择了公园。接下来用这一项做完整表达。",
+          "effects": { "destination": "park" }
+        }
+      ]
+    },
+    {
+      "id": "unit-travel-and-destinations-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "按刚选的目的地说参观意向。",
+      "requiresWordIds": ["word-visit", "word-museum", "word-park"],
+      "speaker": "模拟出游搭档 Jo",
+      "line": "Which place would you like to visit?",
+      "lineTranslation": "你想参观哪个地点？",
+      "cases": [
+        {
+          "when": { "destination": "museum" },
+          "prompt": "按刚选的目的地说参观意向。",
+          "options": [
+            {
+              "id": "unit-travel-and-destinations-express-museum",
+              "english": "I would like to visit the museum.",
+              "translation": "我想参观博物馆。",
+              "wordIds": ["word-visit", "word-museum"],
+              "acceptable": true,
+              "feedback": "你表达了参观博物馆的意向。",
+              "accepted": [
+                "I would like to visit the museum.",
+                "I'd like a visit to the museum.",
+                "I want to visit the museum."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "destination": "park" },
+          "prompt": "按刚选的目的地说参观意向。",
+          "options": [
+            {
+              "id": "unit-travel-and-destinations-express-park",
+              "english": "I would like to visit the park.",
+              "translation": "我想游览公园。",
+              "wordIds": ["word-visit", "word-park"],
+              "acceptable": true,
+              "feedback": "你表达了游览公园的意向。",
+              "accepted": [
+                "I would like to visit the park.",
+                "I'd like a visit to the park.",
+                "I want to visit the park."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which place would you like to visit?",
+        "replyTranslation": "你想参观哪个地点？"
+      }
+    },
+    {
+      "id": "unit-travel-and-destinations-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "destination": "museum" },
+          "prompt": "你表达了参观博物馆的意向。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-and-destinations-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-and-destinations-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "destination": "park" },
+          "prompt": "你表达了游览公园的意向。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-travel-and-destinations-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-travel-and-destinations-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "区分旅途、一次旅行、旅行活动、假期、游客与目的地，再说想参观的地点。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 140,
+    "theme": "travel"
+  }
+}

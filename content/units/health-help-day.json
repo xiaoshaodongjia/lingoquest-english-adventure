@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-health-help-day",
+  "type": "application",
+  "title": "综合：读虚构不适卡，请医护解释资料标签",
+  "description": "在虚构健康语言资料台选咳嗽或头痛角色、选处方示例或空白剂量栏，再请求医生或护士解释词义。三项选择形成八种询问情境，不给个人药物、剂量或诊断建议。",
+  "contextDefaults": { "symptom": null, "label": null, "staff": null },
+  "words": [
+    {
+      "id": "word-cough",
+      "english": "cough",
+      "translation": "咳嗽",
+      "example": "I have a cough, and I sneeze. I have a cough. Could I ask a doctor about this prescription, please? I have a cough. I'd like a doctor to explain this prescription, please. I have a cough. Please let me ask a doctor about this prescription. I have a cough. Could I ask a nurse about this prescription, please? I have a cough. I'd like a nurse to explain this prescription, please. I have a cough. Please let me ask a nurse about this prescription. I have a cough. Could I ask a doctor about this dose label, please? I have a cough. I'd like a doctor to explain this dose label, please. I have a cough. Please let me ask a doctor about this dose label. I have a cough. Could I ask a nurse about this dose label, please? I have a cough. I'd like a nurse to explain this dose label, please. I have a cough. Please let me ask a nurse about this dose label.",
+      "exampleTranslation": "我咳嗽，而且打喷嚏。 我咳嗽。可以请你让我向医生询问虚构处方示例吗？ 我咳嗽。可以请你让我向医生询问虚构处方示例吗？ 我咳嗽。可以请你让我向医生询问虚构处方示例吗？ 我咳嗽。可以请你让我向护士询问虚构处方示例吗？ 我咳嗽。可以请你让我向护士询问虚构处方示例吗？ 我咳嗽。可以请你让我向护士询问虚构处方示例吗？ 我咳嗽。可以请你让我向医生询问空白剂量栏吗？ 我咳嗽。可以请你让我向医生询问空白剂量栏吗？ 我咳嗽。可以请你让我向医生询问空白剂量栏吗？ 我咳嗽。可以请你让我向护士询问空白剂量栏吗？ 我咳嗽。可以请你让我向护士询问空白剂量栏吗？ 我咳嗽。可以请你让我向护士询问空白剂量栏吗？"
+    },
+    {
+      "id": "word-sneeze",
+      "english": "sneeze",
+      "translation": "打喷嚏",
+      "example": "I have a cough, and I sneeze.",
+      "exampleTranslation": "我咳嗽，而且打喷嚏。"
+    },
+    {
+      "id": "word-flu",
+      "english": "flu",
+      "translation": "流感",
+      "example": "The card says I have the flu and a headache.",
+      "exampleTranslation": "卡片写着我患流感并头痛。"
+    },
+    {
+      "id": "word-headache",
+      "english": "headache",
+      "translation": "头痛",
+      "example": "The card says I have the flu and a headache. I have a headache. Could I ask a doctor about this prescription, please? I have a headache. I'd like a doctor to explain this prescription, please. I have a headache. Please let me ask a doctor about this prescription. I have a headache. Could I ask a nurse about this prescription, please? I have a headache. I'd like a nurse to explain this prescription, please. I have a headache. Please let me ask a nurse about this prescription. I have a headache. Could I ask a doctor about this dose label, please? I have a headache. I'd like a doctor to explain this dose label, please. I have a headache. Please let me ask a doctor about this dose label. I have a headache. Could I ask a nurse about this dose label, please? I have a headache. I'd like a nurse to explain this dose label, please. I have a headache. Please let me ask a nurse about this dose label.",
+      "exampleTranslation": "卡片写着我患流感并头痛。 我头痛。可以请你让我向医生询问虚构处方示例吗？ 我头痛。可以请你让我向医生询问虚构处方示例吗？ 我头痛。可以请你让我向医生询问虚构处方示例吗？ 我头痛。可以请你让我向护士询问虚构处方示例吗？ 我头痛。可以请你让我向护士询问虚构处方示例吗？ 我头痛。可以请你让我向护士询问虚构处方示例吗？ 我头痛。可以请你让我向医生询问空白剂量栏吗？ 我头痛。可以请你让我向医生询问空白剂量栏吗？ 我头痛。可以请你让我向医生询问空白剂量栏吗？ 我头痛。可以请你让我向护士询问空白剂量栏吗？ 我头痛。可以请你让我向护士询问空白剂量栏吗？ 我头痛。可以请你让我向护士询问空白剂量栏吗？"
+    },
+    {
+      "id": "word-dizzy",
+      "english": "dizzy",
+      "translation": "头晕的",
+      "example": "In this role, I feel dizzy and tired.",
+      "exampleTranslation": "在这个角色中，我感觉头晕和疲倦。"
+    },
+    {
+      "id": "word-tired",
+      "english": "tired",
+      "translation": "疲倦的",
+      "example": "In this role, I feel dizzy and tired.",
+      "exampleTranslation": "在这个角色中，我感觉头晕和疲倦。"
+    },
+    {
+      "id": "word-weak",
+      "english": "weak",
+      "translation": "虚弱的",
+      "example": "Card A says weak; card B says healthy.",
+      "exampleTranslation": "A卡写虚弱；B卡写健康。"
+    },
+    {
+      "id": "word-healthy",
+      "english": "healthy",
+      "translation": "健康的",
+      "example": "Card A says weak; card B says healthy.",
+      "exampleTranslation": "A卡写虚弱；B卡写健康。"
+    },
+    {
+      "id": "word-well",
+      "english": "well",
+      "translation": "身体好的；健康的",
+      "example": "Lin feels well; Jo is ill on these cards.",
+      "exampleTranslation": "这些卡上Lin身体好；Jo生病。"
+    },
+    {
+      "id": "word-ill",
+      "english": "ill",
+      "translation": "生病的",
+      "example": "Lin feels well; Jo is ill on these cards.",
+      "exampleTranslation": "这些卡上Lin身体好；Jo生病。"
+    },
+    {
+      "id": "word-rest",
+      "english": "rest",
+      "translation": "休息",
+      "example": "This schedule has rest and exercise.",
+      "exampleTranslation": "这张日程有休息与锻炼。"
+    },
+    {
+      "id": "word-exercise",
+      "english": "exercise",
+      "translation": "锻炼；运动",
+      "example": "This schedule has rest and exercise.",
+      "exampleTranslation": "这张日程有休息与锻炼。"
+    },
+    {
+      "id": "word-stretch",
+      "english": "stretch",
+      "translation": "伸展；伸展身体",
+      "example": "The actor can stretch and breathe slowly.",
+      "exampleTranslation": "这位演员可以伸展身体并慢慢呼吸。"
+    },
+    {
+      "id": "word-breathe",
+      "english": "breathe",
+      "translation": "呼吸（动词）",
+      "example": "The actor can stretch and breathe slowly.",
+      "exampleTranslation": "这位演员可以伸展身体并慢慢呼吸。"
+    },
+    {
+      "id": "word-breath",
+      "english": "breath",
+      "translation": "一口气；呼吸（名词）",
+      "example": "The nurse notes each breath and the temperature.",
+      "exampleTranslation": "护士记录每一口气和体温。"
+    },
+    {
+      "id": "word-temperature",
+      "english": "temperature",
+      "translation": "温度；体温",
+      "example": "The nurse notes each breath and the temperature.",
+      "exampleTranslation": "护士记录每一口气和体温。"
+    },
+    {
+      "id": "word-symptom",
+      "english": "symptom",
+      "translation": "症状",
+      "example": "Please explain the symptom and treatment on this card.",
+      "exampleTranslation": "请解释这张卡上的症状与治疗标签。"
+    },
+    {
+      "id": "word-treatment",
+      "english": "treatment",
+      "translation": "治疗；治疗方式",
+      "example": "Please explain the symptom and treatment on this card.",
+      "exampleTranslation": "请解释这张卡上的症状与治疗标签。"
+    },
+    {
+      "id": "word-recover",
+      "english": "recover",
+      "translation": "恢复；康复",
+      "example": "How will Jo recover after this emergency?",
+      "exampleTranslation": "Jo在这次紧急情况后将怎样康复？"
+    },
+    {
+      "id": "word-emergency",
+      "english": "emergency",
+      "translation": "紧急情况",
+      "example": "How will Jo recover after this emergency?",
+      "exampleTranslation": "Jo在这次紧急情况后将怎样康复？"
+    },
+    {
+      "id": "word-insurance",
+      "english": "insurance",
+      "translation": "保险",
+      "example": "This form has insurance details for the pharmacy.",
+      "exampleTranslation": "这张表有供药房阅读的保险资料。"
+    },
+    {
+      "id": "word-pharmacy",
+      "english": "pharmacy",
+      "translation": "药房；药店",
+      "example": "This form has insurance details for the pharmacy.",
+      "exampleTranslation": "这张表有供药房阅读的保险资料。"
+    },
+    {
+      "id": "word-prescription",
+      "english": "prescription",
+      "translation": "处方",
+      "example": "This prescription mentions a tablet.",
+      "exampleTranslation": "这份处方提到药片。"
+    },
+    {
+      "id": "word-tablet",
+      "english": "tablet",
+      "translation": "药片；片剂",
+      "example": "This prescription mentions a tablet.",
+      "exampleTranslation": "这份处方提到药片。"
+    },
+    {
+      "id": "word-pill",
+      "english": "pill",
+      "translation": "药丸",
+      "example": "The label has the words pill and dose.",
+      "exampleTranslation": "这个标签有pill和dose这两个词。"
+    },
+    {
+      "id": "word-dose",
+      "english": "dose",
+      "translation": "剂量；一次用量",
+      "example": "The label has the words pill and dose.",
+      "exampleTranslation": "这个标签有pill和dose这两个词。"
+    },
+    {
+      "id": "word-bandage",
+      "english": "bandage",
+      "translation": "绷带",
+      "example": "This picture shows a bandage and an ambulance.",
+      "exampleTranslation": "这张图显示绷带和救护车。"
+    },
+    {
+      "id": "word-ambulance",
+      "english": "ambulance",
+      "translation": "救护车",
+      "example": "This picture shows a bandage and an ambulance.",
+      "exampleTranslation": "这张图显示绷带和救护车。"
+    },
+    {
+      "id": "word-urgent",
+      "english": "urgent",
+      "translation": "紧急的；急迫的",
+      "example": "The card marks the request urgent and the room safe.",
+      "exampleTranslation": "卡片把这项请求标为紧急，把房间标为安全。"
+    },
+    {
+      "id": "word-safe",
+      "english": "safe",
+      "translation": "安全的",
+      "example": "The card marks the request urgent and the room safe.",
+      "exampleTranslation": "卡片把这项请求标为紧急，把房间标为安全。"
+    },
+    {
+      "id": "word-doctor",
+      "english": "doctor",
+      "translation": "医生",
+      "example": "The doctor can explain this fictional label.",
+      "exampleTranslation": "这位虚构医生可以解释这张标签。"
+    },
+    {
+      "id": "word-nurse",
+      "english": "nurse",
+      "translation": "护士",
+      "example": "The nurse can explain this fictional label.",
+      "exampleTranslation": "这位虚构护士可以解释这张标签。"
+    },
+    {
+      "id": "word-medicine",
+      "english": "medicine",
+      "translation": "药；药物",
+      "example": "This medicine label has no real drug name.",
+      "exampleTranslation": "这张药物标签没有真实药名。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain this prescription label.",
+      "exampleTranslation": "请解释这个处方标签。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I need help reading this sample label.",
+      "exampleTranslation": "我需要帮助阅读这张示例标签。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks for showing me the sample label.",
+      "exampleTranslation": "谢谢你给我看这张示例标签。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-health-help-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-cough",
+        "word-sneeze",
+        "word-flu",
+        "word-headache",
+        "word-dizzy",
+        "word-tired",
+        "word-weak",
+        "word-healthy",
+        "word-well",
+        "word-ill",
+        "word-doctor",
+        "word-nurse"
+      ]
+    },
+    {
+      "id": "group-health-help-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-rest",
+        "word-exercise",
+        "word-stretch",
+        "word-breathe",
+        "word-breath",
+        "word-temperature",
+        "word-symptom",
+        "word-treatment",
+        "word-recover",
+        "word-emergency",
+        "word-medicine",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-health-help-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-insurance",
+        "word-pharmacy",
+        "word-prescription",
+        "word-tablet",
+        "word-pill",
+        "word-dose",
+        "word-bandage",
+        "word-ambulance",
+        "word-urgent",
+        "word-safe",
+        "word-help",
+        "word-thanks"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "symptom",
+      "title": "本次虚构角色不适",
+      "values": { "cough": "咳嗽角色卡", "headache": "头痛角色卡" }
+    },
+    {
+      "key": "label",
+      "title": "本次请求解释的示例资料",
+      "values": { "prescription": "虚构处方示例", "dose": "空白剂量栏" }
+    },
+    {
+      "key": "staff",
+      "title": "本次请求解释的医护人员",
+      "values": { "doctor": "虚构医生", "nurse": "虚构护士" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-health-help-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "本课只读虚构资料：两张活动角色卡分别写咳嗽与头痛；处方示例未填药名，dose栏未填用量。虚构医生与护士都可解释这两份标签的词义。词卡中flu来自故事医生明确标注，不从咳嗽或头痛推断。最后只按所选角色卡报告不适并提出解释请求，本次尚未给出医护答复。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-health-help-day-1"
+    },
+    {
+      "id": "unit-health-help-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-health-help-day-2"
+    },
+    {
+      "id": "unit-health-help-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-health-help-day-3"
+    },
+    {
+      "id": "unit-health-help-day-recognize-1",
+      "kind": "recognize",
+      "title": "读两项症状词",
+      "prompt": "A卡明确列出咳嗽与打喷嚏。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-cough", "word-sneeze", "word-rest", "word-exercise"],
+      "speaker": "卡上的虚构患者 A",
+      "line": "I have a cough, and I sneeze.",
+      "lineTranslation": "我咳嗽，而且打喷嚏。",
+      "options": [
+        {
+          "id": "unit-health-help-day-recognize-1-yes",
+          "english": "I have a cough, and I sneeze.",
+          "translation": "我咳嗽，而且打喷嚏。",
+          "wordIds": ["word-cough", "word-sneeze"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-help-day-recognize-1-other",
+          "english": "This schedule has rest and exercise.",
+          "translation": "这张日程有休息与锻炼。",
+          "wordIds": ["word-rest", "word-exercise"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-help-day-recognize-2",
+      "kind": "recognize",
+      "title": "区分两项日程",
+      "prompt": "A卡只列出休息与锻炼两种活动名称，不建议任何人的运动量。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-rest", "word-exercise", "word-insurance", "word-pharmacy"],
+      "speaker": "模拟语言资料员 Jo",
+      "line": "This schedule has rest and exercise.",
+      "lineTranslation": "这张日程有休息与锻炼。",
+      "options": [
+        {
+          "id": "unit-health-help-day-recognize-2-yes",
+          "english": "This schedule has rest and exercise.",
+          "translation": "这张日程有休息与锻炼。",
+          "wordIds": ["word-rest", "word-exercise"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-help-day-recognize-2-other",
+          "english": "This form has insurance details for the pharmacy.",
+          "translation": "这张表有供药房阅读的保险资料。",
+          "wordIds": ["word-insurance", "word-pharmacy"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-help-day-recognize-3",
+      "kind": "recognize",
+      "title": "读保险表用途",
+      "prompt": "A表只属于虚构药房场景，列出保险资料。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-insurance", "word-pharmacy", "word-cough", "word-sneeze"],
+      "speaker": "模拟药房语言资料员 Lin",
+      "line": "This form has insurance details for the pharmacy.",
+      "lineTranslation": "这张表有供药房阅读的保险资料。",
+      "options": [
+        {
+          "id": "unit-health-help-day-recognize-3-yes",
+          "english": "This form has insurance details for the pharmacy.",
+          "translation": "这张表有供药房阅读的保险资料。",
+          "wordIds": ["word-insurance", "word-pharmacy"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-health-help-day-recognize-3-other",
+          "english": "I have a cough, and I sneeze.",
+          "translation": "我咳嗽，而且打喷嚏。",
+          "wordIds": ["word-cough", "word-sneeze"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-health-help-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这份处方提到药片。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-prescription", "word-tablet"],
+      "tokens": ["This", "prescription", "mentions", "a", "tablet."],
+      "options": [
+        {
+          "id": "unit-health-help-day-order-answer",
+          "english": "This prescription mentions a tablet.",
+          "translation": "这份处方提到药片。",
+          "wordIds": ["word-prescription", "word-tablet"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["This prescription mentions a tablet."]
+        }
+      ]
+    },
+    {
+      "id": "unit-health-help-day-choice-1",
+      "kind": "choice",
+      "title": "本次虚构角色不适",
+      "prompt": "选择预设咳嗽或头痛角色卡，不使用你的个人健康资料，也不推断病因。",
+      "requiresWordIds": ["word-cough", "word-headache"],
+      "options": [
+        {
+          "id": "unit-health-help-day-choose-1-cough",
+          "english": "I have a cough.",
+          "translation": "我咳嗽。",
+          "wordIds": ["word-cough"],
+          "acceptable": true,
+          "feedback": "本次扮演卡片中的咳嗽角色。接下来沿用这一项。",
+          "effects": { "symptom": "cough" }
+        },
+        {
+          "id": "unit-health-help-day-choose-1-headache",
+          "english": "I have a headache.",
+          "translation": "我头痛。",
+          "wordIds": ["word-headache"],
+          "acceptable": true,
+          "feedback": "本次扮演卡片中的头痛角色。接下来沿用这一项。",
+          "effects": { "symptom": "headache" }
+        }
+      ]
+    },
+    {
+      "id": "unit-health-help-day-choice-2",
+      "kind": "choice",
+      "title": "本次请求解释的示例资料",
+      "prompt": "选无真实药名的处方示例，或没有数值的空白剂量栏。两项都只解释标签词义，不选择个人用药。",
+      "requiresWordIds": ["word-prescription", "word-please", "word-dose"],
+      "options": [
+        {
+          "id": "unit-health-help-day-choose-2-prescription",
+          "english": "Please explain this prescription.",
+          "translation": "请解释这份处方。",
+          "wordIds": ["word-prescription", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求解释虚构处方示例。接下来沿用这一项。",
+          "effects": { "label": "prescription" }
+        },
+        {
+          "id": "unit-health-help-day-choose-2-dose",
+          "english": "Please explain this dose label.",
+          "translation": "请解释这个剂量标签。",
+          "wordIds": ["word-dose", "word-please"],
+          "acceptable": true,
+          "feedback": "本次请求解释空白剂量栏。接下来沿用这一项。",
+          "effects": { "label": "dose" }
+        }
+      ]
+    },
+    {
+      "id": "unit-health-help-day-choice-3",
+      "kind": "choice",
+      "title": "本次请求解释的医护人员",
+      "prompt": "本资料台的虚构医生与护士都可解释示例词栏。选择希望询问的一类人员，尚没有真实会诊或治疗。",
+      "requiresWordIds": ["word-doctor", "word-nurse"],
+      "options": [
+        {
+          "id": "unit-health-help-day-choose-3-doctor",
+          "english": "I would like to ask a doctor.",
+          "translation": "我想询问医生。",
+          "wordIds": ["word-doctor"],
+          "acceptable": true,
+          "feedback": "本次请求虚构医生解释标签。接下来沿用这一项。",
+          "effects": { "staff": "doctor" }
+        },
+        {
+          "id": "unit-health-help-day-choose-3-nurse",
+          "english": "I would like to ask a nurse.",
+          "translation": "我想询问护士。",
+          "wordIds": ["word-nurse"],
+          "acceptable": true,
+          "feedback": "本次请求虚构护士解释标签。接下来沿用这一项。",
+          "effects": { "staff": "nurse" }
+        }
+      ]
+    },
+    {
+      "id": "unit-health-help-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-cough",
+        "word-prescription",
+        "word-doctor",
+        "word-please",
+        "word-nurse",
+        "word-dose",
+        "word-headache"
+      ],
+      "speaker": "模拟健康语言资料台接待员 Mei",
+      "line": "Tell me your role-card symptom and your question about the sample label.",
+      "lineTranslation": "说清你角色卡上的不适，以及你对示例标签的询问。",
+      "cases": [
+        {
+          "when": { "symptom": "cough", "label": "prescription", "staff": "doctor" },
+          "prompt": "这次选了咳嗽角色卡、虚构处方示例、虚构医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-1",
+              "english": "I have a cough. Could I ask a doctor about this prescription, please?",
+              "translation": "我咳嗽。可以请你让我向医生询问虚构处方示例吗？",
+              "wordIds": ["word-cough", "word-prescription", "word-doctor", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演咳嗽角色，请求医生解释虚构处方示例。",
+              "accepted": [
+                "I have a cough. Could I ask a doctor about this prescription, please?",
+                "I have a cough. I'd like a doctor to explain this prescription, please.",
+                "I have a cough. Please let me ask a doctor about this prescription."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "cough", "label": "prescription", "staff": "nurse" },
+          "prompt": "这次选了咳嗽角色卡、虚构处方示例、虚构护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-2",
+              "english": "I have a cough. Could I ask a nurse about this prescription, please?",
+              "translation": "我咳嗽。可以请你让我向护士询问虚构处方示例吗？",
+              "wordIds": ["word-cough", "word-prescription", "word-nurse", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演咳嗽角色，请求护士解释虚构处方示例。",
+              "accepted": [
+                "I have a cough. Could I ask a nurse about this prescription, please?",
+                "I have a cough. I'd like a nurse to explain this prescription, please.",
+                "I have a cough. Please let me ask a nurse about this prescription."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "cough", "label": "dose", "staff": "doctor" },
+          "prompt": "这次选了咳嗽角色卡、空白剂量栏、虚构医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-3",
+              "english": "I have a cough. Could I ask a doctor about this dose label, please?",
+              "translation": "我咳嗽。可以请你让我向医生询问空白剂量栏吗？",
+              "wordIds": ["word-cough", "word-dose", "word-doctor", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演咳嗽角色，请求医生解释空白剂量栏。",
+              "accepted": [
+                "I have a cough. Could I ask a doctor about this dose label, please?",
+                "I have a cough. I'd like a doctor to explain this dose label, please.",
+                "I have a cough. Please let me ask a doctor about this dose label."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "cough", "label": "dose", "staff": "nurse" },
+          "prompt": "这次选了咳嗽角色卡、空白剂量栏、虚构护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-4",
+              "english": "I have a cough. Could I ask a nurse about this dose label, please?",
+              "translation": "我咳嗽。可以请你让我向护士询问空白剂量栏吗？",
+              "wordIds": ["word-cough", "word-dose", "word-nurse", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演咳嗽角色，请求护士解释空白剂量栏。",
+              "accepted": [
+                "I have a cough. Could I ask a nurse about this dose label, please?",
+                "I have a cough. I'd like a nurse to explain this dose label, please.",
+                "I have a cough. Please let me ask a nurse about this dose label."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "prescription", "staff": "doctor" },
+          "prompt": "这次选了头痛角色卡、虚构处方示例、虚构医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-5",
+              "english": "I have a headache. Could I ask a doctor about this prescription, please?",
+              "translation": "我头痛。可以请你让我向医生询问虚构处方示例吗？",
+              "wordIds": ["word-headache", "word-prescription", "word-doctor", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演头痛角色，请求医生解释虚构处方示例。",
+              "accepted": [
+                "I have a headache. Could I ask a doctor about this prescription, please?",
+                "I have a headache. I'd like a doctor to explain this prescription, please.",
+                "I have a headache. Please let me ask a doctor about this prescription."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "prescription", "staff": "nurse" },
+          "prompt": "这次选了头痛角色卡、虚构处方示例、虚构护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-6",
+              "english": "I have a headache. Could I ask a nurse about this prescription, please?",
+              "translation": "我头痛。可以请你让我向护士询问虚构处方示例吗？",
+              "wordIds": ["word-headache", "word-prescription", "word-nurse", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演头痛角色，请求护士解释虚构处方示例。",
+              "accepted": [
+                "I have a headache. Could I ask a nurse about this prescription, please?",
+                "I have a headache. I'd like a nurse to explain this prescription, please.",
+                "I have a headache. Please let me ask a nurse about this prescription."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "dose", "staff": "doctor" },
+          "prompt": "这次选了头痛角色卡、空白剂量栏、虚构医生。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-7",
+              "english": "I have a headache. Could I ask a doctor about this dose label, please?",
+              "translation": "我头痛。可以请你让我向医生询问空白剂量栏吗？",
+              "wordIds": ["word-headache", "word-dose", "word-doctor", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演头痛角色，请求医生解释空白剂量栏。",
+              "accepted": [
+                "I have a headache. Could I ask a doctor about this dose label, please?",
+                "I have a headache. I'd like a doctor to explain this dose label, please.",
+                "I have a headache. Please let me ask a doctor about this dose label."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "dose", "staff": "nurse" },
+          "prompt": "这次选了头痛角色卡、空白剂量栏、虚构护士。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-health-help-day-final-8",
+              "english": "I have a headache. Could I ask a nurse about this dose label, please?",
+              "translation": "我头痛。可以请你让我向护士询问空白剂量栏吗？",
+              "wordIds": ["word-headache", "word-dose", "word-nurse", "word-please"],
+              "acceptable": true,
+              "feedback": "你按卡片扮演头痛角色，请求护士解释空白剂量栏。",
+              "accepted": [
+                "I have a headache. Could I ask a nurse about this dose label, please?",
+                "I have a headache. I'd like a nurse to explain this dose label, please.",
+                "I have a headache. Please let me ask a nurse about this dose label."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Use your role card and ask the selected person about the selected sample label.",
+        "replyTranslation": "沿用角色卡，请所选人员解释所选示例标签。"
+      }
+    },
+    {
+      "id": "unit-health-help-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "symptom": "cough", "label": "prescription", "staff": "doctor" },
+          "prompt": "你按卡片扮演咳嗽角色，请求医生解释虚构处方示例。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "cough", "label": "prescription", "staff": "nurse" },
+          "prompt": "你按卡片扮演咳嗽角色，请求护士解释虚构处方示例。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "cough", "label": "dose", "staff": "doctor" },
+          "prompt": "你按卡片扮演咳嗽角色，请求医生解释空白剂量栏。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "cough", "label": "dose", "staff": "nurse" },
+          "prompt": "你按卡片扮演咳嗽角色，请求护士解释空白剂量栏。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "prescription", "staff": "doctor" },
+          "prompt": "你按卡片扮演头痛角色，请求医生解释虚构处方示例。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "prescription", "staff": "nurse" },
+          "prompt": "你按卡片扮演头痛角色，请求护士解释虚构处方示例。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "dose", "staff": "doctor" },
+          "prompt": "你按卡片扮演头痛角色，请求医生解释空白剂量栏。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "symptom": "headache", "label": "dose", "staff": "nurse" },
+          "prompt": "你按卡片扮演头痛角色，请求护士解释空白剂量栏。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-health-help-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-health-help-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构健康语言资料台选咳嗽或头痛角色、选处方示例或空白剂量栏，再请求医生或护士解释词义。三项选择形成八种询问情境，不给个人药物、剂量或诊断建议。",
+    "icon": "book",
+    "minutes": 16,
+    "order": 95,
+    "theme": "health"
+  }
+}

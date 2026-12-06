@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-shop-price",
+  "type": "teaching",
+  "title": "问清价钱，再选付款方式",
+  "description": "认识商店、商品、价格和付款词句。小码衬衫与袋子都能买，选择真实商品和付款方式，再到另一家店询问同一种付款方式。",
+  "contextDefaults": {
+    "product": null,
+    "payment": null,
+    "price": null
+  },
+  "words": [
+    {
+      "id": "word-shop",
+      "english": "shop",
+      "translation": "商店",
+      "example": "Where is the shop?",
+      "exampleTranslation": "商店在哪里？"
+    },
+    {
+      "id": "word-price",
+      "english": "price",
+      "translation": "价格",
+      "example": "What is the price?",
+      "exampleTranslation": "价格是多少？"
+    },
+    {
+      "id": "word-money",
+      "english": "money",
+      "translation": "钱",
+      "example": "I have enough money.",
+      "exampleTranslation": "我的钱够用。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "Can I have a bag, please?",
+      "exampleTranslation": "可以请你给我一个袋子吗？"
+    },
+    {
+      "id": "word-shirt",
+      "english": "shirt",
+      "translation": "衬衫",
+      "example": "I would like this shirt.",
+      "exampleTranslation": "我想要这件衬衫。"
+    },
+    {
+      "id": "word-cheap",
+      "english": "cheap",
+      "translation": "便宜的",
+      "example": "This bag is cheap.",
+      "exampleTranslation": "这个袋子很便宜。"
+    },
+    {
+      "id": "word-card",
+      "english": "card",
+      "translation": "银行卡；卡",
+      "example": "Can I pay by card?",
+      "exampleTranslation": "我可以刷卡付款吗？"
+    },
+    {
+      "id": "word-cash",
+      "english": "cash",
+      "translation": "现金",
+      "example": "Can I pay in cash?",
+      "exampleTranslation": "我可以用现金付款吗？"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "A small shirt, please.",
+      "exampleTranslation": "请给我一件小码衬衫。"
+    },
+    {
+      "id": "word-large",
+      "english": "large",
+      "translation": "大的；大码的",
+      "example": "A large shirt, please.",
+      "exampleTranslation": "请给我一件大码衬衫。"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "Breakfast starts at eight.",
+      "exampleTranslation": "早餐八点开始。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "The ticket is ten yuan.",
+      "exampleTranslation": "车票是十元。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-shopping-items",
+      "title": "商店、商品和价格",
+      "wordIds": ["word-shop", "word-price", "word-money", "word-bag", "word-shirt", "word-cheap"]
+    },
+    {
+      "id": "group-shopping-payment",
+      "title": "付款、大小和价牌",
+      "wordIds": ["word-card", "word-cash", "word-small", "word-large", "word-eight", "word-ten"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "product",
+      "title": "本次选择的商品",
+      "values": {
+        "bag": "袋子",
+        "shirt": "小码衬衫"
+      }
+    },
+    {
+      "key": "payment",
+      "title": "本次选择的付款方式",
+      "values": {
+        "card": "刷卡",
+        "cash": "现金"
+      }
+    },
+    {
+      "key": "price",
+      "title": "本次游戏价牌",
+      "values": {
+        "8": "八元",
+        "10": "十元"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-shop-price-teach-items",
+      "kind": "teach",
+      "title": "先认商店、商品和价格",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-items"
+    },
+    {
+      "id": "unit-shop-price-find-price-question",
+      "kind": "recognize",
+      "title": "先把价钱问清楚",
+      "prompt": "你想知道商品多少钱。选择一个询问价格的问题。",
+      "requiresWordIds": ["word-price", "word-shop", "word-bag"],
+      "options": [
+        {
+          "id": "shopping-ask-price",
+          "english": "What is the price?",
+          "translation": "价格是多少？",
+          "wordIds": ["word-price"],
+          "acceptable": true,
+          "feedback": "这句话在问价格。"
+        },
+        {
+          "id": "shopping-ask-shop",
+          "english": "Where is the shop?",
+          "translation": "商店在哪里？",
+          "wordIds": ["word-shop"],
+          "acceptable": false,
+          "feedback": "这句在问商店的位置，还没有问商品价格。"
+        },
+        {
+          "id": "shopping-request-bag",
+          "english": "I would like a bag.",
+          "translation": "我想要一个袋子。",
+          "wordIds": ["word-bag"],
+          "acceptable": false,
+          "feedback": "这句是选择商品，还没有问多少钱。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shop-price-teach-payment",
+      "kind": "teach",
+      "title": "再认付款、大小和价牌",
+      "prompt": "先看这一组的中英文和例句，也可以点朗读。看过词句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-payment"
+    },
+    {
+      "id": "unit-shop-price-find-cash",
+      "kind": "recognize",
+      "title": "用现金付款怎么说",
+      "prompt": "这一步练习用现金付款。选择一个询问现金付款的表达。",
+      "requiresWordIds": ["word-cash", "word-card", "word-large", "word-shirt"],
+      "line": "Can I pay in cash?",
+      "lineTranslation": "我可以用现金付款吗？",
+      "speaker": "购物伙伴里奥",
+      "options": [
+        {
+          "id": "shopping-pay-cash",
+          "english": "Can I pay in cash?",
+          "translation": "我可以用现金付款吗？",
+          "wordIds": ["word-cash"],
+          "acceptable": true,
+          "feedback": "in cash 表示用现金付款。"
+        },
+        {
+          "id": "shopping-pay-card",
+          "english": "Can I pay by card?",
+          "translation": "我可以刷卡付款吗？",
+          "wordIds": ["word-card"],
+          "acceptable": false,
+          "feedback": "by card 表示刷卡；这一步要练现金。"
+        },
+        {
+          "id": "shopping-large-shirt",
+          "english": "A large shirt.",
+          "translation": "一件大码衬衫。",
+          "wordIds": ["word-large", "word-shirt"],
+          "acceptable": false,
+          "feedback": "这句在说明商品大小，还没有问付款方式。"
+        }
+      ],
+      "pitfall": "刷卡常说 by card；现金常说 in cash。两种付款方式都可以先问清。"
+    },
+    {
+      "id": "unit-shop-price-order-card-question",
+      "kind": "order",
+      "title": "把刷卡问题拼出来",
+      "prompt": "用三个词块问：我可以刷卡付款吗？",
+      "requiresWordIds": ["word-card"],
+      "tokens": ["by card", "pay", "Can I"],
+      "options": [
+        {
+          "id": "shopping-card-pattern",
+          "english": "Can I pay by card?",
+          "translation": "我可以刷卡付款吗？",
+          "wordIds": ["word-card"],
+          "acceptable": true,
+          "feedback": "你把刷卡付款的问题拼出来了。",
+          "accepted": [
+            "Can I pay by card?",
+            "Could I pay by card?",
+            "May I pay by card?",
+            "Do you accept cards?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shop-price-choose-purchase",
+      "kind": "choice",
+      "title": "商品和付款方式由你选择",
+      "prompt": "小码衬衫十元、袋子八元，都在游戏预算内。大码衬衫没货。选择一种能买到的商品和付款方式，价牌已给出，不用计算。",
+      "requiresWordIds": [
+        "word-small",
+        "word-large",
+        "word-shirt",
+        "word-bag",
+        "word-card",
+        "word-cash",
+        "word-eight",
+        "word-ten",
+        "word-price",
+        "word-money"
+      ],
+      "line": "Small shirts are ten yuan. Bags are eight yuan. Large shirts are sold out. You can pay by card or in cash.",
+      "lineTranslation": "小码衬衫十元，袋子八元。大码衬衫卖完了。可以刷卡或付现金。",
+      "speaker": "店员本",
+      "options": [
+        {
+          "id": "shopping-choose-bag-card",
+          "english": "I would like the bag. I will pay by card.",
+          "translation": "我想要袋子，用刷卡付款。",
+          "wordIds": ["word-bag", "word-card"],
+          "acceptable": true,
+          "feedback": "本次选择记下了：袋子，8元游戏价牌，刷卡付款。",
+          "effects": {
+            "product": "bag",
+            "payment": "card",
+            "price": 8
+          }
+        },
+        {
+          "id": "shopping-choose-bag-cash",
+          "english": "I would like the bag. I will pay in cash.",
+          "translation": "我想要袋子，用现金付款。",
+          "wordIds": ["word-bag", "word-cash"],
+          "acceptable": true,
+          "feedback": "本次选择记下了：袋子，8元游戏价牌，现金付款。",
+          "effects": {
+            "product": "bag",
+            "payment": "cash",
+            "price": 8
+          }
+        },
+        {
+          "id": "shopping-choose-shirt-card",
+          "english": "I would like the small shirt. I will pay by card.",
+          "translation": "我想要小码衬衫，用刷卡付款。",
+          "wordIds": ["word-shirt", "word-card", "word-small"],
+          "acceptable": true,
+          "feedback": "本次选择记下了：小码衬衫，10元游戏价牌，刷卡付款。",
+          "effects": {
+            "product": "shirt",
+            "payment": "card",
+            "price": 10
+          }
+        },
+        {
+          "id": "shopping-choose-shirt-cash",
+          "english": "I would like the small shirt. I will pay in cash.",
+          "translation": "我想要小码衬衫，用现金付款。",
+          "wordIds": ["word-shirt", "word-cash", "word-small"],
+          "acceptable": true,
+          "feedback": "本次选择记下了：小码衬衫，10元游戏价牌，现金付款。",
+          "effects": {
+            "product": "shirt",
+            "payment": "cash",
+            "price": 10
+          }
+        },
+        {
+          "id": "shopping-unavailable-large",
+          "english": "I would like a large shirt.",
+          "translation": "我想要一件大码衬衫。",
+          "wordIds": ["word-large", "word-shirt"],
+          "acceptable": false,
+          "feedback": "大码衬衫这次已卖完。可以选择小码衬衫或袋子，也可以先用英语问清库存。"
+        }
+      ],
+      "clarification": {
+        "english": "Is a large shirt available?",
+        "translation": "大码衬衫还有货吗？",
+        "reply": "No. Small shirts and bags are available.",
+        "replyTranslation": "没有大码衬衫了。小码衬衫和袋子都有货。"
+      }
+    },
+    {
+      "id": "unit-shop-price-express-price",
+      "kind": "express",
+      "title": "自己核对选中商品的价钱",
+      "prompt": "选好商品后，向店员确认它对应的游戏价牌。可以用自己的自然说法。",
+      "requiresWordIds": ["word-bag", "word-shirt", "word-small", "word-eight", "word-ten", "word-price"],
+      "speaker": "店员本",
+      "cases": [
+        {
+          "when": {
+            "product": "bag"
+          },
+          "prompt": "你选了袋子。向店员确认它是不是八元。",
+          "line": "Would you like to check the price?",
+          "lineTranslation": "你想核对一下价格吗？",
+          "options": [
+            {
+              "id": "shopping-confirm-bag",
+              "english": "Is this bag eight yuan?",
+              "translation": "这袋子是八元吗？",
+              "wordIds": ["word-bag", "word-eight"],
+              "acceptable": true,
+              "feedback": "你核对了本次袋子的八元游戏价牌。",
+              "accepted": [
+                "Is this bag eight yuan?",
+                "Is the bag eight yuan?",
+                "Is it eight yuan for this bag?",
+                "Is the price of this bag eight yuan?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "product": "shirt"
+          },
+          "prompt": "你选了小码衬衫。向店员确认它是不是十元。",
+          "line": "Would you like to check the price?",
+          "lineTranslation": "你想核对一下价格吗？",
+          "options": [
+            {
+              "id": "shopping-confirm-shirt",
+              "english": "Is this small shirt ten yuan?",
+              "translation": "这小码衬衫是十元吗？",
+              "wordIds": ["word-shirt", "word-ten", "word-small"],
+              "acceptable": true,
+              "feedback": "你核对了本次小码衬衫的十元游戏价牌。",
+              "accepted": [
+                "Is this small shirt ten yuan?",
+                "Is the small shirt ten yuan?",
+                "Is it ten yuan for this small shirt?",
+                "Is the price of this small shirt ten yuan?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shop-price-transfer-payment",
+      "kind": "express",
+      "title": "换一家店，再问付款方式",
+      "prompt": "下一次来到另一家店，先询问能否用本次选择的付款方式。换了店，也可以使用熟悉的表达。",
+      "requiresWordIds": ["word-card", "word-cash", "word-shop"],
+      "speaker": "新店伙伴米娜",
+      "line": "How would you like to pay?",
+      "lineTranslation": "你想怎么付款？",
+      "cases": [
+        {
+          "when": {
+            "payment": "card"
+          },
+          "prompt": "在另一家店询问：可以用刷卡付款吗？",
+          "options": [
+            {
+              "id": "shopping-transfer-card",
+              "english": "Can I pay by card?",
+              "translation": "我可以刷卡付款吗？",
+              "wordIds": ["word-card"],
+              "acceptable": true,
+              "feedback": "你在新店询问了是否能用刷卡付款，可以按店员的回应继续。",
+              "accepted": [
+                "Can I pay by card?",
+                "Could I pay by card?",
+                "May I pay by card?",
+                "Do you accept cards?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "payment": "cash"
+          },
+          "prompt": "在另一家店询问：可以用现金付款吗？",
+          "options": [
+            {
+              "id": "shopping-transfer-cash",
+              "english": "Can I pay in cash?",
+              "translation": "我可以现金付款吗？",
+              "wordIds": ["word-cash"],
+              "acceptable": true,
+              "feedback": "你在新店询问了是否能用现金付款，可以按店员的回应继续。",
+              "accepted": [
+                "Can I pay in cash?",
+                "Could I pay in cash?",
+                "May I pay in cash?",
+                "Do you accept cash?"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "询问付款方式并不等于已经付款。先表达需求，再核对店家的实际回应。"
+    },
+    {
+      "id": "unit-shop-price-review",
+      "kind": "review",
+      "title": "回顾这次真正做的选择",
+      "prompt": "回顾你选择的商品、游戏价牌和付款方式。small / large 区分大小，cheap 描述价格便宜；询问、选择和实际付款的事实要分别理解。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-shop-price-review-transfer",
+          "english": "想去新的情境再试一句",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你愿意换一个情境再试一句。"
+        },
+        {
+          "id": "unit-shop-price-review-revisit",
+          "english": "想先回看词句和示例",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "记录了你想先回看。可以在完成页重新打开这组。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "核对价钱与库存，选择商品和付款方式。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 10,
+    "theme": "shopping"
+  }
+}

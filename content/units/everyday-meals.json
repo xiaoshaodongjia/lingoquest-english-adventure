@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-everyday-meals",
+  "type": "teaching",
+  "title": "读肉类与常见餐食，再请求三文鱼或披萨",
+  "description": "认识香肠、培根、火腿、火鸡肉及鱼蟹龙虾、面条、披萨和薄煎饼，按菜单选主菜。",
+  "contextDefaults": { "main": null },
+  "words": [
+    {
+      "id": "word-sausage",
+      "english": "sausage",
+      "translation": "香肠",
+      "example": "The menu has sausage and bacon. This sandwich has ham and turkey. The menu has salmon and crab. This bowl has lobster and noodles. The menu has pizza and pancakes. Which main dish would you like? Could you say that again, please?",
+      "exampleTranslation": "菜单有香肠和培根。 这份三明治有火腿和火鸡肉。 菜单有三文鱼和蟹。 这碗里有龙虾和面条。 菜单有披萨和薄煎饼。 你想要哪款主菜？ 可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-bacon",
+      "english": "bacon",
+      "translation": "培根；熏制咸猪肉",
+      "example": "The menu has sausage and bacon.",
+      "exampleTranslation": "菜单有香肠和培根。"
+    },
+    {
+      "id": "word-ham",
+      "english": "ham",
+      "translation": "火腿",
+      "example": "This sandwich has ham and turkey.",
+      "exampleTranslation": "这份三明治有火腿和火鸡肉。"
+    },
+    {
+      "id": "word-turkey",
+      "english": "turkey",
+      "translation": "火鸡；火鸡肉",
+      "example": "This sandwich has ham and turkey.",
+      "exampleTranslation": "这份三明治有火腿和火鸡肉。"
+    },
+    {
+      "id": "word-salmon",
+      "english": "salmon",
+      "translation": "鲑鱼；三文鱼；其鱼肉",
+      "example": "The menu has salmon and crab. Salmon, please. I'd like salmon, please. Could I have salmon, please? May I have salmon, please?",
+      "exampleTranslation": "菜单有三文鱼和蟹。 请给我一份三文鱼主菜。 我想要一份三文鱼主菜，谢谢。 我想要一份三文鱼主菜，谢谢。 我想要一份三文鱼主菜，谢谢。"
+    },
+    {
+      "id": "word-crab",
+      "english": "crab",
+      "translation": "蟹；蟹肉",
+      "example": "The menu has salmon and crab.",
+      "exampleTranslation": "菜单有三文鱼和蟹。"
+    },
+    {
+      "id": "word-lobster",
+      "english": "lobster",
+      "translation": "龙虾",
+      "example": "This bowl has lobster and noodles.",
+      "exampleTranslation": "这碗里有龙虾和面条。"
+    },
+    {
+      "id": "word-noodle",
+      "english": "noodle",
+      "translation": "面条（通常用复数 noodles）",
+      "example": "This bowl has lobster and noodles.",
+      "exampleTranslation": "这碗里有龙虾和面条。"
+    },
+    {
+      "id": "word-pizza",
+      "english": "pizza",
+      "translation": "披萨；比萨饼",
+      "example": "The menu has pizza and pancakes. Pizza, please. I'd like pizza, please. Could I have pizza, please? May I have pizza, please?",
+      "exampleTranslation": "菜单有披萨和薄煎饼。 请给我一份披萨主菜。 我想要一份披萨主菜，谢谢。 我想要一份披萨主菜，谢谢。 我想要一份披萨主菜，谢谢。"
+    },
+    {
+      "id": "word-pancake",
+      "english": "pancake",
+      "translation": "薄煎饼；西式煎饼",
+      "example": "The menu has pizza and pancakes.",
+      "exampleTranslation": "菜单有披萨和薄煎饼。"
+    },
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "The menu has sausage and bacon. The menu has salmon and crab. The menu has pizza and pancakes.",
+      "exampleTranslation": "菜单有香肠和培根。 菜单有三文鱼和蟹。 菜单有披萨和薄煎饼。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The menu has sausage and bacon. This sandwich has ham and turkey. The menu has salmon and crab. This bowl has lobster and noodles. The menu has pizza and pancakes.",
+      "exampleTranslation": "菜单有香肠和培根。 这份三明治有火腿和火鸡肉。 菜单有三文鱼和蟹。 这碗里有龙虾和面条。 菜单有披萨和薄煎饼。"
+    },
+    {
+      "id": "word-sandwich",
+      "english": "sandwich",
+      "translation": "三明治",
+      "example": "This sandwich has ham and turkey.",
+      "exampleTranslation": "这份三明治有火腿和火鸡肉。"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "This bowl has lobster and noodles.",
+      "exampleTranslation": "这碗里有龙虾和面条。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Salmon, please. Pizza, please. I'd like salmon, please. I'd like pizza, please.",
+      "exampleTranslation": "请给我一份三文鱼主菜。 请给我一份披萨主菜。 我想要一份三文鱼主菜，谢谢。 我想要一份披萨主菜，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like salmon, please. I'd like pizza, please.",
+      "exampleTranslation": "我想要一份三文鱼主菜，谢谢。 我想要一份披萨主菜，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-everyday-meals-1",
+      "title": "肉类与三明治配料",
+      "wordIds": ["word-sausage", "word-bacon", "word-ham", "word-turkey", "word-salmon", "word-crab"]
+    },
+    {
+      "id": "group-everyday-meals-2",
+      "title": "鱼蟹龙虾和面条",
+      "wordIds": ["word-lobster", "word-noodle", "word-pizza", "word-pancake", "word-menu", "word-have"]
+    },
+    {
+      "id": "group-everyday-meals-3",
+      "title": "常见餐食及完整请求",
+      "wordIds": ["word-sandwich", "word-bowl", "word-please", "word-like"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "main",
+      "title": "选择本次主菜",
+      "values": { "salmon": "一份三文鱼主菜", "pizza": "一份披萨主菜" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-everyday-meals-teach-1",
+      "kind": "teach",
+      "title": "肉类与三明治配料",
+      "prompt": "虚构菜单A列香肠与培根；B三明治配火腿和火鸡肉；C列三文鱼与蟹；D碗配龙虾和面条；E列披萨与薄煎饼。这里turkey与salmon用于食材，noodle通常用复数。另给三文鱼主菜和披萨主菜两款，每款固定一份；只选一款请求。 先读本组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-everyday-meals-1"
+    },
+    {
+      "id": "unit-everyday-meals-teach-2",
+      "kind": "teach",
+      "title": "鱼蟹龙虾和面条",
+      "prompt": "火鸡肉、鱼肉与蟹肉的含义由本菜单食材栏给定；不推断份量以外的营养或安全信息。",
+      "requiresWordIds": [],
+      "groupId": "group-everyday-meals-2"
+    },
+    {
+      "id": "unit-everyday-meals-teach-3",
+      "kind": "teach",
+      "title": "常见餐食及完整请求",
+      "prompt": "完整请求中的salmon和pizza指菜单固定的一份主菜，不把请求当成交付。",
+      "requiresWordIds": [],
+      "groupId": "group-everyday-meals-3"
+    },
+    {
+      "id": "unit-everyday-meals-recognize-1",
+      "kind": "recognize",
+      "title": "读A栏肉类",
+      "prompt": "A栏直接列香肠与培根。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-sausage",
+        "word-bacon",
+        "word-menu",
+        "word-have",
+        "word-ham",
+        "word-turkey",
+        "word-sandwich"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has sausage and bacon.",
+      "lineTranslation": "菜单有香肠和培根。",
+      "options": [
+        {
+          "id": "everyday-meals-recognize-1-match",
+          "english": "The menu has sausage and bacon.",
+          "translation": "菜单有香肠和培根。",
+          "wordIds": ["word-sausage", "word-bacon", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有香肠和培根。"
+        },
+        {
+          "id": "everyday-meals-recognize-1-other",
+          "english": "This sandwich has ham and turkey.",
+          "translation": "这份三明治有火腿和火鸡肉。",
+          "wordIds": ["word-ham", "word-turkey", "word-sandwich", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有香肠和培根。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-recognize-2",
+      "kind": "recognize",
+      "title": "读B三明治",
+      "prompt": "B三明治明确配火腿和火鸡肉。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-ham",
+        "word-turkey",
+        "word-sandwich",
+        "word-have",
+        "word-salmon",
+        "word-crab",
+        "word-menu"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This sandwich has ham and turkey.",
+      "lineTranslation": "这份三明治有火腿和火鸡肉。",
+      "options": [
+        {
+          "id": "everyday-meals-recognize-2-match",
+          "english": "This sandwich has ham and turkey.",
+          "translation": "这份三明治有火腿和火鸡肉。",
+          "wordIds": ["word-ham", "word-turkey", "word-sandwich", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份三明治有火腿和火鸡肉。"
+        },
+        {
+          "id": "everyday-meals-recognize-2-other",
+          "english": "The menu has salmon and crab.",
+          "translation": "菜单有三文鱼和蟹。",
+          "wordIds": ["word-salmon", "word-crab", "word-menu", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份三明治有火腿和火鸡肉。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-recognize-3",
+      "kind": "recognize",
+      "title": "读C栏鱼蟹",
+      "prompt": "C栏分别列三文鱼与蟹。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-salmon",
+        "word-crab",
+        "word-menu",
+        "word-have",
+        "word-lobster",
+        "word-noodle",
+        "word-bowl"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has salmon and crab.",
+      "lineTranslation": "菜单有三文鱼和蟹。",
+      "options": [
+        {
+          "id": "everyday-meals-recognize-3-match",
+          "english": "The menu has salmon and crab.",
+          "translation": "菜单有三文鱼和蟹。",
+          "wordIds": ["word-salmon", "word-crab", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有三文鱼和蟹。"
+        },
+        {
+          "id": "everyday-meals-recognize-3-other",
+          "english": "This bowl has lobster and noodles.",
+          "translation": "这碗里有龙虾和面条。",
+          "wordIds": ["word-lobster", "word-noodle", "word-bowl", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有三文鱼和蟹。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-recognize-4",
+      "kind": "recognize",
+      "title": "读D碗食材",
+      "prompt": "D碗明确配龙虾与面条。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-lobster",
+        "word-noodle",
+        "word-bowl",
+        "word-have",
+        "word-pizza",
+        "word-pancake",
+        "word-menu"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This bowl has lobster and noodles.",
+      "lineTranslation": "这碗里有龙虾和面条。",
+      "options": [
+        {
+          "id": "everyday-meals-recognize-4-match",
+          "english": "This bowl has lobster and noodles.",
+          "translation": "这碗里有龙虾和面条。",
+          "wordIds": ["word-lobster", "word-noodle", "word-bowl", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这碗里有龙虾和面条。"
+        },
+        {
+          "id": "everyday-meals-recognize-4-other",
+          "english": "The menu has pizza and pancakes.",
+          "translation": "菜单有披萨和薄煎饼。",
+          "wordIds": ["word-pizza", "word-pancake", "word-menu", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这碗里有龙虾和面条。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-recognize-5",
+      "kind": "recognize",
+      "title": "读E栏餐食",
+      "prompt": "E栏分别列披萨与薄煎饼。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-pizza",
+        "word-pancake",
+        "word-menu",
+        "word-have",
+        "word-sausage",
+        "word-bacon"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has pizza and pancakes.",
+      "lineTranslation": "菜单有披萨和薄煎饼。",
+      "options": [
+        {
+          "id": "everyday-meals-recognize-5-match",
+          "english": "The menu has pizza and pancakes.",
+          "translation": "菜单有披萨和薄煎饼。",
+          "wordIds": ["word-pizza", "word-pancake", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有披萨和薄煎饼。"
+        },
+        {
+          "id": "everyday-meals-recognize-5-other",
+          "english": "The menu has sausage and bacon.",
+          "translation": "菜单有香肠和培根。",
+          "wordIds": ["word-sausage", "word-bacon", "word-menu", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有披萨和薄煎饼。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-order",
+      "kind": "order",
+      "title": "拼出已读的完整句子",
+      "prompt": "按已教资料拼出“菜单有香肠和培根。”。",
+      "requiresWordIds": ["word-sausage", "word-bacon", "word-menu", "word-have"],
+      "tokens": ["The", "menu", "has", "sausage", "and", "bacon."],
+      "options": [
+        {
+          "id": "everyday-meals-order-sentence",
+          "english": "The menu has sausage and bacon.",
+          "translation": "菜单有香肠和培根。",
+          "wordIds": ["word-sausage", "word-bacon", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：菜单有香肠和培根。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-choose-main",
+      "kind": "choice",
+      "title": "选择本次主菜",
+      "prompt": "选固定一份的三文鱼主菜或披萨主菜。",
+      "requiresWordIds": ["word-salmon", "word-please", "word-pizza"],
+      "options": [
+        {
+          "id": "everyday-meals-choose-main-salmon",
+          "english": "Salmon, please.",
+          "translation": "请给我一份三文鱼主菜。",
+          "wordIds": ["word-salmon", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一份三文鱼主菜”，后续沿用本次选择表达。",
+          "effects": { "main": "salmon" }
+        },
+        {
+          "id": "everyday-meals-choose-main-pizza",
+          "english": "Pizza, please.",
+          "translation": "请给我一份披萨主菜。",
+          "wordIds": ["word-pizza", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一份披萨主菜”，后续沿用本次选择表达。",
+          "effects": { "main": "pizza" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-express",
+      "kind": "express",
+      "title": "沿用本次选择，完整表达",
+      "prompt": "只使用刚才选择的资料或计划。",
+      "requiresWordIds": ["word-salmon", "word-like", "word-please", "word-pizza"],
+      "speaker": "模拟资料台 Jo",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which main dish would you like?",
+        "replyTranslation": "你想要哪款主菜？"
+      },
+      "cases": [
+        {
+          "when": { "main": "salmon" },
+          "prompt": "本次选择：一份三文鱼主菜。请用完整句表达。",
+          "line": "Which main dish would you like?",
+          "lineTranslation": "你想要哪款主菜？",
+          "options": [
+            {
+              "id": "everyday-meals-express-salmon",
+              "english": "I'd like salmon, please.",
+              "translation": "我想要一份三文鱼主菜，谢谢。",
+              "wordIds": ["word-salmon", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了一份三文鱼主菜。",
+              "accepted": [
+                "I'd like salmon, please.",
+                "Could I have salmon, please?",
+                "May I have salmon, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "main": "pizza" },
+          "prompt": "本次选择：一份披萨主菜。请用完整句表达。",
+          "line": "Which main dish would you like?",
+          "lineTranslation": "你想要哪款主菜？",
+          "options": [
+            {
+              "id": "everyday-meals-express-pizza",
+              "english": "I'd like pizza, please.",
+              "translation": "我想要一份披萨主菜，谢谢。",
+              "wordIds": ["word-pizza", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了一份披萨主菜。",
+              "accepted": [
+                "I'd like pizza, please.",
+                "Could I have pizza, please?",
+                "May I have pizza, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-meals-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "main": "salmon" },
+          "prompt": "你按给定资料完整请求了一份三文鱼主菜。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "everyday-meals-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "everyday-meals-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "main": "pizza" },
+          "prompt": "你按给定资料完整请求了一份披萨主菜。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "everyday-meals-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "everyday-meals-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识香肠、培根、火腿、火鸡肉及鱼蟹龙虾、面条、披萨和薄煎饼，按菜单选主菜。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 174,
+    "theme": "food"
+  }
+}

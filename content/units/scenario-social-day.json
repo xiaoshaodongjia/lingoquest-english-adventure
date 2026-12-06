@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-social-day",
+  "type": "application",
+  "title": "人际关系与礼貌表达：综合应用",
+  "description": "在人际关系与礼貌表达的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-acquaintance",
+      "english": "acquaintance",
+      "translation": "认识的人；熟人",
+      "example": "She is an acquaintance from the evening class.",
+      "exampleTranslation": "她是我在晚间课程上认识的熟人。"
+    },
+    {
+      "id": "word-companion",
+      "english": "companion",
+      "translation": "同伴；陪伴者",
+      "example": "My travel companion speaks English. I will thank my companion. I am going to thank my companion. I plan to thank my companion.",
+      "exampleTranslation": "我的旅行同伴会说英语。 我会感谢同伴。 我打算感谢同伴。 我计划感谢同伴。"
+    },
+    {
+      "id": "word-friendship",
+      "english": "friendship",
+      "translation": "友谊",
+      "example": "Our friendship began at school.",
+      "exampleTranslation": "我们的友谊始于学校。"
+    },
+    {
+      "id": "word-gratitude",
+      "english": "gratitude",
+      "translation": "感激；感谢",
+      "example": "I would like to express my gratitude for your help. I will express my gratitude. I am going to express my gratitude. I plan to express my gratitude.",
+      "exampleTranslation": "我想对你的帮助表达感激。 我会表达感激。 我打算表达感激。 我计划表达感激。"
+    },
+    {
+      "id": "word-considerate",
+      "english": "considerate",
+      "translation": "体贴的；考虑周到的",
+      "example": "It was considerate of you to call.",
+      "exampleTranslation": "你打电话来很体贴。"
+    },
+    {
+      "id": "word-respectful",
+      "english": "respectful",
+      "translation": "尊重他人的",
+      "example": "Please use a respectful tone.",
+      "exampleTranslation": "请使用尊重他人的语气。"
+    },
+    {
+      "id": "word-reliable",
+      "english": "reliable",
+      "translation": "可靠的",
+      "example": "She is a reliable colleague.",
+      "exampleTranslation": "她是一位可靠的同事。"
+    },
+    {
+      "id": "word-dependable",
+      "english": "dependable",
+      "translation": "值得信赖的；可靠的",
+      "example": "We need a dependable person for this task.",
+      "exampleTranslation": "我们需要一位值得信赖的人来完成这项任务。"
+    },
+    {
+      "id": "word-generous",
+      "english": "generous",
+      "translation": "慷慨的；大方的",
+      "example": "Thank you for your generous offer.",
+      "exampleTranslation": "谢谢你慷慨的提议。"
+    },
+    {
+      "id": "word-selfish",
+      "english": "selfish",
+      "translation": "自私的",
+      "example": "It would be selfish to ignore everyone else's needs.",
+      "exampleTranslation": "忽视其他所有人的需要会显得自私。"
+    },
+    {
+      "id": "word-awkward",
+      "english": "awkward",
+      "translation": "尴尬的；难处理的",
+      "example": "There was an awkward silence. I will describe the awkward moment. I am going to describe the awkward moment. I plan to describe the awkward moment.",
+      "exampleTranslation": "出现了一阵尴尬的沉默。 我会描述尴尬的时刻。 我打算描述尴尬的时刻。 我计划描述尴尬的时刻。"
+    },
+    {
+      "id": "word-embarrass",
+      "english": "embarrass",
+      "translation": "使尴尬；使窘迫",
+      "example": "I do not want to embarrass my friend.",
+      "exampleTranslation": "我不想让朋友难堪。"
+    },
+    {
+      "id": "word-embarrassment",
+      "english": "embarrassment",
+      "translation": "尴尬；窘迫",
+      "example": "He laughed to hide his embarrassment.",
+      "exampleTranslation": "他用笑声掩饰自己的尴尬。"
+    },
+    {
+      "id": "word-sincere",
+      "english": "sincere",
+      "translation": "真诚的",
+      "example": "Please accept my sincere apology. I will offer a sincere apology. I am going to offer a sincere apology. I plan to offer a sincere apology.",
+      "exampleTranslation": "请接受我真诚的道歉。 我会真诚道歉。 我打算真诚道歉。 我计划真诚道歉。"
+    },
+    {
+      "id": "word-sincerity",
+      "english": "sincerity",
+      "translation": "真诚；诚恳",
+      "example": "I appreciate the sincerity of your apology.",
+      "exampleTranslation": "我很感谢你道歉时的真诚。"
+    },
+    {
+      "id": "word-modest",
+      "english": "modest",
+      "translation": "谦虚的；不大的",
+      "example": "She is modest about her success.",
+      "exampleTranslation": "她对自己的成功很谦虚。"
+    },
+    {
+      "id": "word-jealous",
+      "english": "jealous",
+      "translation": "嫉妒的；妒忌的",
+      "example": "I felt jealous of his success.",
+      "exampleTranslation": "我对他的成功感到嫉妒。"
+    },
+    {
+      "id": "word-jealousy",
+      "english": "jealousy",
+      "translation": "嫉妒；妒忌",
+      "example": "They discussed their feelings of jealousy.",
+      "exampleTranslation": "他们谈论了自己的嫉妒情绪。"
+    },
+    {
+      "id": "word-gossip",
+      "english": "gossip",
+      "translation": "闲话；传播闲话",
+      "example": "I do not want to spread gossip.",
+      "exampleTranslation": "我不想传播闲话。"
+    },
+    {
+      "id": "word-rumour",
+      "english": "rumour",
+      "translation": "传闻；谣言（英式）",
+      "example": "That story is only a rumour.",
+      "exampleTranslation": "那个故事只是一个传闻。"
+    },
+    {
+      "id": "word-farewell",
+      "english": "farewell",
+      "translation": "告别；告别的",
+      "example": "We arranged a farewell dinner.",
+      "exampleTranslation": "我们安排了一次告别晚餐。"
+    },
+    {
+      "id": "word-reunion",
+      "english": "reunion",
+      "translation": "团聚；重聚",
+      "example": "The family reunion is on Sunday. I will plan a reunion. I am going to plan a reunion. I plan to plan a reunion.",
+      "exampleTranslation": "家庭团聚安排在星期日。 我会安排团聚。 我打算安排团聚。 我计划安排团聚。"
+    },
+    {
+      "id": "word-anniversary",
+      "english": "anniversary",
+      "translation": "周年纪念日",
+      "example": "Today is our wedding anniversary.",
+      "exampleTranslation": "今天是我们的结婚周年纪念日。"
+    },
+    {
+      "id": "word-sympathy",
+      "english": "sympathy",
+      "translation": "同情；体谅",
+      "example": "Thank you for your sympathy.",
+      "exampleTranslation": "谢谢你的体谅。"
+    },
+    {
+      "id": "word-forgive",
+      "english": "forgive",
+      "translation": "原谅",
+      "example": "I hope you can forgive my mistake. I will ask my friend to forgive me. I am going to ask my friend to forgive me. I plan to ask my friend to forgive me.",
+      "exampleTranslation": "我希望你能原谅我的错误。 我会请求朋友原谅我。 我打算请求朋友原谅我。 我计划请求朋友原谅我。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-social-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-acquaintance",
+        "word-companion",
+        "word-friendship",
+        "word-gratitude",
+        "word-considerate",
+        "word-respectful",
+        "word-reliable",
+        "word-dependable"
+      ]
+    },
+    {
+      "id": "group-scenario-social-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-generous",
+        "word-selfish",
+        "word-awkward",
+        "word-embarrass",
+        "word-embarrassment",
+        "word-sincere",
+        "word-sincerity",
+        "word-modest"
+      ]
+    },
+    {
+      "id": "group-scenario-social-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-jealous",
+        "word-jealousy",
+        "word-gossip",
+        "word-rumour",
+        "word-farewell",
+        "word-reunion",
+        "word-anniversary",
+        "word-sympathy"
+      ]
+    },
+    { "id": "group-scenario-social-day-4", "title": "回看本场景词句 4", "wordIds": ["word-forgive"] },
+    {
+      "id": "group-scenario-social-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会感谢同伴。", "b": "我会表达感激。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会真诚道歉。", "b": "我会描述尴尬的时刻。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会安排团聚。", "b": "我会请求朋友原谅我。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-social-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-social-day-1"
+    },
+    {
+      "id": "unit-scenario-social-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-social-day-2"
+    },
+    {
+      "id": "unit-scenario-social-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-social-day-3"
+    },
+    {
+      "id": "unit-scenario-social-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-social-day-4"
+    },
+    {
+      "id": "unit-scenario-social-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-social-day-expressions"
+    },
+    {
+      "id": "unit-scenario-social-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 acquaintance 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "She is an acquaintance from the evening class.",
+      "lineTranslation": "她是我在晚间课程上认识的熟人。",
+      "requiresWordIds": ["word-acquaintance", "word-companion"],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-recognize-1-target",
+          "english": "acquaintance",
+          "translation": "认识的人；熟人",
+          "wordIds": ["word-acquaintance"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-social-day-recognize-1-other",
+          "english": "companion",
+          "translation": "同伴；陪伴者",
+          "wordIds": ["word-companion"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 respectful 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please use a respectful tone.",
+      "lineTranslation": "请使用尊重他人的语气。",
+      "requiresWordIds": ["word-respectful", "word-reliable"],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-recognize-2-target",
+          "english": "respectful",
+          "translation": "尊重他人的",
+          "wordIds": ["word-respectful"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-social-day-recognize-2-other",
+          "english": "reliable",
+          "translation": "可靠的",
+          "wordIds": ["word-reliable"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 generous 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Thank you for your generous offer.",
+      "lineTranslation": "谢谢你慷慨的提议。",
+      "requiresWordIds": ["word-generous", "word-selfish"],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-recognize-3-target",
+          "english": "generous",
+          "translation": "慷慨的；大方的",
+          "wordIds": ["word-generous"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-social-day-recognize-3-other",
+          "english": "selfish",
+          "translation": "自私的",
+          "wordIds": ["word-selfish"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 sincere 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please accept my sincere apology.",
+      "lineTranslation": "请接受我真诚的道歉。",
+      "requiresWordIds": ["word-sincere", "word-sincerity"],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-recognize-4-target",
+          "english": "sincere",
+          "translation": "真诚的",
+          "wordIds": ["word-sincere"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-social-day-recognize-4-other",
+          "english": "sincerity",
+          "translation": "真诚；诚恳",
+          "wordIds": ["word-sincerity"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 jealous 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I felt jealous of his success.",
+      "lineTranslation": "我对他的成功感到嫉妒。",
+      "requiresWordIds": ["word-jealous", "word-jealousy"],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-recognize-5-target",
+          "english": "jealous",
+          "translation": "嫉妒的；妒忌的",
+          "wordIds": ["word-jealous"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-social-day-recognize-5-other",
+          "english": "jealousy",
+          "translation": "嫉妒；妒忌",
+          "wordIds": ["word-jealousy"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 anniversary 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Today is our wedding anniversary.",
+      "lineTranslation": "今天是我们的结婚周年纪念日。",
+      "requiresWordIds": ["word-anniversary", "word-sympathy"],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-recognize-6-target",
+          "english": "anniversary",
+          "translation": "周年纪念日",
+          "wordIds": ["word-anniversary"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-social-day-recognize-6-other",
+          "english": "sympathy",
+          "translation": "同情；体谅",
+          "wordIds": ["word-sympathy"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会感谢同伴。",
+      "requiresWordIds": ["word-companion", "word-i"],
+      "tokens": ["I", "will", "thank", "my", "companion."],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-order-plan",
+          "english": "I will thank my companion.",
+          "translation": "我会感谢同伴。",
+          "wordIds": ["word-companion", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will thank my companion.",
+            "I am going to thank my companion.",
+            "I plan to thank my companion."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-companion",
+        "word-gratitude",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-choose-choice1-a",
+          "english": "I will thank my companion.",
+          "translation": "我会感谢同伴。",
+          "wordIds": ["word-companion", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will thank my companion.",
+            "I am going to thank my companion.",
+            "I plan to thank my companion."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-social-day-choose-choice1-b",
+          "english": "I will express my gratitude.",
+          "translation": "我会表达感激。",
+          "wordIds": ["word-gratitude", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will express my gratitude.",
+            "I am going to express my gratitude.",
+            "I plan to express my gratitude."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-companion",
+        "word-gratitude",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-social-day-express-choice1-a",
+              "english": "I will thank my companion.",
+              "translation": "我会感谢同伴。",
+              "wordIds": ["word-companion", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will thank my companion.",
+                "I am going to thank my companion.",
+                "I plan to thank my companion."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-social-day-express-choice1-b",
+              "english": "I will express my gratitude.",
+              "translation": "我会表达感激。",
+              "wordIds": ["word-gratitude", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will express my gratitude.",
+                "I am going to express my gratitude.",
+                "I plan to express my gratitude."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-social-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-sincere",
+        "word-awkward",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-choose-choice2-a",
+          "english": "I will offer a sincere apology.",
+          "translation": "我会真诚道歉。",
+          "wordIds": ["word-sincere", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will offer a sincere apology.",
+            "I am going to offer a sincere apology.",
+            "I plan to offer a sincere apology."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-social-day-choose-choice2-b",
+          "english": "I will describe the awkward moment.",
+          "translation": "我会描述尴尬的时刻。",
+          "wordIds": ["word-awkward", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will describe the awkward moment.",
+            "I am going to describe the awkward moment.",
+            "I plan to describe the awkward moment."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-sincere",
+        "word-awkward",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-social-day-express-choice2-a",
+              "english": "I will offer a sincere apology.",
+              "translation": "我会真诚道歉。",
+              "wordIds": ["word-sincere", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will offer a sincere apology.",
+                "I am going to offer a sincere apology.",
+                "I plan to offer a sincere apology."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-social-day-express-choice2-b",
+              "english": "I will describe the awkward moment.",
+              "translation": "我会描述尴尬的时刻。",
+              "wordIds": ["word-awkward", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will describe the awkward moment.",
+                "I am going to describe the awkward moment.",
+                "I plan to describe the awkward moment."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-social-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-reunion",
+        "word-forgive",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-choose-choice3-a",
+          "english": "I will plan a reunion.",
+          "translation": "我会安排团聚。",
+          "wordIds": ["word-reunion", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will plan a reunion.",
+            "I am going to plan a reunion.",
+            "I plan to plan a reunion."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-social-day-choose-choice3-b",
+          "english": "I will ask my friend to forgive me.",
+          "translation": "我会请求朋友原谅我。",
+          "wordIds": ["word-forgive", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask my friend to forgive me.",
+            "I am going to ask my friend to forgive me.",
+            "I plan to ask my friend to forgive me."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-social-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-reunion",
+        "word-forgive",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-social-day-express-choice3-a",
+              "english": "I will plan a reunion.",
+              "translation": "我会安排团聚。",
+              "wordIds": ["word-reunion", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will plan a reunion.",
+                "I am going to plan a reunion.",
+                "I plan to plan a reunion."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-social-day-express-choice3-b",
+              "english": "I will ask my friend to forgive me.",
+              "translation": "我会请求朋友原谅我。",
+              "wordIds": ["word-forgive", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask my friend to forgive me.",
+                "I am going to ask my friend to forgive me.",
+                "I plan to ask my friend to forgive me."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-social-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-social-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 339,
+    "theme": "social",
+    "summary": "2500词进阶场景 · 人际关系与礼貌表达",
+    "minutes": 15
+  }
+}

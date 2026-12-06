@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-airtravel-day",
+  "type": "application",
+  "title": "航班变动与接续行程：综合应用",
+  "description": "在航班变动与接续行程的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-cancellation",
+      "english": "cancellation",
+      "translation": "取消",
+      "example": "The screen shows a flight cancellation. I will ask about the cancellation. I am going to ask about the cancellation. I plan to ask about the cancellation.",
+      "exampleTranslation": "屏幕上显示了一趟航班被取消。 我会询问取消的情况。 我打算询问取消的情况。 我计划询问取消的情况。"
+    },
+    {
+      "id": "word-disruption",
+      "english": "disruption",
+      "translation": "中断；扰乱",
+      "example": "The storm caused travel disruption.",
+      "exampleTranslation": "暴风雨导致了出行中断。"
+    },
+    {
+      "id": "word-reroute",
+      "english": "reroute",
+      "translation": "改变路线",
+      "example": "The airline will reroute this flight.",
+      "exampleTranslation": "航空公司会改变这趟航班的路线。"
+    },
+    {
+      "id": "word-replacement",
+      "english": "replacement",
+      "translation": "替代物；替换",
+      "example": "We are waiting for a replacement bus.",
+      "exampleTranslation": "我们正在等替代接驳巴士。"
+    },
+    {
+      "id": "word-voucher",
+      "english": "voucher",
+      "translation": "代金券；凭证",
+      "example": "The agent gave us a meal voucher. I will ask for a voucher. I am going to ask for a voucher. I plan to ask for a voucher.",
+      "exampleTranslation": "工作人员给了我们一张餐券。 我会询问代金券。 我打算询问代金券。 我计划询问代金券。"
+    },
+    {
+      "id": "word-strand",
+      "english": "strand",
+      "translation": "使滞留；股；缕",
+      "example": "A cancellation can strand passengers at the airport.",
+      "exampleTranslation": "航班取消可能会使乘客滞留机场。"
+    },
+    {
+      "id": "word-upgrade",
+      "english": "upgrade",
+      "translation": "升级；提升等级",
+      "example": "I would like to ask about an upgrade.",
+      "exampleTranslation": "我想询问升级的事。"
+    },
+    {
+      "id": "word-standby",
+      "english": "standby",
+      "translation": "候补；待命",
+      "example": "The agent put my name on the standby list.",
+      "exampleTranslation": "工作人员把我的名字放到了候补名单上。"
+    },
+    {
+      "id": "word-overbook",
+      "english": "overbook",
+      "translation": "接受超额预订",
+      "example": "An airline may overbook a flight.",
+      "exampleTranslation": "航空公司可能会接受超过座位数的预订。"
+    },
+    {
+      "id": "word-turbulence",
+      "english": "turbulence",
+      "translation": "气流颠簸；动荡",
+      "example": "The pilot warned us about turbulence.",
+      "exampleTranslation": "飞行员提醒我们会有气流颠簸。"
+    },
+    {
+      "id": "word-diversion",
+      "english": "diversion",
+      "translation": "改道；转移",
+      "example": "A diversion took the flight to another airport.",
+      "exampleTranslation": "一次改道让航班飞往了另一个机场。"
+    },
+    {
+      "id": "word-cabin",
+      "english": "cabin",
+      "translation": "机舱；小屋",
+      "example": "Please keep the cabin aisle clear.",
+      "exampleTranslation": "请保持机舱过道畅通。"
+    },
+    {
+      "id": "word-mask",
+      "english": "mask",
+      "translation": "面罩；口罩",
+      "example": "The crew showed us the oxygen mask.",
+      "exampleTranslation": "机组人员向我们展示了氧气面罩。"
+    },
+    {
+      "id": "word-rebook",
+      "english": "rebook",
+      "translation": "重新预订",
+      "example": "I need to rebook my flight. I will rebook the flight. I am going to rebook the flight. I plan to rebook the flight.",
+      "exampleTranslation": "我需要重新预订航班。 我会重新预订航班。 我打算重新预订航班。 我计划重新预订航班。"
+    },
+    {
+      "id": "word-cockpit",
+      "english": "cockpit",
+      "translation": "驾驶舱",
+      "example": "The pilot is in the cockpit.",
+      "exampleTranslation": "飞行员在驾驶舱里。"
+    },
+    {
+      "id": "word-announcement",
+      "english": "announcement",
+      "translation": "公告；广播通知",
+      "example": "Listen to the announcement at the gate. I will listen to the announcement. I am going to listen to the announcement. I plan to listen to the announcement.",
+      "exampleTranslation": "听一下登机口的广播通知。 我会听广播通知。 我打算听广播通知。 我计划听广播通知。"
+    },
+    {
+      "id": "word-compartment",
+      "english": "compartment",
+      "translation": "隔间；舱格",
+      "example": "Put the bag in the overhead compartment.",
+      "exampleTranslation": "把包放进头顶的行李舱格。"
+    },
+    {
+      "id": "word-berth",
+      "english": "berth",
+      "translation": "卧铺；泊位",
+      "example": "I booked a berth on the night train.",
+      "exampleTranslation": "我预订了夜间列车的一张卧铺。"
+    },
+    {
+      "id": "word-priority",
+      "english": "priority",
+      "translation": "优先权；优先事项",
+      "example": "This ticket includes priority boarding.",
+      "exampleTranslation": "这张票包含优先登机服务。"
+    },
+    {
+      "id": "word-downgrade",
+      "english": "downgrade",
+      "translation": "降级",
+      "example": "The agent explained the cabin downgrade.",
+      "exampleTranslation": "工作人员解释了舱位降级的情况。"
+    },
+    {
+      "id": "word-revalidate",
+      "english": "revalidate",
+      "translation": "重新确认有效性",
+      "example": "The clerk will revalidate this ticket.",
+      "exampleTranslation": "工作人员会重新确认这张票的有效性。"
+    },
+    {
+      "id": "word-valid",
+      "english": "valid",
+      "translation": "有效的",
+      "example": "This ticket is valid for today's journey. I will check whether the ticket is valid. I am going to check whether the ticket is valid. I plan to check whether the ticket is valid.",
+      "exampleTranslation": "这张票对今天的旅程有效。 我会核对票是否有效。 我打算核对票是否有效。 我计划核对票是否有效。"
+    },
+    {
+      "id": "word-invalid",
+      "english": "invalid",
+      "translation": "无效的",
+      "example": "The machine says the ticket is invalid.",
+      "exampleTranslation": "机器提示这张票无效。"
+    },
+    {
+      "id": "word-seatbelt",
+      "english": "seatbelt",
+      "translation": "安全带",
+      "example": "Please fasten your seatbelt. I will fasten the seatbelt. I am going to fasten the seatbelt. I plan to fasten the seatbelt.",
+      "exampleTranslation": "请系好安全带。 我会系好安全带。 我打算系好安全带。 我计划系好安全带。"
+    },
+    {
+      "id": "word-oxygen",
+      "english": "oxygen",
+      "translation": "氧气",
+      "example": "The mask supplies oxygen.",
+      "exampleTranslation": "这个面罩提供氧气。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-airtravel-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-cancellation",
+        "word-disruption",
+        "word-reroute",
+        "word-replacement",
+        "word-voucher",
+        "word-strand",
+        "word-upgrade",
+        "word-standby"
+      ]
+    },
+    {
+      "id": "group-scenario-airtravel-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-overbook",
+        "word-turbulence",
+        "word-diversion",
+        "word-cabin",
+        "word-mask",
+        "word-rebook",
+        "word-cockpit",
+        "word-announcement"
+      ]
+    },
+    {
+      "id": "group-scenario-airtravel-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-compartment",
+        "word-berth",
+        "word-priority",
+        "word-downgrade",
+        "word-revalidate",
+        "word-valid",
+        "word-invalid",
+        "word-seatbelt"
+      ]
+    },
+    { "id": "group-scenario-airtravel-day-4", "title": "回看本场景词句 4", "wordIds": ["word-oxygen"] },
+    {
+      "id": "group-scenario-airtravel-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会询问代金券。", "b": "我会询问取消的情况。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会重新预订航班。", "b": "我会听广播通知。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会核对票是否有效。", "b": "我会系好安全带。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-airtravel-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-airtravel-day-1"
+    },
+    {
+      "id": "unit-scenario-airtravel-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-airtravel-day-2"
+    },
+    {
+      "id": "unit-scenario-airtravel-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-airtravel-day-3"
+    },
+    {
+      "id": "unit-scenario-airtravel-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-airtravel-day-4"
+    },
+    {
+      "id": "unit-scenario-airtravel-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-airtravel-day-expressions"
+    },
+    {
+      "id": "unit-scenario-airtravel-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 cancellation 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The screen shows a flight cancellation.",
+      "lineTranslation": "屏幕上显示了一趟航班被取消。",
+      "requiresWordIds": ["word-cancellation", "word-disruption"],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-recognize-1-target",
+          "english": "cancellation",
+          "translation": "取消",
+          "wordIds": ["word-cancellation"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-airtravel-day-recognize-1-other",
+          "english": "disruption",
+          "translation": "中断；扰乱",
+          "wordIds": ["word-disruption"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 strand 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "A cancellation can strand passengers at the airport.",
+      "lineTranslation": "航班取消可能会使乘客滞留机场。",
+      "requiresWordIds": ["word-strand", "word-upgrade"],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-recognize-2-target",
+          "english": "strand",
+          "translation": "使滞留；股；缕",
+          "wordIds": ["word-strand"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-airtravel-day-recognize-2-other",
+          "english": "upgrade",
+          "translation": "升级；提升等级",
+          "wordIds": ["word-upgrade"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 overbook 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "An airline may overbook a flight.",
+      "lineTranslation": "航空公司可能会接受超过座位数的预订。",
+      "requiresWordIds": ["word-overbook", "word-turbulence"],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-recognize-3-target",
+          "english": "overbook",
+          "translation": "接受超额预订",
+          "wordIds": ["word-overbook"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-airtravel-day-recognize-3-other",
+          "english": "turbulence",
+          "translation": "气流颠簸；动荡",
+          "wordIds": ["word-turbulence"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 rebook 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I need to rebook my flight.",
+      "lineTranslation": "我需要重新预订航班。",
+      "requiresWordIds": ["word-rebook", "word-cockpit"],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-recognize-4-target",
+          "english": "rebook",
+          "translation": "重新预订",
+          "wordIds": ["word-rebook"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-airtravel-day-recognize-4-other",
+          "english": "cockpit",
+          "translation": "驾驶舱",
+          "wordIds": ["word-cockpit"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 compartment 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Put the bag in the overhead compartment.",
+      "lineTranslation": "把包放进头顶的行李舱格。",
+      "requiresWordIds": ["word-compartment", "word-berth"],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-recognize-5-target",
+          "english": "compartment",
+          "translation": "隔间；舱格",
+          "wordIds": ["word-compartment"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-airtravel-day-recognize-5-other",
+          "english": "berth",
+          "translation": "卧铺；泊位",
+          "wordIds": ["word-berth"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 invalid 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The machine says the ticket is invalid.",
+      "lineTranslation": "机器提示这张票无效。",
+      "requiresWordIds": ["word-invalid", "word-seatbelt"],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-recognize-6-target",
+          "english": "invalid",
+          "translation": "无效的",
+          "wordIds": ["word-invalid"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-airtravel-day-recognize-6-other",
+          "english": "seatbelt",
+          "translation": "安全带",
+          "wordIds": ["word-seatbelt"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会询问代金券。",
+      "requiresWordIds": ["word-voucher", "word-i"],
+      "tokens": ["I", "will", "ask", "for", "a", "voucher."],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-order-plan",
+          "english": "I will ask for a voucher.",
+          "translation": "我会询问代金券。",
+          "wordIds": ["word-voucher", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for a voucher.",
+            "I am going to ask for a voucher.",
+            "I plan to ask for a voucher."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-voucher",
+        "word-cancellation",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-choose-choice1-a",
+          "english": "I will ask for a voucher.",
+          "translation": "我会询问代金券。",
+          "wordIds": ["word-voucher", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for a voucher.",
+            "I am going to ask for a voucher.",
+            "I plan to ask for a voucher."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-airtravel-day-choose-choice1-b",
+          "english": "I will ask about the cancellation.",
+          "translation": "我会询问取消的情况。",
+          "wordIds": ["word-cancellation", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask about the cancellation.",
+            "I am going to ask about the cancellation.",
+            "I plan to ask about the cancellation."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-voucher",
+        "word-cancellation",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-airtravel-day-express-choice1-a",
+              "english": "I will ask for a voucher.",
+              "translation": "我会询问代金券。",
+              "wordIds": ["word-voucher", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask for a voucher.",
+                "I am going to ask for a voucher.",
+                "I plan to ask for a voucher."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-airtravel-day-express-choice1-b",
+              "english": "I will ask about the cancellation.",
+              "translation": "我会询问取消的情况。",
+              "wordIds": ["word-cancellation", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask about the cancellation.",
+                "I am going to ask about the cancellation.",
+                "I plan to ask about the cancellation."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-airtravel-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-rebook",
+        "word-announcement",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-choose-choice2-a",
+          "english": "I will rebook the flight.",
+          "translation": "我会重新预订航班。",
+          "wordIds": ["word-rebook", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will rebook the flight.",
+            "I am going to rebook the flight.",
+            "I plan to rebook the flight."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-airtravel-day-choose-choice2-b",
+          "english": "I will listen to the announcement.",
+          "translation": "我会听广播通知。",
+          "wordIds": ["word-announcement", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will listen to the announcement.",
+            "I am going to listen to the announcement.",
+            "I plan to listen to the announcement."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-rebook",
+        "word-announcement",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-airtravel-day-express-choice2-a",
+              "english": "I will rebook the flight.",
+              "translation": "我会重新预订航班。",
+              "wordIds": ["word-rebook", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will rebook the flight.",
+                "I am going to rebook the flight.",
+                "I plan to rebook the flight."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-airtravel-day-express-choice2-b",
+              "english": "I will listen to the announcement.",
+              "translation": "我会听广播通知。",
+              "wordIds": ["word-announcement", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will listen to the announcement.",
+                "I am going to listen to the announcement.",
+                "I plan to listen to the announcement."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-airtravel-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-valid",
+        "word-seatbelt",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-choose-choice3-a",
+          "english": "I will check whether the ticket is valid.",
+          "translation": "我会核对票是否有效。",
+          "wordIds": ["word-valid", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check whether the ticket is valid.",
+            "I am going to check whether the ticket is valid.",
+            "I plan to check whether the ticket is valid."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-airtravel-day-choose-choice3-b",
+          "english": "I will fasten the seatbelt.",
+          "translation": "我会系好安全带。",
+          "wordIds": ["word-seatbelt", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will fasten the seatbelt.",
+            "I am going to fasten the seatbelt.",
+            "I plan to fasten the seatbelt."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-airtravel-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-valid",
+        "word-seatbelt",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-airtravel-day-express-choice3-a",
+              "english": "I will check whether the ticket is valid.",
+              "translation": "我会核对票是否有效。",
+              "wordIds": ["word-valid", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check whether the ticket is valid.",
+                "I am going to check whether the ticket is valid.",
+                "I plan to check whether the ticket is valid."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-airtravel-day-express-choice3-b",
+              "english": "I will fasten the seatbelt.",
+              "translation": "我会系好安全带。",
+              "wordIds": ["word-seatbelt", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will fasten the seatbelt.",
+                "I am going to fasten the seatbelt.",
+                "I plan to fasten the seatbelt."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-airtravel-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-airtravel-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 287,
+    "theme": "travel",
+    "summary": "2500词进阶场景 · 航班变动与接续行程",
+    "minutes": 15
+  }
+}

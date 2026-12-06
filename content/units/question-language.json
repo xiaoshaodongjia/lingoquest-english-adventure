@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-question-language",
+  "type": "teaching",
+  "title": "选合适的问题，再说明一起或独自行动",
+  "description": "在模拟游客服务点按问题对象区分 who/what/which/why/how，并读 also/only/even/too/together；选身份问题与同行安排。",
+  "contextDefaults": { "question": null, "company": null },
+  "words": [
+    {
+      "id": "word-who",
+      "english": "who",
+      "translation": "谁",
+      "example": "Who is your friend? Which person is your friend? Could you tell me who your friend is?",
+      "exampleTranslation": "谁是你的朋友？who 询问人。 哪位是你的朋友？ 可以告诉我谁是你的朋友吗？"
+    },
+    {
+      "id": "word-what",
+      "english": "what",
+      "translation": "什么",
+      "example": "What is her name? What is your friend's name? What's the name of your friend? Could you tell me your friend's name?",
+      "exampleTranslation": "她叫什么名字？what 在这里询问姓名内容。 你的朋友叫什么名字？ 你的朋友的名字是什么？ 可以告诉我你朋友的名字吗？"
+    },
+    {
+      "id": "word-which",
+      "english": "which",
+      "translation": "哪一个；哪些",
+      "example": "Which map do you want?",
+      "exampleTranslation": "你想要哪张地图？which 在已给定的地图中选择。"
+    },
+    {
+      "id": "word-why",
+      "english": "why",
+      "translation": "为什么",
+      "example": "Why do you prefer the garden?",
+      "exampleTranslation": "你为什么更喜欢花园？why 询问理由。"
+    },
+    {
+      "id": "word-how",
+      "english": "how",
+      "translation": "怎样；如何；多么",
+      "example": "How do we get to the museum?",
+      "exampleTranslation": "我们怎样到博物馆？how 在这里询问方法。"
+    },
+    {
+      "id": "word-also",
+      "english": "also",
+      "translation": "也；还",
+      "example": "We also need a map.",
+      "exampleTranslation": "我们还需要一张地图。also 在这里补充另一项需求。"
+    },
+    {
+      "id": "word-only",
+      "english": "only",
+      "translation": "只；仅",
+      "example": "Only one entrance is open. Only I will go to the information center. I'll be the only one going to the information center. I will be the only person going to the information center.",
+      "exampleTranslation": "只有一个入口开放。这是本课模拟开放牌的信息。 只有我会去信息中心。 我将独自去信息中心。 我打算独自去信息中心。"
+    },
+    {
+      "id": "word-even",
+      "english": "even",
+      "translation": "甚至；连……也",
+      "example": "Even the small child can read this map.",
+      "exampleTranslation": "连那个小孩子也能读懂这张地图。even 表示说话人觉得这一点出乎意料。"
+    },
+    {
+      "id": "word-too",
+      "english": "too",
+      "translation": "也；过于",
+      "example": "I want a map too.",
+      "exampleTranslation": "我也想要一张地图。too 在这里表示也。"
+    },
+    {
+      "id": "word-together",
+      "english": "together",
+      "translation": "一起；共同",
+      "example": "We can walk together. We will walk together. We'll go for a walk together. You and I are going to walk together.",
+      "exampleTranslation": "我们可以一起步行。 我们会一起步行。 我们将一起散步。 你和我打算一起步行。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "Who is your friend? What is her name?",
+      "exampleTranslation": "谁是你的朋友？她叫什么名字？"
+    },
+    {
+      "id": "word-name",
+      "english": "name",
+      "translation": "名字",
+      "example": "Who is your friend? What is her name?",
+      "exampleTranslation": "谁是你的朋友？她叫什么名字？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "Which map do you want?",
+      "exampleTranslation": "你想要哪张地图？"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "Which map do you want? Why do you prefer the garden?",
+      "exampleTranslation": "你想要哪张地图？你为什么更喜欢花园？"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "How do we get to the museum? We also need a map.",
+      "exampleTranslation": "我们怎样到博物馆？我们还需要一张地图。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "How do we get to the museum? We also need a map.",
+      "exampleTranslation": "我们怎样到博物馆？我们还需要一张地图。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "Only one entrance is open. Even the small child can read this map.",
+      "exampleTranslation": "只有一个入口开放。连那个小孩子也能读懂这张地图。"
+    },
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "Only one entrance is open. Even the small child can read this map.",
+      "exampleTranslation": "只有一个入口开放。连那个小孩子也能读懂这张地图。"
+    },
+    {
+      "id": "word-open",
+      "english": "open",
+      "translation": "开放的；打开；开始营业",
+      "example": "Only one entrance is open. Even the small child can read this map.",
+      "exampleTranslation": "只有一个入口开放。连那个小孩子也能读懂这张地图。"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "Only one entrance is open. Even the small child can read this map.",
+      "exampleTranslation": "只有一个入口开放。连那个小孩子也能读懂这张地图。"
+    },
+    {
+      "id": "word-child",
+      "english": "child",
+      "translation": "儿童；孩子",
+      "example": "Only one entrance is open. Even the small child can read this map.",
+      "exampleTranslation": "只有一个入口开放。连那个小孩子也能读懂这张地图。"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "Only one entrance is open. Even the small child can read this map.",
+      "exampleTranslation": "只有一个入口开放。连那个小孩子也能读懂这张地图。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "We can walk together.",
+      "exampleTranslation": "我们可以一起步行。"
+    },
+    {
+      "id": "word-we",
+      "english": "we",
+      "translation": "我们（主格；宾格 us、所有格 our 属于词形教学）",
+      "example": "How do we get to the museum? We also need a map.",
+      "exampleTranslation": "我们怎样到博物馆？我们还需要一张地图。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "Who is your friend? What is her name?",
+      "exampleTranslation": "谁是你的朋友？她叫什么名字？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "question-language-group-set-1",
+      "title": "问题针对人、内容还是哪一个",
+      "wordIds": [
+        "word-who",
+        "word-what",
+        "word-which",
+        "word-why",
+        "word-how",
+        "word-also",
+        "word-only",
+        "word-even",
+        "word-too"
+      ]
+    },
+    {
+      "id": "question-language-group-set-2",
+      "title": "问理由与方法，再补充信息",
+      "wordIds": [
+        "word-together",
+        "word-friend",
+        "word-name",
+        "word-map",
+        "word-garden",
+        "word-museum",
+        "word-need",
+        "word-one",
+        "word-entrance"
+      ]
+    },
+    {
+      "id": "question-language-group-set-3",
+      "title": "只、甚至和一起的具体范围",
+      "wordIds": ["word-open", "word-small", "word-child", "word-read", "word-walk", "word-we", "word-i"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "question",
+      "title": "选要问的身份问题",
+      "values": { "who": "询问谁是朋友", "name": "询问朋友姓名" }
+    },
+    {
+      "key": "company",
+      "title": "选一起或自己行动",
+      "values": { "together": "邀请一起步行", "alone": "只由自己前往" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-question-language-teach-set-1",
+      "kind": "teach",
+      "title": "问题针对人、内容还是哪一个",
+      "prompt": "服务点有两张地图。本课 who 问人，what 问姓名内容，which 问给定两张中的哪张。虚构朋友叫 May。问题只是提出询问，不代表已经得到新答复。",
+      "requiresWordIds": [],
+      "groupId": "question-language-group-set-1"
+    },
+    {
+      "id": "unit-question-language-teach-set-2",
+      "kind": "teach",
+      "title": "问理由与方法，再补充信息",
+      "prompt": "why 问为什么偏好花园，how 问怎样到博物馆。also 和 too 在本课都表示也；位置不同，词卡完整句型分别展示。",
+      "requiresWordIds": [],
+      "groupId": "question-language-group-set-2"
+    },
+    {
+      "id": "unit-question-language-teach-set-3",
+      "kind": "teach",
+      "title": "只、甚至和一起的具体范围",
+      "prompt": "本课开放牌只有一个入口开放，用 only。小孩子也能读懂这张简单地图，说话人觉得意外，用 even。一起走是 together；独自行动只包含说话人自己。",
+      "requiresWordIds": [],
+      "groupId": "question-language-group-set-3"
+    },
+    {
+      "id": "unit-question-language-recognize-who-what",
+      "kind": "recognize",
+      "title": "问人和问姓名",
+      "prompt": "先问哪位是朋友，再问她的姓名内容。",
+      "requiresWordIds": ["word-who", "word-what", "word-friend", "word-name", "word-which", "word-map"],
+      "speaker": "游客",
+      "line": "Who is your friend? What is her name?",
+      "lineTranslation": "谁是你的朋友？她叫什么名字？",
+      "options": [
+        {
+          "id": "question-language-recognize-who-what-right",
+          "english": "Who is your friend? What is her name?",
+          "translation": "谁是你的朋友？她叫什么名字？",
+          "wordIds": ["word-who", "word-what", "word-friend", "word-name"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "question-language-recognize-who-what-other",
+          "english": "Which map do you want?",
+          "translation": "你想要哪张地图？",
+          "wordIds": ["word-which", "word-map"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-recognize-which-why",
+      "kind": "recognize",
+      "title": "问哪张图和为什么去",
+      "prompt": "可选的地图已给定，人物还想问偏好花园的理由。",
+      "requiresWordIds": ["word-which", "word-why", "word-map", "word-garden", "word-who", "word-friend"],
+      "speaker": "游客",
+      "line": "Which map do you want? Why do you prefer the garden?",
+      "lineTranslation": "你想要哪张地图？你为什么更喜欢花园？",
+      "options": [
+        {
+          "id": "question-language-recognize-which-why-right",
+          "english": "Which map do you want? Why do you prefer the garden?",
+          "translation": "你想要哪张地图？你为什么更喜欢花园？",
+          "wordIds": ["word-which", "word-why", "word-map", "word-garden"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "question-language-recognize-which-why-other",
+          "english": "Who is your friend?",
+          "translation": "谁是你的朋友？",
+          "wordIds": ["word-who", "word-friend"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-recognize-how-also",
+      "kind": "recognize",
+      "title": "问交通方法，再补一项需求",
+      "prompt": "人物询问怎样到博物馆，并补充还需要地图。",
+      "requiresWordIds": [
+        "word-how",
+        "word-also",
+        "word-museum",
+        "word-need",
+        "word-map",
+        "word-i",
+        "word-too"
+      ],
+      "speaker": "游客",
+      "line": "How do we get to the museum? We also need a map.",
+      "lineTranslation": "我们怎样到博物馆？我们还需要一张地图。",
+      "options": [
+        {
+          "id": "question-language-recognize-how-also-right",
+          "english": "How do we get to the museum? We also need a map.",
+          "translation": "我们怎样到博物馆？我们还需要一张地图。",
+          "wordIds": ["word-how", "word-also", "word-museum", "word-need", "word-map"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "question-language-recognize-how-also-other",
+          "english": "I want a map too.",
+          "translation": "我也想要一张地图。",
+          "wordIds": ["word-i", "word-map", "word-too"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-recognize-only-even",
+      "kind": "recognize",
+      "title": "保留只与甚至的含义",
+      "prompt": "按模拟牌只有一处入口开放；地图简单到小孩也能看懂，让说话人意外。",
+      "requiresWordIds": [
+        "word-only",
+        "word-even",
+        "word-one",
+        "word-entrance",
+        "word-open",
+        "word-small",
+        "word-child",
+        "word-read",
+        "word-map",
+        "word-we",
+        "word-walk",
+        "word-together"
+      ],
+      "speaker": "情境卡",
+      "line": "Only one entrance is open. Even the small child can read this map.",
+      "lineTranslation": "只有一个入口开放。连那个小孩子也能读懂这张地图。",
+      "options": [
+        {
+          "id": "question-language-recognize-only-even-right",
+          "english": "Only one entrance is open. Even the small child can read this map.",
+          "translation": "只有一个入口开放。连那个小孩子也能读懂这张地图。",
+          "wordIds": [
+            "word-only",
+            "word-even",
+            "word-one",
+            "word-entrance",
+            "word-open",
+            "word-small",
+            "word-child",
+            "word-read",
+            "word-map"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "question-language-recognize-only-even-other",
+          "english": "We can walk together.",
+          "translation": "我们可以一起步行。",
+          "wordIds": ["word-we", "word-walk", "word-together"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-recognize-too-together",
+      "kind": "recognize",
+      "title": "我也要地图，我们一起走",
+      "prompt": "另一位同伴已要地图，人物说自己也要并提出一起走。",
+      "requiresWordIds": [
+        "word-i",
+        "word-map",
+        "word-too",
+        "word-we",
+        "word-walk",
+        "word-together",
+        "word-only",
+        "word-one",
+        "word-entrance",
+        "word-open"
+      ],
+      "speaker": "游客",
+      "line": "I want a map too. We can walk together.",
+      "lineTranslation": "我也想要一张地图。我们可以一起步行。",
+      "options": [
+        {
+          "id": "question-language-recognize-too-together-right",
+          "english": "I want a map too. We can walk together.",
+          "translation": "我也想要一张地图。我们可以一起步行。",
+          "wordIds": ["word-i", "word-map", "word-too", "word-we", "word-walk", "word-together"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "question-language-recognize-too-together-other",
+          "english": "Only one entrance is open.",
+          "translation": "只有一个入口开放。",
+          "wordIds": ["word-only", "word-one", "word-entrance", "word-open"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-order-which",
+      "kind": "order",
+      "title": "拼出给定地图中的选择问题",
+      "prompt": "只问想要哪张地图，还没有替对方选择。",
+      "requiresWordIds": ["word-which", "word-map"],
+      "speaker": "你",
+      "tokens": ["Which", "map", "do", "you", "want?"],
+      "options": [
+        {
+          "id": "question-language-order-which-right",
+          "english": "Which map do you want?",
+          "translation": "你想要哪张地图？",
+          "wordIds": ["word-which", "word-map"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-choose-question",
+      "kind": "choice",
+      "title": "选要问的身份问题",
+      "prompt": "可以问谁是朋友，也可以问朋友的姓名。",
+      "requiresWordIds": ["word-who", "word-friend", "word-what", "word-name"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "question-language-choose-question-who",
+          "english": "Who is your friend?",
+          "translation": "谁是你的朋友？",
+          "wordIds": ["word-who", "word-friend"],
+          "acceptable": true,
+          "feedback": "你选择了询问谁是朋友，后面会沿用这个选择。",
+          "effects": { "question": "who" }
+        },
+        {
+          "id": "question-language-choose-question-name",
+          "english": "What is your friend's name?",
+          "translation": "你的朋友叫什么名字？",
+          "wordIds": ["word-what", "word-friend", "word-name"],
+          "acceptable": true,
+          "feedback": "你选择了询问朋友姓名，后面会沿用这个选择。",
+          "effects": { "question": "name" }
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-express-question",
+      "kind": "express",
+      "title": "把所选问题说清楚",
+      "prompt": "沿用问题对象，不把 who 和 what 混为同一个问题。",
+      "requiresWordIds": ["word-who", "word-friend", "word-what", "word-name"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "question": "who" },
+          "options": [
+            {
+              "id": "question-language-question-who",
+              "english": "Who is your friend?",
+              "translation": "谁是你的朋友？",
+              "wordIds": ["word-who", "word-friend"],
+              "acceptable": true,
+              "feedback": "你提出了有关人物的问题；本课还没有给出这一问的新答复。",
+              "accepted": [
+                "Who is your friend?",
+                "Which person is your friend?",
+                "Could you tell me who your friend is?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "question": "name" },
+          "options": [
+            {
+              "id": "question-language-question-name",
+              "english": "What is your friend's name?",
+              "translation": "你的朋友叫什么名字？",
+              "wordIds": ["word-what", "word-friend", "word-name"],
+              "acceptable": true,
+              "feedback": "你询问了朋友的姓名；本课还没有给出这一问的新答复。",
+              "accepted": [
+                "What is your friend's name?",
+                "What's the name of your friend?",
+                "Could you tell me your friend's name?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-choose-company",
+      "kind": "choice",
+      "title": "选一起或自己行动",
+      "prompt": "可邀请听话人一起步行，也可安排只由自己去信息中心。",
+      "requiresWordIds": ["word-we", "word-walk", "word-together", "word-only", "word-i"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "question-language-choose-company-together",
+          "english": "We will walk together.",
+          "translation": "我们会一起步行。",
+          "wordIds": ["word-we", "word-walk", "word-together"],
+          "acceptable": true,
+          "feedback": "你选择了邀请一起步行，后面会沿用这个选择。",
+          "effects": { "company": "together" }
+        },
+        {
+          "id": "question-language-choose-company-alone",
+          "english": "Only I will go to the information center.",
+          "translation": "只有我会去信息中心。",
+          "wordIds": ["word-only", "word-i"],
+          "acceptable": true,
+          "feedback": "你选择了只由自己前往，后面会沿用这个选择。",
+          "effects": { "company": "alone" }
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-express-company",
+      "kind": "express",
+      "title": "说清行动包含谁",
+      "prompt": "一起包含你和听话人；only I 只包含你自己。",
+      "requiresWordIds": ["word-we", "word-walk", "word-together", "word-only", "word-i"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "company": "together" },
+          "options": [
+            {
+              "id": "question-language-company-together",
+              "english": "We will walk together.",
+              "translation": "我们会一起步行。",
+              "wordIds": ["word-we", "word-walk", "word-together"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "We will walk together.",
+                "We'll go for a walk together.",
+                "You and I are going to walk together."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "company": "alone" },
+          "options": [
+            {
+              "id": "question-language-company-alone",
+              "english": "Only I will go to the information center.",
+              "translation": "只有我会去信息中心。",
+              "wordIds": ["word-only", "word-i"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Only I will go to the information center.",
+                "I'll be the only one going to the information center.",
+                "I will be the only person going to the information center."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-question-language-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "question": "who", "company": "together" },
+          "prompt": "这次你问谁是朋友，该询问尚无新答复；随后提出一起步行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "question-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "question-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "question": "who", "company": "alone" },
+          "prompt": "这次你问谁是朋友，该询问尚无新答复；随后计划只由自己去信息中心。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "question-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "question-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "question": "name", "company": "together" },
+          "prompt": "这次你问朋友的姓名，该询问尚无新答复；随后提出一起步行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "question-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "question-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "question": "name", "company": "alone" },
+          "prompt": "这次你问朋友的姓名，该询问尚无新答复；随后计划只由自己去信息中心。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "question-language-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "question-language-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在模拟游客服务点按问题对象区分 who/what/which/why/how，并读 also/only/even/too/together；选身份问题与同行安排。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 46,
+    "theme": "communication"
+  }
+}

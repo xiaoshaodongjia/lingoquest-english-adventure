@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-food-first",
+  "type": "teaching",
+  "title": "认识蔬菜与豆类",
+  "description": "认识蔬菜与豆类，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-aubergine",
+      "english": "aubergine",
+      "translation": "茄子（英式）",
+      "example": "I would like one aubergine, please. I will buy an aubergine. I am going to buy an aubergine. I plan to buy an aubergine.",
+      "exampleTranslation": "请给我一个茄子。 我会购买茄子。 我打算购买茄子。 我计划购买茄子。"
+    },
+    {
+      "id": "word-courgette",
+      "english": "courgette",
+      "translation": "西葫芦（英式）",
+      "example": "Slice the courgette for the salad.",
+      "exampleTranslation": "把西葫芦切片做沙拉。"
+    },
+    {
+      "id": "word-cauliflower",
+      "english": "cauliflower",
+      "translation": "菜花；花椰菜",
+      "example": "The soup contains cauliflower. I will buy a cauliflower. I am going to buy a cauliflower. I plan to buy a cauliflower.",
+      "exampleTranslation": "这道汤里有菜花。 我会购买菜花。 我打算购买菜花。 我计划购买菜花。"
+    },
+    {
+      "id": "word-asparagus",
+      "english": "asparagus",
+      "translation": "芦笋",
+      "example": "The restaurant serves fresh asparagus.",
+      "exampleTranslation": "餐厅供应新鲜芦笋。"
+    },
+    {
+      "id": "word-leek",
+      "english": "leek",
+      "translation": "韭葱",
+      "example": "There is a leek in the vegetable basket.",
+      "exampleTranslation": "蔬菜篮里有一根韭葱。"
+    },
+    {
+      "id": "word-turnip",
+      "english": "turnip",
+      "translation": "芜菁；大头菜",
+      "example": "This recipe uses a turnip.",
+      "exampleTranslation": "这个食谱需要一个芜菁。"
+    },
+    {
+      "id": "word-sweetcorn",
+      "english": "sweetcorn",
+      "translation": "甜玉米",
+      "example": "The salad includes sweetcorn.",
+      "exampleTranslation": "沙拉里有甜玉米。"
+    },
+    {
+      "id": "word-chickpea",
+      "english": "chickpea",
+      "translation": "鹰嘴豆",
+      "example": "A chickpea is a small round bean.",
+      "exampleTranslation": "鹰嘴豆是一种小圆豆。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-food-first-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-aubergine",
+        "word-courgette",
+        "word-cauliflower",
+        "word-asparagus",
+        "word-leek",
+        "word-turnip",
+        "word-sweetcorn",
+        "word-chickpea"
+      ]
+    },
+    {
+      "id": "group-scenario-food-first-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会购买茄子。", "b": "我会购买菜花。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-food-first-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-food-first-1"
+    },
+    {
+      "id": "unit-scenario-food-first-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-food-first-expressions"
+    },
+    {
+      "id": "unit-scenario-food-first-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 aubergine 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I would like one aubergine, please.",
+      "lineTranslation": "请给我一个茄子。",
+      "requiresWordIds": ["word-aubergine", "word-courgette"],
+      "options": [
+        {
+          "id": "unit-scenario-food-first-recognize-1-target",
+          "english": "aubergine",
+          "translation": "茄子（英式）",
+          "wordIds": ["word-aubergine"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-first-recognize-1-other",
+          "english": "courgette",
+          "translation": "西葫芦（英式）",
+          "wordIds": ["word-courgette"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-first-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 cauliflower 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The soup contains cauliflower.",
+      "lineTranslation": "这道汤里有菜花。",
+      "requiresWordIds": ["word-cauliflower", "word-asparagus"],
+      "options": [
+        {
+          "id": "unit-scenario-food-first-recognize-2-target",
+          "english": "cauliflower",
+          "translation": "菜花；花椰菜",
+          "wordIds": ["word-cauliflower"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-first-recognize-2-other",
+          "english": "asparagus",
+          "translation": "芦笋",
+          "wordIds": ["word-asparagus"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-first-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 leek 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is a leek in the vegetable basket.",
+      "lineTranslation": "蔬菜篮里有一根韭葱。",
+      "requiresWordIds": ["word-leek", "word-turnip"],
+      "options": [
+        {
+          "id": "unit-scenario-food-first-recognize-3-target",
+          "english": "leek",
+          "translation": "韭葱",
+          "wordIds": ["word-leek"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-first-recognize-3-other",
+          "english": "turnip",
+          "translation": "芜菁；大头菜",
+          "wordIds": ["word-turnip"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-first-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 sweetcorn 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The salad includes sweetcorn.",
+      "lineTranslation": "沙拉里有甜玉米。",
+      "requiresWordIds": ["word-sweetcorn", "word-chickpea"],
+      "options": [
+        {
+          "id": "unit-scenario-food-first-recognize-4-target",
+          "english": "sweetcorn",
+          "translation": "甜玉米",
+          "wordIds": ["word-sweetcorn"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-first-recognize-4-other",
+          "english": "chickpea",
+          "translation": "鹰嘴豆",
+          "wordIds": ["word-chickpea"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-first-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会购买茄子。",
+      "requiresWordIds": ["word-aubergine", "word-i"],
+      "tokens": ["I", "will", "buy", "an", "aubergine."],
+      "options": [
+        {
+          "id": "unit-scenario-food-first-order-plan",
+          "english": "I will buy an aubergine.",
+          "translation": "我会购买茄子。",
+          "wordIds": ["word-aubergine", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will buy an aubergine.",
+            "I am going to buy an aubergine.",
+            "I plan to buy an aubergine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-first-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-aubergine",
+        "word-cauliflower",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-food-first-choose-choice1-a",
+          "english": "I will buy an aubergine.",
+          "translation": "我会购买茄子。",
+          "wordIds": ["word-aubergine", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will buy an aubergine.",
+            "I am going to buy an aubergine.",
+            "I plan to buy an aubergine."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-food-first-choose-choice1-b",
+          "english": "I will buy a cauliflower.",
+          "translation": "我会购买菜花。",
+          "wordIds": ["word-cauliflower", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will buy a cauliflower.",
+            "I am going to buy a cauliflower.",
+            "I plan to buy a cauliflower."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-first-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-aubergine",
+        "word-cauliflower",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-food-first-express-choice1-a",
+              "english": "I will buy an aubergine.",
+              "translation": "我会购买茄子。",
+              "wordIds": ["word-aubergine", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will buy an aubergine.",
+                "I am going to buy an aubergine.",
+                "I plan to buy an aubergine."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-food-first-express-choice1-b",
+              "english": "I will buy a cauliflower.",
+              "translation": "我会购买菜花。",
+              "wordIds": ["word-cauliflower", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will buy a cauliflower.",
+                "I am going to buy a cauliflower.",
+                "I plan to buy a cauliflower."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-food-first-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-food-first-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 308,
+    "theme": "food",
+    "summary": "2500词进阶场景 · 新食材与香草调味",
+    "minutes": 10
+  }
+}

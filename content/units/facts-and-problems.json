@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-facts-and-problems",
+  "type": "teaching",
+  "title": "区分已确认事实、故意假话、错误与提议",
+  "description": "按虚构报告认识原因和结果，区分已确认的会议A十点、故意假话与无意抄错；另读坏灯的更换提议，并询问未知的下一次会议B时间。",
+  "contextDefaults": { "report-card": null, "meeting-task": null },
+  "words": [
+    {
+      "id": "word-cause",
+      "english": "cause",
+      "translation": "原因；导致",
+      "example": "The loss of electricity is the cause of the dark room.",
+      "exampleTranslation": "停电是房间变暗的原因。报告明确确认了这个因果关系。"
+    },
+    {
+      "id": "word-effect",
+      "english": "effect",
+      "translation": "结果；影响",
+      "example": "The dark room is an effect of the loss of electricity.",
+      "exampleTranslation": "房间变暗是停电造成的结果。"
+    },
+    {
+      "id": "word-fact",
+      "english": "fact",
+      "translation": "事实",
+      "example": "It is a fact that Meeting A is at ten. The confirmed time of Meeting A is ten. It is confirmed that Meeting A is at ten.",
+      "exampleTranslation": "会议A在十点是已经确认的事实。 会议A已确认的时间是十点。 已确认会议A在十点。"
+    },
+    {
+      "id": "word-truth",
+      "english": "truth",
+      "translation": "真相；真实情况",
+      "example": "The truth is that Meeting A is at ten.",
+      "exampleTranslation": "真实情况是会议A在十点。"
+    },
+    {
+      "id": "word-lie",
+      "english": "lie",
+      "translation": "谎话；说谎",
+      "example": "Jo knowingly told a lie about Meeting A.",
+      "exampleTranslation": "Jo明知会议A在十点，仍故意说假话。"
+    },
+    {
+      "id": "word-mistake",
+      "english": "mistake",
+      "translation": "错误；无意的失误",
+      "example": "Mei made a mistake when copying the time of Meeting A.",
+      "exampleTranslation": "Mei抄会议A时间时无意出错。"
+    },
+    {
+      "id": "word-problem",
+      "english": "problem",
+      "translation": "问题；故障",
+      "example": "The broken light is a problem.",
+      "exampleTranslation": "这盏坏灯是一个问题。"
+    },
+    {
+      "id": "word-solution",
+      "english": "solution",
+      "translation": "解决办法",
+      "example": "Replacing the light is a proposed solution. A proposed solution is to replace the light. Replacing the light has been proposed as a solution.",
+      "exampleTranslation": "更换灯是一个已提出、尚未实施的解决办法。 已提出的解决办法是更换灯。 已提出把更换灯作为解决办法。"
+    },
+    {
+      "id": "word-question",
+      "english": "question",
+      "translation": "问题；疑问",
+      "example": "My question is: when is Meeting B? When is the next meeting? Could you tell me when the next meeting is, please? I would like to know when the next meeting is, please.",
+      "exampleTranslation": "我的疑问是：会议B什么时候开始？ 下一次会议什么时候开始？ 可以告诉我下一次会议什么时候开始吗？ 我想知道下一次会议什么时候开始。"
+    },
+    {
+      "id": "word-issue",
+      "english": "issue",
+      "translation": "议题；待讨论的问题",
+      "example": "The time of Meeting B is the issue for discussion. The time of the next meeting is the issue for discussion. The issue to discuss is the time of the next meeting. The next meeting's time is the issue for discussion.",
+      "exampleTranslation": "会议B的时间是待讨论的议题。 下一次会议的时间是待讨论议题。 待讨论议题是下一次会议的时间。 下一次会议的时间是待讨论议题。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "My question is: when is Meeting B? The time of Meeting B is the issue for discussion.",
+      "exampleTranslation": "我的疑问是会议B什么时候开始；会议B时间是待讨论议题。"
+    },
+    {
+      "id": "word-electricity",
+      "english": "electricity",
+      "translation": "电；电力",
+      "example": "The loss of electricity is the cause. The dark room is the effect.",
+      "exampleTranslation": "停电是原因。房间变暗是结果。"
+    },
+    {
+      "id": "word-dark",
+      "english": "dark",
+      "translation": "黑暗的；暗的",
+      "example": "The loss of electricity is the cause. The dark room is the effect.",
+      "exampleTranslation": "停电是原因。房间变暗是结果。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "The loss of electricity is the cause. The dark room is the effect.",
+      "exampleTranslation": "停电是原因。房间变暗是结果。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "It is a fact that Meeting A is at ten. The truth is that Meeting A is at ten.",
+      "exampleTranslation": "会议A十点是事实，真实情况也是十点。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "It is a fact that Meeting A is at ten. The truth is that Meeting A is at ten.",
+      "exampleTranslation": "会议A十点是事实，真实情况也是十点。"
+    },
+    {
+      "id": "word-eleven",
+      "english": "eleven",
+      "translation": "十一",
+      "example": "Jo said, \"Meeting A is at eleven.\" That was a lie; the confirmed time is ten.",
+      "exampleTranslation": "Jo故意说“会议A十一点”。那是谎话；实际已确认的时间是十点。"
+    },
+    {
+      "id": "word-nine",
+      "english": "nine",
+      "translation": "九",
+      "example": "Mei accidentally copied nine instead of ten.",
+      "exampleTranslation": "Mei想抄十点，却无意抄成九点。"
+    },
+    {
+      "id": "word-light",
+      "english": "light",
+      "translation": "灯；光",
+      "example": "The broken light is a problem. Replacing it is a proposed solution.",
+      "exampleTranslation": "坏灯是问题。更换它是一个提议中的解决办法。"
+    },
+    {
+      "id": "word-replace",
+      "english": "replace",
+      "translation": "更换",
+      "example": "The broken light is a problem. Replacing it is a proposed solution.",
+      "exampleTranslation": "坏灯是问题。更换它是一个提议中的解决办法。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "My question is: when is Meeting B? The time of Meeting B is the issue for discussion.",
+      "exampleTranslation": "我的疑问是会议B什么时候开始；会议B时间是待讨论议题。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "facts-and-problems-group-set-1",
+      "title": "因果关系与会议A事实都有确认报告",
+      "wordIds": [
+        "word-cause",
+        "word-effect",
+        "word-fact",
+        "word-truth",
+        "word-lie",
+        "word-mistake",
+        "word-problem"
+      ]
+    },
+    {
+      "id": "facts-and-problems-group-set-2",
+      "title": "故意说假话与无意抄错有不同说明",
+      "wordIds": [
+        "word-solution",
+        "word-question",
+        "word-issue",
+        "word-i",
+        "word-electricity",
+        "word-dark",
+        "word-room"
+      ]
+    },
+    {
+      "id": "facts-and-problems-group-set-3",
+      "title": "下一次会议B尚无时间，不混同会议A",
+      "wordIds": [
+        "word-meeting",
+        "word-ten",
+        "word-eleven",
+        "word-nine",
+        "word-light",
+        "word-replace",
+        "word-time"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "report-card",
+      "title": "选说明确认事实或提出的办法",
+      "values": { "fact": "报告会议A已确认十点", "solution": "说明尚未实施的坏灯更换提议" }
+    },
+    {
+      "key": "meeting-task",
+      "title": "选怎样提及未知的会议B时间",
+      "values": { "question": "询问下一次会议什么时候开始", "issue": "把下一次会议时间列为待讨论议题" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-facts-and-problems-teach-set-1",
+      "kind": "teach",
+      "title": "因果关系与会议A事实都有确认报告",
+      "prompt": "停电报告明确确认：停电导致房间暗，不靠观察黑暗推断原因。另一张记录明确会议A在十点，fact和truth都指这项已确认事实。",
+      "requiresWordIds": [],
+      "groupId": "facts-and-problems-group-set-1"
+    },
+    {
+      "id": "unit-facts-and-problems-teach-set-2",
+      "kind": "teach",
+      "title": "故意说假话与无意抄错有不同说明",
+      "prompt": "Jo知道会议A在十点，却故意说十一点；Mei想抄对，但无意写成九点。故意是记录明示的，不能只凭时间不对就认定说谎。坏灯确认卡附有尚未实施的更换提议。",
+      "requiresWordIds": [],
+      "groupId": "facts-and-problems-group-set-2"
+    },
+    {
+      "id": "unit-facts-and-problems-teach-set-3",
+      "kind": "teach",
+      "title": "下一次会议B尚无时间，不混同会议A",
+      "prompt": "会议A十点已确认。下一次是另一场会议B，它的具体开始时间未知；可询问什么时候开始，或把它的时间列为讨论议题。提议或议题都不等于已维修或已决定。",
+      "requiresWordIds": [],
+      "groupId": "facts-and-problems-group-set-3"
+    },
+    {
+      "id": "unit-facts-and-problems-recognize-cause-effect",
+      "kind": "recognize",
+      "title": "依确认报告读原因和结果",
+      "prompt": "报告明确停电导致房间变暗，不要求根据暗房猜原因。",
+      "requiresWordIds": ["word-electricity", "word-cause", "word-dark", "word-room", "word-effect"],
+      "speaker": "情境卡",
+      "line": "The loss of electricity is the cause. The dark room is the effect.",
+      "lineTranslation": "停电是原因。房间变暗是结果。",
+      "options": [
+        {
+          "id": "facts-and-problems-recognize-cause-effect-right",
+          "english": "The loss of electricity is the cause. The dark room is the effect.",
+          "translation": "停电是原因。房间变暗是结果。",
+          "wordIds": ["word-electricity", "word-cause", "word-dark", "word-room", "word-effect"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "facts-and-problems-recognize-cause-effect-other",
+          "english": "The dark room is the cause. The loss of electricity is the effect.",
+          "translation": "房间变暗是原因。停电是结果。",
+          "wordIds": ["word-dark", "word-room", "word-cause", "word-electricity", "word-effect"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-recognize-fact-truth",
+      "kind": "recognize",
+      "title": "保留会议A已确认的十点",
+      "prompt": "会议A时间明确为十点，会议B时间未知。",
+      "requiresWordIds": ["word-fact", "word-meeting", "word-ten", "word-truth", "word-eleven"],
+      "speaker": "情境卡",
+      "line": "It is a fact that Meeting A is at ten. The truth is that Meeting A is at ten.",
+      "lineTranslation": "会议A十点是事实，真实情况也是十点。",
+      "options": [
+        {
+          "id": "facts-and-problems-recognize-fact-truth-right",
+          "english": "It is a fact that Meeting A is at ten. The truth is that Meeting A is at ten.",
+          "translation": "会议A十点是事实，真实情况也是十点。",
+          "wordIds": ["word-fact", "word-meeting", "word-ten", "word-truth"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "facts-and-problems-recognize-fact-truth-other",
+          "english": "It is a fact that Meeting A is at eleven. The truth is that Meeting A is at eleven.",
+          "translation": "会议A十一点是事实，真实情况也是十一点。",
+          "wordIds": ["word-fact", "word-meeting", "word-eleven", "word-truth"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-recognize-lie-mistake",
+      "kind": "recognize",
+      "title": "按明示意图区分两人的错误信息",
+      "prompt": "Jo明知十点仍故意说十一点；Mei无意抄成九点。意图已由记录写出。",
+      "requiresWordIds": ["word-lie", "word-mistake"],
+      "speaker": "情境卡",
+      "line": "Jo knowingly told a lie. Mei made a mistake.",
+      "lineTranslation": "Jo故意说了假话。Mei无意出错。",
+      "options": [
+        {
+          "id": "facts-and-problems-recognize-lie-mistake-right",
+          "english": "Jo knowingly told a lie. Mei made a mistake.",
+          "translation": "Jo故意说了假话。Mei无意出错。",
+          "wordIds": ["word-lie", "word-mistake"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "facts-and-problems-recognize-lie-mistake-other",
+          "english": "Jo made a mistake. Mei knowingly told a lie.",
+          "translation": "Jo无意出错。Mei故意说了假话。",
+          "wordIds": ["word-mistake", "word-lie"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-recognize-problem-solution",
+      "kind": "recognize",
+      "title": "坏灯已确认，更换只是一项提议",
+      "prompt": "坏灯已由服务点确认；更换是尚未实施的提议。",
+      "requiresWordIds": ["word-light", "word-problem", "word-replace", "word-solution"],
+      "speaker": "情境卡",
+      "line": "The broken light is a problem. Replacing it is a proposed solution.",
+      "lineTranslation": "坏灯是问题。更换它是一个提议中的解决办法。",
+      "options": [
+        {
+          "id": "facts-and-problems-recognize-problem-solution-right",
+          "english": "The broken light is a problem. Replacing it is a proposed solution.",
+          "translation": "坏灯是问题。更换它是一个提议中的解决办法。",
+          "wordIds": ["word-light", "word-problem", "word-replace", "word-solution"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "facts-and-problems-recognize-problem-solution-other",
+          "english": "The broken light was a problem. Replacing it solved the problem.",
+          "translation": "坏灯曾是问题。更换已解决问题。",
+          "wordIds": ["word-light", "word-problem", "word-replace"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-recognize-question-issue",
+      "kind": "recognize",
+      "title": "读会议B的时间疑问与议题",
+      "prompt": "下一次会议B时间未知，可以询问时间或提出时间议题。",
+      "requiresWordIds": ["word-i", "word-question", "word-meeting", "word-time", "word-issue"],
+      "speaker": "情境卡",
+      "line": "My question is: when is Meeting B? The time of Meeting B is the issue for discussion.",
+      "lineTranslation": "我的疑问是会议B什么时候开始；会议B时间是待讨论议题。",
+      "options": [
+        {
+          "id": "facts-and-problems-recognize-question-issue-right",
+          "english": "My question is: when is Meeting B? The time of Meeting B is the issue for discussion.",
+          "translation": "我的疑问是会议B什么时候开始；会议B时间是待讨论议题。",
+          "wordIds": ["word-i", "word-question", "word-meeting", "word-time", "word-issue"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "facts-and-problems-recognize-question-issue-other",
+          "english": "My question is: when was Meeting A? The time of Meeting A is the issue for discussion.",
+          "translation": "我的疑问是会议A何时开始过；会议A时间是待讨论议题。",
+          "wordIds": ["word-i", "word-question", "word-meeting", "word-time", "word-issue"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-order-meeting",
+      "kind": "order",
+      "title": "拼出已确认的会议A十点",
+      "prompt": "固定事实句只属于会议A，不给会议B时间。",
+      "requiresWordIds": ["word-meeting", "word-ten"],
+      "speaker": "你",
+      "tokens": ["Meeting", "A", "is", "at", "ten."],
+      "options": [
+        {
+          "id": "facts-and-problems-order-meeting-right",
+          "english": "Meeting A is at ten.",
+          "translation": "会议A在十点。",
+          "wordIds": ["word-meeting", "word-ten"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-choose-report",
+      "kind": "choice",
+      "title": "选说明确认事实或提出的办法",
+      "prompt": "可报告会议A十点，或说明坏灯更换提议。",
+      "requiresWordIds": ["word-meeting", "word-ten", "word-replace", "word-light", "word-solution"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "facts-and-problems-choose-report-fact",
+          "english": "Meeting A is at ten.",
+          "translation": "会议A在十点。",
+          "wordIds": ["word-meeting", "word-ten"],
+          "acceptable": true,
+          "feedback": "你选择了报告会议A已确认十点，后面会沿用这个选择。",
+          "effects": { "report-card": "fact" }
+        },
+        {
+          "id": "facts-and-problems-choose-report-solution",
+          "english": "Replacing the light is a proposed solution.",
+          "translation": "更换灯是已提出的解决办法。",
+          "wordIds": ["word-replace", "word-light", "word-solution"],
+          "acceptable": true,
+          "feedback": "你选择了说明尚未实施的坏灯更换提议，后面会沿用这个选择。",
+          "effects": { "report-card": "solution" }
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-express-report",
+      "kind": "express",
+      "title": "保留事实确认或办法提议的区别",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-meeting", "word-ten", "word-replace", "word-light", "word-solution"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "report-card": "fact" },
+          "options": [
+            {
+              "id": "facts-and-problems-report-fact",
+              "english": "Meeting A is at ten.",
+              "translation": "会议A在十点。",
+              "wordIds": ["word-meeting", "word-ten"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Meeting A is at ten.",
+                "The confirmed time of Meeting A is ten.",
+                "It is confirmed that Meeting A is at ten."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "report-card": "solution" },
+          "options": [
+            {
+              "id": "facts-and-problems-report-solution",
+              "english": "Replacing the light is a proposed solution.",
+              "translation": "更换灯是已提出的解决办法。",
+              "wordIds": ["word-replace", "word-light", "word-solution"],
+              "acceptable": true,
+              "feedback": "你说明了更换提议，没有把维修写成完成。",
+              "accepted": [
+                "Replacing the light is a proposed solution.",
+                "A proposed solution is to replace the light.",
+                "Replacing the light has been proposed as a solution."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-choose-meeting",
+      "kind": "choice",
+      "title": "选怎样提及未知的会议B时间",
+      "prompt": "下一次会议就是会议B，开始时间未知；可问时间或提出时间议题。",
+      "requiresWordIds": ["word-meeting", "word-time", "word-issue"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "facts-and-problems-choose-meeting-question",
+          "english": "When is the next meeting?",
+          "translation": "下一次会议什么时候开始？",
+          "wordIds": ["word-meeting"],
+          "acceptable": true,
+          "feedback": "你选择了询问下一次会议什么时候开始，后面会沿用这个选择。",
+          "effects": { "meeting-task": "question" }
+        },
+        {
+          "id": "facts-and-problems-choose-meeting-issue",
+          "english": "The time of the next meeting is the issue for discussion.",
+          "translation": "下一次会议的时间是待讨论议题。",
+          "wordIds": ["word-time", "word-meeting", "word-issue"],
+          "acceptable": true,
+          "feedback": "你选择了把下一次会议时间列为待讨论议题，后面会沿用这个选择。",
+          "effects": { "meeting-task": "issue" }
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-express-meeting",
+      "kind": "express",
+      "title": "提问或提出议题，不补上未知时间",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": ["word-meeting", "word-time", "word-issue"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "meeting-task": "question" },
+          "options": [
+            {
+              "id": "facts-and-problems-meeting-question",
+              "english": "When is the next meeting?",
+              "translation": "下一次会议什么时候开始？",
+              "wordIds": ["word-meeting"],
+              "acceptable": true,
+              "feedback": "你询问了下一次会议B何时开始，尚无时间答复。",
+              "accepted": [
+                "When is the next meeting?",
+                "Could you tell me when the next meeting is, please?",
+                "I would like to know when the next meeting is, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "meeting-task": "issue" },
+          "options": [
+            {
+              "id": "facts-and-problems-meeting-issue",
+              "english": "The time of the next meeting is the issue for discussion.",
+              "translation": "下一次会议的时间是待讨论议题。",
+              "wordIds": ["word-time", "word-meeting", "word-issue"],
+              "acceptable": true,
+              "feedback": "你提出了时间议题，没有讨论完成或达成安排的结果。",
+              "accepted": [
+                "The time of the next meeting is the issue for discussion.",
+                "The issue to discuss is the time of the next meeting.",
+                "The next meeting's time is the issue for discussion."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-facts-and-problems-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "report-card": "fact", "meeting-task": "question" },
+          "prompt": "这次你报告会议A已确认十点，并询问下一次会议B什么时候开始。会议B仍无时间答复，更换灯未实施。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "facts-and-problems-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "facts-and-problems-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "report-card": "fact", "meeting-task": "issue" },
+          "prompt": "这次你报告会议A已确认十点，并把下一次会议B时间列为讨论议题。会议B仍无时间答复，更换灯未实施。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "facts-and-problems-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "facts-and-problems-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "report-card": "solution", "meeting-task": "question" },
+          "prompt": "这次你说明坏灯更换的未实施提议，并询问下一次会议B什么时候开始。会议B仍无时间答复，更换灯未实施。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "facts-and-problems-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "facts-and-problems-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "report-card": "solution", "meeting-task": "issue" },
+          "prompt": "这次你说明坏灯更换的未实施提议，并把下一次会议B时间列为讨论议题。会议B仍无时间答复，更换灯未实施。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "facts-and-problems-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "facts-and-problems-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构报告认识原因和结果，区分已确认的会议A十点、故意假话与无意抄错；另读坏灯的更换提议，并询问未知的下一次会议B时间。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 118,
+    "theme": "description"
+  }
+}

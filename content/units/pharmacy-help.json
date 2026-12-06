@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-pharmacy-help",
+  "type": "teaching",
+  "title": "看虚构药房标签，询问处方与剂量栏",
+  "description": "用虚构保险表、药房图和标签认识保险、药房、处方、药片、药丸、剂量、绷带、救护车、紧急和安全。标签不含真实药名或个人剂量，最后只请求解释处方或剂量栏。",
+  "contextDefaults": { "label": null },
+  "words": [
+    {
+      "id": "word-insurance",
+      "english": "insurance",
+      "translation": "保险",
+      "example": "This form has insurance details for the pharmacy.",
+      "exampleTranslation": "这张表有供药房阅读的保险资料。"
+    },
+    {
+      "id": "word-pharmacy",
+      "english": "pharmacy",
+      "translation": "药房；药店",
+      "example": "This form has insurance details for the pharmacy.",
+      "exampleTranslation": "这张表有供药房阅读的保险资料。"
+    },
+    {
+      "id": "word-prescription",
+      "english": "prescription",
+      "translation": "处方",
+      "example": "This prescription mentions a tablet. Could you explain this prescription, please? Please explain this sample prescription. I'd like an explanation of this prescription, please.",
+      "exampleTranslation": "这份处方提到药片。 可以请你解释这份处方吗？ 可以请你解释这份处方吗？ 可以请你解释这份处方吗？"
+    },
+    {
+      "id": "word-tablet",
+      "english": "tablet",
+      "translation": "药片；片剂",
+      "example": "This prescription mentions a tablet.",
+      "exampleTranslation": "这份处方提到药片。"
+    },
+    {
+      "id": "word-pill",
+      "english": "pill",
+      "translation": "药丸",
+      "example": "The label has the words pill and dose.",
+      "exampleTranslation": "这个标签有pill和dose这两个词。"
+    },
+    {
+      "id": "word-dose",
+      "english": "dose",
+      "translation": "剂量；一次用量",
+      "example": "The label has the words pill and dose. Could you explain the dose label, please? Please explain the dose label on this card. I'd like an explanation of this dose label, please.",
+      "exampleTranslation": "这个标签有pill和dose这两个词。 可以请你解释这个剂量标签吗？ 可以请你解释这个剂量标签吗？ 可以请你解释这个剂量标签吗？"
+    },
+    {
+      "id": "word-bandage",
+      "english": "bandage",
+      "translation": "绷带",
+      "example": "This picture shows a bandage and an ambulance.",
+      "exampleTranslation": "这张图显示绷带和救护车。"
+    },
+    {
+      "id": "word-ambulance",
+      "english": "ambulance",
+      "translation": "救护车",
+      "example": "This picture shows a bandage and an ambulance.",
+      "exampleTranslation": "这张图显示绷带和救护车。"
+    },
+    {
+      "id": "word-urgent",
+      "english": "urgent",
+      "translation": "紧急的；急迫的",
+      "example": "The card marks the request urgent and the room safe.",
+      "exampleTranslation": "卡片把这项请求标为紧急，把房间标为安全。"
+    },
+    {
+      "id": "word-safe",
+      "english": "safe",
+      "translation": "安全的",
+      "example": "The card marks the request urgent and the room safe.",
+      "exampleTranslation": "卡片把这项请求标为紧急，把房间标为安全。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please explain the dose label.",
+      "exampleTranslation": "请解释剂量标签。"
+    },
+    {
+      "id": "word-medicine",
+      "english": "medicine",
+      "translation": "药；药物",
+      "example": "This is a fictional medicine label.",
+      "exampleTranslation": "这是一张虚构药物标签。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I need help reading this prescription.",
+      "exampleTranslation": "我需要帮助阅读这份处方。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "The water is on the waiting-room table in this picture.",
+      "exampleTranslation": "这张图中的水在等候室桌上。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-pharmacy-help-first",
+      "title": "保险、药房与处方标签",
+      "wordIds": ["word-insurance", "word-pharmacy", "word-prescription", "word-tablet", "word-pill"]
+    },
+    {
+      "id": "group-pharmacy-help-second",
+      "title": "剂量栏、物品与安全词",
+      "wordIds": ["word-dose", "word-bandage", "word-ambulance", "word-urgent", "word-safe"]
+    },
+    {
+      "id": "group-pharmacy-help-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-medicine", "word-help", "word-water"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "label",
+      "title": "本次请求解释的药房资料",
+      "values": { "prescription": "虚构处方示例", "dose": "空白剂量栏" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-pharmacy-help-teach-1",
+      "kind": "teach",
+      "title": "保险、药房与处方标签",
+      "prompt": "虚构药房语言资料有A保险表，B只提tablet的处方示例，C只写pill和dose栏名的空白标签，D绷带与救护车图片，E把请求标urgent、等待区标safe的演练卡。处方与剂量栏只供读词，未填药名或用量。最后请资料员解释一个标签。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-pharmacy-help-first"
+    },
+    {
+      "id": "unit-pharmacy-help-teach-2",
+      "kind": "teach",
+      "title": "剂量栏、物品与安全词",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-pharmacy-help-second"
+    },
+    {
+      "id": "unit-pharmacy-help-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-pharmacy-help-support"
+    },
+    {
+      "id": "unit-pharmacy-help-recognize-1",
+      "kind": "recognize",
+      "title": "读保险表用途",
+      "prompt": "A表只属于虚构药房场景，列出保险资料。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-insurance", "word-pharmacy", "word-prescription", "word-tablet"],
+      "speaker": "模拟药房语言资料员 Lin",
+      "line": "This form has insurance details for the pharmacy.",
+      "lineTranslation": "这张表有供药房阅读的保险资料。",
+      "options": [
+        {
+          "id": "unit-pharmacy-help-recognize-1-yes",
+          "english": "This form has insurance details for the pharmacy.",
+          "translation": "这张表有供药房阅读的保险资料。",
+          "wordIds": ["word-insurance", "word-pharmacy"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pharmacy-help-recognize-1-other",
+          "english": "This prescription mentions a tablet.",
+          "translation": "这份处方提到药片。",
+          "wordIds": ["word-prescription", "word-tablet"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pharmacy-help-recognize-2",
+      "kind": "recognize",
+      "title": "读处方中的剂型词",
+      "prompt": "B卡是无真实药名的处方示例，只用tablet作词义材料。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-prescription", "word-tablet", "word-pill", "word-dose"],
+      "speaker": "模拟药房语言资料员 Lin",
+      "line": "This prescription mentions a tablet.",
+      "lineTranslation": "这份处方提到药片。",
+      "options": [
+        {
+          "id": "unit-pharmacy-help-recognize-2-yes",
+          "english": "This prescription mentions a tablet.",
+          "translation": "这份处方提到药片。",
+          "wordIds": ["word-prescription", "word-tablet"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pharmacy-help-recognize-2-other",
+          "english": "The label has the words pill and dose.",
+          "translation": "这个标签有pill和dose这两个词。",
+          "wordIds": ["word-pill", "word-dose"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pharmacy-help-recognize-3",
+      "kind": "recognize",
+      "title": "区分药丸与剂量栏",
+      "prompt": "C空白标签只写药丸与剂量栏名，不给用量数值。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-pill", "word-dose", "word-bandage", "word-ambulance"],
+      "speaker": "模拟药房语言资料员 Lin",
+      "line": "The label has the words pill and dose.",
+      "lineTranslation": "这个标签有pill和dose这两个词。",
+      "options": [
+        {
+          "id": "unit-pharmacy-help-recognize-3-yes",
+          "english": "The label has the words pill and dose.",
+          "translation": "这个标签有pill和dose这两个词。",
+          "wordIds": ["word-pill", "word-dose"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pharmacy-help-recognize-3-other",
+          "english": "This picture shows a bandage and an ambulance.",
+          "translation": "这张图显示绷带和救护车。",
+          "wordIds": ["word-bandage", "word-ambulance"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pharmacy-help-recognize-4",
+      "kind": "recognize",
+      "title": "认出两件图上物品",
+      "prompt": "D图仅供认词，不表示有人已使用绷带或叫到救护车。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-bandage", "word-ambulance", "word-urgent", "word-safe"],
+      "speaker": "模拟药房语言资料员 Lin",
+      "line": "This picture shows a bandage and an ambulance.",
+      "lineTranslation": "这张图显示绷带和救护车。",
+      "options": [
+        {
+          "id": "unit-pharmacy-help-recognize-4-yes",
+          "english": "This picture shows a bandage and an ambulance.",
+          "translation": "这张图显示绷带和救护车。",
+          "wordIds": ["word-bandage", "word-ambulance"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pharmacy-help-recognize-4-other",
+          "english": "The card marks the request urgent and the room safe.",
+          "translation": "卡片把这项请求标为紧急，把房间标为安全。",
+          "wordIds": ["word-urgent", "word-safe"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pharmacy-help-recognize-5",
+      "kind": "recognize",
+      "title": "读给定紧急与安全标签",
+      "prompt": "E演练卡的两个标记分别用于请求与等待区，不由本课判断真实情况。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-urgent", "word-safe", "word-insurance", "word-pharmacy"],
+      "speaker": "模拟药房语言资料员 Lin",
+      "line": "The card marks the request urgent and the room safe.",
+      "lineTranslation": "卡片把这项请求标为紧急，把房间标为安全。",
+      "options": [
+        {
+          "id": "unit-pharmacy-help-recognize-5-yes",
+          "english": "The card marks the request urgent and the room safe.",
+          "translation": "卡片把这项请求标为紧急，把房间标为安全。",
+          "wordIds": ["word-urgent", "word-safe"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-pharmacy-help-recognize-5-other",
+          "english": "This form has insurance details for the pharmacy.",
+          "translation": "这张表有供药房阅读的保险资料。",
+          "wordIds": ["word-insurance", "word-pharmacy"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-pharmacy-help-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这份处方提到药片。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-prescription", "word-tablet"],
+      "tokens": ["This", "prescription", "mentions", "a", "tablet."],
+      "options": [
+        {
+          "id": "unit-pharmacy-help-order-answer",
+          "english": "This prescription mentions a tablet.",
+          "translation": "这份处方提到药片。",
+          "wordIds": ["word-prescription", "word-tablet"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["This prescription mentions a tablet."]
+        }
+      ]
+    },
+    {
+      "id": "unit-pharmacy-help-choice",
+      "kind": "choice",
+      "title": "本次请求解释的药房资料",
+      "prompt": "模拟资料员可解释处方示例或空白剂量栏的词义。选一个解释请求，不能据此选择药物或个人用量。",
+      "requiresWordIds": ["word-prescription", "word-please", "word-dose"],
+      "options": [
+        {
+          "id": "unit-pharmacy-help-choose-prescription",
+          "english": "Could you explain this prescription, please?",
+          "translation": "可以请你解释这份处方吗？",
+          "wordIds": ["word-prescription", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了虚构处方示例。接下来用这一项做完整表达。",
+          "effects": { "label": "prescription" }
+        },
+        {
+          "id": "unit-pharmacy-help-choose-dose",
+          "english": "Could you explain the dose label, please?",
+          "translation": "可以请你解释这个剂量标签吗？",
+          "wordIds": ["word-dose", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了空白剂量栏。接下来用这一项做完整表达。",
+          "effects": { "label": "dose" }
+        }
+      ]
+    },
+    {
+      "id": "unit-pharmacy-help-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "请资料员解释刚选的处方示例或空白剂量栏。",
+      "requiresWordIds": ["word-prescription", "word-please", "word-dose"],
+      "speaker": "模拟药房语言资料员 Lin",
+      "line": "Which part of this sample label would you like explained?",
+      "lineTranslation": "你想请我解释这份示例标签的哪一部分？",
+      "cases": [
+        {
+          "when": { "label": "prescription" },
+          "prompt": "请资料员解释刚选的处方示例或空白剂量栏。",
+          "options": [
+            {
+              "id": "unit-pharmacy-help-express-prescription",
+              "english": "Could you explain this prescription, please?",
+              "translation": "可以请你解释这份处方吗？",
+              "wordIds": ["word-prescription", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求解释虚构处方示例。",
+              "accepted": [
+                "Could you explain this prescription, please?",
+                "Please explain this sample prescription.",
+                "I'd like an explanation of this prescription, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "label": "dose" },
+          "prompt": "请资料员解释刚选的处方示例或空白剂量栏。",
+          "options": [
+            {
+              "id": "unit-pharmacy-help-express-dose",
+              "english": "Could you explain the dose label, please?",
+              "translation": "可以请你解释这个剂量标签吗？",
+              "wordIds": ["word-dose", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求解释空白剂量栏的词义，没有得到或选择个人用量。",
+              "accepted": [
+                "Could you explain the dose label, please?",
+                "Please explain the dose label on this card.",
+                "I'd like an explanation of this dose label, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which part of this sample label would you like explained?",
+        "replyTranslation": "你想请我解释这份示例标签的哪一部分？"
+      }
+    },
+    {
+      "id": "unit-pharmacy-help-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "label": "prescription" },
+          "prompt": "你请求解释虚构处方示例， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-pharmacy-help-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-pharmacy-help-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "label": "dose" },
+          "prompt": "你请求解释空白剂量栏的词义，没有得到或选择个人用量。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-pharmacy-help-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-pharmacy-help-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构保险表、药房图和标签认识保险、药房、处方、药片、药丸、剂量、绷带、救护车、紧急和安全。标签不含真实药名或个人剂量，最后只请求解释处方或剂量栏。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 94,
+    "theme": "health"
+  }
+}

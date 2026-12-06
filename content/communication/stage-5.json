@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 5,
+  "tracks": [
+    {
+      "id": "communication-services",
+      "title": "预约社区照护咨询",
+      "context": "你想为父亲咨询居家帮助服务，需要确认服务范围、预约时间和评估材料。",
+      "groupTitle": "社区服务与家庭照护",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-services-day",
+      "turns": [
+        {
+          "id": "communication-services-turn-1",
+          "goal": "询问是否提供居家帮助",
+          "prompt": {
+            "speaker": "服务人员",
+            "english": "Community care service. How can we help your family?",
+            "translation": "社区照护服务。我们可以怎样帮助你的家庭？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could we book a visit for Monday morning?",
+              "translation": "可以预约周一上午来访吗？",
+              "feedback": "这句是在请求预约周一上午咨询；本轮需要询问是否提供居家帮助。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can visit on Monday morning. We can arrange a visit next. First, we offer support with daily tasks at home.",
+                "translation": "可以，我们能周一上午来访。 接下来可以安排访问。首先，我们提供居家日常事务支持。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Do you offer help at home for older people?",
+              "translation": "你们为老年人提供居家帮助吗？",
+              "feedback": "这句符合本轮目标：询问是否提供居家帮助。",
+              "response": {
+                "english": "Yes, we can discuss support with daily tasks at home.",
+                "translation": "提供，我们可以讨论居家日常事务支持。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What information should we prepare for the assessment?",
+              "translation": "评估需要准备什么信息？",
+              "feedback": "这句是在询问评估需要哪些信息；本轮需要询问是否提供居家帮助。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please prepare a list of the daily tasks he needs help with. We can arrange a visit next. First, we offer support with daily tasks at home.",
+                "translation": "请列出他需要帮助的日常事务。 接下来可以安排访问。首先，我们提供居家日常事务支持。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-services-turn-2",
+          "goal": "请求预约周一上午咨询",
+          "prompt": {
+            "speaker": "服务人员",
+            "english": "We offer help with daily tasks. When could we talk to you and your father?",
+            "translation": "我们提供日常事务帮助。什么时候方便与你和父亲沟通？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Do you offer help at home for older people?",
+              "translation": "你们为老年人提供居家帮助吗？",
+              "feedback": "这句是在询问是否提供居家帮助；本轮需要请求预约周一上午咨询。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can discuss support with daily tasks at home. The support service is clear. Please confirm Monday morning for the visit.",
+                "translation": "提供，我们可以讨论居家日常事务支持。 支持服务已明确。请确认周一上午来访。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "What information should we prepare for the assessment?",
+              "translation": "评估需要准备什么信息？",
+              "feedback": "这句是在询问评估需要哪些信息；本轮需要请求预约周一上午咨询。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please prepare a list of the daily tasks he needs help with. The support service is clear. Please confirm Monday morning for the visit.",
+                "translation": "请列出他需要帮助的日常事务。 支持服务已明确。请确认周一上午来访。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could we book a visit for Monday morning?",
+              "translation": "可以预约周一上午来访吗？",
+              "feedback": "这句符合本轮目标：请求预约周一上午咨询。",
+              "response": {
+                "english": "Yes, we can visit on Monday morning.",
+                "translation": "可以，我们能周一上午来访。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-services-turn-3",
+          "goal": "询问评估需要哪些信息",
+          "prompt": {
+            "speaker": "服务人员",
+            "english": "The visit is booked for Monday morning. We will discuss your father’s needs.",
+            "translation": "已预约周一上午来访。我们会讨论你父亲的需要。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What information should we prepare for the assessment?",
+              "translation": "评估需要准备什么信息？",
+              "feedback": "这句符合本轮目标：询问评估需要哪些信息。",
+              "response": {
+                "english": "Please prepare a list of the daily tasks he needs help with.",
+                "translation": "请列出他需要帮助的日常事务。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Do you offer help at home for older people?",
+              "translation": "你们为老年人提供居家帮助吗？",
+              "feedback": "这句是在询问是否提供居家帮助；本轮需要询问评估需要哪些信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can discuss support with daily tasks at home. The service and Monday visit are confirmed. Prepare a list of tasks he needs help with.",
+                "translation": "提供，我们可以讨论居家日常事务支持。 服务和周一来访已确认。请准备需要帮助的事务清单。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could we book a visit for Monday morning?",
+              "translation": "可以预约周一上午来访吗？",
+              "feedback": "这句是在请求预约周一上午咨询；本轮需要询问评估需要哪些信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can visit on Monday morning. The service and Monday visit are confirmed. Prepare a list of tasks he needs help with.",
+                "translation": "可以，我们能周一上午来访。 服务和周一来访已确认。请准备需要帮助的事务清单。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-social",
+      "title": "礼貌调整见面时间",
+      "context": "朋友约你周六见面，但你周六有事；你希望改到周日上午并确认地点。",
+      "groupTitle": "人际关系与礼貌表达",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-social-day",
+      "turns": [
+        {
+          "id": "communication-social-turn-1",
+          "goal": "礼貌说明周六无法赴约",
+          "prompt": {
+            "speaker": "朋友",
+            "english": "Shall we meet on Saturday afternoon?",
+            "translation": "我们周六下午见面好吗？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Would Sunday morning work for you?",
+              "translation": "周日上午你方便吗？",
+              "feedback": "这句是在提议周日上午见面；本轮需要礼貌说明周六无法赴约。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, Sunday morning works for me. We can choose a time and place later. First, I understand Saturday does not work for you.",
+                "translation": "方便，周日上午我可以。 稍后可以选时间和地点。先确认周六对你不方便。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So we will meet at the park entrance at ten?",
+              "translation": "所以我们十点在公园入口见吗？",
+              "feedback": "这句是在确认在公园入口见面；本轮需要礼貌说明周六无法赴约。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Exactly. See you at the park entrance at ten. We can choose a time and place later. First, I understand Saturday does not work for you.",
+                "translation": "对。十点在公园入口见。 稍后可以选时间和地点。先确认周六对你不方便。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I am sorry, but I cannot make it on Saturday.",
+              "translation": "抱歉，我周六没办法来。",
+              "feedback": "这句符合本轮目标：礼貌说明周六无法赴约。",
+              "response": {
+                "english": "No problem. We can choose another day.",
+                "translation": "没关系。我们可以选另一天。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-social-turn-2",
+          "goal": "提议周日上午见面",
+          "prompt": {
+            "speaker": "朋友",
+            "english": "Saturday does not work. What time would suit you instead?",
+            "translation": "周六不方便。那么什么时间适合你？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Would Sunday morning work for you?",
+              "translation": "周日上午你方便吗？",
+              "feedback": "这句符合本轮目标：提议周日上午见面。",
+              "response": {
+                "english": "Yes, Sunday morning works for me.",
+                "translation": "方便，周日上午我可以。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I am sorry, but I cannot make it on Saturday.",
+              "translation": "抱歉，我周六没办法来。",
+              "feedback": "这句是在礼貌说明周六无法赴约；本轮需要提议周日上午见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No problem. We can choose another day. I understand Saturday is difficult. Please suggest another time, such as Sunday morning.",
+                "translation": "没关系。我们可以选另一天。 我明白周六有困难。请提议另一个时间，比如周日上午。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So we will meet at the park entrance at ten?",
+              "translation": "所以我们十点在公园入口见吗？",
+              "feedback": "这句是在确认在公园入口见面；本轮需要提议周日上午见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Exactly. See you at the park entrance at ten. I understand Saturday is difficult. Please suggest another time, such as Sunday morning.",
+                "translation": "对。十点在公园入口见。 我明白周六有困难。请提议另一个时间，比如周日上午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-social-turn-3",
+          "goal": "确认在公园入口见面",
+          "prompt": {
+            "speaker": "朋友",
+            "english": "Sunday morning is good. Let us meet at the park entrance at ten.",
+            "translation": "周日上午很好。我们十点在公园入口见。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I am sorry, but I cannot make it on Saturday.",
+              "translation": "抱歉，我周六没办法来。",
+              "feedback": "这句是在礼貌说明周六无法赴约；本轮需要确认在公园入口见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No problem. We can choose another day. We have agreed on Sunday. The meeting point is the park entrance at ten.",
+                "translation": "没关系。我们可以选另一天。 我们已约好周日。见面地点是公园入口，时间是十点。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So we will meet at the park entrance at ten?",
+              "translation": "所以我们十点在公园入口见吗？",
+              "feedback": "这句符合本轮目标：确认在公园入口见面。",
+              "response": {
+                "english": "Exactly. See you at the park entrance at ten.",
+                "translation": "对。十点在公园入口见。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Would Sunday morning work for you?",
+              "translation": "周日上午你方便吗？",
+              "feedback": "这句是在提议周日上午见面；本轮需要确认在公园入口见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, Sunday morning works for me. We have agreed on Sunday. The meeting point is the park entrance at ten.",
+                "translation": "方便，周日上午我可以。 我们已约好周日。见面地点是公园入口，时间是十点。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-leisure",
+      "title": "预订音乐会门票",
+      "context": "你想买周五晚音乐会的两张票，需要确认余票、座位和取票方式。",
+      "groupTitle": "书影音与音乐活动",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-leisure-day",
+      "turns": [
+        {
+          "id": "communication-leisure-turn-1",
+          "goal": "询问周五晚是否还有两张票",
+          "prompt": {
+            "speaker": "售票员",
+            "english": "Box office. Which performance are you interested in?",
+            "translation": "售票处。你对哪场演出感兴趣？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Are there two tickets left for Friday evening?",
+              "translation": "周五晚上还剩两张票吗？",
+              "feedback": "这句符合本轮目标：询问周五晚是否还有两张票。",
+              "response": {
+                "english": "Yes, we have two tickets for Friday evening.",
+                "translation": "有，我们有周五晚的两张票。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Are the two seats next to each other?",
+              "translation": "这两个座位相邻吗？",
+              "feedback": "这句是在询问两张票是否相邻；本轮需要询问周五晚是否还有两张票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the two balcony seats are next to each other. We can check seats and collection next. First, two tickets are available for Friday evening.",
+                "translation": "相邻，两个楼座座位是挨着的。 接下来确认座位和取票。先说明，周五晚有两张票。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Can I collect the tickets at the box office?",
+              "translation": "可以在售票处取票吗？",
+              "feedback": "这句是在询问是否可以现场取票；本轮需要询问周五晚是否还有两张票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, bring your booking reference to the box office. We can check seats and collection next. First, two tickets are available for Friday evening.",
+                "translation": "可以，带上预订编号到售票处。 接下来确认座位和取票。先说明，周五晚有两张票。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-leisure-turn-2",
+          "goal": "询问两张票是否相邻",
+          "prompt": {
+            "speaker": "售票员",
+            "english": "Two tickets are available. They are in the balcony.",
+            "translation": "还有两张票。在楼座。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Are there two tickets left for Friday evening?",
+              "translation": "周五晚上还剩两张票吗？",
+              "feedback": "这句是在询问周五晚是否还有两张票；本轮需要询问两张票是否相邻。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we have two tickets for Friday evening. The Friday tickets are available. About the seats, the two balcony seats are together.",
+                "translation": "有，我们有周五晚的两张票。 周五的票有余票。关于座位，两个楼座座位挨着。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Are the two seats next to each other?",
+              "translation": "这两个座位相邻吗？",
+              "feedback": "这句符合本轮目标：询问两张票是否相邻。",
+              "response": {
+                "english": "Yes, the two balcony seats are next to each other.",
+                "translation": "相邻，两个楼座座位是挨着的。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Can I collect the tickets at the box office?",
+              "translation": "可以在售票处取票吗？",
+              "feedback": "这句是在询问是否可以现场取票；本轮需要询问两张票是否相邻。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, bring your booking reference to the box office. The Friday tickets are available. About the seats, the two balcony seats are together.",
+                "translation": "可以，带上预订编号到售票处。 周五的票有余票。关于座位，两个楼座座位挨着。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-leisure-turn-3",
+          "goal": "询问是否可以现场取票",
+          "prompt": {
+            "speaker": "售票员",
+            "english": "The seats are together. You can collect your tickets before the concert.",
+            "translation": "座位相邻。你可以在音乐会之前取票。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Are there two tickets left for Friday evening?",
+              "translation": "周五晚上还剩两张票吗？",
+              "feedback": "这句是在询问周五晚是否还有两张票；本轮需要询问是否可以现场取票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we have two tickets for Friday evening. The tickets and seats are confirmed. Collect them at the box office with your booking reference.",
+                "translation": "有，我们有周五晚的两张票。 门票和座位已确认。带预订编号到售票处取票。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Are the two seats next to each other?",
+              "translation": "这两个座位相邻吗？",
+              "feedback": "这句是在询问两张票是否相邻；本轮需要询问是否可以现场取票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the two balcony seats are next to each other. The tickets and seats are confirmed. Collect them at the box office with your booking reference.",
+                "translation": "相邻，两个楼座座位是挨着的。 门票和座位已确认。带预订编号到售票处取票。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Can I collect the tickets at the box office?",
+              "translation": "可以在售票处取票吗？",
+              "feedback": "这句符合本轮目标：询问是否可以现场取票。",
+              "response": {
+                "english": "Yes, bring your booking reference to the box office.",
+                "translation": "可以，带上预订编号到售票处。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-communication",
+      "title": "澄清讨论中的时间和分工",
+      "context": "你正在与同事讨论报告，需要礼貌请对方重复、确认周五截止并约定自己的下一步。",
+      "groupTitle": "清楚沟通与表达意见",
+      "stageNumber": 5,
+      "sourceUnitId": "unit-scenario-communication-day",
+      "turns": [
+        {
+          "id": "communication-communication-turn-1",
+          "goal": "礼貌请求重复刚才的信息",
+          "prompt": {
+            "speaker": "同事",
+            "english": "I have just explained the report deadline. Did you catch that?",
+            "translation": "我刚说明了报告截止时间。听清了吗？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "So the report is due on Friday afternoon, correct?",
+              "translation": "所以报告要在周五下午交，对吗？",
+              "feedback": "这句是在复述并确认周五下午截止；本轮需要礼貌请求重复刚才的信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Correct, Friday afternoon is the deadline. We can discuss the plan next. First, let me repeat: the deadline is Friday afternoon.",
+                "translation": "对，截止时间是周五下午。 接下来可以讨论计划。先重复一下：截止时间是周五下午。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Could you repeat the deadline, please?",
+              "translation": "可以请你重复一下截止时间吗？",
+              "feedback": "这句符合本轮目标：礼貌请求重复刚才的信息。",
+              "response": {
+                "english": "Of course. The deadline is Friday afternoon.",
+                "translation": "当然。截止时间是周五下午。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will send you an outline tomorrow for feedback.",
+              "translation": "我明天会先发提纲给你，请你反馈。",
+              "feedback": "这句是在说明会先发提纲请对方确认；本轮需要礼貌请求重复刚才的信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Great. I will review your outline tomorrow. We can discuss the plan next. First, let me repeat: the deadline is Friday afternoon.",
+                "translation": "很好。我明天会看你的提纲。 接下来可以讨论计划。先重复一下：截止时间是周五下午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-communication-turn-2",
+          "goal": "复述并确认周五下午截止",
+          "prompt": {
+            "speaker": "同事",
+            "english": "The report is due on Friday afternoon.",
+            "translation": "报告要在周五下午交。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you repeat the deadline, please?",
+              "translation": "可以请你重复一下截止时间吗？",
+              "feedback": "这句是在礼貌请求重复刚才的信息；本轮需要复述并确认周五下午截止。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. The deadline is Friday afternoon. I can repeat it again: Friday afternoon. Please confirm that is the deadline you understood.",
+                "translation": "当然。截止时间是周五下午。 我可以再重复一次：周五下午。请确认你理解的是这个截止时间。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I will send you an outline tomorrow for feedback.",
+              "translation": "我明天会先发提纲给你，请你反馈。",
+              "feedback": "这句是在说明会先发提纲请对方确认；本轮需要复述并确认周五下午截止。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Great. I will review your outline tomorrow. I can repeat it again: Friday afternoon. Please confirm that is the deadline you understood.",
+                "translation": "很好。我明天会看你的提纲。 我可以再重复一次：周五下午。请确认你理解的是这个截止时间。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So the report is due on Friday afternoon, correct?",
+              "translation": "所以报告要在周五下午交，对吗？",
+              "feedback": "这句符合本轮目标：复述并确认周五下午截止。",
+              "response": {
+                "english": "Correct, Friday afternoon is the deadline.",
+                "translation": "对，截止时间是周五下午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-communication-turn-3",
+          "goal": "说明会先发提纲请对方确认",
+          "prompt": {
+            "speaker": "同事",
+            "english": "Yes, Friday afternoon. What will you send me first?",
+            "translation": "对，周五下午。你会先发什么给我？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I will send you an outline tomorrow for feedback.",
+              "translation": "我明天会先发提纲给你，请你反馈。",
+              "feedback": "这句符合本轮目标：说明会先发提纲请对方确认。",
+              "response": {
+                "english": "Great. I will review your outline tomorrow.",
+                "translation": "很好。我明天会看你的提纲。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Could you repeat the deadline, please?",
+              "translation": "可以请你重复一下截止时间吗？",
+              "feedback": "这句是在礼貌请求重复刚才的信息；本轮需要说明会先发提纲请对方确认。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. The deadline is Friday afternoon. The deadline is clear. For the next step, please send an outline tomorrow for feedback.",
+                "translation": "当然。截止时间是周五下午。 截止时间已明确。下一步请明天发提纲，以便反馈。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So the report is due on Friday afternoon, correct?",
+              "translation": "所以报告要在周五下午交，对吗？",
+              "feedback": "这句是在复述并确认周五下午截止；本轮需要说明会先发提纲请对方确认。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Correct, Friday afternoon is the deadline. The deadline is clear. For the next step, please send an outline tomorrow for feedback.",
+                "translation": "对，截止时间是周五下午。 截止时间已明确。下一步请明天发提纲，以便反馈。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

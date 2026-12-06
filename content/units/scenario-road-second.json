@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-road-second",
+  "type": "teaching",
+  "title": "读导航与道路求助资料",
+  "description": "读导航与道路求助资料，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-spare",
+      "english": "spare",
+      "translation": "备用的；多余的",
+      "example": "There is a spare wheel in the car.",
+      "exampleTranslation": "车里有一个备用车轮。"
+    },
+    {
+      "id": "word-ignition",
+      "english": "ignition",
+      "translation": "点火装置；点火",
+      "example": "The key is in the ignition.",
+      "exampleTranslation": "钥匙插在点火装置里。"
+    },
+    {
+      "id": "word-navigation",
+      "english": "navigation",
+      "translation": "导航；航行",
+      "example": "The navigation system shows a different route.",
+      "exampleTranslation": "导航系统显示了一条不同的路线。"
+    },
+    {
+      "id": "word-satnav",
+      "english": "satnav",
+      "translation": "卫星导航设备",
+      "example": "The satnav tells us where to turn. I will check the satnav. I am going to check the satnav. I plan to check the satnav.",
+      "exampleTranslation": "卫星导航设备告诉我们在哪里转弯。 我会检查卫星导航设备。 我打算检查卫星导航设备。 我计划检查卫星导航设备。"
+    },
+    {
+      "id": "word-breakdown",
+      "english": "breakdown",
+      "translation": "故障；抛锚",
+      "example": "We called for help after the breakdown.",
+      "exampleTranslation": "车抛锚后我们打电话求助。"
+    },
+    {
+      "id": "word-roadside",
+      "english": "roadside",
+      "translation": "路边",
+      "example": "The driver is waiting at the roadside. I will ask for roadside help. I am going to ask for roadside help. I plan to ask for roadside help.",
+      "exampleTranslation": "司机正在路边等候。 我会请求道路救援。 我打算请求道路救援。 我计划请求道路救援。"
+    },
+    {
+      "id": "word-collision",
+      "english": "collision",
+      "translation": "碰撞",
+      "example": "The report describes a collision at the junction.",
+      "exampleTranslation": "报告描述了路口的一次碰撞。"
+    },
+    {
+      "id": "word-skid",
+      "english": "skid",
+      "translation": "打滑；滑行",
+      "example": "The car began to skid on the ice.",
+      "exampleTranslation": "汽车开始在冰面上打滑。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-road-second-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-spare",
+        "word-ignition",
+        "word-navigation",
+        "word-satnav",
+        "word-breakdown",
+        "word-roadside",
+        "word-collision",
+        "word-skid"
+      ]
+    },
+    {
+      "id": "group-scenario-road-second-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会请求道路救援。", "b": "我会检查卫星导航设备。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-road-second-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-road-second-1"
+    },
+    {
+      "id": "unit-scenario-road-second-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-road-second-expressions"
+    },
+    {
+      "id": "unit-scenario-road-second-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 spare 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is a spare wheel in the car.",
+      "lineTranslation": "车里有一个备用车轮。",
+      "requiresWordIds": ["word-spare", "word-ignition"],
+      "options": [
+        {
+          "id": "unit-scenario-road-second-recognize-1-target",
+          "english": "spare",
+          "translation": "备用的；多余的",
+          "wordIds": ["word-spare"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-second-recognize-1-other",
+          "english": "ignition",
+          "translation": "点火装置；点火",
+          "wordIds": ["word-ignition"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-second-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 navigation 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The navigation system shows a different route.",
+      "lineTranslation": "导航系统显示了一条不同的路线。",
+      "requiresWordIds": ["word-navigation", "word-satnav"],
+      "options": [
+        {
+          "id": "unit-scenario-road-second-recognize-2-target",
+          "english": "navigation",
+          "translation": "导航；航行",
+          "wordIds": ["word-navigation"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-second-recognize-2-other",
+          "english": "satnav",
+          "translation": "卫星导航设备",
+          "wordIds": ["word-satnav"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-second-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 breakdown 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "We called for help after the breakdown.",
+      "lineTranslation": "车抛锚后我们打电话求助。",
+      "requiresWordIds": ["word-breakdown", "word-roadside"],
+      "options": [
+        {
+          "id": "unit-scenario-road-second-recognize-3-target",
+          "english": "breakdown",
+          "translation": "故障；抛锚",
+          "wordIds": ["word-breakdown"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-second-recognize-3-other",
+          "english": "roadside",
+          "translation": "路边",
+          "wordIds": ["word-roadside"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-second-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 collision 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The report describes a collision at the junction.",
+      "lineTranslation": "报告描述了路口的一次碰撞。",
+      "requiresWordIds": ["word-collision", "word-skid"],
+      "options": [
+        {
+          "id": "unit-scenario-road-second-recognize-4-target",
+          "english": "collision",
+          "translation": "碰撞",
+          "wordIds": ["word-collision"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-second-recognize-4-other",
+          "english": "skid",
+          "translation": "打滑；滑行",
+          "wordIds": ["word-skid"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-second-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会请求道路救援。",
+      "requiresWordIds": ["word-roadside", "word-i"],
+      "tokens": ["I", "will", "ask", "for", "roadside", "help."],
+      "options": [
+        {
+          "id": "unit-scenario-road-second-order-plan",
+          "english": "I will ask for roadside help.",
+          "translation": "我会请求道路救援。",
+          "wordIds": ["word-roadside", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for roadside help.",
+            "I am going to ask for roadside help.",
+            "I plan to ask for roadside help."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-second-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-roadside",
+        "word-satnav",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-road-second-choose-choice1-a",
+          "english": "I will ask for roadside help.",
+          "translation": "我会请求道路救援。",
+          "wordIds": ["word-roadside", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for roadside help.",
+            "I am going to ask for roadside help.",
+            "I plan to ask for roadside help."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-road-second-choose-choice1-b",
+          "english": "I will check the satnav.",
+          "translation": "我会检查卫星导航设备。",
+          "wordIds": ["word-satnav", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the satnav.",
+            "I am going to check the satnav.",
+            "I plan to check the satnav."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-second-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-roadside",
+        "word-satnav",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-road-second-express-choice1-a",
+              "english": "I will ask for roadside help.",
+              "translation": "我会请求道路救援。",
+              "wordIds": ["word-roadside", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask for roadside help.",
+                "I am going to ask for roadside help.",
+                "I plan to ask for roadside help."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-road-second-express-choice1-b",
+              "english": "I will check the satnav.",
+              "translation": "我会检查卫星导航设备。",
+              "wordIds": ["word-satnav", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the satnav.",
+                "I am going to check the satnav.",
+                "I plan to check the satnav."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-road-second-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-road-second-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 281,
+    "theme": "travel",
+    "summary": "2500词进阶场景 · 车辆与道路求助",
+    "minutes": 10
+  }
+}

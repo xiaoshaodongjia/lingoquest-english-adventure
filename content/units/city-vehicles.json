@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-city-vehicles",
+  "type": "teaching",
+  "title": "认交通工具，再请求一张乘车票",
+  "description": "用虚构交通图片辨认地铁、电车、渡轮、船、自行车、滑板车和汽车，再选择地铁或渡轮并请求模拟票卡。",
+  "contextDefaults": {
+    "vehicle": null
+  },
+  "words": [
+    {
+      "id": "word-subway",
+      "english": "subway",
+      "translation": "地铁",
+      "example": "The subway and tram stop here. A subway ticket, please. Can I have a ticket for the subway, please? Could I have a ticket for the subway, please? I'd like a ticket for the subway, please. May I have a ticket for the subway, please?",
+      "exampleTranslation": "地铁和有轨电车在这里停靠。 请给我一张地铁票。 可以请你给我一张地铁票吗？ 可以请你给我一张地铁票吗？ 可以请你给我一张地铁票吗？ 可以请你给我一张地铁票吗？"
+    },
+    {
+      "id": "word-tram",
+      "english": "tram",
+      "translation": "有轨电车",
+      "example": "The subway and tram stop here.",
+      "exampleTranslation": "地铁和有轨电车在这里停靠。"
+    },
+    {
+      "id": "word-ferry",
+      "english": "ferry",
+      "translation": "渡轮",
+      "example": "The ferry is a boat for passengers. A ferry ticket, please. Can I have a ticket for the ferry, please? Could I have a ticket for the ferry, please? I'd like a ticket for the ferry, please. May I have a ticket for the ferry, please?",
+      "exampleTranslation": "渡轮是一种载客的船。 请给我一张渡轮票。 可以请你给我一张渡轮票吗？ 可以请你给我一张渡轮票吗？ 可以请你给我一张渡轮票吗？ 可以请你给我一张渡轮票吗？"
+    },
+    {
+      "id": "word-boat",
+      "english": "boat",
+      "translation": "船；小船",
+      "example": "The ferry is a boat for passengers.",
+      "exampleTranslation": "渡轮是一种载客的船。"
+    },
+    {
+      "id": "word-ship",
+      "english": "ship",
+      "translation": "大船；轮船",
+      "example": "This ship is large, and this small car is on the road.",
+      "exampleTranslation": "这艘轮船很大，这辆小汽车在道路上。"
+    },
+    {
+      "id": "word-bicycle",
+      "english": "bicycle",
+      "translation": "自行车",
+      "example": "A bike is a bicycle.",
+      "exampleTranslation": "bike 指自行车。"
+    },
+    {
+      "id": "word-bike",
+      "english": "bike",
+      "translation": "自行车（常用简称）",
+      "example": "A bike is a bicycle.",
+      "exampleTranslation": "bike 指自行车。"
+    },
+    {
+      "id": "word-scooter",
+      "english": "scooter",
+      "translation": "滑板车",
+      "example": "The scooter is a small vehicle.",
+      "exampleTranslation": "这辆滑板车是一种小型交通工具。"
+    },
+    {
+      "id": "word-vehicle",
+      "english": "vehicle",
+      "translation": "车辆；交通工具",
+      "example": "The scooter is a small vehicle.",
+      "exampleTranslation": "这辆滑板车是一种小型交通工具。"
+    },
+    {
+      "id": "word-car",
+      "english": "car",
+      "translation": "汽车",
+      "example": "This ship is large, and this small car is on the road.",
+      "exampleTranslation": "这艘轮船很大，这辆小汽车在道路上。"
+    },
+    {
+      "id": "word-stop",
+      "english": "stop",
+      "translation": "站点；停下",
+      "example": "The subway and tram stop here.",
+      "exampleTranslation": "地铁和有轨电车在这里停靠。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "The subway and tram stop here.",
+      "exampleTranslation": "地铁和有轨电车在这里停靠。"
+    },
+    {
+      "id": "word-passenger",
+      "english": "passenger",
+      "translation": "乘客",
+      "example": "The ferry is a boat for passengers.",
+      "exampleTranslation": "渡轮是一种载客的船。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "This ship is large, and this small car is on the road.",
+      "exampleTranslation": "这艘轮船很大，这辆小汽车在道路上。"
+    },
+    {
+      "id": "word-large",
+      "english": "large",
+      "translation": "大的；大码的",
+      "example": "This ship is large, and this small car is on the road.",
+      "exampleTranslation": "这艘轮船很大，这辆小汽车在道路上。"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "This ship is large, and this small car is on the road. The scooter is a small vehicle.",
+      "exampleTranslation": "这艘轮船很大，这辆小汽车在道路上。 这辆滑板车是一种小型交通工具。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "A subway ticket, please. A ferry ticket, please. Can I have a ticket for the subway, please? Can I have a ticket for the ferry, please?",
+      "exampleTranslation": "请给我一张地铁票。 请给我一张渡轮票。 可以请你给我一张地铁票吗？ 可以请你给我一张渡轮票吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A subway ticket, please. A ferry ticket, please. Can I have a ticket for the subway, please? Can I have a ticket for the ferry, please?",
+      "exampleTranslation": "请给我一张地铁票。 请给我一张渡轮票。 可以请你给我一张地铁票吗？ 可以请你给我一张渡轮票吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can I have a ticket for the subway, please? Can I have a ticket for the ferry, please?",
+      "exampleTranslation": "可以请你给我一张地铁票吗？ 可以请你给我一张渡轮票吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have a ticket for the subway, please? Can I have a ticket for the ferry, please?",
+      "exampleTranslation": "可以请你给我一张地铁票吗？ 可以请你给我一张渡轮票吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-city-vehicles-1",
+      "title": "轨道和水上交通",
+      "wordIds": [
+        "word-subway",
+        "word-tram",
+        "word-ferry",
+        "word-boat",
+        "word-ship",
+        "word-bicycle",
+        "word-bike"
+      ]
+    },
+    {
+      "id": "group-city-vehicles-2",
+      "title": "自行车、滑板车与汽车",
+      "wordIds": [
+        "word-scooter",
+        "word-vehicle",
+        "word-car",
+        "word-stop",
+        "word-here",
+        "word-passenger",
+        "word-road"
+      ]
+    },
+    {
+      "id": "group-city-vehicles-3",
+      "title": "请求所选交通票卡",
+      "wordIds": ["word-large", "word-small", "word-ticket", "word-please", "word-can", "word-have"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "vehicle",
+      "title": "本次请求的模拟乘车票",
+      "values": {
+        "subway": "地铁票卡",
+        "ferry": "渡轮票卡"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-city-vehicles-teach-1",
+      "kind": "teach",
+      "title": "轨道和水上交通",
+      "prompt": "这些都是给定的虚构图片与票卡。先看双语例句；passengers 是 passenger 的复数。",
+      "requiresWordIds": [],
+      "groupId": "group-city-vehicles-1"
+    },
+    {
+      "id": "unit-city-vehicles-teach-2",
+      "kind": "teach",
+      "title": "自行车、滑板车与汽车",
+      "prompt": "bicycle / bike 表示自行车；本课 scooter 取脚踏滑板车义项。large/small 只描述给定图片。",
+      "requiresWordIds": [],
+      "groupId": "group-city-vehicles-2"
+    },
+    {
+      "id": "unit-city-vehicles-teach-3",
+      "kind": "teach",
+      "title": "请求所选交通票卡",
+      "prompt": "先读两种完整票卡请求；模拟给卡回复后才算收到。",
+      "requiresWordIds": [],
+      "groupId": "group-city-vehicles-3"
+    },
+    {
+      "id": "unit-city-vehicles-rail",
+      "kind": "recognize",
+      "title": "读轨道交通的站点标签",
+      "prompt": "站点A同时标着 Subway 和 Tram。选这两个标签对应的交通工具。",
+      "requiresWordIds": ["word-subway", "word-tram", "word-stop", "word-here", "word-ferry"],
+      "speaker": "模拟资料卡",
+      "line": "The subway and tram stop here.",
+      "lineTranslation": "地铁和有轨电车在这里停靠。",
+      "options": [
+        {
+          "id": "city-vehicles-rail-match",
+          "english": "The subway and tram stop here.",
+          "translation": "地铁和有轨电车在这里停靠。",
+          "wordIds": ["word-subway", "word-tram", "word-stop", "word-here"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：地铁和有轨电车在这里停靠。"
+        },
+        {
+          "id": "city-vehicles-rail-other",
+          "english": "The ferry stops here.",
+          "translation": "渡轮在这里停靠。",
+          "wordIds": ["word-ferry", "word-stop", "word-here"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“地铁和有轨电车在这里停靠。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-ferry",
+      "kind": "recognize",
+      "title": "辨认载客渡轮",
+      "prompt": "图片B给定这是载客渡轮；boat 是船，ferry 强调渡运服务。",
+      "requiresWordIds": [
+        "word-ferry",
+        "word-boat",
+        "word-passenger",
+        "word-tram",
+        "word-road",
+        "word-vehicle"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The ferry is a boat for passengers.",
+      "lineTranslation": "渡轮是一种载客的船。",
+      "options": [
+        {
+          "id": "city-vehicles-ferry-match",
+          "english": "The ferry is a boat for passengers.",
+          "translation": "渡轮是一种载客的船。",
+          "wordIds": ["word-ferry", "word-boat", "word-passenger"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：渡轮是一种载客的船。"
+        },
+        {
+          "id": "city-vehicles-ferry-other",
+          "english": "The tram is a road vehicle.",
+          "translation": "有轨电车是一种道路交通工具。",
+          "wordIds": ["word-tram", "word-road", "word-vehicle"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“渡轮是一种载客的船。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-ship-car",
+      "kind": "recognize",
+      "title": "分别认出大船和汽车",
+      "prompt": "图片C标明大型轮船，图片D标明小汽车；large/small 只描述本图的尺寸。",
+      "requiresWordIds": ["word-ship", "word-large", "word-car", "word-small", "word-road", "word-boat"],
+      "speaker": "模拟资料卡",
+      "line": "This ship is large, and this car is small.",
+      "lineTranslation": "这艘轮船很大，这辆汽车很小。",
+      "options": [
+        {
+          "id": "city-vehicles-ship-car-match",
+          "english": "This ship is large, and this small car is on the road.",
+          "translation": "这艘轮船很大，这辆小汽车在道路上。",
+          "wordIds": ["word-ship", "word-large", "word-car", "word-small", "word-road"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这艘轮船很大，这辆小汽车在道路上。"
+        },
+        {
+          "id": "city-vehicles-ship-car-other",
+          "english": "This boat is small, and this car is large.",
+          "translation": "这艘小船很小，这辆汽车很大。",
+          "wordIds": ["word-boat", "word-small", "word-car", "word-large"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这艘轮船很大，这辆小汽车在道路上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-bicycle",
+      "kind": "recognize",
+      "title": "读自行车的两个常见名称",
+      "prompt": "同一张自行车图标有 Bicycle / Bike。bike 是常用简称；两种说法都常见。",
+      "requiresWordIds": ["word-bike", "word-bicycle", "word-car"],
+      "speaker": "模拟资料卡",
+      "line": "A bike is a bicycle.",
+      "lineTranslation": "bike 指自行车。",
+      "options": [
+        {
+          "id": "city-vehicles-bicycle-match",
+          "english": "A bike is a bicycle.",
+          "translation": "bike 指自行车。",
+          "wordIds": ["word-bike", "word-bicycle"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：bike 指自行车。"
+        },
+        {
+          "id": "city-vehicles-bicycle-other",
+          "english": "A bike is a car.",
+          "translation": "bike 指汽车。",
+          "wordIds": ["word-bike", "word-car"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“bike 指自行车。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-scooter",
+      "kind": "recognize",
+      "title": "读滑板车的类别",
+      "prompt": "图片E是本课的脚踏滑板车，类别标为 small vehicle。这里不练驾驶或骑行操作。",
+      "requiresWordIds": ["word-scooter", "word-small", "word-vehicle", "word-ship"],
+      "speaker": "模拟资料卡",
+      "line": "The scooter is a small vehicle.",
+      "lineTranslation": "这辆滑板车是一种小型交通工具。",
+      "options": [
+        {
+          "id": "city-vehicles-scooter-match",
+          "english": "The scooter is a small vehicle.",
+          "translation": "这辆滑板车是一种小型交通工具。",
+          "wordIds": ["word-scooter", "word-small", "word-vehicle"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这辆滑板车是一种小型交通工具。"
+        },
+        {
+          "id": "city-vehicles-scooter-other",
+          "english": "The scooter is a ship.",
+          "translation": "这辆滑板车是一艘轮船。",
+          "wordIds": ["word-scooter", "word-ship"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这辆滑板车是一种小型交通工具。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-order-bike",
+      "kind": "order",
+      "title": "拼出自行车名称的整句",
+      "prompt": "按同一图片上的两个名称拼句。",
+      "requiresWordIds": ["word-bike", "word-bicycle"],
+      "tokens": ["A bike", "is", "a bicycle"],
+      "options": [
+        {
+          "id": "city-vehicles-order-bike-sentence",
+          "english": "A bike is a bicycle.",
+          "translation": "bike 指自行车。",
+          "wordIds": ["word-bike", "word-bicycle"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：bike 指自行车。"
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-choose-vehicle",
+      "kind": "choice",
+      "title": "选本次的模拟乘车票",
+      "prompt": "本帮助台明确提供地铁和渡轮的演示票卡。选择一种，下一页请求该卡；本课没有真实买票。",
+      "requiresWordIds": ["word-subway", "word-ticket", "word-please", "word-ferry"],
+      "speaker": "交通帮助台接待员",
+      "line": "We have sample tickets for the subway and ferry.",
+      "lineTranslation": "我们有地铁和渡轮的演示票卡。",
+      "clarification": {
+        "english": "Is the ferry a boat?",
+        "translation": "渡轮是一种船吗？",
+        "reply": "Yes. It is a boat for passengers.",
+        "replyTranslation": "是的，它是一种载客的船。"
+      },
+      "options": [
+        {
+          "id": "city-vehicles-choose-vehicle-subway",
+          "english": "A subway ticket, please.",
+          "translation": "请给我一张地铁票。",
+          "wordIds": ["word-subway", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“地铁”，后续按这个真实选择表达。",
+          "effects": {
+            "vehicle": "subway"
+          }
+        },
+        {
+          "id": "city-vehicles-choose-vehicle-ferry",
+          "english": "A ferry ticket, please.",
+          "translation": "请给我一张渡轮票。",
+          "wordIds": ["word-ferry", "word-ticket", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“渡轮”，后续按这个真实选择表达。",
+          "effects": {
+            "vehicle": "ferry"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-express-ticket",
+      "kind": "express",
+      "title": "请求实际所选的票卡",
+      "prompt": "按刚才选择请求一种模拟票卡，反馈会明确给出卡片。",
+      "requiresWordIds": ["word-can", "word-have", "word-ticket", "word-subway", "word-please", "word-ferry"],
+      "speaker": "交通帮助台接待员",
+      "cases": [
+        {
+          "when": {
+            "vehicle": "subway"
+          },
+          "prompt": "你选择了地铁。请请求相应票卡。",
+          "line": "Which sample ticket would you like?",
+          "lineTranslation": "你想要哪种演示票卡？",
+          "options": [
+            {
+              "id": "city-vehicles-express-ticket-subway",
+              "english": "Can I have a ticket for the subway, please?",
+              "translation": "可以请你给我一张地铁票吗？",
+              "wordIds": ["word-can", "word-have", "word-ticket", "word-subway", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is your sample subway ticket.”——这是你的地铁演示票卡。你收到模拟卡片，没有完成真实付款或乘车。",
+              "accepted": [
+                "Could I have a ticket for the subway, please?",
+                "I'd like a ticket for the subway, please.",
+                "May I have a ticket for the subway, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "ferry"
+          },
+          "prompt": "你选择了渡轮。请请求相应票卡。",
+          "line": "Which sample ticket would you like?",
+          "lineTranslation": "你想要哪种演示票卡？",
+          "options": [
+            {
+              "id": "city-vehicles-express-ticket-ferry",
+              "english": "Can I have a ticket for the ferry, please?",
+              "translation": "可以请你给我一张渡轮票吗？",
+              "wordIds": ["word-can", "word-have", "word-ticket", "word-ferry", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is your sample ferry ticket.”——这是你的渡轮演示票卡。你收到模拟卡片，没有完成真实付款或乘车。",
+              "accepted": [
+                "Could I have a ticket for the ferry, please?",
+                "I'd like a ticket for the ferry, please.",
+                "May I have a ticket for the ferry, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-city-vehicles-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "vehicle": "subway"
+          },
+          "prompt": "你辨认了轨道、水上和道路交通工具，并读了 bicycle / bike 两个名称。本次实际选择地铁票卡；接待员明确给出该演示卡。没有真实付款或驾驶骑行。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-vehicles-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-vehicles-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "vehicle": "ferry"
+          },
+          "prompt": "你辨认了轨道、水上和道路交通工具，并读了 bicycle / bike 两个名称。本次实际选择渡轮票卡；接待员明确给出该演示卡。没有真实付款或驾驶骑行。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "city-vehicles-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "city-vehicles-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构交通图片辨认地铁、电车、渡轮、船、自行车、滑板车和汽车，再选择地铁或渡轮并请求模拟票卡。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 64,
+    "theme": "travel"
+  }
+}

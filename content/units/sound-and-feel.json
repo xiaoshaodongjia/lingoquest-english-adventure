@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-sound-and-feel",
+  "type": "teaching",
+  "title": "描述房间、包和毛巾的声音与触感",
+  "description": "按虚构旅馆样品卡区分 easy/hard/heavy/soft 等感官描述；选安静或明亮房间，再请求搬重包的帮助或一条柔软毛巾。",
+  "contextDefaults": { "room": null, "service": null },
+  "words": [
+    {
+      "id": "word-easy",
+      "english": "easy",
+      "translation": "容易的；轻松的",
+      "example": "This walk is easy.",
+      "exampleTranslation": "这段步行很轻松。本课步道 A 平缓。"
+    },
+    {
+      "id": "word-hard",
+      "english": "hard",
+      "translation": "困难的；坚硬的",
+      "example": "That walk is hard. The chair is hard.",
+      "exampleTranslation": "那段步行很困难。椅子很硬。hard 在这两句分别是难和坚硬。"
+    },
+    {
+      "id": "word-heavy",
+      "english": "heavy",
+      "translation": "重的；沉的",
+      "example": "The bag is heavy. Could you help me with this heavy bag, please? Please help me carry this heavy bag. Would you help me carry this heavy bag?",
+      "exampleTranslation": "这个包很重。 可以帮我搬这个重包吗？ 请帮我搬这个重包。 可以帮我搬这个重包吗？"
+    },
+    {
+      "id": "word-soft",
+      "english": "soft",
+      "translation": "柔软的；轻柔的",
+      "example": "The towel is soft. Could I have a soft towel, please? I would like a soft towel, please. May I have a soft towel, please?",
+      "exampleTranslation": "这条毛巾很柔软。 可以给我一条柔软毛巾吗？ 我想要一条柔软毛巾，谢谢。 可以给我一条柔软毛巾吗？"
+    },
+    {
+      "id": "word-strong",
+      "english": "strong",
+      "translation": "强壮的；结实的；强的",
+      "example": "The bag is strong.",
+      "exampleTranslation": "这个包很结实。strong 在这里描述能承重的包。"
+    },
+    {
+      "id": "word-quiet",
+      "english": "quiet",
+      "translation": "安静的",
+      "example": "The room is quiet. I would like a quiet room, please. Could I have a quiet room, please? May I have a room that is quiet, please?",
+      "exampleTranslation": "这个房间很安静。 我想要一个安静的房间，谢谢。 可以给我一个安静的房间吗？ 可以给我一个安静的房间吗？"
+    },
+    {
+      "id": "word-loud",
+      "english": "loud",
+      "translation": "响亮的；声音大的",
+      "example": "The music is loud.",
+      "exampleTranslation": "音乐的声音很大。这是本课大堂音乐的样品说明。"
+    },
+    {
+      "id": "word-bright",
+      "english": "bright",
+      "translation": "明亮的；鲜亮的",
+      "example": "The room is bright. I would like a bright room, please. Could I have a bright room, please? May I have a room that is bright, please?",
+      "exampleTranslation": "这个房间很明亮。 我想要一个明亮的房间，谢谢。 可以给我一个明亮的房间吗？ 可以给我一个明亮的房间吗？"
+    },
+    {
+      "id": "word-dark",
+      "english": "dark",
+      "translation": "黑暗的；暗的",
+      "example": "The room is dark.",
+      "exampleTranslation": "这个房间很暗。"
+    },
+    {
+      "id": "word-deep",
+      "english": "deep",
+      "translation": "深的",
+      "example": "The lake is deep.",
+      "exampleTranslation": "这个湖很深。本课模拟园区图的湖有深水标记。"
+    },
+    {
+      "id": "word-walk",
+      "english": "walk",
+      "translation": "散步；步行",
+      "example": "This walk is easy. That walk is hard.",
+      "exampleTranslation": "这段步行很轻松。那段步行很困难。"
+    },
+    {
+      "id": "word-chair",
+      "english": "chair",
+      "translation": "椅子",
+      "example": "The chair is hard.",
+      "exampleTranslation": "椅子很硬。"
+    },
+    {
+      "id": "word-bag",
+      "english": "bag",
+      "translation": "袋子；包",
+      "example": "The bag is heavy. The towel is soft.",
+      "exampleTranslation": "包很重。毛巾柔软。"
+    },
+    {
+      "id": "word-towel",
+      "english": "towel",
+      "translation": "毛巾",
+      "example": "The bag is heavy. The towel is soft.",
+      "exampleTranslation": "包很重。毛巾柔软。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "The bag is strong. The room is quiet.",
+      "exampleTranslation": "包很结实。房间很安静。"
+    },
+    {
+      "id": "word-lake",
+      "english": "lake",
+      "translation": "湖",
+      "example": "The room is dark. The lake is deep.",
+      "exampleTranslation": "房间很暗。湖很深。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "sound-and-feel-group-set-1",
+      "title": "步行难易与用品触感",
+      "wordIds": ["word-easy", "word-hard", "word-heavy", "word-soft", "word-strong", "word-quiet"]
+    },
+    {
+      "id": "sound-and-feel-group-set-2",
+      "title": "结实、安静与声音大",
+      "wordIds": ["word-loud", "word-bright", "word-dark", "word-deep", "word-walk", "word-chair"]
+    },
+    {
+      "id": "sound-and-feel-group-set-3",
+      "title": "亮暗与深度，再准备请求",
+      "wordIds": ["word-bag", "word-towel", "word-room", "word-lake"]
+    }
+  ],
+  "resultFields": [
+    { "key": "room", "title": "选房间需求", "values": { "quiet": "请求安静房间", "bright": "请求明亮房间" } },
+    {
+      "key": "service",
+      "title": "选用品或帮助请求",
+      "values": { "bag": "求助搬重包", "towel": "请求柔软毛巾" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-sound-and-feel-teach-set-1",
+      "kind": "teach",
+      "title": "步行难易与用品触感",
+      "prompt": "步道 A easy，步道 B hard。椅子 hard 是坚硬；包 heavy 是重，毛巾 soft 是柔软。重量、难易与触感用不同的完整句型描述。",
+      "requiresWordIds": [],
+      "groupId": "sound-and-feel-group-set-1"
+    },
+    {
+      "id": "unit-sound-and-feel-teach-set-2",
+      "kind": "teach",
+      "title": "结实、安静与声音大",
+      "prompt": "strong 描述给定包很结实，quiet 描述房间安静，loud 描述大堂音乐声音大。这些描述来自本课模拟样品卡。",
+      "requiresWordIds": [],
+      "groupId": "sound-and-feel-group-set-2"
+    },
+    {
+      "id": "unit-sound-and-feel-teach-set-3",
+      "kind": "teach",
+      "title": "亮暗与深度，再准备请求",
+      "prompt": "bright/dark 分别是房间明亮与暗，deep 是图上的湖深。你可请求安静房间或明亮房间；接着可求助搬重包，或请求柔软毛巾。请求尚无服务答复。",
+      "requiresWordIds": [],
+      "groupId": "sound-and-feel-group-set-3"
+    },
+    {
+      "id": "unit-sound-and-feel-recognize-easy-hard",
+      "kind": "recognize",
+      "title": "分清两条步道难易",
+      "prompt": "步道 A 平缓且轻松，步道 B 困难。",
+      "requiresWordIds": ["word-easy", "word-hard", "word-walk"],
+      "speaker": "情境卡",
+      "line": "This walk is easy. That walk is hard.",
+      "lineTranslation": "这段步行很轻松。那段步行很困难。",
+      "options": [
+        {
+          "id": "sound-and-feel-recognize-easy-hard-right",
+          "english": "This walk is easy. That walk is hard.",
+          "translation": "这段步行很轻松。那段步行很困难。",
+          "wordIds": ["word-easy", "word-hard", "word-walk"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "sound-and-feel-recognize-easy-hard-other",
+          "english": "This walk is hard. That walk is easy.",
+          "translation": "这段步行很困难。那段步行很轻松。",
+          "wordIds": ["word-hard", "word-easy", "word-walk"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-recognize-heavy-soft",
+      "kind": "recognize",
+      "title": "读包与毛巾的样品卡",
+      "prompt": "给定包很重，毛巾柔软。",
+      "requiresWordIds": ["word-heavy", "word-soft", "word-bag", "word-towel", "word-hard", "word-chair"],
+      "speaker": "情境卡",
+      "line": "The bag is heavy. The towel is soft.",
+      "lineTranslation": "包很重。毛巾柔软。",
+      "options": [
+        {
+          "id": "sound-and-feel-recognize-heavy-soft-right",
+          "english": "The bag is heavy. The towel is soft.",
+          "translation": "包很重。毛巾柔软。",
+          "wordIds": ["word-heavy", "word-soft", "word-bag", "word-towel"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "sound-and-feel-recognize-heavy-soft-other",
+          "english": "The chair is hard.",
+          "translation": "椅子很硬。",
+          "wordIds": ["word-hard", "word-chair"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-recognize-strong-quiet",
+      "kind": "recognize",
+      "title": "结实用品与安静房间",
+      "prompt": "包的承重卡写结实，房间声音卡写安静。",
+      "requiresWordIds": ["word-strong", "word-quiet", "word-bag", "word-room", "word-dark"],
+      "speaker": "情境卡",
+      "line": "The bag is strong. The room is quiet.",
+      "lineTranslation": "包很结实。房间很安静。",
+      "options": [
+        {
+          "id": "sound-and-feel-recognize-strong-quiet-right",
+          "english": "The bag is strong. The room is quiet.",
+          "translation": "包很结实。房间很安静。",
+          "wordIds": ["word-strong", "word-quiet", "word-bag", "word-room"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "sound-and-feel-recognize-strong-quiet-other",
+          "english": "The room is dark.",
+          "translation": "房间很暗。",
+          "wordIds": ["word-dark", "word-room"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-recognize-loud-bright",
+      "kind": "recognize",
+      "title": "声音大小和房间光线",
+      "prompt": "模拟大堂音乐声音大，样品房间很明亮。",
+      "requiresWordIds": ["word-loud", "word-bright", "word-room", "word-quiet"],
+      "speaker": "情境卡",
+      "line": "The music is loud. The room is bright.",
+      "lineTranslation": "音乐声音很大。房间很明亮。",
+      "options": [
+        {
+          "id": "sound-and-feel-recognize-loud-bright-right",
+          "english": "The music is loud. The room is bright.",
+          "translation": "音乐声音很大。房间很明亮。",
+          "wordIds": ["word-loud", "word-bright", "word-room"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "sound-and-feel-recognize-loud-bright-other",
+          "english": "The room is quiet.",
+          "translation": "房间很安静。",
+          "wordIds": ["word-quiet", "word-room"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-recognize-dark-deep",
+      "kind": "recognize",
+      "title": "暗房间和深湖",
+      "prompt": "这页样品房间暗，园区图的湖有深水标记。",
+      "requiresWordIds": ["word-dark", "word-deep", "word-room", "word-lake", "word-bright"],
+      "speaker": "情境卡",
+      "line": "The room is dark. The lake is deep.",
+      "lineTranslation": "房间很暗。湖很深。",
+      "options": [
+        {
+          "id": "sound-and-feel-recognize-dark-deep-right",
+          "english": "The room is dark. The lake is deep.",
+          "translation": "房间很暗。湖很深。",
+          "wordIds": ["word-dark", "word-deep", "word-room", "word-lake"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "sound-and-feel-recognize-dark-deep-other",
+          "english": "The room is bright.",
+          "translation": "房间很明亮。",
+          "wordIds": ["word-bright", "word-room"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-order-soft",
+      "kind": "order",
+      "title": "拼出柔软毛巾的描述",
+      "prompt": "按样品卡保留 soft 这个触感词。",
+      "requiresWordIds": ["word-towel", "word-soft"],
+      "speaker": "你",
+      "tokens": ["The", "towel", "is", "soft."],
+      "options": [
+        {
+          "id": "sound-and-feel-order-soft-right",
+          "english": "The towel is soft.",
+          "translation": "毛巾很柔软。",
+          "wordIds": ["word-towel", "word-soft"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-choose-room",
+      "kind": "choice",
+      "title": "选房间需求",
+      "prompt": "本课旅馆可接受安静房间或明亮房间的请求，任选一种练习。",
+      "requiresWordIds": ["word-quiet", "word-room", "word-bright"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "sound-and-feel-choose-room-quiet",
+          "english": "I would like a quiet room.",
+          "translation": "我想要一个安静的房间。",
+          "wordIds": ["word-quiet", "word-room"],
+          "acceptable": true,
+          "feedback": "你选择了请求安静房间，后面会沿用这个选择。",
+          "effects": { "room": "quiet" }
+        },
+        {
+          "id": "sound-and-feel-choose-room-bright",
+          "english": "I would like a bright room.",
+          "translation": "我想要一个明亮的房间。",
+          "wordIds": ["word-bright", "word-room"],
+          "acceptable": true,
+          "feedback": "你选择了请求明亮房间，后面会沿用这个选择。",
+          "effects": { "room": "bright" }
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-express-room",
+      "kind": "express",
+      "title": "向前台说房间需求",
+      "prompt": "保留你选的特征，不加没有选过的条件。",
+      "requiresWordIds": ["word-quiet", "word-room", "word-bright"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "room": "quiet" },
+          "options": [
+            {
+              "id": "sound-and-feel-room-quiet",
+              "english": "I would like a quiet room, please.",
+              "translation": "我想要一个安静的房间，谢谢。",
+              "wordIds": ["word-quiet", "word-room"],
+              "acceptable": true,
+              "feedback": "你提出了房间特征请求；还没有得到实际分房回复。",
+              "accepted": [
+                "I would like a quiet room, please.",
+                "Could I have a quiet room, please?",
+                "May I have a room that is quiet, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "room": "bright" },
+          "options": [
+            {
+              "id": "sound-and-feel-room-bright",
+              "english": "I would like a bright room, please.",
+              "translation": "我想要一个明亮的房间，谢谢。",
+              "wordIds": ["word-bright", "word-room"],
+              "acceptable": true,
+              "feedback": "你提出了房间特征请求；还没有得到实际分房回复。",
+              "accepted": [
+                "I would like a bright room, please.",
+                "Could I have a bright room, please?",
+                "May I have a room that is bright, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-choose-service",
+      "kind": "choice",
+      "title": "选用品或帮助请求",
+      "prompt": "可以请人帮助搬这个重包，或请求一条柔软毛巾。",
+      "requiresWordIds": ["word-heavy", "word-bag", "word-soft", "word-towel"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "sound-and-feel-choose-service-bag",
+          "english": "Could you help me with this heavy bag?",
+          "translation": "可以帮我搬这个重包吗？",
+          "wordIds": ["word-heavy", "word-bag"],
+          "acceptable": true,
+          "feedback": "你选择了求助搬重包，后面会沿用这个选择。",
+          "effects": { "service": "bag" }
+        },
+        {
+          "id": "sound-and-feel-choose-service-towel",
+          "english": "Could I have a soft towel?",
+          "translation": "可以给我一条柔软毛巾吗？",
+          "wordIds": ["word-soft", "word-towel"],
+          "acceptable": true,
+          "feedback": "你选择了请求柔软毛巾，后面会沿用这个选择。",
+          "effects": { "service": "towel" }
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-express-service",
+      "kind": "express",
+      "title": "把服务请求说清楚",
+      "prompt": "按实际选择表达请求，不假定服务已完成。",
+      "requiresWordIds": ["word-heavy", "word-bag", "word-soft", "word-towel"],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "service": "bag" },
+          "options": [
+            {
+              "id": "sound-and-feel-service-bag",
+              "english": "Could you help me with this heavy bag, please?",
+              "translation": "可以帮我搬这个重包吗？",
+              "wordIds": ["word-heavy", "word-bag"],
+              "acceptable": true,
+              "feedback": "你请求帮助搬重包，情境还没有给出搬运结果。",
+              "accepted": [
+                "Could you help me with this heavy bag, please?",
+                "Please help me carry this heavy bag.",
+                "Would you help me carry this heavy bag?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "service": "towel" },
+          "options": [
+            {
+              "id": "sound-and-feel-service-towel",
+              "english": "Could I have a soft towel, please?",
+              "translation": "可以给我一条柔软毛巾吗？",
+              "wordIds": ["word-soft", "word-towel"],
+              "acceptable": true,
+              "feedback": "你请求了柔软毛巾，情境还没有给出领取结果。",
+              "accepted": [
+                "Could I have a soft towel, please?",
+                "I would like a soft towel, please.",
+                "May I have a soft towel, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-sound-and-feel-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "room": "quiet", "service": "bag" },
+          "prompt": "这次你请求安静房间，又求助搬重包；没有分房或服务完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "sound-and-feel-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "sound-and-feel-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "quiet", "service": "towel" },
+          "prompt": "这次你请求安静房间，又请求柔软毛巾；没有分房或服务完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "sound-and-feel-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "sound-and-feel-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "bright", "service": "bag" },
+          "prompt": "这次你请求明亮房间，又求助搬重包；没有分房或服务完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "sound-and-feel-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "sound-and-feel-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "room": "bright", "service": "towel" },
+          "prompt": "这次你请求明亮房间，又请求柔软毛巾；没有分房或服务完成答复。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "sound-and-feel-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "sound-and-feel-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构旅馆样品卡区分 easy/hard/heavy/soft 等感官描述；选安静或明亮房间，再请求搬重包的帮助或一条柔软毛巾。",
+    "icon": "hello",
+    "minutes": 14,
+    "order": 49,
+    "theme": "description"
+  }
+}

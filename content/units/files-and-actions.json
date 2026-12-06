@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-files-and-actions",
+  "type": "teaching",
+  "title": "读样例文件界面，再请工作人员下载或上传",
+  "description": "在给定虚构文件图中认识设备、图标、链接、文件夹及搜索、下载、上传、复制、粘贴，再请求模拟文件服务。",
+  "contextDefaults": { "action": null },
+  "words": [
+    {
+      "id": "word-device",
+      "english": "device",
+      "translation": "设备",
+      "example": "The device has an upload icon on a button.",
+      "exampleTranslation": "设备的按钮上有上传图标。"
+    },
+    {
+      "id": "word-icon",
+      "english": "icon",
+      "translation": "图标",
+      "example": "The device has an upload icon on a button.",
+      "exampleTranslation": "设备的按钮上有上传图标。"
+    },
+    {
+      "id": "word-link",
+      "english": "link",
+      "translation": "链接",
+      "example": "This is a link to the sample file.",
+      "exampleTranslation": "这是指向样例文件的链接。"
+    },
+    {
+      "id": "word-file",
+      "english": "file",
+      "translation": "文件",
+      "example": "This is a link to the sample file. I can search the folder for the sample file. I can download the sample file or upload it. I can copy the sample file and paste it into the folder. The file is in the folder. Please download the sample file. Please upload the sample file. Could you download the sample file, please? I'd like you to download the sample file, please. Can you download the sample file, please? Could you upload the sample file, please? I'd like you to upload the sample file, please. Can you upload the sample file, please?",
+      "exampleTranslation": "这是指向样例文件的链接。 我可以在文件夹中搜索样例文件。 我可以下载样例文件或上传它。 我可以复制样例文件，再把它粘贴到文件夹。 文件在文件夹中。 可以请你下载样例文件吗？ 可以请你上传样例文件吗？ 可以请你下载样例文件吗？ 可以请你下载样例文件吗？ 可以请你下载样例文件吗？ 可以请你上传样例文件吗？ 可以请你上传样例文件吗？ 可以请你上传样例文件吗？"
+    },
+    {
+      "id": "word-folder",
+      "english": "folder",
+      "translation": "文件夹",
+      "example": "I can search the folder for the sample file. I can copy the sample file and paste it into the folder. The file is in the folder.",
+      "exampleTranslation": "我可以在文件夹中搜索样例文件。 我可以复制样例文件，再把它粘贴到文件夹。 文件在文件夹中。"
+    },
+    {
+      "id": "word-search",
+      "english": "search",
+      "translation": "搜索",
+      "example": "I can search the folder for the sample file.",
+      "exampleTranslation": "我可以在文件夹中搜索样例文件。"
+    },
+    {
+      "id": "word-download",
+      "english": "download",
+      "translation": "下载（动词或名词）",
+      "example": "I can download the sample file or upload it. Please download the sample file. Could you download the sample file, please?",
+      "exampleTranslation": "我可以下载样例文件或上传它。 请下载样例文件。 可以请你下载样例文件吗？"
+    },
+    {
+      "id": "word-upload",
+      "english": "upload",
+      "translation": "上传（动词或名词）",
+      "example": "The device has an upload icon on a button. I can download the sample file or upload it. Please upload the sample file. Could you upload the sample file, please?",
+      "exampleTranslation": "设备的按钮上有上传图标。 我可以下载样例文件或上传它。 请上传样例文件。 可以请你上传样例文件吗？"
+    },
+    {
+      "id": "word-copy",
+      "english": "copy",
+      "translation": "复制",
+      "example": "I can copy the sample file and paste it into the folder.",
+      "exampleTranslation": "我可以复制样例文件，再把它粘贴到文件夹。"
+    },
+    {
+      "id": "word-paste",
+      "english": "paste",
+      "translation": "粘贴",
+      "example": "I can copy the sample file and paste it into the folder.",
+      "exampleTranslation": "我可以复制样例文件，再把它粘贴到文件夹。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The device has an upload icon on a button.",
+      "exampleTranslation": "设备的按钮上有上传图标。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "The device has an upload icon on a button. This is a link to the sample file.",
+      "exampleTranslation": "设备的按钮上有上传图标。 这是指向样例文件的链接。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The device has an upload icon on a button.",
+      "exampleTranslation": "设备的按钮上有上传图标。"
+    },
+    {
+      "id": "word-button",
+      "english": "button",
+      "translation": "纽扣；按钮",
+      "example": "The device has an upload icon on a button.",
+      "exampleTranslation": "设备的按钮上有上传图标。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "This is a link to the sample file.",
+      "exampleTranslation": "这是指向样例文件的链接。"
+    },
+    {
+      "id": "word-to",
+      "english": "to",
+      "translation": "到；向",
+      "example": "This is a link to the sample file.",
+      "exampleTranslation": "这是指向样例文件的链接。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "I can search the folder for the sample file. I can download the sample file or upload it. I can copy the sample file and paste it into the folder. Could you download the sample file, please? Could you upload the sample file, please?",
+      "exampleTranslation": "我可以在文件夹中搜索样例文件。 我可以下载样例文件或上传它。 我可以复制样例文件，再把它粘贴到文件夹。 可以请你下载样例文件吗？ 可以请你上传样例文件吗？"
+    },
+    {
+      "id": "word-for",
+      "english": "for",
+      "translation": "为；给；为了",
+      "example": "I can search the folder for the sample file.",
+      "exampleTranslation": "我可以在文件夹中搜索样例文件。"
+    },
+    {
+      "id": "word-or",
+      "english": "or",
+      "translation": "或者；还是",
+      "example": "I can download the sample file or upload it.",
+      "exampleTranslation": "我可以下载样例文件或上传它。"
+    },
+    {
+      "id": "word-and",
+      "english": "and",
+      "translation": "和；并且",
+      "example": "I can copy the sample file and paste it into the folder.",
+      "exampleTranslation": "我可以复制样例文件，再把它粘贴到文件夹。"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The file is in the folder.",
+      "exampleTranslation": "文件在文件夹中。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please download the sample file. Please upload the sample file. Could you download the sample file, please? Could you upload the sample file, please?",
+      "exampleTranslation": "请下载样例文件。 请上传样例文件。 可以请你下载样例文件吗？ 可以请你上传样例文件吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-files-and-actions-1",
+      "title": "设备、图标、链接和文件",
+      "wordIds": [
+        "word-device",
+        "word-icon",
+        "word-link",
+        "word-file",
+        "word-folder",
+        "word-search",
+        "word-download",
+        "word-upload"
+      ]
+    },
+    {
+      "id": "group-files-and-actions-2",
+      "title": "文件夹、搜索、下载与上传",
+      "wordIds": [
+        "word-copy",
+        "word-paste",
+        "word-have",
+        "word-a",
+        "word-on",
+        "word-button",
+        "word-this",
+        "word-to"
+      ]
+    },
+    {
+      "id": "group-files-and-actions-3",
+      "title": "复制粘贴与完整服务请求",
+      "wordIds": ["word-can", "word-for", "word-or", "word-and", "word-in", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "action",
+      "title": "本次获得明确完成回复的模拟文件服务",
+      "values": { "download": "模拟下载样例文件完成", "upload": "模拟上传样例文件完成" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-files-and-actions-teach-1",
+      "kind": "teach",
+      "title": "设备、图标、链接和文件",
+      "prompt": "只用离线 DEMO_FILE / DEMO_FOLDER 图卡。button 在这里是按钮，icon 是图标，两词不同。",
+      "requiresWordIds": [],
+      "groupId": "group-files-and-actions-1"
+    },
+    {
+      "id": "unit-files-and-actions-teach-2",
+      "kind": "teach",
+      "title": "文件夹、搜索、下载与上传",
+      "prompt": "download / upload 分别为下载/上传；完整表达请求工作人员做模拟动作。",
+      "requiresWordIds": [],
+      "groupId": "group-files-and-actions-2"
+    },
+    {
+      "id": "unit-files-and-actions-teach-3",
+      "kind": "teach",
+      "title": "复制粘贴与完整服务请求",
+      "prompt": "copy / paste 是复制/粘贴文件。明确模拟回复后才说所选动作完成，不实际操作账户、文件或网站。",
+      "requiresWordIds": [],
+      "groupId": "group-files-and-actions-3"
+    },
+    {
+      "id": "unit-files-and-actions-device-icon",
+      "kind": "recognize",
+      "title": "读设备上的上传图标",
+      "prompt": "本图设备的上传图标画在按钮上。button 是此前衣物纽扣那个词的另一个常见义项，这里指按钮。",
+      "requiresWordIds": [
+        "word-device",
+        "word-have",
+        "word-a",
+        "word-upload",
+        "word-icon",
+        "word-on",
+        "word-button",
+        "word-download"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The device has an upload icon on a button.",
+      "lineTranslation": "设备的按钮上有上传图标。",
+      "options": [
+        {
+          "id": "files-and-actions-device-icon-match",
+          "english": "The device has an upload icon on a button.",
+          "translation": "设备的按钮上有上传图标。",
+          "wordIds": [
+            "word-device",
+            "word-have",
+            "word-a",
+            "word-upload",
+            "word-icon",
+            "word-on",
+            "word-button"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：设备的按钮上有上传图标。"
+        },
+        {
+          "id": "files-and-actions-device-icon-other",
+          "english": "The device has a download icon on a button.",
+          "translation": "设备的按钮上有下载图标。",
+          "wordIds": [
+            "word-device",
+            "word-have",
+            "word-a",
+            "word-download",
+            "word-icon",
+            "word-on",
+            "word-button"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“设备的按钮上有上传图标。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-link-file",
+      "kind": "recognize",
+      "title": "读指向样例文件的链接",
+      "prompt": "离线界面卡直接给定链接标签与文件 DEMO_FILE；只阅读图卡，不打开实际链接。",
+      "requiresWordIds": ["word-this", "word-a", "word-link", "word-to", "word-file", "word-folder"],
+      "speaker": "模拟资料卡",
+      "line": "This is a link to the sample file.",
+      "lineTranslation": "这是指向样例文件的链接。",
+      "options": [
+        {
+          "id": "files-and-actions-link-file-match",
+          "english": "This is a link to the sample file.",
+          "translation": "这是指向样例文件的链接。",
+          "wordIds": ["word-this", "word-a", "word-link", "word-to", "word-file"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这是指向样例文件的链接。"
+        },
+        {
+          "id": "files-and-actions-link-file-other",
+          "english": "This is a link to the sample folder.",
+          "translation": "这是指向样例文件夹的链接。",
+          "wordIds": ["word-this", "word-a", "word-link", "word-to", "word-folder"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这是指向样例文件的链接。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-folder-search",
+      "kind": "recognize",
+      "title": "读在文件夹中搜索的动作",
+      "prompt": "界面卡给定搜索范围是 DEMO_FOLDER，目标是 DEMO_FILE。不涉及私人文件。",
+      "requiresWordIds": ["word-can", "word-search", "word-folder", "word-for", "word-file", "word-copy"],
+      "speaker": "虚构界面说明",
+      "line": "I can search the folder for the sample file.",
+      "lineTranslation": "我可以在文件夹中搜索样例文件。",
+      "options": [
+        {
+          "id": "files-and-actions-folder-search-match",
+          "english": "I can search the folder for the sample file.",
+          "translation": "我可以在文件夹中搜索样例文件。",
+          "wordIds": ["word-can", "word-search", "word-folder", "word-for", "word-file"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我可以在文件夹中搜索样例文件。"
+        },
+        {
+          "id": "files-and-actions-folder-search-other",
+          "english": "I can copy the sample file.",
+          "translation": "我可以复制样例文件。",
+          "wordIds": ["word-can", "word-copy", "word-file"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我可以在文件夹中搜索样例文件。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-download-upload",
+      "kind": "recognize",
+      "title": "分清下载和上传",
+      "prompt": "本练习工作人员可模拟下载或上传同一给定文件；你只练读词和提出请求。",
+      "requiresWordIds": [
+        "word-can",
+        "word-download",
+        "word-file",
+        "word-or",
+        "word-upload",
+        "word-search",
+        "word-folder"
+      ],
+      "speaker": "模拟技术工作人员",
+      "line": "I can download the sample file or upload it.",
+      "lineTranslation": "我可以下载样例文件或上传它。",
+      "options": [
+        {
+          "id": "files-and-actions-download-upload-match",
+          "english": "I can download the sample file or upload it.",
+          "translation": "我可以下载样例文件或上传它。",
+          "wordIds": ["word-can", "word-download", "word-file", "word-or", "word-upload"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我可以下载样例文件或上传它。"
+        },
+        {
+          "id": "files-and-actions-download-upload-other",
+          "english": "I can search the folder.",
+          "translation": "我可以搜索文件夹。",
+          "wordIds": ["word-can", "word-search", "word-folder"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我可以下载样例文件或上传它。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-copy-paste",
+      "kind": "recognize",
+      "title": "读复制文件和粘贴到文件夹",
+      "prompt": "操作示意卡给定先复制 DEMO_FILE，再把文件粘贴到 DEMO_FOLDER。这里只读卡，不实际执行。",
+      "requiresWordIds": [
+        "word-can",
+        "word-copy",
+        "word-file",
+        "word-and",
+        "word-paste",
+        "word-folder",
+        "word-upload"
+      ],
+      "speaker": "虚构操作示意卡",
+      "line": "I can copy the sample file and paste it into the folder.",
+      "lineTranslation": "我可以复制样例文件，再把它粘贴到文件夹。",
+      "options": [
+        {
+          "id": "files-and-actions-copy-paste-match",
+          "english": "I can copy the sample file and paste it into the folder.",
+          "translation": "我可以复制样例文件，再把它粘贴到文件夹。",
+          "wordIds": ["word-can", "word-copy", "word-file", "word-and", "word-paste", "word-folder"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我可以复制样例文件，再把它粘贴到文件夹。"
+        },
+        {
+          "id": "files-and-actions-copy-paste-other",
+          "english": "I can upload the sample file.",
+          "translation": "我可以上传样例文件。",
+          "wordIds": ["word-can", "word-upload", "word-file"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我可以复制样例文件，再把它粘贴到文件夹。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-order-folder",
+      "kind": "order",
+      "title": "拼出文件与文件夹的关系",
+      "prompt": "固定界面卡给定 DEMO_FILE 在 DEMO_FOLDER 中。",
+      "requiresWordIds": ["word-file", "word-in", "word-folder"],
+      "tokens": ["The file", "is", "in the folder"],
+      "options": [
+        {
+          "id": "files-and-actions-order-folder-sentence",
+          "english": "The file is in the folder.",
+          "translation": "文件在文件夹中。",
+          "wordIds": ["word-file", "word-in", "word-folder"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：文件在文件夹中。"
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-choose-action",
+      "kind": "choice",
+      "title": "选择本次向模拟工作人员提出的服务",
+      "prompt": "可以请工作人员模拟下载或模拟上传 DEMO_FILE。选择先表示请求意愿，完整请求后才读完成回复。",
+      "requiresWordIds": ["word-please", "word-download", "word-file", "word-upload"],
+      "speaker": "模拟技术工作人员",
+      "line": "Would you like me to download or upload the sample file in this exercise?",
+      "lineTranslation": "本练习中，你想请我下载还是上传样例文件？",
+      "clarification": {
+        "english": "Are we using only the sample file?",
+        "translation": "我们只用样例文件吗？",
+        "reply": "Yes. Only DEMO_FILE is used in this exercise.",
+        "replyTranslation": "是的，本练习只使用 DEMO_FILE。"
+      },
+      "options": [
+        {
+          "id": "files-and-actions-choose-action-download",
+          "english": "Please download the sample file.",
+          "translation": "请下载样例文件。",
+          "wordIds": ["word-please", "word-download", "word-file"],
+          "acceptable": true,
+          "feedback": "你选择了“模拟下载”，后续按这个真实选择表达。",
+          "effects": { "action": "download" }
+        },
+        {
+          "id": "files-and-actions-choose-action-upload",
+          "english": "Please upload the sample file.",
+          "translation": "请上传样例文件。",
+          "wordIds": ["word-please", "word-upload", "word-file"],
+          "acceptable": true,
+          "feedback": "你选择了“模拟上传”，后续按这个真实选择表达。",
+          "effects": { "action": "upload" }
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-express-file",
+      "kind": "express",
+      "title": "请工作人员执行实际所选的模拟动作",
+      "prompt": "向工作人员提出刚才所选服务，随后读明确模拟完成回复。",
+      "requiresWordIds": ["word-can", "word-download", "word-file", "word-please", "word-upload"],
+      "speaker": "模拟技术工作人员",
+      "cases": [
+        {
+          "when": { "action": "download" },
+          "prompt": "你选择模拟下载 DEMO_FILE。请向工作人员提出这项服务请求。",
+          "line": "Which file action would you like me to do in the exercise?",
+          "lineTranslation": "在练习中，你想请我做哪项文件操作？",
+          "options": [
+            {
+              "id": "files-and-actions-express-file-download",
+              "english": "Could you download the sample file, please?",
+              "translation": "可以请你下载样例文件吗？",
+              "wordIds": ["word-can", "word-download", "word-file", "word-please"],
+              "acceptable": true,
+              "feedback": "工作人员明确模拟回复：“I have downloaded DEMO_FILE in this exercise. The sample action is complete.”——我已在本练习中下载 DEMO_FILE，模拟动作已完成。这是图卡中的虚构服务回复，没有操作真实文件或网络。",
+              "accepted": [
+                "Please download the sample file.",
+                "I'd like you to download the sample file, please.",
+                "Can you download the sample file, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "action": "upload" },
+          "prompt": "你选择模拟上传 DEMO_FILE。请向工作人员提出这项服务请求。",
+          "line": "Which file action would you like me to do in the exercise?",
+          "lineTranslation": "在练习中，你想请我做哪项文件操作？",
+          "options": [
+            {
+              "id": "files-and-actions-express-file-upload",
+              "english": "Could you upload the sample file, please?",
+              "translation": "可以请你上传样例文件吗？",
+              "wordIds": ["word-can", "word-upload", "word-file", "word-please"],
+              "acceptable": true,
+              "feedback": "工作人员明确模拟回复：“I have uploaded DEMO_FILE in this exercise. The sample action is complete.”——我已在本练习中上传 DEMO_FILE，模拟动作已完成。这是图卡中的虚构服务回复，没有操作真实文件或网络。",
+              "accepted": [
+                "Please upload the sample file.",
+                "I'd like you to upload the sample file, please.",
+                "Can you upload the sample file, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-files-and-actions-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "action": "download" },
+          "prompt": "你读了虚构界面的设备、图标、链接和文件动作。本次实际请求工作人员模拟下载 DEMO_FILE，得到该动作完成的明确模拟回复。复制、粘贴和搜索只是独立示意卡，不属于本次所选完成动作。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "files-and-actions-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "files-and-actions-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "action": "upload" },
+          "prompt": "你读了虚构界面的设备、图标、链接和文件动作。本次实际请求工作人员模拟上传 DEMO_FILE，得到该动作完成的明确模拟回复。复制、粘贴和搜索只是独立示意卡，不属于本次所选完成动作。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "files-and-actions-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "files-and-actions-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在给定虚构文件图中认识设备、图标、链接、文件夹及搜索、下载、上传、复制、粘贴，再请求模拟文件服务。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 137,
+    "theme": "technology"
+  }
+}

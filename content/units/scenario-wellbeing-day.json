@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-wellbeing-day",
+  "type": "application",
+  "title": "营养标签与身体感受：综合应用",
+  "description": "在营养标签与身体感受的模拟场景中辨认词句，选择并表达三项计划。",
+  "words": [
+    {
+      "id": "word-protein",
+      "english": "protein",
+      "translation": "蛋白质",
+      "example": "This food label lists the protein content. I will read the protein label. I am going to read the protein label. I plan to read the protein label.",
+      "exampleTranslation": "这个食品标签列出了蛋白质含量。 我会阅读蛋白质含量标签。 我打算阅读蛋白质含量标签。 我计划阅读蛋白质含量标签。"
+    },
+    {
+      "id": "word-carbohydrate",
+      "english": "carbohydrate",
+      "translation": "碳水化合物",
+      "example": "The label gives the carbohydrate content per portion.",
+      "exampleTranslation": "标签给出了每份的碳水化合物含量。"
+    },
+    {
+      "id": "word-calorie",
+      "english": "calorie",
+      "translation": "卡路里；热量单位",
+      "example": "A calorie is a unit used to describe energy in food.",
+      "exampleTranslation": "卡路里是描述食物能量的单位。"
+    },
+    {
+      "id": "word-fibre",
+      "english": "fibre",
+      "translation": "膳食纤维；纤维（英式）",
+      "example": "The label says this cereal contains fibre.",
+      "exampleTranslation": "标签上说这种谷物食品含膳食纤维。"
+    },
+    {
+      "id": "word-vitamin",
+      "english": "vitamin",
+      "translation": "维生素",
+      "example": "The package lists a vitamin in the ingredients.",
+      "exampleTranslation": "包装在成分中列出了一种维生素。"
+    },
+    {
+      "id": "word-mineral",
+      "english": "mineral",
+      "translation": "矿物质；矿物",
+      "example": "Calcium is a mineral mentioned on the label.",
+      "exampleTranslation": "钙是标签上提到的一种矿物质。"
+    },
+    {
+      "id": "word-supplement",
+      "english": "supplement",
+      "translation": "补充剂；补充物",
+      "example": "I want to ask the pharmacist about this supplement. I will ask about the supplement. I am going to ask about the supplement. I plan to ask about the supplement.",
+      "exampleTranslation": "我想向药剂师询问这种补充剂。 我会询问补充剂信息。 我打算询问补充剂信息。 我计划询问补充剂信息。"
+    },
+    {
+      "id": "word-dehydrate",
+      "english": "dehydrate",
+      "translation": "使脱水；去除水分",
+      "example": "Heat can dehydrate the body.",
+      "exampleTranslation": "高温可能使身体脱水。"
+    },
+    {
+      "id": "word-pulse",
+      "english": "pulse",
+      "translation": "脉搏；脉冲",
+      "example": "The nurse checked my pulse. I will have my pulse checked. I am going to have my pulse checked. I plan to have my pulse checked.",
+      "exampleTranslation": "护士检查了我的脉搏。 我会检查脉搏。 我打算检查脉搏。 我计划检查脉搏。"
+    },
+    {
+      "id": "word-heartbeat",
+      "english": "heartbeat",
+      "translation": "心跳",
+      "example": "The monitor records the heartbeat.",
+      "exampleTranslation": "监测仪记录心跳。"
+    },
+    {
+      "id": "word-insomnia",
+      "english": "insomnia",
+      "translation": "失眠",
+      "example": "I would like to discuss my insomnia with the doctor.",
+      "exampleTranslation": "我想和医生谈一谈失眠的情况。"
+    },
+    {
+      "id": "word-snore",
+      "english": "snore",
+      "translation": "打鼾",
+      "example": "My roommate says I snore at night.",
+      "exampleTranslation": "我的室友说我夜里打鼾。"
+    },
+    {
+      "id": "word-stamina",
+      "english": "stamina",
+      "translation": "耐力；持久力",
+      "example": "The coach asked about my stamina.",
+      "exampleTranslation": "教练询问了我的耐力情况。"
+    },
+    {
+      "id": "word-posture",
+      "english": "posture",
+      "translation": "姿势；体态",
+      "example": "The instructor demonstrated a comfortable posture.",
+      "exampleTranslation": "指导员示范了一种舒适的姿势。"
+    },
+    {
+      "id": "word-ankle",
+      "english": "ankle",
+      "translation": "脚踝",
+      "example": "My ankle hurts when I walk. I will describe my ankle pain. I am going to describe my ankle pain. I plan to describe my ankle pain.",
+      "exampleTranslation": "我走路时脚踝会痛。 我会描述脚踝疼痛。 我打算描述脚踝疼痛。 我计划描述脚踝疼痛。"
+    },
+    {
+      "id": "word-wrist",
+      "english": "wrist",
+      "translation": "手腕",
+      "example": "There is a bandage around my wrist.",
+      "exampleTranslation": "我的手腕上缠着绷带。"
+    },
+    {
+      "id": "word-elbow",
+      "english": "elbow",
+      "translation": "肘部",
+      "example": "I hurt my elbow in the fall.",
+      "exampleTranslation": "我摔倒时伤到了肘部。"
+    },
+    {
+      "id": "word-heel",
+      "english": "heel",
+      "translation": "脚跟；鞋跟",
+      "example": "The heel of my shoe is loose.",
+      "exampleTranslation": "我的鞋跟松了。"
+    },
+    {
+      "id": "word-spine",
+      "english": "spine",
+      "translation": "脊柱；书脊",
+      "example": "The picture shows the human spine.",
+      "exampleTranslation": "图片展示了人的脊柱。"
+    },
+    {
+      "id": "word-joint",
+      "english": "joint",
+      "translation": "关节；接头",
+      "example": "The knee is a joint in the leg.",
+      "exampleTranslation": "膝盖是腿部的一个关节。"
+    },
+    {
+      "id": "word-tendon",
+      "english": "tendon",
+      "translation": "肌腱",
+      "example": "The doctor explained the tendon injury.",
+      "exampleTranslation": "医生解释了肌腱受伤的情况。"
+    },
+    {
+      "id": "word-muscle",
+      "english": "muscle",
+      "translation": "肌肉",
+      "example": "This muscle feels sore. I will describe my muscle pain. I am going to describe my muscle pain. I plan to describe my muscle pain.",
+      "exampleTranslation": "这块肌肉感觉酸痛。 我会描述肌肉疼痛。 我打算描述肌肉疼痛。 我计划描述肌肉疼痛。"
+    },
+    {
+      "id": "word-strength",
+      "english": "strength",
+      "translation": "力量；优势",
+      "example": "The instructor asked about my arm strength.",
+      "exampleTranslation": "指导员询问了我的手臂力量。"
+    },
+    {
+      "id": "word-obesity",
+      "english": "obesity",
+      "translation": "肥胖；肥胖症",
+      "example": "The leaflet explains what obesity means.",
+      "exampleTranslation": "这份宣传页解释了肥胖症的含义。"
+    },
+    {
+      "id": "word-aerobic",
+      "english": "aerobic",
+      "translation": "有氧的",
+      "example": "The timetable includes an aerobic exercise class. I will ask about the aerobic class. I am going to ask about the aerobic class. I plan to ask about the aerobic class.",
+      "exampleTranslation": "课程表上有一节有氧运动课。 我会询问有氧运动课。 我打算询问有氧运动课。 我计划询问有氧运动课。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-wellbeing-day-1",
+      "title": "回看本场景词句 1",
+      "wordIds": [
+        "word-protein",
+        "word-carbohydrate",
+        "word-calorie",
+        "word-fibre",
+        "word-vitamin",
+        "word-mineral",
+        "word-supplement",
+        "word-dehydrate"
+      ]
+    },
+    {
+      "id": "group-scenario-wellbeing-day-2",
+      "title": "回看本场景词句 2",
+      "wordIds": [
+        "word-pulse",
+        "word-heartbeat",
+        "word-insomnia",
+        "word-snore",
+        "word-stamina",
+        "word-posture",
+        "word-ankle",
+        "word-wrist"
+      ]
+    },
+    {
+      "id": "group-scenario-wellbeing-day-3",
+      "title": "回看本场景词句 3",
+      "wordIds": [
+        "word-elbow",
+        "word-heel",
+        "word-spine",
+        "word-joint",
+        "word-tendon",
+        "word-muscle",
+        "word-strength",
+        "word-obesity"
+      ]
+    },
+    { "id": "group-scenario-wellbeing-day-4", "title": "回看本场景词句 4", "wordIds": ["word-aerobic"] },
+    {
+      "id": "group-scenario-wellbeing-day-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null, "choice2": null, "choice3": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会阅读蛋白质含量标签。", "b": "我会询问补充剂信息。" }
+    },
+    {
+      "key": "choice2",
+      "title": "这次想练的计划 2",
+      "values": { "a": "我会检查脉搏。", "b": "我会描述脚踝疼痛。" }
+    },
+    {
+      "key": "choice3",
+      "title": "这次想练的计划 3",
+      "values": { "a": "我会描述肌肉疼痛。", "b": "我会询问有氧运动课。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-wellbeing-day-teach-1",
+      "kind": "teach",
+      "title": "回看本场景词句 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-wellbeing-day-1"
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-teach-2",
+      "kind": "teach",
+      "title": "回看本场景词句 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-wellbeing-day-2"
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-teach-3",
+      "kind": "teach",
+      "title": "回看本场景词句 3",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-wellbeing-day-3"
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-teach-4",
+      "kind": "teach",
+      "title": "回看本场景词句 4",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-wellbeing-day-4"
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-teach-5",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-wellbeing-day-expressions"
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 protein 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "This food label lists the protein content.",
+      "lineTranslation": "这个食品标签列出了蛋白质含量。",
+      "requiresWordIds": ["word-protein", "word-carbohydrate"],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-1-target",
+          "english": "protein",
+          "translation": "蛋白质",
+          "wordIds": ["word-protein"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-1-other",
+          "english": "carbohydrate",
+          "translation": "碳水化合物",
+          "wordIds": ["word-carbohydrate"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 mineral 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Calcium is a mineral mentioned on the label.",
+      "lineTranslation": "钙是标签上提到的一种矿物质。",
+      "requiresWordIds": ["word-mineral", "word-supplement"],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-2-target",
+          "english": "mineral",
+          "translation": "矿物质；矿物",
+          "wordIds": ["word-mineral"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-2-other",
+          "english": "supplement",
+          "translation": "补充剂；补充物",
+          "wordIds": ["word-supplement"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 pulse 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The nurse checked my pulse.",
+      "lineTranslation": "护士检查了我的脉搏。",
+      "requiresWordIds": ["word-pulse", "word-heartbeat"],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-3-target",
+          "english": "pulse",
+          "translation": "脉搏；脉冲",
+          "wordIds": ["word-pulse"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-3-other",
+          "english": "heartbeat",
+          "translation": "心跳",
+          "wordIds": ["word-heartbeat"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 posture 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The instructor demonstrated a comfortable posture.",
+      "lineTranslation": "指导员示范了一种舒适的姿势。",
+      "requiresWordIds": ["word-posture", "word-ankle"],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-4-target",
+          "english": "posture",
+          "translation": "姿势；体态",
+          "wordIds": ["word-posture"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-4-other",
+          "english": "ankle",
+          "translation": "脚踝",
+          "wordIds": ["word-ankle"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-recognize-5",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 elbow 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "I hurt my elbow in the fall.",
+      "lineTranslation": "我摔倒时伤到了肘部。",
+      "requiresWordIds": ["word-elbow", "word-heel"],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-5-target",
+          "english": "elbow",
+          "translation": "肘部",
+          "wordIds": ["word-elbow"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-5-other",
+          "english": "heel",
+          "translation": "脚跟；鞋跟",
+          "wordIds": ["word-heel"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-recognize-6",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 strength 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The instructor asked about my arm strength.",
+      "lineTranslation": "指导员询问了我的手臂力量。",
+      "requiresWordIds": ["word-strength", "word-obesity"],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-6-target",
+          "english": "strength",
+          "translation": "力量；优势",
+          "wordIds": ["word-strength"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-recognize-6-other",
+          "english": "obesity",
+          "translation": "肥胖；肥胖症",
+          "wordIds": ["word-obesity"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会阅读蛋白质含量标签。",
+      "requiresWordIds": ["word-protein", "word-i"],
+      "tokens": ["I", "will", "read", "the", "protein", "label."],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-order-plan",
+          "english": "I will read the protein label.",
+          "translation": "我会阅读蛋白质含量标签。",
+          "wordIds": ["word-protein", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will read the protein label.",
+            "I am going to read the protein label.",
+            "I plan to read the protein label."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-protein",
+        "word-supplement",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-choose-choice1-a",
+          "english": "I will read the protein label.",
+          "translation": "我会阅读蛋白质含量标签。",
+          "wordIds": ["word-protein", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will read the protein label.",
+            "I am going to read the protein label.",
+            "I plan to read the protein label."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-choose-choice1-b",
+          "english": "I will ask about the supplement.",
+          "translation": "我会询问补充剂信息。",
+          "wordIds": ["word-supplement", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask about the supplement.",
+            "I am going to ask about the supplement.",
+            "I plan to ask about the supplement."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-protein",
+        "word-supplement",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-wellbeing-day-express-choice1-a",
+              "english": "I will read the protein label.",
+              "translation": "我会阅读蛋白质含量标签。",
+              "wordIds": ["word-protein", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will read the protein label.",
+                "I am going to read the protein label.",
+                "I plan to read the protein label."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-wellbeing-day-express-choice1-b",
+              "english": "I will ask about the supplement.",
+              "translation": "我会询问补充剂信息。",
+              "wordIds": ["word-supplement", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask about the supplement.",
+                "I am going to ask about the supplement.",
+                "I plan to ask about the supplement."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-choose-choice2",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-pulse",
+        "word-ankle",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-choose-choice2-a",
+          "english": "I will have my pulse checked.",
+          "translation": "我会检查脉搏。",
+          "wordIds": ["word-pulse", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will have my pulse checked.",
+            "I am going to have my pulse checked.",
+            "I plan to have my pulse checked."
+          ],
+          "effects": { "choice2": "a" }
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-choose-choice2-b",
+          "english": "I will describe my ankle pain.",
+          "translation": "我会描述脚踝疼痛。",
+          "wordIds": ["word-ankle", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will describe my ankle pain.",
+            "I am going to describe my ankle pain.",
+            "I plan to describe my ankle pain."
+          ],
+          "effects": { "choice2": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-express-choice2",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-pulse",
+        "word-ankle",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice2": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-wellbeing-day-express-choice2-a",
+              "english": "I will have my pulse checked.",
+              "translation": "我会检查脉搏。",
+              "wordIds": ["word-pulse", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will have my pulse checked.",
+                "I am going to have my pulse checked.",
+                "I plan to have my pulse checked."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice2": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-wellbeing-day-express-choice2-b",
+              "english": "I will describe my ankle pain.",
+              "translation": "我会描述脚踝疼痛。",
+              "wordIds": ["word-ankle", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will describe my ankle pain.",
+                "I am going to describe my ankle pain.",
+                "I plan to describe my ankle pain."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-choose-choice3",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-muscle",
+        "word-aerobic",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-choose-choice3-a",
+          "english": "I will describe my muscle pain.",
+          "translation": "我会描述肌肉疼痛。",
+          "wordIds": ["word-muscle", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will describe my muscle pain.",
+            "I am going to describe my muscle pain.",
+            "I plan to describe my muscle pain."
+          ],
+          "effects": { "choice3": "a" }
+        },
+        {
+          "id": "unit-scenario-wellbeing-day-choose-choice3-b",
+          "english": "I will ask about the aerobic class.",
+          "translation": "我会询问有氧运动课。",
+          "wordIds": ["word-aerobic", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask about the aerobic class.",
+            "I am going to ask about the aerobic class.",
+            "I plan to ask about the aerobic class."
+          ],
+          "effects": { "choice3": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-express-choice3",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-muscle",
+        "word-aerobic",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice3": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-wellbeing-day-express-choice3-a",
+              "english": "I will describe my muscle pain.",
+              "translation": "我会描述肌肉疼痛。",
+              "wordIds": ["word-muscle", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will describe my muscle pain.",
+                "I am going to describe my muscle pain.",
+                "I plan to describe my muscle pain."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice3": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-wellbeing-day-express-choice3-b",
+              "english": "I will ask about the aerobic class.",
+              "translation": "我会询问有氧运动课。",
+              "wordIds": ["word-aerobic", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask about the aerobic class.",
+                "I am going to ask about the aerobic class.",
+                "I plan to ask about the aerobic class."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-wellbeing-day-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-wellbeing-day-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 307,
+    "theme": "health",
+    "summary": "2500词进阶场景 · 营养标签与身体感受",
+    "minutes": 15
+  }
+}

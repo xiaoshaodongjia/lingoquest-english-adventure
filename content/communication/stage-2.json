@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "stageNumber": 2,
+  "tracks": [
+    {
+      "id": "communication-airtravel",
+      "title": "航班取消后改签",
+      "context": "原航班已取消；你希望改乘今天下午的直飞航班，并确认行李安排。",
+      "groupTitle": "航班变动与接续行程",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-airtravel-day",
+      "turns": [
+        {
+          "id": "communication-airtravel-turn-1",
+          "goal": "询问今天是否还有直飞航班",
+          "prompt": {
+            "speaker": "航空公司工作人员",
+            "english": "Your flight has been cancelled. How can I help with your new booking?",
+            "translation": "你的航班取消了。我可以怎样帮你重新订票？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you rebook me on the four o’clock flight?",
+              "translation": "可以帮我改签到四点的航班吗？",
+              "feedback": "这句是在请求改签到下午四点的航班；本轮需要询问今天是否还有直飞航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Certainly. I will rebook you on the four o’clock flight. We can discuss the ticket and luggage shortly. There is a direct flight at four today.",
+                "translation": "当然。我会帮你改签到四点的航班。 我们稍后说明机票和行李。今天四点有直飞航班。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Is there another direct flight today?",
+              "translation": "今天还有其他直飞航班吗？",
+              "feedback": "这句符合本轮目标：询问今天是否还有直飞航班。",
+              "response": {
+                "english": "Yes, there is a direct flight at four this afternoon.",
+                "translation": "有，今天下午四点有一班直飞航班。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Will my checked luggage go on the new flight?",
+              "translation": "我的托运行李会放到新航班上吗？",
+              "feedback": "这句是在确认托运行李会转到新航班；本轮需要询问今天是否还有直飞航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will transfer it to your new flight. We can discuss the ticket and luggage shortly. There is a direct flight at four today.",
+                "translation": "会，我们会把行李转到新航班。 我们稍后说明机票和行李。今天四点有直飞航班。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-airtravel-turn-2",
+          "goal": "请求改签到下午四点的航班",
+          "prompt": {
+            "speaker": "航空公司工作人员",
+            "english": "There is a direct flight at four. Would you like that one?",
+            "translation": "四点有直飞航班。你想坐那班吗？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is there another direct flight today?",
+              "translation": "今天还有其他直飞航班吗？",
+              "feedback": "这句是在询问今天是否还有直飞航班；本轮需要请求改签到下午四点的航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, there is a direct flight at four this afternoon. The flight time is four o’clock. Please confirm that flight so I can rebook you.",
+                "translation": "有，今天下午四点有一班直飞航班。 航班时间是四点。请确认那班航班，我才能帮你改签。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will my checked luggage go on the new flight?",
+              "translation": "我的托运行李会放到新航班上吗？",
+              "feedback": "这句是在确认托运行李会转到新航班；本轮需要请求改签到下午四点的航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will transfer it to your new flight. The flight time is four o’clock. Please confirm that flight so I can rebook you.",
+                "translation": "会，我们会把行李转到新航班。 航班时间是四点。请确认那班航班，我才能帮你改签。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you rebook me on the four o’clock flight?",
+              "translation": "可以帮我改签到四点的航班吗？",
+              "feedback": "这句符合本轮目标：请求改签到下午四点的航班。",
+              "response": {
+                "english": "Certainly. I will rebook you on the four o’clock flight.",
+                "translation": "当然。我会帮你改签到四点的航班。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-airtravel-turn-3",
+          "goal": "确认托运行李会转到新航班",
+          "prompt": {
+            "speaker": "航空公司工作人员",
+            "english": "You are booked on the four o’clock flight. We will transfer your checked luggage.",
+            "translation": "你已改签到四点的航班。我们会转运你的托运行李。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Will my checked luggage go on the new flight?",
+              "translation": "我的托运行李会放到新航班上吗？",
+              "feedback": "这句符合本轮目标：确认托运行李会转到新航班。",
+              "response": {
+                "english": "Yes, we will transfer it to your new flight.",
+                "translation": "会，我们会把行李转到新航班。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Is there another direct flight today?",
+              "translation": "今天还有其他直飞航班吗？",
+              "feedback": "这句是在询问今天是否还有直飞航班；本轮需要确认托运行李会转到新航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, there is a direct flight at four this afternoon. The new booking is confirmed. Your checked luggage will be transferred to it.",
+                "translation": "有，今天下午四点有一班直飞航班。 新的订票已确认。托运行李会转到那班航班。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you rebook me on the four o’clock flight?",
+              "translation": "可以帮我改签到四点的航班吗？",
+              "feedback": "这句是在请求改签到下午四点的航班；本轮需要确认托运行李会转到新航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Certainly. I will rebook you on the four o’clock flight. The new booking is confirmed. Your checked luggage will be transferred to it.",
+                "translation": "当然。我会帮你改签到四点的航班。 新的订票已确认。托运行李会转到那班航班。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-shopping",
+      "title": "申请换回正确尺码",
+      "context": "网上买的夹克收到的是小号，原订单是中号；你要换货并确认退货凭证。",
+      "groupTitle": "网上购物与售后",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-shopping-day",
+      "turns": [
+        {
+          "id": "communication-shopping-turn-1",
+          "goal": "说明收到尺码与订单不符",
+          "prompt": {
+            "speaker": "客服",
+            "english": "Customer support. What is wrong with your order?",
+            "translation": "客服中心。你的订单有什么问题？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you send me a medium replacement?",
+              "translation": "可以给我换寄一件中号吗？",
+              "feedback": "这句是在请求换成中号；本轮需要说明收到尺码与订单不符。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can send a medium jacket once the return is accepted. We can arrange a replacement. First, I see the size mismatch: small instead of medium.",
+                "translation": "可以，退货受理后我们可以寄中号夹克。 我们可以安排更换。先确认尺码不符：小号而不是中号。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Where can I get the return label?",
+              "translation": "我在哪里能拿到退货标签？",
+              "feedback": "这句是在询问如何获得退货标签；本轮需要说明收到尺码与订单不符。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "We will email you a prepaid return label. We can arrange a replacement. First, I see the size mismatch: small instead of medium.",
+                "translation": "我们会通过邮件发给你一张预付退货标签。 我们可以安排更换。先确认尺码不符：小号而不是中号。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I ordered a medium jacket, but received a small one.",
+              "translation": "我订了中号夹克，却收到了小号。",
+              "feedback": "这句符合本轮目标：说明收到尺码与订单不符。",
+              "response": {
+                "english": "I am sorry. You received a small jacket instead of a medium.",
+                "translation": "很抱歉。你收到的是小号，而不是中号夹克。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-shopping-turn-2",
+          "goal": "请求换成中号",
+          "prompt": {
+            "speaker": "客服",
+            "english": "We can offer a refund or a replacement. Which would you prefer?",
+            "translation": "可以退款或更换。你希望哪一种？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you send me a medium replacement?",
+              "translation": "可以给我换寄一件中号吗？",
+              "feedback": "这句符合本轮目标：请求换成中号。",
+              "response": {
+                "english": "Yes, we can send a medium jacket once the return is accepted.",
+                "translation": "可以，退货受理后我们可以寄中号夹克。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I ordered a medium jacket, but received a small one.",
+              "translation": "我订了中号夹克，却收到了小号。",
+              "feedback": "这句是在说明收到尺码与订单不符；本轮需要请求换成中号。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I am sorry. You received a small jacket instead of a medium. The wrong size is recorded. If you want a replacement, please confirm the medium size.",
+                "translation": "很抱歉。你收到的是小号，而不是中号夹克。 尺码错误已记下。如果要更换，请确认中号。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Where can I get the return label?",
+              "translation": "我在哪里能拿到退货标签？",
+              "feedback": "这句是在询问如何获得退货标签；本轮需要请求换成中号。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "We will email you a prepaid return label. The wrong size is recorded. If you want a replacement, please confirm the medium size.",
+                "translation": "我们会通过邮件发给你一张预付退货标签。 尺码错误已记下。如果要更换，请确认中号。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-shopping-turn-3",
+          "goal": "询问如何获得退货标签",
+          "prompt": {
+            "speaker": "客服",
+            "english": "We will replace it with a medium. Please return the small jacket first.",
+            "translation": "我们会换成中号。请先退回小号夹克。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I ordered a medium jacket, but received a small one.",
+              "translation": "我订了中号夹克，却收到了小号。",
+              "feedback": "这句是在说明收到尺码与订单不符；本轮需要询问如何获得退货标签。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I am sorry. You received a small jacket instead of a medium. The medium replacement is arranged. The return label will arrive by email.",
+                "translation": "很抱歉。你收到的是小号，而不是中号夹克。 中号更换已安排。退货标签会通过邮件发送。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Where can I get the return label?",
+              "translation": "我在哪里能拿到退货标签？",
+              "feedback": "这句符合本轮目标：询问如何获得退货标签。",
+              "response": {
+                "english": "We will email you a prepaid return label.",
+                "translation": "我们会通过邮件发给你一张预付退货标签。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you send me a medium replacement?",
+              "translation": "可以给我换寄一件中号吗？",
+              "feedback": "这句是在请求换成中号；本轮需要询问如何获得退货标签。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can send a medium jacket once the return is accepted. The medium replacement is arranged. The return label will arrive by email.",
+                "translation": "可以，退货受理后我们可以寄中号夹克。 中号更换已安排。退货标签会通过邮件发送。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-banking",
+      "title": "向银行报告陌生交易",
+      "context": "你发现一笔不认识的卡交易，需要冻结卡并确认争议申报流程。",
+      "groupTitle": "银行业务与账户安全",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-banking-day",
+      "turns": [
+        {
+          "id": "communication-banking-turn-1",
+          "goal": "说明有一笔不认识的交易",
+          "prompt": {
+            "speaker": "银行工作人员",
+            "english": "How can I help with your account today?",
+            "translation": "今天需要我怎样帮助处理你的账户？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "There is a card transaction I do not recognise.",
+              "translation": "有一笔卡交易我不认识。",
+              "feedback": "这句符合本轮目标：说明有一笔不认识的交易。",
+              "response": {
+                "english": "I understand. We will look into the unrecognised transaction.",
+                "translation": "明白。我们会核查这笔不认识的交易。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please freeze my card now.",
+              "translation": "请现在冻结我的卡。",
+              "feedback": "这句是在请求立即冻结银行卡；本轮需要说明有一笔不认识的交易。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Your card is now frozen, so new payments will be blocked. We can explain the next steps, but first we need to identify the unrecognised transaction.",
+                "translation": "你的卡已冻结，新的付款将被阻止。 我们可以说明后续步骤，但先要确认那笔不认识的交易。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How do I submit a dispute for that transaction?",
+              "translation": "那笔交易的争议应该怎样提交？",
+              "feedback": "这句是在询问如何提交交易争议；本轮需要说明有一笔不认识的交易。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Complete the dispute form in your banking app. We can explain the next steps, but first we need to identify the unrecognised transaction.",
+                "translation": "请在银行应用里填写争议申报表。 我们可以说明后续步骤，但先要确认那笔不认识的交易。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-banking-turn-2",
+          "goal": "请求立即冻结银行卡",
+          "prompt": {
+            "speaker": "银行工作人员",
+            "english": "We are investigating the transaction. Would you like us to freeze the card?",
+            "translation": "我们正在核查交易。需要我们冻结卡吗？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "There is a card transaction I do not recognise.",
+              "translation": "有一笔卡交易我不认识。",
+              "feedback": "这句是在说明有一笔不认识的交易；本轮需要请求立即冻结银行卡。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. We will look into the unrecognised transaction. The transaction is being checked. Please confirm freezing the card to stop new payments.",
+                "translation": "明白。我们会核查这笔不认识的交易。 交易正在核查。请确认冻结卡以阻止新付款。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please freeze my card now.",
+              "translation": "请现在冻结我的卡。",
+              "feedback": "这句符合本轮目标：请求立即冻结银行卡。",
+              "response": {
+                "english": "Your card is now frozen, so new payments will be blocked.",
+                "translation": "你的卡已冻结，新的付款将被阻止。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How do I submit a dispute for that transaction?",
+              "translation": "那笔交易的争议应该怎样提交？",
+              "feedback": "这句是在询问如何提交交易争议；本轮需要请求立即冻结银行卡。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Complete the dispute form in your banking app. The transaction is being checked. Please confirm freezing the card to stop new payments.",
+                "translation": "请在银行应用里填写争议申报表。 交易正在核查。请确认冻结卡以阻止新付款。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-banking-turn-3",
+          "goal": "询问如何提交交易争议",
+          "prompt": {
+            "speaker": "银行工作人员",
+            "english": "The card is frozen. You can also dispute the transaction.",
+            "translation": "卡已冻结。你还可以对交易提出争议。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "There is a card transaction I do not recognise.",
+              "translation": "有一笔卡交易我不认识。",
+              "feedback": "这句是在说明有一笔不认识的交易；本轮需要询问如何提交交易争议。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. We will look into the unrecognised transaction. The card is already frozen. For the dispute, complete the form in your banking app.",
+                "translation": "明白。我们会核查这笔不认识的交易。 卡已经冻结。要提交争议，请在银行应用里填表。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please freeze my card now.",
+              "translation": "请现在冻结我的卡。",
+              "feedback": "这句是在请求立即冻结银行卡；本轮需要询问如何提交交易争议。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Your card is now frozen, so new payments will be blocked. The card is already frozen. For the dispute, complete the form in your banking app.",
+                "translation": "你的卡已冻结，新的付款将被阻止。 卡已经冻结。要提交争议，请在银行应用里填表。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How do I submit a dispute for that transaction?",
+              "translation": "那笔交易的争议应该怎样提交？",
+              "feedback": "这句符合本轮目标：询问如何提交交易争议。",
+              "response": {
+                "english": "Complete the dispute form in your banking app.",
+                "translation": "请在银行应用里填写争议申报表。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication-digital",
+      "title": "请同事帮助打开文件",
+      "context": "共享文件无法打开；你要说明问题、确认权限并申请可读的副本。",
+      "groupTitle": "手机电脑与数字沟通",
+      "stageNumber": 2,
+      "sourceUnitId": "unit-scenario-digital-day",
+      "turns": [
+        {
+          "id": "communication-digital-turn-1",
+          "goal": "说明共享文件无法打开",
+          "prompt": {
+            "speaker": "同事",
+            "english": "Did you receive the file I shared?",
+            "translation": "收到我共享的文件了吗？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you check my access permission?",
+              "translation": "可以检查一下我的访问权限吗？",
+              "feedback": "这句是在请求检查自己的访问权限；本轮需要说明共享文件无法打开。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. I will give your account permission to view it. We can discuss a copy later. First, let us check the file that will not open.",
+                "translation": "当然。我会给你的账户开通查看权限。 稍后可以说明副本。我们先检查打不开的文件。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Yes, but I cannot open the shared file.",
+              "translation": "收到了，但我打不开这个共享文件。",
+              "feedback": "这句符合本轮目标：说明共享文件无法打开。",
+              "response": {
+                "english": "Thanks for telling me. I will check why it will not open.",
+                "translation": "谢谢你告诉我。我会查看为什么打不开。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you send me a PDF copy as well?",
+              "translation": "也可以发给我一份PDF副本吗？",
+              "feedback": "这句是在请求发送PDF副本；本轮需要说明共享文件无法打开。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, I will email you the PDF copy. We can discuss a copy later. First, let us check the file that will not open.",
+                "translation": "可以，我会通过邮件给你发PDF副本。 稍后可以说明副本。我们先检查打不开的文件。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-digital-turn-2",
+          "goal": "请求检查自己的访问权限",
+          "prompt": {
+            "speaker": "同事",
+            "english": "The file works for me. Your access may be restricted.",
+            "translation": "我这里文件可以用。你的访问可能受限制了。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Yes, but I cannot open the shared file.",
+              "translation": "收到了，但我打不开这个共享文件。",
+              "feedback": "这句是在说明共享文件无法打开；本轮需要请求检查自己的访问权限。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thanks for telling me. I will check why it will not open. The file problem is noted. Let me check permission for your account first.",
+                "translation": "谢谢你告诉我。我会查看为什么打不开。 文件问题已记下。我先检查你的账户权限。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Could you send me a PDF copy as well?",
+              "translation": "也可以发给我一份PDF副本吗？",
+              "feedback": "这句是在请求发送PDF副本；本轮需要请求检查自己的访问权限。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, I will email you the PDF copy. The file problem is noted. Let me check permission for your account first.",
+                "translation": "可以，我会通过邮件给你发PDF副本。 文件问题已记下。我先检查你的账户权限。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you check my access permission?",
+              "translation": "可以检查一下我的访问权限吗？",
+              "feedback": "这句符合本轮目标：请求检查自己的访问权限。",
+              "response": {
+                "english": "Of course. I will give your account permission to view it.",
+                "translation": "当然。我会给你的账户开通查看权限。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-digital-turn-3",
+          "goal": "请求发送PDF副本",
+          "prompt": {
+            "speaker": "同事",
+            "english": "Your account now has access. If it still fails, I can send a copy.",
+            "translation": "你的账户现在有权限了。如果仍然打不开，我可以发副本。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you send me a PDF copy as well?",
+              "translation": "也可以发给我一份PDF副本吗？",
+              "feedback": "这句符合本轮目标：请求发送PDF副本。",
+              "response": {
+                "english": "Yes, I will email you the PDF copy.",
+                "translation": "可以，我会通过邮件给你发PDF副本。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Yes, but I cannot open the shared file.",
+              "translation": "收到了，但我打不开这个共享文件。",
+              "feedback": "这句是在说明共享文件无法打开；本轮需要请求发送PDF副本。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thanks for telling me. I will check why it will not open. Access is now enabled. I can also email a PDF copy if that helps.",
+                "translation": "谢谢你告诉我。我会查看为什么打不开。 访问已开通。如果有帮助，我也可以通过邮件发PDF副本。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you check my access permission?",
+              "translation": "可以检查一下我的访问权限吗？",
+              "feedback": "这句是在请求检查自己的访问权限；本轮需要请求发送PDF副本。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. I will give your account permission to view it. Access is now enabled. I can also email a PDF copy if that helps.",
+                "translation": "当然。我会给你的账户开通查看权限。 访问已开通。如果有帮助，我也可以通过邮件发PDF副本。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

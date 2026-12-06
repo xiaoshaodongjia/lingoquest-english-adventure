@@ -1,0 +1,1107 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-shopping-service-day",
+  "type": "application",
+  "title": "综合：处理样例收据，再寄出给定礼物包",
+  "description": "在11月25日虚构服务台选面包店或花店礼物包、围巾退款或换货、邮寄或快递，再按三项选择请求并读明确模拟回复。",
+  "contextDefaults": { "shop": null, "action": null, "method": null },
+  "words": [
+    {
+      "id": "word-bakery",
+      "english": "bakery",
+      "translation": "面包店",
+      "example": "The bakery parcel has some bread. The florist parcel has flowers. The parcel from the bakery, please. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? Could I have a refund for this scarf, please? Please post the parcel from the bakery. May I have a refund for this scarf, please? Can you post the parcel from the bakery, please? I would like a refund for this scarf. I'd like you to post the parcel from the bakery, please. I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? Could I have a refund for this scarf, please? I'd like the courier to deliver the parcel from the bakery, please. May I have a refund for this scarf, please? Can the courier deliver the parcel from the bakery, please? I would like a refund for this scarf. Would the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? Could I have an exchange for this scarf, please? Please post the parcel from the bakery. May I have an exchange for this scarf, please? Can you post the parcel from the bakery, please? I would like an exchange for this scarf. I'd like you to post the parcel from the bakery, please. I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? Could I have an exchange for this scarf, please? I'd like the courier to deliver the parcel from the bakery, please. May I have an exchange for this scarf, please? Can the courier deliver the parcel from the bakery, please? I would like an exchange for this scarf. Would the courier deliver the parcel from the bakery, please?",
+      "exampleTranslation": "面包店包裹里有一些面包；花店包裹里有花。 请用面包店的包裹。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？"
+    },
+    {
+      "id": "word-parcel",
+      "english": "parcel",
+      "translation": "包裹",
+      "example": "The bakery parcel has some bread. The florist parcel has flowers. The parcel from the bakery, please. The parcel from the florist, please. Please post the parcel. Please have the courier deliver the parcel. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "面包店包裹里有一些面包；花店包裹里有花。 请用面包店的包裹。 请用花店的包裹。 请邮寄这个包裹。 请安排快递员递送这个包裹。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The bakery parcel has some bread. The florist parcel has flowers.",
+      "exampleTranslation": "面包店包裹里有一些面包；花店包裹里有花。"
+    },
+    {
+      "id": "word-some",
+      "english": "some",
+      "translation": "一些；若干",
+      "example": "The bakery parcel has some bread. The florist parcel has flowers.",
+      "exampleTranslation": "面包店包裹里有一些面包；花店包裹里有花。"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "The bakery parcel has some bread. The florist parcel has flowers.",
+      "exampleTranslation": "面包店包裹里有一些面包；花店包裹里有花。"
+    },
+    {
+      "id": "word-florist",
+      "english": "florist",
+      "translation": "花商；花店",
+      "example": "The bakery parcel has some bread. The florist parcel has flowers. The parcel from the florist, please. I'd like a refund for this scarf. Could you post the parcel from the florist, please? Could I have a refund for this scarf, please? Please post the parcel from the florist. May I have a refund for this scarf, please? Can you post the parcel from the florist, please? I would like a refund for this scarf. I'd like you to post the parcel from the florist, please. I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? Could I have a refund for this scarf, please? I'd like the courier to deliver the parcel from the florist, please. May I have a refund for this scarf, please? Can the courier deliver the parcel from the florist, please? I would like a refund for this scarf. Would the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? Could I have an exchange for this scarf, please? Please post the parcel from the florist. May I have an exchange for this scarf, please? Can you post the parcel from the florist, please? I would like an exchange for this scarf. I'd like you to post the parcel from the florist, please. I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please? Could I have an exchange for this scarf, please? I'd like the courier to deliver the parcel from the florist, please. May I have an exchange for this scarf, please? Can the courier deliver the parcel from the florist, please? I would like an exchange for this scarf. Would the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "面包店包裹里有一些面包；花店包裹里有花。 请用花店的包裹。 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-flower",
+      "english": "flower",
+      "translation": "花；花朵",
+      "example": "The bakery parcel has some bread. The florist parcel has flowers.",
+      "exampleTranslation": "面包店包裹里有一些面包；花店包裹里有花。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+    },
+    {
+      "id": "word-receipt",
+      "english": "receipt",
+      "translation": "收据",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf. I would like a refund for this scarf. I would like an exchange for this scarf. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。 我想给这条围巾退款。 我想给这条围巾换货。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-refund",
+      "english": "refund",
+      "translation": "退款",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf. I would like a refund for this scarf. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。 我想给这条围巾退款。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+    },
+    {
+      "id": "word-or",
+      "english": "or",
+      "translation": "或者；还是",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+    },
+    {
+      "id": "word-exchange",
+      "english": "exchange",
+      "translation": "换货；交换",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf. I would like an exchange for this scarf. I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。 我想给这条围巾换货。 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-for",
+      "english": "for",
+      "translation": "为；给；为了",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf. I would like a refund for this scarf. I would like an exchange for this scarf. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。 我想给这条围巾退款。 我想给这条围巾换货。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-another",
+      "english": "another",
+      "translation": "另一个；再一个",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+    },
+    {
+      "id": "word-blue",
+      "english": "blue",
+      "translation": "蓝色；蓝色的",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+    },
+    {
+      "id": "word-wool",
+      "english": "wool",
+      "translation": "羊毛",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+    },
+    {
+      "id": "word-scarf",
+      "english": "scarf",
+      "translation": "围巾",
+      "example": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf. I would like a refund for this scarf. I would like an exchange for this scarf. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。 我想给这条围巾退款。 我想给这条围巾换货。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资两元；快递配送费四元。"
+    },
+    {
+      "id": "word-postage",
+      "english": "postage",
+      "translation": "邮资",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资两元；快递配送费四元。"
+    },
+    {
+      "id": "word-post",
+      "english": "post",
+      "translation": "邮寄；邮政",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan. Please post the parcel. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please?",
+      "exampleTranslation": "邮寄邮资两元；快递配送费四元。 请邮寄这个包裹。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？"
+    },
+    {
+      "id": "word-courier",
+      "english": "courier",
+      "translation": "快递员",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan. Please have the courier deliver the parcel. I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "邮寄邮资两元；快递配送费四元。 请安排快递员递送这个包裹。 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-delivery",
+      "english": "delivery",
+      "translation": "递送；配送",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资两元；快递配送费四元。"
+    },
+    {
+      "id": "word-cost",
+      "english": "cost",
+      "translation": "花费；价钱为",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资两元；快递配送费四元。"
+    },
+    {
+      "id": "word-four",
+      "english": "four",
+      "translation": "四",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资两元；快递配送费四元。"
+    },
+    {
+      "id": "word-stamp",
+      "english": "stamp",
+      "translation": "邮票",
+      "example": "The stamp is on the envelope.",
+      "exampleTranslation": "邮票在信封上。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The stamp is on the envelope.",
+      "exampleTranslation": "邮票在信封上。"
+    },
+    {
+      "id": "word-envelope",
+      "english": "envelope",
+      "translation": "信封",
+      "example": "The stamp is on the envelope.",
+      "exampleTranslation": "邮票在信封上。"
+    },
+    {
+      "id": "word-from",
+      "english": "from",
+      "translation": "来自；从",
+      "example": "The parcel from the bakery, please. The parcel from the florist, please. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "请用面包店的包裹。 请用花店的包裹。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The parcel from the bakery, please. The parcel from the florist, please. Please post the parcel. Please have the courier deliver the parcel. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "请用面包店的包裹。 请用花店的包裹。 请邮寄这个包裹。 请安排快递员递送这个包裹。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I would like a refund for this scarf. I would like an exchange for this scarf. I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "我想给这条围巾退款。 我想给这条围巾换货。 我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-deliver",
+      "english": "deliver",
+      "translation": "递送；配送",
+      "example": "Please have the courier deliver the parcel. I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "请安排快递员递送这个包裹。 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "I'd like a refund for this scarf. Could you post the parcel from the bakery, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like an exchange for this scarf. Could you post the parcel from the bakery, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please? I'd like a refund for this scarf. Could you post the parcel from the florist, please? I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please? I'd like an exchange for this scarf. Could you post the parcel from the florist, please? I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+      "exampleTranslation": "我想给这条围巾退款。可以请你邮寄面包店的包裹吗？ 我想给这条围巾退款。可以请快递员递送面包店的包裹吗？ 我想给这条围巾换货。可以请你邮寄面包店的包裹吗？ 我想给这条围巾换货。可以请快递员递送面包店的包裹吗？ 我想给这条围巾退款。可以请你邮寄花店的包裹吗？ 我想给这条围巾退款。可以请快递员递送花店的包裹吗？ 我想给这条围巾换货。可以请你邮寄花店的包裹吗？ 我想给这条围巾换货。可以请快递员递送花店的包裹吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-shopping-service-day-1",
+      "title": "给定礼物包与独立收据",
+      "wordIds": [
+        "word-bakery",
+        "word-parcel",
+        "word-have",
+        "word-some",
+        "word-bread",
+        "word-florist",
+        "word-flower",
+        "word-this",
+        "word-receipt",
+        "word-a",
+        "word-refund",
+        "word-eight"
+      ]
+    },
+    {
+      "id": "group-shopping-service-day-2",
+      "title": "两种售后与寄递报价",
+      "wordIds": [
+        "word-or",
+        "word-exchange",
+        "word-for",
+        "word-another",
+        "word-blue",
+        "word-wool",
+        "word-scarf",
+        "word-two",
+        "word-postage",
+        "word-post",
+        "word-courier",
+        "word-delivery"
+      ]
+    },
+    {
+      "id": "group-shopping-service-day-3",
+      "title": "结合三项选择提出两个请求",
+      "wordIds": [
+        "word-cost",
+        "word-four",
+        "word-stamp",
+        "word-on",
+        "word-envelope",
+        "word-from",
+        "word-please",
+        "word-like",
+        "word-deliver",
+        "word-can"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "shop",
+      "title": "本次寄件的给定礼物包来源",
+      "values": { "bakery": "面包店礼物包，内有一些面包", "florist": "花店礼物包，内有花" }
+    },
+    {
+      "key": "action",
+      "title": "本次样例围巾售后",
+      "values": { "refund": "八元样例退款完成", "exchange": "同款蓝色羊毛围巾换货完成" }
+    },
+    {
+      "key": "method",
+      "title": "本次礼物包寄递方式与报价",
+      "values": {
+        "post": "邮寄；邮资两元；计划11月26日递送",
+        "courier": "快递；配送费四元；计划11月26日递送"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-shopping-service-day-teach-1",
+      "kind": "teach",
+      "title": "给定礼物包与独立收据",
+      "prompt": "两个过程分开：处理已给定八元围巾收据，寄一个已备好的样例礼物包。先看八种完整请求。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-service-day-1"
+    },
+    {
+      "id": "unit-shopping-service-day-teach-2",
+      "kind": "teach",
+      "title": "两种售后与寄递报价",
+      "prompt": "所有费用和日期都是11月25日模型卡直接给定；两包、两种售后、两种寄递都明确可选。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-service-day-2"
+    },
+    {
+      "id": "unit-shopping-service-day-teach-3",
+      "kind": "teach",
+      "title": "结合三项选择提出两个请求",
+      "prompt": "完整请求后才读回复；回复只确认售后完成、包裹收取和次日计划，不提前说已送达。",
+      "requiresWordIds": [],
+      "groupId": "group-shopping-service-day-3"
+    },
+    {
+      "id": "unit-shopping-service-day-gift-sources",
+      "kind": "recognize",
+      "title": "读两张已备好礼物包资料",
+      "prompt": "本课日期固定11月25日。面包店包内有一些面包，花店包内有花；两包均为给定样例，不需要购物或装包。",
+      "requiresWordIds": [
+        "word-bakery",
+        "word-parcel",
+        "word-have",
+        "word-some",
+        "word-bread",
+        "word-florist",
+        "word-flower"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The bakery parcel has some bread. The florist parcel has flowers.",
+      "lineTranslation": "面包店包裹里有一些面包；花店包裹里有花。",
+      "options": [
+        {
+          "id": "shopping-service-day-gift-sources-match",
+          "english": "The bakery parcel has some bread. The florist parcel has flowers.",
+          "translation": "面包店包裹里有一些面包；花店包裹里有花。",
+          "wordIds": [
+            "word-bakery",
+            "word-parcel",
+            "word-have",
+            "word-some",
+            "word-bread",
+            "word-florist",
+            "word-flower"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：面包店包裹里有一些面包；花店包裹里有花。"
+        },
+        {
+          "id": "shopping-service-day-gift-sources-other",
+          "english": "The bakery parcel has flowers. The florist parcel has some bread.",
+          "translation": "面包店包裹里有花；花店包裹里有一些面包。",
+          "wordIds": [
+            "word-bakery",
+            "word-parcel",
+            "word-have",
+            "word-flower",
+            "word-florist",
+            "word-some",
+            "word-bread"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“面包店包裹里有一些面包；花店包裹里有花。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-receipt-options",
+      "kind": "recognize",
+      "title": "读另一笔已给定围巾购买的售后",
+      "prompt": "这笔售后与礼物包分开：虚构收据已给定蓝色羊毛围巾八元。售后卡明确可退八元，或换另一条同款围巾；尚未完成。",
+      "requiresWordIds": [
+        "word-this",
+        "word-receipt",
+        "word-a",
+        "word-refund",
+        "word-eight",
+        "word-or",
+        "word-exchange",
+        "word-for",
+        "word-another",
+        "word-blue",
+        "word-wool",
+        "word-scarf",
+        "word-two"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+      "lineTranslation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。",
+      "options": [
+        {
+          "id": "shopping-service-day-receipt-options-match",
+          "english": "This sample receipt allows a refund of eight yuan or an exchange for another blue wool scarf.",
+          "translation": "这张样例收据允许退八元或换另一条蓝色羊毛围巾。",
+          "wordIds": [
+            "word-this",
+            "word-receipt",
+            "word-a",
+            "word-refund",
+            "word-eight",
+            "word-or",
+            "word-exchange",
+            "word-for",
+            "word-another",
+            "word-blue",
+            "word-wool",
+            "word-scarf"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这张样例收据允许退八元或换另一条蓝色羊毛围巾。"
+        },
+        {
+          "id": "shopping-service-day-receipt-options-other",
+          "english": "This sample receipt allows a refund of two yuan.",
+          "translation": "这张样例收据允许退两元。",
+          "wordIds": ["word-this", "word-receipt", "word-a", "word-refund", "word-two"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这张样例收据允许退八元或换另一条蓝色羊毛围巾。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-given-fees",
+      "kind": "recognize",
+      "title": "读本课两种收件服务报价",
+      "prompt": "本模型明确两个礼物包都可邮寄或快递。邮资两元，快递费四元，均计划11月26日递送；只读给定费用。",
+      "requiresWordIds": [
+        "word-postage",
+        "word-two",
+        "word-post",
+        "word-courier",
+        "word-delivery",
+        "word-cost",
+        "word-four"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "lineTranslation": "邮寄邮资两元；快递配送费四元。",
+      "options": [
+        {
+          "id": "shopping-service-day-given-fees-match",
+          "english": "Postage is two yuan by post. Courier delivery costs four yuan.",
+          "translation": "邮寄邮资两元；快递配送费四元。",
+          "wordIds": [
+            "word-postage",
+            "word-two",
+            "word-post",
+            "word-courier",
+            "word-delivery",
+            "word-cost",
+            "word-four"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：邮寄邮资两元；快递配送费四元。"
+        },
+        {
+          "id": "shopping-service-day-given-fees-other",
+          "english": "Postage is four yuan by post. Courier delivery costs two yuan.",
+          "translation": "邮寄邮资四元；快递配送费两元。",
+          "wordIds": [
+            "word-postage",
+            "word-four",
+            "word-post",
+            "word-courier",
+            "word-delivery",
+            "word-cost",
+            "word-two"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“邮寄邮资两元；快递配送费四元。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-order-envelope",
+      "kind": "order",
+      "title": "复习独立信件图的邮票位置",
+      "prompt": "这张独立信件图只练邮票和信封，不是后面选择的礼物包。",
+      "requiresWordIds": ["word-stamp", "word-on", "word-envelope"],
+      "tokens": ["The stamp", "is", "on the envelope"],
+      "options": [
+        {
+          "id": "shopping-service-day-order-envelope-sentence",
+          "english": "The stamp is on the envelope.",
+          "translation": "邮票在信封上。",
+          "wordIds": ["word-stamp", "word-on", "word-envelope"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：邮票在信封上。"
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-choose-shop",
+      "kind": "choice",
+      "title": "选择本次要寄的礼物包来源",
+      "prompt": "两件礼物包均已给定且备好，选择面包店来源或花店来源。",
+      "requiresWordIds": ["word-parcel", "word-from", "word-bakery", "word-please", "word-florist"],
+      "speaker": "模拟服务台接待员",
+      "line": "Which prepared sample parcel would you like?",
+      "lineTranslation": "你想用哪个已经备好的样例包裹？",
+      "options": [
+        {
+          "id": "shopping-service-day-choose-shop-bakery",
+          "english": "The parcel from the bakery, please.",
+          "translation": "请用面包店的包裹。",
+          "wordIds": ["word-parcel", "word-from", "word-bakery", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“面包店礼物包”，后续按这个真实选择表达。",
+          "effects": { "shop": "bakery" }
+        },
+        {
+          "id": "shopping-service-day-choose-shop-florist",
+          "english": "The parcel from the florist, please.",
+          "translation": "请用花店的包裹。",
+          "wordIds": ["word-parcel", "word-from", "word-florist", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“花店礼物包”，后续按这个真实选择表达。",
+          "effects": { "shop": "florist" }
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-choose-action",
+      "kind": "choice",
+      "title": "选择独立围巾收据的售后",
+      "prompt": "选择八元退款或同款换货；这一步只表达售后请求意愿，不更改礼物包来源。",
+      "requiresWordIds": ["word-like", "word-a", "word-refund", "word-for", "word-scarf", "word-exchange"],
+      "speaker": "模拟服务台接待员",
+      "line": "Would you like a refund or an exchange for your sample scarf receipt?",
+      "lineTranslation": "这张样例围巾收据你想退款还是换货？",
+      "options": [
+        {
+          "id": "shopping-service-day-choose-action-refund",
+          "english": "I would like a refund for this scarf.",
+          "translation": "我想给这条围巾退款。",
+          "wordIds": ["word-like", "word-a", "word-refund", "word-for", "word-scarf"],
+          "acceptable": true,
+          "feedback": "你选择了“退款”，后续按这个真实选择表达。",
+          "effects": { "action": "refund" }
+        },
+        {
+          "id": "shopping-service-day-choose-action-exchange",
+          "english": "I would like an exchange for this scarf.",
+          "translation": "我想给这条围巾换货。",
+          "wordIds": ["word-like", "word-a", "word-exchange", "word-for", "word-scarf"],
+          "acceptable": true,
+          "feedback": "你选择了“换货”，后续按这个真实选择表达。",
+          "effects": { "action": "exchange" }
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-choose-method",
+      "kind": "choice",
+      "title": "选择礼物包的寄递方式",
+      "prompt": "邮寄邮资两元，快递配送费四元，两种都计划11月26日递送。费用不用计算。",
+      "requiresWordIds": ["word-please", "word-post", "word-parcel", "word-courier", "word-deliver"],
+      "speaker": "模拟服务台接待员",
+      "line": "Would you like post or courier delivery for your chosen parcel?",
+      "lineTranslation": "你想给所选包裹用邮寄还是快递？",
+      "clarification": {
+        "english": "Is the delivery date the same for both services in this exercise?",
+        "translation": "本练习两种服务的递送日期相同吗？",
+        "reply": "Yes. Both sample services plan delivery for November 26.",
+        "replyTranslation": "相同，两种样例服务都计划11月26日递送。"
+      },
+      "options": [
+        {
+          "id": "shopping-service-day-choose-method-post",
+          "english": "Please post the parcel.",
+          "translation": "请邮寄这个包裹。",
+          "wordIds": ["word-please", "word-post", "word-parcel"],
+          "acceptable": true,
+          "feedback": "你选择了“邮寄”，后续按这个真实选择表达。",
+          "effects": { "method": "post" }
+        },
+        {
+          "id": "shopping-service-day-choose-method-courier",
+          "english": "Please have the courier deliver the parcel.",
+          "translation": "请安排快递员递送这个包裹。",
+          "wordIds": ["word-please", "word-courier", "word-deliver", "word-parcel"],
+          "acceptable": true,
+          "feedback": "你选择了“快递”，后续按这个真实选择表达。",
+          "effects": { "method": "courier" }
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-express-final",
+      "kind": "express",
+      "title": "按三个选择提出售后与寄递请求",
+      "prompt": "礼物包来源、围巾售后和寄递方式都已选好。两个请求分别说清，再读本模拟的明确回复。",
+      "requiresWordIds": [
+        "word-like",
+        "word-a",
+        "word-refund",
+        "word-for",
+        "word-scarf",
+        "word-can",
+        "word-post",
+        "word-parcel",
+        "word-from",
+        "word-bakery",
+        "word-please",
+        "word-courier",
+        "word-deliver",
+        "word-exchange",
+        "word-florist"
+      ],
+      "speaker": "模拟服务台接待员",
+      "cases": [
+        {
+          "when": { "shop": "bakery", "action": "refund", "method": "post" },
+          "prompt": "你选了面包店礼物包、围巾退款和邮寄。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-bakery-refund-post",
+              "english": "I'd like a refund for this scarf. Could you post the parcel from the bakery, please?",
+              "translation": "我想给这条围巾退款。可以请你邮寄面包店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-refund",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-post",
+                "word-parcel",
+                "word-from",
+                "word-bakery",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The sample refund of eight yuan is complete. The parcel from the bakery is accepted for post. Postage is two yuan. Delivery is planned for November 26.”——八元样例退款完成；面包店礼物包已被收取用于邮寄，报价邮资两元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have a refund for this scarf, please? Please post the parcel from the bakery.",
+                "May I have a refund for this scarf, please? Can you post the parcel from the bakery, please?",
+                "I would like a refund for this scarf. I'd like you to post the parcel from the bakery, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "bakery", "action": "refund", "method": "courier" },
+          "prompt": "你选了面包店礼物包、围巾退款和快递。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-bakery-refund-courier",
+              "english": "I'd like a refund for this scarf. Could the courier deliver the parcel from the bakery, please?",
+              "translation": "我想给这条围巾退款。可以请快递员递送面包店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-refund",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-courier",
+                "word-deliver",
+                "word-parcel",
+                "word-from",
+                "word-bakery",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The sample refund of eight yuan is complete. The parcel from the bakery is accepted for courier delivery. Delivery costs four yuan. Delivery is planned for November 26.”——八元样例退款完成；面包店礼物包已被收取用于快递，报价配送费四元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have a refund for this scarf, please? I'd like the courier to deliver the parcel from the bakery, please.",
+                "May I have a refund for this scarf, please? Can the courier deliver the parcel from the bakery, please?",
+                "I would like a refund for this scarf. Would the courier deliver the parcel from the bakery, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "bakery", "action": "exchange", "method": "post" },
+          "prompt": "你选了面包店礼物包、围巾换货和邮寄。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-bakery-exchange-post",
+              "english": "I'd like an exchange for this scarf. Could you post the parcel from the bakery, please?",
+              "translation": "我想给这条围巾换货。可以请你邮寄面包店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-exchange",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-post",
+                "word-parcel",
+                "word-from",
+                "word-bakery",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is another blue wool scarf. Your sample exchange is complete. The parcel from the bakery is accepted for post. Postage is two yuan. Delivery is planned for November 26.”——已给出另一条同款蓝色羊毛围巾并确认换货完成；面包店礼物包已被收取用于邮寄，报价邮资两元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have an exchange for this scarf, please? Please post the parcel from the bakery.",
+                "May I have an exchange for this scarf, please? Can you post the parcel from the bakery, please?",
+                "I would like an exchange for this scarf. I'd like you to post the parcel from the bakery, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "bakery", "action": "exchange", "method": "courier" },
+          "prompt": "你选了面包店礼物包、围巾换货和快递。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-bakery-exchange-courier",
+              "english": "I'd like an exchange for this scarf. Could the courier deliver the parcel from the bakery, please?",
+              "translation": "我想给这条围巾换货。可以请快递员递送面包店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-exchange",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-courier",
+                "word-deliver",
+                "word-parcel",
+                "word-from",
+                "word-bakery",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is another blue wool scarf. Your sample exchange is complete. The parcel from the bakery is accepted for courier delivery. Delivery costs four yuan. Delivery is planned for November 26.”——已给出另一条同款蓝色羊毛围巾并确认换货完成；面包店礼物包已被收取用于快递，报价配送费四元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have an exchange for this scarf, please? I'd like the courier to deliver the parcel from the bakery, please.",
+                "May I have an exchange for this scarf, please? Can the courier deliver the parcel from the bakery, please?",
+                "I would like an exchange for this scarf. Would the courier deliver the parcel from the bakery, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "refund", "method": "post" },
+          "prompt": "你选了花店礼物包、围巾退款和邮寄。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-florist-refund-post",
+              "english": "I'd like a refund for this scarf. Could you post the parcel from the florist, please?",
+              "translation": "我想给这条围巾退款。可以请你邮寄花店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-refund",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-post",
+                "word-parcel",
+                "word-from",
+                "word-florist",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The sample refund of eight yuan is complete. The parcel from the florist is accepted for post. Postage is two yuan. Delivery is planned for November 26.”——八元样例退款完成；花店礼物包已被收取用于邮寄，报价邮资两元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have a refund for this scarf, please? Please post the parcel from the florist.",
+                "May I have a refund for this scarf, please? Can you post the parcel from the florist, please?",
+                "I would like a refund for this scarf. I'd like you to post the parcel from the florist, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "refund", "method": "courier" },
+          "prompt": "你选了花店礼物包、围巾退款和快递。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-florist-refund-courier",
+              "english": "I'd like a refund for this scarf. Could the courier deliver the parcel from the florist, please?",
+              "translation": "我想给这条围巾退款。可以请快递员递送花店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-refund",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-courier",
+                "word-deliver",
+                "word-parcel",
+                "word-from",
+                "word-florist",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“The sample refund of eight yuan is complete. The parcel from the florist is accepted for courier delivery. Delivery costs four yuan. Delivery is planned for November 26.”——八元样例退款完成；花店礼物包已被收取用于快递，报价配送费四元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have a refund for this scarf, please? I'd like the courier to deliver the parcel from the florist, please.",
+                "May I have a refund for this scarf, please? Can the courier deliver the parcel from the florist, please?",
+                "I would like a refund for this scarf. Would the courier deliver the parcel from the florist, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "exchange", "method": "post" },
+          "prompt": "你选了花店礼物包、围巾换货和邮寄。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-florist-exchange-post",
+              "english": "I'd like an exchange for this scarf. Could you post the parcel from the florist, please?",
+              "translation": "我想给这条围巾换货。可以请你邮寄花店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-exchange",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-post",
+                "word-parcel",
+                "word-from",
+                "word-florist",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is another blue wool scarf. Your sample exchange is complete. The parcel from the florist is accepted for post. Postage is two yuan. Delivery is planned for November 26.”——已给出另一条同款蓝色羊毛围巾并确认换货完成；花店礼物包已被收取用于邮寄，报价邮资两元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have an exchange for this scarf, please? Please post the parcel from the florist.",
+                "May I have an exchange for this scarf, please? Can you post the parcel from the florist, please?",
+                "I would like an exchange for this scarf. I'd like you to post the parcel from the florist, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "exchange", "method": "courier" },
+          "prompt": "你选了花店礼物包、围巾换货和快递。请按这三项选择分别提出售后与包裹寄递请求。",
+          "line": "Which receipt service and parcel delivery would you like?",
+          "lineTranslation": "你想用哪种收据售后服务和包裹寄递服务？",
+          "options": [
+            {
+              "id": "shopping-service-day-express-final-florist-exchange-courier",
+              "english": "I'd like an exchange for this scarf. Could the courier deliver the parcel from the florist, please?",
+              "translation": "我想给这条围巾换货。可以请快递员递送花店的包裹吗？",
+              "wordIds": [
+                "word-like",
+                "word-a",
+                "word-exchange",
+                "word-for",
+                "word-scarf",
+                "word-can",
+                "word-courier",
+                "word-deliver",
+                "word-parcel",
+                "word-from",
+                "word-florist",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Here is another blue wool scarf. Your sample exchange is complete. The parcel from the florist is accepted for courier delivery. Delivery costs four yuan. Delivery is planned for November 26.”——已给出另一条同款蓝色羊毛围巾并确认换货完成；花店礼物包已被收取用于快递，报价配送费四元，计划11月26日递送。没有寄递费付款或送达完成回复。",
+              "accepted": [
+                "Could I have an exchange for this scarf, please? I'd like the courier to deliver the parcel from the florist, please.",
+                "May I have an exchange for this scarf, please? Can the courier deliver the parcel from the florist, please?",
+                "I would like an exchange for this scarf. Would the courier deliver the parcel from the florist, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-shopping-service-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "shop": "bakery", "action": "refund", "method": "post" },
+          "prompt": "本课固定日期11月25日。你实际选择面包店（内有一些面包）礼物包、围巾八元退款、邮寄报价两元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "bakery", "action": "refund", "method": "courier" },
+          "prompt": "本课固定日期11月25日。你实际选择面包店（内有一些面包）礼物包、围巾八元退款、快递报价四元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "bakery", "action": "exchange", "method": "post" },
+          "prompt": "本课固定日期11月25日。你实际选择面包店（内有一些面包）礼物包、围巾同款换货、邮寄报价两元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "bakery", "action": "exchange", "method": "courier" },
+          "prompt": "本课固定日期11月25日。你实际选择面包店（内有一些面包）礼物包、围巾同款换货、快递报价四元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "refund", "method": "post" },
+          "prompt": "本课固定日期11月25日。你实际选择花店（内有花）礼物包、围巾八元退款、邮寄报价两元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "refund", "method": "courier" },
+          "prompt": "本课固定日期11月25日。你实际选择花店（内有花）礼物包、围巾八元退款、快递报价四元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "exchange", "method": "post" },
+          "prompt": "本课固定日期11月25日。你实际选择花店（内有花）礼物包、围巾同款换货、邮寄报价两元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "shop": "florist", "action": "exchange", "method": "courier" },
+          "prompt": "本课固定日期11月25日。你实际选择花店（内有花）礼物包、围巾同款换货、快递报价四元。接待员明确确认所选售后完成，并收取对应礼物包，给出11月26日递送计划。尚未确认寄递费付款或包裹送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "shopping-service-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "shopping-service-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在11月25日虚构服务台选面包店或花店礼物包、围巾退款或换货、邮寄或快递，再按三项选择请求并读明确模拟回复。",
+    "icon": "book",
+    "minutes": 15,
+    "order": 135,
+    "theme": "shopping"
+  }
+}

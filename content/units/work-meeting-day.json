@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-meeting-day",
+  "type": "application",
+  "title": "综合：把会议安排和后续提醒说清楚",
+  "description": "把三段词句连成一次工作沟通，读懂回应，选择下一步，再沿用自己的选择表达。",
+  "contextDefaults": {
+    "focus": null,
+    "method": null,
+    "followup": null
+  },
+  "words": [
+    {
+      "id": "word-agenda",
+      "english": "agenda",
+      "translation": "议程",
+      "example": "Each attendee has a copy of the agenda. I will send the agenda. I am going to send the agenda. I plan to send the agenda.",
+      "exampleTranslation": "每位出席者都有一份议程。 我会发送议程。 我打算发送议程。 我计划发送议程。"
+    },
+    {
+      "id": "word-attendee",
+      "english": "attendee",
+      "translation": "出席者",
+      "example": "Each attendee has a copy of the agenda.",
+      "exampleTranslation": "每位出席者都有一份议程。"
+    },
+    {
+      "id": "word-attendance",
+      "english": "attendance",
+      "translation": "出席；出勤",
+      "example": "Attendance is required, but participation in the discussion is optional.",
+      "exampleTranslation": "出席是必须的，但是否参加讨论可以自行选择。"
+    },
+    {
+      "id": "word-participant",
+      "english": "participant",
+      "translation": "参与者",
+      "example": "Each participant can join the afternoon session.",
+      "exampleTranslation": "每位参与者都可以参加下午这场活动。"
+    },
+    {
+      "id": "word-participation",
+      "english": "participation",
+      "translation": "参与",
+      "example": "Attendance is required, but participation in the discussion is optional.",
+      "exampleTranslation": "出席是必须的，但是否参加讨论可以自行选择。"
+    },
+    {
+      "id": "word-session",
+      "english": "session",
+      "translation": "一场活动；会议时段",
+      "example": "Each participant can join the afternoon session.",
+      "exampleTranslation": "每位参与者都可以参加下午这场活动。"
+    },
+    {
+      "id": "word-briefing",
+      "english": "briefing",
+      "translation": "简报；情况介绍会",
+      "example": "We have a briefing before work and debrief afterwards. I will read the briefing. I am going to read the briefing. I plan to read the briefing.",
+      "exampleTranslation": "工作前我们先听情况介绍，事后再一起复盘。 我会阅读简报。 我打算阅读简报。 我计划阅读简报。"
+    },
+    {
+      "id": "word-debrief",
+      "english": "debrief",
+      "translation": "事后复盘；听取汇报",
+      "example": "We have a briefing before work and debrief afterwards.",
+      "exampleTranslation": "工作前我们先听情况介绍，事后再一起复盘。"
+    },
+    {
+      "id": "word-workshop",
+      "english": "workshop",
+      "translation": "实操工作坊；专题研讨活动",
+      "example": "The workshop follows the morning seminar.",
+      "exampleTranslation": "上午的研讨讲座结束后开展实操工作坊。"
+    },
+    {
+      "id": "word-seminar",
+      "english": "seminar",
+      "translation": "专题讨论会；研讨讲座",
+      "example": "The workshop follows the morning seminar.",
+      "exampleTranslation": "上午的研讨讲座结束后开展实操工作坊。"
+    },
+    {
+      "id": "word-conference",
+      "english": "conference",
+      "translation": "大型会议",
+      "example": "The conference includes a short online webinar.",
+      "exampleTranslation": "这次大型会议包括一场简短的在线研讨会。"
+    },
+    {
+      "id": "word-webinar",
+      "english": "webinar",
+      "translation": "网络研讨会；在线讲座",
+      "example": "The conference includes a short online webinar. I will reschedule the webinar. I am going to reschedule the webinar. I plan to reschedule the webinar.",
+      "exampleTranslation": "这次大型会议包括一场简短的在线研讨会。 我会为网络研讨会改期。 我打算为网络研讨会改期。 我计划为网络研讨会改期。"
+    },
+    {
+      "id": "word-venue",
+      "english": "venue",
+      "translation": "活动场地",
+      "example": "The venue is free for the afternoon slot. I will check the venue. I am going to check the venue. I plan to check the venue.",
+      "exampleTranslation": "场地在下午这个时段可用。 我会确认场地。 我打算确认场地。 我计划确认场地。"
+    },
+    {
+      "id": "word-slot",
+      "english": "slot",
+      "translation": "时段；位置",
+      "example": "The venue is free for the afternoon slot.",
+      "exampleTranslation": "场地在下午这个时段可用。"
+    },
+    {
+      "id": "word-availability",
+      "english": "availability",
+      "translation": "可用情况；空闲时间",
+      "example": "Please check availability before you reschedule the meeting.",
+      "exampleTranslation": "请先查看空闲时间，再调整会议日期。"
+    },
+    {
+      "id": "word-reschedule",
+      "english": "reschedule",
+      "translation": "重新安排时间；改期",
+      "example": "Please check availability before you reschedule the meeting. I will reschedule the webinar. I am going to reschedule the webinar. I plan to reschedule the webinar.",
+      "exampleTranslation": "请先查看空闲时间，再调整会议日期。 我会为网络研讨会改期。 我打算为网络研讨会改期。 我计划为网络研讨会改期。"
+    },
+    {
+      "id": "word-postponement",
+      "english": "postponement",
+      "translation": "延期；推迟",
+      "example": "We will postpone the meeting and send a postponement notice.",
+      "exampleTranslation": "我们会推迟会议，并发送延期通知。"
+    },
+    {
+      "id": "word-postpone",
+      "english": "postpone",
+      "translation": "推迟",
+      "example": "We will postpone the meeting and send a postponement notice.",
+      "exampleTranslation": "我们会推迟会议，并发送延期通知。"
+    },
+    {
+      "id": "word-overlap",
+      "english": "overlap",
+      "translation": "重叠；时间冲突",
+      "example": "The sessions overlap, but I will be punctual for the first one.",
+      "exampleTranslation": "两场活动时间有重叠，但我会准时参加第一场。"
+    },
+    {
+      "id": "word-punctual",
+      "english": "punctual",
+      "translation": "准时的",
+      "example": "The sessions overlap, but I will be punctual for the first one.",
+      "exampleTranslation": "两场活动时间有重叠，但我会准时参加第一场。"
+    },
+    {
+      "id": "word-duration",
+      "english": "duration",
+      "translation": "持续时间",
+      "example": "The duration is one hour, with a short interval.",
+      "exampleTranslation": "活动持续一小时，中间有短暂休息。"
+    },
+    {
+      "id": "word-interval",
+      "english": "interval",
+      "translation": "间隔；中场休息",
+      "example": "The duration is one hour, with a short interval.",
+      "exampleTranslation": "活动持续一小时，中间有短暂休息。"
+    },
+    {
+      "id": "word-notify",
+      "english": "notify",
+      "translation": "通知；告知",
+      "example": "Please notify the team and send a notification.",
+      "exampleTranslation": "请告知团队，并发送一条通知消息。"
+    },
+    {
+      "id": "word-notification",
+      "english": "notification",
+      "translation": "通知消息",
+      "example": "Please notify the team and send a notification. I will read the notification. I am going to read the notification. I plan to read the notification.",
+      "exampleTranslation": "请告知团队，并发送一条通知消息。 我会阅读通知。 我打算阅读通知。 我计划阅读通知。"
+    },
+    {
+      "id": "word-reminder",
+      "english": "reminder",
+      "translation": "提醒；提醒事项",
+      "example": "Send a reminder and ask for confirmation. I will send a reminder. I am going to send a reminder. I plan to send a reminder.",
+      "exampleTranslation": "发一条提醒，并请对方确认。 我会发送提醒。 我打算发送提醒。 我计划发送提醒。"
+    },
+    {
+      "id": "word-confirmation",
+      "english": "confirmation",
+      "translation": "确认；确认消息",
+      "example": "Send a reminder and ask for confirmation.",
+      "exampleTranslation": "发一条提醒，并请对方确认。"
+    },
+    {
+      "id": "word-consensus",
+      "english": "consensus",
+      "translation": "共识",
+      "example": "A quorum is present, and the team has reached a consensus.",
+      "exampleTranslation": "到会人数已达到要求，团队也形成了共识。"
+    },
+    {
+      "id": "word-quorum",
+      "english": "quorum",
+      "translation": "会议所需的最低出席人数",
+      "example": "A quorum is present, and the team has reached a consensus.",
+      "exampleTranslation": "到会人数已达到要求，团队也形成了共识。"
+    },
+    {
+      "id": "word-moderator",
+      "english": "moderator",
+      "translation": "主持人",
+      "example": "The moderator will moderate the discussion.",
+      "exampleTranslation": "主持人将主持这场讨论。"
+    },
+    {
+      "id": "word-moderate",
+      "english": "moderate",
+      "translation": "主持；使缓和；适度的",
+      "example": "The moderator will moderate the discussion.",
+      "exampleTranslation": "主持人将主持这场讨论。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will send the agenda. I will read the briefing.",
+      "exampleTranslation": "我会发送议程。 我会阅读简报。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the briefing. I will read the notification.",
+      "exampleTranslation": "我会阅读简报。 我会阅读通知。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the agenda. I will send a reminder.",
+      "exampleTranslation": "我会发送议程。 我会发送提醒。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the venue.",
+      "exampleTranslation": "我会确认场地。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-meeting-day-1",
+      "title": "词卡 1",
+      "wordIds": ["word-agenda", "word-attendee", "word-attendance", "word-participant", "word-participation"]
+    },
+    {
+      "id": "group-work-meeting-day-2",
+      "title": "词卡 2",
+      "wordIds": ["word-session", "word-briefing", "word-debrief", "word-workshop", "word-seminar"]
+    },
+    {
+      "id": "group-work-meeting-day-3",
+      "title": "词卡 3",
+      "wordIds": ["word-conference", "word-webinar", "word-venue", "word-slot", "word-availability"]
+    },
+    {
+      "id": "group-work-meeting-day-4",
+      "title": "词卡 4",
+      "wordIds": ["word-reschedule", "word-postponement", "word-postpone", "word-overlap", "word-punctual"]
+    },
+    {
+      "id": "group-work-meeting-day-5",
+      "title": "词卡 5",
+      "wordIds": ["word-duration", "word-interval", "word-notify", "word-notification", "word-reminder"]
+    },
+    {
+      "id": "group-work-meeting-day-6",
+      "title": "词卡 6",
+      "wordIds": ["word-confirmation", "word-consensus", "word-quorum", "word-moderator", "word-moderate"]
+    },
+    {
+      "id": "group-work-meeting-day-7",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会发送议程。",
+        "b": "我会阅读简报。"
+      }
+    },
+    {
+      "key": "method",
+      "title": "第 2 项计划",
+      "values": {
+        "a": "我会确认场地。",
+        "b": "我会为网络研讨会改期。"
+      }
+    },
+    {
+      "key": "followup",
+      "title": "第 3 项计划",
+      "values": {
+        "a": "我会发送提醒。",
+        "b": "我会阅读通知。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-meeting-day-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-meeting-day-1"
+    },
+    {
+      "id": "unit-work-meeting-day-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-meeting-day-2"
+    },
+    {
+      "id": "unit-work-meeting-day-teach-3",
+      "kind": "teach",
+      "title": "词卡 3",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-meeting-day-3"
+    },
+    {
+      "id": "unit-work-meeting-day-teach-4",
+      "kind": "teach",
+      "title": "词卡 4",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-meeting-day-4"
+    },
+    {
+      "id": "unit-work-meeting-day-teach-5",
+      "kind": "teach",
+      "title": "词卡 5",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-meeting-day-5"
+    },
+    {
+      "id": "unit-work-meeting-day-teach-6",
+      "kind": "teach",
+      "title": "词卡 6",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-meeting-day-6"
+    },
+    {
+      "id": "unit-work-meeting-day-teach-7",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-meeting-day-7"
+    },
+    {
+      "id": "unit-work-meeting-day-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-agenda", "word-attendee", "word-conference", "word-webinar"],
+      "speaker": "同事 Jo",
+      "line": "Each attendee has a copy of the agenda.",
+      "lineTranslation": "每位出席者都有一份议程。",
+      "options": [
+        {
+          "id": "unit-work-meeting-day-recognize-1-yes",
+          "english": "Each attendee has a copy of the agenda.",
+          "translation": "每位出席者都有一份议程。",
+          "wordIds": ["word-agenda", "word-attendee"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-meeting-day-recognize-1-other",
+          "english": "The conference includes a short online webinar.",
+          "translation": "这次大型会议包括一场简短的在线研讨会。",
+          "wordIds": ["word-conference", "word-webinar"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-meeting-day-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-conference", "word-webinar", "word-duration", "word-interval"],
+      "speaker": "同事 Jo",
+      "line": "The conference includes a short online webinar.",
+      "lineTranslation": "这次大型会议包括一场简短的在线研讨会。",
+      "options": [
+        {
+          "id": "unit-work-meeting-day-recognize-2-yes",
+          "english": "The conference includes a short online webinar.",
+          "translation": "这次大型会议包括一场简短的在线研讨会。",
+          "wordIds": ["word-conference", "word-webinar"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-meeting-day-recognize-2-other",
+          "english": "The duration is one hour, with a short interval.",
+          "translation": "活动持续一小时，中间有短暂休息。",
+          "wordIds": ["word-duration", "word-interval"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-meeting-day-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-duration", "word-interval", "word-agenda", "word-attendee"],
+      "speaker": "同事 Jo",
+      "line": "The duration is one hour, with a short interval.",
+      "lineTranslation": "活动持续一小时，中间有短暂休息。",
+      "options": [
+        {
+          "id": "unit-work-meeting-day-recognize-3-yes",
+          "english": "The duration is one hour, with a short interval.",
+          "translation": "活动持续一小时，中间有短暂休息。",
+          "wordIds": ["word-duration", "word-interval"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-meeting-day-recognize-3-other",
+          "english": "Each attendee has a copy of the agenda.",
+          "translation": "每位出席者都有一份议程。",
+          "wordIds": ["word-agenda", "word-attendee"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-meeting-day-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-agenda", "word-i"],
+      "tokens": ["send", "the", "agenda.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-meeting-day-order-plan",
+          "english": "I will send the agenda.",
+          "translation": "我会发送议程。",
+          "wordIds": ["word-agenda", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will send the agenda.",
+            "I am going to send the agenda.",
+            "I plan to send the agenda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-meeting-day-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-agenda",
+        "word-i",
+        "word-briefing",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-meeting-day-choose-focus-a",
+          "english": "I will send the agenda.",
+          "translation": "我会发送议程。",
+          "wordIds": ["word-agenda", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will send the agenda.",
+            "I am going to send the agenda.",
+            "I plan to send the agenda."
+          ]
+        },
+        {
+          "id": "unit-work-meeting-day-choose-focus-b",
+          "english": "I will read the briefing.",
+          "translation": "我会阅读简报。",
+          "wordIds": ["word-briefing", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will read the briefing.",
+            "I am going to read the briefing.",
+            "I plan to read the briefing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-meeting-day-choose-method",
+      "kind": "choice",
+      "title": "选第 2 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-venue",
+        "word-i",
+        "word-reschedule",
+        "word-webinar",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-meeting-day-choose-method-a",
+          "english": "I will check the venue.",
+          "translation": "我会确认场地。",
+          "wordIds": ["word-venue", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "a"
+          },
+          "accepted": [
+            "I will check the venue.",
+            "I am going to check the venue.",
+            "I plan to check the venue."
+          ]
+        },
+        {
+          "id": "unit-work-meeting-day-choose-method-b",
+          "english": "I will reschedule the webinar.",
+          "translation": "我会为网络研讨会改期。",
+          "wordIds": ["word-reschedule", "word-webinar", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "b"
+          },
+          "accepted": [
+            "I will reschedule the webinar.",
+            "I am going to reschedule the webinar.",
+            "I plan to reschedule the webinar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-meeting-day-choose-followup",
+      "kind": "choice",
+      "title": "选第 3 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-reminder",
+        "word-i",
+        "word-notification",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-meeting-day-choose-followup-a",
+          "english": "I will send a reminder.",
+          "translation": "我会发送提醒。",
+          "wordIds": ["word-reminder", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "a"
+          },
+          "accepted": [
+            "I will send a reminder.",
+            "I am going to send a reminder.",
+            "I plan to send a reminder."
+          ]
+        },
+        {
+          "id": "unit-work-meeting-day-choose-followup-b",
+          "english": "I will read the notification.",
+          "translation": "我会阅读通知。",
+          "wordIds": ["word-notification", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "b"
+          },
+          "accepted": [
+            "I will read the notification.",
+            "I am going to read the notification.",
+            "I plan to read the notification."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-meeting-day-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-agenda",
+        "word-i",
+        "word-briefing",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-meeting-day-express-focus-a",
+              "english": "I will send the agenda.",
+              "translation": "我会发送议程。",
+              "wordIds": ["word-agenda", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will send the agenda.",
+                "I am going to send the agenda.",
+                "I plan to send the agenda."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-meeting-day-express-focus-b",
+              "english": "I will read the briefing.",
+              "translation": "我会阅读简报。",
+              "wordIds": ["word-briefing", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the briefing.",
+                "I am going to read the briefing.",
+                "I plan to read the briefing."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-meeting-day-express-method",
+      "kind": "express",
+      "title": "自己说清第 2 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-venue",
+        "word-i",
+        "word-reschedule",
+        "word-webinar",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "method": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-meeting-day-express-method-a",
+              "english": "I will check the venue.",
+              "translation": "我会确认场地。",
+              "wordIds": ["word-venue", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the venue.",
+                "I am going to check the venue.",
+                "I plan to check the venue."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "method": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-meeting-day-express-method-b",
+              "english": "I will reschedule the webinar.",
+              "translation": "我会为网络研讨会改期。",
+              "wordIds": ["word-reschedule", "word-webinar", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will reschedule the webinar.",
+                "I am going to reschedule the webinar.",
+                "I plan to reschedule the webinar."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-meeting-day-express-followup",
+      "kind": "express",
+      "title": "自己说清第 3 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-reminder",
+        "word-i",
+        "word-notification",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "followup": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-meeting-day-express-followup-a",
+              "english": "I will send a reminder.",
+              "translation": "我会发送提醒。",
+              "wordIds": ["word-reminder", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will send a reminder.",
+                "I am going to send a reminder.",
+                "I plan to send a reminder."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "followup": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-meeting-day-express-followup-b",
+              "english": "I will read the notification.",
+              "translation": "我会阅读通知。",
+              "wordIds": ["word-notification", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the notification.",
+                "I am going to read the notification.",
+                "I plan to read the notification."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-meeting-day-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-meeting-day-review-done",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 203,
+    "theme": "work",
+    "summary": "参加会议与讨论；确认地点与会议时间；发出提醒并确认会议结果"
+  }
+}

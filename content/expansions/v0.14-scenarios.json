@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "v0.14",
+  "scope": "intended contexts recorded separately from authored case arrays",
+  "scenarios": {
+    "unit-number-labels": [
+      { "tickets": "thirteen", "item": "map" },
+      { "tickets": "thirteen", "item": "guide" },
+      { "tickets": "fourteen", "item": "map" },
+      { "tickets": "fourteen", "item": "guide" }
+    ],
+    "unit-large-number-labels": [
+      { "price": "forty", "stock": "maps" },
+      { "price": "forty", "stock": "guides" },
+      { "price": "fifty", "stock": "maps" },
+      { "price": "fifty", "stock": "guides" }
+    ],
+    "unit-month-names": [
+      { "meeting": "june", "room-month": "october" },
+      { "meeting": "june", "room-month": "november" },
+      { "meeting": "july", "room-month": "october" },
+      { "meeting": "july", "room-month": "november" }
+    ],
+    "unit-number-and-date-day": [
+      { "month": "june", "tickets": "thirteen", "item": "map" },
+      { "month": "june", "tickets": "thirteen", "item": "guide" },
+      { "month": "june", "tickets": "fourteen", "item": "map" },
+      { "month": "june", "tickets": "fourteen", "item": "guide" },
+      { "month": "july", "tickets": "thirteen", "item": "map" },
+      { "month": "july", "tickets": "thirteen", "item": "guide" },
+      { "month": "july", "tickets": "fourteen", "item": "map" },
+      { "month": "july", "tickets": "fourteen", "item": "guide" }
+    ],
+    "unit-seasons-and-days": [
+      { "calendar": "year", "plan": "noon" },
+      { "calendar": "year", "plan": "tonight" },
+      { "calendar": "december", "plan": "noon" },
+      { "calendar": "december", "plan": "tonight" }
+    ],
+    "unit-past-and-future": [
+      { "status": "checked", "pause": "moment" },
+      { "status": "checked", "pause": "second" },
+      { "status": "pending", "pause": "moment" },
+      { "status": "pending", "pause": "second" }
+    ],
+    "unit-frequency-words": [
+      { "habit": "usually", "meeting": "once" },
+      { "habit": "usually", "meeting": "twice" },
+      { "habit": "sometimes", "meeting": "once" },
+      { "habit": "sometimes", "meeting": "twice" }
+    ],
+    "unit-time-and-frequency-day": [
+      { "status": "checked", "frequency": "once", "clock": "noon" },
+      { "status": "checked", "frequency": "once", "clock": "tonight" },
+      { "status": "checked", "frequency": "twice", "clock": "noon" },
+      { "status": "checked", "frequency": "twice", "clock": "tonight" },
+      { "status": "pending", "frequency": "once", "clock": "noon" },
+      { "status": "pending", "frequency": "once", "clock": "tonight" },
+      { "status": "pending", "frequency": "twice", "clock": "noon" },
+      { "status": "pending", "frequency": "twice", "clock": "tonight" }
+    ],
+    "unit-negative-and-focus": [
+      { "update": "map", "description": "room" },
+      { "update": "map", "description": "bag" },
+      { "update": "guide", "description": "room" },
+      { "update": "guide", "description": "bag" }
+    ],
+    "unit-scope-and-options": [
+      { "maps": "same", "bag": "own" },
+      { "maps": "same", "bag": "friend" },
+      { "maps": "similar", "bag": "own" },
+      { "maps": "similar", "bag": "friend" }
+    ],
+    "unit-indefinite-language": [
+      { "request": "drink", "seat": "quiet" },
+      { "request": "drink", "seat": "area" },
+      { "request": "help", "seat": "quiet" },
+      { "request": "help", "seat": "area" }
+    ],
+    "unit-precision-request-day": [
+      { "bag": "own", "maps": "same", "request": "drink" },
+      { "bag": "own", "maps": "same", "request": "help" },
+      { "bag": "own", "maps": "similar", "request": "drink" },
+      { "bag": "own", "maps": "similar", "request": "help" },
+      { "bag": "friend", "maps": "same", "request": "drink" },
+      { "bag": "friend", "maps": "same", "request": "help" },
+      { "bag": "friend", "maps": "similar", "request": "drink" },
+      { "bag": "friend", "maps": "similar", "request": "help" }
+    ],
+    "unit-changes-and-completion": [
+      { "form-state": "done", "next-action": "walk" },
+      { "form-state": "done", "next-action": "strap" },
+      { "form-state": "help", "next-action": "walk" },
+      { "form-state": "help", "next-action": "strap" }
+    ],
+    "unit-progress-and-direction": [
+      { "group-plan": "increase", "plan-task": "add" },
+      { "group-plan": "increase", "plan-task": "remove" },
+      { "group-plan": "reduce", "plan-task": "add" },
+      { "group-plan": "reduce", "plan-task": "remove" }
+    ],
+    "unit-everyday-actions": [
+      { "contact-plan": "call", "borrow-item": "map" },
+      { "contact-plan": "call", "borrow-item": "guide" },
+      { "contact-plan": "email", "borrow-item": "map" },
+      { "contact-plan": "email", "borrow-item": "guide" }
+    ],
+    "unit-everyday-action-day": [
+      { "form-state": "done", "plan-task": "add", "contact-plan": "call" },
+      { "form-state": "done", "plan-task": "add", "contact-plan": "email" },
+      { "form-state": "done", "plan-task": "remove", "contact-plan": "call" },
+      { "form-state": "done", "plan-task": "remove", "contact-plan": "email" },
+      { "form-state": "help", "plan-task": "add", "contact-plan": "call" },
+      { "form-state": "help", "plan-task": "add", "contact-plan": "email" },
+      { "form-state": "help", "plan-task": "remove", "contact-plan": "call" },
+      { "form-state": "help", "plan-task": "remove", "contact-plan": "email" }
+    ],
+    "unit-parts-and-amounts": [
+      { "water-request": "one", "report-card": "total" },
+      { "water-request": "one", "report-card": "level" },
+      { "water-request": "two", "report-card": "total" },
+      { "water-request": "two", "report-card": "level" }
+    ],
+    "unit-types-and-methods": [
+      { "view-request": "example", "method-plan": "pictures" },
+      { "view-request": "example", "method-plan": "labels" },
+      { "view-request": "sample", "method-plan": "pictures" },
+      { "view-request": "sample", "method-plan": "labels" }
+    ],
+    "unit-facts-and-problems": [
+      { "report-card": "fact", "meeting-task": "question" },
+      { "report-card": "fact", "meeting-task": "issue" },
+      { "report-card": "solution", "meeting-task": "question" },
+      { "report-card": "solution", "meeting-task": "issue" }
+    ],
+    "unit-explain-a-small-problem-day": [
+      { "problem-card": "light", "reading-method": "pictures", "view-request": "example" },
+      { "problem-card": "light", "reading-method": "pictures", "view-request": "sample" },
+      { "problem-card": "light", "reading-method": "labels", "view-request": "example" },
+      { "problem-card": "light", "reading-method": "labels", "view-request": "sample" },
+      { "problem-card": "map", "reading-method": "pictures", "view-request": "example" },
+      { "problem-card": "map", "reading-method": "pictures", "view-request": "sample" },
+      { "problem-card": "map", "reading-method": "labels", "view-request": "example" },
+      { "problem-card": "map", "reading-method": "labels", "view-request": "sample" }
+    ],
+    "unit-plants-and-trees": [{ "plant": "tree" }, { "plant": "flower" }],
+    "unit-animals-and-pets": [{ "animal": "dog" }, { "animal": "rabbit" }],
+    "unit-sky-and-weather": [{ "weather": "rain" }, { "weather": "snow" }],
+    "unit-nature-outing-day": [
+      { "plant": "tree", "animal": "dog", "sky": "sun" },
+      { "plant": "tree", "animal": "dog", "sky": "cloud" },
+      { "plant": "tree", "animal": "rabbit", "sky": "sun" },
+      { "plant": "tree", "animal": "rabbit", "sky": "cloud" },
+      { "plant": "flower", "animal": "dog", "sky": "sun" },
+      { "plant": "flower", "animal": "dog", "sky": "cloud" },
+      { "plant": "flower", "animal": "rabbit", "sky": "sun" },
+      { "plant": "flower", "animal": "rabbit", "sky": "cloud" }
+    ],
+    "unit-clothing-extras": [{ "item": "cap" }, { "item": "scarf" }],
+    "unit-accessories-and-parts": [{ "accessory": "ring" }, { "accessory": "bracelet" }],
+    "unit-materials-and-colors": [{ "material": "cotton" }, { "material": "wool" }],
+    "unit-clothing-detail-day": [
+      { "item": "scarf", "material": "cotton", "color": "pink" },
+      { "item": "scarf", "material": "cotton", "color": "purple" },
+      { "item": "scarf", "material": "silk", "color": "pink" },
+      { "item": "scarf", "material": "silk", "color": "purple" },
+      { "item": "tie", "material": "cotton", "color": "pink" },
+      { "item": "tie", "material": "cotton", "color": "purple" },
+      { "item": "tie", "material": "silk", "color": "pink" },
+      { "item": "tie", "material": "silk", "color": "purple" }
+    ],
+    "unit-buildings-and-homes": [{ "home": "apartment" }, { "home": "house" }],
+    "unit-rooms-and-furnishings": [{ "item": "rug" }, { "item": "cushion" }],
+    "unit-colors-and-neighborhoods": [{ "setting": "urban" }, { "setting": "rural" }],
+    "unit-choose-a-place-day": [
+      { "home": "flat", "setting": "urban", "cover": "carpet" },
+      { "home": "flat", "setting": "urban", "cover": "rug" },
+      { "home": "flat", "setting": "rural", "cover": "carpet" },
+      { "home": "flat", "setting": "rural", "cover": "rug" },
+      { "home": "house", "setting": "urban", "cover": "carpet" },
+      { "home": "house", "setting": "urban", "cover": "rug" },
+      { "home": "house", "setting": "rural", "cover": "carpet" },
+      { "home": "house", "setting": "rural", "cover": "rug" }
+    ],
+    "unit-shops-and-services": [{ "shop": "bakery" }, { "shop": "florist" }],
+    "unit-post-and-delivery": [{ "method": "post" }, { "method": "courier" }],
+    "unit-purchase-and-refund": [{ "action": "refund" }, { "action": "exchange" }],
+    "unit-shopping-service-day": [
+      { "shop": "bakery", "action": "refund", "method": "post" },
+      { "shop": "bakery", "action": "refund", "method": "courier" },
+      { "shop": "bakery", "action": "exchange", "method": "post" },
+      { "shop": "bakery", "action": "exchange", "method": "courier" },
+      { "shop": "florist", "action": "refund", "method": "post" },
+      { "shop": "florist", "action": "refund", "method": "courier" },
+      { "shop": "florist", "action": "exchange", "method": "post" },
+      { "shop": "florist", "action": "exchange", "method": "courier" }
+    ],
+    "unit-computer-equipment": [{ "computer": "laptop" }, { "computer": "desktop" }],
+    "unit-files-and-actions": [{ "action": "download" }, { "action": "upload" }],
+    "unit-media-and-messages": [{ "format": "text" }, { "format": "audio" }],
+    "unit-technology-help-day": [
+      { "computer": "laptop", "action": "download", "media": "image" },
+      { "computer": "laptop", "action": "download", "media": "video" },
+      { "computer": "laptop", "action": "upload", "media": "image" },
+      { "computer": "laptop", "action": "upload", "media": "video" },
+      { "computer": "desktop", "action": "download", "media": "image" },
+      { "computer": "desktop", "action": "download", "media": "video" },
+      { "computer": "desktop", "action": "upload", "media": "image" },
+      { "computer": "desktop", "action": "upload", "media": "video" }
+    ],
+    "unit-travel-and-destinations": [{ "destination": "museum" }, { "destination": "park" }],
+    "unit-tours-and-scenery": [{ "tour": "cruise" }, { "tour": "garden" }],
+    "unit-travel-budget": [{ "amount": "fee" }, { "amount": "tax" }],
+    "unit-travel-planning-day": [
+      { "tour": "cruise", "destination": "museum", "budget": "20" },
+      { "tour": "cruise", "destination": "museum", "budget": "30" },
+      { "tour": "cruise", "destination": "park", "budget": "20" },
+      { "tour": "cruise", "destination": "park", "budget": "30" },
+      { "tour": "garden", "destination": "museum", "budget": "20" },
+      { "tour": "garden", "destination": "museum", "budget": "30" },
+      { "tour": "garden", "destination": "park", "budget": "20" },
+      { "tour": "garden", "destination": "park", "budget": "30" }
+    ],
+    "unit-measures-and-fractions": [{ "quantity": "pound" }, { "quantity": "liter" }],
+    "unit-currencies-and-money": [{ "field": "loan" }, { "field": "account" }],
+    "unit-amount-actions": [{ "action": "weigh" }, { "action": "measure" }],
+    "unit-quantity-and-budget-day": [
+      { "object": "bag", "action": "weigh", "field": "loan" },
+      { "object": "bag", "action": "weigh", "field": "account" },
+      { "object": "bag", "action": "measure", "field": "loan" },
+      { "object": "bag", "action": "measure", "field": "account" },
+      { "object": "suitcase", "action": "weigh", "field": "loan" },
+      { "object": "suitcase", "action": "weigh", "field": "account" },
+      { "object": "suitcase", "action": "measure", "field": "loan" },
+      { "object": "suitcase", "action": "measure", "field": "account" }
+    ],
+    "unit-travel-experiences": [{ "event": "arrive" }, { "event": "depart" }],
+    "unit-outcomes-and-chances": [{ "outcome": "success" }, { "outcome": "failure" }],
+    "unit-resolve-and-organize": [{ "plan": "request" }, { "plan": "maps" }],
+    "unit-experience-and-change-day": [
+      { "event": "arrive", "outcome": "success", "plan": "maps" },
+      { "event": "arrive", "outcome": "success", "plan": "meeting" },
+      { "event": "arrive", "outcome": "failure", "plan": "maps" },
+      { "event": "arrive", "outcome": "failure", "plan": "meeting" },
+      { "event": "depart", "outcome": "success", "plan": "maps" },
+      { "event": "depart", "outcome": "success", "plan": "meeting" },
+      { "event": "depart", "outcome": "failure", "plan": "maps" },
+      { "event": "depart", "outcome": "failure", "plan": "meeting" }
+    ],
+    "unit-information-and-memory": [{ "material": "list" }, { "material": "story" }],
+    "unit-requests-and-replies": [{ "request": "permission" }, { "request": "suggestion" }],
+    "unit-people-in-service": [{ "question": "fee" }, { "question": "company" }],
+    "unit-service-conversation-day": [
+      { "material": "list", "request": "permission", "person": "staff" },
+      { "material": "list", "request": "permission", "person": "seller" },
+      { "material": "list", "request": "suggestion", "person": "staff" },
+      { "material": "list", "request": "suggestion", "person": "seller" },
+      { "material": "story", "request": "permission", "person": "staff" },
+      { "material": "story", "request": "permission", "person": "seller" },
+      { "material": "story", "request": "suggestion", "person": "staff" },
+      { "material": "story", "request": "suggestion", "person": "seller" }
+    ],
+    "unit-people-and-relatives": [{ "role": "ben" }, { "role": "ari" }],
+    "unit-generations-and-age": [{ "person": "ben" }, { "person": "yun" }],
+    "unit-relationships-and-life": [{ "person": "lin" }, { "person": "mei" }],
+    "unit-family-story-day": [
+      { "child": "ben", "grandparent": "yun", "detail": "surname" },
+      { "child": "ben", "grandparent": "yun", "detail": "birth" },
+      { "child": "ben", "grandparent": "jun", "detail": "surname" },
+      { "child": "ben", "grandparent": "jun", "detail": "birth" },
+      { "child": "nia", "grandparent": "yun", "detail": "surname" },
+      { "child": "nia", "grandparent": "yun", "detail": "birth" },
+      { "child": "nia", "grandparent": "jun", "detail": "surname" },
+      { "child": "nia", "grandparent": "jun", "detail": "birth" }
+    ]
+  },
+  "pauseSteps": {
+    "unit-number-and-date-day": "unit-number-and-date-day-express-final",
+    "unit-time-and-frequency-day": "unit-time-and-frequency-day-express-final",
+    "unit-precision-request-day": "unit-precision-request-day-express-final",
+    "unit-everyday-action-day": "unit-everyday-action-day-express-final",
+    "unit-explain-a-small-problem-day": "unit-explain-a-small-problem-day-express-final",
+    "unit-nature-outing-day": "unit-nature-outing-day-express-final",
+    "unit-clothing-detail-day": "unit-clothing-detail-day-express-final",
+    "unit-choose-a-place-day": "unit-choose-a-place-day-express-final",
+    "unit-shopping-service-day": "unit-shopping-service-day-express-final",
+    "unit-technology-help-day": "unit-technology-help-day-express-final",
+    "unit-travel-planning-day": "unit-travel-planning-day-express-final",
+    "unit-quantity-and-budget-day": "unit-quantity-and-budget-day-express-final",
+    "unit-experience-and-change-day": "unit-experience-and-change-day-express-final",
+    "unit-service-conversation-day": "unit-service-conversation-day-express-final",
+    "unit-family-story-day": "unit-family-story-day-express-final"
+  },
+  "pauseContexts": {
+    "unit-number-and-date-day": { "month": "july", "tickets": "fourteen", "item": "guide" },
+    "unit-time-and-frequency-day": { "status": "pending", "frequency": "twice", "clock": "tonight" },
+    "unit-precision-request-day": { "bag": "friend", "maps": "similar", "request": "help" },
+    "unit-everyday-action-day": { "form-state": "help", "plan-task": "remove", "contact-plan": "email" },
+    "unit-explain-a-small-problem-day": {
+      "problem-card": "map",
+      "reading-method": "labels",
+      "view-request": "sample"
+    },
+    "unit-nature-outing-day": { "plant": "flower", "animal": "rabbit", "sky": "cloud" },
+    "unit-clothing-detail-day": { "item": "tie", "material": "silk", "color": "purple" },
+    "unit-choose-a-place-day": { "home": "flat", "setting": "rural", "cover": "rug" },
+    "unit-shopping-service-day": { "shop": "florist", "action": "exchange", "method": "courier" },
+    "unit-technology-help-day": { "computer": "desktop", "action": "upload", "media": "video" },
+    "unit-travel-planning-day": { "tour": "garden", "destination": "park", "budget": "30" },
+    "unit-quantity-and-budget-day": { "object": "suitcase", "action": "measure", "field": "account" },
+    "unit-experience-and-change-day": { "event": "depart", "outcome": "failure", "plan": "meeting" },
+    "unit-service-conversation-day": { "material": "story", "request": "suggestion", "person": "seller" },
+    "unit-family-story-day": { "child": "nia", "grandparent": "jun", "detail": "birth" }
+  },
+  "authorSources": {
+    "general": {
+      "report": ".local-backups/expansion1200-2026-11-25/author-general.report.json",
+      "sha256": "6d4e8efc494651dc697ce8663cbc87d7bb81fb80c8d0a93d9b1f5a023e34d177"
+    },
+    "life": {
+      "report": ".local-backups/expansion1200-2026-11-25/author-life.report.json",
+      "sha256": "5da6db7836a8917f9fc0f37bbe4b5e55147927c8dc13c33aad4a3ac918cec387"
+    },
+    "conversation": {
+      "report": ".local-backups/expansion1200-2026-11-25/author-conversation.report.json",
+      "sha256": "ac858763ce6e9e8a605a4306cb264cb531a4016659d115b942cd505efd57a320"
+    }
+  }
+}

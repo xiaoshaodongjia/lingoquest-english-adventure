@@ -1,0 +1,752 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-visit-tickets",
+  "type": "teaching",
+  "title": "看开放时间，再领一张参观票",
+  "description": "在模拟博物馆查看9:00–17:00开放标牌，选8:30早到或10:00已开放的到访卡。先在开馆后为成人、符合本次资格的学生或七岁儿童角色领一张参观票，再向模拟咨询台领取免费地图和纸质导览指南。",
+  "contextDefaults": {
+    "visitor": null,
+    "arrival": null
+  },
+  "words": [
+    {
+      "id": "word-entrance",
+      "english": "entrance",
+      "translation": "入口",
+      "example": "The museum entrance is open now.",
+      "exampleTranslation": "博物馆入口现在已开放。"
+    },
+    {
+      "id": "word-open",
+      "english": "open",
+      "translation": "开放的；打开；开始营业",
+      "example": "The museum entrance is open now. The entrance is open now. The museum entrance is open at 10:00.",
+      "exampleTranslation": "博物馆入口现在已开放。入口现在已开放。博物馆入口在10:00已开放。open在这里描述开放状态。"
+    },
+    {
+      "id": "word-close",
+      "english": "close",
+      "translation": "关闭；结束营业",
+      "example": "The entrance is closed now. I'll wait until 9:00. It's closed now. I'll wait until 9:00. I'll wait here until 9:00, when the museum opens.",
+      "exampleTranslation": "入口现在还没开放，我会等到9:00。现在还没开放，我会等到9:00。我会在这里等到9:00博物馆开馆。close是关闭，closed描述已关闭的状态。"
+    },
+    {
+      "id": "word-hour",
+      "english": "hour",
+      "translation": "小时",
+      "example": "What are the opening hours? Opening hours: 9:00–17:00.",
+      "exampleTranslation": "开放时间是什么时候？开放时间：9:00–17:00。hour是小时，opening hours是开放时段。"
+    },
+    {
+      "id": "word-museum",
+      "english": "museum",
+      "translation": "博物馆",
+      "example": "The museum opens at 9:00 and closes at 17:00.",
+      "exampleTranslation": "本次模拟博物馆9:00开放，17:00关闭。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "It is 8:30. The museum is closed. It is 10:00. The museum is open.",
+      "exampleTranslation": "现在是8:30，博物馆未开放。现在是10:00，博物馆已开放。这是两张独立的模拟到访卡。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I'll wait until 9:00.",
+      "exampleTranslation": "我会等到9:00。"
+    },
+    {
+      "id": "word-adult",
+      "english": "adult",
+      "translation": "成年人；成人",
+      "example": "Can I have an adult ticket, please? Could I have an adult ticket, please? An adult ticket, please.",
+      "exampleTranslation": "可以给我一张成人参观票吗？可以请你给我一张成人参观票吗？请给我一张成人参观票。Alex是本次模拟的成人游客。"
+    },
+    {
+      "id": "word-child",
+      "english": "child",
+      "translation": "儿童；孩子",
+      "example": "Can I have a free child ticket, please? Could I have a free child ticket, please?",
+      "exampleTranslation": "可以给我一张免费儿童参观票吗？可以请你给我一张免费儿童参观票吗？Mia在本次资料中七岁，适用本次给定的免费儿童票。"
+    },
+    {
+      "id": "word-student",
+      "english": "student",
+      "translation": "学生",
+      "example": "Can I have a student ticket, please? Could I have a student ticket, please? A student ticket, please.",
+      "exampleTranslation": "可以给我一张学生参观票吗？可以请你给我一张学生参观票吗？请给我一张学生参观票。Lee的模拟学生证在本次参观中有效。"
+    },
+    {
+      "id": "word-free",
+      "english": "free",
+      "translation": "免费的",
+      "example": "A free child ticket, please.",
+      "exampleTranslation": "请给我一张免费儿童参观票。本次儿童票免费；地图和纸质导览指南也按本次咨询台说明免费提供。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "Can I have a ticket for the museum, please?",
+      "exampleTranslation": "可以请你给我一张博物馆参观票吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have a student ticket, please?",
+      "exampleTranslation": "可以给我一张学生参观票吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "An adult ticket, please.",
+      "exampleTranslation": "请给我一张成人参观票。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "Can I have a map and a printed guide, please? Could I have a map and a printed guide, please?",
+      "exampleTranslation": "可以给我一份地图和一份纸质导览指南吗？可以请你给我一份地图和一份纸质导览指南吗？"
+    },
+    {
+      "id": "word-guide",
+      "english": "guide",
+      "translation": "导览指南",
+      "example": "A map and a printed guide, please.",
+      "exampleTranslation": "请给我一份地图和一份纸质导览指南。这里guide固定指印刷的导览指南。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-visit-hours",
+      "title": "入口、开放时段和等候",
+      "wordIds": [
+        "word-entrance",
+        "word-open",
+        "word-close",
+        "word-hour",
+        "word-museum",
+        "word-time",
+        "word-wait"
+      ]
+    },
+    {
+      "id": "group-visit-visitors",
+      "title": "三位模拟旅客与领票请求",
+      "wordIds": [
+        "word-adult",
+        "word-child",
+        "word-student",
+        "word-free",
+        "word-ticket",
+        "word-have",
+        "word-please"
+      ]
+    },
+    {
+      "id": "group-visit-map",
+      "title": "免费地图和纸质导览指南",
+      "wordIds": ["word-map", "word-guide"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "visitor",
+      "title": "本次模拟角色与票种",
+      "values": {
+        "adult": "Alex：成人参观票",
+        "student": "Lee：本次有效学生参观票",
+        "child": "Mia（模拟七岁）：本次免费儿童参观票"
+      }
+    },
+    {
+      "key": "arrival",
+      "title": "本次原始到访卡",
+      "values": {
+        "early": "8:30早到，咨询后等到9:00开馆",
+        "open": "10:00到访时已开放"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-visit-tickets-teach-hours",
+      "kind": "teach",
+      "title": "先看入口和开放时段",
+      "prompt": "这是本次模拟博物馆的标牌：9:00–17:00（9 a.m.–5 p.m.）。8:30馆门未开，馆外咨询员可以回答问题；10:00馆门已开。先看双语整句，再选一张到访卡。",
+      "requiresWordIds": [],
+      "groupId": "group-visit-hours"
+    },
+    {
+      "id": "unit-visit-tickets-find-hours",
+      "kind": "recognize",
+      "title": "找到开放时段的标牌",
+      "prompt": "这一步看标牌上的开放时段，找到opening hours。当前是否开门与开放时段是不同信息。",
+      "requiresWordIds": ["word-hour", "word-open", "word-close", "word-museum", "word-entrance"],
+      "line": "Museum opening hours: 9:00–17:00.",
+      "lineTranslation": "博物馆开放时段：9:00–17:00。",
+      "speaker": "馆外咨询员",
+      "options": [
+        {
+          "id": "visit-find-hours",
+          "english": "Opening hours: 9:00–17:00.",
+          "translation": "开放时段：9:00–17:00。",
+          "wordIds": ["word-hour", "word-open"],
+          "acceptable": true,
+          "feedback": "opening hours是开放时段，本次标牌为9:00–17:00。"
+        },
+        {
+          "id": "visit-hours-current-closed",
+          "english": "The museum is closed.",
+          "translation": "博物馆现在未开放。",
+          "wordIds": ["word-museum", "word-close"],
+          "acceptable": false,
+          "feedback": "这句描述当前未开放，当前问题要找标牌上的开放时段。"
+        },
+        {
+          "id": "visit-hours-entrance",
+          "english": "Museum entrance.",
+          "translation": "博物馆入口。",
+          "wordIds": ["word-museum", "word-entrance"],
+          "acceptable": false,
+          "feedback": "这项是入口名称，不是开放时段。"
+        }
+      ]
+    },
+    {
+      "id": "unit-visit-tickets-choose-arrival",
+      "kind": "choice",
+      "title": "选一张模拟到访卡",
+      "prompt": "本次有两张可练的到访卡：8:30早到、馆门未开但可在馆外咨询；或10:00到访、馆门已开。任选一种，后面的回应会跟随这个到访时间。",
+      "requiresWordIds": ["word-museum", "word-open", "word-close", "word-time"],
+      "line": "8:30: closed. 10:00: open.",
+      "lineTranslation": "8:30：未开放。10:00：已开放。",
+      "speaker": "馆外咨询员",
+      "options": [
+        {
+          "id": "visit-arrival-early",
+          "english": "8:30. The museum is closed.",
+          "translation": "8:30到访，博物馆未开放。",
+          "wordIds": ["word-museum", "word-close"],
+          "acceptable": true,
+          "feedback": "本次选了8:30早到。馆外咨询员可回答问题，接下来先说明等候安排。",
+          "effects": {
+            "arrival": "early"
+          }
+        },
+        {
+          "id": "visit-arrival-open",
+          "english": "10:00. The museum is open.",
+          "translation": "10:00到访，博物馆已开放。",
+          "wordIds": ["word-museum", "word-open"],
+          "acceptable": true,
+          "feedback": "本次选了10:00已开放的到访卡。接下来说明当前已开放的事实。",
+          "effects": {
+            "arrival": "open"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-visit-tickets-express-arrival",
+      "kind": "express",
+      "title": "按到访卡说清当前情况",
+      "prompt": "根据刚才选的到访卡，向馆外咨询员说清当前情况。",
+      "requiresWordIds": [
+        "word-entrance",
+        "word-museum",
+        "word-open",
+        "word-close",
+        "word-wait",
+        "word-time"
+      ],
+      "speaker": "馆外咨询员",
+      "cases": [
+        {
+          "when": {
+            "arrival": "early"
+          },
+          "prompt": "现在是你选的8:30，入口还没开放。说出未开放的情况，再说明你会等到标牌上的9:00开馆。",
+          "line": "It is 8:30. The entrance is closed. What will you do?",
+          "lineTranslation": "现在是8:30，入口未开放。你准备怎样做？",
+          "options": [
+            {
+              "id": "visit-say-early",
+              "english": "The entrance is closed now. I'll wait until 9:00.",
+              "translation": "入口现在还没开放。我会等到9:00。",
+              "wordIds": ["word-entrance", "word-close", "word-wait"],
+              "acceptable": true,
+              "feedback": "咨询员明确回复：“The museum opens at 9:00.”——博物馆9:00开馆。随后本次模拟情境推进到9:00，馆门开放，下一步才到票台请求参观票。",
+              "accepted": [
+                "It's closed now. I'll wait until 9:00.",
+                "I'll wait here until 9:00, when the museum opens.",
+                "The entrance is closed. I can wait until 9:00."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "arrival": "open"
+          },
+          "prompt": "现在是你选的10:00，博物馆入口已开放。向咨询员说明这个事实，下一步再到票台请求参观票。",
+          "line": "It is 10:00. Is the entrance open?",
+          "lineTranslation": "现在是10:00。入口开放了吗？",
+          "options": [
+            {
+              "id": "visit-say-open",
+              "english": "The museum entrance is open now.",
+              "translation": "博物馆入口现在已开放。",
+              "wordIds": ["word-entrance", "word-museum", "word-open"],
+              "acceptable": true,
+              "feedback": "咨询员确认本次10:00到访时入口已开放。接下来看看模拟旅客资料，再到票台请求参观票。",
+              "accepted": [
+                "The entrance is open now.",
+                "The museum entrance is open at 10:00.",
+                "It is open at 10:00."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "What time does the museum open?",
+        "translation": "博物馆几点开馆？",
+        "reply": "The museum opens at 9:00.",
+        "replyTranslation": "本次博物馆9:00开馆。"
+      }
+    },
+    {
+      "id": "unit-visit-tickets-teach-visitors",
+      "kind": "teach",
+      "title": "开馆后，再看三种票的请求",
+      "prompt": "接下来都在开馆后的模拟票台：8:30早到的旅客已等到9:00；10:00到访的旅客可直接请求票。本次角色资料：Alex是成人，Lee持有效模拟学生证，Mia七岁、儿童票免费。先看领票整句，后面选一位角色；不用填写真实身份资料。",
+      "requiresWordIds": [],
+      "groupId": "group-visit-visitors"
+    },
+    {
+      "id": "unit-visit-tickets-choose-visitor",
+      "kind": "choice",
+      "title": "选一位本次模拟旅客",
+      "prompt": "选你想扮演的旅客。Alex使用成人票；Lee的模拟学生证有效，可用学生票；Mia七岁，本次儿童票免费。这些是本次给定的模拟资料。",
+      "requiresWordIds": ["word-adult", "word-student", "word-child", "word-free", "word-ticket"],
+      "line": "Alex: adult ticket. Lee: student ticket. Mia: free child ticket.",
+      "lineTranslation": "Alex：成人票。Lee：学生票。Mia：免费儿童票。",
+      "speaker": "售票员",
+      "options": [
+        {
+          "id": "visit-visitor-adult",
+          "english": "Alex: an adult ticket.",
+          "translation": "扮演Alex，使用成人票。",
+          "wordIds": ["word-adult", "word-ticket"],
+          "acceptable": true,
+          "feedback": "本次角色已选为成人Alex，后面按成人参观票回应。",
+          "effects": {
+            "visitor": "adult"
+          }
+        },
+        {
+          "id": "visit-visitor-student",
+          "english": "Lee: a student ticket.",
+          "translation": "扮演持有效模拟学生证的Lee。",
+          "wordIds": ["word-student", "word-ticket"],
+          "acceptable": true,
+          "feedback": "本次角色已选为Lee，给定模拟学生证有效，后面可请求学生票。",
+          "effects": {
+            "visitor": "student"
+          }
+        },
+        {
+          "id": "visit-visitor-child",
+          "english": "Mia: a free child ticket.",
+          "translation": "扮演七岁Mia，本次儿童票免费。",
+          "wordIds": ["word-child", "word-free", "word-ticket"],
+          "acceptable": true,
+          "feedback": "本次角色已选为七岁Mia，按本次给定政策请求免费儿童票。",
+          "effects": {
+            "visitor": "child"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-visit-tickets-express-ticket",
+      "kind": "express",
+      "title": "给所选角色领一张参观票",
+      "prompt": "现在已经开馆，按刚才选择的角色与到访时间请求一张参观票。",
+      "requiresWordIds": [
+        "word-adult",
+        "word-student",
+        "word-child",
+        "word-free",
+        "word-ticket",
+        "word-have",
+        "word-please",
+        "word-museum",
+        "word-open"
+      ],
+      "speaker": "售票员",
+      "cases": [
+        {
+          "when": {
+            "visitor": "adult",
+            "arrival": "early"
+          },
+          "prompt": "你原来选了8:30早到，在馆外咨询后，模拟情境已推进到9:00开馆。你扮演成人游客Alex，按本次资料请求一张成人参观票。",
+          "line": "It is 9:00. The museum is open. Which ticket would you like?",
+          "lineTranslation": "现在是9:00。博物馆已开放。你想要哪种参观票？",
+          "options": [
+            {
+              "id": "visit-ticket-adult-early",
+              "english": "Can I have an adult ticket, please?",
+              "translation": "可以请你给我一张成人参观票吗？",
+              "wordIds": ["word-adult", "word-ticket", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "售票员明确回复：“Here is your ticket.”——这是你的参观票。按本次角色资料，给出一张成人参观票。",
+              "accepted": [
+                "Could I have an adult ticket, please?",
+                "An adult ticket, please.",
+                "May I have an adult ticket, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "adult",
+            "arrival": "open"
+          },
+          "prompt": "你原来选了10:00到访，博物馆已经开放。你扮演成人游客Alex，按本次资料请求一张成人参观票。",
+          "line": "It is 10:00. The museum is open. Which ticket would you like?",
+          "lineTranslation": "现在是10:00。博物馆已开放。你想要哪种参观票？",
+          "options": [
+            {
+              "id": "visit-ticket-adult-open",
+              "english": "Can I have an adult ticket, please?",
+              "translation": "可以请你给我一张成人参观票吗？",
+              "wordIds": ["word-adult", "word-ticket", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "售票员明确回复：“Here is your ticket.”——这是你的参观票。按本次角色资料，给出一张成人参观票。",
+              "accepted": [
+                "Could I have an adult ticket, please?",
+                "An adult ticket, please.",
+                "May I have an adult ticket, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "arrival": "early"
+          },
+          "prompt": "你原来选了8:30早到，在馆外咨询后，模拟情境已推进到9:00开馆。你扮演Lee，本次资料中的模拟学生证有效，请求一张学生参观票。",
+          "line": "It is 9:00. The museum is open. Which ticket would you like?",
+          "lineTranslation": "现在是9:00。博物馆已开放。你想要哪种参观票？",
+          "options": [
+            {
+              "id": "visit-ticket-student-early",
+              "english": "Can I have a student ticket, please?",
+              "translation": "可以请你给我一张学生参观票吗？",
+              "wordIds": ["word-student", "word-ticket", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "售票员明确回复：“Here is your ticket.”——这是你的参观票。按本次角色资料，给出一张学生参观票。",
+              "accepted": [
+                "Could I have a student ticket, please?",
+                "A student ticket, please.",
+                "May I have a student ticket, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "arrival": "open"
+          },
+          "prompt": "你原来选了10:00到访，博物馆已经开放。你扮演Lee，本次资料中的模拟学生证有效，请求一张学生参观票。",
+          "line": "It is 10:00. The museum is open. Which ticket would you like?",
+          "lineTranslation": "现在是10:00。博物馆已开放。你想要哪种参观票？",
+          "options": [
+            {
+              "id": "visit-ticket-student-open",
+              "english": "Can I have a student ticket, please?",
+              "translation": "可以请你给我一张学生参观票吗？",
+              "wordIds": ["word-student", "word-ticket", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "售票员明确回复：“Here is your ticket.”——这是你的参观票。按本次角色资料，给出一张学生参观票。",
+              "accepted": [
+                "Could I have a student ticket, please?",
+                "A student ticket, please.",
+                "May I have a student ticket, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "child",
+            "arrival": "early"
+          },
+          "prompt": "你原来选了8:30早到，在馆外咨询后，模拟情境已推进到9:00开馆。你扮演Mia，模拟年龄为七岁；本次儿童票免费，请求一张免费儿童参观票。",
+          "line": "It is 9:00. The museum is open. Which ticket would you like?",
+          "lineTranslation": "现在是9:00。博物馆已开放。你想要哪种参观票？",
+          "options": [
+            {
+              "id": "visit-ticket-child-early",
+              "english": "Can I have a free child ticket, please?",
+              "translation": "可以请你给我一张免费儿童参观票吗？",
+              "wordIds": ["word-child", "word-free", "word-ticket", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "售票员明确回复：“Here is your ticket.”——这是你的参观票。按本次角色资料，给出一张免费儿童参观票。",
+              "accepted": [
+                "Could I have a free child ticket, please?",
+                "A free child ticket, please.",
+                "May I have a free child ticket, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "child",
+            "arrival": "open"
+          },
+          "prompt": "你原来选了10:00到访，博物馆已经开放。你扮演Mia，模拟年龄为七岁；本次儿童票免费，请求一张免费儿童参观票。",
+          "line": "It is 10:00. The museum is open. Which ticket would you like?",
+          "lineTranslation": "现在是10:00。博物馆已开放。你想要哪种参观票？",
+          "options": [
+            {
+              "id": "visit-ticket-child-open",
+              "english": "Can I have a free child ticket, please?",
+              "translation": "可以请你给我一张免费儿童参观票吗？",
+              "wordIds": ["word-child", "word-free", "word-ticket", "word-have", "word-please"],
+              "acceptable": true,
+              "feedback": "售票员明确回复：“Here is your ticket.”——这是你的参观票。按本次角色资料，给出一张免费儿童参观票。",
+              "accepted": [
+                "Could I have a free child ticket, please?",
+                "A free child ticket, please.",
+                "May I have a free child ticket, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-visit-tickets-teach-map",
+      "kind": "teach",
+      "title": "领到票，再看地图和导览指南",
+      "prompt": "售票员明确说“Here is your ticket.”——这是你的参观票，并按你选的模拟角色给出对应的一张票。来到本次咨询台：地图和printed guide纸质导览指南都可领取，且免费。先看完整请求；guide在这里是资料，不是陪同讲解的人。",
+      "requiresWordIds": [],
+      "groupId": "group-visit-map"
+    },
+    {
+      "id": "unit-visit-tickets-order-map-guide",
+      "kind": "order",
+      "title": "拼出地图和纸质指南的请求",
+      "prompt": "向模拟咨询台请求一份地图和一份纸质导览指南。用五个词块拼出前面看过的完整请求。",
+      "requiresWordIds": ["word-map", "word-guide", "word-have", "word-please"],
+      "tokens": ["Can I have", "a map", "and", "a printed guide", "please?"],
+      "options": [
+        {
+          "id": "visit-request-map-guide",
+          "english": "Can I have a map and a printed guide, please?",
+          "translation": "可以给我一份地图和一份纸质导览指南吗？",
+          "wordIds": ["word-map", "word-guide", "word-have", "word-please"],
+          "acceptable": true,
+          "feedback": "咨询员明确回复：“Here are your map and printed guide. They are free.”——这是你的地图和纸质导览指南，它们免费。已按本次说明把两份资料给你。",
+          "accepted": [
+            "Could I have a map and a printed guide, please?",
+            "A map and a printed guide, please.",
+            "May I have a map and a printed guide, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-visit-tickets-review",
+      "kind": "review",
+      "title": "回顾到访时间和所选票种",
+      "prompt": "按本次模拟旅客与原始到访卡回顾这次领票和资料请求。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "visitor": "adult",
+            "arrival": "early"
+          },
+          "prompt": "本次角色是Alex，参观票是成人参观票。你初到8:30时入口未开，先在馆外咨询并练了等候表达，场景推进到9:00开馆后才领票。模拟售票员明确给了票，咨询台也给了免费地图和纸质导览指南。选你愿意怎样继续练。",
+          "line": "Alex: an adult ticket. A map and a printed guide.",
+          "lineTranslation": "Alex：成人参观票。一份地图和一份纸质导览指南。",
+          "options": [
+            {
+              "id": "visit-review-revisit",
+              "english": "想回看开放时间和领票句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句，需要时可以重新打开。"
+            },
+            {
+              "id": "visit-review-role",
+              "english": "想换一个到访时间或角色再练",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种到访情境或模拟角色再练。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "adult",
+            "arrival": "open"
+          },
+          "prompt": "本次角色是Alex，参观票是成人参观票。你在10:00已开放时到访，然后在票台领票。模拟售票员明确给了票，咨询台也给了免费地图和纸质导览指南。选你愿意怎样继续练。",
+          "line": "Alex: an adult ticket. A map and a printed guide.",
+          "lineTranslation": "Alex：成人参观票。一份地图和一份纸质导览指南。",
+          "options": [
+            {
+              "id": "visit-review-revisit",
+              "english": "想回看开放时间和领票句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句，需要时可以重新打开。"
+            },
+            {
+              "id": "visit-review-role",
+              "english": "想换一个到访时间或角色再练",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种到访情境或模拟角色再练。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "arrival": "early"
+          },
+          "prompt": "本次角色是Lee，参观票是学生参观票。你初到8:30时入口未开，先在馆外咨询并练了等候表达，场景推进到9:00开馆后才领票。模拟售票员明确给了票，咨询台也给了免费地图和纸质导览指南。选你愿意怎样继续练。",
+          "line": "Lee: a student ticket. A map and a printed guide.",
+          "lineTranslation": "Lee：学生参观票。一份地图和一份纸质导览指南。",
+          "options": [
+            {
+              "id": "visit-review-revisit",
+              "english": "想回看开放时间和领票句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句，需要时可以重新打开。"
+            },
+            {
+              "id": "visit-review-role",
+              "english": "想换一个到访时间或角色再练",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种到访情境或模拟角色再练。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "student",
+            "arrival": "open"
+          },
+          "prompt": "本次角色是Lee，参观票是学生参观票。你在10:00已开放时到访，然后在票台领票。模拟售票员明确给了票，咨询台也给了免费地图和纸质导览指南。选你愿意怎样继续练。",
+          "line": "Lee: a student ticket. A map and a printed guide.",
+          "lineTranslation": "Lee：学生参观票。一份地图和一份纸质导览指南。",
+          "options": [
+            {
+              "id": "visit-review-revisit",
+              "english": "想回看开放时间和领票句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句，需要时可以重新打开。"
+            },
+            {
+              "id": "visit-review-role",
+              "english": "想换一个到访时间或角色再练",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种到访情境或模拟角色再练。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "child",
+            "arrival": "early"
+          },
+          "prompt": "本次角色是Mia，参观票是免费儿童参观票。你初到8:30时入口未开，先在馆外咨询并练了等候表达，场景推进到9:00开馆后才领票。模拟售票员明确给了票，咨询台也给了免费地图和纸质导览指南。选你愿意怎样继续练。",
+          "line": "Mia: a free child ticket. A map and a printed guide.",
+          "lineTranslation": "Mia：免费儿童参观票。一份地图和一份纸质导览指南。",
+          "options": [
+            {
+              "id": "visit-review-revisit",
+              "english": "想回看开放时间和领票句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句，需要时可以重新打开。"
+            },
+            {
+              "id": "visit-review-role",
+              "english": "想换一个到访时间或角色再练",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种到访情境或模拟角色再练。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "visitor": "child",
+            "arrival": "open"
+          },
+          "prompt": "本次角色是Mia，参观票是免费儿童参观票。你在10:00已开放时到访，然后在票台领票。模拟售票员明确给了票，咨询台也给了免费地图和纸质导览指南。选你愿意怎样继续练。",
+          "line": "Mia: a free child ticket. A map and a printed guide.",
+          "lineTranslation": "Mia：免费儿童参观票。一份地图和一份纸质导览指南。",
+          "options": [
+            {
+              "id": "visit-review-revisit",
+              "english": "想回看开放时间和领票句子",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你想先回看词句，需要时可以重新打开。"
+            },
+            {
+              "id": "visit-review-role",
+              "english": "想换一个到访时间或角色再练",
+              "translation": "记录你的下一步意愿。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "记录了你愿意换一种到访情境或模拟角色再练。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "看开放时间选择到访卡，为模拟旅客领票，再拿地图和纸质指南开始馆区游览。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 20,
+    "theme": "travel"
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-sky-and-weather",
+  "type": "teaching",
+  "title": "认天空与天气名词，再读雨或雪正在下",
+  "description": "在虚构昼夜和天气图上认识太阳、月亮、星星、云、雨、雪、风、空气和火，再选择一张正在下雨或下雪的图并描述。",
+  "contextDefaults": { "weather": null },
+  "words": [
+    {
+      "id": "word-sun",
+      "english": "sun",
+      "translation": "太阳",
+      "example": "The day picture has the sun. The night picture has the moon.",
+      "exampleTranslation": "白天图画有太阳；夜晚图画有月亮。"
+    },
+    {
+      "id": "word-moon",
+      "english": "moon",
+      "translation": "月亮",
+      "example": "The day picture has the sun. The night picture has the moon.",
+      "exampleTranslation": "白天图画有太阳；夜晚图画有月亮。"
+    },
+    {
+      "id": "word-star",
+      "english": "star",
+      "translation": "星星",
+      "example": "The star is in the sky.",
+      "exampleTranslation": "星星在天空中。"
+    },
+    {
+      "id": "word-sky",
+      "english": "sky",
+      "translation": "天空",
+      "example": "The star is in the sky.",
+      "exampleTranslation": "星星在天空中。"
+    },
+    {
+      "id": "word-cloud",
+      "english": "cloud",
+      "translation": "云",
+      "example": "The cloud is above the garden. Rain is falling.",
+      "exampleTranslation": "云在花园上方；雨正在下。"
+    },
+    {
+      "id": "word-rain",
+      "english": "rain",
+      "translation": "雨；下雨",
+      "example": "The cloud is above the garden. Rain is falling. Rain is falling. It is raining here. I can see rain falling. Rain is coming down here.",
+      "exampleTranslation": "云在花园上方；雨正在下。 雨正在下。 雨正在下。 雨正在下。 雨正在下。"
+    },
+    {
+      "id": "word-snow",
+      "english": "snow",
+      "translation": "雪；下雪",
+      "example": "Snow is falling. The wind is strong. Snow is falling. It is snowing here. I can see snow falling. Snow is coming down here.",
+      "exampleTranslation": "雪正在下；风很强。 雪正在下。 雪正在下。 雪正在下。 雪正在下。"
+    },
+    {
+      "id": "word-wind",
+      "english": "wind",
+      "translation": "风（名词）",
+      "example": "Snow is falling. The wind is strong. The wind is strong.",
+      "exampleTranslation": "雪正在下；风很强。 风很强。"
+    },
+    {
+      "id": "word-air",
+      "english": "air",
+      "translation": "空气",
+      "example": "The air is cold. The fire is hot.",
+      "exampleTranslation": "空气冷；火热。"
+    },
+    {
+      "id": "word-fire",
+      "english": "fire",
+      "translation": "火",
+      "example": "The air is cold. The fire is hot.",
+      "exampleTranslation": "空气冷；火热。"
+    },
+    {
+      "id": "word-day",
+      "english": "day",
+      "translation": "一天；白天",
+      "example": "The day picture has the sun. The night picture has the moon.",
+      "exampleTranslation": "白天图画有太阳；夜晚图画有月亮。"
+    },
+    {
+      "id": "word-night",
+      "english": "night",
+      "translation": "夜晚；住宿的一晚",
+      "example": "The day picture has the sun. The night picture has the moon.",
+      "exampleTranslation": "白天图画有太阳；夜晚图画有月亮。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The day picture has the sun. The night picture has the moon.",
+      "exampleTranslation": "白天图画有太阳；夜晚图画有月亮。"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The star is in the sky.",
+      "exampleTranslation": "星星在天空中。"
+    },
+    {
+      "id": "word-above",
+      "english": "above",
+      "translation": "在……上方（通常不接触）",
+      "example": "The cloud is above the garden. Rain is falling.",
+      "exampleTranslation": "云在花园上方；雨正在下。"
+    },
+    {
+      "id": "word-garden",
+      "english": "garden",
+      "translation": "花园",
+      "example": "The cloud is above the garden. Rain is falling.",
+      "exampleTranslation": "云在花园上方；雨正在下。"
+    },
+    {
+      "id": "word-strong",
+      "english": "strong",
+      "translation": "强壮的；结实的；强的",
+      "example": "Snow is falling. The wind is strong. The wind is strong.",
+      "exampleTranslation": "雪正在下；风很强。 风很强。"
+    },
+    {
+      "id": "word-cold",
+      "english": "cold",
+      "translation": "冷的",
+      "example": "The air is cold. The fire is hot.",
+      "exampleTranslation": "空气冷；火热。"
+    },
+    {
+      "id": "word-hot",
+      "english": "hot",
+      "translation": "热的",
+      "example": "The air is cold. The fire is hot.",
+      "exampleTranslation": "空气冷；火热。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-sky-and-weather-1",
+      "title": "太阳月亮、星星与天空",
+      "wordIds": ["word-sun", "word-moon", "word-star", "word-sky", "word-cloud", "word-rain", "word-snow"]
+    },
+    {
+      "id": "group-sky-and-weather-2",
+      "title": "云、雨、雪与风",
+      "wordIds": ["word-wind", "word-air", "word-fire", "word-day", "word-night", "word-have", "word-in"]
+    },
+    {
+      "id": "group-sky-and-weather-3",
+      "title": "空气、火和完整天气描述",
+      "wordIds": ["word-above", "word-garden", "word-strong", "word-cold", "word-hot"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "weather",
+      "title": "本次给定的模拟天气图",
+      "values": { "rain": "图中正在下雨", "snow": "图中正在下雪" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-sky-and-weather-teach-1",
+      "kind": "teach",
+      "title": "太阳月亮、星星与天空",
+      "prompt": "这些是虚构昼夜和天气图。sun / cloud / rain 是名词，sunny / cloudy / rainy 是此前的形容词。",
+      "requiresWordIds": [],
+      "groupId": "group-sky-and-weather-1"
+    },
+    {
+      "id": "unit-sky-and-weather-teach-2",
+      "kind": "teach",
+      "title": "云、雨、雪与风",
+      "prompt": "rain / snow 也可作下雨/下雪的动词，raining / snowing 是同一个词的形式；clouds 是 cloud 的复数。",
+      "requiresWordIds": [],
+      "groupId": "group-sky-and-weather-2"
+    },
+    {
+      "id": "unit-sky-and-weather-teach-3",
+      "kind": "teach",
+      "title": "空气、火和完整天气描述",
+      "prompt": "雨和雪按不可数名词使用。先看两种正在下的完整描述，再选择图卡。",
+      "requiresWordIds": [],
+      "groupId": "group-sky-and-weather-3"
+    },
+    {
+      "id": "unit-sky-and-weather-sun-moon",
+      "kind": "recognize",
+      "title": "分别读昼夜两张图",
+      "prompt": "本课两张示意图分别给定白天图的太阳和夜晚图的月亮，按这两张图读。",
+      "requiresWordIds": ["word-sun", "word-day", "word-moon", "word-night", "word-have"],
+      "speaker": "模拟资料卡",
+      "line": "The day picture has the sun. The night picture has the moon.",
+      "lineTranslation": "白天图画有太阳；夜晚图画有月亮。",
+      "options": [
+        {
+          "id": "sky-and-weather-sun-moon-match",
+          "english": "The day picture has the sun. The night picture has the moon.",
+          "translation": "白天图画有太阳；夜晚图画有月亮。",
+          "wordIds": ["word-sun", "word-day", "word-moon", "word-night", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：白天图画有太阳；夜晚图画有月亮。"
+        },
+        {
+          "id": "sky-and-weather-sun-moon-other",
+          "english": "The day picture has the moon. The night picture has the sun.",
+          "translation": "白天图画有月亮；夜晚图画有太阳。",
+          "wordIds": ["word-moon", "word-day", "word-sun", "word-night", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“白天图画有太阳；夜晚图画有月亮。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-star-sky",
+      "kind": "recognize",
+      "title": "读夜空中的星星",
+      "prompt": "夜空图明确有一颗星星，云在另一个天气图中。",
+      "requiresWordIds": ["word-star", "word-in", "word-sky", "word-cloud"],
+      "speaker": "模拟资料卡",
+      "line": "The star is in the sky.",
+      "lineTranslation": "星星在天空中。",
+      "options": [
+        {
+          "id": "sky-and-weather-star-sky-match",
+          "english": "The star is in the sky.",
+          "translation": "星星在天空中。",
+          "wordIds": ["word-star", "word-in", "word-sky"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：星星在天空中。"
+        },
+        {
+          "id": "sky-and-weather-star-sky-other",
+          "english": "The cloud is in the sky.",
+          "translation": "云在天空中。",
+          "wordIds": ["word-cloud", "word-in", "word-sky"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“星星在天空中。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-cloud-rain",
+      "kind": "recognize",
+      "title": "读云与正在下的雨",
+      "prompt": "天气图A明确一朵云在花园上方，而且正在下雨。cloud / rain 是名词；此前 cloudy / rainy 是不同的天气形容词。",
+      "requiresWordIds": ["word-cloud", "word-above", "word-garden", "word-rain", "word-snow"],
+      "speaker": "模拟资料卡",
+      "line": "The cloud is above the garden. Rain is falling.",
+      "lineTranslation": "云在花园上方；雨正在下。",
+      "options": [
+        {
+          "id": "sky-and-weather-cloud-rain-match",
+          "english": "The cloud is above the garden. Rain is falling.",
+          "translation": "云在花园上方；雨正在下。",
+          "wordIds": ["word-cloud", "word-above", "word-garden", "word-rain"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：云在花园上方；雨正在下。"
+        },
+        {
+          "id": "sky-and-weather-cloud-rain-other",
+          "english": "Snow is falling.",
+          "translation": "雪正在下。",
+          "wordIds": ["word-snow"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“云在花园上方；雨正在下。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-snow-wind",
+      "kind": "recognize",
+      "title": "读下雪图和风力说明",
+      "prompt": "天气图B明确正在下雪，风力卡标 strong。所有天气信息直接给定。",
+      "requiresWordIds": ["word-snow", "word-wind", "word-strong", "word-rain"],
+      "speaker": "模拟资料卡",
+      "line": "Snow is falling. The wind is strong.",
+      "lineTranslation": "雪正在下；风很强。",
+      "options": [
+        {
+          "id": "sky-and-weather-snow-wind-match",
+          "english": "Snow is falling. The wind is strong.",
+          "translation": "雪正在下；风很强。",
+          "wordIds": ["word-snow", "word-wind", "word-strong"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：雪正在下；风很强。"
+        },
+        {
+          "id": "sky-and-weather-snow-wind-other",
+          "english": "Rain is falling. The wind is strong.",
+          "translation": "雨正在下；风很强。",
+          "wordIds": ["word-rain", "word-wind", "word-strong"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“雪正在下；风很强。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-air-fire",
+      "kind": "recognize",
+      "title": "分清空气与火的温度",
+      "prompt": "独立温度示意卡给定空气冷、火热。这里只读名词和温度，不操作真实火源。",
+      "requiresWordIds": ["word-air", "word-cold", "word-fire", "word-hot"],
+      "speaker": "模拟资料卡",
+      "line": "The air is cold. The fire is hot.",
+      "lineTranslation": "空气冷；火热。",
+      "options": [
+        {
+          "id": "sky-and-weather-air-fire-match",
+          "english": "The air is cold. The fire is hot.",
+          "translation": "空气冷；火热。",
+          "wordIds": ["word-air", "word-cold", "word-fire", "word-hot"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：空气冷；火热。"
+        },
+        {
+          "id": "sky-and-weather-air-fire-other",
+          "english": "The air is hot. The fire is cold.",
+          "translation": "空气热；火冷。",
+          "wordIds": ["word-air", "word-hot", "word-fire", "word-cold"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“空气冷；火热。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-order-wind",
+      "kind": "order",
+      "title": "拼出给定风力的整句",
+      "prompt": "按风力卡的 strong 说明拼句，不推测其他天气。",
+      "requiresWordIds": ["word-wind", "word-strong"],
+      "tokens": ["The wind", "is", "strong"],
+      "options": [
+        {
+          "id": "sky-and-weather-order-wind-sentence",
+          "english": "The wind is strong.",
+          "translation": "风很强。",
+          "wordIds": ["word-wind", "word-strong"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：风很强。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-choose-weather",
+      "kind": "choice",
+      "title": "选择本次要描述的天气图",
+      "prompt": "图A正在下雨，图B正在下雪。选择一张，下一页只描述这张图。",
+      "requiresWordIds": ["word-rain", "word-snow"],
+      "speaker": "模拟观察员",
+      "line": "Which weather picture would you like to describe?",
+      "lineTranslation": "你想描述哪张天气图？",
+      "clarification": {
+        "english": "Is this information from the picture?",
+        "translation": "这是图上给定的信息吗？",
+        "reply": "Yes. The picture gives the weather for this exercise.",
+        "replyTranslation": "是的，图片给出本练习的天气。"
+      },
+      "options": [
+        {
+          "id": "sky-and-weather-choose-weather-rain",
+          "english": "Rain is falling.",
+          "translation": "雨正在下。",
+          "wordIds": ["word-rain"],
+          "acceptable": true,
+          "feedback": "你选择了“下雨图”，后续按这个真实选择表达。",
+          "effects": { "weather": "rain" }
+        },
+        {
+          "id": "sky-and-weather-choose-weather-snow",
+          "english": "Snow is falling.",
+          "translation": "雪正在下。",
+          "wordIds": ["word-snow"],
+          "acceptable": true,
+          "feedback": "你选择了“下雪图”，后续按这个真实选择表达。",
+          "effects": { "weather": "snow" }
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-express-weather",
+      "kind": "express",
+      "title": "描述实际所选图中正在下的天气",
+      "prompt": "按选择说雨或雪正在下，不把名词与此前天气形容词当成同一个词。",
+      "requiresWordIds": ["word-rain", "word-snow"],
+      "speaker": "模拟观察员",
+      "cases": [
+        {
+          "when": { "weather": "rain" },
+          "prompt": "你实际选择正在下雨的图。请描述图中正在发生的天气。",
+          "line": "What is happening in your chosen weather picture?",
+          "lineTranslation": "你所选天气图里正在发生什么？",
+          "options": [
+            {
+              "id": "sky-and-weather-express-weather-rain",
+              "english": "Rain is falling.",
+              "translation": "雨正在下。",
+              "wordIds": ["word-rain"],
+              "acceptable": true,
+              "feedback": "观察员明确模拟回复：“Yes. Rain is falling in that picture.”——是的，那张图里正在下雨。这只核对所选图卡，不是实际天气预报。",
+              "accepted": ["It is raining here.", "I can see rain falling.", "Rain is coming down here."]
+            }
+          ]
+        },
+        {
+          "when": { "weather": "snow" },
+          "prompt": "你实际选择正在下雪的图。请描述图中正在发生的天气。",
+          "line": "What is happening in your chosen weather picture?",
+          "lineTranslation": "你所选天气图里正在发生什么？",
+          "options": [
+            {
+              "id": "sky-and-weather-express-weather-snow",
+              "english": "Snow is falling.",
+              "translation": "雪正在下。",
+              "wordIds": ["word-snow"],
+              "acceptable": true,
+              "feedback": "观察员明确模拟回复：“Yes. Snow is falling in that picture.”——是的，那张图里正在下雪。这只核对所选图卡，不是实际天气预报。",
+              "accepted": ["It is snowing here.", "I can see snow falling.", "Snow is coming down here."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-sky-and-weather-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "weather": "rain" },
+          "prompt": "你辨认了天空与天气名词，分清 rain / raining、snow / snowing 的形式。本次实际选择下雨图并描述，观察员明确核对了该图。其他昼夜或温度卡是独立示例。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "sky-and-weather-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "sky-and-weather-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "weather": "snow" },
+          "prompt": "你辨认了天空与天气名词，分清 rain / raining、snow / snowing 的形式。本次实际选择下雪图并描述，观察员明确核对了该图。其他昼夜或温度卡是独立示例。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "sky-and-weather-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "sky-and-weather-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构昼夜和天气图上认识太阳、月亮、星星、云、雨、雪、风、空气和火，再选择一张正在下雨或下雪的图并描述。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 122,
+    "theme": "nature"
+  }
+}

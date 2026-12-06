@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-work-team-day",
+  "type": "application",
+  "title": "综合：阅读岗位资料，分清薪酬和团队安排",
+  "description": "把三段词句连成一次工作沟通，读懂回应，选择下一步，再沿用自己的选择表达。",
+  "contextDefaults": {
+    "focus": null,
+    "method": null,
+    "followup": null
+  },
+  "words": [
+    {
+      "id": "word-recruit",
+      "english": "recruit",
+      "translation": "招聘；招募",
+      "example": "The recruitment team will recruit two new workers.",
+      "exampleTranslation": "招聘团队将招募两名新员工。"
+    },
+    {
+      "id": "word-recruitment",
+      "english": "recruitment",
+      "translation": "招聘；招募活动",
+      "example": "The recruitment team will recruit two new workers.",
+      "exampleTranslation": "招聘团队将招募两名新员工。"
+    },
+    {
+      "id": "word-recruiter",
+      "english": "recruiter",
+      "translation": "招聘人员",
+      "example": "The recruiter plans to hire a new assistant.",
+      "exampleTranslation": "招聘人员计划雇用一名新助理。"
+    },
+    {
+      "id": "word-hire",
+      "english": "hire",
+      "translation": "雇用；租用",
+      "example": "The recruiter plans to hire a new assistant.",
+      "exampleTranslation": "招聘人员计划雇用一名新助理。"
+    },
+    {
+      "id": "word-applicant",
+      "english": "applicant",
+      "translation": "申请者",
+      "example": "Each applicant may become a candidate for the job.",
+      "exampleTranslation": "每位申请者都有可能成为这个岗位的候选人。"
+    },
+    {
+      "id": "word-candidate",
+      "english": "candidate",
+      "translation": "候选人",
+      "example": "Each applicant may become a candidate for the job.",
+      "exampleTranslation": "每位申请者都有可能成为这个岗位的候选人。"
+    },
+    {
+      "id": "word-vacancy",
+      "english": "vacancy",
+      "translation": "空缺岗位；空缺",
+      "example": "The vacancy notice gives the name of the occupation. I will read the vacancy notice. I am going to read the vacancy notice. I plan to read the vacancy notice.",
+      "exampleTranslation": "招聘公告写明了这一空缺岗位所属的职业。 我会阅读招聘公告。 我打算阅读招聘公告。 我计划阅读招聘公告。"
+    },
+    {
+      "id": "word-occupation",
+      "english": "occupation",
+      "translation": "职业；占用",
+      "example": "The vacancy notice gives the name of the occupation.",
+      "exampleTranslation": "招聘公告写明了这一空缺岗位所属的职业。"
+    },
+    {
+      "id": "word-vocational",
+      "english": "vocational",
+      "translation": "职业技能方面的",
+      "example": "Vocational training is available during probation.",
+      "exampleTranslation": "试用期内可以参加职业技能培训。"
+    },
+    {
+      "id": "word-probation",
+      "english": "probation",
+      "translation": "试用期；考察期",
+      "example": "Vocational training is available during probation. I will check the probation period. I am going to check the probation period. I plan to check the probation period.",
+      "exampleTranslation": "试用期内可以参加职业技能培训。 我会确认试用期。 我打算确认试用期。 我计划确认试用期。"
+    },
+    {
+      "id": "word-employment",
+      "english": "employment",
+      "translation": "雇用；就业",
+      "example": "The employment record includes the payroll number.",
+      "exampleTranslation": "雇用记录中包含工资发放编号。"
+    },
+    {
+      "id": "word-payroll",
+      "english": "payroll",
+      "translation": "工资发放名单；工资发放工作",
+      "example": "The employment record includes the payroll number.",
+      "exampleTranslation": "雇用记录中包含工资发放编号。"
+    },
+    {
+      "id": "word-salary",
+      "english": "salary",
+      "translation": "固定薪资；月薪或年薪",
+      "example": "A salary is a fixed payment; a wage may be paid by the hour. I will check the salary. I am going to check the salary. I plan to check the salary.",
+      "exampleTranslation": "固定薪资按约定发放，而计时工资可以按小时计算。 我会核对固定薪资。 我打算核对固定薪资。 我计划核对固定薪资。"
+    },
+    {
+      "id": "word-wage",
+      "english": "wage",
+      "translation": "工资；按时或按日计算的报酬",
+      "example": "A salary is a fixed payment; a wage may be paid by the hour.",
+      "exampleTranslation": "固定薪资按约定发放，而计时工资可以按小时计算。"
+    },
+    {
+      "id": "word-stipend",
+      "english": "stipend",
+      "translation": "津贴；定额补助",
+      "example": "The form has separate boxes for the stipend and pension.",
+      "exampleTranslation": "表格分别设有津贴和养老金栏目。"
+    },
+    {
+      "id": "word-pension",
+      "english": "pension",
+      "translation": "养老金",
+      "example": "The form has separate boxes for the stipend and pension.",
+      "exampleTranslation": "表格分别设有津贴和养老金栏目。"
+    },
+    {
+      "id": "word-allowance",
+      "english": "allowance",
+      "translation": "补贴；限额",
+      "example": "The allowance does not include overtime pay. I will read the allowance policy. I am going to read the allowance policy. I plan to read the allowance policy.",
+      "exampleTranslation": "这项补贴不包含加班工资。 我会阅读补贴规定。 我打算阅读补贴规定。 我计划阅读补贴规定。"
+    },
+    {
+      "id": "word-overtime",
+      "english": "overtime",
+      "translation": "加班；加班时间",
+      "example": "The allowance does not include overtime pay.",
+      "exampleTranslation": "这项补贴不包含加班工资。"
+    },
+    {
+      "id": "word-commute",
+      "english": "commute",
+      "translation": "通勤",
+      "example": "A commuter may commute by bus each day.",
+      "exampleTranslation": "通勤者可以每天乘公交往返上班。"
+    },
+    {
+      "id": "word-commuter",
+      "english": "commuter",
+      "translation": "通勤者",
+      "example": "A commuter may commute by bus each day.",
+      "exampleTranslation": "通勤者可以每天乘公交往返上班。"
+    },
+    {
+      "id": "word-coworker",
+      "english": "coworker",
+      "translation": "同事",
+      "example": "My coworker will check the plan with our supervisor.",
+      "exampleTranslation": "我的同事会和主管一起核对计划。"
+    },
+    {
+      "id": "word-supervisor",
+      "english": "supervisor",
+      "translation": "主管；监督者",
+      "example": "My coworker will check the plan with our supervisor. I will check with my supervisor. I am going to check with my supervisor. I plan to check with my supervisor.",
+      "exampleTranslation": "我的同事会和主管一起核对计划。 我会向主管确认。 我打算向主管确认。 我计划向主管确认。"
+    },
+    {
+      "id": "word-subordinate",
+      "english": "subordinate",
+      "translation": "下属；下级的",
+      "example": "The executive meets each subordinate on Monday.",
+      "exampleTranslation": "这位高管周一与每位下属见面。"
+    },
+    {
+      "id": "word-executive",
+      "english": "executive",
+      "translation": "高管；负责执行的",
+      "example": "The executive meets each subordinate on Monday.",
+      "exampleTranslation": "这位高管周一与每位下属见面。"
+    },
+    {
+      "id": "word-intern",
+      "english": "intern",
+      "translation": "实习生",
+      "example": "The intern has a three-month internship.",
+      "exampleTranslation": "这位实习生的实习期为三个月。"
+    },
+    {
+      "id": "word-internship",
+      "english": "internship",
+      "translation": "实习；实习期",
+      "example": "The intern has a three-month internship. I will read the internship plan. I am going to read the internship plan. I plan to read the internship plan.",
+      "exampleTranslation": "这位实习生的实习期为三个月。 我会阅读实习计划。 我打算阅读实习计划。 我计划阅读实习计划。"
+    },
+    {
+      "id": "word-trainee",
+      "english": "trainee",
+      "translation": "受训者",
+      "example": "The trainee works with an experienced apprentice.",
+      "exampleTranslation": "这名受训者和一位有经验的学徒一起工作。"
+    },
+    {
+      "id": "word-apprentice",
+      "english": "apprentice",
+      "translation": "学徒",
+      "example": "The trainee works with an experienced apprentice.",
+      "exampleTranslation": "这名受训者和一位有经验的学徒一起工作。"
+    },
+    {
+      "id": "word-apprenticeship",
+      "english": "apprenticeship",
+      "translation": "学徒培训期",
+      "example": "During the apprenticeship, a mentor gives regular guidance.",
+      "exampleTranslation": "学徒培训期间，导师定期提供指导。"
+    },
+    {
+      "id": "word-mentor",
+      "english": "mentor",
+      "translation": "导师；指导者",
+      "example": "During the apprenticeship, a mentor gives regular guidance.",
+      "exampleTranslation": "学徒培训期间，导师定期提供指导。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I will read the vacancy notice. I will check the probation period.",
+      "exampleTranslation": "我会阅读招聘公告。 我会确认试用期。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you say that again, please?",
+      "exampleTranslation": "可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-read",
+      "english": "read",
+      "translation": "阅读",
+      "example": "I will read the vacancy notice. I will read the allowance policy.",
+      "exampleTranslation": "我会阅读招聘公告。 我会阅读补贴规定。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send the plan.",
+      "exampleTranslation": "我会发送计划。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I will check the probation period. I will check the salary.",
+      "exampleTranslation": "我会确认试用期。 我会核对固定薪资。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-work-team-day-1",
+      "title": "词卡 1",
+      "wordIds": ["word-recruit", "word-recruitment", "word-recruiter", "word-hire", "word-applicant"]
+    },
+    {
+      "id": "group-work-team-day-2",
+      "title": "词卡 2",
+      "wordIds": ["word-candidate", "word-vacancy", "word-occupation", "word-vocational", "word-probation"]
+    },
+    {
+      "id": "group-work-team-day-3",
+      "title": "词卡 3",
+      "wordIds": ["word-employment", "word-payroll", "word-salary", "word-wage", "word-stipend"]
+    },
+    {
+      "id": "group-work-team-day-4",
+      "title": "词卡 4",
+      "wordIds": ["word-pension", "word-allowance", "word-overtime", "word-commute", "word-commuter"]
+    },
+    {
+      "id": "group-work-team-day-5",
+      "title": "词卡 5",
+      "wordIds": ["word-coworker", "word-supervisor", "word-subordinate", "word-executive", "word-intern"]
+    },
+    {
+      "id": "group-work-team-day-6",
+      "title": "词卡 6",
+      "wordIds": ["word-internship", "word-trainee", "word-apprentice", "word-apprenticeship", "word-mentor"]
+    },
+    {
+      "id": "group-work-team-day-7",
+      "title": "这次会用到的完整表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-read", "word-send", "word-check"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "focus",
+      "title": "第 1 项计划",
+      "values": {
+        "a": "我会阅读招聘公告。",
+        "b": "我会确认试用期。"
+      }
+    },
+    {
+      "key": "method",
+      "title": "第 2 项计划",
+      "values": {
+        "a": "我会核对固定薪资。",
+        "b": "我会阅读补贴规定。"
+      }
+    },
+    {
+      "key": "followup",
+      "title": "第 3 项计划",
+      "values": {
+        "a": "我会向主管确认。",
+        "b": "我会阅读实习计划。"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-work-team-day-teach-1",
+      "kind": "teach",
+      "title": "词卡 1",
+      "prompt": "先看这组词和双语例句，再用它们完成下面的工作沟通。",
+      "requiresWordIds": [],
+      "groupId": "group-work-team-day-1"
+    },
+    {
+      "id": "unit-work-team-day-teach-2",
+      "kind": "teach",
+      "title": "词卡 2",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-team-day-2"
+    },
+    {
+      "id": "unit-work-team-day-teach-3",
+      "kind": "teach",
+      "title": "词卡 3",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-team-day-3"
+    },
+    {
+      "id": "unit-work-team-day-teach-4",
+      "kind": "teach",
+      "title": "词卡 4",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-team-day-4"
+    },
+    {
+      "id": "unit-work-team-day-teach-5",
+      "kind": "teach",
+      "title": "词卡 5",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-team-day-5"
+    },
+    {
+      "id": "unit-work-team-day-teach-6",
+      "kind": "teach",
+      "title": "词卡 6",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-team-day-6"
+    },
+    {
+      "id": "unit-work-team-day-teach-7",
+      "kind": "teach",
+      "title": "这次会用到的完整表达",
+      "prompt": "继续看这组词与完整例句，读清它们所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-work-team-day-7"
+    },
+    {
+      "id": "unit-work-team-day-recognize-1",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-recruit", "word-recruitment", "word-employment", "word-payroll"],
+      "speaker": "同事 Jo",
+      "line": "The recruitment team will recruit two new workers.",
+      "lineTranslation": "招聘团队将招募两名新员工。",
+      "options": [
+        {
+          "id": "unit-work-team-day-recognize-1-yes",
+          "english": "The recruitment team will recruit two new workers.",
+          "translation": "招聘团队将招募两名新员工。",
+          "wordIds": ["word-recruit", "word-recruitment"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-team-day-recognize-1-other",
+          "english": "The employment record includes the payroll number.",
+          "translation": "雇用记录中包含工资发放编号。",
+          "wordIds": ["word-employment", "word-payroll"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-team-day-recognize-2",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-employment", "word-payroll", "word-coworker", "word-supervisor"],
+      "speaker": "同事 Jo",
+      "line": "The employment record includes the payroll number.",
+      "lineTranslation": "雇用记录中包含工资发放编号。",
+      "options": [
+        {
+          "id": "unit-work-team-day-recognize-2-yes",
+          "english": "The employment record includes the payroll number.",
+          "translation": "雇用记录中包含工资发放编号。",
+          "wordIds": ["word-employment", "word-payroll"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-team-day-recognize-2-other",
+          "english": "My coworker will check the plan with our supervisor.",
+          "translation": "我的同事会和主管一起核对计划。",
+          "wordIds": ["word-coworker", "word-supervisor"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-team-day-recognize-3",
+      "kind": "recognize",
+      "title": "听懂这句话的意思",
+      "prompt": "同事Jo说的是哪一句？看清这次的词义和事情。",
+      "requiresWordIds": ["word-coworker", "word-supervisor", "word-recruit", "word-recruitment"],
+      "speaker": "同事 Jo",
+      "line": "My coworker will check the plan with our supervisor.",
+      "lineTranslation": "我的同事会和主管一起核对计划。",
+      "options": [
+        {
+          "id": "unit-work-team-day-recognize-3-yes",
+          "english": "My coworker will check the plan with our supervisor.",
+          "translation": "我的同事会和主管一起核对计划。",
+          "wordIds": ["word-coworker", "word-supervisor"],
+          "acceptable": true,
+          "feedback": "这句话与本次回应的意思相同。"
+        },
+        {
+          "id": "unit-work-team-day-recognize-3-other",
+          "english": "The recruitment team will recruit two new workers.",
+          "translation": "招聘团队将招募两名新员工。",
+          "wordIds": ["word-recruit", "word-recruitment"],
+          "acceptable": false,
+          "feedback": "这句话说的是另一件事，先听清本次回应。"
+        }
+      ]
+    },
+    {
+      "id": "unit-work-team-day-order",
+      "kind": "order",
+      "title": "把这句计划拼完整",
+      "prompt": "按这次词句的意思，拼出完整的下一步计划。",
+      "requiresWordIds": ["word-vacancy", "word-i"],
+      "tokens": ["read", "the", "vacancy", "notice.", "I", "will"],
+      "options": [
+        {
+          "id": "unit-work-team-day-order-plan",
+          "english": "I will read the vacancy notice.",
+          "translation": "我会阅读招聘公告。",
+          "wordIds": ["word-vacancy", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "accepted": [
+            "I will read the vacancy notice.",
+            "I am going to read the vacancy notice.",
+            "I plan to read the vacancy notice."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-team-day-choose-focus",
+      "kind": "choice",
+      "title": "选第 1 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-vacancy",
+        "word-i",
+        "word-probation",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-team-day-choose-focus-a",
+          "english": "I will read the vacancy notice.",
+          "translation": "我会阅读招聘公告。",
+          "wordIds": ["word-vacancy", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "a"
+          },
+          "accepted": [
+            "I will read the vacancy notice.",
+            "I am going to read the vacancy notice.",
+            "I plan to read the vacancy notice."
+          ]
+        },
+        {
+          "id": "unit-work-team-day-choose-focus-b",
+          "english": "I will check the probation period.",
+          "translation": "我会确认试用期。",
+          "wordIds": ["word-probation", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "focus": "b"
+          },
+          "accepted": [
+            "I will check the probation period.",
+            "I am going to check the probation period.",
+            "I plan to check the probation period."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-team-day-choose-method",
+      "kind": "choice",
+      "title": "选第 2 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-salary",
+        "word-i",
+        "word-allowance",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-team-day-choose-method-a",
+          "english": "I will check the salary.",
+          "translation": "我会核对固定薪资。",
+          "wordIds": ["word-salary", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "a"
+          },
+          "accepted": [
+            "I will check the salary.",
+            "I am going to check the salary.",
+            "I plan to check the salary."
+          ]
+        },
+        {
+          "id": "unit-work-team-day-choose-method-b",
+          "english": "I will read the allowance policy.",
+          "translation": "我会阅读补贴规定。",
+          "wordIds": ["word-allowance", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "method": "b"
+          },
+          "accepted": [
+            "I will read the allowance policy.",
+            "I am going to read the allowance policy.",
+            "I plan to read the allowance policy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-team-day-choose-followup",
+      "kind": "choice",
+      "title": "选第 3 项下一步计划",
+      "prompt": "这两项都可以作为下一步计划，选你这次想练的一项。",
+      "requiresWordIds": [
+        "word-supervisor",
+        "word-i",
+        "word-internship",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "options": [
+        {
+          "id": "unit-work-team-day-choose-followup-a",
+          "english": "I will check with my supervisor.",
+          "translation": "我会向主管确认。",
+          "wordIds": ["word-supervisor", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "a"
+          },
+          "accepted": [
+            "I will check with my supervisor.",
+            "I am going to check with my supervisor.",
+            "I plan to check with my supervisor."
+          ]
+        },
+        {
+          "id": "unit-work-team-day-choose-followup-b",
+          "english": "I will read the internship plan.",
+          "translation": "我会阅读实习计划。",
+          "wordIds": ["word-internship", "word-i"],
+          "acceptable": true,
+          "feedback": "你选定了这项下一步计划。",
+          "effects": {
+            "followup": "b"
+          },
+          "accepted": [
+            "I will read the internship plan.",
+            "I am going to read the internship plan.",
+            "I plan to read the internship plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-work-team-day-express-focus",
+      "kind": "express",
+      "title": "自己说清第 1 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-vacancy",
+        "word-i",
+        "word-probation",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "focus": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-team-day-express-focus-a",
+              "english": "I will read the vacancy notice.",
+              "translation": "我会阅读招聘公告。",
+              "wordIds": ["word-vacancy", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the vacancy notice.",
+                "I am going to read the vacancy notice.",
+                "I plan to read the vacancy notice."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "focus": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-team-day-express-focus-b",
+              "english": "I will check the probation period.",
+              "translation": "我会确认试用期。",
+              "wordIds": ["word-probation", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the probation period.",
+                "I am going to check the probation period.",
+                "I plan to check the probation period."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-team-day-express-method",
+      "kind": "express",
+      "title": "自己说清第 2 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-salary",
+        "word-i",
+        "word-allowance",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "method": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-team-day-express-method-a",
+              "english": "I will check the salary.",
+              "translation": "我会核对固定薪资。",
+              "wordIds": ["word-salary", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check the salary.",
+                "I am going to check the salary.",
+                "I plan to check the salary."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "method": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-team-day-express-method-b",
+              "english": "I will read the allowance policy.",
+              "translation": "我会阅读补贴规定。",
+              "wordIds": ["word-allowance", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the allowance policy.",
+                "I am going to read the allowance policy.",
+                "I plan to read the allowance policy."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-team-day-express-followup",
+      "kind": "express",
+      "title": "自己说清第 3 项计划",
+      "prompt": "沿用刚才的选择，自己说出这项计划。",
+      "requiresWordIds": [
+        "word-supervisor",
+        "word-i",
+        "word-internship",
+        "word-you",
+        "word-please",
+        "word-read",
+        "word-send",
+        "word-check"
+      ],
+      "speaker": "同事 Jo",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "cases": [
+        {
+          "when": {
+            "followup": "a"
+          },
+          "options": [
+            {
+              "id": "unit-work-team-day-express-followup-a",
+              "english": "I will check with my supervisor.",
+              "translation": "我会向主管确认。",
+              "wordIds": ["word-supervisor", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will check with my supervisor.",
+                "I am going to check with my supervisor.",
+                "I plan to check with my supervisor."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "followup": "b"
+          },
+          "options": [
+            {
+              "id": "unit-work-team-day-express-followup-b",
+              "english": "I will read the internship plan.",
+              "translation": "我会阅读实习计划。",
+              "wordIds": ["word-internship", "word-i"],
+              "acceptable": true,
+              "feedback": "你选定了这项下一步计划。",
+              "accepted": [
+                "I will read the internship plan.",
+                "I am going to read the internship plan.",
+                "I plan to read the internship plan."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-work-team-day-review",
+      "kind": "review",
+      "title": "回顾这一段词句练习",
+      "prompt": "这次练过词义、回应和下一步计划，之后可以再回来练。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-work-team-day-review-done",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这段课程已完成，可以回到目录继续选课。",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 215,
+    "theme": "work",
+    "summary": "阅读招聘与岗位资料；看工资、补贴和通勤安排；分清团队角色与培训安排"
+  }
+}

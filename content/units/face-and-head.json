@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-face-and-head",
+  "type": "teaching",
+  "title": "看人物图，分清头脸、五官与牙齿",
+  "description": "用虚构人物图认识头、脸、眼、耳、鼻、嘴、牙齿、舌头、头发和脖子。tooth的复数teeth只作词形展示；按选择请对方指出图上的部位。",
+  "contextDefaults": { "parts": null },
+  "words": [
+    {
+      "id": "word-head",
+      "english": "head",
+      "translation": "头",
+      "example": "This picture shows a head and a face. Please show me the head and neck on this picture. Could you show me the head and neck on this picture, please? I'd like you to show me the head and neck on this picture.",
+      "exampleTranslation": "这张图显示头和脸。 请在这张图上指给我看头和脖子。 请在这张图上指给我看头和脖子。 请在这张图上指给我看头和脖子。"
+    },
+    {
+      "id": "word-face",
+      "english": "face",
+      "translation": "脸；面部",
+      "example": "This picture shows a head and a face.",
+      "exampleTranslation": "这张图显示头和脸。"
+    },
+    {
+      "id": "word-eye",
+      "english": "eye",
+      "translation": "眼睛",
+      "example": "This picture shows an eye and an ear.",
+      "exampleTranslation": "这张图显示一只眼睛和一只耳朵。"
+    },
+    {
+      "id": "word-ear",
+      "english": "ear",
+      "translation": "耳朵",
+      "example": "This picture shows an eye and an ear.",
+      "exampleTranslation": "这张图显示一只眼睛和一只耳朵。"
+    },
+    {
+      "id": "word-nose",
+      "english": "nose",
+      "translation": "鼻子",
+      "example": "This picture shows a nose and a mouth.",
+      "exampleTranslation": "这张图显示鼻子和嘴。"
+    },
+    {
+      "id": "word-mouth",
+      "english": "mouth",
+      "translation": "嘴；口",
+      "example": "This picture shows a nose and a mouth.",
+      "exampleTranslation": "这张图显示鼻子和嘴。"
+    },
+    {
+      "id": "word-tooth",
+      "english": "tooth",
+      "translation": "牙齿",
+      "example": "This picture shows a tooth and a tongue. The plural of tooth is teeth. Please show me the tooth and tongue on this picture. Could you show me the tooth and tongue on this picture, please? I'd like you to show me the tooth and tongue on this picture.",
+      "exampleTranslation": "这张图显示一颗牙齿和舌头。 tooth表示一颗牙齿，teeth是它的复数形式。 请在这张图上指给我看牙齿和舌头。 请在这张图上指给我看牙齿和舌头。 请在这张图上指给我看牙齿和舌头。"
+    },
+    {
+      "id": "word-tongue",
+      "english": "tongue",
+      "translation": "舌头",
+      "example": "This picture shows a tooth and a tongue.",
+      "exampleTranslation": "这张图显示一颗牙齿和舌头。"
+    },
+    {
+      "id": "word-hair",
+      "english": "hair",
+      "translation": "头发",
+      "example": "The hair is above the neck.",
+      "exampleTranslation": "头发在脖子上方。"
+    },
+    {
+      "id": "word-neck",
+      "english": "neck",
+      "translation": "脖子；颈部",
+      "example": "The hair is above the neck.",
+      "exampleTranslation": "头发在脖子上方。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please show me the head on this picture.",
+      "exampleTranslation": "请在这张图上指给我看头部。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-face-and-head-first",
+      "title": "头脸、眼耳鼻",
+      "wordIds": ["word-head", "word-face", "word-eye", "word-ear", "word-nose"]
+    },
+    {
+      "id": "group-face-and-head-second",
+      "title": "嘴、牙齿与颈部",
+      "wordIds": ["word-mouth", "word-tooth", "word-tongue", "word-hair", "word-neck"]
+    },
+    { "id": "group-face-and-head-support", "title": "本次情境的复用词与完整表达", "wordIds": ["word-please"] }
+  ],
+  "resultFields": [
+    {
+      "key": "parts",
+      "title": "本次请求指示的部位",
+      "values": { "head-neck": "头与脖子", "tooth-tongue": "牙齿与舌头" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-face-and-head-teach-1",
+      "kind": "teach",
+      "title": "头脸、眼耳鼻",
+      "prompt": "虚构人物图有五张细节卡：A头与脸，B一只眼和一只耳，C鼻与嘴，D一颗牙与舌头，E头发与脖子。图卡只用于辨认身体名称，不表示任何真实人的症状或诊断。tooth是一颗牙，teeth是多颗牙的复数形式。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-face-and-head-first"
+    },
+    {
+      "id": "unit-face-and-head-teach-2",
+      "kind": "teach",
+      "title": "嘴、牙齿与颈部",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-face-and-head-second"
+    },
+    {
+      "id": "unit-face-and-head-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-face-and-head-support"
+    },
+    {
+      "id": "unit-face-and-head-recognize-1",
+      "kind": "recognize",
+      "title": "分清头与脸",
+      "prompt": "A图箭头一个指整个头部，另一个指面部。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-head", "word-face", "word-eye", "word-ear"],
+      "speaker": "模拟图卡讲解员 Mei",
+      "line": "This picture shows a head and a face.",
+      "lineTranslation": "这张图显示头和脸。",
+      "options": [
+        {
+          "id": "unit-face-and-head-recognize-1-yes",
+          "english": "This picture shows a head and a face.",
+          "translation": "这张图显示头和脸。",
+          "wordIds": ["word-head", "word-face"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-face-and-head-recognize-1-other",
+          "english": "This picture shows an eye and an ear.",
+          "translation": "这张图显示一只眼睛和一只耳朵。",
+          "wordIds": ["word-eye", "word-ear"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-face-and-head-recognize-2",
+      "kind": "recognize",
+      "title": "认出眼与耳",
+      "prompt": "B图分别标出一只眼睛和一只耳朵。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-eye", "word-ear", "word-nose", "word-mouth"],
+      "speaker": "模拟图卡讲解员 Mei",
+      "line": "This picture shows an eye and an ear.",
+      "lineTranslation": "这张图显示一只眼睛和一只耳朵。",
+      "options": [
+        {
+          "id": "unit-face-and-head-recognize-2-yes",
+          "english": "This picture shows an eye and an ear.",
+          "translation": "这张图显示一只眼睛和一只耳朵。",
+          "wordIds": ["word-eye", "word-ear"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-face-and-head-recognize-2-other",
+          "english": "This picture shows a nose and a mouth.",
+          "translation": "这张图显示鼻子和嘴。",
+          "wordIds": ["word-nose", "word-mouth"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-face-and-head-recognize-3",
+      "kind": "recognize",
+      "title": "认出鼻与嘴",
+      "prompt": "C图标出鼻子和嘴。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-nose", "word-mouth", "word-tooth", "word-tongue"],
+      "speaker": "模拟图卡讲解员 Mei",
+      "line": "This picture shows a nose and a mouth.",
+      "lineTranslation": "这张图显示鼻子和嘴。",
+      "options": [
+        {
+          "id": "unit-face-and-head-recognize-3-yes",
+          "english": "This picture shows a nose and a mouth.",
+          "translation": "这张图显示鼻子和嘴。",
+          "wordIds": ["word-nose", "word-mouth"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-face-and-head-recognize-3-other",
+          "english": "This picture shows a tooth and a tongue.",
+          "translation": "这张图显示一颗牙齿和舌头。",
+          "wordIds": ["word-tooth", "word-tongue"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-face-and-head-recognize-4",
+      "kind": "recognize",
+      "title": "区分牙与舌头",
+      "prompt": "D图的两个箭头分别指一颗牙齿和舌头。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-tooth", "word-tongue", "word-hair", "word-neck"],
+      "speaker": "模拟图卡讲解员 Mei",
+      "line": "This picture shows a tooth and a tongue.",
+      "lineTranslation": "这张图显示一颗牙齿和舌头。",
+      "options": [
+        {
+          "id": "unit-face-and-head-recognize-4-yes",
+          "english": "This picture shows a tooth and a tongue.",
+          "translation": "这张图显示一颗牙齿和舌头。",
+          "wordIds": ["word-tooth", "word-tongue"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-face-and-head-recognize-4-other",
+          "english": "The hair is above the neck.",
+          "translation": "头发在脖子上方。",
+          "wordIds": ["word-hair", "word-neck"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-face-and-head-recognize-5",
+      "kind": "recognize",
+      "title": "找头发与颈部",
+      "prompt": "E图用位置关系区分头发和脖子。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-hair", "word-neck", "word-head", "word-face"],
+      "speaker": "模拟图卡讲解员 Mei",
+      "line": "The hair is above the neck.",
+      "lineTranslation": "头发在脖子上方。",
+      "options": [
+        {
+          "id": "unit-face-and-head-recognize-5-yes",
+          "english": "The hair is above the neck.",
+          "translation": "头发在脖子上方。",
+          "wordIds": ["word-hair", "word-neck"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-face-and-head-recognize-5-other",
+          "english": "This picture shows a head and a face.",
+          "translation": "这张图显示头和脸。",
+          "wordIds": ["word-head", "word-face"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-face-and-head-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这张图显示鼻子和嘴。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-nose", "word-mouth"],
+      "tokens": ["This", "picture", "shows", "a", "nose", "and", "a", "mouth."],
+      "options": [
+        {
+          "id": "unit-face-and-head-order-answer",
+          "english": "This picture shows a nose and a mouth.",
+          "translation": "这张图显示鼻子和嘴。",
+          "wordIds": ["word-nose", "word-mouth"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["This picture shows a nose and a mouth."]
+        }
+      ]
+    },
+    {
+      "id": "unit-face-and-head-choice",
+      "kind": "choice",
+      "title": "本次请求指示的部位",
+      "prompt": "人物图可放大头与脖子，或牙齿与舌头。选一组请对方在图上指出，不是在报告身体不适。",
+      "requiresWordIds": ["word-head", "word-neck", "word-please", "word-tooth", "word-tongue"],
+      "options": [
+        {
+          "id": "unit-face-and-head-choose-head-neck",
+          "english": "Please show me the head and neck on this picture.",
+          "translation": "请在这张图上指给我看头和脖子。",
+          "wordIds": ["word-head", "word-neck", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了头与脖子。接下来用这一项做完整表达。",
+          "effects": { "parts": "head-neck" }
+        },
+        {
+          "id": "unit-face-and-head-choose-tooth-tongue",
+          "english": "Please show me the tooth and tongue on this picture.",
+          "translation": "请在这张图上指给我看牙齿和舌头。",
+          "wordIds": ["word-tooth", "word-tongue", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了牙齿与舌头。接下来用这一项做完整表达。",
+          "effects": { "parts": "tooth-tongue" }
+        }
+      ]
+    },
+    {
+      "id": "unit-face-and-head-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "沿用图上部位选择，提出指示请求。",
+      "requiresWordIds": ["word-head", "word-neck", "word-please", "word-tooth", "word-tongue"],
+      "speaker": "模拟图卡讲解员 Mei",
+      "line": "Which parts would you like me to show you?",
+      "lineTranslation": "你想让我指给你看哪些部位？",
+      "cases": [
+        {
+          "when": { "parts": "head-neck" },
+          "prompt": "沿用图上部位选择，提出指示请求。",
+          "options": [
+            {
+              "id": "unit-face-and-head-express-head-neck",
+              "english": "Please show me the head and neck on this picture.",
+              "translation": "请在这张图上指给我看头和脖子。",
+              "wordIds": ["word-head", "word-neck", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求在人物图上查看头与脖子，没有报告症状。",
+              "accepted": [
+                "Please show me the head and neck on this picture.",
+                "Could you show me the head and neck on this picture, please?",
+                "I'd like you to show me the head and neck on this picture."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "parts": "tooth-tongue" },
+          "prompt": "沿用图上部位选择，提出指示请求。",
+          "options": [
+            {
+              "id": "unit-face-and-head-express-tooth-tongue",
+              "english": "Please show me the tooth and tongue on this picture.",
+              "translation": "请在这张图上指给我看牙齿和舌头。",
+              "wordIds": ["word-tooth", "word-tongue", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求在人物图上查看牙齿与舌头，没有报告症状。",
+              "accepted": [
+                "Please show me the tooth and tongue on this picture.",
+                "Could you show me the tooth and tongue on this picture, please?",
+                "I'd like you to show me the tooth and tongue on this picture."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which parts would you like me to show you?",
+        "replyTranslation": "你想让我指给你看哪些部位？"
+      }
+    },
+    {
+      "id": "unit-face-and-head-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "parts": "head-neck" },
+          "prompt": "你请求在人物图上查看头与脖子，没有报告症状。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-face-and-head-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-face-and-head-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "parts": "tooth-tongue" },
+          "prompt": "你请求在人物图上查看牙齿与舌头，没有报告症状。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-face-and-head-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-face-and-head-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构人物图认识头、脸、眼、耳、鼻、嘴、牙齿、舌头、头发和脖子。tooth的复数teeth只作词形展示；按选择请对方指出图上的部位。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 88,
+    "theme": "health"
+  }
+}

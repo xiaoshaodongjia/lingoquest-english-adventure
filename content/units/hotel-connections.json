@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-hotel-connections",
+  "type": "teaching",
+  "title": "说明网络与电源问题，再请求处理",
+  "description": "用独立虚构服务卡读网络、电、电池、充电器、插头和插座，分清修理、更换、租用和投诉，最后请求修插座或换充电器。",
+  "contextDefaults": {
+    "service": null
+  },
+  "words": [
+    {
+      "id": "word-internet",
+      "english": "internet",
+      "translation": "互联网；网络",
+      "example": "There is no internet, but there is electricity. You can rent a charger or complain about the internet.",
+      "exampleTranslation": "网络不可用，但房间有电。 你可以租用充电器，或投诉网络问题。"
+    },
+    {
+      "id": "word-electricity",
+      "english": "electricity",
+      "translation": "电；电力",
+      "example": "There is no internet, but there is electricity.",
+      "exampleTranslation": "网络不可用，但房间有电。"
+    },
+    {
+      "id": "word-battery",
+      "english": "battery",
+      "translation": "电池",
+      "example": "This battery needs a charger.",
+      "exampleTranslation": "这块电池需要一个充电器。"
+    },
+    {
+      "id": "word-charger",
+      "english": "charger",
+      "translation": "充电器",
+      "example": "This battery needs a charger. Staff can repair the socket or replace the charger. You can rent a charger or complain about the internet. Can I rent a charger, please? Please replace the charger. Can you replace the charger, please? Could you replace the charger, please? I'd like you to replace the charger, please.",
+      "exampleTranslation": "这块电池需要一个充电器。 工作人员可以修理插座或更换充电器。 你可以租用充电器，或投诉网络问题。 请问我可以租用一个充电器吗？ 可以请你更换这个充电器吗？ 可以请你更换这个充电器吗？ 可以请你更换这个充电器吗？ 可以请你更换这个充电器吗？"
+    },
+    {
+      "id": "word-plug",
+      "english": "plug",
+      "translation": "插头",
+      "example": "The plug fits this socket.",
+      "exampleTranslation": "这个插头适配这个插座。"
+    },
+    {
+      "id": "word-socket",
+      "english": "socket",
+      "translation": "插座",
+      "example": "The plug fits this socket. Staff can repair the socket or replace the charger. Please repair the socket. Can you repair the socket, please? Could you repair the socket, please? I'd like you to repair the socket, please.",
+      "exampleTranslation": "这个插头适配这个插座。 工作人员可以修理插座或更换充电器。 可以请你修理这个插座吗？ 可以请你修理这个插座吗？ 可以请你修理这个插座吗？ 可以请你修理这个插座吗？"
+    },
+    {
+      "id": "word-repair",
+      "english": "repair",
+      "translation": "修理",
+      "example": "Staff can repair the socket or replace the charger. Please repair the socket. Can you repair the socket, please?",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 请修理这个插座。 可以请你修理这个插座吗？"
+    },
+    {
+      "id": "word-replace",
+      "english": "replace",
+      "translation": "更换",
+      "example": "Staff can repair the socket or replace the charger. Please replace the charger. Can you replace the charger, please?",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 请更换这个充电器。 可以请你更换这个充电器吗？"
+    },
+    {
+      "id": "word-rent",
+      "english": "rent",
+      "translation": "租用",
+      "example": "You can rent a charger or complain about the internet. Can I rent a charger, please?",
+      "exampleTranslation": "你可以租用充电器，或投诉网络问题。 请问我可以租用一个充电器吗？"
+    },
+    {
+      "id": "word-complain",
+      "english": "complain",
+      "translation": "投诉；抱怨",
+      "example": "You can rent a charger or complain about the internet.",
+      "exampleTranslation": "你可以租用充电器，或投诉网络问题。"
+    },
+    {
+      "id": "word-no",
+      "english": "no",
+      "translation": "不；不要",
+      "example": "There is no internet, but there is electricity.",
+      "exampleTranslation": "网络不可用，但房间有电。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "This battery needs a charger.",
+      "exampleTranslation": "这块电池需要一个充电器。"
+    },
+    {
+      "id": "word-fit",
+      "english": "fit",
+      "translation": "合身；适合",
+      "example": "The plug fits this socket.",
+      "exampleTranslation": "这个插头适配这个插座。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Staff can repair the socket or replace the charger. You can rent a charger or complain about the internet. Can I rent a charger, please? Can you repair the socket, please? Can you replace the charger, please?",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 你可以租用充电器，或投诉网络问题。 请问我可以租用一个充电器吗？ 可以请你修理这个插座吗？ 可以请你更换这个充电器吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can I rent a charger, please? Please repair the socket. Please replace the charger. Can you repair the socket, please? Can you replace the charger, please?",
+      "exampleTranslation": "请问我可以租用一个充电器吗？ 请修理这个插座。 请更换这个充电器。 可以请你修理这个插座吗？ 可以请你更换这个充电器吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-hotel-connections-1",
+      "title": "网络、电和充电用品",
+      "wordIds": ["word-internet", "word-electricity", "word-battery", "word-charger", "word-plug"]
+    },
+    {
+      "id": "group-hotel-connections-2",
+      "title": "插头插座与服务动作",
+      "wordIds": ["word-socket", "word-repair", "word-replace", "word-rent", "word-complain"]
+    },
+    {
+      "id": "group-hotel-connections-3",
+      "title": "按所选服务请求处理",
+      "wordIds": ["word-no", "word-need", "word-fit", "word-can", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "service",
+      "title": "本次得到明确完成回复的模拟服务",
+      "values": {
+        "repair": "请求修理插座，回复确认已修理",
+        "replace": "请求更换充电器，回复确认已更换"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-hotel-connections-teach-1",
+      "kind": "teach",
+      "title": "网络、电和充电用品",
+      "prompt": "这些是明确分开的虚构服务卡。先读完整词卡，不实际插电或修理电器。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-connections-1"
+    },
+    {
+      "id": "unit-hotel-connections-teach-2",
+      "kind": "teach",
+      "title": "插头插座与服务动作",
+      "prompt": "repair 指修理，replace 指更换；rent 是租用，complain 是投诉问题。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-connections-2"
+    },
+    {
+      "id": "unit-hotel-connections-teach-3",
+      "kind": "teach",
+      "title": "按所选服务请求处理",
+      "prompt": "先看完整请求；本次选择仅表示意愿，明确完成回复之后才说已处理。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-connections-3"
+    },
+    {
+      "id": "unit-hotel-connections-internet",
+      "kind": "recognize",
+      "title": "分清网络不可用和有电",
+      "prompt": "服务卡A明确写网络不可用，但房间仍有电。不要把网络问题推成停电。",
+      "requiresWordIds": ["word-no", "word-internet", "word-electricity"],
+      "speaker": "模拟资料卡",
+      "line": "The internet is down, but there is electricity.",
+      "lineTranslation": "网络不可用，但房间有电。",
+      "options": [
+        {
+          "id": "hotel-connections-internet-match",
+          "english": "There is no internet, but there is electricity.",
+          "translation": "网络不可用，但房间有电。",
+          "wordIds": ["word-no", "word-internet", "word-electricity"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：网络不可用，但房间有电。"
+        },
+        {
+          "id": "hotel-connections-internet-other",
+          "english": "There is no electricity.",
+          "translation": "没有电。",
+          "wordIds": ["word-no", "word-electricity"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“网络不可用，但房间有电。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-battery",
+      "kind": "recognize",
+      "title": "读电池和充电器",
+      "prompt": "独立用品卡B给定电池需要配套充电器。这里只辨认名称，不操作电源。",
+      "requiresWordIds": ["word-battery", "word-need", "word-charger", "word-socket", "word-plug"],
+      "speaker": "模拟资料卡",
+      "line": "This battery needs a charger.",
+      "lineTranslation": "这块电池需要一个充电器。",
+      "options": [
+        {
+          "id": "hotel-connections-battery-match",
+          "english": "This battery needs a charger.",
+          "translation": "这块电池需要一个充电器。",
+          "wordIds": ["word-battery", "word-need", "word-charger"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这块电池需要一个充电器。"
+        },
+        {
+          "id": "hotel-connections-battery-other",
+          "english": "The socket needs a plug.",
+          "translation": "这个插座需要一个插头。",
+          "wordIds": ["word-socket", "word-need", "word-plug"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这块电池需要一个充电器。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-plug",
+      "kind": "recognize",
+      "title": "读给定插头与插座的适配",
+      "prompt": "演示卡C明确写这个插头适配这个插座；不让你试插或修电器。",
+      "requiresWordIds": ["word-plug", "word-fit", "word-socket", "word-battery"],
+      "speaker": "模拟资料卡",
+      "line": "The plug fits this socket.",
+      "lineTranslation": "这个插头适配这个插座。",
+      "options": [
+        {
+          "id": "hotel-connections-plug-match",
+          "english": "The plug fits this socket.",
+          "translation": "这个插头适配这个插座。",
+          "wordIds": ["word-plug", "word-fit", "word-socket"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这个插头适配这个插座。"
+        },
+        {
+          "id": "hotel-connections-plug-other",
+          "english": "The plug fits the battery.",
+          "translation": "这个插头适配这块电池。",
+          "wordIds": ["word-plug", "word-fit", "word-battery"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这个插头适配这个插座。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-repair-replace",
+      "kind": "recognize",
+      "title": "分清修理与更换的服务",
+      "prompt": "服务卡D明确提供两项演示服务：修理插座或更换充电器；只按卡片读，不推广为酒店政策。",
+      "requiresWordIds": ["word-can", "word-repair", "word-socket", "word-replace", "word-charger"],
+      "speaker": "模拟资料卡",
+      "line": "Staff can repair the socket or replace the charger.",
+      "lineTranslation": "工作人员可以修理插座或更换充电器。",
+      "options": [
+        {
+          "id": "hotel-connections-repair-replace-match",
+          "english": "Staff can repair the socket or replace the charger.",
+          "translation": "工作人员可以修理插座或更换充电器。",
+          "wordIds": ["word-can", "word-repair", "word-socket", "word-replace", "word-charger"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：工作人员可以修理插座或更换充电器。"
+        },
+        {
+          "id": "hotel-connections-repair-replace-other",
+          "english": "Staff can replace the socket or repair the charger.",
+          "translation": "工作人员可以更换插座或修理充电器。",
+          "wordIds": ["word-can", "word-replace", "word-socket", "word-repair", "word-charger"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“工作人员可以修理插座或更换充电器。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-rent-complain",
+      "kind": "recognize",
+      "title": "读租用和投诉的两个动作",
+      "prompt": "另一张独立服务卡允许租用充电器，或投诉网络问题，并没有要求买充电器。",
+      "requiresWordIds": [
+        "word-can",
+        "word-rent",
+        "word-charger",
+        "word-complain",
+        "word-internet",
+        "word-replace"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "You can rent a charger or complain about the internet.",
+      "lineTranslation": "你可以租用充电器，或投诉网络问题。",
+      "options": [
+        {
+          "id": "hotel-connections-rent-complain-match",
+          "english": "You can rent a charger or complain about the internet.",
+          "translation": "你可以租用充电器，或投诉网络问题。",
+          "wordIds": ["word-can", "word-rent", "word-charger", "word-complain", "word-internet"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：你可以租用充电器，或投诉网络问题。"
+        },
+        {
+          "id": "hotel-connections-rent-complain-other",
+          "english": "You can replace the charger.",
+          "translation": "你可以更换充电器。",
+          "wordIds": ["word-can", "word-replace", "word-charger"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“你可以租用充电器，或投诉网络问题。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-order-rent",
+      "kind": "order",
+      "title": "拼出租用充电器的请求",
+      "prompt": "这是独立租用示例卡。拼出已教的租用请求；本页没有租用完成的回复。",
+      "requiresWordIds": ["word-can", "word-rent", "word-charger", "word-please"],
+      "tokens": ["Can I", "rent", "a charger", "please"],
+      "options": [
+        {
+          "id": "hotel-connections-order-rent-sentence",
+          "english": "Can I rent a charger, please?",
+          "translation": "请问我可以租用一个充电器吗？",
+          "wordIds": ["word-can", "word-rent", "word-charger", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：请问我可以租用一个充电器吗？"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-choose-service",
+      "kind": "choice",
+      "title": "选择本次需要的处理服务",
+      "prompt": "回到服务卡D：这次只选修理插座或更换充电器。选择先表达请求意愿，随后表达和明确回复才确认处理结果。",
+      "requiresWordIds": ["word-please", "word-repair", "word-socket", "word-replace", "word-charger"],
+      "speaker": "前台接待员",
+      "line": "We can repair the socket or replace the charger in this exercise.",
+      "lineTranslation": "本练习中，我们可以修理插座或更换充电器。",
+      "clarification": {
+        "english": "Can you repair the socket?",
+        "translation": "你们可以修理插座吗？",
+        "reply": "Yes. Staff can repair it in this exercise.",
+        "replyTranslation": "可以，本练习中的工作人员可以修理它。"
+      },
+      "options": [
+        {
+          "id": "hotel-connections-choose-service-repair",
+          "english": "Please repair the socket.",
+          "translation": "请修理这个插座。",
+          "wordIds": ["word-please", "word-repair", "word-socket"],
+          "acceptable": true,
+          "feedback": "你选择了“修理插座”，后续按这个真实选择表达。",
+          "effects": {
+            "service": "repair"
+          }
+        },
+        {
+          "id": "hotel-connections-choose-service-replace",
+          "english": "Please replace the charger.",
+          "translation": "请更换这个充电器。",
+          "wordIds": ["word-please", "word-replace", "word-charger"],
+          "acceptable": true,
+          "feedback": "你选择了“更换充电器”，后续按这个真实选择表达。",
+          "effects": {
+            "service": "replace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-express-service",
+      "kind": "express",
+      "title": "请求实际选择的修理或更换",
+      "prompt": "礼貌请求刚才所选服务，再读工作人员明确的模拟完成回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-repair",
+        "word-socket",
+        "word-please",
+        "word-replace",
+        "word-charger"
+      ],
+      "speaker": "前台接待员",
+      "cases": [
+        {
+          "when": {
+            "service": "repair"
+          },
+          "prompt": "你选择了修理插座。请向前台提出这项请求。",
+          "line": "Which service do you need?",
+          "lineTranslation": "你需要哪项服务？",
+          "options": [
+            {
+              "id": "hotel-connections-express-service-repair",
+              "english": "Can you repair the socket, please?",
+              "translation": "可以请你修理这个插座吗？",
+              "wordIds": ["word-can", "word-repair", "word-socket", "word-please"],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“The socket has been repaired. It works now.”——插座已修理，现在可以使用。本次到此才确认所选问题处理完成；没有确认其他独立卡上的网络问题已解决。",
+              "accepted": [
+                "Could you repair the socket, please?",
+                "Please repair the socket.",
+                "I'd like you to repair the socket, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "service": "replace"
+          },
+          "prompt": "你选择了更换充电器。请向前台提出这项请求。",
+          "line": "Which service do you need?",
+          "lineTranslation": "你需要哪项服务？",
+          "options": [
+            {
+              "id": "hotel-connections-express-service-replace",
+              "english": "Can you replace the charger, please?",
+              "translation": "可以请你更换这个充电器吗？",
+              "wordIds": ["word-can", "word-replace", "word-charger", "word-please"],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“The charger has been replaced. It works now.”——充电器已更换，现在可以使用。本次到此才确认所选问题处理完成；没有确认其他独立卡上的网络问题已解决。",
+              "accepted": [
+                "Could you replace the charger, please?",
+                "Please replace the charger.",
+                "I'd like you to replace the charger, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-connections-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "service": "repair"
+          },
+          "prompt": "你读了独立网络与电源服务卡，区分 repair/replace/rent/complain。本次实际请求修理插座，前台明确回复插座已修理且现在可用。独立租用拼句仅为请求练习，其他网络问题没有完成回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-connections-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-connections-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "service": "replace"
+          },
+          "prompt": "你读了独立网络与电源服务卡，区分 repair/replace/rent/complain。本次实际请求更换充电器，前台明确回复充电器已更换且现在可用。独立租用拼句仅为请求练习，其他网络问题没有完成回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-connections-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-connections-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用独立虚构服务卡读网络、电、电池、充电器、插头和插座，分清修理、更换、租用和投诉，最后请求修插座或换充电器。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 70,
+    "theme": "hotel"
+  }
+}

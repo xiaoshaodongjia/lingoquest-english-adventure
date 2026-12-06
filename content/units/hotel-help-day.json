@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-hotel-help-day",
+  "type": "application",
+  "title": "综合：按房间位置请求用品和处理",
+  "description": "在虚构酒店选择楼上或楼下房间、毯子或枕头、修理插座或更换充电器，再按三个选择请求服务并读明确完成回复。",
+  "contextDefaults": {
+    "place": null,
+    "item": null,
+    "service": null
+  },
+  "words": [
+    {
+      "id": "word-reception",
+      "english": "reception",
+      "translation": "接待处；酒店前台",
+      "example": "Reception is in the lobby.",
+      "exampleTranslation": "前台在大堂里。"
+    },
+    {
+      "id": "word-lobby",
+      "english": "lobby",
+      "translation": "大堂",
+      "example": "Reception is in the lobby.",
+      "exampleTranslation": "前台在大堂里。"
+    },
+    {
+      "id": "word-upstairs",
+      "english": "upstairs",
+      "translation": "在楼上；到楼上",
+      "example": "My room is upstairs. Can you bring a blanket to my room upstairs and repair the socket, please? Can you bring a blanket to my room upstairs and replace the charger, please? Can you bring a pillow to my room upstairs and repair the socket, please? Can you bring a pillow to my room upstairs and replace the charger, please?",
+      "exampleTranslation": "我的房间在楼上。 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Staff can repair the socket or replace the charger. Can you help me, please? Can you bring a blanket to my room upstairs and repair the socket, please? Can you bring a blanket to my room upstairs and replace the charger, please? Can you bring a pillow to my room upstairs and repair the socket, please? Can you bring a pillow to my room upstairs and replace the charger, please? Can you bring a blanket to my room downstairs and repair the socket, please? Can you bring a blanket to my room downstairs and replace the charger, please? Can you bring a pillow to my room downstairs and repair the socket, please? Can you bring a pillow to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 可以请你帮我吗？ 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-repair",
+      "english": "repair",
+      "translation": "修理",
+      "example": "Staff can repair the socket or replace the charger. Please repair the socket. Can you bring a blanket to my room upstairs and repair the socket, please? Can you bring a pillow to my room upstairs and repair the socket, please? Can you bring a blanket to my room downstairs and repair the socket, please? Can you bring a pillow to my room downstairs and repair the socket, please?",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 请修理这个插座。 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？"
+    },
+    {
+      "id": "word-socket",
+      "english": "socket",
+      "translation": "插座",
+      "example": "Staff can repair the socket or replace the charger. Please repair the socket. Can you bring a blanket to my room upstairs and repair the socket, please? Could you bring a blanket to my upstairs room and repair the socket, please? Please bring a blanket to my room upstairs and repair the socket. I'd like you to bring a blanket to my upstairs room and repair the socket, please. Can you bring a pillow to my room upstairs and repair the socket, please? Could you bring a pillow to my upstairs room and repair the socket, please? Please bring a pillow to my room upstairs and repair the socket. I'd like you to bring a pillow to my upstairs room and repair the socket, please. Can you bring a blanket to my room downstairs and repair the socket, please? Could you bring a blanket to my downstairs room and repair the socket, please? Please bring a blanket to my room downstairs and repair the socket. I'd like you to bring a blanket to my downstairs room and repair the socket, please. Can you bring a pillow to my room downstairs and repair the socket, please? Could you bring a pillow to my downstairs room and repair the socket, please? Please bring a pillow to my room downstairs and repair the socket. I'd like you to bring a pillow to my downstairs room and repair the socket, please.",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 请修理这个插座。 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？"
+    },
+    {
+      "id": "word-replace",
+      "english": "replace",
+      "translation": "更换",
+      "example": "Staff can repair the socket or replace the charger. Please replace the charger. Can you bring a blanket to my room upstairs and replace the charger, please? Can you bring a pillow to my room upstairs and replace the charger, please? Can you bring a blanket to my room downstairs and replace the charger, please? Can you bring a pillow to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 请更换这个充电器。 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-charger",
+      "english": "charger",
+      "translation": "充电器",
+      "example": "Staff can repair the socket or replace the charger. Please replace the charger. Can you bring a blanket to my room upstairs and replace the charger, please? Could you bring a blanket to my upstairs room and replace the charger, please? Please bring a blanket to my room upstairs and replace the charger. I'd like you to bring a blanket to my upstairs room and replace the charger, please. Can you bring a pillow to my room upstairs and replace the charger, please? Could you bring a pillow to my upstairs room and replace the charger, please? Please bring a pillow to my room upstairs and replace the charger. I'd like you to bring a pillow to my upstairs room and replace the charger, please. Can you bring a blanket to my room downstairs and replace the charger, please? Could you bring a blanket to my downstairs room and replace the charger, please? Please bring a blanket to my room downstairs and replace the charger. I'd like you to bring a blanket to my downstairs room and replace the charger, please. Can you bring a pillow to my room downstairs and replace the charger, please? Could you bring a pillow to my downstairs room and replace the charger, please? Please bring a pillow to my room downstairs and replace the charger. I'd like you to bring a pillow to my downstairs room and replace the charger, please.",
+      "exampleTranslation": "工作人员可以修理插座或更换充电器。 请更换这个充电器。 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Can you help me, please?",
+      "exampleTranslation": "可以请你帮我吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can you help me, please? Please repair the socket. Please replace the charger. Can you bring a blanket to my room upstairs and repair the socket, please? Can you bring a blanket to my room upstairs and replace the charger, please? Can you bring a pillow to my room upstairs and repair the socket, please? Can you bring a pillow to my room upstairs and replace the charger, please? Can you bring a blanket to my room downstairs and repair the socket, please? Can you bring a blanket to my room downstairs and replace the charger, please? Can you bring a pillow to my room downstairs and repair the socket, please? Can you bring a pillow to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "可以请你帮我吗？ 请修理这个插座。 请更换这个充电器。 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "My room is upstairs. My room is downstairs. Can you bring a blanket to my room upstairs and repair the socket, please? Can you bring a blanket to my room upstairs and replace the charger, please? Can you bring a pillow to my room upstairs and repair the socket, please? Can you bring a pillow to my room upstairs and replace the charger, please? Can you bring a blanket to my room downstairs and repair the socket, please? Can you bring a blanket to my room downstairs and replace the charger, please? Can you bring a pillow to my room downstairs and repair the socket, please? Can you bring a pillow to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "我的房间在楼上。 我的房间在楼下。 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-downstairs",
+      "english": "downstairs",
+      "translation": "在楼下；到楼下",
+      "example": "My room is downstairs. Can you bring a blanket to my room downstairs and repair the socket, please? Can you bring a blanket to my room downstairs and replace the charger, please? Can you bring a pillow to my room downstairs and repair the socket, please? Can you bring a pillow to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "我的房间在楼下。 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need a blanket. I need a pillow.",
+      "exampleTranslation": "我需要一条毯子。 我需要一个枕头。"
+    },
+    {
+      "id": "word-blanket",
+      "english": "blanket",
+      "translation": "毯子",
+      "example": "I need a blanket. Can you bring a blanket to my room upstairs and repair the socket, please? Can you bring a blanket to my room upstairs and replace the charger, please? Can you bring a blanket to my room downstairs and repair the socket, please? Can you bring a blanket to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "我需要一条毯子。 可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-pillow",
+      "english": "pillow",
+      "translation": "枕头",
+      "example": "I need a pillow. Can you bring a pillow to my room upstairs and repair the socket, please? Can you bring a pillow to my room upstairs and replace the charger, please? Can you bring a pillow to my room downstairs and repair the socket, please? Can you bring a pillow to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "我需要一个枕头。 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    },
+    {
+      "id": "word-bring",
+      "english": "bring",
+      "translation": "带来",
+      "example": "Can you bring a blanket to my room upstairs and repair the socket, please? Can you bring a blanket to my room upstairs and replace the charger, please? Can you bring a pillow to my room upstairs and repair the socket, please? Can you bring a pillow to my room upstairs and replace the charger, please? Can you bring a blanket to my room downstairs and repair the socket, please? Can you bring a blanket to my room downstairs and replace the charger, please? Can you bring a pillow to my room downstairs and repair the socket, please? Can you bring a pillow to my room downstairs and replace the charger, please?",
+      "exampleTranslation": "可以请你把一条毯子送到我的楼上房间，并修理插座吗？ 可以请你把一条毯子送到我的楼上房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼上房间，并修理插座吗？ 可以请你把一个枕头送到我的楼上房间，并更换充电器吗？ 可以请你把一条毯子送到我的楼下房间，并修理插座吗？ 可以请你把一条毯子送到我的楼下房间，并更换充电器吗？ 可以请你把一个枕头送到我的楼下房间，并修理插座吗？ 可以请你把一个枕头送到我的楼下房间，并更换充电器吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-hotel-help-day-1",
+      "title": "前台、房间位置和用品",
+      "wordIds": ["word-reception", "word-lobby", "word-upstairs", "word-can", "word-repair", "word-socket"]
+    },
+    {
+      "id": "group-hotel-help-day-2",
+      "title": "明确服务动作与求助句",
+      "wordIds": ["word-replace", "word-charger", "word-help", "word-please", "word-room", "word-downstairs"]
+    },
+    {
+      "id": "group-hotel-help-day-3",
+      "title": "结合三项选择请求服务",
+      "wordIds": ["word-need", "word-blanket", "word-pillow", "word-bring"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "place",
+      "title": "本次给定的模拟房间",
+      "values": {
+        "upstairs": "楼上示例房间",
+        "downstairs": "楼下示例房间"
+      }
+    },
+    {
+      "key": "item",
+      "title": "本次请求并收到的模拟用品",
+      "values": {
+        "blanket": "一条毯子",
+        "pillow": "一个枕头"
+      }
+    },
+    {
+      "key": "service",
+      "title": "本次请求并获明确完成回复的处理",
+      "values": {
+        "repair": "插座已修理",
+        "replace": "充电器已更换"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-hotel-help-day-teach-1",
+      "kind": "teach",
+      "title": "前台、房间位置和用品",
+      "prompt": "先看虚构酒店资料与八种完整请求说法。房间位置是给定的练习卡。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-help-day-1"
+    },
+    {
+      "id": "unit-hotel-help-day-teach-2",
+      "kind": "teach",
+      "title": "明确服务动作与求助句",
+      "prompt": "修理与更换由模拟工作人员处理，用品在请求前只表示需求。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-help-day-2"
+    },
+    {
+      "id": "unit-hotel-help-day-teach-3",
+      "kind": "teach",
+      "title": "结合三项选择请求服务",
+      "prompt": "整句请求后有具体送达和完成回复；回顾只写这次实际所选服务。",
+      "requiresWordIds": [],
+      "groupId": "group-hotel-help-day-3"
+    },
+    {
+      "id": "unit-hotel-help-day-reception",
+      "kind": "recognize",
+      "title": "先找到模拟前台",
+      "prompt": "平面图给定酒店前台在大堂。稍后两张房间卡分别在楼上和楼下。",
+      "requiresWordIds": ["word-reception", "word-lobby", "word-upstairs"],
+      "speaker": "模拟资料卡",
+      "line": "Reception is in the lobby.",
+      "lineTranslation": "前台在大堂里。",
+      "options": [
+        {
+          "id": "hotel-help-day-reception-match",
+          "english": "Reception is in the lobby.",
+          "translation": "前台在大堂里。",
+          "wordIds": ["word-reception", "word-lobby"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：前台在大堂里。"
+        },
+        {
+          "id": "hotel-help-day-reception-other",
+          "english": "Reception is upstairs.",
+          "translation": "前台在楼上。",
+          "wordIds": ["word-reception", "word-upstairs"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“前台在大堂里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-help-day-service",
+      "kind": "recognize",
+      "title": "读前台明确提供的处理",
+      "prompt": "本虚构酒店演示服务卡允许修插座或换充电器。这些是工作人员做的处理，不让住客操作电器。",
+      "requiresWordIds": ["word-can", "word-repair", "word-socket", "word-replace", "word-charger"],
+      "speaker": "模拟资料卡",
+      "line": "Staff can repair the socket or replace the charger.",
+      "lineTranslation": "工作人员可以修理插座或更换充电器。",
+      "options": [
+        {
+          "id": "hotel-help-day-service-match",
+          "english": "Staff can repair the socket or replace the charger.",
+          "translation": "工作人员可以修理插座或更换充电器。",
+          "wordIds": ["word-can", "word-repair", "word-socket", "word-replace", "word-charger"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：工作人员可以修理插座或更换充电器。"
+        },
+        {
+          "id": "hotel-help-day-service-other",
+          "english": "Staff can repair the charger or replace the socket.",
+          "translation": "工作人员可以修理充电器或更换插座。",
+          "wordIds": ["word-can", "word-repair", "word-charger", "word-replace", "word-socket"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“工作人员可以修理插座或更换充电器。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-help-day-order-help",
+      "kind": "order",
+      "title": "拼出向前台求助的整句",
+      "prompt": "先拼出通用求助句，接着再选这次的具体用品和处理。",
+      "requiresWordIds": ["word-can", "word-help", "word-please"],
+      "tokens": ["Can you", "help me", "please"],
+      "options": [
+        {
+          "id": "hotel-help-day-order-help-sentence",
+          "english": "Can you help me, please?",
+          "translation": "可以请你帮我吗？",
+          "wordIds": ["word-can", "word-help", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：可以请你帮我吗？"
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-help-day-choose-place",
+      "kind": "choice",
+      "title": "选本次的示例房间卡",
+      "prompt": "房间卡已直接给定：楼上示例房间或楼下示例房间。选择练习卡，没有办理真实入住。",
+      "requiresWordIds": ["word-room", "word-upstairs", "word-downstairs"],
+      "speaker": "前台接待员",
+      "line": "Which sample room do you have?",
+      "lineTranslation": "你使用哪间示例房间？",
+      "options": [
+        {
+          "id": "hotel-help-day-choose-place-upstairs",
+          "english": "My room is upstairs.",
+          "translation": "我的房间在楼上。",
+          "wordIds": ["word-room", "word-upstairs"],
+          "acceptable": true,
+          "feedback": "你选择了“楼上房间”，后续按这个真实选择表达。",
+          "effects": {
+            "place": "upstairs"
+          }
+        },
+        {
+          "id": "hotel-help-day-choose-place-downstairs",
+          "english": "My room is downstairs.",
+          "translation": "我的房间在楼下。",
+          "wordIds": ["word-room", "word-downstairs"],
+          "acceptable": true,
+          "feedback": "你选择了“楼下房间”，后续按这个真实选择表达。",
+          "effects": {
+            "place": "downstairs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-help-day-choose-item",
+      "kind": "choice",
+      "title": "选本次需要的一件用品",
+      "prompt": "前台明确有备用毯子和枕头，先选择需求，最后完整请求后才读送达回复。",
+      "requiresWordIds": ["word-need", "word-blanket", "word-pillow"],
+      "speaker": "前台接待员",
+      "line": "Would you like a blanket or a pillow?",
+      "lineTranslation": "你想要毯子还是枕头？",
+      "options": [
+        {
+          "id": "hotel-help-day-choose-item-blanket",
+          "english": "I need a blanket.",
+          "translation": "我需要一条毯子。",
+          "wordIds": ["word-need", "word-blanket"],
+          "acceptable": true,
+          "feedback": "你选择了“毯子”，后续按这个真实选择表达。",
+          "effects": {
+            "item": "blanket"
+          }
+        },
+        {
+          "id": "hotel-help-day-choose-item-pillow",
+          "english": "I need a pillow.",
+          "translation": "我需要一个枕头。",
+          "wordIds": ["word-need", "word-pillow"],
+          "acceptable": true,
+          "feedback": "你选择了“枕头”，后续按这个真实选择表达。",
+          "effects": {
+            "item": "pillow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-help-day-choose-service",
+      "kind": "choice",
+      "title": "选本次需要的处理",
+      "prompt": "选择修理插座或更换充电器。选择表示请求意愿，还没有完成服务。",
+      "requiresWordIds": ["word-please", "word-repair", "word-socket", "word-replace", "word-charger"],
+      "speaker": "前台接待员",
+      "line": "Which service do you need?",
+      "lineTranslation": "你需要哪项服务？",
+      "clarification": {
+        "english": "Can staff repair the socket here?",
+        "translation": "这里的工作人员可以修插座吗？",
+        "reply": "Yes. Staff can repair the socket in this hotel exercise.",
+        "replyTranslation": "可以，本酒店练习中的工作人员可以修理插座。"
+      },
+      "options": [
+        {
+          "id": "hotel-help-day-choose-service-repair",
+          "english": "Please repair the socket.",
+          "translation": "请修理这个插座。",
+          "wordIds": ["word-please", "word-repair", "word-socket"],
+          "acceptable": true,
+          "feedback": "你选择了“修理插座”，后续按这个真实选择表达。",
+          "effects": {
+            "service": "repair"
+          }
+        },
+        {
+          "id": "hotel-help-day-choose-service-replace",
+          "english": "Please replace the charger.",
+          "translation": "请更换这个充电器。",
+          "wordIds": ["word-please", "word-replace", "word-charger"],
+          "acceptable": true,
+          "feedback": "你选择了“更换充电器”，后续按这个真实选择表达。",
+          "effects": {
+            "service": "replace"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-help-day-express-final",
+      "kind": "express",
+      "title": "把实际房间、用品和服务一起请求",
+      "prompt": "三个选择都已给定。请告诉前台把所选用品送到所选房间，并请求所选处理；随后才读明确完成回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-bring",
+        "word-blanket",
+        "word-room",
+        "word-upstairs",
+        "word-repair",
+        "word-socket",
+        "word-please",
+        "word-replace",
+        "word-charger",
+        "word-pillow",
+        "word-downstairs"
+      ],
+      "speaker": "前台接待员",
+      "cases": [
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "blanket",
+            "service": "repair"
+          },
+          "prompt": "你使用楼上房间，需要一条毯子，并请求修理插座。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-upstairs-blanket-repair",
+              "english": "Can you bring a blanket to my room upstairs and repair the socket, please?",
+              "translation": "可以请你把一条毯子送到我的楼上房间，并修理插座吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-blanket",
+                "word-room",
+                "word-upstairs",
+                "word-repair",
+                "word-socket",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A blanket is now in your room upstairs. The socket has been repaired and works now.”——一条毯子现在已送到你的楼上房间，插座已修理且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a blanket to my upstairs room and repair the socket, please?",
+                "Please bring a blanket to my room upstairs and repair the socket.",
+                "I'd like you to bring a blanket to my upstairs room and repair the socket, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "blanket",
+            "service": "replace"
+          },
+          "prompt": "你使用楼上房间，需要一条毯子，并请求更换充电器。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-upstairs-blanket-replace",
+              "english": "Can you bring a blanket to my room upstairs and replace the charger, please?",
+              "translation": "可以请你把一条毯子送到我的楼上房间，并更换充电器吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-blanket",
+                "word-room",
+                "word-upstairs",
+                "word-replace",
+                "word-charger",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A blanket is now in your room upstairs. The charger has been replaced and works now.”——一条毯子现在已送到你的楼上房间，充电器已更换且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a blanket to my upstairs room and replace the charger, please?",
+                "Please bring a blanket to my room upstairs and replace the charger.",
+                "I'd like you to bring a blanket to my upstairs room and replace the charger, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "pillow",
+            "service": "repair"
+          },
+          "prompt": "你使用楼上房间，需要一个枕头，并请求修理插座。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-upstairs-pillow-repair",
+              "english": "Can you bring a pillow to my room upstairs and repair the socket, please?",
+              "translation": "可以请你把一个枕头送到我的楼上房间，并修理插座吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-pillow",
+                "word-room",
+                "word-upstairs",
+                "word-repair",
+                "word-socket",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A pillow is now in your room upstairs. The socket has been repaired and works now.”——一个枕头现在已送到你的楼上房间，插座已修理且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a pillow to my upstairs room and repair the socket, please?",
+                "Please bring a pillow to my room upstairs and repair the socket.",
+                "I'd like you to bring a pillow to my upstairs room and repair the socket, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "pillow",
+            "service": "replace"
+          },
+          "prompt": "你使用楼上房间，需要一个枕头，并请求更换充电器。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-upstairs-pillow-replace",
+              "english": "Can you bring a pillow to my room upstairs and replace the charger, please?",
+              "translation": "可以请你把一个枕头送到我的楼上房间，并更换充电器吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-pillow",
+                "word-room",
+                "word-upstairs",
+                "word-replace",
+                "word-charger",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A pillow is now in your room upstairs. The charger has been replaced and works now.”——一个枕头现在已送到你的楼上房间，充电器已更换且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a pillow to my upstairs room and replace the charger, please?",
+                "Please bring a pillow to my room upstairs and replace the charger.",
+                "I'd like you to bring a pillow to my upstairs room and replace the charger, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "blanket",
+            "service": "repair"
+          },
+          "prompt": "你使用楼下房间，需要一条毯子，并请求修理插座。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-downstairs-blanket-repair",
+              "english": "Can you bring a blanket to my room downstairs and repair the socket, please?",
+              "translation": "可以请你把一条毯子送到我的楼下房间，并修理插座吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-blanket",
+                "word-room",
+                "word-downstairs",
+                "word-repair",
+                "word-socket",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A blanket is now in your room downstairs. The socket has been repaired and works now.”——一条毯子现在已送到你的楼下房间，插座已修理且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a blanket to my downstairs room and repair the socket, please?",
+                "Please bring a blanket to my room downstairs and repair the socket.",
+                "I'd like you to bring a blanket to my downstairs room and repair the socket, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "blanket",
+            "service": "replace"
+          },
+          "prompt": "你使用楼下房间，需要一条毯子，并请求更换充电器。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-downstairs-blanket-replace",
+              "english": "Can you bring a blanket to my room downstairs and replace the charger, please?",
+              "translation": "可以请你把一条毯子送到我的楼下房间，并更换充电器吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-blanket",
+                "word-room",
+                "word-downstairs",
+                "word-replace",
+                "word-charger",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A blanket is now in your room downstairs. The charger has been replaced and works now.”——一条毯子现在已送到你的楼下房间，充电器已更换且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a blanket to my downstairs room and replace the charger, please?",
+                "Please bring a blanket to my room downstairs and replace the charger.",
+                "I'd like you to bring a blanket to my downstairs room and replace the charger, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "pillow",
+            "service": "repair"
+          },
+          "prompt": "你使用楼下房间，需要一个枕头，并请求修理插座。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-downstairs-pillow-repair",
+              "english": "Can you bring a pillow to my room downstairs and repair the socket, please?",
+              "translation": "可以请你把一个枕头送到我的楼下房间，并修理插座吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-pillow",
+                "word-room",
+                "word-downstairs",
+                "word-repair",
+                "word-socket",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A pillow is now in your room downstairs. The socket has been repaired and works now.”——一个枕头现在已送到你的楼下房间，插座已修理且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a pillow to my downstairs room and repair the socket, please?",
+                "Please bring a pillow to my room downstairs and repair the socket.",
+                "I'd like you to bring a pillow to my downstairs room and repair the socket, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "pillow",
+            "service": "replace"
+          },
+          "prompt": "你使用楼下房间，需要一个枕头，并请求更换充电器。请按三个实际选择向前台表达。",
+          "line": "Tell me your room location, item and service request.",
+          "lineTranslation": "请告诉我房间位置、所需用品和处理请求。",
+          "options": [
+            {
+              "id": "hotel-help-day-express-final-downstairs-pillow-replace",
+              "english": "Can you bring a pillow to my room downstairs and replace the charger, please?",
+              "translation": "可以请你把一个枕头送到我的楼下房间，并更换充电器吗？",
+              "wordIds": [
+                "word-can",
+                "word-bring",
+                "word-pillow",
+                "word-room",
+                "word-downstairs",
+                "word-replace",
+                "word-charger",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "前台明确模拟回复：“A pillow is now in your room downstairs. The charger has been replaced and works now.”——一个枕头现在已送到你的楼下房间，充电器已更换且现在可用。到这条明确回复之后，本模拟才确认这两项服务完成。",
+              "accepted": [
+                "Could you bring a pillow to my downstairs room and replace the charger, please?",
+                "Please bring a pillow to my room downstairs and replace the charger.",
+                "I'd like you to bring a pillow to my downstairs room and replace the charger, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-hotel-help-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "blanket",
+            "service": "repair"
+          },
+          "prompt": "你本次使用楼上示例房间，实际选择一条毯子和修理插座。完整请求后，前台明确回复用品已送到所选房间、插座已修理且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "blanket",
+            "service": "replace"
+          },
+          "prompt": "你本次使用楼上示例房间，实际选择一条毯子和更换充电器。完整请求后，前台明确回复用品已送到所选房间、充电器已更换且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "pillow",
+            "service": "repair"
+          },
+          "prompt": "你本次使用楼上示例房间，实际选择一个枕头和修理插座。完整请求后，前台明确回复用品已送到所选房间、插座已修理且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "upstairs",
+            "item": "pillow",
+            "service": "replace"
+          },
+          "prompt": "你本次使用楼上示例房间，实际选择一个枕头和更换充电器。完整请求后，前台明确回复用品已送到所选房间、充电器已更换且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "blanket",
+            "service": "repair"
+          },
+          "prompt": "你本次使用楼下示例房间，实际选择一条毯子和修理插座。完整请求后，前台明确回复用品已送到所选房间、插座已修理且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "blanket",
+            "service": "replace"
+          },
+          "prompt": "你本次使用楼下示例房间，实际选择一条毯子和更换充电器。完整请求后，前台明确回复用品已送到所选房间、充电器已更换且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "pillow",
+            "service": "repair"
+          },
+          "prompt": "你本次使用楼下示例房间，实际选择一个枕头和修理插座。完整请求后，前台明确回复用品已送到所选房间、插座已修理且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "place": "downstairs",
+            "item": "pillow",
+            "service": "replace"
+          },
+          "prompt": "你本次使用楼下示例房间，实际选择一个枕头和更换充电器。完整请求后，前台明确回复用品已送到所选房间、充电器已更换且可用。本次只有这两项所选服务被确认完成。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "hotel-help-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "hotel-help-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构酒店选择楼上或楼下房间、毯子或枕头、修理插座或更换充电器，再按三个选择请求服务并读明确完成回复。",
+    "icon": "compass",
+    "minutes": 15,
+    "order": 71,
+    "theme": "hotel"
+  }
+}

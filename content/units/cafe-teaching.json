@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-cafe-first",
+  "type": "teaching",
+  "title": "第一次在咖啡店点单",
+  "description": "分两组认识十个登记词，用词块和自己的说法点一杯饮料，最后回顾请求和感谢。",
+  "contextDefaults": {
+    "drink": null
+  },
+  "words": [
+    {
+      "id": "word-coffee",
+      "english": "coffee",
+      "translation": "咖啡",
+      "example": "A coffee, please.",
+      "exampleTranslation": "请给我一杯咖啡。"
+    },
+    {
+      "id": "word-tea",
+      "english": "tea",
+      "translation": "茶",
+      "example": "I'd like tea, please.",
+      "exampleTranslation": "我想要茶，谢谢。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "Water, please.",
+      "exampleTranslation": "请给我水。"
+    },
+    {
+      "id": "word-sandwich",
+      "english": "sandwich",
+      "translation": "三明治",
+      "example": "A sandwich, please.",
+      "exampleTranslation": "请给我一个三明治。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like water, please.",
+      "exampleTranslation": "我想要水，谢谢。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have tea, please?",
+      "exampleTranslation": "可以给我茶吗？"
+    },
+    {
+      "id": "word-yes",
+      "english": "yes",
+      "translation": "是；好的",
+      "example": "Yes, please.",
+      "exampleTranslation": "好的，谢谢。"
+    },
+    {
+      "id": "word-no",
+      "english": "no",
+      "translation": "不；不要",
+      "example": "No, thanks.",
+      "exampleTranslation": "不用了，谢谢。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks!",
+      "exampleTranslation": "谢谢！"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-cafe-drinks",
+      "title": "饮料和午餐",
+      "wordIds": ["word-coffee", "word-tea", "word-water", "word-sandwich"]
+    },
+    {
+      "id": "group-cafe-polite",
+      "title": "请求、确认和感谢",
+      "wordIds": ["word-please", "word-like", "word-have", "word-yes", "word-no", "word-thanks"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "drink",
+      "title": "本次选择的饮料",
+      "values": {
+        "tea": "茶",
+        "water": "水"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-cafe-first-teach-drinks",
+      "kind": "teach",
+      "title": "先认识饮料和午餐",
+      "prompt": "先看中英文和例句，也可以点朗读。看过这一组后再进入练习。",
+      "groupId": "group-cafe-drinks",
+      "requiresWordIds": []
+    },
+    {
+      "id": "unit-cafe-first-find-tea",
+      "kind": "recognize",
+      "title": "认出 tea",
+      "prompt": "伙伴要一杯茶。找到表示“茶”的词。",
+      "requiresWordIds": ["word-coffee", "word-tea", "word-water", "word-sandwich"],
+      "line": "Tea, please.",
+      "lineTranslation": "请给我茶。",
+      "speaker": "伙伴艾米",
+      "options": [
+        {
+          "id": "find-coffee",
+          "english": "coffee",
+          "translation": "咖啡",
+          "wordIds": ["word-coffee"],
+          "acceptable": false,
+          "feedback": "coffee 是咖啡；这次要找的是茶。"
+        },
+        {
+          "id": "find-tea",
+          "english": "tea",
+          "translation": "茶",
+          "wordIds": ["word-tea"],
+          "acceptable": true,
+          "feedback": "tea 是茶，你找到这次的目标了。"
+        },
+        {
+          "id": "find-water",
+          "english": "water",
+          "translation": "水",
+          "wordIds": ["word-water"],
+          "acceptable": false,
+          "feedback": "water 是水；这次要找的是茶。"
+        },
+        {
+          "id": "find-sandwich",
+          "english": "sandwich",
+          "translation": "三明治",
+          "wordIds": ["word-sandwich"],
+          "acceptable": false,
+          "feedback": "sandwich 是三明治；这次先选饮料。"
+        }
+      ]
+    },
+    {
+      "id": "unit-cafe-first-teach-polite",
+      "kind": "teach",
+      "title": "再认识请求和感谢",
+      "prompt": "先看中英文和例句，也可以点朗读。看过这一组后再进入练习。",
+      "groupId": "group-cafe-polite",
+      "requiresWordIds": []
+    },
+    {
+      "id": "unit-cafe-first-polite",
+      "kind": "recognize",
+      "title": "请求时加一句 please",
+      "prompt": "想礼貌地请店员给你茶，选择一句请求。",
+      "requiresWordIds": ["word-tea", "word-please", "word-thanks", "word-no"],
+      "options": [
+        {
+          "id": "polite-request",
+          "english": "Tea, please.",
+          "translation": "请给我茶。",
+          "wordIds": ["word-tea", "word-please"],
+          "acceptable": true,
+          "feedback": "please 让这句请求更礼貌。"
+        },
+        {
+          "id": "polite-decline",
+          "english": "No, thanks.",
+          "translation": "不用了，谢谢。",
+          "wordIds": ["word-no", "word-thanks"],
+          "acceptable": false,
+          "feedback": "这句是礼貌拒绝；这次你想要茶。"
+        },
+        {
+          "id": "polite-thanks",
+          "english": "Thanks!",
+          "translation": "谢谢！",
+          "wordIds": ["word-thanks"],
+          "acceptable": false,
+          "feedback": "这句可以感谢，但还没有说出你想要什么。"
+        }
+      ],
+      "pitfall": "请求和感谢用途不同：先说明想要什么，再用 please；拿到饮料后可以说 Thanks。"
+    },
+    {
+      "id": "unit-cafe-first-order",
+      "kind": "order",
+      "title": "把请求拼出来",
+      "prompt": "用三个词块说：我想要茶，谢谢。",
+      "requiresWordIds": ["word-like", "word-tea", "word-please", "word-have"],
+      "tokens": ["please", "I'd like", "tea"],
+      "options": [
+        {
+          "id": "request-tea",
+          "english": "I'd like tea, please.",
+          "translation": "我想要茶，谢谢。",
+          "wordIds": ["word-like", "word-tea", "word-please"],
+          "acceptable": true,
+          "feedback": "店员收到了你这次选的饮料请求。",
+          "accepted": [
+            "I'd like tea, please.",
+            "I would like tea, please.",
+            "Can I have tea, please?",
+            "Tea, please.",
+            "Could I have tea, please?"
+          ]
+        }
+      ],
+      "pitfall": "I'd like = I would like，表示“我想要”；Can I have…? 也是自然请求。"
+    },
+    {
+      "id": "unit-cafe-first-drink",
+      "kind": "choice",
+      "title": "这次由你选饮料",
+      "prompt": "准备点单。你今天想喝茶还是水？两种选择都可以。",
+      "requiresWordIds": ["word-tea", "word-water"],
+      "options": [
+        {
+          "id": "choose-tea",
+          "english": "Tea.",
+          "translation": "茶。",
+          "wordIds": ["word-tea"],
+          "acceptable": true,
+          "feedback": "你这次选了茶。下一步自己把请求说出来。",
+          "effects": {
+            "drink": "tea"
+          }
+        },
+        {
+          "id": "choose-water",
+          "english": "Water.",
+          "translation": "水。",
+          "wordIds": ["word-water"],
+          "acceptable": true,
+          "feedback": "你这次选了水。下一步自己把请求说出来。",
+          "effects": {
+            "drink": "water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-cafe-first-express",
+      "kind": "express",
+      "title": "自己点一次饮料",
+      "prompt": "向店员说出你刚选的饮料。可以写一句，也可以先说完再自查。",
+      "requiresWordIds": ["word-like", "word-tea", "word-water", "word-please", "word-have"],
+      "line": "What would you like?",
+      "lineTranslation": "你想要什么？",
+      "speaker": "店员艾米",
+      "cases": [
+        {
+          "when": {
+            "drink": "tea"
+          },
+          "prompt": "你选了茶。向店员礼貌地点一杯茶。",
+          "options": [
+            {
+              "id": "express-tea",
+              "english": "I'd like tea, please.",
+              "translation": "我想要茶，谢谢。",
+              "wordIds": ["word-like", "word-tea", "word-please"],
+              "acceptable": true,
+              "feedback": "店员收到了你这次选的饮料请求。",
+              "accepted": [
+                "I'd like tea, please.",
+                "I would like tea, please.",
+                "Can I have tea, please?",
+                "Tea, please.",
+                "Could I have tea, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "drink": "water"
+          },
+          "prompt": "你选了水。向店员礼貌地点一杯水。",
+          "options": [
+            {
+              "id": "express-water",
+              "english": "I'd like water, please.",
+              "translation": "我想要水，谢谢。",
+              "wordIds": ["word-like", "word-water", "word-please"],
+              "acceptable": true,
+              "feedback": "店员收到了你这次选的饮料请求。",
+              "accepted": [
+                "I'd like water, please.",
+                "I would like water, please.",
+                "Can I have water, please?",
+                "Water, please.",
+                "Could I have water, please?"
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "可以用不同的自然说法。这些示例帮助对照意思，不要求逐字复制。"
+    },
+    {
+      "id": "unit-cafe-first-review",
+      "kind": "review",
+      "title": "带走一组可再用的表达",
+      "prompt": "回顾：Tea, please. / Can I have water, please? / Thanks! 选择你想做的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "review-ready",
+          "english": "想去新的情境试试",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "本次已记录你想去新的情境试试。"
+        },
+        {
+          "id": "review-again",
+          "english": "想再回看一次词句",
+          "translation": "这是你自己的下一步选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "本次已记录你想再看一次；完成页可以重新打开这组。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "十个登记词起步，自己点一杯饮料。",
+    "icon": "cup",
+    "minutes": 10,
+    "order": 1,
+    "theme": "food"
+  }
+}

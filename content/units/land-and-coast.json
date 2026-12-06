@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-land-and-coast",
+  "type": "teaching",
+  "title": "读地形与地面图，再请求海岸或沙漠地图",
+  "description": "认识沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠，按独立地图请求资料。",
+  "contextDefaults": { "land": null },
+  "words": [
+    {
+      "id": "word-sand",
+      "english": "sand",
+      "translation": "沙；沙子",
+      "example": "Photo A has sand and a rock. The small stone is in brown earth. The field has grass on the ground. The farm is near the coast. The shore is beside Lake L; the desert has its own map. Which land map would you like? Could you say that again, please?",
+      "exampleTranslation": "A照片有沙和一块岩石。 小石块在棕色泥土里。 田野的地面上有草。 农场在海岸附近。 岸边在湖L旁；沙漠有独立地图。 你想要哪张地形地图？ 可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-rock",
+      "english": "rock",
+      "translation": "岩石；岩块",
+      "example": "Photo A has sand and a rock.",
+      "exampleTranslation": "A照片有沙和一块岩石。"
+    },
+    {
+      "id": "word-stone",
+      "english": "stone",
+      "translation": "石头；小石块",
+      "example": "The small stone is in brown earth.",
+      "exampleTranslation": "小石块在棕色泥土里。"
+    },
+    {
+      "id": "word-earth",
+      "english": "earth",
+      "translation": "地球；泥土；大地",
+      "example": "The small stone is in brown earth.",
+      "exampleTranslation": "小石块在棕色泥土里。"
+    },
+    {
+      "id": "word-ground",
+      "english": "ground",
+      "translation": "地面；土地",
+      "example": "The field has grass on the ground.",
+      "exampleTranslation": "田野的地面上有草。"
+    },
+    {
+      "id": "word-field",
+      "english": "field",
+      "translation": "田野；田地；场地",
+      "example": "The field has grass on the ground.",
+      "exampleTranslation": "田野的地面上有草。"
+    },
+    {
+      "id": "word-farm",
+      "english": "farm",
+      "translation": "农场",
+      "example": "The farm is near the coast.",
+      "exampleTranslation": "农场在海岸附近。"
+    },
+    {
+      "id": "word-coast",
+      "english": "coast",
+      "translation": "海岸；沿海地区",
+      "example": "The farm is near the coast. The coast map, please. I'd like the coast map, please. Could I have the coast map, please? May I have the coast map, please?",
+      "exampleTranslation": "农场在海岸附近。 请给我海岸A地图。 我想要海岸A地图，谢谢。 我想要海岸A地图，谢谢。 我想要海岸A地图，谢谢。"
+    },
+    {
+      "id": "word-shore",
+      "english": "shore",
+      "translation": "岸；海滨；湖岸",
+      "example": "The shore is beside Lake L; the desert has its own map.",
+      "exampleTranslation": "岸边在湖L旁；沙漠有独立地图。"
+    },
+    {
+      "id": "word-desert",
+      "english": "desert",
+      "translation": "沙漠",
+      "example": "The shore is beside Lake L; the desert has its own map. The desert map, please. I'd like the desert map, please. Could I have the desert map, please? May I have the desert map, please?",
+      "exampleTranslation": "岸边在湖L旁；沙漠有独立地图。 请给我沙漠B地图。 我想要沙漠B地图，谢谢。 我想要沙漠B地图，谢谢。 我想要沙漠B地图，谢谢。"
+    },
+    {
+      "id": "word-photo",
+      "english": "photo",
+      "translation": "照片",
+      "example": "Photo A has sand and a rock.",
+      "exampleTranslation": "A照片有沙和一块岩石。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Photo A has sand and a rock. The field has grass on the ground. The shore is beside Lake L; the desert has its own map.",
+      "exampleTranslation": "A照片有沙和一块岩石。 田野的地面上有草。 岸边在湖L旁；沙漠有独立地图。"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "The small stone is in brown earth.",
+      "exampleTranslation": "小石块在棕色泥土里。"
+    },
+    {
+      "id": "word-brown",
+      "english": "brown",
+      "translation": "棕色；棕色的",
+      "example": "The small stone is in brown earth.",
+      "exampleTranslation": "小石块在棕色泥土里。"
+    },
+    {
+      "id": "word-grass",
+      "english": "grass",
+      "translation": "草；草地",
+      "example": "The field has grass on the ground.",
+      "exampleTranslation": "田野的地面上有草。"
+    },
+    {
+      "id": "word-near",
+      "english": "near",
+      "translation": "在附近；靠近",
+      "example": "The farm is near the coast.",
+      "exampleTranslation": "农场在海岸附近。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The shore is beside Lake L; the desert has its own map. The coast map, please. The desert map, please. I'd like the coast map, please. I'd like the desert map, please.",
+      "exampleTranslation": "岸边在湖L旁；沙漠有独立地图。 请给我海岸A地图。 请给我沙漠B地图。 我想要海岸A地图，谢谢。 我想要沙漠B地图，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The coast map, please. The desert map, please. I'd like the coast map, please. I'd like the desert map, please.",
+      "exampleTranslation": "请给我海岸A地图。 请给我沙漠B地图。 我想要海岸A地图，谢谢。 我想要沙漠B地图，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like the coast map, please. I'd like the desert map, please.",
+      "exampleTranslation": "我想要海岸A地图，谢谢。 我想要沙漠B地图，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-land-and-coast-1",
+      "title": "沙岩石块与泥土",
+      "wordIds": [
+        "word-sand",
+        "word-rock",
+        "word-stone",
+        "word-earth",
+        "word-ground",
+        "word-field",
+        "word-farm"
+      ]
+    },
+    {
+      "id": "group-land-and-coast-2",
+      "title": "地面田野、农场与海岸",
+      "wordIds": [
+        "word-coast",
+        "word-shore",
+        "word-desert",
+        "word-photo",
+        "word-have",
+        "word-small",
+        "word-brown"
+      ]
+    },
+    {
+      "id": "group-land-and-coast-3",
+      "title": "岸边沙漠及完整地图请求",
+      "wordIds": ["word-grass", "word-near", "word-map", "word-please", "word-like"]
+    }
+  ],
+  "resultFields": [
+    { "key": "land", "title": "选择地形地图", "values": { "coast": "海岸A地图", "desert": "沙漠B地图" } }
+  ],
+  "steps": [
+    {
+      "id": "unit-land-and-coast-teach-1",
+      "kind": "teach",
+      "title": "沙岩石块与泥土",
+      "prompt": "室内虚构展图A标沙与岩块；B小石块在棕色泥土里；C田野地面覆草；D农场F近海岸A；E是湖L岸边，另有独立沙漠B地图。本课earth指泥土；rock与stone可有含义重叠，这套图按大岩块与小石块标注，不定义普遍尺寸界限。最后选海岸A或沙漠B地图。 先读本组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-land-and-coast-1"
+    },
+    {
+      "id": "unit-land-and-coast-teach-2",
+      "kind": "teach",
+      "title": "地面田野、农场与海岸",
+      "prompt": "coast指海岸地区，shore可指海边或湖边，本图E是湖岸。ground在图C是地面。",
+      "requiresWordIds": [],
+      "groupId": "group-land-and-coast-2"
+    },
+    {
+      "id": "unit-land-and-coast-teach-3",
+      "kind": "teach",
+      "title": "岸边沙漠及完整地图请求",
+      "prompt": "地形位置全部由虚构图注明给。先看完整地图请求，只在室内展示台取资料。",
+      "requiresWordIds": [],
+      "groupId": "group-land-and-coast-3"
+    },
+    {
+      "id": "unit-land-and-coast-recognize-1",
+      "kind": "recognize",
+      "title": "读海岸材料图A",
+      "prompt": "图A直接标沙和一块岩石。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-sand",
+        "word-rock",
+        "word-photo",
+        "word-have",
+        "word-stone",
+        "word-earth",
+        "word-small",
+        "word-brown"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "Photo A has sand and a rock.",
+      "lineTranslation": "A照片有沙和一块岩石。",
+      "options": [
+        {
+          "id": "land-and-coast-recognize-1-match",
+          "english": "Photo A has sand and a rock.",
+          "translation": "A照片有沙和一块岩石。",
+          "wordIds": ["word-sand", "word-rock", "word-photo", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：A照片有沙和一块岩石。"
+        },
+        {
+          "id": "land-and-coast-recognize-1-other",
+          "english": "The small stone is in brown earth.",
+          "translation": "小石块在棕色泥土里。",
+          "wordIds": ["word-stone", "word-earth", "word-small", "word-brown"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“A照片有沙和一块岩石。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-recognize-2",
+      "kind": "recognize",
+      "title": "读泥土中的石块",
+      "prompt": "图B小石块在棕色泥土里，earth在此是泥土。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-stone",
+        "word-earth",
+        "word-small",
+        "word-brown",
+        "word-field",
+        "word-ground",
+        "word-grass",
+        "word-have"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The small stone is in brown earth.",
+      "lineTranslation": "小石块在棕色泥土里。",
+      "options": [
+        {
+          "id": "land-and-coast-recognize-2-match",
+          "english": "The small stone is in brown earth.",
+          "translation": "小石块在棕色泥土里。",
+          "wordIds": ["word-stone", "word-earth", "word-small", "word-brown"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：小石块在棕色泥土里。"
+        },
+        {
+          "id": "land-and-coast-recognize-2-other",
+          "english": "The field has grass on the ground.",
+          "translation": "田野的地面上有草。",
+          "wordIds": ["word-field", "word-ground", "word-grass", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“小石块在棕色泥土里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-recognize-3",
+      "kind": "recognize",
+      "title": "读田野与地面",
+      "prompt": "图C明确田野地面覆有草。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-field",
+        "word-ground",
+        "word-grass",
+        "word-have",
+        "word-farm",
+        "word-coast",
+        "word-near"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The field has grass on the ground.",
+      "lineTranslation": "田野的地面上有草。",
+      "options": [
+        {
+          "id": "land-and-coast-recognize-3-match",
+          "english": "The field has grass on the ground.",
+          "translation": "田野的地面上有草。",
+          "wordIds": ["word-field", "word-ground", "word-grass", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：田野的地面上有草。"
+        },
+        {
+          "id": "land-and-coast-recognize-3-other",
+          "english": "The farm is near the coast.",
+          "translation": "农场在海岸附近。",
+          "wordIds": ["word-farm", "word-coast", "word-near"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“田野的地面上有草。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-recognize-4",
+      "kind": "recognize",
+      "title": "读农场与海岸位置",
+      "prompt": "图D明确农场F靠近海岸A。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-farm",
+        "word-coast",
+        "word-near",
+        "word-shore",
+        "word-desert",
+        "word-map",
+        "word-have"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The farm is near the coast.",
+      "lineTranslation": "农场在海岸附近。",
+      "options": [
+        {
+          "id": "land-and-coast-recognize-4-match",
+          "english": "The farm is near the coast.",
+          "translation": "农场在海岸附近。",
+          "wordIds": ["word-farm", "word-coast", "word-near"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：农场在海岸附近。"
+        },
+        {
+          "id": "land-and-coast-recognize-4-other",
+          "english": "The shore is beside Lake L; the desert has its own map.",
+          "translation": "岸边在湖L旁；沙漠有独立地图。",
+          "wordIds": ["word-shore", "word-desert", "word-map", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“农场在海岸附近。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-recognize-5",
+      "kind": "recognize",
+      "title": "分开湖岸和沙漠图",
+      "prompt": "湖L岸边在E图，沙漠B是另一张图。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-shore",
+        "word-desert",
+        "word-map",
+        "word-have",
+        "word-sand",
+        "word-rock",
+        "word-photo"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The shore is beside Lake L; the desert has its own map.",
+      "lineTranslation": "岸边在湖L旁；沙漠有独立地图。",
+      "options": [
+        {
+          "id": "land-and-coast-recognize-5-match",
+          "english": "The shore is beside Lake L; the desert has its own map.",
+          "translation": "岸边在湖L旁；沙漠有独立地图。",
+          "wordIds": ["word-shore", "word-desert", "word-map", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：岸边在湖L旁；沙漠有独立地图。"
+        },
+        {
+          "id": "land-and-coast-recognize-5-other",
+          "english": "Photo A has sand and a rock.",
+          "translation": "A照片有沙和一块岩石。",
+          "wordIds": ["word-sand", "word-rock", "word-photo", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“岸边在湖L旁；沙漠有独立地图。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-order",
+      "kind": "order",
+      "title": "拼出已读的完整句子",
+      "prompt": "按已教资料拼出“A照片有沙和一块岩石。”。",
+      "requiresWordIds": ["word-sand", "word-rock", "word-photo", "word-have"],
+      "tokens": ["Photo", "A", "has", "sand", "and", "a", "rock."],
+      "options": [
+        {
+          "id": "land-and-coast-order-sentence",
+          "english": "Photo A has sand and a rock.",
+          "translation": "A照片有沙和一块岩石。",
+          "wordIds": ["word-sand", "word-rock", "word-photo", "word-have"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：A照片有沙和一块岩石。"
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-choose-land",
+      "kind": "choice",
+      "title": "选择地形地图",
+      "prompt": "海岸A和沙漠B有独立地图，任选一张请求。",
+      "requiresWordIds": ["word-coast", "word-map", "word-please", "word-desert"],
+      "options": [
+        {
+          "id": "land-and-coast-choose-land-coast",
+          "english": "The coast map, please.",
+          "translation": "请给我海岸A地图。",
+          "wordIds": ["word-coast", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“海岸A地图”，后续沿用本次选择表达。",
+          "effects": { "land": "coast" }
+        },
+        {
+          "id": "land-and-coast-choose-land-desert",
+          "english": "The desert map, please.",
+          "translation": "请给我沙漠B地图。",
+          "wordIds": ["word-desert", "word-map", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“沙漠B地图”，后续沿用本次选择表达。",
+          "effects": { "land": "desert" }
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-express",
+      "kind": "express",
+      "title": "沿用本次选择，完整表达",
+      "prompt": "只使用刚才选择的资料或计划。",
+      "requiresWordIds": ["word-coast", "word-map", "word-like", "word-please", "word-desert"],
+      "speaker": "模拟资料台 Jo",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which land map would you like?",
+        "replyTranslation": "你想要哪张地形地图？"
+      },
+      "cases": [
+        {
+          "when": { "land": "coast" },
+          "prompt": "本次选择：海岸A地图。请用完整句表达。",
+          "line": "Which land map would you like?",
+          "lineTranslation": "你想要哪张地形地图？",
+          "options": [
+            {
+              "id": "land-and-coast-express-coast",
+              "english": "I'd like the coast map, please.",
+              "translation": "我想要海岸A地图，谢谢。",
+              "wordIds": ["word-coast", "word-map", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了海岸A地图。",
+              "accepted": [
+                "I'd like the coast map, please.",
+                "Could I have the coast map, please?",
+                "May I have the coast map, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "land": "desert" },
+          "prompt": "本次选择：沙漠B地图。请用完整句表达。",
+          "line": "Which land map would you like?",
+          "lineTranslation": "你想要哪张地形地图？",
+          "options": [
+            {
+              "id": "land-and-coast-express-desert",
+              "english": "I'd like the desert map, please.",
+              "translation": "我想要沙漠B地图，谢谢。",
+              "wordIds": ["word-desert", "word-map", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了沙漠B地图。",
+              "accepted": [
+                "I'd like the desert map, please.",
+                "Could I have the desert map, please?",
+                "May I have the desert map, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-land-and-coast-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "land": "coast" },
+          "prompt": "你按给定资料完整请求了海岸A地图。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "land-and-coast-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "land-and-coast-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "land": "desert" },
+          "prompt": "你按给定资料完整请求了沙漠B地图。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "land-and-coast-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "land-and-coast-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识沙、岩石、石块、泥土、地面、田野、农场、海岸、岸边和沙漠，按独立地图请求资料。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 181,
+    "theme": "travel"
+  }
+}

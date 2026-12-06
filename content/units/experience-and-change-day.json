@@ -1,0 +1,946 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-experience-and-change-day",
+  "type": "application",
+  "title": "综合：复述车站事件与查询结果，再说下一步计划",
+  "description": "选择九点到达或五点出发的故事事件、成功或失败的查询结果，再计划整理地图或安排明天会面。",
+  "contextDefaults": { "event": null, "outcome": null, "plan": null },
+  "words": [
+    {
+      "id": "word-arrive",
+      "english": "arrive",
+      "translation": "到达",
+      "example": "We arrive at nine and depart at five. I arrived at the station at nine. It was nine when I arrived at the station. The search failed. I'm going to organize the maps.",
+      "exampleTranslation": "我们九点到达，五点出发。 我九点到达车站。 我九点到达车站。查询失败了。我会整理已备好的地图。"
+    },
+    {
+      "id": "word-depart",
+      "english": "depart",
+      "translation": "出发；离开",
+      "example": "We arrive at nine and depart at five. I departed from the station at five. I departed from the station at five. The search was a success. I will organize the maps. It was five when I departed from the station. The search succeeded. I'm going to arrange a meeting for tomorrow.",
+      "exampleTranslation": "我们九点到达，五点出发。 我五点从车站出发。 我五点从车站出发。查询成功了。我会整理已备好的地图。 我五点从车站出发。查询成功了。我会安排明天会面。"
+    },
+    {
+      "id": "word-explore",
+      "english": "explore",
+      "translation": "探索；游览",
+      "example": "We explore the park and discover a small garden.",
+      "exampleTranslation": "我们游览公园，并发现一个小花园。"
+    },
+    {
+      "id": "word-discover",
+      "english": "discover",
+      "translation": "发现",
+      "example": "We explore the park and discover a small garden.",
+      "exampleTranslation": "我们游览公园，并发现一个小花园。"
+    },
+    {
+      "id": "word-experience",
+      "english": "experience",
+      "translation": "经历；体验",
+      "example": "I experienced the tour and noticed the tower.",
+      "exampleTranslation": "我体验了这次游览，并注意到了那座塔。"
+    },
+    {
+      "id": "word-notice",
+      "english": "notice",
+      "translation": "注意到",
+      "example": "I experienced the tour and noticed the tower.",
+      "exampleTranslation": "我体验了这次游览，并注意到了那座塔。"
+    },
+    {
+      "id": "word-recognize",
+      "english": "recognize",
+      "translation": "认出；识别",
+      "example": "I recognize the station and realize we are near the hotel.",
+      "exampleTranslation": "我认出车站，并明白我们在旅馆附近。"
+    },
+    {
+      "id": "word-realize",
+      "english": "realize",
+      "translation": "意识到；明白",
+      "example": "I recognize the station and realize we are near the hotel.",
+      "exampleTranslation": "我认出车站，并明白我们在旅馆附近。"
+    },
+    {
+      "id": "word-forget",
+      "english": "forget",
+      "translation": "忘记",
+      "example": "I forgot the map, but I expect to find it at the hotel. The past form of forget is forgot.",
+      "exampleTranslation": "我忘带地图，但预计会在旅馆找到它。 forget的过去形式是forgot。"
+    },
+    {
+      "id": "word-expect",
+      "english": "expect",
+      "translation": "预计；期待",
+      "example": "I forgot the map, but I expect to find it at the hotel.",
+      "exampleTranslation": "我忘带地图，但预计会在旅馆找到它。"
+    },
+    {
+      "id": "word-miss",
+      "english": "miss",
+      "translation": "错过；想念",
+      "example": "In this story, I miss the bus and fail to reach the meeting.",
+      "exampleTranslation": "在这个故事里，我错过公交车，未能到达会面地点。"
+    },
+    {
+      "id": "word-fail",
+      "english": "fail",
+      "translation": "失败；未能做到",
+      "example": "In this story, I miss the bus and fail to reach the meeting.",
+      "exampleTranslation": "在这个故事里，我错过公交车，未能到达会面地点。"
+    },
+    {
+      "id": "word-succeed",
+      "english": "succeed",
+      "translation": "成功；做成",
+      "example": "I succeeded in the task; it was a success.",
+      "exampleTranslation": "我做成了这项任务；它成功了。"
+    },
+    {
+      "id": "word-success",
+      "english": "success",
+      "translation": "成功（名词）",
+      "example": "I succeeded in the task; it was a success. My arrival at the station was at nine. The search was a success. I plan to organize the maps. My departure from the station was at five. The search was a success. I plan to organize the maps.",
+      "exampleTranslation": "我做成了这项任务；它成功了。 我九点到达车站。查询成功了。我会整理已备好的地图。 我五点从车站出发。查询成功了。我会整理已备好的地图。"
+    },
+    {
+      "id": "word-failure",
+      "english": "failure",
+      "translation": "失败（名词）",
+      "example": "My first search was a failure, but I had good luck on the next one. I arrived at the station at nine. The search was a failure. I will organize the maps. I departed from the station at five. The search was a failure. I will organize the maps. My departure from the station was at five. The search was a failure. I plan to organize the maps.",
+      "exampleTranslation": "我第一次查找失败，但下一次运气好。 我九点到达车站。查询失败了。我会整理已备好的地图。 我五点从车站出发。查询失败了。我会整理已备好的地图。 我五点从车站出发。查询失败了。我会整理已备好的地图。"
+    },
+    {
+      "id": "word-luck",
+      "english": "luck",
+      "translation": "运气",
+      "example": "My first search was a failure, but I had good luck on the next one.",
+      "exampleTranslation": "我第一次查找失败，但下一次运气好。"
+    },
+    {
+      "id": "word-lucky",
+      "english": "lucky",
+      "translation": "幸运的",
+      "example": "I was lucky to get another chance.",
+      "exampleTranslation": "我很幸运得到另一次机会。"
+    },
+    {
+      "id": "word-chance",
+      "english": "chance",
+      "translation": "机会；可能性",
+      "example": "I was lucky to get another chance.",
+      "exampleTranslation": "我很幸运得到另一次机会。"
+    },
+    {
+      "id": "word-opportunity",
+      "english": "opportunity",
+      "translation": "机会；有利时机",
+      "example": "The card shows an opportunity and a risk.",
+      "exampleTranslation": "卡片显示一个机会和一项风险。"
+    },
+    {
+      "id": "word-risk",
+      "english": "risk",
+      "translation": "风险",
+      "example": "The card shows an opportunity and a risk.",
+      "exampleTranslation": "卡片显示一个机会和一项风险。"
+    },
+    {
+      "id": "word-resolve",
+      "english": "resolve",
+      "translation": "解决",
+      "example": "I will resolve this problem and handle this request.",
+      "exampleTranslation": "我会解决这个问题，并处理这个请求。"
+    },
+    {
+      "id": "word-handle",
+      "english": "handle",
+      "translation": "处理；应对",
+      "example": "I will resolve this problem and handle this request.",
+      "exampleTranslation": "我会解决这个问题，并处理这个请求。"
+    },
+    {
+      "id": "word-manage",
+      "english": "manage",
+      "translation": "管理；设法处理",
+      "example": "I will manage the task and organize the maps.",
+      "exampleTranslation": "我会管理这项任务，并整理地图。"
+    },
+    {
+      "id": "word-organize",
+      "english": "organize",
+      "translation": "整理；组织",
+      "example": "I will manage the task and organize the maps. It was nine when I arrived at the station. The search succeeded. I'm going to organize the maps. It was five when I departed from the station. The search succeeded. I'm going to organize the maps.",
+      "exampleTranslation": "我会管理这项任务，并整理地图。 我九点到达车站。查询成功了。我会整理已备好的地图。 我五点从车站出发。查询成功了。我会整理已备好的地图。"
+    },
+    {
+      "id": "word-arrange",
+      "english": "arrange",
+      "translation": "安排",
+      "example": "The rules allow me to arrange a meeting here. My arrival at the station was at nine. The search was a success. I plan to arrange a meeting for tomorrow. I departed from the station at five. The search was a success. I will arrange a meeting for tomorrow. It was five when I departed from the station. The search failed. I'm going to arrange a meeting for tomorrow.",
+      "exampleTranslation": "这里的规则允许我在此安排会面。 我九点到达车站。查询成功了。我会安排明天会面。 我五点从车站出发。查询成功了。我会安排明天会面。 我五点从车站出发。查询失败了。我会安排明天会面。"
+    },
+    {
+      "id": "word-allow",
+      "english": "allow",
+      "translation": "允许",
+      "example": "The rules allow me to arrange a meeting here.",
+      "exampleTranslation": "这里的规则允许我在此安排会面。"
+    },
+    {
+      "id": "word-permit",
+      "english": "permit",
+      "translation": "允许（动词）",
+      "example": "The rules permit using this cover to help prevent damage.",
+      "exampleTranslation": "规则允许使用这个封套，以帮助防止损坏。"
+    },
+    {
+      "id": "word-prevent",
+      "english": "prevent",
+      "translation": "防止；阻止",
+      "example": "The rules permit using this cover to help prevent damage.",
+      "exampleTranslation": "规则允许使用这个封套，以帮助防止损坏。"
+    },
+    {
+      "id": "word-avoid",
+      "english": "avoid",
+      "translation": "避免",
+      "example": "I avoid touching the display to protect it.",
+      "exampleTranslation": "我避免触摸展品，以保护它。"
+    },
+    {
+      "id": "word-protect",
+      "english": "protect",
+      "translation": "保护",
+      "example": "I avoid touching the display to protect it.",
+      "exampleTranslation": "我避免触摸展品，以保护它。"
+    },
+    {
+      "id": "word-station",
+      "english": "station",
+      "translation": "车站",
+      "example": "I arrived at the station at nine. I arrived at the station at nine. The search was a success. I will organize the maps. I arrived at the station at nine. The search was a failure. I will arrange a meeting for tomorrow. My departure from the station was at five. The search was a success. I plan to arrange a meeting for tomorrow.",
+      "exampleTranslation": "我九点到达车站。 我九点到达车站。查询成功了。我会整理已备好的地图。 我九点到达车站。查询失败了。我会安排明天会面。 我五点从车站出发。查询成功了。我会安排明天会面。"
+    },
+    {
+      "id": "word-arrival",
+      "english": "arrival",
+      "translation": "到达；抵达",
+      "example": "My arrival at the station was at nine.",
+      "exampleTranslation": "我到达车站的时刻是九点。"
+    },
+    {
+      "id": "word-departure",
+      "english": "departure",
+      "translation": "出发；离港",
+      "example": "My departure from the station was at five.",
+      "exampleTranslation": "我从车站出发的时刻是五点。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "These maps are already on the table. I will manage the task and organize the maps. My arrival at the station was at nine. The search was a failure. I plan to organize the maps. It was five when I departed from the station. The search failed. I'm going to organize the maps.",
+      "exampleTranslation": "这些地图已在桌上。 我会管理这项任务，并整理地图。 我九点到达车站。查询失败了。我会整理已备好的地图。 我五点从车站出发。查询失败了。我会整理已备好的地图。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "The meeting is planned for tomorrow. I arrived at the station at nine. The search was a success. I will arrange a meeting for tomorrow. It was nine when I arrived at the station. The search failed. I'm going to arrange a meeting for tomorrow. I departed from the station at five. The search was a failure. I will arrange a meeting for tomorrow.",
+      "exampleTranslation": "这场会面计划在明天。 我九点到达车站。查询成功了。我会安排明天会面。 我九点到达车站。查询失败了。我会安排明天会面。 我五点从车站出发。查询失败了。我会安排明天会面。"
+    },
+    {
+      "id": "word-tomorrow",
+      "english": "tomorrow",
+      "translation": "明天",
+      "example": "I will arrange a meeting for tomorrow. It was nine when I arrived at the station. The search succeeded. I'm going to arrange a meeting for tomorrow. My arrival at the station was at nine. The search was a failure. I plan to arrange a meeting for tomorrow. My departure from the station was at five. The search was a failure. I plan to arrange a meeting for tomorrow.",
+      "exampleTranslation": "我会安排一场明天的会面。 我九点到达车站。查询成功了。我会安排明天会面。 我九点到达车站。查询失败了。我会安排明天会面。 我五点从车站出发。查询失败了。我会安排明天会面。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-experience-and-change-day-1",
+      "title": "先读人物、材料与场景卡",
+      "wordIds": [
+        "word-arrive",
+        "word-depart",
+        "word-explore",
+        "word-discover",
+        "word-experience",
+        "word-notice",
+        "word-recognize",
+        "word-realize",
+        "word-forget",
+        "word-expect",
+        "word-station",
+        "word-arrival"
+      ]
+    },
+    {
+      "id": "group-experience-and-change-day-2",
+      "title": "再读本次物品与资料卡",
+      "wordIds": [
+        "word-miss",
+        "word-fail",
+        "word-succeed",
+        "word-success",
+        "word-failure",
+        "word-luck",
+        "word-lucky",
+        "word-chance",
+        "word-opportunity",
+        "word-risk",
+        "word-departure",
+        "word-map"
+      ]
+    },
+    {
+      "id": "group-experience-and-change-day-3",
+      "title": "最后读动作与完整沟通表达",
+      "wordIds": [
+        "word-resolve",
+        "word-handle",
+        "word-manage",
+        "word-organize",
+        "word-arrange",
+        "word-allow",
+        "word-permit",
+        "word-prevent",
+        "word-avoid",
+        "word-protect",
+        "word-meeting",
+        "word-tomorrow"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "event",
+      "title": "本次报告的车站事件",
+      "values": { "arrive": "九点到达车站", "depart": "五点从车站出发" }
+    },
+    {
+      "key": "outcome",
+      "title": "8:00查询结果卡",
+      "values": { "success": "查询成功", "failure": "查询失败" }
+    },
+    {
+      "key": "plan",
+      "title": "18:00之后的下一步计划",
+      "values": { "maps": "整理已备好的地图", "meeting": "安排明天会面" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-experience-and-change-day-teach-1",
+      "kind": "teach",
+      "title": "先读人物、材料与场景卡",
+      "prompt": "本课复述虚构故事：同日9:00到达车站、17:00从车站出发已给定，选择报告哪一件事。8:00线上查询结果有成功或失败两张独立角色卡。18:00资料室桌上另有两张已备好的地图，查询结果不改变这些材料；本室允许安排会面。最后计划整理地图或安排明天会面，两种结果下都可选。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-experience-and-change-day-1"
+    },
+    {
+      "id": "unit-experience-and-change-day-teach-2",
+      "kind": "teach",
+      "title": "再读本次物品与资料卡",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-experience-and-change-day-2"
+    },
+    {
+      "id": "unit-experience-and-change-day-teach-3",
+      "kind": "teach",
+      "title": "最后读动作与完整沟通表达",
+      "prompt": "继续读本次虚构资料卡。 先复习这组词与例句，后面再把三项选择连起来表达。",
+      "requiresWordIds": [],
+      "groupId": "group-experience-and-change-day-3"
+    },
+    {
+      "id": "unit-experience-and-change-day-recognize-1",
+      "kind": "recognize",
+      "title": "读两个行程时刻",
+      "prompt": "A卡明确给出同日9:00到达、17:00出发。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-arrive", "word-depart", "word-miss", "word-fail", "word-meeting"],
+      "speaker": "模拟出游搭档 Jo",
+      "line": "We arrive at nine and depart at five.",
+      "lineTranslation": "我们九点到达，五点出发。",
+      "options": [
+        {
+          "id": "unit-experience-and-change-day-recognize-1-yes",
+          "english": "We arrive at nine and depart at five.",
+          "translation": "我们九点到达，五点出发。",
+          "wordIds": ["word-arrive", "word-depart"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-experience-and-change-day-recognize-1-other",
+          "english": "In this story, I miss the bus and fail to reach the meeting.",
+          "translation": "在这个故事里，我错过公交车，未能到达会面地点。",
+          "wordIds": ["word-miss", "word-fail", "word-meeting"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-experience-and-change-day-recognize-2",
+      "kind": "recognize",
+      "title": "读已给的两项事件",
+      "prompt": "A故事卡明确给出错过公交与未到会面两项事实，不作一般规律。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-miss", "word-fail", "word-meeting", "word-resolve", "word-handle"],
+      "speaker": "卡上的虚构 Lin",
+      "line": "In this story, I miss the bus and fail to reach the meeting.",
+      "lineTranslation": "在这个故事里，我错过公交车，未能到达会面地点。",
+      "options": [
+        {
+          "id": "unit-experience-and-change-day-recognize-2-yes",
+          "english": "In this story, I miss the bus and fail to reach the meeting.",
+          "translation": "在这个故事里，我错过公交车，未能到达会面地点。",
+          "wordIds": ["word-miss", "word-fail", "word-meeting"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-experience-and-change-day-recognize-2-other",
+          "english": "I will resolve this problem and handle this request.",
+          "translation": "我会解决这个问题，并处理这个请求。",
+          "wordIds": ["word-resolve", "word-handle"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-experience-and-change-day-recognize-3",
+      "kind": "recognize",
+      "title": "区分解决与处理",
+      "prompt": "A卡要求计划解决资料问题、处理一份请求，尚未完成。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-resolve", "word-handle", "word-arrive", "word-depart"],
+      "speaker": "模拟资料员 Mei",
+      "line": "I will resolve this problem and handle this request.",
+      "lineTranslation": "我会解决这个问题，并处理这个请求。",
+      "options": [
+        {
+          "id": "unit-experience-and-change-day-recognize-3-yes",
+          "english": "I will resolve this problem and handle this request.",
+          "translation": "我会解决这个问题，并处理这个请求。",
+          "wordIds": ["word-resolve", "word-handle"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-experience-and-change-day-recognize-3-other",
+          "english": "We arrive at nine and depart at five.",
+          "translation": "我们九点到达，五点出发。",
+          "wordIds": ["word-arrive", "word-depart"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-experience-and-change-day-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我会管理这项任务，并整理地图。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-manage", "word-organize", "word-map"],
+      "tokens": ["I", "will", "manage", "the", "task", "and", "organize", "the", "maps."],
+      "options": [
+        {
+          "id": "unit-experience-and-change-day-order-answer",
+          "english": "I will manage the task and organize the maps.",
+          "translation": "我会管理这项任务，并整理地图。",
+          "wordIds": ["word-manage", "word-organize", "word-map"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I will manage the task and organize the maps."]
+        }
+      ]
+    },
+    {
+      "id": "unit-experience-and-change-day-choice-1",
+      "kind": "choice",
+      "title": "本次报告的车站事件",
+      "prompt": "两件事件都在故事卡上已发生。选择报告九点到达或五点出发。",
+      "requiresWordIds": ["word-arrive", "word-station", "word-depart"],
+      "options": [
+        {
+          "id": "unit-experience-and-change-day-choose-1-arrive",
+          "english": "I arrived at the station at nine.",
+          "translation": "我九点到达车站。",
+          "wordIds": ["word-arrive", "word-station"],
+          "acceptable": true,
+          "feedback": "本次报告九点到达车站。接下来沿用这一项。",
+          "effects": { "event": "arrive" }
+        },
+        {
+          "id": "unit-experience-and-change-day-choose-1-depart",
+          "english": "I departed from the station at five.",
+          "translation": "我五点从车站出发。",
+          "wordIds": ["word-depart", "word-station"],
+          "acceptable": true,
+          "feedback": "本次报告五点从车站出发。接下来沿用这一项。",
+          "effects": { "event": "depart" }
+        }
+      ]
+    },
+    {
+      "id": "unit-experience-and-change-day-choice-2",
+      "kind": "choice",
+      "title": "8:00查询结果卡",
+      "prompt": "选择明确标成功或失败的一张查询卡。结果是故事预设，不评价你的学习。",
+      "requiresWordIds": ["word-success", "word-failure"],
+      "options": [
+        {
+          "id": "unit-experience-and-change-day-choose-2-success",
+          "english": "The search was a success.",
+          "translation": "查询成功了。",
+          "wordIds": ["word-success"],
+          "acceptable": true,
+          "feedback": "本次复述查询成功的卡片。接下来沿用这一项。",
+          "effects": { "outcome": "success" }
+        },
+        {
+          "id": "unit-experience-and-change-day-choose-2-failure",
+          "english": "The search was a failure.",
+          "translation": "查询失败了。",
+          "wordIds": ["word-failure"],
+          "acceptable": true,
+          "feedback": "本次复述查询失败的卡片。接下来沿用这一项。",
+          "effects": { "outcome": "failure" }
+        }
+      ]
+    },
+    {
+      "id": "unit-experience-and-change-day-choice-3",
+      "kind": "choice",
+      "title": "18:00之后的下一步计划",
+      "prompt": "地图已备好，也允许安排明天会面。选择整理地图或安排明天会面。",
+      "requiresWordIds": ["word-organize", "word-map", "word-arrange", "word-meeting", "word-tomorrow"],
+      "options": [
+        {
+          "id": "unit-experience-and-change-day-choose-3-maps",
+          "english": "I will organize the maps.",
+          "translation": "我会整理地图。",
+          "wordIds": ["word-organize", "word-map"],
+          "acceptable": true,
+          "feedback": "本次计划整理桌上已备好的地图。接下来沿用这一项。",
+          "effects": { "plan": "maps" }
+        },
+        {
+          "id": "unit-experience-and-change-day-choose-3-meeting",
+          "english": "I will arrange a meeting for tomorrow.",
+          "translation": "我会安排一场明天的会面。",
+          "wordIds": ["word-arrange", "word-meeting", "word-tomorrow"],
+          "acceptable": true,
+          "feedback": "本次计划安排明天会面。接下来沿用这一项。",
+          "effects": { "plan": "meeting" }
+        }
+      ]
+    },
+    {
+      "id": "unit-experience-and-change-day-express-final",
+      "kind": "express",
+      "title": "沿用三项选择，完成本次沟通",
+      "prompt": "把刚才选的三项内容连起来，说出本次完整请求或计划。",
+      "requiresWordIds": [
+        "word-arrive",
+        "word-success",
+        "word-organize",
+        "word-station",
+        "word-map",
+        "word-arrange",
+        "word-meeting",
+        "word-tomorrow",
+        "word-failure",
+        "word-depart"
+      ],
+      "speaker": "模拟故事阅读搭档 Mei",
+      "line": "Tell me the station event, the search result, and your next plan.",
+      "lineTranslation": "请说车站事件、查询结果和下一步计划。",
+      "cases": [
+        {
+          "when": { "event": "arrive", "outcome": "success", "plan": "maps" },
+          "prompt": "这次选了九点到达车站、查询成功、整理已备好的地图。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-1",
+              "english": "I arrived at the station at nine. The search was a success. I will organize the maps.",
+              "translation": "我九点到达车站。查询成功了。我会整理已备好的地图。",
+              "wordIds": ["word-arrive", "word-success", "word-organize", "word-station", "word-map"],
+              "acceptable": true,
+              "feedback": "你复述九点到达车站与查询成功的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I arrived at the station at nine. The search was a success. I will organize the maps.",
+                "It was nine when I arrived at the station. The search succeeded. I'm going to organize the maps.",
+                "My arrival at the station was at nine. The search was a success. I plan to organize the maps."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "event": "arrive", "outcome": "success", "plan": "meeting" },
+          "prompt": "这次选了九点到达车站、查询成功、安排明天会面。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-2",
+              "english": "I arrived at the station at nine. The search was a success. I will arrange a meeting for tomorrow.",
+              "translation": "我九点到达车站。查询成功了。我会安排明天会面。",
+              "wordIds": [
+                "word-arrive",
+                "word-success",
+                "word-arrange",
+                "word-station",
+                "word-meeting",
+                "word-tomorrow"
+              ],
+              "acceptable": true,
+              "feedback": "你复述九点到达车站与查询成功的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I arrived at the station at nine. The search was a success. I will arrange a meeting for tomorrow.",
+                "It was nine when I arrived at the station. The search succeeded. I'm going to arrange a meeting for tomorrow.",
+                "My arrival at the station was at nine. The search was a success. I plan to arrange a meeting for tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "event": "arrive", "outcome": "failure", "plan": "maps" },
+          "prompt": "这次选了九点到达车站、查询失败、整理已备好的地图。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-3",
+              "english": "I arrived at the station at nine. The search was a failure. I will organize the maps.",
+              "translation": "我九点到达车站。查询失败了。我会整理已备好的地图。",
+              "wordIds": ["word-arrive", "word-failure", "word-organize", "word-station", "word-map"],
+              "acceptable": true,
+              "feedback": "你复述九点到达车站与查询失败的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I arrived at the station at nine. The search was a failure. I will organize the maps.",
+                "It was nine when I arrived at the station. The search failed. I'm going to organize the maps.",
+                "My arrival at the station was at nine. The search was a failure. I plan to organize the maps."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "event": "arrive", "outcome": "failure", "plan": "meeting" },
+          "prompt": "这次选了九点到达车站、查询失败、安排明天会面。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-4",
+              "english": "I arrived at the station at nine. The search was a failure. I will arrange a meeting for tomorrow.",
+              "translation": "我九点到达车站。查询失败了。我会安排明天会面。",
+              "wordIds": [
+                "word-arrive",
+                "word-failure",
+                "word-arrange",
+                "word-station",
+                "word-meeting",
+                "word-tomorrow"
+              ],
+              "acceptable": true,
+              "feedback": "你复述九点到达车站与查询失败的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I arrived at the station at nine. The search was a failure. I will arrange a meeting for tomorrow.",
+                "It was nine when I arrived at the station. The search failed. I'm going to arrange a meeting for tomorrow.",
+                "My arrival at the station was at nine. The search was a failure. I plan to arrange a meeting for tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "success", "plan": "maps" },
+          "prompt": "这次选了五点从车站出发、查询成功、整理已备好的地图。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-5",
+              "english": "I departed from the station at five. The search was a success. I will organize the maps.",
+              "translation": "我五点从车站出发。查询成功了。我会整理已备好的地图。",
+              "wordIds": ["word-depart", "word-success", "word-organize", "word-station", "word-map"],
+              "acceptable": true,
+              "feedback": "你复述五点从车站出发与查询成功的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I departed from the station at five. The search was a success. I will organize the maps.",
+                "It was five when I departed from the station. The search succeeded. I'm going to organize the maps.",
+                "My departure from the station was at five. The search was a success. I plan to organize the maps."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "success", "plan": "meeting" },
+          "prompt": "这次选了五点从车站出发、查询成功、安排明天会面。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-6",
+              "english": "I departed from the station at five. The search was a success. I will arrange a meeting for tomorrow.",
+              "translation": "我五点从车站出发。查询成功了。我会安排明天会面。",
+              "wordIds": [
+                "word-depart",
+                "word-success",
+                "word-arrange",
+                "word-station",
+                "word-meeting",
+                "word-tomorrow"
+              ],
+              "acceptable": true,
+              "feedback": "你复述五点从车站出发与查询成功的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I departed from the station at five. The search was a success. I will arrange a meeting for tomorrow.",
+                "It was five when I departed from the station. The search succeeded. I'm going to arrange a meeting for tomorrow.",
+                "My departure from the station was at five. The search was a success. I plan to arrange a meeting for tomorrow."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "failure", "plan": "maps" },
+          "prompt": "这次选了五点从车站出发、查询失败、整理已备好的地图。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-7",
+              "english": "I departed from the station at five. The search was a failure. I will organize the maps.",
+              "translation": "我五点从车站出发。查询失败了。我会整理已备好的地图。",
+              "wordIds": ["word-depart", "word-failure", "word-organize", "word-station", "word-map"],
+              "acceptable": true,
+              "feedback": "你复述五点从车站出发与查询失败的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I departed from the station at five. The search was a failure. I will organize the maps.",
+                "It was five when I departed from the station. The search failed. I'm going to organize the maps.",
+                "My departure from the station was at five. The search was a failure. I plan to organize the maps."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "failure", "plan": "meeting" },
+          "prompt": "这次选了五点从车站出发、查询失败、安排明天会面。把这三项内容连起来，说完整请求或计划。",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-final-8",
+              "english": "I departed from the station at five. The search was a failure. I will arrange a meeting for tomorrow.",
+              "translation": "我五点从车站出发。查询失败了。我会安排明天会面。",
+              "wordIds": [
+                "word-depart",
+                "word-failure",
+                "word-arrange",
+                "word-station",
+                "word-meeting",
+                "word-tomorrow"
+              ],
+              "acceptable": true,
+              "feedback": "你复述五点从车站出发与查询失败的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。",
+              "accepted": [
+                "I departed from the station at five. The search was a failure. I will arrange a meeting for tomorrow.",
+                "It was five when I departed from the station. The search failed. I'm going to arrange a meeting for tomorrow.",
+                "My departure from the station was at five. The search was a failure. I plan to arrange a meeting for tomorrow."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Tell me the station event, the search result, and your next plan.",
+        "replyTranslation": "请说车站事件、查询结果和下一步计划。"
+      }
+    },
+    {
+      "id": "unit-experience-and-change-day-review",
+      "kind": "review",
+      "title": "回顾本次三项选择",
+      "prompt": "按本次三项实际选择回顾完整情境。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "event": "arrive", "outcome": "success", "plan": "maps" },
+          "prompt": "你复述九点到达车站与查询成功的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "event": "arrive", "outcome": "success", "plan": "meeting" },
+          "prompt": "你复述九点到达车站与查询成功的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "event": "arrive", "outcome": "failure", "plan": "maps" },
+          "prompt": "你复述九点到达车站与查询失败的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "event": "arrive", "outcome": "failure", "plan": "meeting" },
+          "prompt": "你复述九点到达车站与查询失败的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "success", "plan": "maps" },
+          "prompt": "你复述五点从车站出发与查询成功的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "success", "plan": "meeting" },
+          "prompt": "你复述五点从车站出发与查询成功的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "failure", "plan": "maps" },
+          "prompt": "你复述五点从车站出发与查询失败的给定故事卡，并计划整理已备好的地图。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "event": "depart", "outcome": "failure", "plan": "meeting" },
+          "prompt": "你复述五点从车站出发与查询失败的给定故事卡，并计划安排明天会面。会面尚未约定，地图整理也尚未完成。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-experience-and-change-day-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-experience-and-change-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "选择九点到达或五点出发的故事事件、成功或失败的查询结果，再计划整理地图或安排明天会面。",
+    "icon": "compass",
+    "minutes": 16,
+    "order": 151,
+    "theme": "travel"
+  }
+}

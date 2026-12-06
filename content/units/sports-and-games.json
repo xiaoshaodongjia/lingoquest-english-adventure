@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-sports-and-games",
+  "type": "teaching",
+  "title": "认运动与棋类，再说观看录像的计划",
+  "description": "认识九种运动和国际象棋，区分足球用法，选择观看足球或棋局录像。",
+  "contextDefaults": { "sport": null },
+  "words": [
+    {
+      "id": "word-football",
+      "english": "football",
+      "translation": "足球（英式用法）；美式橄榄球（美式用法）",
+      "example": "The list has football and basketball. I will watch football. I plan to watch football. I'm going to watch football. The list has tennis and golf. The list has volleyball and baseball. The list has badminton and rugby. The list has hockey and chess. Which recording will you watch? Could you say that again, please?",
+      "exampleTranslation": "清单有足球和篮球。 我计划观看足球录像。 我计划观看足球录像。 我计划观看足球录像。 清单有网球和高尔夫球。 清单有排球和棒球。 清单有羽毛球和英式橄榄球。 清单有曲棍球和国际象棋。 你会看哪种录像？ 可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-basketball",
+      "english": "basketball",
+      "translation": "篮球",
+      "example": "The list has football and basketball.",
+      "exampleTranslation": "清单有足球和篮球。"
+    },
+    {
+      "id": "word-tennis",
+      "english": "tennis",
+      "translation": "网球",
+      "example": "The list has tennis and golf.",
+      "exampleTranslation": "清单有网球和高尔夫球。"
+    },
+    {
+      "id": "word-golf",
+      "english": "golf",
+      "translation": "高尔夫球",
+      "example": "The list has tennis and golf.",
+      "exampleTranslation": "清单有网球和高尔夫球。"
+    },
+    {
+      "id": "word-volleyball",
+      "english": "volleyball",
+      "translation": "排球",
+      "example": "The list has volleyball and baseball.",
+      "exampleTranslation": "清单有排球和棒球。"
+    },
+    {
+      "id": "word-baseball",
+      "english": "baseball",
+      "translation": "棒球",
+      "example": "The list has volleyball and baseball.",
+      "exampleTranslation": "清单有排球和棒球。"
+    },
+    {
+      "id": "word-badminton",
+      "english": "badminton",
+      "translation": "羽毛球",
+      "example": "The list has badminton and rugby.",
+      "exampleTranslation": "清单有羽毛球和英式橄榄球。"
+    },
+    {
+      "id": "word-rugby",
+      "english": "rugby",
+      "translation": "英式橄榄球",
+      "example": "The list has badminton and rugby.",
+      "exampleTranslation": "清单有羽毛球和英式橄榄球。"
+    },
+    {
+      "id": "word-hockey",
+      "english": "hockey",
+      "translation": "曲棍球；冰球（本课指草地曲棍球）",
+      "example": "The list has hockey and chess.",
+      "exampleTranslation": "清单有曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-chess",
+      "english": "chess",
+      "translation": "国际象棋",
+      "example": "The list has hockey and chess. I will watch chess. I plan to watch chess. I'm going to watch chess.",
+      "exampleTranslation": "清单有曲棍球和国际象棋。 我计划观看国际象棋录像。 我计划观看国际象棋录像。 我计划观看国际象棋录像。"
+    },
+    {
+      "id": "word-list",
+      "english": "list",
+      "translation": "清单；列表",
+      "example": "The list has football and basketball. The list has tennis and golf. The list has volleyball and baseball. The list has badminton and rugby. The list has hockey and chess.",
+      "exampleTranslation": "清单有足球和篮球。 清单有网球和高尔夫球。 清单有排球和棒球。 清单有羽毛球和英式橄榄球。 清单有曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The list has football and basketball. The list has tennis and golf. The list has volleyball and baseball. The list has badminton and rugby. The list has hockey and chess.",
+      "exampleTranslation": "清单有足球和篮球。 清单有网球和高尔夫球。 清单有排球和棒球。 清单有羽毛球和英式橄榄球。 清单有曲棍球和国际象棋。"
+    },
+    {
+      "id": "word-watch",
+      "english": "watch",
+      "translation": "观看",
+      "example": "I will watch football. I will watch chess. I plan to watch football. I plan to watch chess.",
+      "exampleTranslation": "我会观看足球录像。 我会观看国际象棋录像。 我计划观看足球录像。 我计划观看国际象棋录像。"
+    },
+    {
+      "id": "word-will",
+      "english": "will",
+      "translation": "将；愿意",
+      "example": "I will watch football. I will watch chess.",
+      "exampleTranslation": "我会观看足球录像。 我会观看国际象棋录像。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "I plan to watch football. I plan to watch chess.",
+      "exampleTranslation": "我计划观看足球录像。 我计划观看国际象棋录像。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-sports-and-games-1",
+      "title": "球类项目的前两栏",
+      "wordIds": ["word-football", "word-basketball", "word-tennis", "word-golf", "word-volleyball"]
+    },
+    {
+      "id": "group-sports-and-games-2",
+      "title": "其他运动与国际象棋",
+      "wordIds": ["word-baseball", "word-badminton", "word-rugby", "word-hockey", "word-chess"]
+    },
+    {
+      "id": "group-sports-and-games-3",
+      "title": "观看录像的完整计划",
+      "wordIds": ["word-list", "word-have", "word-watch", "word-will", "word-plan"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "sport",
+      "title": "选择课后观看项目",
+      "values": { "football": "观看足球录像", "chess": "观看国际象棋录像" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-sports-and-games-teach-1",
+      "kind": "teach",
+      "title": "球类项目的前两栏",
+      "prompt": "虚构活动清单分五栏列出十种项目。football在本课是英式足球，hockey是草地曲棍球，chess是国际象棋。展台给定足球和棋局两种录影片可供课后观看；选择只表示观看计划。 先读本组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-sports-and-games-1"
+    },
+    {
+      "id": "unit-sports-and-games-teach-2",
+      "kind": "teach",
+      "title": "其他运动与国际象棋",
+      "prompt": "football与rugby在本清单是不同项目；中文义项说明football的地域用法。",
+      "requiresWordIds": [],
+      "groupId": "group-sports-and-games-2"
+    },
+    {
+      "id": "unit-sports-and-games-teach-3",
+      "kind": "teach",
+      "title": "观看录像的完整计划",
+      "prompt": "先读完整计划句，再选择足球或棋局录像；没有给定未来赛果。",
+      "requiresWordIds": [],
+      "groupId": "group-sports-and-games-3"
+    },
+    {
+      "id": "unit-sports-and-games-recognize-1",
+      "kind": "recognize",
+      "title": "读活动栏A",
+      "prompt": "A栏是英式足球与篮球。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-football",
+        "word-basketball",
+        "word-list",
+        "word-have",
+        "word-tennis",
+        "word-golf"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The list has football and basketball.",
+      "lineTranslation": "清单有足球和篮球。",
+      "options": [
+        {
+          "id": "sports-and-games-recognize-1-match",
+          "english": "The list has football and basketball.",
+          "translation": "清单有足球和篮球。",
+          "wordIds": ["word-football", "word-basketball", "word-list", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单有足球和篮球。"
+        },
+        {
+          "id": "sports-and-games-recognize-1-other",
+          "english": "The list has tennis and golf.",
+          "translation": "清单有网球和高尔夫球。",
+          "wordIds": ["word-tennis", "word-golf", "word-list", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单有足球和篮球。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-recognize-2",
+      "kind": "recognize",
+      "title": "读活动栏B",
+      "prompt": "B栏是网球与高尔夫球。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-tennis",
+        "word-golf",
+        "word-list",
+        "word-have",
+        "word-volleyball",
+        "word-baseball"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The list has tennis and golf.",
+      "lineTranslation": "清单有网球和高尔夫球。",
+      "options": [
+        {
+          "id": "sports-and-games-recognize-2-match",
+          "english": "The list has tennis and golf.",
+          "translation": "清单有网球和高尔夫球。",
+          "wordIds": ["word-tennis", "word-golf", "word-list", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单有网球和高尔夫球。"
+        },
+        {
+          "id": "sports-and-games-recognize-2-other",
+          "english": "The list has volleyball and baseball.",
+          "translation": "清单有排球和棒球。",
+          "wordIds": ["word-volleyball", "word-baseball", "word-list", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单有网球和高尔夫球。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-recognize-3",
+      "kind": "recognize",
+      "title": "读活动栏C",
+      "prompt": "C栏是排球与棒球。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-volleyball",
+        "word-baseball",
+        "word-list",
+        "word-have",
+        "word-badminton",
+        "word-rugby"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The list has volleyball and baseball.",
+      "lineTranslation": "清单有排球和棒球。",
+      "options": [
+        {
+          "id": "sports-and-games-recognize-3-match",
+          "english": "The list has volleyball and baseball.",
+          "translation": "清单有排球和棒球。",
+          "wordIds": ["word-volleyball", "word-baseball", "word-list", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单有排球和棒球。"
+        },
+        {
+          "id": "sports-and-games-recognize-3-other",
+          "english": "The list has badminton and rugby.",
+          "translation": "清单有羽毛球和英式橄榄球。",
+          "wordIds": ["word-badminton", "word-rugby", "word-list", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单有排球和棒球。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-recognize-4",
+      "kind": "recognize",
+      "title": "读活动栏D",
+      "prompt": "D栏是羽毛球与英式橄榄球。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-badminton",
+        "word-rugby",
+        "word-list",
+        "word-have",
+        "word-hockey",
+        "word-chess"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The list has badminton and rugby.",
+      "lineTranslation": "清单有羽毛球和英式橄榄球。",
+      "options": [
+        {
+          "id": "sports-and-games-recognize-4-match",
+          "english": "The list has badminton and rugby.",
+          "translation": "清单有羽毛球和英式橄榄球。",
+          "wordIds": ["word-badminton", "word-rugby", "word-list", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单有羽毛球和英式橄榄球。"
+        },
+        {
+          "id": "sports-and-games-recognize-4-other",
+          "english": "The list has hockey and chess.",
+          "translation": "清单有曲棍球和国际象棋。",
+          "wordIds": ["word-hockey", "word-chess", "word-list", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单有羽毛球和英式橄榄球。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-recognize-5",
+      "kind": "recognize",
+      "title": "读活动栏E",
+      "prompt": "E栏是草地曲棍球与国际象棋。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-hockey",
+        "word-chess",
+        "word-list",
+        "word-have",
+        "word-football",
+        "word-basketball"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The list has hockey and chess.",
+      "lineTranslation": "清单有曲棍球和国际象棋。",
+      "options": [
+        {
+          "id": "sports-and-games-recognize-5-match",
+          "english": "The list has hockey and chess.",
+          "translation": "清单有曲棍球和国际象棋。",
+          "wordIds": ["word-hockey", "word-chess", "word-list", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：清单有曲棍球和国际象棋。"
+        },
+        {
+          "id": "sports-and-games-recognize-5-other",
+          "english": "The list has football and basketball.",
+          "translation": "清单有足球和篮球。",
+          "wordIds": ["word-football", "word-basketball", "word-list", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“清单有曲棍球和国际象棋。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-order",
+      "kind": "order",
+      "title": "拼出已读的完整句子",
+      "prompt": "按已教资料拼出“清单有足球和篮球。”。",
+      "requiresWordIds": ["word-football", "word-basketball", "word-list", "word-have"],
+      "tokens": ["The", "list", "has", "football", "and", "basketball."],
+      "options": [
+        {
+          "id": "sports-and-games-order-sentence",
+          "english": "The list has football and basketball.",
+          "translation": "清单有足球和篮球。",
+          "wordIds": ["word-football", "word-basketball", "word-list", "word-have"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：清单有足球和篮球。"
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-choose-sport",
+      "kind": "choice",
+      "title": "选择课后观看项目",
+      "prompt": "选看英式足球录像，或国际象棋录像；两种都可。",
+      "requiresWordIds": ["word-watch", "word-football", "word-will", "word-chess"],
+      "options": [
+        {
+          "id": "sports-and-games-choose-sport-football",
+          "english": "I will watch football.",
+          "translation": "我会观看足球录像。",
+          "wordIds": ["word-watch", "word-football", "word-will"],
+          "acceptable": true,
+          "feedback": "你选择了“观看足球录像”，后续沿用本次选择表达。",
+          "effects": { "sport": "football" }
+        },
+        {
+          "id": "sports-and-games-choose-sport-chess",
+          "english": "I will watch chess.",
+          "translation": "我会观看国际象棋录像。",
+          "wordIds": ["word-watch", "word-chess", "word-will"],
+          "acceptable": true,
+          "feedback": "你选择了“观看国际象棋录像”，后续沿用本次选择表达。",
+          "effects": { "sport": "chess" }
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-express",
+      "kind": "express",
+      "title": "沿用本次选择，完整表达",
+      "prompt": "只使用刚才选择的资料或计划。",
+      "requiresWordIds": ["word-watch", "word-football", "word-plan", "word-chess"],
+      "speaker": "模拟资料台 Jo",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which recording will you watch?",
+        "replyTranslation": "你会看哪种录像？"
+      },
+      "cases": [
+        {
+          "when": { "sport": "football" },
+          "prompt": "本次选择：观看足球录像。请用完整句表达。",
+          "line": "Which recording will you watch?",
+          "lineTranslation": "你会看哪种录像？",
+          "options": [
+            {
+              "id": "sports-and-games-express-football",
+              "english": "I plan to watch football.",
+              "translation": "我计划观看足球录像。",
+              "wordIds": ["word-watch", "word-football", "word-plan"],
+              "acceptable": true,
+              "feedback": "你说出了观看足球录像的后续计划。",
+              "accepted": [
+                "I plan to watch football.",
+                "I'm going to watch football.",
+                "I will watch football."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess" },
+          "prompt": "本次选择：观看国际象棋录像。请用完整句表达。",
+          "line": "Which recording will you watch?",
+          "lineTranslation": "你会看哪种录像？",
+          "options": [
+            {
+              "id": "sports-and-games-express-chess",
+              "english": "I plan to watch chess.",
+              "translation": "我计划观看国际象棋录像。",
+              "wordIds": ["word-watch", "word-chess", "word-plan"],
+              "acceptable": true,
+              "feedback": "你说出了观看国际象棋录像的后续计划。",
+              "accepted": ["I plan to watch chess.", "I'm going to watch chess.", "I will watch chess."]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-sports-and-games-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "sport": "football" },
+          "prompt": "你说出了观看足球录像的后续计划。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "sports-and-games-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "sports-and-games-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "sport": "chess" },
+          "prompt": "你说出了观看国际象棋录像的后续计划。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "sports-and-games-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "sports-and-games-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识九种运动和国际象棋，区分足球用法，选择观看足球或棋局录像。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 176,
+    "theme": "leisure"
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-everyday-action-day",
+  "type": "application",
+  "title": "综合：说明表格状态、计划任务与朋友联系",
+  "description": "在虚构服务点选已完成或需要帮助的表格角色，选添加给定时间或删去额外停靠，再计划打电话或发示例邮件；八种组合保留事实、请求和计划的边界。",
+  "contextDefaults": { "form-state": null, "plan-task": null, "contact-plan": null },
+  "words": [
+    {
+      "id": "word-complete",
+      "english": "complete",
+      "translation": "完成；做完",
+      "example": "I have completed the form. I will add the time to the plan. I will call my friend. I've completed the form. I am going to add the time to the plan. I am going to call my friend. I have finished the form. I plan to add the time to the plan. I plan to call my friend. I have completed the form. I will add the time to the plan. I will send a sample email to my friend. I've completed the form. I am going to add the time to the plan. I am going to send a sample email to my friend. I have finished the form. I plan to add the time to the plan. I plan to send a sample email to my friend. I have completed the form. I will remove the extra stop from the plan. I will call my friend. I've completed the form. I am going to remove the extra stop from the plan. I am going to call my friend. I have finished the form. I plan to remove the extra stop from the plan. I plan to call my friend. I have completed the form. I will remove the extra stop from the plan. I will send a sample email to my friend. I've completed the form. I am going to remove the extra stop from the plan. I am going to send a sample email to my friend. I have finished the form. I plan to remove the extra stop from the plan. I plan to send a sample email to my friend.",
+      "exampleTranslation": "我已填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。 我已填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。 我已填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。 我已填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。 我已填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。 我已填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。 我已填完表格。我计划删去额外停靠。我还计划给朋友打电话。 我已填完表格。我计划删去额外停靠。我还计划给朋友打电话。 我已填完表格。我计划删去额外停靠。我还计划给朋友打电话。 我已填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。 我已填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。 我已填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。"
+    },
+    {
+      "id": "word-add",
+      "english": "add",
+      "translation": "添加；加上",
+      "example": "I will add the time to the plan.",
+      "exampleTranslation": "我会把时间加进计划。"
+    },
+    {
+      "id": "word-remove",
+      "english": "remove",
+      "translation": "移除；删去",
+      "example": "I will remove the extra stop from the plan.",
+      "exampleTranslation": "我会删去计划中的额外停靠。"
+    },
+    {
+      "id": "word-include",
+      "english": "include",
+      "translation": "包括；包含",
+      "example": "The plan will include the museum. I will follow the route and reach the museum.",
+      "exampleTranslation": "计划会包括博物馆；我会沿路线到达博物馆。"
+    },
+    {
+      "id": "word-follow",
+      "english": "follow",
+      "translation": "沿着；遵循",
+      "example": "The plan will include the museum. I will follow the route and reach the museum.",
+      "exampleTranslation": "计划会包括博物馆；我会沿路线到达博物馆。"
+    },
+    {
+      "id": "word-reach",
+      "english": "reach",
+      "translation": "到达",
+      "example": "The plan will include the museum. I will follow the route and reach the museum.",
+      "exampleTranslation": "计划会包括博物馆；我会沿路线到达博物馆。"
+    },
+    {
+      "id": "word-hold",
+      "english": "hold",
+      "translation": "拿着；握住",
+      "example": "I will hold the map, then set it on the table.",
+      "exampleTranslation": "我会拿着地图，然后把它放在桌上。"
+    },
+    {
+      "id": "word-set",
+      "english": "set",
+      "translation": "放置；设置",
+      "example": "I will set the map on the table.",
+      "exampleTranslation": "我会把地图放在桌上。"
+    },
+    {
+      "id": "word-let",
+      "english": "let",
+      "translation": "让；允许",
+      "example": "Please let me ask for help. Could you help me complete the form, please? I will add the time to the plan. I will call my friend. Please help me complete the form. I am going to add the time to the plan. I am going to call my friend. I'd like you to help me complete the form, please. I plan to add the time to the plan. I plan to call my friend. Could you help me complete the form, please? I will add the time to the plan. I will send a sample email to my friend. Please help me complete the form. I am going to add the time to the plan. I am going to send a sample email to my friend. I'd like you to help me complete the form, please. I plan to add the time to the plan. I plan to send a sample email to my friend. Could you help me complete the form, please? I will remove the extra stop from the plan. I will call my friend. Please help me complete the form. I am going to remove the extra stop from the plan. I am going to call my friend. I'd like you to help me complete the form, please. I plan to remove the extra stop from the plan. I plan to call my friend. Could you help me complete the form, please? I will remove the extra stop from the plan. I will send a sample email to my friend. Please help me complete the form. I am going to remove the extra stop from the plan. I am going to send a sample email to my friend. I'd like you to help me complete the form, please. I plan to remove the extra stop from the plan. I plan to send a sample email to my friend.",
+      "exampleTranslation": "请允许我请求帮助。 我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。 我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。 我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。 我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。 我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。 我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。 我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友打电话。 我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友打电话。 我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友打电话。 我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。 我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。 我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。"
+    },
+    {
+      "id": "word-call",
+      "english": "call",
+      "translation": "打电话；呼叫",
+      "example": "I will call my friend.",
+      "exampleTranslation": "我会给朋友打电话。"
+    },
+    {
+      "id": "word-send",
+      "english": "send",
+      "translation": "发送；寄送",
+      "example": "I will send a sample email to my friend.",
+      "exampleTranslation": "我会给朋友发示例邮件。"
+    },
+    {
+      "id": "word-receive",
+      "english": "receive",
+      "translation": "收到；接收",
+      "example": "I received the form. Please let me ask for help.",
+      "exampleTranslation": "我收到了表格。请允许我请求帮助。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I received the form. Please let me ask for help.",
+      "exampleTranslation": "我收到了表格。请允许我请求帮助。"
+    },
+    {
+      "id": "word-form",
+      "english": "form",
+      "translation": "表格",
+      "example": "I received the form. Please let me ask for help.",
+      "exampleTranslation": "我收到了表格。请允许我请求帮助。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "I received the form. Please let me ask for help.",
+      "exampleTranslation": "我收到了表格。请允许我请求帮助。"
+    },
+    {
+      "id": "word-plan",
+      "english": "plan",
+      "translation": "计划；打算",
+      "example": "The plan will include the museum. I will follow the route and reach the museum.",
+      "exampleTranslation": "计划会包括博物馆；我会沿路线到达博物馆。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "I will add the time to the plan.",
+      "exampleTranslation": "我会把时间加进计划。"
+    },
+    {
+      "id": "word-extra",
+      "english": "extra",
+      "translation": "额外的；另外",
+      "example": "I will remove the extra stop from the plan.",
+      "exampleTranslation": "我会删去计划中的额外停靠。"
+    },
+    {
+      "id": "word-stop",
+      "english": "stop",
+      "translation": "站点；停下",
+      "example": "I will remove the extra stop from the plan.",
+      "exampleTranslation": "我会删去计划中的额外停靠。"
+    },
+    {
+      "id": "word-friend",
+      "english": "friend",
+      "translation": "朋友",
+      "example": "I will call my friend.",
+      "exampleTranslation": "我会给朋友打电话。"
+    },
+    {
+      "id": "word-email",
+      "english": "email",
+      "translation": "电子邮件",
+      "example": "I will send a sample email to my friend.",
+      "exampleTranslation": "我会给朋友发示例邮件。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "I will hold the map, then set it on the table.",
+      "exampleTranslation": "我会拿着地图，然后把它放在桌上。"
+    },
+    {
+      "id": "word-table",
+      "english": "table",
+      "translation": "餐桌；桌子",
+      "example": "I will hold the map, then set it on the table.",
+      "exampleTranslation": "我会拿着地图，然后把它放在桌上。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "everyday-action-day-group-set-1",
+      "title": "先复习动作，读两种表格角色",
+      "wordIds": [
+        "word-complete",
+        "word-add",
+        "word-remove",
+        "word-include",
+        "word-follow",
+        "word-reach",
+        "word-hold",
+        "word-set"
+      ]
+    },
+    {
+      "id": "everyday-action-day-group-set-2",
+      "title": "计划任务来自给定卡",
+      "wordIds": [
+        "word-let",
+        "word-call",
+        "word-send",
+        "word-receive",
+        "word-i",
+        "word-form",
+        "word-help",
+        "word-plan"
+      ]
+    },
+    {
+      "id": "everyday-action-day-group-set-3",
+      "title": "三项选择共同决定最后表达",
+      "wordIds": [
+        "word-time",
+        "word-extra",
+        "word-stop",
+        "word-friend",
+        "word-email",
+        "word-map",
+        "word-table"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "form-state",
+      "title": "选表格角色状态",
+      "values": { "done": "甲：表格已填完", "help": "乙：请求帮忙填完表格" }
+    },
+    {
+      "key": "plan-task",
+      "title": "选计划要处理的一项",
+      "values": { "add": "计划加上给定时间", "remove": "计划删去额外停靠" }
+    },
+    {
+      "key": "contact-plan",
+      "title": "选朋友联系计划",
+      "values": { "call": "计划给朋友打电话", "email": "计划给朋友发示例邮件" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-everyday-action-day-teach-set-1",
+      "kind": "teach",
+      "title": "先复习动作，读两种表格角色",
+      "prompt": "动作示范为拿着地图、放在桌上；步行已开始并暂停，可继续或调整包带。工作人员已经明确交给示例表格；甲已填完，乙未填完需要帮助。收到表格不代表填表完成。",
+      "requiresWordIds": [],
+      "groupId": "everyday-action-day-group-set-1"
+    },
+    {
+      "id": "unit-everyday-action-day-teach-set-2",
+      "kind": "teach",
+      "title": "计划任务来自给定卡",
+      "prompt": "角色计划都尚缺卡上给定的10:00时间，另有一个额外停靠。可加时间来改进计划，或删去额外停靠；基本路线仍包括博物馆，准备沿地图路线到达它。",
+      "requiresWordIds": [],
+      "groupId": "everyday-action-day-group-set-2"
+    },
+    {
+      "id": "unit-everyday-action-day-teach-set-3",
+      "kind": "teach",
+      "title": "三项选择共同决定最后表达",
+      "prompt": "表格状态、计划任务、联系计划各选一次。电话和示例邮件均为未来计划，最终表达不会推定发送成功或帮助完成。所有组合的完整参考句已在词卡中。",
+      "requiresWordIds": [],
+      "groupId": "everyday-action-day-group-set-3"
+    },
+    {
+      "id": "unit-everyday-action-day-recognize-receive",
+      "kind": "recognize",
+      "title": "收到表格不等于填完",
+      "prompt": "工作人员给过示例表格；乙卡尚未填完，准备请求帮助。",
+      "requiresWordIds": ["word-i", "word-receive", "word-form", "word-let", "word-help", "word-complete"],
+      "speaker": "虚拟乙角色",
+      "line": "I received the form. Please let me ask for help.",
+      "lineTranslation": "我收到了表格。请允许我请求帮助。",
+      "options": [
+        {
+          "id": "everyday-action-day-recognize-receive-right",
+          "english": "I received the form. Please let me ask for help.",
+          "translation": "我收到了表格。请允许我请求帮助。",
+          "wordIds": ["word-i", "word-receive", "word-form", "word-let", "word-help"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-action-day-recognize-receive-other",
+          "english": "I have completed the form.",
+          "translation": "我已经填完表格。",
+          "wordIds": ["word-i", "word-complete", "word-form"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-action-day-recognize-route",
+      "kind": "recognize",
+      "title": "复习给定路线和计划动作",
+      "prompt": "卡写计划将包括博物馆，并准备沿地图路线到达；尚未走完。",
+      "requiresWordIds": ["word-i", "word-plan", "word-include", "word-follow", "word-reach"],
+      "speaker": "虚拟路线计划者",
+      "line": "The plan will include the museum. I will follow the route and reach the museum.",
+      "lineTranslation": "计划会包括博物馆；我会沿路线到达博物馆。",
+      "options": [
+        {
+          "id": "everyday-action-day-recognize-route-right",
+          "english": "The plan will include the museum. I will follow the route and reach the museum.",
+          "translation": "计划会包括博物馆；我会沿路线到达博物馆。",
+          "wordIds": ["word-i", "word-plan", "word-include", "word-follow", "word-reach"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "everyday-action-day-recognize-route-other",
+          "english": "The plan included the museum. I reached the museum.",
+          "translation": "计划包含过博物馆；我已到达博物馆。",
+          "wordIds": ["word-i", "word-plan", "word-include", "word-reach"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-action-day-choose-form",
+      "kind": "choice",
+      "title": "选表格角色状态",
+      "prompt": "甲已填完；乙尚未填完需要帮助。",
+      "requiresWordIds": ["word-i", "word-complete", "word-form", "word-help"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-action-day-choose-form-done",
+          "english": "I have completed the form.",
+          "translation": "我已经填完表格。",
+          "wordIds": ["word-i", "word-complete", "word-form"],
+          "acceptable": true,
+          "feedback": "你选择了甲：表格已填完，后面会沿用这个选择。",
+          "effects": { "form-state": "done" }
+        },
+        {
+          "id": "everyday-action-day-choose-form-help",
+          "english": "Could you help me complete the form, please?",
+          "translation": "可以帮我填完表格吗？",
+          "wordIds": ["word-i", "word-help", "word-complete", "word-form"],
+          "acceptable": true,
+          "feedback": "你选择了乙：请求帮忙填完表格，后面会沿用这个选择。",
+          "effects": { "form-state": "help" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-action-day-choose-task",
+      "kind": "choice",
+      "title": "选计划要处理的一项",
+      "prompt": "时间10:00直接给定，额外停靠也在卡上；本页选未来任务。",
+      "requiresWordIds": [
+        "word-i",
+        "word-add",
+        "word-time",
+        "word-plan",
+        "word-remove",
+        "word-extra",
+        "word-stop"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-action-day-choose-task-add",
+          "english": "I will add the time to the plan.",
+          "translation": "我会把时间加进计划。",
+          "wordIds": ["word-i", "word-add", "word-time", "word-plan"],
+          "acceptable": true,
+          "feedback": "你选择了计划加上给定时间，后面会沿用这个选择。",
+          "effects": { "plan-task": "add" }
+        },
+        {
+          "id": "everyday-action-day-choose-task-remove",
+          "english": "I will remove the extra stop from the plan.",
+          "translation": "我会删去计划中的额外停靠。",
+          "wordIds": ["word-i", "word-remove", "word-extra", "word-stop", "word-plan"],
+          "acceptable": true,
+          "feedback": "你选择了计划删去额外停靠，后面会沿用这个选择。",
+          "effects": { "plan-task": "remove" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-action-day-choose-contact",
+      "kind": "choice",
+      "title": "选朋友联系计划",
+      "prompt": "只做练习计划，不拨号或发送真实邮件。",
+      "requiresWordIds": ["word-i", "word-call", "word-friend", "word-send", "word-email"],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "everyday-action-day-choose-contact-call",
+          "english": "I will call my friend.",
+          "translation": "我会给朋友打电话。",
+          "wordIds": ["word-i", "word-call", "word-friend"],
+          "acceptable": true,
+          "feedback": "你选择了计划给朋友打电话，后面会沿用这个选择。",
+          "effects": { "contact-plan": "call" }
+        },
+        {
+          "id": "everyday-action-day-choose-contact-email",
+          "english": "I will send a sample email to my friend.",
+          "translation": "我会给朋友发示例邮件。",
+          "wordIds": ["word-i", "word-send", "word-email", "word-friend"],
+          "acceptable": true,
+          "feedback": "你选择了计划给朋友发示例邮件，后面会沿用这个选择。",
+          "effects": { "contact-plan": "email" }
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-action-day-order-add",
+      "kind": "order",
+      "title": "复习加时间的完整计划句",
+      "prompt": "本页为固定句型练习，不改变已选择的任务。",
+      "requiresWordIds": ["word-i", "word-add", "word-time", "word-plan"],
+      "speaker": "你",
+      "tokens": ["I", "will", "add", "the", "time", "to", "the", "plan."],
+      "options": [
+        {
+          "id": "everyday-action-day-order-add-right",
+          "english": "I will add the time to the plan.",
+          "translation": "我会把时间加进计划。",
+          "wordIds": ["word-i", "word-add", "word-time", "word-plan"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-everyday-action-day-express-final",
+      "kind": "express",
+      "title": "把表格状态、计划任务和联系合起来",
+      "prompt": "保留完成事实或帮助请求，并把另两项都说成尚待执行的计划。",
+      "requiresWordIds": [
+        "word-i",
+        "word-complete",
+        "word-form",
+        "word-add",
+        "word-time",
+        "word-plan",
+        "word-call",
+        "word-friend",
+        "word-send",
+        "word-email",
+        "word-remove",
+        "word-extra",
+        "word-stop",
+        "word-help"
+      ],
+      "speaker": "虚拟服务点工作人员",
+      "cases": [
+        {
+          "when": { "form-state": "done", "plan-task": "add", "contact-plan": "call" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-done-add-call",
+              "english": "I have completed the form. I will add the time to the plan. I will call my friend.",
+              "translation": "我已填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-add",
+                "word-time",
+                "word-plan",
+                "word-call",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "I have completed the form. I will add the time to the plan. I will call my friend.",
+                "I've completed the form. I am going to add the time to the plan. I am going to call my friend.",
+                "I have finished the form. I plan to add the time to the plan. I plan to call my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "done", "plan-task": "add", "contact-plan": "email" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-done-add-email",
+              "english": "I have completed the form. I will add the time to the plan. I will send a sample email to my friend.",
+              "translation": "我已填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-add",
+                "word-time",
+                "word-plan",
+                "word-send",
+                "word-email",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "I have completed the form. I will add the time to the plan. I will send a sample email to my friend.",
+                "I've completed the form. I am going to add the time to the plan. I am going to send a sample email to my friend.",
+                "I have finished the form. I plan to add the time to the plan. I plan to send a sample email to my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "done", "plan-task": "remove", "contact-plan": "call" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-done-remove-call",
+              "english": "I have completed the form. I will remove the extra stop from the plan. I will call my friend.",
+              "translation": "我已填完表格。我计划删去额外停靠。我还计划给朋友打电话。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-remove",
+                "word-extra",
+                "word-stop",
+                "word-plan",
+                "word-call",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "I have completed the form. I will remove the extra stop from the plan. I will call my friend.",
+                "I've completed the form. I am going to remove the extra stop from the plan. I am going to call my friend.",
+                "I have finished the form. I plan to remove the extra stop from the plan. I plan to call my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "done", "plan-task": "remove", "contact-plan": "email" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-done-remove-email",
+              "english": "I have completed the form. I will remove the extra stop from the plan. I will send a sample email to my friend.",
+              "translation": "我已填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-remove",
+                "word-extra",
+                "word-stop",
+                "word-plan",
+                "word-send",
+                "word-email",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "I have completed the form. I will remove the extra stop from the plan. I will send a sample email to my friend.",
+                "I've completed the form. I am going to remove the extra stop from the plan. I am going to send a sample email to my friend.",
+                "I have finished the form. I plan to remove the extra stop from the plan. I plan to send a sample email to my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "add", "contact-plan": "call" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-help-add-call",
+              "english": "Could you help me complete the form, please? I will add the time to the plan. I will call my friend.",
+              "translation": "我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友打电话。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-help",
+                "word-add",
+                "word-time",
+                "word-plan",
+                "word-call",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "Could you help me complete the form, please? I will add the time to the plan. I will call my friend.",
+                "Please help me complete the form. I am going to add the time to the plan. I am going to call my friend.",
+                "I'd like you to help me complete the form, please. I plan to add the time to the plan. I plan to call my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "add", "contact-plan": "email" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-help-add-email",
+              "english": "Could you help me complete the form, please? I will add the time to the plan. I will send a sample email to my friend.",
+              "translation": "我请求帮助填完表格。我计划把给定时间加进计划。我还计划给朋友发示例邮件。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-help",
+                "word-add",
+                "word-time",
+                "word-plan",
+                "word-send",
+                "word-email",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "Could you help me complete the form, please? I will add the time to the plan. I will send a sample email to my friend.",
+                "Please help me complete the form. I am going to add the time to the plan. I am going to send a sample email to my friend.",
+                "I'd like you to help me complete the form, please. I plan to add the time to the plan. I plan to send a sample email to my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "remove", "contact-plan": "call" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-help-remove-call",
+              "english": "Could you help me complete the form, please? I will remove the extra stop from the plan. I will call my friend.",
+              "translation": "我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友打电话。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-help",
+                "word-remove",
+                "word-extra",
+                "word-stop",
+                "word-plan",
+                "word-call",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "Could you help me complete the form, please? I will remove the extra stop from the plan. I will call my friend.",
+                "Please help me complete the form. I am going to remove the extra stop from the plan. I am going to call my friend.",
+                "I'd like you to help me complete the form, please. I plan to remove the extra stop from the plan. I plan to call my friend."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "remove", "contact-plan": "email" },
+          "options": [
+            {
+              "id": "everyday-action-day-final-help-remove-email",
+              "english": "Could you help me complete the form, please? I will remove the extra stop from the plan. I will send a sample email to my friend.",
+              "translation": "我请求帮助填完表格。我计划删去额外停靠。我还计划给朋友发示例邮件。",
+              "wordIds": [
+                "word-i",
+                "word-complete",
+                "word-form",
+                "word-help",
+                "word-remove",
+                "word-extra",
+                "word-stop",
+                "word-plan",
+                "word-send",
+                "word-email",
+                "word-friend"
+              ],
+              "acceptable": true,
+              "feedback": "你按三项实际选择说明表格状态、计划任务和联系计划。帮助请求没有变成完成事实。",
+              "accepted": [
+                "Could you help me complete the form, please? I will remove the extra stop from the plan. I will send a sample email to my friend.",
+                "Please help me complete the form. I am going to remove the extra stop from the plan. I am going to send a sample email to my friend.",
+                "I'd like you to help me complete the form, please. I plan to remove the extra stop from the plan. I plan to send a sample email to my friend."
+              ]
+            }
+          ]
+        }
+      ],
+      "line": "What is the state of your form, and what will you do next?",
+      "lineTranslation": "你的表格是什么状态，接下来有什么计划？",
+      "clarification": {
+        "english": "Is the form already complete on the help card?",
+        "translation": "需要帮助的角色卡上，表格已经填完了吗？",
+        "reply": "No. It is not complete. You are asking for help.",
+        "replyTranslation": "没有，尚未填完。你正在请求帮助。"
+      }
+    },
+    {
+      "id": "unit-everyday-action-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "form-state": "done", "plan-task": "add", "contact-plan": "call" },
+          "prompt": "这次你报告已填完表格，计划加上给定10:00时间，并计划给朋友打电话。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "done", "plan-task": "add", "contact-plan": "email" },
+          "prompt": "这次你报告已填完表格，计划加上给定10:00时间，并计划发示例邮件给朋友。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "done", "plan-task": "remove", "contact-plan": "call" },
+          "prompt": "这次你报告已填完表格，计划删去额外停靠，并计划给朋友打电话。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "done", "plan-task": "remove", "contact-plan": "email" },
+          "prompt": "这次你报告已填完表格，计划删去额外停靠，并计划发示例邮件给朋友。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "add", "contact-plan": "call" },
+          "prompt": "这次你请求帮助填表，尚未完成，计划加上给定10:00时间，并计划给朋友打电话。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "add", "contact-plan": "email" },
+          "prompt": "这次你请求帮助填表，尚未完成，计划加上给定10:00时间，并计划发示例邮件给朋友。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "remove", "contact-plan": "call" },
+          "prompt": "这次你请求帮助填表，尚未完成，计划删去额外停靠，并计划给朋友打电话。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "form-state": "help", "plan-task": "remove", "contact-plan": "email" },
+          "prompt": "这次你请求帮助填表，尚未完成，计划删去额外停靠，并计划发示例邮件给朋友。计划任务和联系尚未执行。想回看词句，还是换一种选择？",
+          "options": [
+            {
+              "id": "everyday-action-day-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "everyday-action-day-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构服务点选已完成或需要帮助的表格角色，选添加给定时间或删去额外停靠，再计划打电话或发示例邮件；八种组合保留事实、请求和计划的边界。",
+    "icon": "hello",
+    "minutes": 18,
+    "order": 115,
+    "theme": "communication"
+  }
+}

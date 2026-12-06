@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-vehicle-parts",
+  "type": "teaching",
+  "title": "读车辆样例图，请求检查发动机或轮胎标签",
+  "description": "识别车辆部件、燃料与车型，只请求阅读样例标签，不推定真实车况。",
+  "contextDefaults": { "part-label": null },
+  "words": [
+    {
+      "id": "word-engine",
+      "english": "engine",
+      "translation": "发动机",
+      "example": "The engine is inside the van; the wheel is outside.",
+      "exampleTranslation": "发动机在厢式车内部；车轮在外部。"
+    },
+    {
+      "id": "word-wheel",
+      "english": "wheel",
+      "translation": "车轮",
+      "example": "The engine is inside the van; the wheel is outside.",
+      "exampleTranslation": "发动机在厢式车内部；车轮在外部。"
+    },
+    {
+      "id": "word-tire",
+      "english": "tire",
+      "translation": "轮胎（英式拼写 tyre，同一词）",
+      "example": "The tire is on the wheel; the brake is behind it in this diagram. Please help me check the tire label.",
+      "exampleTranslation": "本图轮胎在车轮上，刹车在其后。 可以帮我核对轮胎标签吗？"
+    },
+    {
+      "id": "word-brake",
+      "english": "brake",
+      "translation": "刹车；制动器",
+      "example": "The tire is on the wheel; the brake is behind it in this diagram.",
+      "exampleTranslation": "本图轮胎在车轮上，刹车在其后。"
+    },
+    {
+      "id": "word-fuel",
+      "english": "fuel",
+      "translation": "燃料",
+      "example": "The fuel label on car P says petrol.",
+      "exampleTranslation": "P车燃料标签写着汽油。"
+    },
+    {
+      "id": "word-petrol",
+      "english": "petrol",
+      "translation": "汽油（英式用词）",
+      "example": "The fuel label on car P says petrol.",
+      "exampleTranslation": "P车燃料标签写着汽油。"
+    },
+    {
+      "id": "word-diesel",
+      "english": "diesel",
+      "translation": "柴油",
+      "example": "Truck D has a diesel label.",
+      "exampleTranslation": "D卡车有柴油标签。"
+    },
+    {
+      "id": "word-truck",
+      "english": "truck",
+      "translation": "卡车",
+      "example": "Truck D has a diesel label.",
+      "exampleTranslation": "D卡车有柴油标签。"
+    },
+    {
+      "id": "word-van",
+      "english": "van",
+      "translation": "厢式货车；面包车",
+      "example": "The van is next to the motorcycle in the picture.",
+      "exampleTranslation": "图上厢式车在摩托车旁。"
+    },
+    {
+      "id": "word-motorcycle",
+      "english": "motorcycle",
+      "translation": "摩托车",
+      "example": "The van is next to the motorcycle in the picture.",
+      "exampleTranslation": "图上厢式车在摩托车旁。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I would like help checking the engine label, please. Could you help me check the tire label, please?",
+      "exampleTranslation": "我想请人帮我核对发动机标签，谢谢。 可以帮我核对轮胎标签吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could you help me check the tire label, please? I would like help checking the engine label, please.",
+      "exampleTranslation": "可以帮我核对轮胎标签吗？ 可以帮我核对发动机标签吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Please help me check the engine label. Could you help me check the engine label, please?",
+      "exampleTranslation": "请帮我核对发动机标签。 可以帮我核对发动机标签吗？"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "The request is to check a sample label. Please help me check the engine label. I would like help checking the tire label, please.",
+      "exampleTranslation": "这项请求是核对样例标签。 可以帮我核对发动机标签吗？ 可以帮我核对轮胎标签吗？"
+    },
+    {
+      "id": "word-car",
+      "english": "car",
+      "translation": "汽车",
+      "example": "Car P has a printed fuel label.",
+      "exampleTranslation": "P车有一张印好的燃料标签。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-vehicle-parts-first",
+      "title": "发动机、车轮与燃料",
+      "wordIds": ["word-engine", "word-wheel", "word-tire", "word-brake", "word-fuel"]
+    },
+    {
+      "id": "group-vehicle-parts-second",
+      "title": "柴油车型与车辆资料图",
+      "wordIds": ["word-petrol", "word-diesel", "word-truck", "word-van", "word-motorcycle"]
+    },
+    {
+      "id": "group-vehicle-parts-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-i", "word-please", "word-help", "word-check", "word-car"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "part-label",
+      "title": "选要请求核对的部件标签",
+      "values": { "engine": "发动机标签", "tire": "轮胎标签" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-vehicle-parts-teach-1",
+      "kind": "teach",
+      "title": "发动机、车轮与燃料",
+      "prompt": "虚构车辆图给定：发动机在厢式车内部，车轮在外；轮胎在车轮上，刹车标签在轮胎后方。P车燃料标签写petrol，D卡车标签写diesel；另一图将厢式车与摩托车并列。这里只读标签并请求检查标签，不判断真实车况、加油或维修。tire与tyre是同一词的拼写。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-vehicle-parts-first"
+    },
+    {
+      "id": "unit-vehicle-parts-teach-2",
+      "kind": "teach",
+      "title": "柴油车型与车辆资料图",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-vehicle-parts-second"
+    },
+    {
+      "id": "unit-vehicle-parts-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-vehicle-parts-support"
+    },
+    {
+      "id": "unit-vehicle-parts-recognize-1",
+      "kind": "recognize",
+      "title": "按图读两个部件",
+      "prompt": "卡A给的是部件位置示意图，不要求根据声音判断车况。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-engine", "word-wheel", "word-van", "word-tire", "word-brake"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The engine is inside the van; the wheel is outside.",
+      "lineTranslation": "发动机在厢式车内部；车轮在外部。",
+      "options": [
+        {
+          "id": "unit-vehicle-parts-recognize-1-yes",
+          "english": "The engine is inside the van; the wheel is outside.",
+          "translation": "发动机在厢式车内部；车轮在外部。",
+          "wordIds": ["word-engine", "word-wheel", "word-van"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-vehicle-parts-recognize-1-other",
+          "english": "The tire is on the wheel; the brake is behind it in this diagram.",
+          "translation": "本图轮胎在车轮上，刹车在其后。",
+          "wordIds": ["word-wheel", "word-tire", "word-brake"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vehicle-parts-recognize-2",
+      "kind": "recognize",
+      "title": "区分轮胎与刹车标签",
+      "prompt": "卡B以图中标签位置为准，不给拆卸或维修步骤。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-wheel", "word-tire", "word-brake", "word-fuel", "word-petrol", "word-car"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The tire is on the wheel; the brake is behind it in this diagram.",
+      "lineTranslation": "本图轮胎在车轮上，刹车在其后。",
+      "options": [
+        {
+          "id": "unit-vehicle-parts-recognize-2-yes",
+          "english": "The tire is on the wheel; the brake is behind it in this diagram.",
+          "translation": "本图轮胎在车轮上，刹车在其后。",
+          "wordIds": ["word-wheel", "word-tire", "word-brake"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-vehicle-parts-recognize-2-other",
+          "english": "The fuel label on car P says petrol.",
+          "translation": "P车燃料标签写着汽油。",
+          "wordIds": ["word-fuel", "word-petrol", "word-car"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vehicle-parts-recognize-3",
+      "kind": "recognize",
+      "title": "读燃料标签",
+      "prompt": "卡C只读P标签；不把标签当作真实车辆加油许可。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-fuel", "word-petrol", "word-car", "word-diesel", "word-truck"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The fuel label on car P says petrol.",
+      "lineTranslation": "P车燃料标签写着汽油。",
+      "options": [
+        {
+          "id": "unit-vehicle-parts-recognize-3-yes",
+          "english": "The fuel label on car P says petrol.",
+          "translation": "P车燃料标签写着汽油。",
+          "wordIds": ["word-fuel", "word-petrol", "word-car"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-vehicle-parts-recognize-3-other",
+          "english": "Truck D has a diesel label.",
+          "translation": "D卡车有柴油标签。",
+          "wordIds": ["word-diesel", "word-truck"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vehicle-parts-recognize-4",
+      "kind": "recognize",
+      "title": "分清卡车与柴油标签",
+      "prompt": "卡D已给车型和标签，不从车型推断燃料。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-diesel", "word-truck", "word-van", "word-motorcycle"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "Truck D has a diesel label.",
+      "lineTranslation": "D卡车有柴油标签。",
+      "options": [
+        {
+          "id": "unit-vehicle-parts-recognize-4-yes",
+          "english": "Truck D has a diesel label.",
+          "translation": "D卡车有柴油标签。",
+          "wordIds": ["word-diesel", "word-truck"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-vehicle-parts-recognize-4-other",
+          "english": "The van is next to the motorcycle in the picture.",
+          "translation": "图上厢式车在摩托车旁。",
+          "wordIds": ["word-van", "word-motorcycle"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vehicle-parts-recognize-5",
+      "kind": "recognize",
+      "title": "分清两种车辆",
+      "prompt": "卡E直接标两种车型，没有驾驶动作。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-van", "word-motorcycle", "word-engine", "word-wheel"],
+      "speaker": "虚构资料卡讲解员 Jo",
+      "line": "The van is next to the motorcycle in the picture.",
+      "lineTranslation": "图上厢式车在摩托车旁。",
+      "options": [
+        {
+          "id": "unit-vehicle-parts-recognize-5-yes",
+          "english": "The van is next to the motorcycle in the picture.",
+          "translation": "图上厢式车在摩托车旁。",
+          "wordIds": ["word-van", "word-motorcycle"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-vehicle-parts-recognize-5-other",
+          "english": "The engine is inside the van; the wheel is outside.",
+          "translation": "发动机在厢式车内部；车轮在外部。",
+          "wordIds": ["word-engine", "word-wheel", "word-van"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vehicle-parts-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“请帮我核对发动机标签。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check"],
+      "tokens": ["Please", "help", "me", "check", "the", "engine", "label."],
+      "options": [
+        {
+          "id": "unit-vehicle-parts-order-answer",
+          "english": "Please help me check the engine label.",
+          "translation": "请帮我核对发动机标签。",
+          "wordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["Please help me check the engine label."]
+        }
+      ]
+    },
+    {
+      "id": "unit-vehicle-parts-choice",
+      "kind": "choice",
+      "title": "选要请求核对的部件标签",
+      "prompt": "发动机与轮胎两张标签都已印在样例图上。选一张，提出阅读帮助请求。",
+      "requiresWordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check", "word-tire"],
+      "options": [
+        {
+          "id": "unit-vehicle-parts-choose-engine",
+          "english": "Could you help me check the engine label, please?",
+          "translation": "可以帮我核对发动机标签吗？",
+          "wordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check"],
+          "acceptable": true,
+          "feedback": "你选择了发动机标签。接下来用这一项做完整表达。",
+          "effects": { "part-label": "engine" }
+        },
+        {
+          "id": "unit-vehicle-parts-choose-tire",
+          "english": "Could you help me check the tire label, please?",
+          "translation": "可以帮我核对轮胎标签吗？",
+          "wordIds": ["word-tire", "word-i", "word-please", "word-help", "word-check"],
+          "acceptable": true,
+          "feedback": "你选择了轮胎标签。接下来用这一项做完整表达。",
+          "effects": { "part-label": "tire" }
+        }
+      ]
+    },
+    {
+      "id": "unit-vehicle-parts-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只请求核对所选样例标签。",
+      "requiresWordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check", "word-tire"],
+      "speaker": "虚构交通资料员 Jo",
+      "line": "Which label would you like help checking?",
+      "lineTranslation": "你想请人帮你核对哪张标签？",
+      "cases": [
+        {
+          "when": { "part-label": "engine" },
+          "prompt": "只请求核对所选样例标签。",
+          "options": [
+            {
+              "id": "unit-vehicle-parts-express-engine",
+              "english": "Could you help me check the engine label, please?",
+              "translation": "可以帮我核对发动机标签吗？",
+              "wordIds": ["word-engine", "word-i", "word-please", "word-help", "word-check"],
+              "acceptable": true,
+              "feedback": "你请求核对样例发动机标签，没有车辆检查或维修完成结果。",
+              "accepted": [
+                "Could you help me check the engine label, please?",
+                "Please help me check the engine label.",
+                "I would like help checking the engine label, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire" },
+          "prompt": "只请求核对所选样例标签。",
+          "options": [
+            {
+              "id": "unit-vehicle-parts-express-tire",
+              "english": "Could you help me check the tire label, please?",
+              "translation": "可以帮我核对轮胎标签吗？",
+              "wordIds": ["word-tire", "word-i", "word-please", "word-help", "word-check"],
+              "acceptable": true,
+              "feedback": "你请求核对样例轮胎标签，没有车辆检查或维修完成结果。",
+              "accepted": [
+                "Could you help me check the tire label, please?",
+                "Please help me check the tire label.",
+                "I would like help checking the tire label, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which label would you like help checking?",
+        "replyTranslation": "你想请人帮你核对哪张标签？"
+      }
+    },
+    {
+      "id": "unit-vehicle-parts-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "part-label": "engine" },
+          "prompt": "你请求核对样例发动机标签，没有车辆检查或维修完成结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-vehicle-parts-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-vehicle-parts-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "part-label": "tire" },
+          "prompt": "你请求核对样例轮胎标签，没有车辆检查或维修完成结果。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-vehicle-parts-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-vehicle-parts-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "识别车辆部件、燃料与车型，只请求阅读样例标签，不推定真实车况。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 192,
+    "theme": "travel"
+  }
+}

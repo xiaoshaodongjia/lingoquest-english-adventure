@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-post-and-delivery",
+  "type": "teaching",
+  "title": "读邮寄费用，再请求邮寄或快递",
+  "description": "用虚构信件与包裹卡读邮票、信封、配送和邮资，按给定两元邮资或四元快递费请求服务，只确认明确模拟回复。",
+  "contextDefaults": { "method": null },
+  "words": [
+    {
+      "id": "word-post",
+      "english": "post",
+      "translation": "邮寄；邮政",
+      "example": "I can post this parcel. Postage is two yuan by post. Courier delivery costs four yuan. Please post this parcel. Could you post this parcel, please?",
+      "exampleTranslation": "我可以邮寄这个包裹。 邮寄邮资是两元；快递配送费是四元。 请邮寄这个包裹。 可以请你邮寄这个包裹吗？"
+    },
+    {
+      "id": "word-parcel",
+      "english": "parcel",
+      "translation": "包裹",
+      "example": "I can post this parcel. The parcel is a package. The letter is in the envelope. Please post this parcel. Please have the courier deliver this parcel. Could you post this parcel, please? Can you post this parcel, please? I'd like you to post this parcel, please. Could the courier deliver this parcel, please? Can the courier deliver this parcel, please? I'd like the courier to deliver this parcel, please. Would the courier deliver this parcel, please?",
+      "exampleTranslation": "我可以邮寄这个包裹。 这个包裹也叫 package；信在信封里。 可以请你邮寄这个包裹吗？ 请安排快递员递送这个包裹。 可以请你邮寄这个包裹吗？ 可以请你邮寄这个包裹吗？ 可以请你邮寄这个包裹吗？ 可以请快递员递送这个包裹吗？ 可以请快递员递送这个包裹吗？ 可以请快递员递送这个包裹吗？ 可以请快递员递送这个包裹吗？"
+    },
+    {
+      "id": "word-package",
+      "english": "package",
+      "translation": "包裹；包装",
+      "example": "The parcel is a package. The letter is in the envelope. The courier can deliver the package.",
+      "exampleTranslation": "这个包裹也叫 package；信在信封里。 快递员可以递送这个包裹。"
+    },
+    {
+      "id": "word-stamp",
+      "english": "stamp",
+      "translation": "邮票",
+      "example": "The stamp is on the envelope.",
+      "exampleTranslation": "邮票在信封上。"
+    },
+    {
+      "id": "word-envelope",
+      "english": "envelope",
+      "translation": "信封",
+      "example": "The parcel is a package. The letter is in the envelope. The stamp is on the envelope.",
+      "exampleTranslation": "这个包裹也叫 package；信在信封里。 邮票在信封上。"
+    },
+    {
+      "id": "word-letter",
+      "english": "letter",
+      "translation": "信",
+      "example": "The parcel is a package. The letter is in the envelope.",
+      "exampleTranslation": "这个包裹也叫 package；信在信封里。"
+    },
+    {
+      "id": "word-delivery",
+      "english": "delivery",
+      "translation": "递送；配送",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资是两元；快递配送费是四元。"
+    },
+    {
+      "id": "word-postage",
+      "english": "postage",
+      "translation": "邮资",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资是两元；快递配送费是四元。"
+    },
+    {
+      "id": "word-courier",
+      "english": "courier",
+      "translation": "快递员",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan. The courier can deliver the package. Please have the courier deliver this parcel. Could the courier deliver this parcel, please?",
+      "exampleTranslation": "邮寄邮资是两元；快递配送费是四元。 快递员可以递送这个包裹。 请安排快递员递送这个包裹。 可以请快递员递送这个包裹吗？"
+    },
+    {
+      "id": "word-deliver",
+      "english": "deliver",
+      "translation": "递送；配送",
+      "example": "The courier can deliver the package. Please have the courier deliver this parcel. Could the courier deliver this parcel, please?",
+      "exampleTranslation": "快递员可以递送这个包裹。 请安排快递员递送这个包裹。 可以请快递员递送这个包裹吗？"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "I can post this parcel. The courier can deliver the package. Could you post this parcel, please? Could the courier deliver this parcel, please?",
+      "exampleTranslation": "我可以邮寄这个包裹。 快递员可以递送这个包裹。 可以请你邮寄这个包裹吗？ 可以请快递员递送这个包裹吗？"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "The parcel is a package. The letter is in the envelope.",
+      "exampleTranslation": "这个包裹也叫 package；信在信封里。"
+    },
+    {
+      "id": "word-in",
+      "english": "in",
+      "translation": "在……里面；在……中",
+      "example": "The parcel is a package. The letter is in the envelope.",
+      "exampleTranslation": "这个包裹也叫 package；信在信封里。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The stamp is on the envelope.",
+      "exampleTranslation": "邮票在信封上。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资是两元；快递配送费是四元。"
+    },
+    {
+      "id": "word-cost",
+      "english": "cost",
+      "translation": "花费；价钱为",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资是两元；快递配送费是四元。"
+    },
+    {
+      "id": "word-four",
+      "english": "four",
+      "translation": "四",
+      "example": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "exampleTranslation": "邮寄邮资是两元；快递配送费是四元。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please post this parcel. Please have the courier deliver this parcel. Could you post this parcel, please? Could the courier deliver this parcel, please?",
+      "exampleTranslation": "请邮寄这个包裹。 请安排快递员递送这个包裹。 可以请你邮寄这个包裹吗？ 可以请快递员递送这个包裹吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-post-and-delivery-1",
+      "title": "邮寄包裹与信件",
+      "wordIds": ["word-post", "word-parcel", "word-package", "word-stamp", "word-envelope", "word-letter"]
+    },
+    {
+      "id": "group-post-and-delivery-2",
+      "title": "邮票信封、配送和报价",
+      "wordIds": ["word-delivery", "word-postage", "word-courier", "word-deliver", "word-can", "word-a"]
+    },
+    {
+      "id": "group-post-and-delivery-3",
+      "title": "快递员与完整寄递请求",
+      "wordIds": ["word-in", "word-on", "word-two", "word-cost", "word-four", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "method",
+      "title": "本次接受寄递的模拟方式与报价",
+      "values": {
+        "post": "邮寄；给定邮资两元，计划11月26日递送",
+        "courier": "快递；给定配送费四元，计划11月26日递送"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-post-and-delivery-teach-1",
+      "kind": "teach",
+      "title": "邮寄包裹与信件",
+      "prompt": "parcel / package 是本课同一包裹的两种说法；信件图与 DEMO-P2 包裹分开。",
+      "requiresWordIds": [],
+      "groupId": "group-post-and-delivery-1"
+    },
+    {
+      "id": "unit-post-and-delivery-teach-2",
+      "kind": "teach",
+      "title": "邮票信封、配送和报价",
+      "prompt": "邮寄邮资两元，快递配送费四元，日期均直接给定。postage 是邮资，不把它当成通用快递费用规则。",
+      "requiresWordIds": [],
+      "groupId": "group-post-and-delivery-2"
+    },
+    {
+      "id": "unit-post-and-delivery-teach-3",
+      "kind": "teach",
+      "title": "快递员与完整寄递请求",
+      "prompt": "完整请求先提供。回复只能确认明确的收件和递送计划；本课不进行真实投递或付款。",
+      "requiresWordIds": [],
+      "groupId": "group-post-and-delivery-3"
+    },
+    {
+      "id": "unit-post-and-delivery-post-parcel",
+      "kind": "recognize",
+      "title": "读可以邮寄的示例包裹",
+      "prompt": "本课虚构日期固定11月25日。包裹 DEMO-P2 明确可以邮寄；这不是通用邮政规则。",
+      "requiresWordIds": ["word-can", "word-post", "word-parcel", "word-deliver", "word-letter"],
+      "speaker": "虚构寄件角色卡",
+      "line": "I can post this parcel.",
+      "lineTranslation": "我可以邮寄这个包裹。",
+      "options": [
+        {
+          "id": "post-and-delivery-post-parcel-match",
+          "english": "I can post this parcel.",
+          "translation": "我可以邮寄这个包裹。",
+          "wordIds": ["word-can", "word-post", "word-parcel"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我可以邮寄这个包裹。"
+        },
+        {
+          "id": "post-and-delivery-post-parcel-other",
+          "english": "I can deliver this letter.",
+          "translation": "我可以递送这封信。",
+          "wordIds": ["word-can", "word-deliver", "word-letter"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我可以邮寄这个包裹。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-package-letter",
+      "kind": "recognize",
+      "title": "读包裹和信件的两张卡",
+      "prompt": "包裹卡上的 parcel / package 都指这个包裹；独立信件图给定信在信封里。",
+      "requiresWordIds": ["word-parcel", "word-a", "word-package", "word-letter", "word-in", "word-envelope"],
+      "speaker": "模拟资料卡",
+      "line": "The parcel is a package. The letter is in the envelope.",
+      "lineTranslation": "这个包裹也叫 package；信在信封里。",
+      "options": [
+        {
+          "id": "post-and-delivery-package-letter-match",
+          "english": "The parcel is a package. The letter is in the envelope.",
+          "translation": "这个包裹也叫 package；信在信封里。",
+          "wordIds": ["word-parcel", "word-a", "word-package", "word-letter", "word-in", "word-envelope"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这个包裹也叫 package；信在信封里。"
+        },
+        {
+          "id": "post-and-delivery-package-letter-other",
+          "english": "The parcel is a letter.",
+          "translation": "这个包裹是一封信。",
+          "wordIds": ["word-parcel", "word-a", "word-letter"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这个包裹也叫 package；信在信封里。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-stamp-envelope",
+      "kind": "recognize",
+      "title": "读信封上的邮票",
+      "prompt": "信件示意图把邮票贴在信封上；本页只看图，不实际投递。",
+      "requiresWordIds": ["word-stamp", "word-on", "word-envelope", "word-in", "word-package"],
+      "speaker": "模拟资料卡",
+      "line": "The stamp is on the envelope.",
+      "lineTranslation": "邮票在信封上。",
+      "options": [
+        {
+          "id": "post-and-delivery-stamp-envelope-match",
+          "english": "The stamp is on the envelope.",
+          "translation": "邮票在信封上。",
+          "wordIds": ["word-stamp", "word-on", "word-envelope"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：邮票在信封上。"
+        },
+        {
+          "id": "post-and-delivery-stamp-envelope-other",
+          "english": "The stamp is in the package.",
+          "translation": "邮票在包裹里。",
+          "wordIds": ["word-stamp", "word-in", "word-package"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“邮票在信封上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-delivery-postage",
+      "kind": "recognize",
+      "title": "读两种服务直接给定的费用",
+      "prompt": "DEMO-P2 公示卡明确邮寄邮资两元、快递配送费四元；两种都计划11月26日递送。只读报价，不计算或付款。",
+      "requiresWordIds": [
+        "word-postage",
+        "word-two",
+        "word-post",
+        "word-courier",
+        "word-delivery",
+        "word-cost",
+        "word-four"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "Postage is two yuan by post. Courier delivery costs four yuan.",
+      "lineTranslation": "邮寄邮资是两元；快递配送费是四元。",
+      "options": [
+        {
+          "id": "post-and-delivery-delivery-postage-match",
+          "english": "Postage is two yuan by post. Courier delivery costs four yuan.",
+          "translation": "邮寄邮资是两元；快递配送费是四元。",
+          "wordIds": [
+            "word-postage",
+            "word-two",
+            "word-post",
+            "word-courier",
+            "word-delivery",
+            "word-cost",
+            "word-four"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：邮寄邮资是两元；快递配送费是四元。"
+        },
+        {
+          "id": "post-and-delivery-delivery-postage-other",
+          "english": "Postage is four yuan by post. Courier delivery costs two yuan.",
+          "translation": "邮寄邮资是四元；快递配送费是两元。",
+          "wordIds": [
+            "word-postage",
+            "word-four",
+            "word-post",
+            "word-courier",
+            "word-delivery",
+            "word-cost",
+            "word-two"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“邮寄邮资是两元；快递配送费是四元。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-courier-deliver",
+      "kind": "recognize",
+      "title": "读快递员可以递送包裹",
+      "prompt": "本模拟服务卡明确快递员可递送这个样例包裹，没有说现在已送达。",
+      "requiresWordIds": [
+        "word-courier",
+        "word-can",
+        "word-deliver",
+        "word-package",
+        "word-in",
+        "word-envelope"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The courier can deliver the package.",
+      "lineTranslation": "快递员可以递送这个包裹。",
+      "options": [
+        {
+          "id": "post-and-delivery-courier-deliver-match",
+          "english": "The courier can deliver the package.",
+          "translation": "快递员可以递送这个包裹。",
+          "wordIds": ["word-courier", "word-can", "word-deliver", "word-package"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：快递员可以递送这个包裹。"
+        },
+        {
+          "id": "post-and-delivery-courier-deliver-other",
+          "english": "The package is in the envelope.",
+          "translation": "包裹在信封里。",
+          "wordIds": ["word-package", "word-in", "word-envelope"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“快递员可以递送这个包裹。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-order-stamp",
+      "kind": "order",
+      "title": "拼出信封上邮票的整句",
+      "prompt": "沿用独立信件图的关系拼句，不改变后面的包裹寄递方式。",
+      "requiresWordIds": ["word-stamp", "word-on", "word-envelope"],
+      "tokens": ["The stamp", "is", "on the envelope"],
+      "options": [
+        {
+          "id": "post-and-delivery-order-stamp-sentence",
+          "english": "The stamp is on the envelope.",
+          "translation": "邮票在信封上。",
+          "wordIds": ["word-stamp", "word-on", "word-envelope"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：邮票在信封上。"
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-choose-method",
+      "kind": "choice",
+      "title": "选择本次模拟寄递方式",
+      "prompt": "包裹 DEMO-P2 在本课两种服务均可收取。选择邮寄或快递，费用分别直接给定两元或四元；下一页只提出服务请求。",
+      "requiresWordIds": ["word-please", "word-post", "word-parcel", "word-courier", "word-deliver"],
+      "speaker": "模拟寄件台接待员",
+      "line": "Would you like post or courier delivery for DEMO-P2?",
+      "lineTranslation": "DEMO-P2 你想用邮寄还是快递？",
+      "clarification": {
+        "english": "Is delivery planned for tomorrow?",
+        "translation": "计划明天递送吗？",
+        "reply": "Yes. In this exercise, tomorrow is November 26.",
+        "replyTranslation": "是的，本练习中的明天是11月26日。"
+      },
+      "options": [
+        {
+          "id": "post-and-delivery-choose-method-post",
+          "english": "Please post this parcel.",
+          "translation": "请邮寄这个包裹。",
+          "wordIds": ["word-please", "word-post", "word-parcel"],
+          "acceptable": true,
+          "feedback": "你选择了“邮寄”，后续按这个真实选择表达。",
+          "effects": { "method": "post" }
+        },
+        {
+          "id": "post-and-delivery-choose-method-courier",
+          "english": "Please have the courier deliver this parcel.",
+          "translation": "请安排快递员递送这个包裹。",
+          "wordIds": ["word-please", "word-courier", "word-deliver", "word-parcel"],
+          "acceptable": true,
+          "feedback": "你选择了“快递”，后续按这个真实选择表达。",
+          "effects": { "method": "courier" }
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-express-delivery",
+      "kind": "express",
+      "title": "按实际方式提出寄件服务请求",
+      "prompt": "自己请求所选服务；模拟回复只确认包裹已被收取并给出计划和报价，不说已经送达。",
+      "requiresWordIds": [
+        "word-can",
+        "word-post",
+        "word-parcel",
+        "word-please",
+        "word-courier",
+        "word-deliver"
+      ],
+      "speaker": "模拟寄件台接待员",
+      "cases": [
+        {
+          "when": { "method": "post" },
+          "prompt": "你选择邮寄，给定邮资两元。请请求 DEMO-P2 的所选寄递服务。",
+          "line": "Which service would you like for the sample parcel?",
+          "lineTranslation": "你想给这个样例包裹用哪种服务？",
+          "options": [
+            {
+              "id": "post-and-delivery-express-delivery-post",
+              "english": "Could you post this parcel, please?",
+              "translation": "可以请你邮寄这个包裹吗？",
+              "wordIds": ["word-can", "word-post", "word-parcel", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“DEMO-P2 is accepted for post. The postage is two yuan. Delivery is planned for November 26.”——DEMO-P2 已被收取用于邮寄，邮资两元，计划11月26日递送。本次没有付费或送达完成回复。",
+              "accepted": [
+                "Please post this parcel.",
+                "Can you post this parcel, please?",
+                "I'd like you to post this parcel, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "method": "courier" },
+          "prompt": "你选择快递，给定配送费四元。请请求 DEMO-P2 的所选寄递服务。",
+          "line": "Which service would you like for the sample parcel?",
+          "lineTranslation": "你想给这个样例包裹用哪种服务？",
+          "options": [
+            {
+              "id": "post-and-delivery-express-delivery-courier",
+              "english": "Could the courier deliver this parcel, please?",
+              "translation": "可以请快递员递送这个包裹吗？",
+              "wordIds": ["word-can", "word-courier", "word-deliver", "word-parcel", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“DEMO-P2 is accepted for courier delivery. Delivery costs four yuan. Delivery is planned for November 26.”——DEMO-P2 已被收取用于快递，配送费四元，计划11月26日递送。本次没有付费或送达完成回复。",
+              "accepted": [
+                "Can the courier deliver this parcel, please?",
+                "I'd like the courier to deliver this parcel, please.",
+                "Would the courier deliver this parcel, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-post-and-delivery-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "method": "post" },
+          "prompt": "本课虚构日期11月25日。你实际选择邮寄，报价邮资两元并请求 DEMO-P2 寄递。接待员明确收取该包裹，给出11月26日递送计划；没有确认已付款或已送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "post-and-delivery-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "post-and-delivery-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "method": "courier" },
+          "prompt": "本课虚构日期11月25日。你实际选择快递，报价配送费四元并请求 DEMO-P2 寄递。接待员明确收取该包裹，给出11月26日递送计划；没有确认已付款或已送达。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "post-and-delivery-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "post-and-delivery-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构信件与包裹卡读邮票、信封、配送和邮资，按给定两元邮资或四元快递费请求服务，只确认明确模拟回复。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 133,
+    "theme": "shopping"
+  }
+}

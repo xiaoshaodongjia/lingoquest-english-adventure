@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-fruit-basket",
+  "type": "teaching",
+  "title": "读水果篮清单，选一份桃梨或浆果",
+  "description": "在虚构水果摊按五张清单认出十种水果，再选择桃子加梨或草莓加蓝莓，向摊主提出采购请求。水果用单数形式学名称，清单中的多个水果使用复数。",
+  "contextDefaults": { "basket": null },
+  "words": [
+    {
+      "id": "word-peach",
+      "english": "peach",
+      "translation": "桃子",
+      "example": "I need peaches and pears. I'd like some peaches and pears, please. Could I have some peaches and pears, please? Please give me some peaches and pears.",
+      "exampleTranslation": "我需要桃子和梨。 我想要一些桃子和梨，谢谢。 我想要一些桃子和梨，谢谢。 我想要一些桃子和梨，谢谢。"
+    },
+    {
+      "id": "word-pear",
+      "english": "pear",
+      "translation": "梨",
+      "example": "I need peaches and pears.",
+      "exampleTranslation": "我需要桃子和梨。"
+    },
+    {
+      "id": "word-strawberry",
+      "english": "strawberry",
+      "translation": "草莓",
+      "example": "I need strawberries and blueberries. I'd like some strawberries and blueberries, please. Could I have some strawberries and blueberries, please? Please give me some strawberries and blueberries.",
+      "exampleTranslation": "我需要草莓和蓝莓。 我想要一些草莓和蓝莓，谢谢。 我想要一些草莓和蓝莓，谢谢。 我想要一些草莓和蓝莓，谢谢。"
+    },
+    {
+      "id": "word-blueberry",
+      "english": "blueberry",
+      "translation": "蓝莓",
+      "example": "I need strawberries and blueberries.",
+      "exampleTranslation": "我需要草莓和蓝莓。"
+    },
+    {
+      "id": "word-melon",
+      "english": "melon",
+      "translation": "甜瓜",
+      "example": "I need melons and watermelons.",
+      "exampleTranslation": "我需要甜瓜和西瓜。"
+    },
+    {
+      "id": "word-watermelon",
+      "english": "watermelon",
+      "translation": "西瓜",
+      "example": "I need melons and watermelons.",
+      "exampleTranslation": "我需要甜瓜和西瓜。"
+    },
+    {
+      "id": "word-mango",
+      "english": "mango",
+      "translation": "芒果",
+      "example": "I need mangoes and pineapples.",
+      "exampleTranslation": "我需要芒果和菠萝。"
+    },
+    {
+      "id": "word-pineapple",
+      "english": "pineapple",
+      "translation": "菠萝",
+      "example": "I need mangoes and pineapples.",
+      "exampleTranslation": "我需要芒果和菠萝。"
+    },
+    {
+      "id": "word-cherry",
+      "english": "cherry",
+      "translation": "樱桃",
+      "example": "I need cherries and avocados.",
+      "exampleTranslation": "我需要樱桃和牛油果。"
+    },
+    {
+      "id": "word-avocado",
+      "english": "avocado",
+      "translation": "牛油果",
+      "example": "I need cherries and avocados.",
+      "exampleTranslation": "我需要樱桃和牛油果。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Peaches and pears, please.",
+      "exampleTranslation": "请给我桃子和梨。"
+    },
+    {
+      "id": "word-kilo",
+      "english": "kilo",
+      "translation": "千克（公斤）",
+      "example": "A kilo of peaches is on this list.",
+      "exampleTranslation": "这张清单写着一公斤桃子。"
+    },
+    {
+      "id": "word-half",
+      "english": "half",
+      "translation": "一半；半份",
+      "example": "Half a kilo of pears is on this list.",
+      "exampleTranslation": "这张清单写着半公斤梨。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-fruit-basket-first",
+      "title": "桃梨、浆果与甜瓜",
+      "wordIds": ["word-peach", "word-pear", "word-strawberry", "word-blueberry", "word-melon"]
+    },
+    {
+      "id": "group-fruit-basket-second",
+      "title": "西瓜与热带水果",
+      "wordIds": ["word-watermelon", "word-mango", "word-pineapple", "word-cherry", "word-avocado"]
+    },
+    {
+      "id": "group-fruit-basket-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-kilo", "word-half"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "basket",
+      "title": "本次请求的水果组合",
+      "values": { "peach-pear": "桃子与梨", "berry": "草莓与蓝莓" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-fruit-basket-teach-1",
+      "kind": "teach",
+      "title": "桃梨、浆果与甜瓜",
+      "prompt": "虚构水果摊有五张清单：A桃子与梨、B草莓与蓝莓、C甜瓜与西瓜、D芒果与菠萝、E樱桃与牛油果。每张清单都表示若干个水果，全部有货。本次只选A或B的一份组合，提出请求不表示已付款或已收到水果。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-fruit-basket-first"
+    },
+    {
+      "id": "unit-fruit-basket-teach-2",
+      "kind": "teach",
+      "title": "西瓜与热带水果",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-fruit-basket-second"
+    },
+    {
+      "id": "unit-fruit-basket-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-fruit-basket-support"
+    },
+    {
+      "id": "unit-fruit-basket-recognize-1",
+      "kind": "recognize",
+      "title": "认出清单A的桃梨",
+      "prompt": "清单A要若干个桃子和梨。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-peach", "word-pear", "word-strawberry", "word-blueberry"],
+      "speaker": "模拟采购者 Jo",
+      "line": "I need peaches and pears.",
+      "lineTranslation": "我需要桃子和梨。",
+      "options": [
+        {
+          "id": "unit-fruit-basket-recognize-1-yes",
+          "english": "I need peaches and pears.",
+          "translation": "我需要桃子和梨。",
+          "wordIds": ["word-peach", "word-pear"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-fruit-basket-recognize-1-other",
+          "english": "I need strawberries and blueberries.",
+          "translation": "我需要草莓和蓝莓。",
+          "wordIds": ["word-strawberry", "word-blueberry"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-fruit-basket-recognize-2",
+      "kind": "recognize",
+      "title": "认出清单B的浆果",
+      "prompt": "清单B要若干个草莓和蓝莓。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-strawberry", "word-blueberry", "word-melon", "word-watermelon"],
+      "speaker": "模拟采购者 Jo",
+      "line": "I need strawberries and blueberries.",
+      "lineTranslation": "我需要草莓和蓝莓。",
+      "options": [
+        {
+          "id": "unit-fruit-basket-recognize-2-yes",
+          "english": "I need strawberries and blueberries.",
+          "translation": "我需要草莓和蓝莓。",
+          "wordIds": ["word-strawberry", "word-blueberry"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-fruit-basket-recognize-2-other",
+          "english": "I need melons and watermelons.",
+          "translation": "我需要甜瓜和西瓜。",
+          "wordIds": ["word-melon", "word-watermelon"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-fruit-basket-recognize-3",
+      "kind": "recognize",
+      "title": "区分两种瓜",
+      "prompt": "清单C要甜瓜与西瓜，两种名称分开。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-melon", "word-watermelon", "word-mango", "word-pineapple"],
+      "speaker": "模拟采购者 Jo",
+      "line": "I need melons and watermelons.",
+      "lineTranslation": "我需要甜瓜和西瓜。",
+      "options": [
+        {
+          "id": "unit-fruit-basket-recognize-3-yes",
+          "english": "I need melons and watermelons.",
+          "translation": "我需要甜瓜和西瓜。",
+          "wordIds": ["word-melon", "word-watermelon"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-fruit-basket-recognize-3-other",
+          "english": "I need mangoes and pineapples.",
+          "translation": "我需要芒果和菠萝。",
+          "wordIds": ["word-mango", "word-pineapple"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-fruit-basket-recognize-4",
+      "kind": "recognize",
+      "title": "认出清单D的热带水果",
+      "prompt": "清单D要芒果与菠萝。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-mango", "word-pineapple", "word-cherry", "word-avocado"],
+      "speaker": "模拟采购者 Jo",
+      "line": "I need mangoes and pineapples.",
+      "lineTranslation": "我需要芒果和菠萝。",
+      "options": [
+        {
+          "id": "unit-fruit-basket-recognize-4-yes",
+          "english": "I need mangoes and pineapples.",
+          "translation": "我需要芒果和菠萝。",
+          "wordIds": ["word-mango", "word-pineapple"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-fruit-basket-recognize-4-other",
+          "english": "I need cherries and avocados.",
+          "translation": "我需要樱桃和牛油果。",
+          "wordIds": ["word-cherry", "word-avocado"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-fruit-basket-recognize-5",
+      "kind": "recognize",
+      "title": "认出清单E",
+      "prompt": "清单E要樱桃与牛油果。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-cherry", "word-avocado", "word-peach", "word-pear"],
+      "speaker": "模拟采购者 Jo",
+      "line": "I need cherries and avocados.",
+      "lineTranslation": "我需要樱桃和牛油果。",
+      "options": [
+        {
+          "id": "unit-fruit-basket-recognize-5-yes",
+          "english": "I need cherries and avocados.",
+          "translation": "我需要樱桃和牛油果。",
+          "wordIds": ["word-cherry", "word-avocado"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-fruit-basket-recognize-5-other",
+          "english": "I need peaches and pears.",
+          "translation": "我需要桃子和梨。",
+          "wordIds": ["word-peach", "word-pear"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-fruit-basket-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“我需要桃子和梨。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-peach", "word-pear"],
+      "tokens": ["I", "need", "peaches", "and", "pears."],
+      "options": [
+        {
+          "id": "unit-fruit-basket-order-answer",
+          "english": "I need peaches and pears.",
+          "translation": "我需要桃子和梨。",
+          "wordIds": ["word-peach", "word-pear"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["I need peaches and pears."]
+        }
+      ]
+    },
+    {
+      "id": "unit-fruit-basket-choice",
+      "kind": "choice",
+      "title": "本次请求的水果组合",
+      "prompt": "本次摊位两份组合都有货。选一份自己想要的组合，再向摊主提出请求。",
+      "requiresWordIds": ["word-peach", "word-pear", "word-please", "word-strawberry", "word-blueberry"],
+      "options": [
+        {
+          "id": "unit-fruit-basket-choose-peach-pear",
+          "english": "I'd like some peaches and pears, please.",
+          "translation": "我想要一些桃子和梨，谢谢。",
+          "wordIds": ["word-peach", "word-pear", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了桃子与梨。接下来用这一项做完整表达。",
+          "effects": { "basket": "peach-pear" }
+        },
+        {
+          "id": "unit-fruit-basket-choose-berry",
+          "english": "I'd like some strawberries and blueberries, please.",
+          "translation": "我想要一些草莓和蓝莓，谢谢。",
+          "wordIds": ["word-strawberry", "word-blueberry", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了草莓与蓝莓。接下来用这一项做完整表达。",
+          "effects": { "basket": "berry" }
+        }
+      ]
+    },
+    {
+      "id": "unit-fruit-basket-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "沿用刚选的组合提出请求。",
+      "requiresWordIds": ["word-peach", "word-pear", "word-please", "word-strawberry", "word-blueberry"],
+      "speaker": "模拟摊主 Mei",
+      "line": "Which fruit would you like?",
+      "lineTranslation": "你想要哪种水果？",
+      "cases": [
+        {
+          "when": { "basket": "peach-pear" },
+          "prompt": "沿用刚选的组合提出请求。",
+          "options": [
+            {
+              "id": "unit-fruit-basket-express-peach-pear",
+              "english": "I'd like some peaches and pears, please.",
+              "translation": "我想要一些桃子和梨，谢谢。",
+              "wordIds": ["word-peach", "word-pear", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求桃子与梨。",
+              "accepted": [
+                "I'd like some peaches and pears, please.",
+                "Could I have some peaches and pears, please?",
+                "Please give me some peaches and pears."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "basket": "berry" },
+          "prompt": "沿用刚选的组合提出请求。",
+          "options": [
+            {
+              "id": "unit-fruit-basket-express-berry",
+              "english": "I'd like some strawberries and blueberries, please.",
+              "translation": "我想要一些草莓和蓝莓，谢谢。",
+              "wordIds": ["word-strawberry", "word-blueberry", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求草莓与蓝莓。",
+              "accepted": [
+                "I'd like some strawberries and blueberries, please.",
+                "Could I have some strawberries and blueberries, please?",
+                "Please give me some strawberries and blueberries."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which fruit would you like?",
+        "replyTranslation": "你想要哪种水果？"
+      }
+    },
+    {
+      "id": "unit-fruit-basket-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "basket": "peach-pear" },
+          "prompt": "你请求桃子与梨， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-fruit-basket-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-fruit-basket-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "basket": "berry" },
+          "prompt": "你请求草莓与蓝莓， 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-fruit-basket-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-fruit-basket-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构水果摊按五张清单认出十种水果，再选择桃子加梨或草莓加蓝莓，向摊主提出采购请求。水果用单数形式学名称，清单中的多个水果使用复数。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 80,
+    "theme": "food"
+  }
+}

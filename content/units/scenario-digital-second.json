@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-digital-second",
+  "type": "teaching",
+  "title": "排查连接与记录故障",
+  "description": "排查连接与记录故障，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-restart",
+      "english": "restart",
+      "translation": "重新开始；重新启动",
+      "example": "Please restart the app. I will restart the app. I am going to restart the app. I plan to restart the app.",
+      "exampleTranslation": "请重新启动应用。 我会重新启动应用。 我打算重新启动应用。 我计划重新启动应用。"
+    },
+    {
+      "id": "word-troubleshoot",
+      "english": "troubleshoot",
+      "translation": "排查故障",
+      "example": "The guide explains how to troubleshoot the connection.",
+      "exampleTranslation": "指南解释了怎样排查连接故障。"
+    },
+    {
+      "id": "word-offline",
+      "english": "offline",
+      "translation": "离线的；未联网的",
+      "example": "The map is available offline.",
+      "exampleTranslation": "这张地图可以离线使用。"
+    },
+    {
+      "id": "word-popup",
+      "english": "popup",
+      "translation": "弹出窗口",
+      "example": "A popup asks for permission.",
+      "exampleTranslation": "一个弹出窗口正在请求许可。"
+    },
+    {
+      "id": "word-screenshot",
+      "english": "screenshot",
+      "translation": "屏幕截图",
+      "example": "Please send a screenshot of the error. I will take a screenshot. I am going to take a screenshot. I plan to take a screenshot.",
+      "exampleTranslation": "请发送一张错误界面的屏幕截图。 我会截屏。 我打算截屏。 我计划截屏。"
+    },
+    {
+      "id": "word-configuration",
+      "english": "configuration",
+      "translation": "配置；设置组合",
+      "example": "Save the configuration before closing the window.",
+      "exampleTranslation": "关闭窗口前保存配置。"
+    },
+    {
+      "id": "word-hotspot",
+      "english": "hotspot",
+      "translation": "无线网络热点；热点地区",
+      "example": "My phone can provide a hotspot.",
+      "exampleTranslation": "我的手机可以提供无线网络热点。"
+    },
+    {
+      "id": "word-wireless",
+      "english": "wireless",
+      "translation": "无线的",
+      "example": "This device uses a wireless connection.",
+      "exampleTranslation": "这个设备使用无线连接。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-digital-second-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-restart",
+        "word-troubleshoot",
+        "word-offline",
+        "word-popup",
+        "word-screenshot",
+        "word-configuration",
+        "word-hotspot",
+        "word-wireless"
+      ]
+    },
+    {
+      "id": "group-scenario-digital-second-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会重新启动应用。", "b": "我会截屏。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-digital-second-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-digital-second-1"
+    },
+    {
+      "id": "unit-scenario-digital-second-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-digital-second-expressions"
+    },
+    {
+      "id": "unit-scenario-digital-second-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 restart 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please restart the app.",
+      "lineTranslation": "请重新启动应用。",
+      "requiresWordIds": ["word-restart", "word-troubleshoot"],
+      "options": [
+        {
+          "id": "unit-scenario-digital-second-recognize-1-target",
+          "english": "restart",
+          "translation": "重新开始；重新启动",
+          "wordIds": ["word-restart"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-digital-second-recognize-1-other",
+          "english": "troubleshoot",
+          "translation": "排查故障",
+          "wordIds": ["word-troubleshoot"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-digital-second-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 offline 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The map is available offline.",
+      "lineTranslation": "这张地图可以离线使用。",
+      "requiresWordIds": ["word-offline", "word-popup"],
+      "options": [
+        {
+          "id": "unit-scenario-digital-second-recognize-2-target",
+          "english": "offline",
+          "translation": "离线的；未联网的",
+          "wordIds": ["word-offline"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-digital-second-recognize-2-other",
+          "english": "popup",
+          "translation": "弹出窗口",
+          "wordIds": ["word-popup"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-digital-second-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 screenshot 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Please send a screenshot of the error.",
+      "lineTranslation": "请发送一张错误界面的屏幕截图。",
+      "requiresWordIds": ["word-screenshot", "word-configuration"],
+      "options": [
+        {
+          "id": "unit-scenario-digital-second-recognize-3-target",
+          "english": "screenshot",
+          "translation": "屏幕截图",
+          "wordIds": ["word-screenshot"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-digital-second-recognize-3-other",
+          "english": "configuration",
+          "translation": "配置；设置组合",
+          "wordIds": ["word-configuration"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-digital-second-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 hotspot 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "My phone can provide a hotspot.",
+      "lineTranslation": "我的手机可以提供无线网络热点。",
+      "requiresWordIds": ["word-hotspot", "word-wireless"],
+      "options": [
+        {
+          "id": "unit-scenario-digital-second-recognize-4-target",
+          "english": "hotspot",
+          "translation": "无线网络热点；热点地区",
+          "wordIds": ["word-hotspot"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-digital-second-recognize-4-other",
+          "english": "wireless",
+          "translation": "无线的",
+          "wordIds": ["word-wireless"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-digital-second-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会重新启动应用。",
+      "requiresWordIds": ["word-restart", "word-i"],
+      "tokens": ["I", "will", "restart", "the", "app."],
+      "options": [
+        {
+          "id": "unit-scenario-digital-second-order-plan",
+          "english": "I will restart the app.",
+          "translation": "我会重新启动应用。",
+          "wordIds": ["word-restart", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will restart the app.",
+            "I am going to restart the app.",
+            "I plan to restart the app."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-digital-second-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-restart",
+        "word-screenshot",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-digital-second-choose-choice1-a",
+          "english": "I will restart the app.",
+          "translation": "我会重新启动应用。",
+          "wordIds": ["word-restart", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will restart the app.",
+            "I am going to restart the app.",
+            "I plan to restart the app."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-digital-second-choose-choice1-b",
+          "english": "I will take a screenshot.",
+          "translation": "我会截屏。",
+          "wordIds": ["word-screenshot", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will take a screenshot.",
+            "I am going to take a screenshot.",
+            "I plan to take a screenshot."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-digital-second-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-restart",
+        "word-screenshot",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-digital-second-express-choice1-a",
+              "english": "I will restart the app.",
+              "translation": "我会重新启动应用。",
+              "wordIds": ["word-restart", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will restart the app.",
+                "I am going to restart the app.",
+                "I plan to restart the app."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-digital-second-express-choice1-b",
+              "english": "I will take a screenshot.",
+              "translation": "我会截屏。",
+              "wordIds": ["word-screenshot", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will take a screenshot.",
+                "I am going to take a screenshot.",
+                "I plan to take a screenshot."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-digital-second-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-digital-second-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 297,
+    "theme": "technology",
+    "summary": "2500词进阶场景 · 手机电脑与数字沟通",
+    "minutes": 10
+  }
+}

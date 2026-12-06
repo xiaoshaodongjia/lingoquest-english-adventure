@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-road-third",
+  "type": "teaching",
+  "title": "核对驾驶部件和修理需求",
+  "description": "核对驾驶部件和修理需求，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-overtake",
+      "english": "overtake",
+      "translation": "超车；超过",
+      "example": "Do not overtake on this narrow road.",
+      "exampleTranslation": "不要在这条狭窄的路上超车。"
+    },
+    {
+      "id": "word-congestion",
+      "english": "congestion",
+      "translation": "拥堵；堵塞",
+      "example": "There is traffic congestion near the bridge.",
+      "exampleTranslation": "桥附近交通拥堵。"
+    },
+    {
+      "id": "word-dent",
+      "english": "dent",
+      "translation": "凹痕；使凹陷",
+      "example": "There is a small dent in the door.",
+      "exampleTranslation": "车门上有一个小凹痕。"
+    },
+    {
+      "id": "word-accelerator",
+      "english": "accelerator",
+      "translation": "油门；加速装置",
+      "example": "The accelerator pedal is on the right. I will check the accelerator. I am going to check the accelerator. I plan to check the accelerator.",
+      "exampleTranslation": "油门踏板在右边。 我会检查油门。 我打算检查油门。 我计划检查油门。"
+    },
+    {
+      "id": "word-odometer",
+      "english": "odometer",
+      "translation": "里程表",
+      "example": "The odometer shows the distance travelled.",
+      "exampleTranslation": "里程表显示了行驶距离。"
+    },
+    {
+      "id": "word-steer",
+      "english": "steer",
+      "translation": "驾驶；控制行进方向",
+      "example": "It is difficult to steer this car.",
+      "exampleTranslation": "这辆车很难控制行进方向。"
+    },
+    {
+      "id": "word-headlight",
+      "english": "headlight",
+      "translation": "车前灯",
+      "example": "One headlight needs replacing. I will replace the headlight. I am going to replace the headlight. I plan to replace the headlight.",
+      "exampleTranslation": "一个车前灯需要更换。 我会更换车前灯。 我打算更换车前灯。 我计划更换车前灯。"
+    },
+    {
+      "id": "word-suspension",
+      "english": "suspension",
+      "translation": "车辆悬挂系统；暂停",
+      "example": "The mechanic will inspect the suspension.",
+      "exampleTranslation": "机械师会检查悬挂系统。"
+    },
+    {
+      "id": "word-hubcap",
+      "english": "hubcap",
+      "translation": "车轮轮毂盖",
+      "example": "The car has lost a hubcap.",
+      "exampleTranslation": "这辆车丢了一个轮毂盖。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-road-third-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-overtake",
+        "word-congestion",
+        "word-dent",
+        "word-accelerator",
+        "word-odometer",
+        "word-steer",
+        "word-headlight",
+        "word-suspension"
+      ]
+    },
+    { "id": "group-scenario-road-third-2", "title": "本节词卡 2", "wordIds": ["word-hubcap"] },
+    {
+      "id": "group-scenario-road-third-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会更换车前灯。", "b": "我会检查油门。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-road-third-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-road-third-1"
+    },
+    {
+      "id": "unit-scenario-road-third-teach-2",
+      "kind": "teach",
+      "title": "本节词卡 2",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-road-third-2"
+    },
+    {
+      "id": "unit-scenario-road-third-teach-3",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-road-third-expressions"
+    },
+    {
+      "id": "unit-scenario-road-third-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 overtake 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "Do not overtake on this narrow road.",
+      "lineTranslation": "不要在这条狭窄的路上超车。",
+      "requiresWordIds": ["word-overtake", "word-congestion"],
+      "options": [
+        {
+          "id": "unit-scenario-road-third-recognize-1-target",
+          "english": "overtake",
+          "translation": "超车；超过",
+          "wordIds": ["word-overtake"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-third-recognize-1-other",
+          "english": "congestion",
+          "translation": "拥堵；堵塞",
+          "wordIds": ["word-congestion"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-third-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 dent 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is a small dent in the door.",
+      "lineTranslation": "车门上有一个小凹痕。",
+      "requiresWordIds": ["word-dent", "word-accelerator"],
+      "options": [
+        {
+          "id": "unit-scenario-road-third-recognize-2-target",
+          "english": "dent",
+          "translation": "凹痕；使凹陷",
+          "wordIds": ["word-dent"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-third-recognize-2-other",
+          "english": "accelerator",
+          "translation": "油门；加速装置",
+          "wordIds": ["word-accelerator"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-third-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 odometer 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The odometer shows the distance travelled.",
+      "lineTranslation": "里程表显示了行驶距离。",
+      "requiresWordIds": ["word-odometer", "word-steer"],
+      "options": [
+        {
+          "id": "unit-scenario-road-third-recognize-3-target",
+          "english": "odometer",
+          "translation": "里程表",
+          "wordIds": ["word-odometer"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-third-recognize-3-other",
+          "english": "steer",
+          "translation": "驾驶；控制行进方向",
+          "wordIds": ["word-steer"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-third-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 headlight 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "One headlight needs replacing.",
+      "lineTranslation": "一个车前灯需要更换。",
+      "requiresWordIds": ["word-headlight", "word-suspension"],
+      "options": [
+        {
+          "id": "unit-scenario-road-third-recognize-4-target",
+          "english": "headlight",
+          "translation": "车前灯",
+          "wordIds": ["word-headlight"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-road-third-recognize-4-other",
+          "english": "suspension",
+          "translation": "车辆悬挂系统；暂停",
+          "wordIds": ["word-suspension"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-third-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会更换车前灯。",
+      "requiresWordIds": ["word-headlight", "word-i"],
+      "tokens": ["I", "will", "replace", "the", "headlight."],
+      "options": [
+        {
+          "id": "unit-scenario-road-third-order-plan",
+          "english": "I will replace the headlight.",
+          "translation": "我会更换车前灯。",
+          "wordIds": ["word-headlight", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will replace the headlight.",
+            "I am going to replace the headlight.",
+            "I plan to replace the headlight."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-third-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-headlight",
+        "word-accelerator",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-road-third-choose-choice1-a",
+          "english": "I will replace the headlight.",
+          "translation": "我会更换车前灯。",
+          "wordIds": ["word-headlight", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will replace the headlight.",
+            "I am going to replace the headlight.",
+            "I plan to replace the headlight."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-road-third-choose-choice1-b",
+          "english": "I will check the accelerator.",
+          "translation": "我会检查油门。",
+          "wordIds": ["word-accelerator", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will check the accelerator.",
+            "I am going to check the accelerator.",
+            "I plan to check the accelerator."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-road-third-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-headlight",
+        "word-accelerator",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-road-third-express-choice1-a",
+              "english": "I will replace the headlight.",
+              "translation": "我会更换车前灯。",
+              "wordIds": ["word-headlight", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will replace the headlight.",
+                "I am going to replace the headlight.",
+                "I plan to replace the headlight."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-road-third-express-choice1-b",
+              "english": "I will check the accelerator.",
+              "translation": "我会检查油门。",
+              "wordIds": ["word-accelerator", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will check the accelerator.",
+                "I am going to check the accelerator.",
+                "I plan to check the accelerator."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-road-third-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-road-third-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 282,
+    "theme": "travel",
+    "summary": "2500词进阶场景 · 车辆与道路求助",
+    "minutes": 10
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-information-and-memory",
+  "type": "teaching",
+  "title": "看消息板和旅行记录，请求清单或故事副本",
+  "description": "认识数据、消息、故事、历史、回忆、记录、便条、清单、指示与知识，再请求一份纸质副本。",
+  "contextDefaults": { "material": null },
+  "words": [
+    {
+      "id": "word-data",
+      "english": "data",
+      "translation": "数据；资料",
+      "example": "This board shows data and news.",
+      "exampleTranslation": "这块板显示数据与消息。"
+    },
+    {
+      "id": "word-news",
+      "english": "news",
+      "translation": "新闻；消息",
+      "example": "This board shows data and news.",
+      "exampleTranslation": "这块板显示数据与消息。"
+    },
+    {
+      "id": "word-story",
+      "english": "story",
+      "translation": "故事",
+      "example": "This story is about the town's history. Could I have a copy of the story, please? I'd like a copy of the story, please.",
+      "exampleTranslation": "这个故事讲小镇的历史。 可以请你给我故事的副本吗？ 可以请你给我故事的副本吗？"
+    },
+    {
+      "id": "word-history",
+      "english": "history",
+      "translation": "历史",
+      "example": "This story is about the town's history.",
+      "exampleTranslation": "这个故事讲小镇的历史。"
+    },
+    {
+      "id": "word-memory",
+      "english": "memory",
+      "translation": "记忆；回忆",
+      "example": "This record describes a travel memory.",
+      "exampleTranslation": "这份记录描述一次旅行回忆。"
+    },
+    {
+      "id": "word-record",
+      "english": "record",
+      "translation": "记录（名词或动词）",
+      "example": "This record describes a travel memory.",
+      "exampleTranslation": "这份记录描述一次旅行回忆。"
+    },
+    {
+      "id": "word-note",
+      "english": "note",
+      "translation": "便条；笔记",
+      "example": "This note contains a short list.",
+      "exampleTranslation": "这张便条含一份简短清单。"
+    },
+    {
+      "id": "word-list",
+      "english": "list",
+      "translation": "清单；列表",
+      "example": "This note contains a short list. Could I have a copy of the list, please?",
+      "exampleTranslation": "这张便条含一份简短清单。 可以请你给我清单的副本吗？"
+    },
+    {
+      "id": "word-instruction",
+      "english": "instruction",
+      "translation": "指示；操作说明",
+      "example": "I use my knowledge to explain this instruction.",
+      "exampleTranslation": "我用已知的知识解释这条指示。"
+    },
+    {
+      "id": "word-knowledge",
+      "english": "knowledge",
+      "translation": "知识",
+      "example": "I use my knowledge to explain this instruction.",
+      "exampleTranslation": "我用已知的知识解释这条指示。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please give me a copy of the list. I'd like a copy of the list, please. Please give me a copy of the story.",
+      "exampleTranslation": "请给我清单的副本。 可以请你给我清单的副本吗？ 可以请你给我故事的副本吗？"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "The map is on this list.",
+      "exampleTranslation": "地图在这份清单上。"
+    },
+    {
+      "id": "word-ticket",
+      "english": "ticket",
+      "translation": "票；车票",
+      "example": "The ticket is on this list.",
+      "exampleTranslation": "票在这份清单上。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-information-and-memory-first",
+      "title": "消息、故事与回忆",
+      "wordIds": ["word-data", "word-news", "word-story", "word-history", "word-memory"]
+    },
+    {
+      "id": "group-information-and-memory-second",
+      "title": "记录、便条与知识",
+      "wordIds": ["word-record", "word-note", "word-list", "word-instruction", "word-knowledge"]
+    },
+    {
+      "id": "group-information-and-memory-support",
+      "title": "本次情境的复用词与完整表达",
+      "wordIds": ["word-please", "word-map", "word-ticket"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "material",
+      "title": "本次请求的纸质副本",
+      "values": { "list": "清单副本", "story": "故事副本" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-information-and-memory-teach-1",
+      "kind": "teach",
+      "title": "消息、故事与回忆",
+      "prompt": "虚构资料台消息板有访问数字与新闻；小镇历史故事、旅行回忆记录、含地图与票清单的便条和地图指示卡都已展示。data与news在本卡作集合信息，knowledge不可数。资料台可提供清单或故事的纸质副本，原件留在台上。 先读这组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-information-and-memory-first"
+    },
+    {
+      "id": "unit-information-and-memory-teach-2",
+      "kind": "teach",
+      "title": "记录、便条与知识",
+      "prompt": "继续读这张资料卡中的第二组词与例句，分清每个词所指的人、物或动作。",
+      "requiresWordIds": [],
+      "groupId": "group-information-and-memory-second"
+    },
+    {
+      "id": "unit-information-and-memory-teach-3",
+      "kind": "teach",
+      "title": "本次情境的复用词与完整表达",
+      "prompt": "先读本次会用到的词与完整请求、计划或回答，再准备自己表达。",
+      "requiresWordIds": [],
+      "groupId": "group-information-and-memory-support"
+    },
+    {
+      "id": "unit-information-and-memory-recognize-1",
+      "kind": "recognize",
+      "title": "读消息板两类信息",
+      "prompt": "A板一栏是访问数字，另一栏是本次虚构消息。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-data", "word-news", "word-story", "word-history"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This board shows data and news.",
+      "lineTranslation": "这块板显示数据与消息。",
+      "options": [
+        {
+          "id": "unit-information-and-memory-recognize-1-yes",
+          "english": "This board shows data and news.",
+          "translation": "这块板显示数据与消息。",
+          "wordIds": ["word-data", "word-news"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-information-and-memory-recognize-1-other",
+          "english": "This story is about the town's history.",
+          "translation": "这个故事讲小镇的历史。",
+          "wordIds": ["word-story", "word-history"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-information-and-memory-recognize-2",
+      "kind": "recognize",
+      "title": "区分故事与历史内容",
+      "prompt": "B故事写虚构小镇的过往，不是真实地区历史资料。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-story", "word-history", "word-memory", "word-record"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This story is about the town's history.",
+      "lineTranslation": "这个故事讲小镇的历史。",
+      "options": [
+        {
+          "id": "unit-information-and-memory-recognize-2-yes",
+          "english": "This story is about the town's history.",
+          "translation": "这个故事讲小镇的历史。",
+          "wordIds": ["word-story", "word-history"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-information-and-memory-recognize-2-other",
+          "english": "This record describes a travel memory.",
+          "translation": "这份记录描述一次旅行回忆。",
+          "wordIds": ["word-memory", "word-record"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-information-and-memory-recognize-3",
+      "kind": "recognize",
+      "title": "区分记录和其中回忆",
+      "prompt": "C纸质记录写虚构旅客一次旅行的回忆。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-memory", "word-record", "word-note", "word-list"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This record describes a travel memory.",
+      "lineTranslation": "这份记录描述一次旅行回忆。",
+      "options": [
+        {
+          "id": "unit-information-and-memory-recognize-3-yes",
+          "english": "This record describes a travel memory.",
+          "translation": "这份记录描述一次旅行回忆。",
+          "wordIds": ["word-memory", "word-record"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-information-and-memory-recognize-3-other",
+          "english": "This note contains a short list.",
+          "translation": "这张便条含一份简短清单。",
+          "wordIds": ["word-note", "word-list"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-information-and-memory-recognize-4",
+      "kind": "recognize",
+      "title": "读便条与清单",
+      "prompt": "D便条清单只列地图和票。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-note", "word-list", "word-instruction", "word-knowledge"],
+      "speaker": "模拟资料员 Jo",
+      "line": "This note contains a short list.",
+      "lineTranslation": "这张便条含一份简短清单。",
+      "options": [
+        {
+          "id": "unit-information-and-memory-recognize-4-yes",
+          "english": "This note contains a short list.",
+          "translation": "这张便条含一份简短清单。",
+          "wordIds": ["word-note", "word-list"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-information-and-memory-recognize-4-other",
+          "english": "I use my knowledge to explain this instruction.",
+          "translation": "我用已知的知识解释这条指示。",
+          "wordIds": ["word-instruction", "word-knowledge"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-information-and-memory-recognize-5",
+      "kind": "recognize",
+      "title": "读知识与具体指示",
+      "prompt": "E资料员根据给定地图说明“前往入口”这条指示。 请选择与这张资料卡相同的英文。",
+      "requiresWordIds": ["word-instruction", "word-knowledge", "word-data", "word-news"],
+      "speaker": "模拟资料员 Jo",
+      "line": "I use my knowledge to explain this instruction.",
+      "lineTranslation": "我用已知的知识解释这条指示。",
+      "options": [
+        {
+          "id": "unit-information-and-memory-recognize-5-yes",
+          "english": "I use my knowledge to explain this instruction.",
+          "translation": "我用已知的知识解释这条指示。",
+          "wordIds": ["word-instruction", "word-knowledge"],
+          "acceptable": true,
+          "feedback": "这句话与本次资料卡一致。"
+        },
+        {
+          "id": "unit-information-and-memory-recognize-5-other",
+          "english": "This board shows data and news.",
+          "translation": "这块板显示数据与消息。",
+          "wordIds": ["word-data", "word-news"],
+          "acceptable": false,
+          "feedback": "这句话属于另一张资料卡，本页先沿用当前卡。"
+        }
+      ]
+    },
+    {
+      "id": "unit-information-and-memory-order",
+      "kind": "order",
+      "title": "把已教句子拼完整",
+      "prompt": "按此前资料卡拼出“这张便条含一份简短清单。”，词块顺序要与整句意思一致。",
+      "requiresWordIds": ["word-note", "word-list"],
+      "tokens": ["This", "note", "contains", "a", "short", "list."],
+      "options": [
+        {
+          "id": "unit-information-and-memory-order-answer",
+          "english": "This note contains a short list.",
+          "translation": "这张便条含一份简短清单。",
+          "wordIds": ["word-note", "word-list"],
+          "acceptable": true,
+          "feedback": "词块组成了此前词卡已展示的完整句子。",
+          "accepted": ["This note contains a short list."]
+        }
+      ]
+    },
+    {
+      "id": "unit-information-and-memory-choice",
+      "kind": "choice",
+      "title": "本次请求的纸质副本",
+      "prompt": "清单与故事均有纸质副本。选一份请求，原件不带走。",
+      "requiresWordIds": ["word-list", "word-please", "word-story"],
+      "options": [
+        {
+          "id": "unit-information-and-memory-choose-list",
+          "english": "Could I have a copy of the list, please?",
+          "translation": "可以请你给我清单的副本吗？",
+          "wordIds": ["word-list", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了清单副本。接下来用这一项做完整表达。",
+          "effects": { "material": "list" }
+        },
+        {
+          "id": "unit-information-and-memory-choose-story",
+          "english": "Could I have a copy of the story, please?",
+          "translation": "可以请你给我故事的副本吗？",
+          "wordIds": ["word-story", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了故事副本。接下来用这一项做完整表达。",
+          "effects": { "material": "story" }
+        }
+      ]
+    },
+    {
+      "id": "unit-information-and-memory-express",
+      "kind": "express",
+      "title": "沿用选择，自己说完整句",
+      "prompt": "只提出所选副本请求，尚未交付。",
+      "requiresWordIds": ["word-list", "word-please", "word-story"],
+      "speaker": "模拟资料台接待员 Mei",
+      "line": "Which copy would you like?",
+      "lineTranslation": "你想要哪份副本？",
+      "cases": [
+        {
+          "when": { "material": "list" },
+          "prompt": "只提出所选副本请求，尚未交付。",
+          "options": [
+            {
+              "id": "unit-information-and-memory-express-list",
+              "english": "Could I have a copy of the list, please?",
+              "translation": "可以请你给我清单的副本吗？",
+              "wordIds": ["word-list", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求一份清单的纸质副本。",
+              "accepted": [
+                "Could I have a copy of the list, please?",
+                "Please give me a copy of the list.",
+                "I'd like a copy of the list, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "material": "story" },
+          "prompt": "只提出所选副本请求，尚未交付。",
+          "options": [
+            {
+              "id": "unit-information-and-memory-express-story",
+              "english": "Could I have a copy of the story, please?",
+              "translation": "可以请你给我故事的副本吗？",
+              "wordIds": ["word-story", "word-please"],
+              "acceptable": true,
+              "feedback": "你请求一份故事的纸质副本。",
+              "accepted": [
+                "Could I have a copy of the story, please?",
+                "Please give me a copy of the story.",
+                "I'd like a copy of the story, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which copy would you like?",
+        "replyTranslation": "你想要哪份副本？"
+      }
+    },
+    {
+      "id": "unit-information-and-memory-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "回顾本次角色、请求或计划，再选一种复习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "material": "list" },
+          "prompt": "你请求一份清单的纸质副本。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-information-and-memory-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-information-and-memory-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        },
+        {
+          "when": { "material": "story" },
+          "prompt": "你请求一份故事的纸质副本。 你想回看词句，还是下次换一种选择？",
+          "options": [
+            {
+              "id": "unit-information-and-memory-review-revisit",
+              "english": "想回看词句，再练习一次",
+              "translation": "回看本课词卡与双语例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看本次选择对应的词卡和完整表达。"
+            },
+            {
+              "id": "unit-information-and-memory-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下一次换一种合理选择。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下次可以换一种选择，重新练习本课沟通。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识数据、消息、故事、历史、回忆、记录、便条、清单、指示与知识，再请求一份纸质副本。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 152,
+    "theme": "communication"
+  }
+}

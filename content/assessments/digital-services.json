@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "assessment-digital-services",
+  "title": "出行变动与数字服务",
+  "questions": [
+    {
+      "id": "assessment-digital-services-q1",
+      "prompt": "The screen shows a cancellation, not a delay. The passenger needs another flight.",
+      "question": "当前航班状态是什么？",
+      "wordId": "word-cancellation",
+      "sourceUnitId": "unit-scenario-airtravel-day",
+      "groupId": "course-group-scenario-airtravel-day",
+      "options": [
+        { "id": "assessment-digital-services-q1-o1", "label": "被取消，需要另找航班" },
+        { "id": "assessment-digital-services-q1-o2", "label": "只是延误，已可正常登机" },
+        { "id": "assessment-digital-services-q1-o3", "label": "已经抵达目的地" }
+      ],
+      "correctOptionId": "assessment-digital-services-q1-o1",
+      "explanation": "cancellation 表示取消；题干明确排除了 delay。"
+    },
+    {
+      "id": "assessment-digital-services-q2",
+      "prompt": "The agent says, 'We can rebook you on tomorrow's flight.'",
+      "question": "工作人员提出什么安排？",
+      "wordId": "word-rebook",
+      "sourceUnitId": "unit-scenario-airtravel-day",
+      "groupId": "course-group-scenario-airtravel-day",
+      "options": [
+        { "id": "assessment-digital-services-q2-o2", "label": "退回所有购物商品" },
+        { "id": "assessment-digital-services-q2-o3", "label": "给房间重新配家具" },
+        { "id": "assessment-digital-services-q2-o1", "label": "重新预订明天的航班" }
+      ],
+      "correctOptionId": "assessment-digital-services-q2-o1",
+      "explanation": "rebook 指重新预订；tomorrow's flight 给出了新的日期。"
+    },
+    {
+      "id": "assessment-digital-services-q3",
+      "prompt": "The coupon expires today. The customer wants to use it at checkout.",
+      "question": "顾客想在结账时用什么？",
+      "wordId": "word-coupon",
+      "sourceUnitId": "unit-scenario-shopping-day",
+      "groupId": "course-group-scenario-shopping-day",
+      "options": [
+        { "id": "assessment-digital-services-q3-o3", "label": "保温瓶" },
+        { "id": "assessment-digital-services-q3-o1", "label": "优惠券" },
+        { "id": "assessment-digital-services-q3-o2", "label": "贷款抵押物" }
+      ],
+      "correctOptionId": "assessment-digital-services-q3-o1",
+      "explanation": "coupon 是优惠券；checkout 是结账流程。"
+    },
+    {
+      "id": "assessment-digital-services-q4",
+      "prompt": "The charger is defective. The seller agrees to replace it.",
+      "question": "商家同意怎样处理充电器？",
+      "wordId": "word-defective",
+      "sourceUnitId": "unit-scenario-shopping-day",
+      "groupId": "course-group-scenario-shopping-day",
+      "options": [
+        { "id": "assessment-digital-services-q4-o1", "label": "更换有缺陷的充电器" },
+        { "id": "assessment-digital-services-q4-o2", "label": "替顾客取消航班" },
+        { "id": "assessment-digital-services-q4-o3", "label": "确认充电器是正常的" }
+      ],
+      "correctOptionId": "assessment-digital-services-q4-o1",
+      "explanation": "defective 表示有缺陷；replace it 指更换它。"
+    },
+    {
+      "id": "assessment-digital-services-q5",
+      "prompt": "Check the beneficiary's name before you confirm the remittance.",
+      "question": "确认汇款前要核对谁的姓名？",
+      "wordId": "word-beneficiary",
+      "sourceUnitId": "unit-scenario-banking-day",
+      "groupId": "course-group-scenario-banking-day",
+      "options": [
+        { "id": "assessment-digital-services-q5-o2", "label": "修理工" },
+        { "id": "assessment-digital-services-q5-o3", "label": "电影作者" },
+        { "id": "assessment-digital-services-q5-o1", "label": "收款人" }
+      ],
+      "correctOptionId": "assessment-digital-services-q5-o1",
+      "explanation": "beneficiary 在汇款场景中是收款人；remittance 指汇款。"
+    },
+    {
+      "id": "assessment-digital-services-q6",
+      "prompt": "A suspicious message asks for your password. You contact the bank using its official number.",
+      "question": "当事人采取了哪项行动？",
+      "wordId": "word-suspicious",
+      "sourceUnitId": "unit-scenario-banking-day",
+      "groupId": "course-group-scenario-banking-day",
+      "options": [
+        { "id": "assessment-digital-services-q6-o3", "label": "根据消息直接增加借款" },
+        { "id": "assessment-digital-services-q6-o1", "label": "通过银行官方号码联系银行" },
+        { "id": "assessment-digital-services-q6-o2", "label": "把密码发给消息发送者" }
+      ],
+      "correctOptionId": "assessment-digital-services-q6-o1",
+      "explanation": "题干说 contact the bank using its official number；suspicious 表示可疑。"
+    },
+    {
+      "id": "assessment-digital-services-q7",
+      "prompt": "The meeting host asks everyone to mute the microphone while another person speaks.",
+      "question": "主持人要求怎样做？",
+      "wordId": "word-mute",
+      "sourceUnitId": "unit-scenario-digital-day",
+      "groupId": "course-group-scenario-digital-day",
+      "options": [
+        { "id": "assessment-digital-services-q7-o1", "label": "将麦克风静音" },
+        { "id": "assessment-digital-services-q7-o2", "label": "删除整个应用" },
+        { "id": "assessment-digital-services-q7-o3", "label": "提高电话铃声音量" }
+      ],
+      "correctOptionId": "assessment-digital-services-q7-o1",
+      "explanation": "mute the microphone 指将麦克风静音。"
+    },
+    {
+      "id": "assessment-digital-services-q8",
+      "prompt": "Before changing the laptop, I made a backup of the important files.",
+      "question": "当事人在换电脑前做了什么？",
+      "wordId": "word-backup",
+      "sourceUnitId": "unit-scenario-digital-day",
+      "groupId": "course-group-scenario-digital-day",
+      "options": [
+        { "id": "assessment-digital-services-q8-o2", "label": "确认文件全部丢失" },
+        { "id": "assessment-digital-services-q8-o3", "label": "永久关闭网络连接" },
+        { "id": "assessment-digital-services-q8-o1", "label": "为重要文件制作备份" }
+      ],
+      "correctOptionId": "assessment-digital-services-q8-o1",
+      "explanation": "made a backup 表示制作备份；题干没有说原文件丢失。"
+    },
+    {
+      "id": "assessment-digital-services-q9",
+      "prompt": "The ticket is valid for Friday only. Today is Thursday.",
+      "question": "这张票适用于哪一天？",
+      "wordId": "word-valid",
+      "sourceUnitId": "unit-scenario-airtravel-day",
+      "groupId": "course-group-scenario-airtravel-day",
+      "options": [
+        { "id": "assessment-digital-services-q9-o3", "label": "任何一天" },
+        { "id": "assessment-digital-services-q9-o1", "label": "星期五" },
+        { "id": "assessment-digital-services-q9-o2", "label": "今天星期四" }
+      ],
+      "correctOptionId": "assessment-digital-services-q9-o1",
+      "explanation": "valid for Friday only 明确规定只在星期五有效。"
+    },
+    {
+      "id": "assessment-digital-services-q10",
+      "prompt": "I want to unsubscribe from the weekly emails, but keep my shopping account.",
+      "question": "当事人希望停止什么？",
+      "wordId": "word-unsubscribe",
+      "sourceUnitId": "unit-scenario-shopping-day",
+      "groupId": "course-group-scenario-shopping-day",
+      "options": [
+        { "id": "assessment-digital-services-q10-o1", "label": "每周的订阅邮件" },
+        { "id": "assessment-digital-services-q10-o2", "label": "整个购物账户" },
+        { "id": "assessment-digital-services-q10-o3", "label": "所有已付款订单" }
+      ],
+      "correctOptionId": "assessment-digital-services-q10-o1",
+      "explanation": "unsubscribe from the weekly emails 指取消邮件订阅；keep my account 表示保留账户。"
+    }
+  ]
+}

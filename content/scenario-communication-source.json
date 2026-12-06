@@ -1,0 +1,2665 @@
+{
+  "schemaVersion": 1,
+  "tracks": [
+    {
+      "topicId": "renting",
+      "title": "和房东确认入住安排",
+      "context": "你准备入住一套公寓，需要核对宽带费用、报修联系人和号码位置。",
+      "turns": [
+        {
+          "id": "communication-renting-turn-1",
+          "goal": "询问宽带是否包含在租金中",
+          "prompt": {
+            "speaker": "房东",
+            "english": "Welcome to the flat. What would you like to check first?",
+            "translation": "欢迎入住公寓。你想先确认什么？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is broadband included in the rent?",
+              "translation": "租金包含宽带吗？",
+              "feedback": "这句符合本轮目标：询问宽带是否包含在租金中。",
+              "response": {
+                "english": "No. Broadband costs twenty pounds a month.",
+                "translation": "不包含。宽带每月二十英镑。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Who should I contact if the heating stops working?",
+              "translation": "暖气不工作时我应该联系谁？",
+              "feedback": "这句是在询问暖气故障的联系人；本轮需要询问宽带是否包含在租金中。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please call the caretaker if the heating stops working. We can discuss repairs later. First, broadband costs twenty pounds a month.",
+                "translation": "暖气不工作时请联系楼宇看管员。 报修可以稍后讨论。先说明一下，宽带每月二十英镑。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I can find her number beside the intercom, right?",
+              "translation": "所以我能在对讲机旁找到她的号码，对吗？",
+              "feedback": "这句是在确认看管员号码的位置；本轮需要询问宽带是否包含在租金中。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the number is beside the intercom. We can discuss repairs later. First, broadband costs twenty pounds a month.",
+                "translation": "对，号码就在对讲机旁边。 报修可以稍后讨论。先说明一下，宽带每月二十英镑。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-renting-turn-2",
+          "goal": "询问暖气故障的联系人",
+          "prompt": {
+            "speaker": "房东",
+            "english": "Broadband is twenty pounds a month. What else would you like to know?",
+            "translation": "宽带每月二十英镑。你还想了解什么？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is broadband included in the rent?",
+              "translation": "租金包含宽带吗？",
+              "feedback": "这句是在询问宽带是否包含在租金中；本轮需要询问暖气故障的联系人。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No. Broadband costs twenty pounds a month. For heating problems, call the caretaker. We can check the number next.",
+                "translation": "不包含。宽带每月二十英镑。 暖气有问题请联系楼宇看管员。接下来可以确认号码。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Who should I contact if the heating stops working?",
+              "translation": "暖气不工作时我应该联系谁？",
+              "feedback": "这句符合本轮目标：询问暖气故障的联系人。",
+              "response": {
+                "english": "Please call the caretaker if the heating stops working.",
+                "translation": "暖气不工作时请联系楼宇看管员。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I can find her number beside the intercom, right?",
+              "translation": "所以我能在对讲机旁找到她的号码，对吗？",
+              "feedback": "这句是在确认看管员号码的位置；本轮需要询问暖气故障的联系人。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the number is beside the intercom. For heating problems, call the caretaker. We can check the number next.",
+                "translation": "对，号码就在对讲机旁边。 暖气有问题请联系楼宇看管员。接下来可以确认号码。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-renting-turn-3",
+          "goal": "确认看管员号码的位置",
+          "prompt": {
+            "speaker": "房东",
+            "english": "The caretaker handles heating problems. Her number is beside the intercom.",
+            "translation": "看管员负责暖气问题。她的号码在对讲机旁边。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is broadband included in the rent?",
+              "translation": "租金包含宽带吗？",
+              "feedback": "这句是在询问宽带是否包含在租金中；本轮需要确认看管员号码的位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No. Broadband costs twenty pounds a month. We have covered the cost and repairs. The number you need is beside the intercom.",
+                "translation": "不包含。宽带每月二十英镑。 我们已经说明费用和报修。你需要的号码就在对讲机旁边。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Who should I contact if the heating stops working?",
+              "translation": "暖气不工作时我应该联系谁？",
+              "feedback": "这句是在询问暖气故障的联系人；本轮需要确认看管员号码的位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please call the caretaker if the heating stops working. We have covered the cost and repairs. The number you need is beside the intercom.",
+                "translation": "暖气不工作时请联系楼宇看管员。 我们已经说明费用和报修。你需要的号码就在对讲机旁边。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I can find her number beside the intercom, right?",
+              "translation": "所以我能在对讲机旁找到她的号码，对吗？",
+              "feedback": "这句符合本轮目标：确认看管员号码的位置。",
+              "response": {
+                "english": "Yes, the number is beside the intercom.",
+                "translation": "对，号码就在对讲机旁边。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "laundry",
+      "title": "在洗衣店确认洗被子的步骤",
+      "context": "你要单独洗一床厚被子，并确认机器、洗涤剂用量和漂洗步骤。",
+      "turns": [
+        {
+          "id": "communication-laundry-turn-1",
+          "goal": "询问厚被子应该用哪台机器",
+          "prompt": {
+            "speaker": "店员",
+            "english": "Hello. What are you washing today?",
+            "translation": "你好。今天要洗什么？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "How much detergent should I use?",
+              "translation": "应该用多少洗涤剂？",
+              "feedback": "这句是在询问洗涤剂用量；本轮需要询问厚被子应该用哪台机器。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use one capful of detergent. Before detergent and rinsing, choose the large machine for the duvet.",
+                "translation": "用一瓶盖洗涤剂。 使用洗涤剂和漂洗之前，先为被子选择大洗衣机。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which machine should I use for this duvet?",
+              "translation": "这床厚被子应该用哪台机器？",
+              "feedback": "这句符合本轮目标：询问厚被子应该用哪台机器。",
+              "response": {
+                "english": "Use the large machine and wash the duvet on its own.",
+                "translation": "用大洗衣机，并单独洗这床被子。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should choose an extra rinse after the wash?",
+              "translation": "所以洗完后我应该选择额外漂洗吗？",
+              "feedback": "这句是在确认洗完后额外漂洗；本轮需要询问厚被子应该用哪台机器。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, an extra rinse will remove the remaining detergent. Before detergent and rinsing, choose the large machine for the duvet.",
+                "translation": "对，额外漂洗可以去掉残留洗涤剂。 使用洗涤剂和漂洗之前，先为被子选择大洗衣机。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-laundry-turn-2",
+          "goal": "询问洗涤剂用量",
+          "prompt": {
+            "speaker": "店员",
+            "english": "The large machine is ready. Do you need help with the detergent?",
+            "translation": "大洗衣机准备好了。需要我说明洗涤剂怎么用吗？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which machine should I use for this duvet?",
+              "translation": "这床厚被子应该用哪台机器？",
+              "feedback": "这句是在询问厚被子应该用哪台机器；本轮需要询问洗涤剂用量。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the large machine and wash the duvet on its own. You have the right machine. For detergent, use one capful.",
+                "translation": "用大洗衣机，并单独洗这床被子。 机器选好了。洗涤剂用一瓶盖。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should choose an extra rinse after the wash?",
+              "translation": "所以洗完后我应该选择额外漂洗吗？",
+              "feedback": "这句是在确认洗完后额外漂洗；本轮需要询问洗涤剂用量。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, an extra rinse will remove the remaining detergent. You have the right machine. For detergent, use one capful.",
+                "translation": "对，额外漂洗可以去掉残留洗涤剂。 机器选好了。洗涤剂用一瓶盖。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How much detergent should I use?",
+              "translation": "应该用多少洗涤剂？",
+              "feedback": "这句符合本轮目标：询问洗涤剂用量。",
+              "response": {
+                "english": "Use one capful of detergent.",
+                "translation": "用一瓶盖洗涤剂。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-laundry-turn-3",
+          "goal": "确认洗完后额外漂洗",
+          "prompt": {
+            "speaker": "店员",
+            "english": "Use one capful. Choose an extra rinse after the wash.",
+            "translation": "用一瓶盖。洗完后选择额外漂洗。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "So I should choose an extra rinse after the wash?",
+              "translation": "所以洗完后我应该选择额外漂洗吗？",
+              "feedback": "这句符合本轮目标：确认洗完后额外漂洗。",
+              "response": {
+                "english": "Yes, an extra rinse will remove the remaining detergent.",
+                "translation": "对，额外漂洗可以去掉残留洗涤剂。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which machine should I use for this duvet?",
+              "translation": "这床厚被子应该用哪台机器？",
+              "feedback": "这句是在询问厚被子应该用哪台机器；本轮需要确认洗完后额外漂洗。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the large machine and wash the duvet on its own. The machine and detergent are sorted. Please choose an extra rinse after the wash.",
+                "translation": "用大洗衣机，并单独洗这床被子。 机器和洗涤剂已经确认。洗完后请选择额外漂洗。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How much detergent should I use?",
+              "translation": "应该用多少洗涤剂？",
+              "feedback": "这句是在询问洗涤剂用量；本轮需要确认洗完后额外漂洗。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use one capful of detergent. The machine and detergent are sorted. Please choose an extra rinse after the wash.",
+                "translation": "用一瓶盖洗涤剂。 机器和洗涤剂已经确认。洗完后请选择额外漂洗。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "home",
+      "title": "电话安排房屋维修",
+      "context": "厨房水槽下方漏水；你只能周四下午在家，想确认维修前的安排。",
+      "turns": [
+        {
+          "id": "communication-home-turn-1",
+          "goal": "说明漏水位置",
+          "prompt": {
+            "speaker": "维修人员",
+            "english": "Repair service. Where is the problem?",
+            "translation": "维修服务。问题在哪里？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I will be home on Thursday afternoon.",
+              "translation": "我周四下午会在家。",
+              "feedback": "这句是在说明周四下午可以在家；本轮需要说明漏水位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thursday afternoon works. We will arrange the visit then. We can arrange a visit, but first I need the location: under the kitchen sink.",
+                "translation": "周四下午可以。我们安排那个时间上门。 我们可以安排上门，但先需要确认位置：厨房水槽下方。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please call me before you arrive.",
+              "translation": "请在到达前给我打电话。",
+              "feedback": "这句是在确认维修人员到达前会来电；本轮需要说明漏水位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. We will call you before we arrive. We can arrange a visit, but first I need the location: under the kitchen sink.",
+                "translation": "当然。我们到达前会给你打电话。 我们可以安排上门，但先需要确认位置：厨房水槽下方。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Water is leaking under the kitchen sink.",
+              "translation": "厨房水槽下方正在漏水。",
+              "feedback": "这句符合本轮目标：说明漏水位置。",
+              "response": {
+                "english": "I understand. The leak is under the kitchen sink.",
+                "translation": "明白了。漏水在厨房水槽下方。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-home-turn-2",
+          "goal": "说明周四下午可以在家",
+          "prompt": {
+            "speaker": "维修人员",
+            "english": "We can send someone on Thursday. When will you be home?",
+            "translation": "我们可以周四派人去。你什么时候在家？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I will be home on Thursday afternoon.",
+              "translation": "我周四下午会在家。",
+              "feedback": "这句符合本轮目标：说明周四下午可以在家。",
+              "response": {
+                "english": "Thursday afternoon works. We will arrange the visit then.",
+                "translation": "周四下午可以。我们安排那个时间上门。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Water is leaking under the kitchen sink.",
+              "translation": "厨房水槽下方正在漏水。",
+              "feedback": "这句是在说明漏水位置；本轮需要说明周四下午可以在家。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. The leak is under the kitchen sink. The leak is noted. To book the visit, I need Thursday afternoon confirmed.",
+                "translation": "明白了。漏水在厨房水槽下方。 漏水情况已记下。预约上门还需要确认周四下午。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Please call me before you arrive.",
+              "translation": "请在到达前给我打电话。",
+              "feedback": "这句是在确认维修人员到达前会来电；本轮需要说明周四下午可以在家。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. We will call you before we arrive. The leak is noted. To book the visit, I need Thursday afternoon confirmed.",
+                "translation": "当然。我们到达前会给你打电话。 漏水情况已记下。预约上门还需要确认周四下午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-home-turn-3",
+          "goal": "确认维修人员到达前会来电",
+          "prompt": {
+            "speaker": "维修人员",
+            "english": "The visit is on Thursday afternoon. We will call before arriving.",
+            "translation": "上门时间是周四下午。我们到达前会打电话。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Water is leaking under the kitchen sink.",
+              "translation": "厨房水槽下方正在漏水。",
+              "feedback": "这句是在说明漏水位置；本轮需要确认维修人员到达前会来电。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. The leak is under the kitchen sink. The location and afternoon visit are confirmed. We will call before arriving.",
+                "translation": "明白了。漏水在厨房水槽下方。 位置和下午上门已确认。我们到达前会来电。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please call me before you arrive.",
+              "translation": "请在到达前给我打电话。",
+              "feedback": "这句符合本轮目标：确认维修人员到达前会来电。",
+              "response": {
+                "english": "Of course. We will call you before we arrive.",
+                "translation": "当然。我们到达前会给你打电话。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will be home on Thursday afternoon.",
+              "translation": "我周四下午会在家。",
+              "feedback": "这句是在说明周四下午可以在家；本轮需要确认维修人员到达前会来电。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thursday afternoon works. We will arrange the visit then. The location and afternoon visit are confirmed. We will call before arriving.",
+                "translation": "周四下午可以。我们安排那个时间上门。 位置和下午上门已确认。我们到达前会来电。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "road",
+      "title": "在路边说明位置并等候援助",
+      "context": "车辆无法启动，你在北路加油站旁，要确认拖车时间和安全等候处。",
+      "turns": [
+        {
+          "id": "communication-road-turn-1",
+          "goal": "说明车辆问题和当前位置",
+          "prompt": {
+            "speaker": "救援接线员",
+            "english": "Roadside assistance. What has happened, and where are you?",
+            "translation": "道路救援。发生了什么？你在哪里？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "My car will not start. I am beside the petrol station on North Road.",
+              "translation": "我的车启动不了。我在北路加油站旁边。",
+              "feedback": "这句符合本轮目标：说明车辆问题和当前位置。",
+              "response": {
+                "english": "I have your location: the petrol station on North Road.",
+                "translation": "我记下了位置：北路加油站。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How long will the tow truck take?",
+              "translation": "拖车多久能到？",
+              "feedback": "这句是在询问拖车多久能到；本轮需要说明车辆问题和当前位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It should arrive in about thirty minutes. We will discuss waiting time next. First, I have the car beside the petrol station on North Road.",
+                "translation": "预计大约三十分钟到。 接下来说明等候时间。先确认车辆在北路加油站旁。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will wait inside the petrol station.",
+              "translation": "我会在加油站里面等候。",
+              "feedback": "这句是在确认在加油站内安全等候；本轮需要说明车辆问题和当前位置。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Good. Stay inside while you wait for the truck. We will discuss waiting time next. First, I have the car beside the petrol station on North Road.",
+                "translation": "好的。等拖车时请待在里面。 接下来说明等候时间。先确认车辆在北路加油站旁。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-road-turn-2",
+          "goal": "询问拖车多久能到",
+          "prompt": {
+            "speaker": "救援接线员",
+            "english": "We will send a tow truck to North Road.",
+            "translation": "我们会派拖车去北路。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "My car will not start. I am beside the petrol station on North Road.",
+              "translation": "我的车启动不了。我在北路加油站旁边。",
+              "feedback": "这句是在说明车辆问题和当前位置；本轮需要询问拖车多久能到。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I have your location: the petrol station on North Road. Your location is recorded. The tow truck should take about thirty minutes.",
+                "translation": "我记下了位置：北路加油站。 你的位置已记下。拖车预计需要三十分钟左右。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How long will the tow truck take?",
+              "translation": "拖车多久能到？",
+              "feedback": "这句符合本轮目标：询问拖车多久能到。",
+              "response": {
+                "english": "It should arrive in about thirty minutes.",
+                "translation": "预计大约三十分钟到。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will wait inside the petrol station.",
+              "translation": "我会在加油站里面等候。",
+              "feedback": "这句是在确认在加油站内安全等候；本轮需要询问拖车多久能到。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Good. Stay inside while you wait for the truck. Your location is recorded. The tow truck should take about thirty minutes.",
+                "translation": "好的。等拖车时请待在里面。 你的位置已记下。拖车预计需要三十分钟左右。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-road-turn-3",
+          "goal": "确认在加油站内安全等候",
+          "prompt": {
+            "speaker": "救援接线员",
+            "english": "The truck should arrive in thirty minutes. Please wait inside the petrol station.",
+            "translation": "拖车预计三十分钟到。请在加油站里面等候。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "My car will not start. I am beside the petrol station on North Road.",
+              "translation": "我的车启动不了。我在北路加油站旁边。",
+              "feedback": "这句是在说明车辆问题和当前位置；本轮需要确认在加油站内安全等候。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I have your location: the petrol station on North Road. The car location and thirty-minute estimate are clear. Please wait inside the petrol station.",
+                "translation": "我记下了位置：北路加油站。 车辆位置和三十分钟的预计时间已明确。请在加油站里面等。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How long will the tow truck take?",
+              "translation": "拖车多久能到？",
+              "feedback": "这句是在询问拖车多久能到；本轮需要确认在加油站内安全等候。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It should arrive in about thirty minutes. The car location and thirty-minute estimate are clear. Please wait inside the petrol station.",
+                "translation": "预计大约三十分钟到。 车辆位置和三十分钟的预计时间已明确。请在加油站里面等。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will wait inside the petrol station.",
+              "translation": "我会在加油站里面等候。",
+              "feedback": "这句符合本轮目标：确认在加油站内安全等候。",
+              "response": {
+                "english": "Good. Stay inside while you wait for the truck.",
+                "translation": "好的。等拖车时请待在里面。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "airtravel",
+      "title": "航班取消后改签",
+      "context": "原航班已取消；你希望改乘今天下午的直飞航班，并确认行李安排。",
+      "turns": [
+        {
+          "id": "communication-airtravel-turn-1",
+          "goal": "询问今天是否还有直飞航班",
+          "prompt": {
+            "speaker": "航空公司工作人员",
+            "english": "Your flight has been cancelled. How can I help with your new booking?",
+            "translation": "你的航班取消了。我可以怎样帮你重新订票？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you rebook me on the four o’clock flight?",
+              "translation": "可以帮我改签到四点的航班吗？",
+              "feedback": "这句是在请求改签到下午四点的航班；本轮需要询问今天是否还有直飞航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Certainly. I will rebook you on the four o’clock flight. We can discuss the ticket and luggage shortly. There is a direct flight at four today.",
+                "translation": "当然。我会帮你改签到四点的航班。 我们稍后说明机票和行李。今天四点有直飞航班。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Is there another direct flight today?",
+              "translation": "今天还有其他直飞航班吗？",
+              "feedback": "这句符合本轮目标：询问今天是否还有直飞航班。",
+              "response": {
+                "english": "Yes, there is a direct flight at four this afternoon.",
+                "translation": "有，今天下午四点有一班直飞航班。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Will my checked luggage go on the new flight?",
+              "translation": "我的托运行李会放到新航班上吗？",
+              "feedback": "这句是在确认托运行李会转到新航班；本轮需要询问今天是否还有直飞航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will transfer it to your new flight. We can discuss the ticket and luggage shortly. There is a direct flight at four today.",
+                "translation": "会，我们会把行李转到新航班。 我们稍后说明机票和行李。今天四点有直飞航班。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-airtravel-turn-2",
+          "goal": "请求改签到下午四点的航班",
+          "prompt": {
+            "speaker": "航空公司工作人员",
+            "english": "There is a direct flight at four. Would you like that one?",
+            "translation": "四点有直飞航班。你想坐那班吗？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is there another direct flight today?",
+              "translation": "今天还有其他直飞航班吗？",
+              "feedback": "这句是在询问今天是否还有直飞航班；本轮需要请求改签到下午四点的航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, there is a direct flight at four this afternoon. The flight time is four o’clock. Please confirm that flight so I can rebook you.",
+                "translation": "有，今天下午四点有一班直飞航班。 航班时间是四点。请确认那班航班，我才能帮你改签。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will my checked luggage go on the new flight?",
+              "translation": "我的托运行李会放到新航班上吗？",
+              "feedback": "这句是在确认托运行李会转到新航班；本轮需要请求改签到下午四点的航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will transfer it to your new flight. The flight time is four o’clock. Please confirm that flight so I can rebook you.",
+                "translation": "会，我们会把行李转到新航班。 航班时间是四点。请确认那班航班，我才能帮你改签。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you rebook me on the four o’clock flight?",
+              "translation": "可以帮我改签到四点的航班吗？",
+              "feedback": "这句符合本轮目标：请求改签到下午四点的航班。",
+              "response": {
+                "english": "Certainly. I will rebook you on the four o’clock flight.",
+                "translation": "当然。我会帮你改签到四点的航班。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-airtravel-turn-3",
+          "goal": "确认托运行李会转到新航班",
+          "prompt": {
+            "speaker": "航空公司工作人员",
+            "english": "You are booked on the four o’clock flight. We will transfer your checked luggage.",
+            "translation": "你已改签到四点的航班。我们会转运你的托运行李。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Will my checked luggage go on the new flight?",
+              "translation": "我的托运行李会放到新航班上吗？",
+              "feedback": "这句符合本轮目标：确认托运行李会转到新航班。",
+              "response": {
+                "english": "Yes, we will transfer it to your new flight.",
+                "translation": "会，我们会把行李转到新航班。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Is there another direct flight today?",
+              "translation": "今天还有其他直飞航班吗？",
+              "feedback": "这句是在询问今天是否还有直飞航班；本轮需要确认托运行李会转到新航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, there is a direct flight at four this afternoon. The new booking is confirmed. Your checked luggage will be transferred to it.",
+                "translation": "有，今天下午四点有一班直飞航班。 新的订票已确认。托运行李会转到那班航班。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you rebook me on the four o’clock flight?",
+              "translation": "可以帮我改签到四点的航班吗？",
+              "feedback": "这句是在请求改签到下午四点的航班；本轮需要确认托运行李会转到新航班。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Certainly. I will rebook you on the four o’clock flight. The new booking is confirmed. Your checked luggage will be transferred to it.",
+                "translation": "当然。我会帮你改签到四点的航班。 新的订票已确认。托运行李会转到那班航班。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "shopping",
+      "title": "申请换回正确尺码",
+      "context": "网上买的夹克收到的是小号，原订单是中号；你要换货并确认退货凭证。",
+      "turns": [
+        {
+          "id": "communication-shopping-turn-1",
+          "goal": "说明收到尺码与订单不符",
+          "prompt": {
+            "speaker": "客服",
+            "english": "Customer support. What is wrong with your order?",
+            "translation": "客服中心。你的订单有什么问题？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you send me a medium replacement?",
+              "translation": "可以给我换寄一件中号吗？",
+              "feedback": "这句是在请求换成中号；本轮需要说明收到尺码与订单不符。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can send a medium jacket once the return is accepted. We can arrange a replacement. First, I see the size mismatch: small instead of medium.",
+                "translation": "可以，退货受理后我们可以寄中号夹克。 我们可以安排更换。先确认尺码不符：小号而不是中号。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Where can I get the return label?",
+              "translation": "我在哪里能拿到退货标签？",
+              "feedback": "这句是在询问如何获得退货标签；本轮需要说明收到尺码与订单不符。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "We will email you a prepaid return label. We can arrange a replacement. First, I see the size mismatch: small instead of medium.",
+                "translation": "我们会通过邮件发给你一张预付退货标签。 我们可以安排更换。先确认尺码不符：小号而不是中号。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I ordered a medium jacket, but received a small one.",
+              "translation": "我订了中号夹克，却收到了小号。",
+              "feedback": "这句符合本轮目标：说明收到尺码与订单不符。",
+              "response": {
+                "english": "I am sorry. You received a small jacket instead of a medium.",
+                "translation": "很抱歉。你收到的是小号，而不是中号夹克。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-shopping-turn-2",
+          "goal": "请求换成中号",
+          "prompt": {
+            "speaker": "客服",
+            "english": "We can offer a refund or a replacement. Which would you prefer?",
+            "translation": "可以退款或更换。你希望哪一种？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you send me a medium replacement?",
+              "translation": "可以给我换寄一件中号吗？",
+              "feedback": "这句符合本轮目标：请求换成中号。",
+              "response": {
+                "english": "Yes, we can send a medium jacket once the return is accepted.",
+                "translation": "可以，退货受理后我们可以寄中号夹克。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I ordered a medium jacket, but received a small one.",
+              "translation": "我订了中号夹克，却收到了小号。",
+              "feedback": "这句是在说明收到尺码与订单不符；本轮需要请求换成中号。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I am sorry. You received a small jacket instead of a medium. The wrong size is recorded. If you want a replacement, please confirm the medium size.",
+                "translation": "很抱歉。你收到的是小号，而不是中号夹克。 尺码错误已记下。如果要更换，请确认中号。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Where can I get the return label?",
+              "translation": "我在哪里能拿到退货标签？",
+              "feedback": "这句是在询问如何获得退货标签；本轮需要请求换成中号。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "We will email you a prepaid return label. The wrong size is recorded. If you want a replacement, please confirm the medium size.",
+                "translation": "我们会通过邮件发给你一张预付退货标签。 尺码错误已记下。如果要更换，请确认中号。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-shopping-turn-3",
+          "goal": "询问如何获得退货标签",
+          "prompt": {
+            "speaker": "客服",
+            "english": "We will replace it with a medium. Please return the small jacket first.",
+            "translation": "我们会换成中号。请先退回小号夹克。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I ordered a medium jacket, but received a small one.",
+              "translation": "我订了中号夹克，却收到了小号。",
+              "feedback": "这句是在说明收到尺码与订单不符；本轮需要询问如何获得退货标签。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I am sorry. You received a small jacket instead of a medium. The medium replacement is arranged. The return label will arrive by email.",
+                "translation": "很抱歉。你收到的是小号，而不是中号夹克。 中号更换已安排。退货标签会通过邮件发送。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Where can I get the return label?",
+              "translation": "我在哪里能拿到退货标签？",
+              "feedback": "这句符合本轮目标：询问如何获得退货标签。",
+              "response": {
+                "english": "We will email you a prepaid return label.",
+                "translation": "我们会通过邮件发给你一张预付退货标签。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you send me a medium replacement?",
+              "translation": "可以给我换寄一件中号吗？",
+              "feedback": "这句是在请求换成中号；本轮需要询问如何获得退货标签。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can send a medium jacket once the return is accepted. The medium replacement is arranged. The return label will arrive by email.",
+                "translation": "可以，退货受理后我们可以寄中号夹克。 中号更换已安排。退货标签会通过邮件发送。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "banking",
+      "title": "向银行报告陌生交易",
+      "context": "你发现一笔不认识的卡交易，需要冻结卡并确认争议申报流程。",
+      "turns": [
+        {
+          "id": "communication-banking-turn-1",
+          "goal": "说明有一笔不认识的交易",
+          "prompt": {
+            "speaker": "银行工作人员",
+            "english": "How can I help with your account today?",
+            "translation": "今天需要我怎样帮助处理你的账户？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "There is a card transaction I do not recognise.",
+              "translation": "有一笔卡交易我不认识。",
+              "feedback": "这句符合本轮目标：说明有一笔不认识的交易。",
+              "response": {
+                "english": "I understand. We will look into the unrecognised transaction.",
+                "translation": "明白。我们会核查这笔不认识的交易。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please freeze my card now.",
+              "translation": "请现在冻结我的卡。",
+              "feedback": "这句是在请求立即冻结银行卡；本轮需要说明有一笔不认识的交易。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Your card is now frozen, so new payments will be blocked. We can explain the next steps, but first we need to identify the unrecognised transaction.",
+                "translation": "你的卡已冻结，新的付款将被阻止。 我们可以说明后续步骤，但先要确认那笔不认识的交易。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How do I submit a dispute for that transaction?",
+              "translation": "那笔交易的争议应该怎样提交？",
+              "feedback": "这句是在询问如何提交交易争议；本轮需要说明有一笔不认识的交易。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Complete the dispute form in your banking app. We can explain the next steps, but first we need to identify the unrecognised transaction.",
+                "translation": "请在银行应用里填写争议申报表。 我们可以说明后续步骤，但先要确认那笔不认识的交易。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-banking-turn-2",
+          "goal": "请求立即冻结银行卡",
+          "prompt": {
+            "speaker": "银行工作人员",
+            "english": "We are investigating the transaction. Would you like us to freeze the card?",
+            "translation": "我们正在核查交易。需要我们冻结卡吗？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "There is a card transaction I do not recognise.",
+              "translation": "有一笔卡交易我不认识。",
+              "feedback": "这句是在说明有一笔不认识的交易；本轮需要请求立即冻结银行卡。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. We will look into the unrecognised transaction. The transaction is being checked. Please confirm freezing the card to stop new payments.",
+                "translation": "明白。我们会核查这笔不认识的交易。 交易正在核查。请确认冻结卡以阻止新付款。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please freeze my card now.",
+              "translation": "请现在冻结我的卡。",
+              "feedback": "这句符合本轮目标：请求立即冻结银行卡。",
+              "response": {
+                "english": "Your card is now frozen, so new payments will be blocked.",
+                "translation": "你的卡已冻结，新的付款将被阻止。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How do I submit a dispute for that transaction?",
+              "translation": "那笔交易的争议应该怎样提交？",
+              "feedback": "这句是在询问如何提交交易争议；本轮需要请求立即冻结银行卡。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Complete the dispute form in your banking app. The transaction is being checked. Please confirm freezing the card to stop new payments.",
+                "translation": "请在银行应用里填写争议申报表。 交易正在核查。请确认冻结卡以阻止新付款。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-banking-turn-3",
+          "goal": "询问如何提交交易争议",
+          "prompt": {
+            "speaker": "银行工作人员",
+            "english": "The card is frozen. You can also dispute the transaction.",
+            "translation": "卡已冻结。你还可以对交易提出争议。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "There is a card transaction I do not recognise.",
+              "translation": "有一笔卡交易我不认识。",
+              "feedback": "这句是在说明有一笔不认识的交易；本轮需要询问如何提交交易争议。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I understand. We will look into the unrecognised transaction. The card is already frozen. For the dispute, complete the form in your banking app.",
+                "translation": "明白。我们会核查这笔不认识的交易。 卡已经冻结。要提交争议，请在银行应用里填表。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Please freeze my card now.",
+              "translation": "请现在冻结我的卡。",
+              "feedback": "这句是在请求立即冻结银行卡；本轮需要询问如何提交交易争议。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Your card is now frozen, so new payments will be blocked. The card is already frozen. For the dispute, complete the form in your banking app.",
+                "translation": "你的卡已冻结，新的付款将被阻止。 卡已经冻结。要提交争议，请在银行应用里填表。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "How do I submit a dispute for that transaction?",
+              "translation": "那笔交易的争议应该怎样提交？",
+              "feedback": "这句符合本轮目标：询问如何提交交易争议。",
+              "response": {
+                "english": "Complete the dispute form in your banking app.",
+                "translation": "请在银行应用里填写争议申报表。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "digital",
+      "title": "请同事帮助打开文件",
+      "context": "共享文件无法打开；你要说明问题、确认权限并申请可读的副本。",
+      "turns": [
+        {
+          "id": "communication-digital-turn-1",
+          "goal": "说明共享文件无法打开",
+          "prompt": {
+            "speaker": "同事",
+            "english": "Did you receive the file I shared?",
+            "translation": "收到我共享的文件了吗？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you check my access permission?",
+              "translation": "可以检查一下我的访问权限吗？",
+              "feedback": "这句是在请求检查自己的访问权限；本轮需要说明共享文件无法打开。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. I will give your account permission to view it. We can discuss a copy later. First, let us check the file that will not open.",
+                "translation": "当然。我会给你的账户开通查看权限。 稍后可以说明副本。我们先检查打不开的文件。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Yes, but I cannot open the shared file.",
+              "translation": "收到了，但我打不开这个共享文件。",
+              "feedback": "这句符合本轮目标：说明共享文件无法打开。",
+              "response": {
+                "english": "Thanks for telling me. I will check why it will not open.",
+                "translation": "谢谢你告诉我。我会查看为什么打不开。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you send me a PDF copy as well?",
+              "translation": "也可以发给我一份PDF副本吗？",
+              "feedback": "这句是在请求发送PDF副本；本轮需要说明共享文件无法打开。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, I will email you the PDF copy. We can discuss a copy later. First, let us check the file that will not open.",
+                "translation": "可以，我会通过邮件给你发PDF副本。 稍后可以说明副本。我们先检查打不开的文件。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-digital-turn-2",
+          "goal": "请求检查自己的访问权限",
+          "prompt": {
+            "speaker": "同事",
+            "english": "The file works for me. Your access may be restricted.",
+            "translation": "我这里文件可以用。你的访问可能受限制了。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Yes, but I cannot open the shared file.",
+              "translation": "收到了，但我打不开这个共享文件。",
+              "feedback": "这句是在说明共享文件无法打开；本轮需要请求检查自己的访问权限。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thanks for telling me. I will check why it will not open. The file problem is noted. Let me check permission for your account first.",
+                "translation": "谢谢你告诉我。我会查看为什么打不开。 文件问题已记下。我先检查你的账户权限。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Could you send me a PDF copy as well?",
+              "translation": "也可以发给我一份PDF副本吗？",
+              "feedback": "这句是在请求发送PDF副本；本轮需要请求检查自己的访问权限。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, I will email you the PDF copy. The file problem is noted. Let me check permission for your account first.",
+                "translation": "可以，我会通过邮件给你发PDF副本。 文件问题已记下。我先检查你的账户权限。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you check my access permission?",
+              "translation": "可以检查一下我的访问权限吗？",
+              "feedback": "这句符合本轮目标：请求检查自己的访问权限。",
+              "response": {
+                "english": "Of course. I will give your account permission to view it.",
+                "translation": "当然。我会给你的账户开通查看权限。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-digital-turn-3",
+          "goal": "请求发送PDF副本",
+          "prompt": {
+            "speaker": "同事",
+            "english": "Your account now has access. If it still fails, I can send a copy.",
+            "translation": "你的账户现在有权限了。如果仍然打不开，我可以发副本。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you send me a PDF copy as well?",
+              "translation": "也可以发给我一份PDF副本吗？",
+              "feedback": "这句符合本轮目标：请求发送PDF副本。",
+              "response": {
+                "english": "Yes, I will email you the PDF copy.",
+                "translation": "可以，我会通过邮件给你发PDF副本。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Yes, but I cannot open the shared file.",
+              "translation": "收到了，但我打不开这个共享文件。",
+              "feedback": "这句是在说明共享文件无法打开；本轮需要请求发送PDF副本。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thanks for telling me. I will check why it will not open. Access is now enabled. I can also email a PDF copy if that helps.",
+                "translation": "谢谢你告诉我。我会查看为什么打不开。 访问已开通。如果有帮助，我也可以通过邮件发PDF副本。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could you check my access permission?",
+              "translation": "可以检查一下我的访问权限吗？",
+              "feedback": "这句是在请求检查自己的访问权限；本轮需要请求发送PDF副本。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. I will give your account permission to view it. Access is now enabled. I can also email a PDF copy if that helps.",
+                "translation": "当然。我会给你的账户开通查看权限。 访问已开通。如果有帮助，我也可以通过邮件发PDF副本。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "clinic",
+      "title": "就诊时描述咳嗽情况",
+      "context": "你咳嗽三天，夜间加重且没有发热，需要向医生说明并确认复诊条件。",
+      "turns": [
+        {
+          "id": "communication-clinic-turn-1",
+          "goal": "说明症状和持续时间",
+          "prompt": {
+            "speaker": "医生",
+            "english": "What brings you in today?",
+            "translation": "今天为什么来就诊？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "It is worse at night, but I have not had a fever.",
+              "translation": "夜间更严重，但我没有发热。",
+              "feedback": "这句是在说明夜间更严重且没有发热；本轮需要说明症状和持续时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I see: worse at night, with no fever. We will discuss follow-up later. First, please describe the cough and how long it has lasted.",
+                "translation": "明白：夜间更严重，没有发热。 稍后说明复诊。请先描述咳嗽和持续时间。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should contact the clinic if I get worse?",
+              "translation": "所以如果症状加重，我应该联系诊所吗？",
+              "feedback": "这句是在确认症状加重时联系诊所；本轮需要说明症状和持续时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, contact the clinic if your symptoms get worse. We will discuss follow-up later. First, please describe the cough and how long it has lasted.",
+                "translation": "对，症状加重时请联系诊所。 稍后说明复诊。请先描述咳嗽和持续时间。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I have had a cough for three days.",
+              "translation": "我已经咳嗽三天了。",
+              "feedback": "这句符合本轮目标：说明症状和持续时间。",
+              "response": {
+                "english": "Thank you. A cough for three days; I will ask a few more questions.",
+                "translation": "谢谢。咳嗽三天；我会再问几个问题。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-clinic-turn-2",
+          "goal": "说明夜间更严重且没有发热",
+          "prompt": {
+            "speaker": "医生",
+            "english": "Is the cough worse at any time, and have you had a fever?",
+            "translation": "什么时候咳嗽更严重？有没有发热？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "It is worse at night, but I have not had a fever.",
+              "translation": "夜间更严重，但我没有发热。",
+              "feedback": "这句符合本轮目标：说明夜间更严重且没有发热。",
+              "response": {
+                "english": "I see: worse at night, with no fever.",
+                "translation": "明白：夜间更严重，没有发热。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I have had a cough for three days.",
+              "translation": "我已经咳嗽三天了。",
+              "feedback": "这句是在说明症状和持续时间；本轮需要说明夜间更严重且没有发热。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thank you. A cough for three days; I will ask a few more questions. I have noted the three-day cough. Now I need to know about night-time symptoms and fever.",
+                "translation": "谢谢。咳嗽三天；我会再问几个问题。 我记下了咳嗽三天。现在需要了解夜间症状和发热情况。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should contact the clinic if I get worse?",
+              "translation": "所以如果症状加重，我应该联系诊所吗？",
+              "feedback": "这句是在确认症状加重时联系诊所；本轮需要说明夜间更严重且没有发热。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, contact the clinic if your symptoms get worse. I have noted the three-day cough. Now I need to know about night-time symptoms and fever.",
+                "translation": "对，症状加重时请联系诊所。 我记下了咳嗽三天。现在需要了解夜间症状和发热情况。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-clinic-turn-3",
+          "goal": "确认症状加重时联系诊所",
+          "prompt": {
+            "speaker": "医生",
+            "english": "Please contact the clinic if your symptoms get worse.",
+            "translation": "如果症状加重，请联系诊所。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I have had a cough for three days.",
+              "translation": "我已经咳嗽三天了。",
+              "feedback": "这句是在说明症状和持续时间；本轮需要确认症状加重时联系诊所。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Thank you. A cough for three days; I will ask a few more questions. Your symptoms are recorded. The next step is to contact the clinic if they get worse.",
+                "translation": "谢谢。咳嗽三天；我会再问几个问题。 症状已记下。接下来如果加重，请联系诊所。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should contact the clinic if I get worse?",
+              "translation": "所以如果症状加重，我应该联系诊所吗？",
+              "feedback": "这句符合本轮目标：确认症状加重时联系诊所。",
+              "response": {
+                "english": "Yes, contact the clinic if your symptoms get worse.",
+                "translation": "对，症状加重时请联系诊所。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "It is worse at night, but I have not had a fever.",
+              "translation": "夜间更严重，但我没有发热。",
+              "feedback": "这句是在说明夜间更严重且没有发热；本轮需要确认症状加重时联系诊所。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "I see: worse at night, with no fever. Your symptoms are recorded. The next step is to contact the clinic if they get worse.",
+                "translation": "明白：夜间更严重，没有发热。 症状已记下。接下来如果加重，请联系诊所。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "wellbeing",
+      "title": "查看饮料的营养标签",
+      "context": "你想选择添加糖较少的饮料，需要确认标注单位并比较两瓶产品。",
+      "turns": [
+        {
+          "id": "communication-wellbeing-turn-1",
+          "goal": "询问标签的含糖量单位",
+          "prompt": {
+            "speaker": "店员",
+            "english": "Would you like help reading the nutrition label?",
+            "translation": "需要我帮助看营养标签吗？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is the sugar amount listed per serving or per bottle?",
+              "translation": "含糖量是按每份还是每瓶标注的？",
+              "feedback": "这句符合本轮目标：询问标签的含糖量单位。",
+              "response": {
+                "english": "This label lists the sugar amount per serving.",
+                "translation": "这个标签按每份标注含糖量。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How many servings are there in this bottle?",
+              "translation": "这瓶里有多少份？",
+              "feedback": "这句是在询问整瓶包含多少份；本轮需要询问标签的含糖量单位。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There are two servings in the bottle. We can compare the drinks next. First, this label gives sugar per serving.",
+                "translation": "这瓶有两份。 接下来可以比较饮料。先说明，这个标签标注每份的糖。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Does the other drink have less added sugar?",
+              "translation": "另一款饮料的添加糖更少吗？",
+              "feedback": "这句是在比较两瓶饮料的添加糖；本轮需要询问标签的含糖量单位。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes. The other drink has no added sugar. We can compare the drinks next. First, this label gives sugar per serving.",
+                "translation": "对。另一款饮料没有添加糖。 接下来可以比较饮料。先说明，这个标签标注每份的糖。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-wellbeing-turn-2",
+          "goal": "询问整瓶包含多少份",
+          "prompt": {
+            "speaker": "店员",
+            "english": "The sugar figure is per serving, not per bottle.",
+            "translation": "糖的数值按每份，而不是每瓶。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is the sugar amount listed per serving or per bottle?",
+              "translation": "含糖量是按每份还是每瓶标注的？",
+              "feedback": "这句是在询问标签的含糖量单位；本轮需要询问整瓶包含多少份。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "This label lists the sugar amount per serving. The per-serving figure is clear. To work out the whole bottle, note that it contains two servings.",
+                "translation": "这个标签按每份标注含糖量。 每份的数值已明确。要算整瓶，需要注意它有两份。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How many servings are there in this bottle?",
+              "translation": "这瓶里有多少份？",
+              "feedback": "这句符合本轮目标：询问整瓶包含多少份。",
+              "response": {
+                "english": "There are two servings in the bottle.",
+                "translation": "这瓶有两份。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Does the other drink have less added sugar?",
+              "translation": "另一款饮料的添加糖更少吗？",
+              "feedback": "这句是在比较两瓶饮料的添加糖；本轮需要询问整瓶包含多少份。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes. The other drink has no added sugar. The per-serving figure is clear. To work out the whole bottle, note that it contains two servings.",
+                "translation": "对。另一款饮料没有添加糖。 每份的数值已明确。要算整瓶，需要注意它有两份。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-wellbeing-turn-3",
+          "goal": "比较两瓶饮料的添加糖",
+          "prompt": {
+            "speaker": "店员",
+            "english": "This bottle has two servings. The other drink has no added sugar.",
+            "translation": "这瓶有两份。另一款饮料没有添加糖。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is the sugar amount listed per serving or per bottle?",
+              "translation": "含糖量是按每份还是每瓶标注的？",
+              "feedback": "这句是在询问标签的含糖量单位；本轮需要比较两瓶饮料的添加糖。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "This label lists the sugar amount per serving. We have checked servings. For added sugar, the other drink has none.",
+                "translation": "这个标签按每份标注含糖量。 我们已确认份数。说到添加糖，另一款没有添加糖。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How many servings are there in this bottle?",
+              "translation": "这瓶里有多少份？",
+              "feedback": "这句是在询问整瓶包含多少份；本轮需要比较两瓶饮料的添加糖。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There are two servings in the bottle. We have checked servings. For added sugar, the other drink has none.",
+                "translation": "这瓶有两份。 我们已确认份数。说到添加糖，另一款没有添加糖。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Does the other drink have less added sugar?",
+              "translation": "另一款饮料的添加糖更少吗？",
+              "feedback": "这句符合本轮目标：比较两瓶饮料的添加糖。",
+              "response": {
+                "english": "Yes. The other drink has no added sugar.",
+                "translation": "对。另一款饮料没有添加糖。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "food",
+      "title": "为汤挑选香草",
+      "context": "你想给蔬菜汤买新鲜香草，先确认适合的种类、替代品和加入时间。",
+      "turns": [
+        {
+          "id": "communication-food-turn-1",
+          "goal": "询问适合蔬菜汤的香草",
+          "prompt": {
+            "speaker": "摊主",
+            "english": "What are you cooking today?",
+            "translation": "今天要做什么？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What can I use instead of parsley?",
+              "translation": "我可以用什么代替欧芹？",
+              "feedback": "这句是在询问没有欧芹时的替代品；本轮需要询问适合蔬菜汤的香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Chives are another option for this soup. We can discuss alternatives and timing next. For the soup, I recommend fresh parsley.",
+                "translation": "这道汤也可以选用细香葱。 接下来可以说明替代品和时间。做汤我推荐新鲜欧芹。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which herb would you recommend for vegetable soup?",
+              "translation": "做蔬菜汤你推荐哪种香草？",
+              "feedback": "这句符合本轮目标：询问适合蔬菜汤的香草。",
+              "response": {
+                "english": "Fresh parsley works well in vegetable soup.",
+                "translation": "新鲜欧芹很适合蔬菜汤。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "When should I add the fresh herbs?",
+              "translation": "我应该什么时候加入新鲜香草？",
+              "feedback": "这句是在询问何时加入新鲜香草；本轮需要询问适合蔬菜汤的香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Add them near the end of cooking. We can discuss alternatives and timing next. For the soup, I recommend fresh parsley.",
+                "translation": "快煮好时再加入。 接下来可以说明替代品和时间。做汤我推荐新鲜欧芹。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-food-turn-2",
+          "goal": "询问没有欧芹时的替代品",
+          "prompt": {
+            "speaker": "摊主",
+            "english": "Parsley is a good choice, but we have only a little left.",
+            "translation": "欧芹是不错的选择，不过我们只剩一点了。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which herb would you recommend for vegetable soup?",
+              "translation": "做蔬菜汤你推荐哪种香草？",
+              "feedback": "这句是在询问适合蔬菜汤的香草；本轮需要询问没有欧芹时的替代品。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Fresh parsley works well in vegetable soup. We have discussed parsley. If you need an alternative, try chives.",
+                "translation": "新鲜欧芹很适合蔬菜汤。 我们已经说明欧芹。如果需要替代品，可以试试细香葱。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "When should I add the fresh herbs?",
+              "translation": "我应该什么时候加入新鲜香草？",
+              "feedback": "这句是在询问何时加入新鲜香草；本轮需要询问没有欧芹时的替代品。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Add them near the end of cooking. We have discussed parsley. If you need an alternative, try chives.",
+                "translation": "快煮好时再加入。 我们已经说明欧芹。如果需要替代品，可以试试细香葱。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What can I use instead of parsley?",
+              "translation": "我可以用什么代替欧芹？",
+              "feedback": "这句符合本轮目标：询问没有欧芹时的替代品。",
+              "response": {
+                "english": "Chives are another option for this soup.",
+                "translation": "这道汤也可以选用细香葱。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-food-turn-3",
+          "goal": "询问何时加入新鲜香草",
+          "prompt": {
+            "speaker": "摊主",
+            "english": "You can use parsley or chives. Both are fresh.",
+            "translation": "可以用欧芹或细香葱。两种都是新鲜的。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "When should I add the fresh herbs?",
+              "translation": "我应该什么时候加入新鲜香草？",
+              "feedback": "这句符合本轮目标：询问何时加入新鲜香草。",
+              "response": {
+                "english": "Add them near the end of cooking.",
+                "translation": "快煮好时再加入。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which herb would you recommend for vegetable soup?",
+              "translation": "做蔬菜汤你推荐哪种香草？",
+              "feedback": "这句是在询问适合蔬菜汤的香草；本轮需要询问何时加入新鲜香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Fresh parsley works well in vegetable soup. The herb choices are clear. Add the fresh herbs near the end of cooking.",
+                "translation": "新鲜欧芹很适合蔬菜汤。 香草种类已明确。新鲜香草在快煮好时加入。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What can I use instead of parsley?",
+              "translation": "我可以用什么代替欧芹？",
+              "feedback": "这句是在询问没有欧芹时的替代品；本轮需要询问何时加入新鲜香草。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Chives are another option for this soup. The herb choices are clear. Add the fresh herbs near the end of cooking.",
+                "translation": "这道汤也可以选用细香葱。 香草种类已明确。新鲜香草在快煮好时加入。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "cooking",
+      "title": "按步骤准备蔬菜",
+      "context": "你正在学习做蔬菜料理，需要确认切法、搅拌工具和火力。",
+      "turns": [
+        {
+          "id": "communication-cooking-turn-1",
+          "goal": "询问胡萝卜应该如何切",
+          "prompt": {
+            "speaker": "烹饪老师",
+            "english": "Let us start with the carrots. What would you like to check?",
+            "translation": "我们从胡萝卜开始。你想确认什么？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which tool should I use to stir it?",
+              "translation": "应该用哪个工具搅拌？",
+              "feedback": "这句是在询问用什么工具搅拌；本轮需要询问胡萝卜应该如何切。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the wooden spoon beside the bowl. We will choose a tool and heat next. First, dice the carrots into small pieces.",
+                "translation": "用碗旁边的木勺。 接下来选择工具和火力。先把胡萝卜切成小丁。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should keep it on low heat?",
+              "translation": "所以我应该保持小火吗？",
+              "feedback": "这句是在确认用小火慢煮；本轮需要询问胡萝卜应该如何切。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, low heat will keep it simmering gently. We will choose a tool and heat next. First, dice the carrots into small pieces.",
+                "translation": "对，小火可以让它温和地慢煮。 接下来选择工具和火力。先把胡萝卜切成小丁。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I slice the carrots or dice them?",
+              "translation": "胡萝卜应该切片还是切丁？",
+              "feedback": "这句符合本轮目标：询问胡萝卜应该如何切。",
+              "response": {
+                "english": "Dice them into small pieces.",
+                "translation": "把它们切成小丁。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-cooking-turn-2",
+          "goal": "询问用什么工具搅拌",
+          "prompt": {
+            "speaker": "烹饪老师",
+            "english": "The carrots are diced. Now we need to stir the mixture.",
+            "translation": "胡萝卜切好丁了。现在要搅拌混合物。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which tool should I use to stir it?",
+              "translation": "应该用哪个工具搅拌？",
+              "feedback": "这句符合本轮目标：询问用什么工具搅拌。",
+              "response": {
+                "english": "Use the wooden spoon beside the bowl.",
+                "translation": "用碗旁边的木勺。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Should I slice the carrots or dice them?",
+              "translation": "胡萝卜应该切片还是切丁？",
+              "feedback": "这句是在询问胡萝卜应该如何切；本轮需要询问用什么工具搅拌。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Dice them into small pieces. The carrots are ready. For stirring, use the wooden spoon beside the bowl.",
+                "translation": "把它们切成小丁。 胡萝卜准备好了。搅拌时用碗旁边的木勺。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should keep it on low heat?",
+              "translation": "所以我应该保持小火吗？",
+              "feedback": "这句是在确认用小火慢煮；本轮需要询问用什么工具搅拌。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, low heat will keep it simmering gently. The carrots are ready. For stirring, use the wooden spoon beside the bowl.",
+                "translation": "对，小火可以让它温和地慢煮。 胡萝卜准备好了。搅拌时用碗旁边的木勺。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-cooking-turn-3",
+          "goal": "确认用小火慢煮",
+          "prompt": {
+            "speaker": "烹饪老师",
+            "english": "Use the wooden spoon and let the mixture simmer on low heat.",
+            "translation": "用木勺，并让混合物在小火上慢煮。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Should I slice the carrots or dice them?",
+              "translation": "胡萝卜应该切片还是切丁？",
+              "feedback": "这句是在询问胡萝卜应该如何切；本轮需要确认用小火慢煮。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Dice them into small pieces. The cutting and spoon are sorted. Keep the mixture simmering on low heat.",
+                "translation": "把它们切成小丁。 切法和勺子都确认了。让混合物在小火上慢煮。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should keep it on low heat?",
+              "translation": "所以我应该保持小火吗？",
+              "feedback": "这句符合本轮目标：确认用小火慢煮。",
+              "response": {
+                "english": "Yes, low heat will keep it simmering gently.",
+                "translation": "对，小火可以让它温和地慢煮。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Which tool should I use to stir it?",
+              "translation": "应该用哪个工具搅拌？",
+              "feedback": "这句是在询问用什么工具搅拌；本轮需要确认用小火慢煮。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Use the wooden spoon beside the bowl. The cutting and spoon are sorted. Keep the mixture simmering on low heat.",
+                "translation": "用碗旁边的木勺。 切法和勺子都确认了。让混合物在小火上慢煮。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "outdoors",
+      "title": "向向导确认徒步安排",
+      "context": "你准备参加两小时徒步，需要确认路线、水量和恶劣天气的返回安排。",
+      "turns": [
+        {
+          "id": "communication-outdoors-turn-1",
+          "goal": "询问路线是否适合初学者",
+          "prompt": {
+            "speaker": "向导",
+            "english": "Welcome to the walk. Do you have any questions about the route?",
+            "translation": "欢迎参加徒步。对路线有什么问题吗？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is this trail suitable for beginners?",
+              "translation": "这条步道适合初学者吗？",
+              "feedback": "这句符合本轮目标：询问路线是否适合初学者。",
+              "response": {
+                "english": "Yes, it is a gentle two-hour walk.",
+                "translation": "适合，是两小时的平缓徒步路线。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How much water should I bring?",
+              "translation": "我应该带多少水？",
+              "feedback": "这句是在询问需要带多少水；本轮需要询问路线是否适合初学者。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring at least one litre of water. We will discuss water and weather next. This route is a gentle two-hour walk.",
+                "translation": "至少带一升水。 接下来说明饮水和天气。这条路线是两小时的平缓徒步。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Will we turn back if it starts raining heavily?",
+              "translation": "如果开始下大雨，我们会返回吗？",
+              "feedback": "这句是在询问下雨时是否返回；本轮需要询问路线是否适合初学者。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will turn back if there is heavy rain. We will discuss water and weather next. This route is a gentle two-hour walk.",
+                "translation": "会，如果下大雨，我们会返回。 接下来说明饮水和天气。这条路线是两小时的平缓徒步。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-outdoors-turn-2",
+          "goal": "询问需要带多少水",
+          "prompt": {
+            "speaker": "向导",
+            "english": "The walk takes about two hours. Make sure you have enough water.",
+            "translation": "徒步大约两小时。请确保带足水。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is this trail suitable for beginners?",
+              "translation": "这条步道适合初学者吗？",
+              "feedback": "这句是在询问路线是否适合初学者；本轮需要询问需要带多少水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, it is a gentle two-hour walk. The route length is clear. For water, bring at least one litre.",
+                "translation": "适合，是两小时的平缓徒步路线。 路线时长已明确。水至少带一升。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How much water should I bring?",
+              "translation": "我应该带多少水？",
+              "feedback": "这句符合本轮目标：询问需要带多少水。",
+              "response": {
+                "english": "Bring at least one litre of water.",
+                "translation": "至少带一升水。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Will we turn back if it starts raining heavily?",
+              "translation": "如果开始下大雨，我们会返回吗？",
+              "feedback": "这句是在询问下雨时是否返回；本轮需要询问需要带多少水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we will turn back if there is heavy rain. The route length is clear. For water, bring at least one litre.",
+                "translation": "会，如果下大雨，我们会返回。 路线时长已明确。水至少带一升。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-outdoors-turn-3",
+          "goal": "询问下雨时是否返回",
+          "prompt": {
+            "speaker": "向导",
+            "english": "Bring one litre of water. We will watch the weather during the walk.",
+            "translation": "带一升水。徒步期间我们会观察天气。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Is this trail suitable for beginners?",
+              "translation": "这条步道适合初学者吗？",
+              "feedback": "这句是在询问路线是否适合初学者；本轮需要询问下雨时是否返回。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, it is a gentle two-hour walk. The route and water are sorted. In heavy rain, we will turn back.",
+                "translation": "适合，是两小时的平缓徒步路线。 路线和饮水都确认了。遇到大雨我们会返回。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "How much water should I bring?",
+              "translation": "我应该带多少水？",
+              "feedback": "这句是在询问需要带多少水；本轮需要询问下雨时是否返回。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring at least one litre of water. The route and water are sorted. In heavy rain, we will turn back.",
+                "translation": "至少带一升水。 路线和饮水都确认了。遇到大雨我们会返回。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Will we turn back if it starts raining heavily?",
+              "translation": "如果开始下大雨，我们会返回吗？",
+              "feedback": "这句符合本轮目标：询问下雨时是否返回。",
+              "response": {
+                "english": "Yes, we will turn back if there is heavy rain.",
+                "translation": "会，如果下大雨，我们会返回。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "environment",
+      "title": "在保护区分类垃圾",
+      "context": "你在自然保护区，想确认瓶子的回收桶、可否装满水瓶和食物残渣处理。",
+      "turns": [
+        {
+          "id": "communication-environment-turn-1",
+          "goal": "询问塑料瓶放哪个回收桶",
+          "prompt": {
+            "speaker": "管理员",
+            "english": "Please sort your rubbish before you leave.",
+            "translation": "离开前请分类垃圾。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Where can I refill my water bottle?",
+              "translation": "在哪里可以给我的水瓶装水？",
+              "feedback": "这句是在询问哪里可以给水瓶补水；本轮需要询问塑料瓶放哪个回收桶。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There is a refill station beside the entrance. We can check refills and food waste next. Plastic bottles go in the blue recycling bin.",
+                "translation": "入口旁边有补水点。 接下来确认补水和食物残渣。塑料瓶放蓝色回收桶。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which bin should I use for this plastic bottle?",
+              "translation": "这个塑料瓶应该放哪个桶？",
+              "feedback": "这句符合本轮目标：询问塑料瓶放哪个回收桶。",
+              "response": {
+                "english": "Put plastic bottles in the blue recycling bin.",
+                "translation": "塑料瓶放进蓝色回收桶。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So I should take my food waste home?",
+              "translation": "所以我应该把食物残渣带回家吗？",
+              "feedback": "这句是在确认食物残渣应带走；本轮需要询问塑料瓶放哪个回收桶。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, please take it home rather than leaving it on the trail. We can check refills and food waste next. Plastic bottles go in the blue recycling bin.",
+                "translation": "对，请带回家，不要留在步道上。 接下来确认补水和食物残渣。塑料瓶放蓝色回收桶。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-environment-turn-2",
+          "goal": "询问哪里可以给水瓶补水",
+          "prompt": {
+            "speaker": "管理员",
+            "english": "The blue bin is for plastic bottles. You can reuse your own bottle too.",
+            "translation": "蓝色桶收塑料瓶。你也可以重复使用自己的水瓶。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which bin should I use for this plastic bottle?",
+              "translation": "这个塑料瓶应该放哪个桶？",
+              "feedback": "这句是在询问塑料瓶放哪个回收桶；本轮需要询问哪里可以给水瓶补水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Put plastic bottles in the blue recycling bin. The recycling bin is clear. To refill your bottle, use the station beside the entrance.",
+                "translation": "塑料瓶放进蓝色回收桶。 回收桶已明确。要给水瓶补水，请用入口旁的补水点。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So I should take my food waste home?",
+              "translation": "所以我应该把食物残渣带回家吗？",
+              "feedback": "这句是在确认食物残渣应带走；本轮需要询问哪里可以给水瓶补水。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, please take it home rather than leaving it on the trail. The recycling bin is clear. To refill your bottle, use the station beside the entrance.",
+                "translation": "对，请带回家，不要留在步道上。 回收桶已明确。要给水瓶补水，请用入口旁的补水点。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Where can I refill my water bottle?",
+              "translation": "在哪里可以给我的水瓶装水？",
+              "feedback": "这句符合本轮目标：询问哪里可以给水瓶补水。",
+              "response": {
+                "english": "There is a refill station beside the entrance.",
+                "translation": "入口旁边有补水点。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-environment-turn-3",
+          "goal": "确认食物残渣应带走",
+          "prompt": {
+            "speaker": "管理员",
+            "english": "The refill station is by the entrance. Please take food waste home.",
+            "translation": "补水点在入口旁。请把食物残渣带回家。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "So I should take my food waste home?",
+              "translation": "所以我应该把食物残渣带回家吗？",
+              "feedback": "这句符合本轮目标：确认食物残渣应带走。",
+              "response": {
+                "english": "Yes, please take it home rather than leaving it on the trail.",
+                "translation": "对，请带回家，不要留在步道上。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Which bin should I use for this plastic bottle?",
+              "translation": "这个塑料瓶应该放哪个桶？",
+              "feedback": "这句是在询问塑料瓶放哪个回收桶；本轮需要确认食物残渣应带走。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Put plastic bottles in the blue recycling bin. Bins and refills are sorted. Please take the food waste home.",
+                "translation": "塑料瓶放进蓝色回收桶。 垃圾桶和补水都确认了。请把食物残渣带回家。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Where can I refill my water bottle?",
+              "translation": "在哪里可以给我的水瓶装水？",
+              "feedback": "这句是在询问哪里可以给水瓶补水；本轮需要确认食物残渣应带走。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "There is a refill station beside the entrance. Bins and refills are sorted. Please take the food waste home.",
+                "translation": "入口旁边有补水点。 垃圾桶和补水都确认了。请把食物残渣带回家。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "education",
+      "title": "报名晚间课程",
+      "context": "你想参加晚间英语课，需要确认入学条件、上课时间和报名材料。",
+      "turns": [
+        {
+          "id": "communication-education-turn-1",
+          "goal": "询问报名是否需要测试",
+          "prompt": {
+            "speaker": "课程顾问",
+            "english": "You are interested in our evening English course. What would you like to know?",
+            "translation": "你对我们的晚间英语课感兴趣。想了解什么？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which evenings does the class meet?",
+              "translation": "课程在每周哪几个晚上上课？",
+              "feedback": "这句是在询问课程每周的上课时间；本轮需要询问报名是否需要测试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "The class meets on Tuesday and Thursday evenings. We can discuss times and documents next. First, you need a short placement test.",
+                "translation": "课程在周二和周四晚上上课。 接下来说明时间和材料。首先需要简短的分级测试。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "What should I bring to enrol?",
+              "translation": "报名时我应该带什么？",
+              "feedback": "这句是在询问报名应带什么材料；本轮需要询问报名是否需要测试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring your ID and the completed application form. We can discuss times and documents next. First, you need a short placement test.",
+                "translation": "带上身份证件和填好的申请表。 接下来说明时间和材料。首先需要简短的分级测试。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Do I need to take a placement test?",
+              "translation": "我需要参加分级测试吗？",
+              "feedback": "这句符合本轮目标：询问报名是否需要测试。",
+              "response": {
+                "english": "Yes, a short placement test helps us choose your class.",
+                "translation": "需要，简短的分级测试帮助我们为你选择班级。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-education-turn-2",
+          "goal": "询问课程每周的上课时间",
+          "prompt": {
+            "speaker": "课程顾问",
+            "english": "After the placement test, we can put you in the evening class.",
+            "translation": "分级测试后，我们可以把你安排在晚间班。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Which evenings does the class meet?",
+              "translation": "课程在每周哪几个晚上上课？",
+              "feedback": "这句符合本轮目标：询问课程每周的上课时间。",
+              "response": {
+                "english": "The class meets on Tuesday and Thursday evenings.",
+                "translation": "课程在周二和周四晚上上课。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Do I need to take a placement test?",
+              "translation": "我需要参加分级测试吗？",
+              "feedback": "这句是在询问报名是否需要测试；本轮需要询问课程每周的上课时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a short placement test helps us choose your class. The test requirement is clear. The evening class meets on Tuesday and Thursday.",
+                "translation": "需要，简短的分级测试帮助我们为你选择班级。 测试要求已明确。晚间班在周二和周四上课。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What should I bring to enrol?",
+              "translation": "报名时我应该带什么？",
+              "feedback": "这句是在询问报名应带什么材料；本轮需要询问课程每周的上课时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Bring your ID and the completed application form. The test requirement is clear. The evening class meets on Tuesday and Thursday.",
+                "translation": "带上身份证件和填好的申请表。 测试要求已明确。晚间班在周二和周四上课。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-education-turn-3",
+          "goal": "询问报名应带什么材料",
+          "prompt": {
+            "speaker": "课程顾问",
+            "english": "Classes are on Tuesday and Thursday. Please complete the enrolment in person.",
+            "translation": "课程在周二和周四。请本人来完成报名。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Do I need to take a placement test?",
+              "translation": "我需要参加分级测试吗？",
+              "feedback": "这句是在询问报名是否需要测试；本轮需要询问报名应带什么材料。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a short placement test helps us choose your class. The test and class times are confirmed. For enrolment, bring your ID and completed form.",
+                "translation": "需要，简短的分级测试帮助我们为你选择班级。 测试和上课时间已确认。报名请带身份证件和填好的表格。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "What should I bring to enrol?",
+              "translation": "报名时我应该带什么？",
+              "feedback": "这句符合本轮目标：询问报名应带什么材料。",
+              "response": {
+                "english": "Bring your ID and the completed application form.",
+                "translation": "带上身份证件和填好的申请表。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Which evenings does the class meet?",
+              "translation": "课程在每周哪几个晚上上课？",
+              "feedback": "这句是在询问课程每周的上课时间；本轮需要询问报名应带什么材料。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "The class meets on Tuesday and Thursday evenings. The test and class times are confirmed. For enrolment, bring your ID and completed form.",
+                "translation": "课程在周二和周四晚上上课。 测试和上课时间已确认。报名请带身份证件和填好的表格。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "jobsearch",
+      "title": "确认面试安排",
+      "context": "你获邀参加线上面试，需要确认时间、形式和准备的作品资料。",
+      "turns": [
+        {
+          "id": "communication-jobsearch-turn-1",
+          "goal": "询问面试日期与时间",
+          "prompt": {
+            "speaker": "招聘人员",
+            "english": "We would like to invite you to an interview.",
+            "translation": "我们想邀请你参加面试。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What date and time is the interview?",
+              "translation": "面试在哪一天、几点？",
+              "feedback": "这句符合本轮目标：询问面试日期与时间。",
+              "response": {
+                "english": "It is on Friday at ten in the morning.",
+                "translation": "周五上午十点。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will the interview be online or in person?",
+              "translation": "面试在线上还是现场进行？",
+              "feedback": "这句是在询问线上还是现场面试；本轮需要询问面试日期与时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It will be online. We will send you the meeting link. We can cover the format and preparation next. The interview is Friday at ten in the morning.",
+                "translation": "在线上进行。我们会发给你会议链接。 接下来说明形式和准备事项。面试是周五上午十点。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I prepare a portfolio for the interview?",
+              "translation": "面试需要准备作品集吗？",
+              "feedback": "这句是在询问是否需要准备作品集；本轮需要询问面试日期与时间。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a few relevant examples in your portfolio would help. We can cover the format and preparation next. The interview is Friday at ten in the morning.",
+                "translation": "需要，作品集中的几个相关实例会有帮助。 接下来说明形式和准备事项。面试是周五上午十点。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-jobsearch-turn-2",
+          "goal": "询问线上还是现场面试",
+          "prompt": {
+            "speaker": "招聘人员",
+            "english": "Your interview is on Friday at ten.",
+            "translation": "你的面试是周五十点。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What date and time is the interview?",
+              "translation": "面试在哪一天、几点？",
+              "feedback": "这句是在询问面试日期与时间；本轮需要询问线上还是现场面试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It is on Friday at ten in the morning. The time is confirmed. The interview will be online, and we will send a link.",
+                "translation": "周五上午十点。 时间已确认。面试在线上，我们会发送链接。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will the interview be online or in person?",
+              "translation": "面试在线上还是现场进行？",
+              "feedback": "这句符合本轮目标：询问线上还是现场面试。",
+              "response": {
+                "english": "It will be online. We will send you the meeting link.",
+                "translation": "在线上进行。我们会发给你会议链接。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I prepare a portfolio for the interview?",
+              "translation": "面试需要准备作品集吗？",
+              "feedback": "这句是在询问是否需要准备作品集；本轮需要询问线上还是现场面试。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, a few relevant examples in your portfolio would help. The time is confirmed. The interview will be online, and we will send a link.",
+                "translation": "需要，作品集中的几个相关实例会有帮助。 时间已确认。面试在线上，我们会发送链接。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-jobsearch-turn-3",
+          "goal": "询问是否需要准备作品集",
+          "prompt": {
+            "speaker": "招聘人员",
+            "english": "We will send the online meeting link. Please prepare examples of your work.",
+            "translation": "我们会发送线上会议链接。请准备工作实例。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What date and time is the interview?",
+              "translation": "面试在哪一天、几点？",
+              "feedback": "这句是在询问面试日期与时间；本轮需要询问是否需要准备作品集。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It is on Friday at ten in the morning. The time and online format are clear. Please prepare a few relevant work examples.",
+                "translation": "周五上午十点。 时间和线上形式已明确。请准备几个相关的工作实例。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Will the interview be online or in person?",
+              "translation": "面试在线上还是现场进行？",
+              "feedback": "这句是在询问线上还是现场面试；本轮需要询问是否需要准备作品集。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "It will be online. We will send you the meeting link. The time and online format are clear. Please prepare a few relevant work examples.",
+                "translation": "在线上进行。我们会发给你会议链接。 时间和线上形式已明确。请准备几个相关的工作实例。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Should I prepare a portfolio for the interview?",
+              "translation": "面试需要准备作品集吗？",
+              "feedback": "这句符合本轮目标：询问是否需要准备作品集。",
+              "response": {
+                "english": "Yes, a few relevant examples in your portfolio would help.",
+                "translation": "需要，作品集中的几个相关实例会有帮助。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "services",
+      "title": "预约社区照护咨询",
+      "context": "你想为父亲咨询居家帮助服务，需要确认服务范围、预约时间和评估材料。",
+      "turns": [
+        {
+          "id": "communication-services-turn-1",
+          "goal": "询问是否提供居家帮助",
+          "prompt": {
+            "speaker": "服务人员",
+            "english": "Community care service. How can we help your family?",
+            "translation": "社区照护服务。我们可以怎样帮助你的家庭？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could we book a visit for Monday morning?",
+              "translation": "可以预约周一上午来访吗？",
+              "feedback": "这句是在请求预约周一上午咨询；本轮需要询问是否提供居家帮助。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can visit on Monday morning. We can arrange a visit next. First, we offer support with daily tasks at home.",
+                "translation": "可以，我们能周一上午来访。 接下来可以安排访问。首先，我们提供居家日常事务支持。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Do you offer help at home for older people?",
+              "translation": "你们为老年人提供居家帮助吗？",
+              "feedback": "这句符合本轮目标：询问是否提供居家帮助。",
+              "response": {
+                "english": "Yes, we can discuss support with daily tasks at home.",
+                "translation": "提供，我们可以讨论居家日常事务支持。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "What information should we prepare for the assessment?",
+              "translation": "评估需要准备什么信息？",
+              "feedback": "这句是在询问评估需要哪些信息；本轮需要询问是否提供居家帮助。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please prepare a list of the daily tasks he needs help with. We can arrange a visit next. First, we offer support with daily tasks at home.",
+                "translation": "请列出他需要帮助的日常事务。 接下来可以安排访问。首先，我们提供居家日常事务支持。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-services-turn-2",
+          "goal": "请求预约周一上午咨询",
+          "prompt": {
+            "speaker": "服务人员",
+            "english": "We offer help with daily tasks. When could we talk to you and your father?",
+            "translation": "我们提供日常事务帮助。什么时候方便与你和父亲沟通？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Do you offer help at home for older people?",
+              "translation": "你们为老年人提供居家帮助吗？",
+              "feedback": "这句是在询问是否提供居家帮助；本轮需要请求预约周一上午咨询。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can discuss support with daily tasks at home. The support service is clear. Please confirm Monday morning for the visit.",
+                "translation": "提供，我们可以讨论居家日常事务支持。 支持服务已明确。请确认周一上午来访。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "What information should we prepare for the assessment?",
+              "translation": "评估需要准备什么信息？",
+              "feedback": "这句是在询问评估需要哪些信息；本轮需要请求预约周一上午咨询。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Please prepare a list of the daily tasks he needs help with. The support service is clear. Please confirm Monday morning for the visit.",
+                "translation": "请列出他需要帮助的日常事务。 支持服务已明确。请确认周一上午来访。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could we book a visit for Monday morning?",
+              "translation": "可以预约周一上午来访吗？",
+              "feedback": "这句符合本轮目标：请求预约周一上午咨询。",
+              "response": {
+                "english": "Yes, we can visit on Monday morning.",
+                "translation": "可以，我们能周一上午来访。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-services-turn-3",
+          "goal": "询问评估需要哪些信息",
+          "prompt": {
+            "speaker": "服务人员",
+            "english": "The visit is booked for Monday morning. We will discuss your father’s needs.",
+            "translation": "已预约周一上午来访。我们会讨论你父亲的需要。"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "What information should we prepare for the assessment?",
+              "translation": "评估需要准备什么信息？",
+              "feedback": "这句符合本轮目标：询问评估需要哪些信息。",
+              "response": {
+                "english": "Please prepare a list of the daily tasks he needs help with.",
+                "translation": "请列出他需要帮助的日常事务。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Do you offer help at home for older people?",
+              "translation": "你们为老年人提供居家帮助吗？",
+              "feedback": "这句是在询问是否提供居家帮助；本轮需要询问评估需要哪些信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can discuss support with daily tasks at home. The service and Monday visit are confirmed. Prepare a list of tasks he needs help with.",
+                "translation": "提供，我们可以讨论居家日常事务支持。 服务和周一来访已确认。请准备需要帮助的事务清单。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Could we book a visit for Monday morning?",
+              "translation": "可以预约周一上午来访吗？",
+              "feedback": "这句是在请求预约周一上午咨询；本轮需要询问评估需要哪些信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we can visit on Monday morning. The service and Monday visit are confirmed. Prepare a list of tasks he needs help with.",
+                "translation": "可以，我们能周一上午来访。 服务和周一来访已确认。请准备需要帮助的事务清单。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "social",
+      "title": "礼貌调整见面时间",
+      "context": "朋友约你周六见面，但你周六有事；你希望改到周日上午并确认地点。",
+      "turns": [
+        {
+          "id": "communication-social-turn-1",
+          "goal": "礼貌说明周六无法赴约",
+          "prompt": {
+            "speaker": "朋友",
+            "english": "Shall we meet on Saturday afternoon?",
+            "translation": "我们周六下午见面好吗？"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Would Sunday morning work for you?",
+              "translation": "周日上午你方便吗？",
+              "feedback": "这句是在提议周日上午见面；本轮需要礼貌说明周六无法赴约。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, Sunday morning works for me. We can choose a time and place later. First, I understand Saturday does not work for you.",
+                "translation": "方便，周日上午我可以。 稍后可以选时间和地点。先确认周六对你不方便。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So we will meet at the park entrance at ten?",
+              "translation": "所以我们十点在公园入口见吗？",
+              "feedback": "这句是在确认在公园入口见面；本轮需要礼貌说明周六无法赴约。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Exactly. See you at the park entrance at ten. We can choose a time and place later. First, I understand Saturday does not work for you.",
+                "translation": "对。十点在公园入口见。 稍后可以选时间和地点。先确认周六对你不方便。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I am sorry, but I cannot make it on Saturday.",
+              "translation": "抱歉，我周六没办法来。",
+              "feedback": "这句符合本轮目标：礼貌说明周六无法赴约。",
+              "response": {
+                "english": "No problem. We can choose another day.",
+                "translation": "没关系。我们可以选另一天。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-social-turn-2",
+          "goal": "提议周日上午见面",
+          "prompt": {
+            "speaker": "朋友",
+            "english": "Saturday does not work. What time would suit you instead?",
+            "translation": "周六不方便。那么什么时间适合你？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Would Sunday morning work for you?",
+              "translation": "周日上午你方便吗？",
+              "feedback": "这句符合本轮目标：提议周日上午见面。",
+              "response": {
+                "english": "Yes, Sunday morning works for me.",
+                "translation": "方便，周日上午我可以。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I am sorry, but I cannot make it on Saturday.",
+              "translation": "抱歉，我周六没办法来。",
+              "feedback": "这句是在礼貌说明周六无法赴约；本轮需要提议周日上午见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No problem. We can choose another day. I understand Saturday is difficult. Please suggest another time, such as Sunday morning.",
+                "translation": "没关系。我们可以选另一天。 我明白周六有困难。请提议另一个时间，比如周日上午。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So we will meet at the park entrance at ten?",
+              "translation": "所以我们十点在公园入口见吗？",
+              "feedback": "这句是在确认在公园入口见面；本轮需要提议周日上午见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Exactly. See you at the park entrance at ten. I understand Saturday is difficult. Please suggest another time, such as Sunday morning.",
+                "translation": "对。十点在公园入口见。 我明白周六有困难。请提议另一个时间，比如周日上午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-social-turn-3",
+          "goal": "确认在公园入口见面",
+          "prompt": {
+            "speaker": "朋友",
+            "english": "Sunday morning is good. Let us meet at the park entrance at ten.",
+            "translation": "周日上午很好。我们十点在公园入口见。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I am sorry, but I cannot make it on Saturday.",
+              "translation": "抱歉，我周六没办法来。",
+              "feedback": "这句是在礼貌说明周六无法赴约；本轮需要确认在公园入口见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "No problem. We can choose another day. We have agreed on Sunday. The meeting point is the park entrance at ten.",
+                "translation": "没关系。我们可以选另一天。 我们已约好周日。见面地点是公园入口，时间是十点。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "So we will meet at the park entrance at ten?",
+              "translation": "所以我们十点在公园入口见吗？",
+              "feedback": "这句符合本轮目标：确认在公园入口见面。",
+              "response": {
+                "english": "Exactly. See you at the park entrance at ten.",
+                "translation": "对。十点在公园入口见。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Would Sunday morning work for you?",
+              "translation": "周日上午你方便吗？",
+              "feedback": "这句是在提议周日上午见面；本轮需要确认在公园入口见面。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, Sunday morning works for me. We have agreed on Sunday. The meeting point is the park entrance at ten.",
+                "translation": "方便，周日上午我可以。 我们已约好周日。见面地点是公园入口，时间是十点。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "leisure",
+      "title": "预订音乐会门票",
+      "context": "你想买周五晚音乐会的两张票，需要确认余票、座位和取票方式。",
+      "turns": [
+        {
+          "id": "communication-leisure-turn-1",
+          "goal": "询问周五晚是否还有两张票",
+          "prompt": {
+            "speaker": "售票员",
+            "english": "Box office. Which performance are you interested in?",
+            "translation": "售票处。你对哪场演出感兴趣？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Are there two tickets left for Friday evening?",
+              "translation": "周五晚上还剩两张票吗？",
+              "feedback": "这句符合本轮目标：询问周五晚是否还有两张票。",
+              "response": {
+                "english": "Yes, we have two tickets for Friday evening.",
+                "translation": "有，我们有周五晚的两张票。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Are the two seats next to each other?",
+              "translation": "这两个座位相邻吗？",
+              "feedback": "这句是在询问两张票是否相邻；本轮需要询问周五晚是否还有两张票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the two balcony seats are next to each other. We can check seats and collection next. First, two tickets are available for Friday evening.",
+                "translation": "相邻，两个楼座座位是挨着的。 接下来确认座位和取票。先说明，周五晚有两张票。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Can I collect the tickets at the box office?",
+              "translation": "可以在售票处取票吗？",
+              "feedback": "这句是在询问是否可以现场取票；本轮需要询问周五晚是否还有两张票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, bring your booking reference to the box office. We can check seats and collection next. First, two tickets are available for Friday evening.",
+                "translation": "可以，带上预订编号到售票处。 接下来确认座位和取票。先说明，周五晚有两张票。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-leisure-turn-2",
+          "goal": "询问两张票是否相邻",
+          "prompt": {
+            "speaker": "售票员",
+            "english": "Two tickets are available. They are in the balcony.",
+            "translation": "还有两张票。在楼座。"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Are there two tickets left for Friday evening?",
+              "translation": "周五晚上还剩两张票吗？",
+              "feedback": "这句是在询问周五晚是否还有两张票；本轮需要询问两张票是否相邻。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we have two tickets for Friday evening. The Friday tickets are available. About the seats, the two balcony seats are together.",
+                "translation": "有，我们有周五晚的两张票。 周五的票有余票。关于座位，两个楼座座位挨着。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Are the two seats next to each other?",
+              "translation": "这两个座位相邻吗？",
+              "feedback": "这句符合本轮目标：询问两张票是否相邻。",
+              "response": {
+                "english": "Yes, the two balcony seats are next to each other.",
+                "translation": "相邻，两个楼座座位是挨着的。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Can I collect the tickets at the box office?",
+              "translation": "可以在售票处取票吗？",
+              "feedback": "这句是在询问是否可以现场取票；本轮需要询问两张票是否相邻。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, bring your booking reference to the box office. The Friday tickets are available. About the seats, the two balcony seats are together.",
+                "translation": "可以，带上预订编号到售票处。 周五的票有余票。关于座位，两个楼座座位挨着。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-leisure-turn-3",
+          "goal": "询问是否可以现场取票",
+          "prompt": {
+            "speaker": "售票员",
+            "english": "The seats are together. You can collect your tickets before the concert.",
+            "translation": "座位相邻。你可以在音乐会之前取票。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Are there two tickets left for Friday evening?",
+              "translation": "周五晚上还剩两张票吗？",
+              "feedback": "这句是在询问周五晚是否还有两张票；本轮需要询问是否可以现场取票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, we have two tickets for Friday evening. The tickets and seats are confirmed. Collect them at the box office with your booking reference.",
+                "translation": "有，我们有周五晚的两张票。 门票和座位已确认。带预订编号到售票处取票。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Are the two seats next to each other?",
+              "translation": "这两个座位相邻吗？",
+              "feedback": "这句是在询问两张票是否相邻；本轮需要询问是否可以现场取票。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Yes, the two balcony seats are next to each other. The tickets and seats are confirmed. Collect them at the box office with your booking reference.",
+                "translation": "相邻，两个楼座座位是挨着的。 门票和座位已确认。带预订编号到售票处取票。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "Can I collect the tickets at the box office?",
+              "translation": "可以在售票处取票吗？",
+              "feedback": "这句符合本轮目标：询问是否可以现场取票。",
+              "response": {
+                "english": "Yes, bring your booking reference to the box office.",
+                "translation": "可以，带上预订编号到售票处。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topicId": "communication",
+      "title": "澄清讨论中的时间和分工",
+      "context": "你正在与同事讨论报告，需要礼貌请对方重复、确认周五截止并约定自己的下一步。",
+      "turns": [
+        {
+          "id": "communication-communication-turn-1",
+          "goal": "礼貌请求重复刚才的信息",
+          "prompt": {
+            "speaker": "同事",
+            "english": "I have just explained the report deadline. Did you catch that?",
+            "translation": "我刚说明了报告截止时间。听清了吗？"
+          },
+          "correctOptionId": "option-2",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "So the report is due on Friday afternoon, correct?",
+              "translation": "所以报告要在周五下午交，对吗？",
+              "feedback": "这句是在复述并确认周五下午截止；本轮需要礼貌请求重复刚才的信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Correct, Friday afternoon is the deadline. We can discuss the plan next. First, let me repeat: the deadline is Friday afternoon.",
+                "translation": "对，截止时间是周五下午。 接下来可以讨论计划。先重复一下：截止时间是周五下午。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Could you repeat the deadline, please?",
+              "translation": "可以请你重复一下截止时间吗？",
+              "feedback": "这句符合本轮目标：礼貌请求重复刚才的信息。",
+              "response": {
+                "english": "Of course. The deadline is Friday afternoon.",
+                "translation": "当然。截止时间是周五下午。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "I will send you an outline tomorrow for feedback.",
+              "translation": "我明天会先发提纲给你，请你反馈。",
+              "feedback": "这句是在说明会先发提纲请对方确认；本轮需要礼貌请求重复刚才的信息。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Great. I will review your outline tomorrow. We can discuss the plan next. First, let me repeat: the deadline is Friday afternoon.",
+                "translation": "很好。我明天会看你的提纲。 接下来可以讨论计划。先重复一下：截止时间是周五下午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-communication-turn-2",
+          "goal": "复述并确认周五下午截止",
+          "prompt": {
+            "speaker": "同事",
+            "english": "The report is due on Friday afternoon.",
+            "translation": "报告要在周五下午交。"
+          },
+          "correctOptionId": "option-3",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "Could you repeat the deadline, please?",
+              "translation": "可以请你重复一下截止时间吗？",
+              "feedback": "这句是在礼貌请求重复刚才的信息；本轮需要复述并确认周五下午截止。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. The deadline is Friday afternoon. I can repeat it again: Friday afternoon. Please confirm that is the deadline you understood.",
+                "translation": "当然。截止时间是周五下午。 我可以再重复一次：周五下午。请确认你理解的是这个截止时间。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "I will send you an outline tomorrow for feedback.",
+              "translation": "我明天会先发提纲给你，请你反馈。",
+              "feedback": "这句是在说明会先发提纲请对方确认；本轮需要复述并确认周五下午截止。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Great. I will review your outline tomorrow. I can repeat it again: Friday afternoon. Please confirm that is the deadline you understood.",
+                "translation": "很好。我明天会看你的提纲。 我可以再重复一次：周五下午。请确认你理解的是这个截止时间。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So the report is due on Friday afternoon, correct?",
+              "translation": "所以报告要在周五下午交，对吗？",
+              "feedback": "这句符合本轮目标：复述并确认周五下午截止。",
+              "response": {
+                "english": "Correct, Friday afternoon is the deadline.",
+                "translation": "对，截止时间是周五下午。"
+              }
+            }
+          ]
+        },
+        {
+          "id": "communication-communication-turn-3",
+          "goal": "说明会先发提纲请对方确认",
+          "prompt": {
+            "speaker": "同事",
+            "english": "Yes, Friday afternoon. What will you send me first?",
+            "translation": "对，周五下午。你会先发什么给我？"
+          },
+          "correctOptionId": "option-1",
+          "options": [
+            {
+              "id": "option-1",
+              "english": "I will send you an outline tomorrow for feedback.",
+              "translation": "我明天会先发提纲给你，请你反馈。",
+              "feedback": "这句符合本轮目标：说明会先发提纲请对方确认。",
+              "response": {
+                "english": "Great. I will review your outline tomorrow.",
+                "translation": "很好。我明天会看你的提纲。"
+              }
+            },
+            {
+              "id": "option-2",
+              "english": "Could you repeat the deadline, please?",
+              "translation": "可以请你重复一下截止时间吗？",
+              "feedback": "这句是在礼貌请求重复刚才的信息；本轮需要说明会先发提纲请对方确认。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Of course. The deadline is Friday afternoon. The deadline is clear. For the next step, please send an outline tomorrow for feedback.",
+                "translation": "当然。截止时间是周五下午。 截止时间已明确。下一步请明天发提纲，以便反馈。"
+              }
+            },
+            {
+              "id": "option-3",
+              "english": "So the report is due on Friday afternoon, correct?",
+              "translation": "所以报告要在周五下午交，对吗？",
+              "feedback": "这句是在复述并确认周五下午截止；本轮需要说明会先发提纲请对方确认。先对照参考回应，再继续下一轮。",
+              "response": {
+                "english": "Correct, Friday afternoon is the deadline. The deadline is clear. For the next step, please send an outline tomorrow for feedback.",
+                "translation": "对，截止时间是周五下午。 截止时间已明确。下一步请明天发提纲，以便反馈。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

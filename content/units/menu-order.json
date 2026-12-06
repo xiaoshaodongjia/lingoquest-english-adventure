@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-menu-order",
+  "type": "teaching",
+  "title": "菜单、份量和午餐组合",
+  "description": "分两组认识十二个登记词，先请店员给你看菜单，再选择午餐组合、核对订单，并换一家餐厅表达同样需求。",
+  "contextDefaults": {
+    "meal": null
+  },
+  "words": [
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "Can I see the menu, please?",
+      "exampleTranslation": "可以请你给我看菜单吗？"
+    },
+    {
+      "id": "word-juice",
+      "english": "juice",
+      "translation": "果汁",
+      "example": "Juice, please.",
+      "exampleTranslation": "请给我果汁。"
+    },
+    {
+      "id": "word-milk",
+      "english": "milk",
+      "translation": "牛奶",
+      "example": "A glass of milk, please.",
+      "exampleTranslation": "请给我一杯牛奶。"
+    },
+    {
+      "id": "word-bread",
+      "english": "bread",
+      "translation": "面包",
+      "example": "Some bread, please.",
+      "exampleTranslation": "请给我一些面包。"
+    },
+    {
+      "id": "word-salad",
+      "english": "salad",
+      "translation": "沙拉",
+      "example": "A salad, please.",
+      "exampleTranslation": "请给我一份沙拉。"
+    },
+    {
+      "id": "word-soup",
+      "english": "soup",
+      "translation": "汤",
+      "example": "A bowl of soup, please.",
+      "exampleTranslation": "请给我一碗汤。"
+    },
+    {
+      "id": "word-chicken",
+      "english": "chicken",
+      "translation": "鸡肉；鸡",
+      "example": "Chicken and rice, please.",
+      "exampleTranslation": "请给我鸡肉和米饭。"
+    },
+    {
+      "id": "word-rice",
+      "english": "rice",
+      "translation": "米饭；大米",
+      "example": "Rice, please.",
+      "exampleTranslation": "请给我米饭。"
+    },
+    {
+      "id": "word-cup",
+      "english": "cup",
+      "translation": "杯子",
+      "example": "A cup of tea, please.",
+      "exampleTranslation": "请给我一杯茶。"
+    },
+    {
+      "id": "word-glass",
+      "english": "glass",
+      "translation": "玻璃杯",
+      "example": "A glass of water, please.",
+      "exampleTranslation": "请给我一杯水。"
+    },
+    {
+      "id": "word-here",
+      "english": "here",
+      "translation": "这里",
+      "example": "The menu is here.",
+      "exampleTranslation": "菜单在这里。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-menu-food",
+      "title": "菜单上的饮品和食物",
+      "wordIds": ["word-juice", "word-milk", "word-bread", "word-salad", "word-soup", "word-chicken"]
+    },
+    {
+      "id": "group-menu-service",
+      "title": "看菜单和说明份量",
+      "wordIds": ["word-menu", "word-rice", "word-cup", "word-glass", "word-here", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "meal",
+      "title": "本次午餐组合",
+      "values": {
+        "chicken-rice": "鸡肉和米饭",
+        "salad-bread": "沙拉和面包"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-menu-order-teach-food",
+      "kind": "teach",
+      "title": "先认识菜单上的饮品和食物",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-menu-food"
+    },
+    {
+      "id": "unit-menu-order-soup",
+      "kind": "recognize",
+      "title": "找到一份汤",
+      "prompt": "你想先喝一份汤，找到表示“汤”的词。",
+      "requiresWordIds": ["word-soup", "word-salad", "word-bread"],
+      "speaker": "店员艾米",
+      "line": "Soup.",
+      "lineTranslation": "汤。",
+      "options": [
+        {
+          "id": "menu-find-soup",
+          "english": "soup",
+          "translation": "汤",
+          "wordIds": ["word-soup"],
+          "acceptable": true,
+          "feedback": "soup 是汤，你找到了这次想要的食物。"
+        },
+        {
+          "id": "menu-find-salad",
+          "english": "salad",
+          "translation": "沙拉",
+          "wordIds": ["word-salad"],
+          "acceptable": false,
+          "feedback": "salad 是沙拉；这次要找的是汤。"
+        },
+        {
+          "id": "menu-find-bread",
+          "english": "bread",
+          "translation": "面包",
+          "wordIds": ["word-bread"],
+          "acceptable": false,
+          "feedback": "bread 是面包；这次要找的是汤。"
+        }
+      ]
+    },
+    {
+      "id": "unit-menu-order-teach-service",
+      "kind": "teach",
+      "title": "再认识看菜单和请求词句",
+      "prompt": "先看这一组词的中英文和例句，也可以点朗读。看过材料再继续，按自己的节奏来。",
+      "requiresWordIds": [],
+      "groupId": "group-menu-service"
+    },
+    {
+      "id": "unit-menu-order-ask-menu",
+      "kind": "recognize",
+      "title": "先请店员给你看菜单",
+      "prompt": "你还没决定点什么，先选一句请店员给你看菜单的请求。",
+      "requiresWordIds": ["word-menu", "word-please", "word-soup", "word-glass", "word-milk"],
+      "speaker": "店员艾米",
+      "line": "The menu is here.",
+      "lineTranslation": "菜单在这里。",
+      "options": [
+        {
+          "id": "menu-request-menu",
+          "english": "Can I see the menu, please?",
+          "translation": "可以请你给我看菜单吗？",
+          "wordIds": ["word-menu", "word-please"],
+          "acceptable": true,
+          "feedback": "店员把菜单拿给你，这次可以先看再决定。"
+        },
+        {
+          "id": "menu-request-soup",
+          "english": "Soup, please.",
+          "translation": "请给我汤。",
+          "wordIds": ["word-soup", "word-please"],
+          "acceptable": false,
+          "feedback": "这是直接点汤；此时你想先看菜单。"
+        },
+        {
+          "id": "menu-request-milk",
+          "english": "A glass of milk, please.",
+          "translation": "请给我一杯牛奶。",
+          "wordIds": ["word-glass", "word-milk", "word-please"],
+          "acceptable": false,
+          "feedback": "这是点牛奶；此时你想先看菜单。"
+        }
+      ]
+    },
+    {
+      "id": "unit-menu-order-order",
+      "kind": "order",
+      "title": "拼出一杯牛奶的请求",
+      "prompt": "用三个词块说“请给我一杯牛奶”。",
+      "requiresWordIds": ["word-glass", "word-milk", "word-please"],
+      "tokens": ["please", "milk", "A glass of"],
+      "options": [
+        {
+          "id": "menu-order-milk",
+          "english": "A glass of milk, please.",
+          "translation": "请给我一杯牛奶。",
+          "wordIds": ["word-glass", "word-milk", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了带份量的牛奶请求。",
+          "accepted": [
+            "A glass of milk, please.",
+            "Can I have a glass of milk, please?",
+            "Could I have a glass of milk, please?"
+          ]
+        }
+      ],
+      "pitfall": "a glass of milk 表示一玻璃杯牛奶；milk 这里不说 a milk，除非是在按店里的“一份”点单。"
+    },
+    {
+      "id": "unit-menu-order-meal",
+      "kind": "choice",
+      "title": "这次午餐由你选",
+      "prompt": "菜单上有鸡肉和米饭，也有沙拉和面包。你选的组合会进入这次午餐订单。",
+      "requiresWordIds": ["word-chicken", "word-rice", "word-salad", "word-bread", "word-please"],
+      "speaker": "店员艾米",
+      "line": "Chicken and rice, or salad and bread?",
+      "lineTranslation": "鸡肉和米饭，还是沙拉和面包？",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Chicken and rice. Or salad and bread.",
+        "replyTranslation": "鸡肉和米饭，或者沙拉和面包。"
+      },
+      "options": [
+        {
+          "id": "menu-meal-chicken-rice",
+          "english": "Chicken and rice, please.",
+          "translation": "鸡肉和米饭，谢谢。",
+          "wordIds": ["word-chicken", "word-rice", "word-please"],
+          "acceptable": true,
+          "feedback": "这次午餐订单选了鸡肉和米饭。",
+          "effects": {
+            "meal": "chicken-rice"
+          }
+        },
+        {
+          "id": "menu-meal-salad-bread",
+          "english": "Salad and bread, please.",
+          "translation": "沙拉和面包，谢谢。",
+          "wordIds": ["word-salad", "word-bread", "word-please"],
+          "acceptable": true,
+          "feedback": "这次午餐订单选了沙拉和面包。",
+          "effects": {
+            "meal": "salad-bread"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-menu-order-express",
+      "kind": "express",
+      "title": "核对你刚选的午餐",
+      "prompt": "店员重复午餐组合，你来确认这次自己的选择。",
+      "requiresWordIds": ["word-chicken", "word-rice", "word-salad", "word-bread", "word-please"],
+      "speaker": "店员艾米",
+      "cases": [
+        {
+          "when": {
+            "meal": "chicken-rice"
+          },
+          "prompt": "你刚才选的是鸡肉和米饭。向店员确认这个组合。",
+          "line": "Chicken and rice. Is that right?",
+          "lineTranslation": "鸡肉和米饭，对吗？",
+          "options": [
+            {
+              "id": "menu-confirm-chicken-rice",
+              "english": "Yes, chicken and rice, please.",
+              "translation": "是的，鸡肉和米饭，谢谢。",
+              "wordIds": ["word-chicken", "word-rice", "word-please"],
+              "acceptable": true,
+              "feedback": "你核对过了这次的鸡肉和米饭订单。",
+              "accepted": [
+                "Yes, chicken and rice, please.",
+                "Chicken and rice, please.",
+                "Yes, chicken and rice.",
+                "That's right, chicken and rice.",
+                "Yes, that is right."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "meal": "salad-bread"
+          },
+          "prompt": "你刚才选的是沙拉和面包。向店员确认这个组合。",
+          "line": "Salad and bread. Is that right?",
+          "lineTranslation": "沙拉和面包，对吗？",
+          "options": [
+            {
+              "id": "menu-confirm-salad-bread",
+              "english": "Yes, salad and bread, please.",
+              "translation": "是的，沙拉和面包，谢谢。",
+              "wordIds": ["word-salad", "word-bread", "word-please"],
+              "acceptable": true,
+              "feedback": "你核对过了这次的沙拉和面包订单。",
+              "accepted": [
+                "Yes, salad and bread, please.",
+                "Salad and bread, please.",
+                "Yes, salad and bread.",
+                "That's right, salad and bread.",
+                "Yes, that is right."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-menu-order-transfer",
+      "kind": "express",
+      "title": "换到旅馆餐厅，再点一次",
+      "prompt": "换了一位服务员和一家餐厅，把刚才的午餐组合再用英语点一次。",
+      "requiresWordIds": ["word-chicken", "word-rice", "word-salad", "word-bread", "word-please"],
+      "speaker": "旅馆餐厅服务员米卡",
+      "line": "What would you like?",
+      "lineTranslation": "你想要什么？",
+      "cases": [
+        {
+          "when": {
+            "meal": "chicken-rice"
+          },
+          "prompt": "来到旅馆餐厅，你仍想吃鸡肉和米饭。自己试着点这个组合。",
+          "options": [
+            {
+              "id": "menu-transfer-chicken-rice",
+              "english": "Can I have chicken and rice, please?",
+              "translation": "可以给我鸡肉和米饭吗？",
+              "wordIds": ["word-chicken", "word-rice", "word-please"],
+              "acceptable": true,
+              "feedback": "新服务员这次收到了鸡肉和米饭的请求。",
+              "accepted": [
+                "Can I have chicken and rice, please?",
+                "Could I have chicken and rice, please?",
+                "I'd like chicken and rice, please.",
+                "Chicken and rice, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "meal": "salad-bread"
+          },
+          "prompt": "来到旅馆餐厅，你仍想吃沙拉和面包。自己试着点这个组合。",
+          "options": [
+            {
+              "id": "menu-transfer-salad-bread",
+              "english": "Can I have salad and bread, please?",
+              "translation": "可以给我沙拉和面包吗？",
+              "wordIds": ["word-salad", "word-bread", "word-please"],
+              "acceptable": true,
+              "feedback": "新服务员这次收到了沙拉和面包的请求。",
+              "accepted": [
+                "Can I have salad and bread, please?",
+                "Could I have salad and bread, please?",
+                "I'd like salad and bread, please.",
+                "Salad and bread, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-menu-order-review",
+      "kind": "review",
+      "title": "回顾这次用到的词句",
+      "prompt": "回顾看菜单、说明一杯牛奶、选择午餐和核对订单。你的组合来自本次真实选项，可以在新餐厅再用。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "menu-review-new",
+          "english": "想换个情境再试一句",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想在新情境里再用一次。"
+        },
+        {
+          "id": "menu-review-cards",
+          "english": "想先回看词句和示例",
+          "translation": "这是你对下一步的选择。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想回看材料；完成页可以再完整练一次。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "看懂菜单与份量，自己选午餐并核对订单。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 2,
+    "theme": "food"
+  }
+}

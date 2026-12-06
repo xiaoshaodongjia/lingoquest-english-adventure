@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-accuracy-and-details",
+  "type": "teaching",
+  "title": "核对准确性，再说需要哪种地图",
+  "description": "按虚构错误地图、真假资料与精确时间卡练习准确性；可询问错误原因或请求核对，再选特定公园地图或整岛一般地图。",
+  "contextDefaults": { "accuracy": null, "scope": null },
+  "words": [
+    {
+      "id": "word-impossible",
+      "english": "impossible",
+      "translation": "不可能的；不可行的",
+      "example": "It is impossible to use route B today.",
+      "exampleTranslation": "本次路线B明确关闭，今天无法使用。"
+    },
+    {
+      "id": "word-correct",
+      "english": "correct",
+      "translation": "正确的",
+      "example": "Map A is correct. Please confirm that the map is correct. Please confirm that map A is correct. Could you confirm that map A is correct, please? I would like you to confirm that map A is correct.",
+      "exampleTranslation": "本次核对卡标明地图A正确。 请核对这张地图是正确的。 请核对地图A正确。 可以请你核对地图A正确吗？ 我希望你核对地图A正确。"
+    },
+    {
+      "id": "word-wrong",
+      "english": "wrong",
+      "translation": "错误的；不正确的",
+      "example": "Map B is wrong. Please explain why map B is wrong. Could you explain why map B is wrong, please? I would like you to explain why map B is wrong.",
+      "exampleTranslation": "本次核对卡标明地图B有错。 请解释地图B为什么有错。 可以请你解释地图B为什么有错吗？ 我希望你解释地图B为什么有错。"
+    },
+    {
+      "id": "word-true",
+      "english": "true",
+      "translation": "真实的；符合事实的",
+      "example": "The fact on card A is true.",
+      "exampleTranslation": "资料卡A写的事实是真的。"
+    },
+    {
+      "id": "word-false",
+      "english": "false",
+      "translation": "不真实的；错误的",
+      "example": "The information on card B is false.",
+      "exampleTranslation": "资料卡B的信息是不真实的。"
+    },
+    {
+      "id": "word-serious",
+      "english": "serious",
+      "translation": "严肃的；认真的；严重的",
+      "example": "This question is serious.",
+      "exampleTranslation": "本次角色把这个问题说成严肃的问题。"
+    },
+    {
+      "id": "word-different",
+      "english": "different",
+      "translation": "不同的",
+      "example": "The two maps are different.",
+      "exampleTranslation": "这两张地图不同。"
+    },
+    {
+      "id": "word-exact",
+      "english": "exact",
+      "translation": "精确的；准确的",
+      "example": "The exact meeting time is nine.",
+      "exampleTranslation": "给定的精确会面时间是九点。"
+    },
+    {
+      "id": "word-particular",
+      "english": "particular",
+      "translation": "特定的；特指的",
+      "example": "I need a particular map of the park. I need that particular map of the park. That particular map of the park is the one I need. The map I need is that particular map of the park.",
+      "exampleTranslation": "我需要那张特定的公园地图。 我需要那张特定公园地图。 那张特定公园地图就是我需要的。 我需要的是那张特定公园地图。"
+    },
+    {
+      "id": "word-general",
+      "english": "general",
+      "translation": "一般的；总体的",
+      "example": "I need a general map of the island. A general map of the island is what I need. The map I need is a general map of the island.",
+      "exampleTranslation": "我需要一张整个岛屿的一般地图。 整岛一般地图是我需要的。 我需要的地图是整岛一般地图。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I need a particular map of the park and a general map of the island.",
+      "exampleTranslation": "角色需要特定公园地图和整岛一般地图。"
+    },
+    {
+      "id": "word-be",
+      "english": "be",
+      "translation": "是；处于（am/is/are 等词形）",
+      "example": "It is impossible to use route B today. Map A is correct.",
+      "exampleTranslation": "今天无法使用路线B，地图A正确。"
+    },
+    {
+      "id": "word-it",
+      "english": "it",
+      "translation": "它（主格与宾格同形；所有格 its）",
+      "example": "It is impossible to use route B today. Map A is correct.",
+      "exampleTranslation": "今天无法使用路线B，地图A正确。"
+    },
+    {
+      "id": "word-use",
+      "english": "use",
+      "translation": "使用；利用",
+      "example": "It is impossible to use route B today. Map A is correct.",
+      "exampleTranslation": "今天无法使用路线B，地图A正确。"
+    },
+    {
+      "id": "word-route",
+      "english": "route",
+      "translation": "路线",
+      "example": "It is impossible to use route B today. Map A is correct.",
+      "exampleTranslation": "今天无法使用路线B，地图A正确。"
+    },
+    {
+      "id": "word-today",
+      "english": "today",
+      "translation": "今天",
+      "example": "It is impossible to use route B today. Map A is correct.",
+      "exampleTranslation": "今天无法使用路线B，地图A正确。"
+    },
+    {
+      "id": "word-map",
+      "english": "map",
+      "translation": "地图",
+      "example": "It is impossible to use route B today. Map A is correct.",
+      "exampleTranslation": "今天无法使用路线B，地图A正确。"
+    },
+    {
+      "id": "word-fact",
+      "english": "fact",
+      "translation": "事实",
+      "example": "The fact on card A is true.",
+      "exampleTranslation": "资料卡A写的事实是真的。"
+    },
+    {
+      "id": "word-question",
+      "english": "question",
+      "translation": "问题；疑问",
+      "example": "This question is serious.",
+      "exampleTranslation": "角色说这是严肃的问题。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "The information on card B is false. This question is serious.",
+      "exampleTranslation": "资料卡B的信息为假，角色说本次问题严肃。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "The two maps are different. The exact meeting time is nine.",
+      "exampleTranslation": "两张地图不同，精确会面时间九点。"
+    },
+    {
+      "id": "word-meeting",
+      "english": "meeting",
+      "translation": "会议；会面",
+      "example": "The two maps are different. The exact meeting time is nine.",
+      "exampleTranslation": "两张地图不同，精确会面时间九点。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "The two maps are different. The exact meeting time is nine.",
+      "exampleTranslation": "两张地图不同，精确会面时间九点。"
+    },
+    {
+      "id": "word-nine",
+      "english": "nine",
+      "translation": "九",
+      "example": "The two maps are different. The exact meeting time is nine.",
+      "exampleTranslation": "两张地图不同，精确会面时间九点。"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "The number on the independent comparison card is ten.",
+      "exampleTranslation": "独立对比数字卡上的数是十；会面卡的确认时间仍是九点。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need a particular map of the park and a general map of the island.",
+      "exampleTranslation": "角色需要特定公园地图和整岛一般地图。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "I need a general map of the island.",
+      "exampleTranslation": "我需要一张整岛一般地图。"
+    },
+    {
+      "id": "word-of",
+      "english": "of",
+      "translation": "……的；属于",
+      "example": "I need a particular map of the park and a general map of the island.",
+      "exampleTranslation": "角色需要特定公园地图和整岛一般地图。"
+    },
+    {
+      "id": "word-park",
+      "english": "park",
+      "translation": "公园",
+      "example": "I need a particular map of the park and a general map of the island.",
+      "exampleTranslation": "角色需要特定公园地图和整岛一般地图。"
+    },
+    {
+      "id": "word-island",
+      "english": "island",
+      "translation": "岛",
+      "example": "I need a particular map of the park and a general map of the island.",
+      "exampleTranslation": "角色需要特定公园地图和整岛一般地图。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please confirm that the map is correct.",
+      "exampleTranslation": "请核对这张地图是正确的。"
+    },
+    {
+      "id": "word-confirm",
+      "english": "confirm",
+      "translation": "确认",
+      "example": "Please confirm that the map is correct.",
+      "exampleTranslation": "请核对这张地图是正确的。"
+    },
+    {
+      "id": "word-that",
+      "english": "that",
+      "translation": "那；那个（远指；复数 those）",
+      "example": "I need that particular map of the park.",
+      "exampleTranslation": "我需要那张特定公园地图。"
+    },
+    {
+      "id": "word-why",
+      "english": "why",
+      "translation": "为什么",
+      "example": "Please explain why map B is wrong.",
+      "exampleTranslation": "请解释地图B为什么有错。"
+    },
+    {
+      "id": "word-explain",
+      "english": "explain",
+      "translation": "解释；说明",
+      "example": "Please explain why map B is wrong.",
+      "exampleTranslation": "请解释地图B为什么有错。"
+    },
+    {
+      "id": "word-information",
+      "english": "information",
+      "translation": "信息",
+      "example": "The information on card B is false.",
+      "exampleTranslation": "资料卡B的信息不真实。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "accuracy-and-details-group-set-1",
+      "title": "先读本次虚构资料",
+      "wordIds": [
+        "word-impossible",
+        "word-correct",
+        "word-wrong",
+        "word-true",
+        "word-false",
+        "word-serious",
+        "word-different",
+        "word-exact",
+        "word-particular",
+        "word-general",
+        "word-i",
+        "word-be"
+      ]
+    },
+    {
+      "id": "accuracy-and-details-group-set-2",
+      "title": "继续看属性与完整词句",
+      "wordIds": [
+        "word-it",
+        "word-use",
+        "word-route",
+        "word-today",
+        "word-map",
+        "word-fact",
+        "word-question",
+        "word-this",
+        "word-two",
+        "word-meeting",
+        "word-time",
+        "word-nine"
+      ]
+    },
+    {
+      "id": "accuracy-and-details-group-set-3",
+      "title": "先看完整表达，再准备请求",
+      "wordIds": [
+        "word-ten",
+        "word-need",
+        "word-a",
+        "word-of",
+        "word-park",
+        "word-island",
+        "word-please",
+        "word-confirm",
+        "word-that",
+        "word-why",
+        "word-explain",
+        "word-information"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "accuracy",
+      "title": "选择一项核对请求",
+      "values": { "correct": "核对地图A正确", "wrong": "解释地图B错误" }
+    },
+    {
+      "key": "scope",
+      "title": "选择地图范围",
+      "values": { "park": "特定公园地图", "island": "整岛一般地图" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-accuracy-and-details-teach-set-1",
+      "kind": "teach",
+      "title": "先读本次虚构资料",
+      "prompt": "虚构核对卡：路线B今天关闭；地图A正确，地图B有错。资料卡A给出真实事实，资料卡B给出不真实的信息；角色说本次问题严肃。两张地图不同，会面精确时间为9:00，另有独立对比数字卡写十。资料台有一张特定公园地图和一张整岛一般地图。",
+      "requiresWordIds": [],
+      "groupId": "accuracy-and-details-group-set-1"
+    },
+    {
+      "id": "unit-accuracy-and-details-teach-set-2",
+      "kind": "teach",
+      "title": "继续看属性与完整词句",
+      "prompt": "属性和事实直接写在本次资料卡上；按卡片练习，不推断其他人物或物品。",
+      "requiresWordIds": [],
+      "groupId": "accuracy-and-details-group-set-2"
+    },
+    {
+      "id": "unit-accuracy-and-details-teach-set-3",
+      "kind": "teach",
+      "title": "先看完整表达，再准备请求",
+      "prompt": "读完整请求与回答例句，后面保留自己的实际选择。",
+      "requiresWordIds": [],
+      "groupId": "accuracy-and-details-group-set-3"
+    },
+    {
+      "id": "unit-accuracy-and-details-recognize-1",
+      "kind": "recognize",
+      "title": "读第1张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-it",
+        "word-be",
+        "word-impossible",
+        "word-use",
+        "word-route",
+        "word-today",
+        "word-map",
+        "word-correct",
+        "word-wrong"
+      ],
+      "speaker": "情境卡",
+      "line": "It is impossible to use route B today. Map A is correct.",
+      "lineTranslation": "今天无法使用路线B，地图A正确。",
+      "options": [
+        {
+          "id": "accuracy-and-details-recognize-1-right",
+          "english": "It is impossible to use route B today. Map A is correct.",
+          "translation": "今天无法使用路线B，地图A正确。",
+          "wordIds": [
+            "word-it",
+            "word-be",
+            "word-impossible",
+            "word-use",
+            "word-route",
+            "word-today",
+            "word-map",
+            "word-correct"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "accuracy-and-details-recognize-1-other",
+          "english": "Map A is wrong.",
+          "translation": "地图A错误。",
+          "wordIds": ["word-map", "word-be", "word-wrong"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-recognize-2",
+      "kind": "recognize",
+      "title": "读第2张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-map",
+        "word-be",
+        "word-wrong",
+        "word-fact",
+        "word-true",
+        "word-information",
+        "word-false"
+      ],
+      "speaker": "情境卡",
+      "line": "Map B is wrong. The fact on card A is true.",
+      "lineTranslation": "地图B错误，资料卡A的事实为真。",
+      "options": [
+        {
+          "id": "accuracy-and-details-recognize-2-right",
+          "english": "Map B is wrong. The fact on card A is true.",
+          "translation": "地图B错误，资料卡A的事实为真。",
+          "wordIds": ["word-map", "word-be", "word-wrong", "word-fact", "word-true"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "accuracy-and-details-recognize-2-other",
+          "english": "The information on card A is false.",
+          "translation": "资料卡A的信息为假。",
+          "wordIds": ["word-information", "word-be", "word-false"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-recognize-3",
+      "kind": "recognize",
+      "title": "读第3张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-information",
+        "word-false",
+        "word-this",
+        "word-question",
+        "word-serious",
+        "word-be",
+        "word-true"
+      ],
+      "speaker": "情境卡",
+      "line": "The information on card B is false. This question is serious.",
+      "lineTranslation": "资料卡B的信息为假，角色说本次问题严肃。",
+      "options": [
+        {
+          "id": "accuracy-and-details-recognize-3-right",
+          "english": "The information on card B is false. This question is serious.",
+          "translation": "资料卡B的信息为假，角色说本次问题严肃。",
+          "wordIds": [
+            "word-information",
+            "word-false",
+            "word-this",
+            "word-question",
+            "word-serious",
+            "word-be"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "accuracy-and-details-recognize-3-other",
+          "english": "The information on card B is true.",
+          "translation": "资料卡B的信息为真。",
+          "wordIds": ["word-information", "word-be", "word-true"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-recognize-4",
+      "kind": "recognize",
+      "title": "读第4张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-two",
+        "word-map",
+        "word-be",
+        "word-different",
+        "word-exact",
+        "word-meeting",
+        "word-time",
+        "word-nine",
+        "word-ten"
+      ],
+      "speaker": "情境卡",
+      "line": "The two maps are different. The exact meeting time is nine.",
+      "lineTranslation": "两张地图不同，精确会面时间九点。",
+      "options": [
+        {
+          "id": "accuracy-and-details-recognize-4-right",
+          "english": "The two maps are different. The exact meeting time is nine.",
+          "translation": "两张地图不同，精确会面时间九点。",
+          "wordIds": [
+            "word-two",
+            "word-map",
+            "word-be",
+            "word-different",
+            "word-exact",
+            "word-meeting",
+            "word-time",
+            "word-nine"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "accuracy-and-details-recognize-4-other",
+          "english": "The exact meeting time is ten.",
+          "translation": "精确会面时间十点。",
+          "wordIds": ["word-exact", "word-meeting", "word-time", "word-be", "word-ten"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-recognize-5",
+      "kind": "recognize",
+      "title": "读第5张给定资料卡",
+      "prompt": "按这张虚构卡给出的品质或事实选择。",
+      "requiresWordIds": [
+        "word-i",
+        "word-need",
+        "word-a",
+        "word-particular",
+        "word-map",
+        "word-of",
+        "word-park",
+        "word-general",
+        "word-island"
+      ],
+      "speaker": "情境卡",
+      "line": "I need a particular map of the park and a general map of the island.",
+      "lineTranslation": "角色需要特定公园地图和整岛一般地图。",
+      "options": [
+        {
+          "id": "accuracy-and-details-recognize-5-right",
+          "english": "I need a particular map of the park and a general map of the island.",
+          "translation": "角色需要特定公园地图和整岛一般地图。",
+          "wordIds": [
+            "word-i",
+            "word-need",
+            "word-a",
+            "word-particular",
+            "word-map",
+            "word-of",
+            "word-park",
+            "word-general",
+            "word-island"
+          ],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        },
+        {
+          "id": "accuracy-and-details-recognize-5-other",
+          "english": "I need a general map of the park only.",
+          "translation": "角色只需要公园的一般地图。",
+          "wordIds": ["word-i", "word-need", "word-general", "word-map", "word-of", "word-park"],
+          "acceptable": false,
+          "feedback": "这句话表达了另一种意思；请按本页给定的信息选择。"
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-order-correct",
+      "kind": "order",
+      "title": "拼出核对请求",
+      "prompt": "保留请求核对的意思，还没有新的确认回复。",
+      "requiresWordIds": ["word-please", "word-confirm", "word-that", "word-map", "word-be", "word-correct"],
+      "speaker": "你",
+      "tokens": ["Please", "confirm", "that", "the", "map", "is", "correct."],
+      "options": [
+        {
+          "id": "accuracy-and-details-order-correct-right",
+          "english": "Please confirm that the map is correct.",
+          "translation": "请核对这张地图是正确的。",
+          "wordIds": ["word-please", "word-confirm", "word-that", "word-map", "word-be", "word-correct"],
+          "acceptable": true,
+          "feedback": "这句表达符合本页给出的情境。"
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-choose-accuracy",
+      "kind": "choice",
+      "title": "选择一项核对请求",
+      "prompt": "可请求核对地图A正确，或解释地图B为何有错。",
+      "requiresWordIds": [
+        "word-please",
+        "word-confirm",
+        "word-that",
+        "word-map",
+        "word-be",
+        "word-correct",
+        "word-explain",
+        "word-why",
+        "word-wrong"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "accuracy-and-details-choose-accuracy-correct",
+          "english": "Please confirm that map A is correct.",
+          "translation": "请核对地图A正确。",
+          "wordIds": ["word-please", "word-confirm", "word-that", "word-map", "word-be", "word-correct"],
+          "acceptable": true,
+          "feedback": "你选择了核对地图A正确，后面会沿用这个选择。",
+          "effects": { "accuracy": "correct" }
+        },
+        {
+          "id": "accuracy-and-details-choose-accuracy-wrong",
+          "english": "Please explain why map B is wrong.",
+          "translation": "请解释地图B为什么有错。",
+          "wordIds": ["word-please", "word-explain", "word-why", "word-map", "word-be", "word-wrong"],
+          "acceptable": true,
+          "feedback": "你选择了解释地图B错误，后面会沿用这个选择。",
+          "effects": { "accuracy": "wrong" }
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-express-accuracy",
+      "kind": "express",
+      "title": "沿用核对请求",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-please",
+        "word-confirm",
+        "word-that",
+        "word-map",
+        "word-be",
+        "word-correct",
+        "word-explain",
+        "word-why",
+        "word-wrong"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "accuracy": "correct" },
+          "options": [
+            {
+              "id": "accuracy-and-details-accuracy-correct",
+              "english": "Please confirm that map A is correct.",
+              "translation": "请核对地图A正确。",
+              "wordIds": ["word-please", "word-confirm", "word-that", "word-map", "word-be", "word-correct"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Please confirm that map A is correct.",
+                "Could you confirm that map A is correct, please?",
+                "I would like you to confirm that map A is correct."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "accuracy": "wrong" },
+          "options": [
+            {
+              "id": "accuracy-and-details-accuracy-wrong",
+              "english": "Please explain why map B is wrong.",
+              "translation": "请解释地图B为什么有错。",
+              "wordIds": ["word-please", "word-explain", "word-why", "word-map", "word-be", "word-wrong"],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "Please explain why map B is wrong.",
+                "Could you explain why map B is wrong, please?",
+                "I would like you to explain why map B is wrong."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-choose-scope",
+      "kind": "choice",
+      "title": "选择地图范围",
+      "prompt": "特定地图画公园，另一张一般地图画整个岛屿。",
+      "requiresWordIds": [
+        "word-i",
+        "word-need",
+        "word-that",
+        "word-particular",
+        "word-map",
+        "word-of",
+        "word-park",
+        "word-a",
+        "word-general",
+        "word-island"
+      ],
+      "speaker": "你",
+      "options": [
+        {
+          "id": "accuracy-and-details-choose-scope-park",
+          "english": "I need that particular map of the park.",
+          "translation": "我需要那张特定公园地图。",
+          "wordIds": [
+            "word-i",
+            "word-need",
+            "word-that",
+            "word-particular",
+            "word-map",
+            "word-of",
+            "word-park"
+          ],
+          "acceptable": true,
+          "feedback": "你选择了特定公园地图，后面会沿用这个选择。",
+          "effects": { "scope": "park" }
+        },
+        {
+          "id": "accuracy-and-details-choose-scope-island",
+          "english": "I need a general map of the island.",
+          "translation": "我需要一张整岛一般地图。",
+          "wordIds": ["word-i", "word-need", "word-a", "word-general", "word-map", "word-of", "word-island"],
+          "acceptable": true,
+          "feedback": "你选择了整岛一般地图，后面会沿用这个选择。",
+          "effects": { "scope": "island" }
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-express-scope",
+      "kind": "express",
+      "title": "沿用地图范围",
+      "prompt": "沿用刚才的实际选择，保留本课给出的数量、范围或时间。",
+      "requiresWordIds": [
+        "word-i",
+        "word-need",
+        "word-that",
+        "word-particular",
+        "word-map",
+        "word-of",
+        "word-park",
+        "word-a",
+        "word-general",
+        "word-island"
+      ],
+      "speaker": "你",
+      "cases": [
+        {
+          "when": { "scope": "park" },
+          "options": [
+            {
+              "id": "accuracy-and-details-scope-park",
+              "english": "I need that particular map of the park.",
+              "translation": "我需要那张特定公园地图。",
+              "wordIds": [
+                "word-i",
+                "word-need",
+                "word-that",
+                "word-particular",
+                "word-map",
+                "word-of",
+                "word-park"
+              ],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I need that particular map of the park.",
+                "That particular map of the park is the one I need.",
+                "The map I need is that particular map of the park."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "scope": "island" },
+          "options": [
+            {
+              "id": "accuracy-and-details-scope-island",
+              "english": "I need a general map of the island.",
+              "translation": "我需要一张整岛一般地图。",
+              "wordIds": [
+                "word-i",
+                "word-need",
+                "word-a",
+                "word-general",
+                "word-map",
+                "word-of",
+                "word-island"
+              ],
+              "acceptable": true,
+              "feedback": "你按本次选择表达了自己的意思。",
+              "accepted": [
+                "I need a general map of the island.",
+                "A general map of the island is what I need.",
+                "The map I need is a general map of the island."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-accuracy-and-details-review",
+      "kind": "review",
+      "title": "回顾本次实际选择",
+      "prompt": "按本次选择回顾词句和下一步。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "accuracy": "correct", "scope": "park" },
+          "prompt": "这次请求核对地图A正确，并说明需要特定公园地图。核对请求与所需资料分别保留。",
+          "options": [
+            {
+              "id": "accuracy-and-details-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "accuracy-and-details-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "accuracy": "correct", "scope": "island" },
+          "prompt": "这次请求核对地图A正确，并说明需要整岛一般地图。核对请求与所需资料分别保留。",
+          "options": [
+            {
+              "id": "accuracy-and-details-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "accuracy-and-details-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "accuracy": "wrong", "scope": "park" },
+          "prompt": "这次请求解释地图B错误，并说明需要特定公园地图。核对请求与所需资料分别保留。",
+          "options": [
+            {
+              "id": "accuracy-and-details-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "accuracy-and-details-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        },
+        {
+          "when": { "accuracy": "wrong", "scope": "island" },
+          "prompt": "这次请求解释地图B错误，并说明需要整岛一般地图。核对请求与所需资料分别保留。",
+          "options": [
+            {
+              "id": "accuracy-and-details-review-material",
+              "english": "想回看词句，再表达一次",
+              "translation": "回看本课词卡和完整例句。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "可以回看材料，用同一情境再练习。"
+            },
+            {
+              "id": "accuracy-and-details-review-change",
+              "english": "想换一种选择再练习",
+              "translation": "下次用另一种合理选择再试。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "下一次可以换一种选择，继续练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按虚构错误地图、真假资料与精确时间卡练习准确性；可询问错误原因或请求核对，再选特定公园地图或整岛一般地图。",
+    "icon": "compass",
+    "minutes": 14,
+    "order": 161,
+    "theme": "description"
+  }
+}

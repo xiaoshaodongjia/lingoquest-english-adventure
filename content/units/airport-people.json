@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-airport-people",
+  "type": "teaching",
+  "title": "认识机场人员，再向合适的人求助",
+  "description": "使用虚构十号航班的人员照片、跑道和安检示意图，分清起飞与降落，再选择向机组或安检工作人员求助。",
+  "contextDefaults": {
+    "helper": null
+  },
+  "words": [
+    {
+      "id": "word-airline",
+      "english": "airline",
+      "translation": "航空公司",
+      "example": "The airline's pilot, crew and passenger are on the plane.",
+      "exampleTranslation": "这家航空公司的飞行员、机组人员和乘客在飞机上。"
+    },
+    {
+      "id": "word-pilot",
+      "english": "pilot",
+      "translation": "飞行员",
+      "example": "The airline's pilot, crew and passenger are on the plane.",
+      "exampleTranslation": "这家航空公司的飞行员、机组人员和乘客在飞机上。"
+    },
+    {
+      "id": "word-crew",
+      "english": "crew",
+      "translation": "机组人员",
+      "example": "The airline's pilot, crew and passenger are on the plane. I need the crew. Can the crew help me, please? Could the crew help me, please? May I ask the crew for help, please? I'd like help from the crew, please.",
+      "exampleTranslation": "这家航空公司的飞行员、机组人员和乘客在飞机上。 我需要找机组人员。 可以请机组人员帮我吗？ 可以请机组人员帮我吗？ 可以请机组人员帮我吗？ 可以请机组人员帮我吗？"
+    },
+    {
+      "id": "word-passenger",
+      "english": "passenger",
+      "translation": "乘客",
+      "example": "The airline's pilot, crew and passenger are on the plane.",
+      "exampleTranslation": "这家航空公司的飞行员、机组人员和乘客在飞机上。"
+    },
+    {
+      "id": "word-plane",
+      "english": "plane",
+      "translation": "飞机",
+      "example": "The airline's pilot, crew and passenger are on the plane. The plane lands on the runway.",
+      "exampleTranslation": "这家航空公司的飞行员、机组人员和乘客在飞机上。 飞机在跑道上降落。"
+    },
+    {
+      "id": "word-runway",
+      "english": "runway",
+      "translation": "跑道",
+      "example": "The plane lands on the runway.",
+      "exampleTranslation": "飞机在跑道上降落。"
+    },
+    {
+      "id": "word-land",
+      "english": "land",
+      "translation": "降落",
+      "example": "The plane lands on the runway.",
+      "exampleTranslation": "飞机在跑道上降落。"
+    },
+    {
+      "id": "word-takeoff",
+      "english": "takeoff",
+      "translation": "起飞（名词）",
+      "example": "Takeoff is at ten.",
+      "exampleTranslation": "起飞时间是十点。"
+    },
+    {
+      "id": "word-security",
+      "english": "security",
+      "translation": "安全检查；安检",
+      "example": "The officer is at security.",
+      "exampleTranslation": "工作人员在安检处。"
+    },
+    {
+      "id": "word-officer",
+      "english": "officer",
+      "translation": "官员；工作人员",
+      "example": "The officer is at security. I need the officer. Can the officer help me, please? Could the officer help me, please? May I ask the officer for help, please? I'd like help from the officer, please.",
+      "exampleTranslation": "工作人员在安检处。 我需要找那位工作人员。 可以请那位工作人员帮我吗？ 可以请那位工作人员帮我吗？ 可以请那位工作人员帮我吗？ 可以请那位工作人员帮我吗？"
+    },
+    {
+      "id": "word-ten",
+      "english": "ten",
+      "translation": "十",
+      "example": "Takeoff is at ten.",
+      "exampleTranslation": "起飞时间是十点。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need the crew. I need the officer.",
+      "exampleTranslation": "我需要找机组人员。 我需要找那位工作人员。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can the crew help me, please? Can the officer help me, please?",
+      "exampleTranslation": "可以请机组人员帮我吗？ 可以请那位工作人员帮我吗？"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Can the crew help me, please? Can the officer help me, please?",
+      "exampleTranslation": "可以请机组人员帮我吗？ 可以请那位工作人员帮我吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can the crew help me, please? Can the officer help me, please?",
+      "exampleTranslation": "可以请机组人员帮我吗？ 可以请那位工作人员帮我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-airport-people-1",
+      "title": "机场人员与飞机",
+      "wordIds": ["word-airline", "word-pilot", "word-crew", "word-passenger", "word-plane"]
+    },
+    {
+      "id": "group-airport-people-2",
+      "title": "跑道、起飞与安检",
+      "wordIds": ["word-runway", "word-land", "word-takeoff", "word-security", "word-officer"]
+    },
+    {
+      "id": "group-airport-people-3",
+      "title": "按对象礼貌求助",
+      "wordIds": ["word-ten", "word-need", "word-can", "word-help", "word-please"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "helper",
+      "title": "本次选择的模拟求助对象",
+      "values": {
+        "crew": "飞机上的机组人员",
+        "officer": "安检处的工作人员"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-airport-people-teach-1",
+      "kind": "teach",
+      "title": "机场人员与飞机",
+      "prompt": "这是一组虚构人员照片；先读词卡与完整求助说法，角色与位置由照片给定。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-people-1"
+    },
+    {
+      "id": "unit-airport-people-teach-2",
+      "kind": "teach",
+      "title": "跑道、起飞与安检",
+      "prompt": "land 是基本动词，lands 是词形；takeoff 在这里是名词。所有时间和地点仅属于此模拟图。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-people-2"
+    },
+    {
+      "id": "unit-airport-people-teach-3",
+      "kind": "teach",
+      "title": "按对象礼貌求助",
+      "prompt": "先读机组与工作人员两种完整求助说法，再选择一个场景。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-people-3"
+    },
+    {
+      "id": "unit-airport-people-people",
+      "kind": "recognize",
+      "title": "读懂航班人员照片",
+      "prompt": "照片标签给定一位飞行员、机组人员和一位乘客都在这架飞机上。选与照片一致的说明。",
+      "requiresWordIds": [
+        "word-airline",
+        "word-pilot",
+        "word-crew",
+        "word-passenger",
+        "word-plane",
+        "word-officer",
+        "word-security"
+      ],
+      "speaker": "虚构十号航班的照片标签",
+      "line": "The airline's pilot, crew and passenger are on the plane.",
+      "lineTranslation": "这家航空公司的飞行员、机组人员和乘客在飞机上。",
+      "options": [
+        {
+          "id": "airport-people-people-match",
+          "english": "The airline's pilot, crew and passenger are on the plane.",
+          "translation": "这家航空公司的飞行员、机组人员和乘客在飞机上。",
+          "wordIds": ["word-airline", "word-pilot", "word-crew", "word-passenger", "word-plane"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这家航空公司的飞行员、机组人员和乘客在飞机上。"
+        },
+        {
+          "id": "airport-people-people-other",
+          "english": "The officer is at security.",
+          "translation": "工作人员在安检处。",
+          "wordIds": ["word-officer", "word-security"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这家航空公司的飞行员、机组人员和乘客在飞机上。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-people-landing",
+      "kind": "recognize",
+      "title": "分清跑道上的降落动作",
+      "prompt": "这张图给定飞机正在降落，不是在登机口。land 是基本动词；本句 lands 是同一个词的词形。",
+      "requiresWordIds": ["word-plane", "word-land", "word-runway"],
+      "speaker": "模拟资料卡",
+      "line": "The plane lands on the runway.",
+      "lineTranslation": "飞机在跑道上降落。",
+      "options": [
+        {
+          "id": "airport-people-landing-match",
+          "english": "The plane lands on the runway.",
+          "translation": "飞机在跑道上降落。",
+          "wordIds": ["word-plane", "word-land", "word-runway"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：飞机在跑道上降落。"
+        },
+        {
+          "id": "airport-people-landing-other",
+          "english": "The plane is on the runway.",
+          "translation": "飞机在跑道上。",
+          "wordIds": ["word-plane", "word-runway"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“飞机在跑道上降落。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-people-takeoff",
+      "kind": "recognize",
+      "title": "看起飞时间标签",
+      "prompt": "虚构十号航班的卡写着起飞10:00。takeoff 在这里是名词“起飞”；动词短语 take off 与它分开理解。",
+      "requiresWordIds": ["word-takeoff", "word-ten", "word-plane", "word-land"],
+      "speaker": "模拟资料卡",
+      "line": "Takeoff is at ten.",
+      "lineTranslation": "起飞时间是十点。",
+      "options": [
+        {
+          "id": "airport-people-takeoff-match",
+          "english": "Takeoff is at ten.",
+          "translation": "起飞时间是十点。",
+          "wordIds": ["word-takeoff", "word-ten"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：起飞时间是十点。"
+        },
+        {
+          "id": "airport-people-takeoff-other",
+          "english": "The plane lands at ten.",
+          "translation": "飞机在十点降落。",
+          "wordIds": ["word-plane", "word-land", "word-ten"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“起飞时间是十点。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-people-security",
+      "kind": "recognize",
+      "title": "找到安检处的人",
+      "prompt": "此模拟地图把安检工作人员标在 security。选地图上给定的位置。",
+      "requiresWordIds": ["word-officer", "word-security", "word-passenger", "word-plane"],
+      "speaker": "模拟资料卡",
+      "line": "The officer is at security.",
+      "lineTranslation": "工作人员在安检处。",
+      "options": [
+        {
+          "id": "airport-people-security-match",
+          "english": "The officer is at security.",
+          "translation": "工作人员在安检处。",
+          "wordIds": ["word-officer", "word-security"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：工作人员在安检处。"
+        },
+        {
+          "id": "airport-people-security-other",
+          "english": "The passenger is on the plane.",
+          "translation": "乘客在飞机上。",
+          "wordIds": ["word-passenger", "word-plane"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“工作人员在安检处。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-people-order-land",
+      "kind": "order",
+      "title": "拼出飞机降落的整句",
+      "prompt": "按先前跑道图的给定动作拼句，不把它说成起飞。",
+      "requiresWordIds": ["word-plane", "word-land", "word-runway"],
+      "tokens": ["The plane", "lands", "on the runway"],
+      "options": [
+        {
+          "id": "airport-people-order-land-sentence",
+          "english": "The plane lands on the runway.",
+          "translation": "飞机在跑道上降落。",
+          "wordIds": ["word-plane", "word-land", "word-runway"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：飞机在跑道上降落。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-people-choose-helper",
+      "kind": "choice",
+      "title": "选择一个模拟求助场景",
+      "prompt": "两张独立场景卡都允许求助：在飞机上找机组，或在安检处找工作人员。选择本次想练的场景。",
+      "requiresWordIds": ["word-need", "word-crew", "word-officer"],
+      "speaker": "机场帮助台接待员",
+      "line": "The crew are on the plane. The officer is at security.",
+      "lineTranslation": "机组人员在飞机上，工作人员在安检处。",
+      "clarification": {
+        "english": "Where is the officer?",
+        "translation": "工作人员在哪里？",
+        "reply": "The officer is at security.",
+        "replyTranslation": "工作人员在安检处。"
+      },
+      "options": [
+        {
+          "id": "airport-people-choose-helper-crew",
+          "english": "I need the crew.",
+          "translation": "我需要找机组人员。",
+          "wordIds": ["word-need", "word-crew"],
+          "acceptable": true,
+          "feedback": "你选择了“机组”，后续按这个真实选择表达。",
+          "effects": {
+            "helper": "crew"
+          }
+        },
+        {
+          "id": "airport-people-choose-helper-officer",
+          "english": "I need the officer.",
+          "translation": "我需要找那位工作人员。",
+          "wordIds": ["word-need", "word-officer"],
+          "acceptable": true,
+          "feedback": "你选择了“安检工作人员”，后续按这个真实选择表达。",
+          "effects": {
+            "helper": "officer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-people-express-help",
+      "kind": "express",
+      "title": "按实际对象礼貌求助",
+      "prompt": "自己请求刚才选择的人提供帮助；这一步提出请求，随后会读到明确模拟回复。",
+      "requiresWordIds": ["word-crew", "word-can", "word-help", "word-please", "word-officer"],
+      "speaker": "机场帮助台接待员",
+      "cases": [
+        {
+          "when": {
+            "helper": "crew"
+          },
+          "prompt": "你选择了飞机上的机组人员。请向帮助台表达想向他们求助。",
+          "line": "Who would you like help from?",
+          "lineTranslation": "你想得到谁的帮助？",
+          "options": [
+            {
+              "id": "airport-people-express-help-crew",
+              "english": "Can the crew help me, please?",
+              "translation": "可以请机组人员帮我吗？",
+              "wordIds": ["word-crew", "word-can", "word-help", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Yes. The crew can help you here.”——可以，机组人员可以在这里帮助你。回复确认的是本次可求助，没有代替你完成其他机场手续。",
+              "accepted": [
+                "Could the crew help me, please?",
+                "May I ask the crew for help, please?",
+                "I'd like help from the crew, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "helper": "officer"
+          },
+          "prompt": "你选择了安检处的工作人员。请向帮助台表达想向他们求助。",
+          "line": "Who would you like help from?",
+          "lineTranslation": "你想得到谁的帮助？",
+          "options": [
+            {
+              "id": "airport-people-express-help-officer",
+              "english": "Can the officer help me, please?",
+              "translation": "可以请那位工作人员帮我吗？",
+              "wordIds": ["word-officer", "word-can", "word-help", "word-please"],
+              "acceptable": true,
+              "feedback": "接待员明确模拟回复：“Yes. The officer can help you here.”——可以，工作人员可以在这里帮助你。回复确认的是本次可求助，没有代替你完成其他机场手续。",
+              "accepted": [
+                "Could the officer help me, please?",
+                "May I ask the officer for help, please?",
+                "I'd like help from the officer, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-people-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "helper": "crew"
+          },
+          "prompt": "你读了虚构航班的人员、跑道降落、名词 takeoff 和安检图。本次实际选择向机组人员求助；接待员明确确认对方在本模拟场景可以帮助你。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-people-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-people-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "helper": "officer"
+          },
+          "prompt": "你读了虚构航班的人员、跑道降落、名词 takeoff 和安检图。本次实际选择向安检工作人员求助；接待员明确确认对方在本模拟场景可以帮助你。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "airport-people-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "airport-people-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "使用虚构十号航班的人员照片、跑道和安检示意图，分清起飞与降落，再选择向机组或安检工作人员求助。",
+    "icon": "plane",
+    "minutes": 12,
+    "order": 60,
+    "theme": "travel"
+  }
+}

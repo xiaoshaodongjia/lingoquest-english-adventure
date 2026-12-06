@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-scenario-food-second",
+  "type": "teaching",
+  "title": "核对谷物和配料",
+  "description": "核对谷物和配料，先学词句，再辨认、拼句并表达计划。",
+  "words": [
+    {
+      "id": "word-couscous",
+      "english": "couscous",
+      "translation": "库斯库斯；粗粒小麦粉食品",
+      "example": "The menu offers couscous with vegetables.",
+      "exampleTranslation": "菜单上有配蔬菜的库斯库斯。"
+    },
+    {
+      "id": "word-quinoa",
+      "english": "quinoa",
+      "translation": "藜麦",
+      "example": "The bowl contains quinoa and vegetables.",
+      "exampleTranslation": "这碗食物里有藜麦和蔬菜。"
+    },
+    {
+      "id": "word-buckwheat",
+      "english": "buckwheat",
+      "translation": "荞麦",
+      "example": "These noodles are made from buckwheat.",
+      "exampleTranslation": "这些面条用荞麦制成。"
+    },
+    {
+      "id": "word-rye",
+      "english": "rye",
+      "translation": "黑麦",
+      "example": "The bakery sells rye bread. I will choose rye bread. I am going to choose rye bread. I plan to choose rye bread.",
+      "exampleTranslation": "这家面包店出售黑麦面包。 我会选择黑麦面包。 我打算选择黑麦面包。 我计划选择黑麦面包。"
+    },
+    {
+      "id": "word-sesame",
+      "english": "sesame",
+      "translation": "芝麻",
+      "example": "The bread has sesame on top. I will ask for food without sesame. I am going to ask for food without sesame. I plan to ask for food without sesame.",
+      "exampleTranslation": "面包上有芝麻。 我会请求不含芝麻的食物。 我打算请求不含芝麻的食物。 我计划请求不含芝麻的食物。"
+    },
+    {
+      "id": "word-cumin",
+      "english": "cumin",
+      "translation": "孜然",
+      "example": "The dish contains cumin.",
+      "exampleTranslation": "这道菜里有孜然。"
+    },
+    {
+      "id": "word-cinnamon",
+      "english": "cinnamon",
+      "translation": "肉桂",
+      "example": "There is cinnamon in this cake.",
+      "exampleTranslation": "这个蛋糕里有肉桂。"
+    },
+    {
+      "id": "word-turmeric",
+      "english": "turmeric",
+      "translation": "姜黄",
+      "example": "Turmeric gives the rice a yellow colour.",
+      "exampleTranslation": "姜黄让米饭呈现黄色。"
+    },
+    {
+      "id": "word-i",
+      "english": "I",
+      "translation": "我（主格；宾格 me、所有格 my 属于词形教学）",
+      "example": "I am a student.",
+      "exampleTranslation": "我是一名学生。I 在英文中总是大写；这里由虚构人物林说。"
+    },
+    {
+      "id": "word-you",
+      "english": "you",
+      "translation": "你；你们（主格与宾格同形）",
+      "example": "You are my friend.",
+      "exampleTranslation": "你是我的朋友。这里林对来访朋友说。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-ask",
+      "english": "ask",
+      "translation": "问；请求",
+      "example": "I'd like to ask a question. I'd like to ask a question. Where is the information center? Could you tell me where the information center is? Where can I find the information center, please? They ask a question.",
+      "exampleTranslation": "我想问一个问题。 我想问一个问题。信息中心在哪里？ 可以告诉我信息中心在哪里吗？ 请问在哪里能找到信息中心？ 他们问一个问题。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in.",
+      "exampleTranslation": "我想办理值机。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I need water, please. I'd like some water, please. Could I have some water, please? I need help, please. I'd like some help, please. Could you help me, please?",
+      "exampleTranslation": "我需要水，谢谢。 我想要一些水，谢谢。 可以请你给我一些水吗？ 我需要帮助，谢谢。 我想要一些帮助，谢谢。 可以请你帮助我吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-scenario-food-second-1",
+      "title": "本节词卡 1",
+      "wordIds": [
+        "word-couscous",
+        "word-quinoa",
+        "word-buckwheat",
+        "word-rye",
+        "word-sesame",
+        "word-cumin",
+        "word-cinnamon",
+        "word-turmeric"
+      ]
+    },
+    {
+      "id": "group-scenario-food-second-expressions",
+      "title": "完整计划表达",
+      "wordIds": ["word-i", "word-you", "word-please", "word-ask", "word-check", "word-need"]
+    }
+  ],
+  "contextDefaults": { "choice1": null },
+  "resultFields": [
+    {
+      "key": "choice1",
+      "title": "这次想练的计划 1",
+      "values": { "a": "我会选择黑麦面包。", "b": "我会请求不含芝麻的食物。" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-scenario-food-second-teach-1",
+      "kind": "teach",
+      "title": "本节词卡 1",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-food-second-1"
+    },
+    {
+      "id": "unit-scenario-food-second-teach-2",
+      "kind": "teach",
+      "title": "完整计划表达",
+      "prompt": "先读词义和完整双语例句，再在这个模拟场景中练习。",
+      "requiresWordIds": [],
+      "groupId": "group-scenario-food-second-expressions"
+    },
+    {
+      "id": "unit-scenario-food-second-recognize-1",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 couscous 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The menu offers couscous with vegetables.",
+      "lineTranslation": "菜单上有配蔬菜的库斯库斯。",
+      "requiresWordIds": ["word-couscous", "word-quinoa"],
+      "options": [
+        {
+          "id": "unit-scenario-food-second-recognize-1-target",
+          "english": "couscous",
+          "translation": "库斯库斯；粗粒小麦粉食品",
+          "wordIds": ["word-couscous"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-second-recognize-1-other",
+          "english": "quinoa",
+          "translation": "藜麦",
+          "wordIds": ["word-quinoa"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-second-recognize-2",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 buckwheat 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "These noodles are made from buckwheat.",
+      "lineTranslation": "这些面条用荞麦制成。",
+      "requiresWordIds": ["word-buckwheat", "word-rye"],
+      "options": [
+        {
+          "id": "unit-scenario-food-second-recognize-2-target",
+          "english": "buckwheat",
+          "translation": "荞麦",
+          "wordIds": ["word-buckwheat"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-second-recognize-2-other",
+          "english": "rye",
+          "translation": "黑麦",
+          "wordIds": ["word-rye"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-second-recognize-3",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 sesame 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "The bread has sesame on top.",
+      "lineTranslation": "面包上有芝麻。",
+      "requiresWordIds": ["word-sesame", "word-cumin"],
+      "options": [
+        {
+          "id": "unit-scenario-food-second-recognize-3-target",
+          "english": "sesame",
+          "translation": "芝麻",
+          "wordIds": ["word-sesame"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-second-recognize-3-other",
+          "english": "cumin",
+          "translation": "孜然",
+          "wordIds": ["word-cumin"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-second-recognize-4",
+      "kind": "recognize",
+      "title": "在句子中辨认词义",
+      "prompt": "这句话中的 cinnamon 在本场景表示什么？",
+      "speaker": "同伴 Alex",
+      "line": "There is cinnamon in this cake.",
+      "lineTranslation": "这个蛋糕里有肉桂。",
+      "requiresWordIds": ["word-cinnamon", "word-turmeric"],
+      "options": [
+        {
+          "id": "unit-scenario-food-second-recognize-4-target",
+          "english": "cinnamon",
+          "translation": "肉桂",
+          "wordIds": ["word-cinnamon"],
+          "acceptable": true,
+          "feedback": "这个词义符合当前句子。"
+        },
+        {
+          "id": "unit-scenario-food-second-recognize-4-other",
+          "english": "turmeric",
+          "translation": "姜黄",
+          "wordIds": ["word-turmeric"],
+          "acceptable": false,
+          "feedback": "这是另一个已教词，回到句子确认当前的词。"
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-second-order",
+      "kind": "order",
+      "title": "拼出一项完整计划",
+      "prompt": "按给定中文意思拼句：我会选择黑麦面包。",
+      "requiresWordIds": ["word-rye", "word-i"],
+      "tokens": ["I", "will", "choose", "rye", "bread."],
+      "options": [
+        {
+          "id": "unit-scenario-food-second-order-plan",
+          "english": "I will choose rye bread.",
+          "translation": "我会选择黑麦面包。",
+          "wordIds": ["word-rye", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will choose rye bread.",
+            "I am going to choose rye bread.",
+            "I plan to choose rye bread."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-second-choose-choice1",
+      "kind": "choice",
+      "title": "选择这次要表达的计划",
+      "prompt": "两个计划都可以。选择本次想说的一项，后面的表达沿用你的选择。",
+      "requiresWordIds": [
+        "word-rye",
+        "word-sesame",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "options": [
+        {
+          "id": "unit-scenario-food-second-choose-choice1-a",
+          "english": "I will choose rye bread.",
+          "translation": "我会选择黑麦面包。",
+          "wordIds": ["word-rye", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will choose rye bread.",
+            "I am going to choose rye bread.",
+            "I plan to choose rye bread."
+          ],
+          "effects": { "choice1": "a" }
+        },
+        {
+          "id": "unit-scenario-food-second-choose-choice1-b",
+          "english": "I will ask for food without sesame.",
+          "translation": "我会请求不含芝麻的食物。",
+          "wordIds": ["word-sesame", "word-i"],
+          "acceptable": true,
+          "feedback": "已记录你这次想练的计划。",
+          "accepted": [
+            "I will ask for food without sesame.",
+            "I am going to ask for food without sesame.",
+            "I plan to ask for food without sesame."
+          ],
+          "effects": { "choice1": "b" }
+        }
+      ]
+    },
+    {
+      "id": "unit-scenario-food-second-express-choice1",
+      "kind": "express",
+      "title": "自己说清这项计划",
+      "prompt": "先自己表达，再对照刚才选定的计划。",
+      "speaker": "同伴 Alex",
+      "line": "What will you do next?",
+      "lineTranslation": "接下来你会做什么？",
+      "requiresWordIds": [
+        "word-rye",
+        "word-sesame",
+        "word-i",
+        "word-you",
+        "word-please",
+        "word-ask",
+        "word-check",
+        "word-need"
+      ],
+      "cases": [
+        {
+          "when": { "choice1": "a" },
+          "options": [
+            {
+              "id": "unit-scenario-food-second-express-choice1-a",
+              "english": "I will choose rye bread.",
+              "translation": "我会选择黑麦面包。",
+              "wordIds": ["word-rye", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will choose rye bread.",
+                "I am going to choose rye bread.",
+                "I plan to choose rye bread."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "choice1": "b" },
+          "options": [
+            {
+              "id": "unit-scenario-food-second-express-choice1-b",
+              "english": "I will ask for food without sesame.",
+              "translation": "我会请求不含芝麻的食物。",
+              "wordIds": ["word-sesame", "word-i"],
+              "acceptable": true,
+              "feedback": "已记录你这次想练的计划。",
+              "accepted": [
+                "I will ask for food without sesame.",
+                "I am going to ask for food without sesame.",
+                "I plan to ask for food without sesame."
+              ]
+            }
+          ]
+        }
+      ],
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "What will you do next?",
+        "replyTranslation": "接下来你会做什么？"
+      }
+    },
+    {
+      "id": "unit-scenario-food-second-review",
+      "kind": "review",
+      "title": "带走本场景的表达",
+      "prompt": "回顾这次练过的词句。计划表示练习中选择的下一步。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "unit-scenario-food-second-review-done",
+          "english": "I will practice these expressions again.",
+          "translation": "我会再练这些表达。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "这次课程已完成，可以继续本组下一课或进入阶段测验。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "order": 309,
+    "theme": "food",
+    "summary": "2500词进阶场景 · 新食材与香草调味",
+    "minutes": 10
+  }
+}

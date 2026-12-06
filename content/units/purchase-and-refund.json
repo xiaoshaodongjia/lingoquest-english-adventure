@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-purchase-and-refund",
+  "type": "teaching",
+  "title": "读优惠与样例收据，再请求退款或换货",
+  "description": "在虚构店铺卡上认识折扣、促销、优惠、交易和便宜货，再按已给定八元围巾收据请求模拟退款或同款换货。",
+  "contextDefaults": { "action": null },
+  "words": [
+    {
+      "id": "word-discount",
+      "english": "discount",
+      "translation": "折扣",
+      "example": "The scarf is on sale. The discount is two yuan.",
+      "exampleTranslation": "围巾在促销；折扣是两元。"
+    },
+    {
+      "id": "word-sale",
+      "english": "sale",
+      "translation": "促销；出售",
+      "example": "The scarf is on sale. The discount is two yuan. This item is on sale.",
+      "exampleTranslation": "围巾在促销；折扣是两元。 这件商品在促销。"
+    },
+    {
+      "id": "word-offer",
+      "english": "offer",
+      "translation": "优惠；提议",
+      "example": "This offer is a good deal.",
+      "exampleTranslation": "这个优惠是一笔划算的交易。"
+    },
+    {
+      "id": "word-deal",
+      "english": "deal",
+      "translation": "交易；划算的交易",
+      "example": "This offer is a good deal.",
+      "exampleTranslation": "这个优惠是一笔划算的交易。"
+    },
+    {
+      "id": "word-bargain",
+      "english": "bargain",
+      "translation": "便宜货",
+      "example": "The scarf is a bargain at eight yuan. A refund of eight yuan is available.",
+      "exampleTranslation": "这条八元围巾是便宜货；八元退款可以申请。"
+    },
+    {
+      "id": "word-refund",
+      "english": "refund",
+      "translation": "退款",
+      "example": "The scarf is a bargain at eight yuan. A refund of eight yuan is available. I would like a refund. Could I have a refund for this scarf, please?",
+      "exampleTranslation": "这条八元围巾是便宜货；八元退款可以申请。 我想退款。 可以请你给这条围巾退款吗？"
+    },
+    {
+      "id": "word-exchange",
+      "english": "exchange",
+      "translation": "换货；交换",
+      "example": "An exchange is available for this sample purchase. I would like an exchange. Could I have an exchange for this scarf, please?",
+      "exampleTranslation": "这笔样例购买可以申请换货。 我想换货。 可以请你给这条围巾换货吗？"
+    },
+    {
+      "id": "word-purchase",
+      "english": "purchase",
+      "translation": "购买；购得的物品",
+      "example": "An exchange is available for this sample purchase.",
+      "exampleTranslation": "这笔样例购买可以申请换货。"
+    },
+    {
+      "id": "word-product",
+      "english": "product",
+      "translation": "产品",
+      "example": "The scarf is a product. It is the item on the receipt.",
+      "exampleTranslation": "围巾是一个产品；它是收据上的那件商品。"
+    },
+    {
+      "id": "word-item",
+      "english": "item",
+      "translation": "物品；一件商品",
+      "example": "The scarf is a product. It is the item on the receipt. This item is on sale.",
+      "exampleTranslation": "围巾是一个产品；它是收据上的那件商品。 这件商品在促销。"
+    },
+    {
+      "id": "word-scarf",
+      "english": "scarf",
+      "translation": "围巾",
+      "example": "The scarf is on sale. The discount is two yuan. The scarf is a bargain at eight yuan. A refund of eight yuan is available. The scarf is a product. It is the item on the receipt. Could I have a refund for this scarf, please? Can I have a refund for this scarf, please? I'd like a refund for this scarf, please. May I have a refund for this scarf, please? Could I have an exchange for this scarf, please? Can I have an exchange for this scarf, please? I'd like an exchange for this scarf, please. May I have an exchange for this scarf, please?",
+      "exampleTranslation": "围巾在促销；折扣是两元。 这条八元围巾是便宜货；八元退款可以申请。 围巾是一个产品；它是收据上的那件商品。 可以请你给这条围巾退款吗？ 可以请你给这条围巾退款吗？ 可以请你给这条围巾退款吗？ 可以请你给这条围巾退款吗？ 可以请你给这条围巾换货吗？ 可以请你给这条围巾换货吗？ 可以请你给这条围巾换货吗？ 可以请你给这条围巾换货吗？"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "The scarf is on sale. The discount is two yuan.",
+      "exampleTranslation": "围巾在促销；折扣是两元。"
+    },
+    {
+      "id": "word-eight",
+      "english": "eight",
+      "translation": "八",
+      "example": "The scarf is a bargain at eight yuan. A refund of eight yuan is available.",
+      "exampleTranslation": "这条八元围巾是便宜货；八元退款可以申请。"
+    },
+    {
+      "id": "word-this",
+      "english": "this",
+      "translation": "这；这个（近指；复数 these）",
+      "example": "This offer is a good deal. An exchange is available for this sample purchase. This item is on sale.",
+      "exampleTranslation": "这个优惠是一笔划算的交易。 这笔样例购买可以申请换货。 这件商品在促销。"
+    },
+    {
+      "id": "word-a",
+      "english": "a",
+      "translation": "一；一个（不定冠词；元音音素前用 an）",
+      "example": "This offer is a good deal. The scarf is a bargain at eight yuan. A refund of eight yuan is available. An exchange is available for this sample purchase. The scarf is a product. It is the item on the receipt. I would like a refund. I would like an exchange. Could I have a refund for this scarf, please? Could I have an exchange for this scarf, please?",
+      "exampleTranslation": "这个优惠是一笔划算的交易。 这条八元围巾是便宜货；八元退款可以申请。 这笔样例购买可以申请换货。 围巾是一个产品；它是收据上的那件商品。 我想退款。 我想换货。 可以请你给这条围巾退款吗？ 可以请你给这条围巾换货吗？"
+    },
+    {
+      "id": "word-good",
+      "english": "good",
+      "translation": "好的；不错的",
+      "example": "This offer is a good deal.",
+      "exampleTranslation": "这个优惠是一笔划算的交易。"
+    },
+    {
+      "id": "word-available",
+      "english": "available",
+      "translation": "有空的；可用的",
+      "example": "The scarf is a bargain at eight yuan. A refund of eight yuan is available. An exchange is available for this sample purchase.",
+      "exampleTranslation": "这条八元围巾是便宜货；八元退款可以申请。 这笔样例购买可以申请换货。"
+    },
+    {
+      "id": "word-for",
+      "english": "for",
+      "translation": "为；给；为了",
+      "example": "An exchange is available for this sample purchase.",
+      "exampleTranslation": "这笔样例购买可以申请换货。"
+    },
+    {
+      "id": "word-on",
+      "english": "on",
+      "translation": "在……上面；在（某日）",
+      "example": "The scarf is a product. It is the item on the receipt.",
+      "exampleTranslation": "围巾是一个产品；它是收据上的那件商品。"
+    },
+    {
+      "id": "word-receipt",
+      "english": "receipt",
+      "translation": "收据",
+      "example": "The scarf is a product. It is the item on the receipt.",
+      "exampleTranslation": "围巾是一个产品；它是收据上的那件商品。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I would like a refund. I would like an exchange.",
+      "exampleTranslation": "我想退款。 我想换货。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Could I have a refund for this scarf, please? Could I have an exchange for this scarf, please?",
+      "exampleTranslation": "可以请你给这条围巾退款吗？ 可以请你给这条围巾换货吗？"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Could I have a refund for this scarf, please? Could I have an exchange for this scarf, please?",
+      "exampleTranslation": "可以请你给这条围巾退款吗？ 可以请你给这条围巾换货吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Could I have a refund for this scarf, please? Could I have an exchange for this scarf, please?",
+      "exampleTranslation": "可以请你给这条围巾退款吗？ 可以请你给这条围巾换货吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-purchase-and-refund-1",
+      "title": "促销、折扣、优惠和交易",
+      "wordIds": [
+        "word-discount",
+        "word-sale",
+        "word-offer",
+        "word-deal",
+        "word-bargain",
+        "word-refund",
+        "word-exchange",
+        "word-purchase"
+      ]
+    },
+    {
+      "id": "group-purchase-and-refund-2",
+      "title": "便宜货、退款和换货",
+      "wordIds": [
+        "word-product",
+        "word-item",
+        "word-scarf",
+        "word-two",
+        "word-eight",
+        "word-this",
+        "word-a",
+        "word-good"
+      ]
+    },
+    {
+      "id": "group-purchase-and-refund-3",
+      "title": "购买产品与完整售后请求",
+      "wordIds": [
+        "word-available",
+        "word-for",
+        "word-on",
+        "word-receipt",
+        "word-like",
+        "word-can",
+        "word-have",
+        "word-please"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "action",
+      "title": "本次获得明确完成回复的模拟售后",
+      "values": { "refund": "八元样例退款完成", "exchange": "同款样例围巾换货完成" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-purchase-and-refund-teach-1",
+      "kind": "teach",
+      "title": "促销、折扣、优惠和交易",
+      "prompt": "原价十元、折扣两元、促销价八元全部直接给定，不需要计算。",
+      "requiresWordIds": [],
+      "groupId": "group-purchase-and-refund-1"
+    },
+    {
+      "id": "unit-purchase-and-refund-teach-2",
+      "kind": "teach",
+      "title": "便宜货、退款和换货",
+      "prompt": "本课八元虚构收据允许退款或同款换货；refund / exchange 是不同选项。",
+      "requiresWordIds": [],
+      "groupId": "group-purchase-and-refund-2"
+    },
+    {
+      "id": "unit-purchase-and-refund-teach-3",
+      "kind": "teach",
+      "title": "购买产品与完整售后请求",
+      "prompt": "a refund / an exchange 使用正确冠词。完整请求之后，明确模拟回复才确认完成。",
+      "requiresWordIds": [],
+      "groupId": "group-purchase-and-refund-3"
+    },
+    {
+      "id": "unit-purchase-and-refund-discount-sale",
+      "kind": "recognize",
+      "title": "读给定促销和折扣",
+      "prompt": "11月25日模拟优惠卡直接给出围巾原价十元、折扣两元、促销价八元。只读卡，不让你计算。",
+      "requiresWordIds": ["word-scarf", "word-sale", "word-discount", "word-two", "word-eight"],
+      "speaker": "模拟资料卡",
+      "line": "The scarf is on sale. The discount is two yuan.",
+      "lineTranslation": "围巾在促销；折扣是两元。",
+      "options": [
+        {
+          "id": "purchase-and-refund-discount-sale-match",
+          "english": "The scarf is on sale. The discount is two yuan.",
+          "translation": "围巾在促销；折扣是两元。",
+          "wordIds": ["word-scarf", "word-sale", "word-discount", "word-two"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：围巾在促销；折扣是两元。"
+        },
+        {
+          "id": "purchase-and-refund-discount-sale-other",
+          "english": "The scarf is on sale. The discount is eight yuan.",
+          "translation": "围巾在促销；折扣是八元。",
+          "wordIds": ["word-scarf", "word-sale", "word-discount", "word-eight"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“围巾在促销；折扣是两元。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-offer-deal",
+      "kind": "recognize",
+      "title": "读优惠与划算交易的评价",
+      "prompt": "虚构顾客把八元围巾优惠评价为 good deal；这是这张卡中的评价。",
+      "requiresWordIds": [
+        "word-this",
+        "word-offer",
+        "word-a",
+        "word-good",
+        "word-deal",
+        "word-purchase",
+        "word-exchange"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "This offer is a good deal.",
+      "lineTranslation": "这个优惠是一笔划算的交易。",
+      "options": [
+        {
+          "id": "purchase-and-refund-offer-deal-match",
+          "english": "This offer is a good deal.",
+          "translation": "这个优惠是一笔划算的交易。",
+          "wordIds": ["word-this", "word-offer", "word-a", "word-good", "word-deal"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这个优惠是一笔划算的交易。"
+        },
+        {
+          "id": "purchase-and-refund-offer-deal-other",
+          "english": "This purchase is an exchange.",
+          "translation": "这笔购买是一笔换货。",
+          "wordIds": ["word-this", "word-purchase", "word-a", "word-exchange"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这个优惠是一笔划算的交易。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-bargain-refund",
+      "kind": "recognize",
+      "title": "读便宜货与可退款的样例",
+      "prompt": "虚构收据明确11月25日已买一条蓝色羊毛围巾八元。本课售后卡允许退八元或换同款，尚未执行。",
+      "requiresWordIds": [
+        "word-scarf",
+        "word-a",
+        "word-bargain",
+        "word-eight",
+        "word-refund",
+        "word-available",
+        "word-two"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The scarf is a bargain at eight yuan. A refund of eight yuan is available.",
+      "lineTranslation": "这条八元围巾是便宜货；八元退款可以申请。",
+      "options": [
+        {
+          "id": "purchase-and-refund-bargain-refund-match",
+          "english": "The scarf is a bargain at eight yuan. A refund of eight yuan is available.",
+          "translation": "这条八元围巾是便宜货；八元退款可以申请。",
+          "wordIds": ["word-scarf", "word-a", "word-bargain", "word-eight", "word-refund", "word-available"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这条八元围巾是便宜货；八元退款可以申请。"
+        },
+        {
+          "id": "purchase-and-refund-bargain-refund-other",
+          "english": "A refund of two yuan is available.",
+          "translation": "两元退款可以申请。",
+          "wordIds": ["word-a", "word-refund", "word-two", "word-available"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这条八元围巾是便宜货；八元退款可以申请。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-exchange-purchase",
+      "kind": "recognize",
+      "title": "读这笔购买的换货选项",
+      "prompt": "售后卡只适用于这笔给定的围巾购买。本课同款换货可申请，没有推广为所有商店政策。",
+      "requiresWordIds": [
+        "word-a",
+        "word-exchange",
+        "word-available",
+        "word-for",
+        "word-this",
+        "word-purchase",
+        "word-refund"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "An exchange is available for this sample purchase.",
+      "lineTranslation": "这笔样例购买可以申请换货。",
+      "options": [
+        {
+          "id": "purchase-and-refund-exchange-purchase-match",
+          "english": "An exchange is available for this sample purchase.",
+          "translation": "这笔样例购买可以申请换货。",
+          "wordIds": ["word-a", "word-exchange", "word-available", "word-for", "word-this", "word-purchase"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这笔样例购买可以申请换货。"
+        },
+        {
+          "id": "purchase-and-refund-exchange-purchase-other",
+          "english": "A refund is available for this sample purchase.",
+          "translation": "这笔样例购买可以申请退款。",
+          "wordIds": ["word-a", "word-refund", "word-available", "word-for", "word-this", "word-purchase"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这笔样例购买可以申请换货。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-product-item",
+      "kind": "recognize",
+      "title": "读收据上是哪件产品",
+      "prompt": "给定收据中的商品就是这条围巾。product 是产品，item 是其中这一件商品。",
+      "requiresWordIds": [
+        "word-scarf",
+        "word-a",
+        "word-product",
+        "word-item",
+        "word-on",
+        "word-receipt",
+        "word-this",
+        "word-offer"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The scarf is a product. It is the item on the receipt.",
+      "lineTranslation": "围巾是一个产品；它是收据上的那件商品。",
+      "options": [
+        {
+          "id": "purchase-and-refund-product-item-match",
+          "english": "The scarf is a product. It is the item on the receipt.",
+          "translation": "围巾是一个产品；它是收据上的那件商品。",
+          "wordIds": ["word-scarf", "word-a", "word-product", "word-item", "word-on", "word-receipt"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：围巾是一个产品；它是收据上的那件商品。"
+        },
+        {
+          "id": "purchase-and-refund-product-item-other",
+          "english": "This product is an offer.",
+          "translation": "这个产品是一项优惠。",
+          "wordIds": ["word-this", "word-product", "word-a", "word-offer"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“围巾是一个产品；它是收据上的那件商品。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-order-item",
+      "kind": "order",
+      "title": "拼出给定的商品促销状态",
+      "prompt": "沿用这张优惠卡说这件商品在促销。",
+      "requiresWordIds": ["word-this", "word-item", "word-sale"],
+      "tokens": ["This item", "is", "on sale"],
+      "options": [
+        {
+          "id": "purchase-and-refund-order-item-sentence",
+          "english": "This item is on sale.",
+          "translation": "这件商品在促销。",
+          "wordIds": ["word-this", "word-item", "word-sale"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：这件商品在促销。"
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-choose-action",
+      "kind": "choice",
+      "title": "选择本次模拟售后请求",
+      "prompt": "本课蓝色羊毛围巾八元收据明确可退八元或换同款。选一种，完整请求后才读完成回复。",
+      "requiresWordIds": ["word-like", "word-a", "word-refund", "word-exchange"],
+      "speaker": "模拟售后台店员",
+      "line": "Would you like a refund or an exchange for this sample scarf?",
+      "lineTranslation": "这条样例围巾你想退款还是换货？",
+      "clarification": {
+        "english": "Are both options available for this scarf?",
+        "translation": "这条围巾两种选项都可用吗？",
+        "reply": "Yes. This sample receipt allows an eight-yuan refund or a same-item exchange.",
+        "replyTranslation": "可以，这张样例收据允许退八元或同款换货。"
+      },
+      "options": [
+        {
+          "id": "purchase-and-refund-choose-action-refund",
+          "english": "I would like a refund.",
+          "translation": "我想退款。",
+          "wordIds": ["word-like", "word-a", "word-refund"],
+          "acceptable": true,
+          "feedback": "你选择了“退款”，后续按这个真实选择表达。",
+          "effects": { "action": "refund" }
+        },
+        {
+          "id": "purchase-and-refund-choose-action-exchange",
+          "english": "I would like an exchange.",
+          "translation": "我想换货。",
+          "wordIds": ["word-like", "word-a", "word-exchange"],
+          "acceptable": true,
+          "feedback": "你选择了“换货”，后续按这个真实选择表达。",
+          "effects": { "action": "exchange" }
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-express-refund",
+      "kind": "express",
+      "title": "按实际选择请求退款或换货",
+      "prompt": "向店员提出刚才选择的售后请求，随后才读明确模拟完成回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-a",
+        "word-refund",
+        "word-scarf",
+        "word-please",
+        "word-exchange"
+      ],
+      "speaker": "模拟售后台店员",
+      "cases": [
+        {
+          "when": { "action": "refund" },
+          "prompt": "你选择退八元。请提出这笔样例购买的售后请求。",
+          "line": "Which option would you like for your sample receipt?",
+          "lineTranslation": "你想给这张样例收据用哪个选项？",
+          "options": [
+            {
+              "id": "purchase-and-refund-express-refund-refund",
+              "english": "Could I have a refund for this scarf, please?",
+              "translation": "可以请你给这条围巾退款吗？",
+              "wordIds": ["word-can", "word-have", "word-a", "word-refund", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“The sample refund of eight yuan is complete.”——这笔八元样例退款已完成。现在本模拟才确认退款完成，没有操作真实账户。",
+              "accepted": [
+                "Can I have a refund for this scarf, please?",
+                "I'd like a refund for this scarf, please.",
+                "May I have a refund for this scarf, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "action": "exchange" },
+          "prompt": "你选择换同款蓝色羊毛围巾。请提出这笔样例购买的售后请求。",
+          "line": "Which option would you like for your sample receipt?",
+          "lineTranslation": "你想给这张样例收据用哪个选项？",
+          "options": [
+            {
+              "id": "purchase-and-refund-express-refund-exchange",
+              "english": "Could I have an exchange for this scarf, please?",
+              "translation": "可以请你给这条围巾换货吗？",
+              "wordIds": ["word-can", "word-have", "word-a", "word-exchange", "word-scarf", "word-please"],
+              "acceptable": true,
+              "feedback": "店员明确模拟回复：“Here is another blue wool scarf. Your sample exchange is complete.”——这是另一条同款蓝色羊毛围巾，样例换货已完成。现在本模拟才确认给出同款商品。",
+              "accepted": [
+                "Can I have an exchange for this scarf, please?",
+                "I'd like an exchange for this scarf, please.",
+                "May I have an exchange for this scarf, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-purchase-and-refund-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "action": "refund" },
+          "prompt": "你读了促销、优惠和购买词，使用11月25日给定的八元蓝色羊毛围巾收据。本次实际请求退款，店员明确确认八元样例退款完成。政策只属于这张虚构售后卡。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "purchase-and-refund-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "purchase-and-refund-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "action": "exchange" },
+          "prompt": "你读了促销、优惠和购买词，使用11月25日给定的八元蓝色羊毛围巾收据。本次实际请求同款换货，店员明确给出另一条蓝色羊毛围巾并确认完成。政策只属于这张虚构售后卡。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "purchase-and-refund-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "purchase-and-refund-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "在虚构店铺卡上认识折扣、促销、优惠、交易和便宜货，再按已给定八元围巾收据请求模拟退款或同款换货。",
+    "icon": "book",
+    "minutes": 12,
+    "order": 134,
+    "theme": "shopping"
+  }
+}

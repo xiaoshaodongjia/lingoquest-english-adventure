@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-vegetable-recipes",
+  "type": "teaching",
+  "title": "读蔬菜与配料卡，再请求南瓜汤或卷心菜汤",
+  "description": "认识八种蔬菜配料、小扁豆和豆腐，分清独立菜单项与一碗汤的配料。",
+  "contextDefaults": { "soup": null },
+  "words": [
+    {
+      "id": "word-pumpkin",
+      "english": "pumpkin",
+      "translation": "南瓜",
+      "example": "The menu has pumpkin soup and cabbage soup. The pumpkin soup, please. I'd like the pumpkin soup, please. Could I have the pumpkin soup, please? May I have the pumpkin soup, please? This soup has broccoli and spinach. The salad has celery and radish. This bowl has ginger and beetroot. This soup has lentils and tofu. Which soup would you like? Could you say that again, please?",
+      "exampleTranslation": "菜单有南瓜汤和卷心菜汤。 请给我一份南瓜汤。 我想要一份南瓜汤，谢谢。 我想要一份南瓜汤，谢谢。 我想要一份南瓜汤，谢谢。 这份汤有西兰花和菠菜。 沙拉有芹菜和萝卜。 这碗里有姜和甜菜根。 这份汤有小扁豆和豆腐。 你想要哪款汤？ 可以请你再说一遍吗？"
+    },
+    {
+      "id": "word-cabbage",
+      "english": "cabbage",
+      "translation": "卷心菜；甘蓝",
+      "example": "The menu has pumpkin soup and cabbage soup. The cabbage soup, please. I'd like the cabbage soup, please. Could I have the cabbage soup, please? May I have the cabbage soup, please?",
+      "exampleTranslation": "菜单有南瓜汤和卷心菜汤。 请给我一份卷心菜汤。 我想要一份卷心菜汤，谢谢。 我想要一份卷心菜汤，谢谢。 我想要一份卷心菜汤，谢谢。"
+    },
+    {
+      "id": "word-broccoli",
+      "english": "broccoli",
+      "translation": "西兰花",
+      "example": "This soup has broccoli and spinach.",
+      "exampleTranslation": "这份汤有西兰花和菠菜。"
+    },
+    {
+      "id": "word-spinach",
+      "english": "spinach",
+      "translation": "菠菜",
+      "example": "This soup has broccoli and spinach.",
+      "exampleTranslation": "这份汤有西兰花和菠菜。"
+    },
+    {
+      "id": "word-celery",
+      "english": "celery",
+      "translation": "芹菜",
+      "example": "The salad has celery and radish.",
+      "exampleTranslation": "沙拉有芹菜和萝卜。"
+    },
+    {
+      "id": "word-radish",
+      "english": "radish",
+      "translation": "萝卜",
+      "example": "The salad has celery and radish.",
+      "exampleTranslation": "沙拉有芹菜和萝卜。"
+    },
+    {
+      "id": "word-ginger",
+      "english": "ginger",
+      "translation": "姜；生姜",
+      "example": "This bowl has ginger and beetroot.",
+      "exampleTranslation": "这碗里有姜和甜菜根。"
+    },
+    {
+      "id": "word-beetroot",
+      "english": "beetroot",
+      "translation": "甜菜根",
+      "example": "This bowl has ginger and beetroot.",
+      "exampleTranslation": "这碗里有姜和甜菜根。"
+    },
+    {
+      "id": "word-lentil",
+      "english": "lentil",
+      "translation": "小扁豆",
+      "example": "This soup has lentils and tofu.",
+      "exampleTranslation": "这份汤有小扁豆和豆腐。"
+    },
+    {
+      "id": "word-tofu",
+      "english": "tofu",
+      "translation": "豆腐",
+      "example": "This soup has lentils and tofu.",
+      "exampleTranslation": "这份汤有小扁豆和豆腐。"
+    },
+    {
+      "id": "word-soup",
+      "english": "soup",
+      "translation": "汤",
+      "example": "The menu has pumpkin soup and cabbage soup. This soup has broccoli and spinach. This soup has lentils and tofu. The pumpkin soup, please. The cabbage soup, please. I'd like the pumpkin soup, please. I'd like the cabbage soup, please.",
+      "exampleTranslation": "菜单有南瓜汤和卷心菜汤。 这份汤有西兰花和菠菜。 这份汤有小扁豆和豆腐。 请给我一份南瓜汤。 请给我一份卷心菜汤。 我想要一份南瓜汤，谢谢。 我想要一份卷心菜汤，谢谢。"
+    },
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "The menu has pumpkin soup and cabbage soup.",
+      "exampleTranslation": "菜单有南瓜汤和卷心菜汤。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The menu has pumpkin soup and cabbage soup. This soup has broccoli and spinach. The salad has celery and radish. This bowl has ginger and beetroot. This soup has lentils and tofu.",
+      "exampleTranslation": "菜单有南瓜汤和卷心菜汤。 这份汤有西兰花和菠菜。 沙拉有芹菜和萝卜。 这碗里有姜和甜菜根。 这份汤有小扁豆和豆腐。"
+    },
+    {
+      "id": "word-salad",
+      "english": "salad",
+      "translation": "沙拉",
+      "example": "The salad has celery and radish.",
+      "exampleTranslation": "沙拉有芹菜和萝卜。"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "This bowl has ginger and beetroot.",
+      "exampleTranslation": "这碗里有姜和甜菜根。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "The pumpkin soup, please. The cabbage soup, please. I'd like the pumpkin soup, please. I'd like the cabbage soup, please.",
+      "exampleTranslation": "请给我一份南瓜汤。 请给我一份卷心菜汤。 我想要一份南瓜汤，谢谢。 我想要一份卷心菜汤，谢谢。"
+    },
+    {
+      "id": "word-like",
+      "english": "like",
+      "translation": "喜欢；would like 表示想要",
+      "example": "I'd like the pumpkin soup, please. I'd like the cabbage soup, please.",
+      "exampleTranslation": "我想要一份南瓜汤，谢谢。 我想要一份卷心菜汤，谢谢。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-vegetable-recipes-1",
+      "title": "汤与绿叶蔬菜",
+      "wordIds": [
+        "word-pumpkin",
+        "word-cabbage",
+        "word-broccoli",
+        "word-spinach",
+        "word-celery",
+        "word-radish"
+      ]
+    },
+    {
+      "id": "group-vegetable-recipes-2",
+      "title": "沙拉、根茎及豆类配料",
+      "wordIds": ["word-ginger", "word-beetroot", "word-lentil", "word-tofu", "word-soup", "word-menu"]
+    },
+    {
+      "id": "group-vegetable-recipes-3",
+      "title": "汤名与完整请求",
+      "wordIds": ["word-have", "word-salad", "word-bowl", "word-please", "word-like"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "soup",
+      "title": "选择本次汤品",
+      "values": { "pumpkin": "一份南瓜汤", "cabbage": "一份卷心菜汤" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-vegetable-recipes-teach-1",
+      "kind": "teach",
+      "title": "汤与绿叶蔬菜",
+      "prompt": "虚构菜单A有独立的南瓜汤和卷心菜汤；B汤配西兰花与菠菜，C沙拉配芹菜与萝卜，D碗配姜与甜菜根，E汤配小扁豆与豆腐。各栏是不同菜品资料，最后只在A栏两款汤中选一份请求。 先读本组词卡与完整例句。",
+      "requiresWordIds": [],
+      "groupId": "group-vegetable-recipes-1"
+    },
+    {
+      "id": "unit-vegetable-recipes-teach-2",
+      "kind": "teach",
+      "title": "沙拉、根茎及豆类配料",
+      "prompt": "lentil常用复数lentils指多颗小扁豆；tofu、spinach按食材作不可数用法。",
+      "requiresWordIds": [],
+      "groupId": "group-vegetable-recipes-2"
+    },
+    {
+      "id": "unit-vegetable-recipes-teach-3",
+      "kind": "teach",
+      "title": "汤名与完整请求",
+      "prompt": "汤名与配料来自给定菜单。先读完整请求，再选择南瓜汤或卷心菜汤。",
+      "requiresWordIds": [],
+      "groupId": "group-vegetable-recipes-3"
+    },
+    {
+      "id": "unit-vegetable-recipes-recognize-1",
+      "kind": "recognize",
+      "title": "区分两款独立汤",
+      "prompt": "A栏分别列南瓜汤和卷心菜汤。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-pumpkin",
+        "word-cabbage",
+        "word-soup",
+        "word-menu",
+        "word-have",
+        "word-broccoli",
+        "word-spinach"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The menu has pumpkin soup and cabbage soup.",
+      "lineTranslation": "菜单有南瓜汤和卷心菜汤。",
+      "options": [
+        {
+          "id": "vegetable-recipes-recognize-1-match",
+          "english": "The menu has pumpkin soup and cabbage soup.",
+          "translation": "菜单有南瓜汤和卷心菜汤。",
+          "wordIds": ["word-pumpkin", "word-cabbage", "word-soup", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：菜单有南瓜汤和卷心菜汤。"
+        },
+        {
+          "id": "vegetable-recipes-recognize-1-other",
+          "english": "This soup has broccoli and spinach.",
+          "translation": "这份汤有西兰花和菠菜。",
+          "wordIds": ["word-broccoli", "word-spinach", "word-soup", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“菜单有南瓜汤和卷心菜汤。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-recognize-2",
+      "kind": "recognize",
+      "title": "读B汤配料",
+      "prompt": "B汤的配料是西兰花与菠菜。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-broccoli",
+        "word-spinach",
+        "word-soup",
+        "word-have",
+        "word-celery",
+        "word-radish",
+        "word-salad"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This soup has broccoli and spinach.",
+      "lineTranslation": "这份汤有西兰花和菠菜。",
+      "options": [
+        {
+          "id": "vegetable-recipes-recognize-2-match",
+          "english": "This soup has broccoli and spinach.",
+          "translation": "这份汤有西兰花和菠菜。",
+          "wordIds": ["word-broccoli", "word-spinach", "word-soup", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份汤有西兰花和菠菜。"
+        },
+        {
+          "id": "vegetable-recipes-recognize-2-other",
+          "english": "The salad has celery and radish.",
+          "translation": "沙拉有芹菜和萝卜。",
+          "wordIds": ["word-celery", "word-radish", "word-salad", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份汤有西兰花和菠菜。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-recognize-3",
+      "kind": "recognize",
+      "title": "读C沙拉配料",
+      "prompt": "C沙拉的配料是芹菜与萝卜。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-celery",
+        "word-radish",
+        "word-salad",
+        "word-have",
+        "word-ginger",
+        "word-beetroot",
+        "word-bowl"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "The salad has celery and radish.",
+      "lineTranslation": "沙拉有芹菜和萝卜。",
+      "options": [
+        {
+          "id": "vegetable-recipes-recognize-3-match",
+          "english": "The salad has celery and radish.",
+          "translation": "沙拉有芹菜和萝卜。",
+          "wordIds": ["word-celery", "word-radish", "word-salad", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：沙拉有芹菜和萝卜。"
+        },
+        {
+          "id": "vegetable-recipes-recognize-3-other",
+          "english": "This bowl has ginger and beetroot.",
+          "translation": "这碗里有姜和甜菜根。",
+          "wordIds": ["word-ginger", "word-beetroot", "word-bowl", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“沙拉有芹菜和萝卜。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-recognize-4",
+      "kind": "recognize",
+      "title": "读D碗配料",
+      "prompt": "D碗的配料是姜与甜菜根。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-ginger",
+        "word-beetroot",
+        "word-bowl",
+        "word-have",
+        "word-lentil",
+        "word-tofu",
+        "word-soup"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This bowl has ginger and beetroot.",
+      "lineTranslation": "这碗里有姜和甜菜根。",
+      "options": [
+        {
+          "id": "vegetable-recipes-recognize-4-match",
+          "english": "This bowl has ginger and beetroot.",
+          "translation": "这碗里有姜和甜菜根。",
+          "wordIds": ["word-ginger", "word-beetroot", "word-bowl", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这碗里有姜和甜菜根。"
+        },
+        {
+          "id": "vegetable-recipes-recognize-4-other",
+          "english": "This soup has lentils and tofu.",
+          "translation": "这份汤有小扁豆和豆腐。",
+          "wordIds": ["word-lentil", "word-tofu", "word-soup", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这碗里有姜和甜菜根。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-recognize-5",
+      "kind": "recognize",
+      "title": "读E汤配料",
+      "prompt": "E汤的配料是小扁豆与豆腐。 选与本页资料一致的英文。",
+      "requiresWordIds": [
+        "word-lentil",
+        "word-tofu",
+        "word-soup",
+        "word-have",
+        "word-pumpkin",
+        "word-cabbage",
+        "word-menu"
+      ],
+      "speaker": "模拟资料员 Jo",
+      "line": "This soup has lentils and tofu.",
+      "lineTranslation": "这份汤有小扁豆和豆腐。",
+      "options": [
+        {
+          "id": "vegetable-recipes-recognize-5-match",
+          "english": "This soup has lentils and tofu.",
+          "translation": "这份汤有小扁豆和豆腐。",
+          "wordIds": ["word-lentil", "word-tofu", "word-soup", "word-have"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份汤有小扁豆和豆腐。"
+        },
+        {
+          "id": "vegetable-recipes-recognize-5-other",
+          "english": "The menu has pumpkin soup and cabbage soup.",
+          "translation": "菜单有南瓜汤和卷心菜汤。",
+          "wordIds": ["word-pumpkin", "word-cabbage", "word-soup", "word-menu", "word-have"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份汤有小扁豆和豆腐。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-order",
+      "kind": "order",
+      "title": "拼出已读的完整句子",
+      "prompt": "按已教资料拼出“菜单有南瓜汤和卷心菜汤。”。",
+      "requiresWordIds": ["word-pumpkin", "word-cabbage", "word-soup", "word-menu", "word-have"],
+      "tokens": ["The", "menu", "has", "pumpkin", "soup", "and", "cabbage", "soup."],
+      "options": [
+        {
+          "id": "vegetable-recipes-order-sentence",
+          "english": "The menu has pumpkin soup and cabbage soup.",
+          "translation": "菜单有南瓜汤和卷心菜汤。",
+          "wordIds": ["word-pumpkin", "word-cabbage", "word-soup", "word-menu", "word-have"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：菜单有南瓜汤和卷心菜汤。"
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-choose-soup",
+      "kind": "choice",
+      "title": "选择本次汤品",
+      "prompt": "A栏两款汤各固定一份，选一款请求。",
+      "requiresWordIds": ["word-pumpkin", "word-soup", "word-please", "word-cabbage"],
+      "options": [
+        {
+          "id": "vegetable-recipes-choose-soup-pumpkin",
+          "english": "The pumpkin soup, please.",
+          "translation": "请给我一份南瓜汤。",
+          "wordIds": ["word-pumpkin", "word-soup", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一份南瓜汤”，后续沿用本次选择表达。",
+          "effects": { "soup": "pumpkin" }
+        },
+        {
+          "id": "vegetable-recipes-choose-soup-cabbage",
+          "english": "The cabbage soup, please.",
+          "translation": "请给我一份卷心菜汤。",
+          "wordIds": ["word-cabbage", "word-soup", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一份卷心菜汤”，后续沿用本次选择表达。",
+          "effects": { "soup": "cabbage" }
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-express",
+      "kind": "express",
+      "title": "沿用本次选择，完整表达",
+      "prompt": "只使用刚才选择的资料或计划。",
+      "requiresWordIds": ["word-pumpkin", "word-soup", "word-like", "word-please", "word-cabbage"],
+      "speaker": "模拟资料台 Jo",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Which soup would you like?",
+        "replyTranslation": "你想要哪款汤？"
+      },
+      "cases": [
+        {
+          "when": { "soup": "pumpkin" },
+          "prompt": "本次选择：一份南瓜汤。请用完整句表达。",
+          "line": "Which soup would you like?",
+          "lineTranslation": "你想要哪款汤？",
+          "options": [
+            {
+              "id": "vegetable-recipes-express-pumpkin",
+              "english": "I'd like the pumpkin soup, please.",
+              "translation": "我想要一份南瓜汤，谢谢。",
+              "wordIds": ["word-pumpkin", "word-soup", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了一份南瓜汤。",
+              "accepted": [
+                "I'd like the pumpkin soup, please.",
+                "Could I have the pumpkin soup, please?",
+                "May I have the pumpkin soup, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "soup": "cabbage" },
+          "prompt": "本次选择：一份卷心菜汤。请用完整句表达。",
+          "line": "Which soup would you like?",
+          "lineTranslation": "你想要哪款汤？",
+          "options": [
+            {
+              "id": "vegetable-recipes-express-cabbage",
+              "english": "I'd like the cabbage soup, please.",
+              "translation": "我想要一份卷心菜汤，谢谢。",
+              "wordIds": ["word-cabbage", "word-soup", "word-like", "word-please"],
+              "acceptable": true,
+              "feedback": "你按给定资料完整请求了一份卷心菜汤。",
+              "accepted": [
+                "I'd like the cabbage soup, please.",
+                "Could I have the cabbage soup, please?",
+                "May I have the cabbage soup, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-vegetable-recipes-review",
+      "kind": "review",
+      "title": "按本次选择回顾",
+      "prompt": "按本次所读资料和所选计划回顾，再选下一次练习方式。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "soup": "pumpkin" },
+          "prompt": "你按给定资料完整请求了一份南瓜汤。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "vegetable-recipes-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "vegetable-recipes-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "soup": "cabbage" },
+          "prompt": "你按给定资料完整请求了一份卷心菜汤。 下一次可回看词句，或改用另一项选择。",
+          "options": [
+            {
+              "id": "vegetable-recipes-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "vegetable-recipes-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "认识八种蔬菜配料、小扁豆和豆腐，分清独立菜单项与一碗汤的配料。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 173,
+    "theme": "food"
+  }
+}

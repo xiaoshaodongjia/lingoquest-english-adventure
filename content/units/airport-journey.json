@@ -1,0 +1,1097 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-airport-journey",
+  "type": "application",
+  "title": "从值机到接机的一趟旅程",
+  "description": "在模拟国际航班里选座，接住延误与登机口更新，领取行李后选择出租车或预约司机去酒店。前后回应读取本次实际选择。",
+  "contextDefaults": {
+    "seat": null,
+    "departureplan": null,
+    "transfer": null
+  },
+  "words": [
+    {
+      "id": "word-passport",
+      "english": "passport",
+      "translation": "护照",
+      "example": "Here is my passport. My flight is AB123.",
+      "exampleTranslation": "这是我的护照。我的航班是 AB123。"
+    },
+    {
+      "id": "word-flight",
+      "english": "flight",
+      "translation": "航班",
+      "example": "I am on flight AB123.",
+      "exampleTranslation": "我乘坐 AB123 航班。"
+    },
+    {
+      "id": "word-luggage",
+      "english": "luggage",
+      "translation": "行李",
+      "example": "My luggage is checked in.",
+      "exampleTranslation": "我的行李已经托运了。"
+    },
+    {
+      "id": "word-suitcase",
+      "english": "suitcase",
+      "translation": "行李箱",
+      "example": "I have one suitcase.",
+      "exampleTranslation": "我有一个行李箱。"
+    },
+    {
+      "id": "word-seat",
+      "english": "seat",
+      "translation": "座位",
+      "example": "I'd like a window seat, please.",
+      "exampleTranslation": "我想要靠窗的座位，谢谢。"
+    },
+    {
+      "id": "word-aisle",
+      "english": "aisle",
+      "translation": "过道",
+      "example": "I'd like an aisle seat, please.",
+      "exampleTranslation": "我想要靠过道的座位，谢谢。"
+    },
+    {
+      "id": "word-check",
+      "english": "check",
+      "translation": "检查；办理（check in）",
+      "example": "I'd like to check in, please.",
+      "exampleTranslation": "我想办理值机，谢谢。"
+    },
+    {
+      "id": "word-window",
+      "english": "window",
+      "translation": "窗户",
+      "example": "A window seat, please.",
+      "exampleTranslation": "靠窗座位，谢谢。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "A window seat, please.",
+      "exampleTranslation": "靠窗座位，谢谢。"
+    },
+    {
+      "id": "word-airport",
+      "english": "airport",
+      "translation": "机场",
+      "example": "I'm at the airport.",
+      "exampleTranslation": "我在机场。"
+    },
+    {
+      "id": "word-number",
+      "english": "number",
+      "translation": "号码；数字",
+      "example": "My flight number is AB123.",
+      "exampleTranslation": "我的航班号是 AB123。"
+    },
+    {
+      "id": "word-gate",
+      "english": "gate",
+      "translation": "登机口",
+      "example": "Where is gate two?",
+      "exampleTranslation": "二号登机口在哪里？"
+    },
+    {
+      "id": "word-board",
+      "english": "board",
+      "translation": "登上（飞机等）",
+      "example": "We can board now at gate two.",
+      "exampleTranslation": "现在可以在二号登机口登机。"
+    },
+    {
+      "id": "word-departure",
+      "english": "departure",
+      "translation": "出发；离港",
+      "example": "What is the new departure time?",
+      "exampleTranslation": "新的出发时间是什么时候？"
+    },
+    {
+      "id": "word-delay",
+      "english": "delay",
+      "translation": "延误",
+      "example": "My flight is delayed. Please wait at gate two.",
+      "exampleTranslation": "我的航班晚点了。请在二号登机口等候。"
+    },
+    {
+      "id": "word-screen",
+      "english": "screen",
+      "translation": "屏幕",
+      "example": "The screen shows gate two.",
+      "exampleTranslation": "屏幕显示二号登机口。"
+    },
+    {
+      "id": "word-terminal",
+      "english": "terminal",
+      "translation": "航站楼",
+      "example": "Gate two is in terminal two.",
+      "exampleTranslation": "二号登机口在二号航站楼。"
+    },
+    {
+      "id": "word-wait",
+      "english": "wait",
+      "translation": "等待",
+      "example": "I'll wait at gate two.",
+      "exampleTranslation": "我会在二号登机口等候。"
+    },
+    {
+      "id": "word-one",
+      "english": "one",
+      "translation": "一",
+      "example": "The old gate is gate one.",
+      "exampleTranslation": "旧登机口是一号。"
+    },
+    {
+      "id": "word-two",
+      "english": "two",
+      "translation": "二",
+      "example": "We can board at gate two.",
+      "exampleTranslation": "我们可以在二号登机口登机。"
+    },
+    {
+      "id": "word-time",
+      "english": "time",
+      "translation": "时间",
+      "example": "What is the departure time?",
+      "exampleTranslation": "出发时间是什么时候？"
+    },
+    {
+      "id": "word-baggage",
+      "english": "baggage",
+      "translation": "行李",
+      "example": "Where is baggage claim?",
+      "exampleTranslation": "行李提取处在哪里？"
+    },
+    {
+      "id": "word-claim",
+      "english": "claim",
+      "translation": "领取；认领",
+      "example": "Please claim your baggage here.",
+      "exampleTranslation": "请在这里领取行李。"
+    },
+    {
+      "id": "word-exit",
+      "english": "exit",
+      "translation": "出口",
+      "example": "The exit is on the left.",
+      "exampleTranslation": "出口在左边。"
+    },
+    {
+      "id": "word-customs",
+      "english": "customs",
+      "translation": "海关",
+      "example": "Go through customs, then use the exit.",
+      "exampleTranslation": "通过海关，再走到出口。"
+    },
+    {
+      "id": "word-taxi",
+      "english": "taxi",
+      "translation": "出租车",
+      "example": "I'd like a taxi to Forest Hotel, please.",
+      "exampleTranslation": "我想乘出租车去森林酒店，谢谢。"
+    },
+    {
+      "id": "word-address",
+      "english": "address",
+      "translation": "地址",
+      "example": "The hotel address is 10 Park Road.",
+      "exampleTranslation": "酒店地址是公园路十号。"
+    },
+    {
+      "id": "word-driver",
+      "english": "driver",
+      "translation": "司机",
+      "example": "The driver is at the airport exit.",
+      "exampleTranslation": "司机在机场出口。"
+    },
+    {
+      "id": "word-pick",
+      "english": "pick",
+      "translation": "挑选；接（pick up）",
+      "example": "Can you pick me up at the airport exit?",
+      "exampleTranslation": "你能在机场出口接我吗？"
+    },
+    {
+      "id": "word-up",
+      "english": "up",
+      "translation": "向上；与 pick 构成接人",
+      "example": "Please pick me up at the airport exit.",
+      "exampleTranslation": "请在机场出口接我。"
+    },
+    {
+      "id": "word-phone",
+      "english": "phone",
+      "translation": "电话；手机",
+      "example": "I'll phone the driver.",
+      "exampleTranslation": "我会打电话给司机。"
+    },
+    {
+      "id": "word-hotel",
+      "english": "hotel",
+      "translation": "酒店",
+      "example": "The hotel is here.",
+      "exampleTranslation": "酒店在这里。"
+    },
+    {
+      "id": "word-help",
+      "english": "help",
+      "translation": "帮助",
+      "example": "Can you help me, please?",
+      "exampleTranslation": "你可以帮我吗？"
+    },
+    {
+      "id": "word-left",
+      "english": "left",
+      "translation": "左边；向左",
+      "example": "Baggage claim is on the left.",
+      "exampleTranslation": "行李提取处在左边。"
+    },
+    {
+      "id": "word-straight",
+      "english": "straight",
+      "translation": "笔直的；径直地",
+      "example": "Go straight to customs.",
+      "exampleTranslation": "直走到海关。"
+    },
+    {
+      "id": "word-road",
+      "english": "road",
+      "translation": "路；道路",
+      "example": "Forest Hotel is at 10 Park Road.",
+      "exampleTranslation": "森林酒店在公园路十号。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-airport-journey-checkin",
+      "title": "值机与座位",
+      "wordIds": [
+        "word-passport",
+        "word-flight",
+        "word-luggage",
+        "word-suitcase",
+        "word-seat",
+        "word-aisle",
+        "word-check",
+        "word-window",
+        "word-please",
+        "word-airport",
+        "word-number"
+      ]
+    },
+    {
+      "id": "group-airport-journey-departure",
+      "title": "屏幕、登机口与变化",
+      "wordIds": [
+        "word-gate",
+        "word-board",
+        "word-departure",
+        "word-delay",
+        "word-screen",
+        "word-terminal",
+        "word-wait",
+        "word-one",
+        "word-two",
+        "word-time"
+      ]
+    },
+    {
+      "id": "group-airport-journey-arrival",
+      "title": "领取行李与接驳",
+      "wordIds": [
+        "word-baggage",
+        "word-claim",
+        "word-exit",
+        "word-customs",
+        "word-taxi",
+        "word-address",
+        "word-driver",
+        "word-pick",
+        "word-up",
+        "word-phone",
+        "word-hotel",
+        "word-help",
+        "word-left",
+        "word-straight",
+        "word-road"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "seat",
+      "title": "本次座位选择",
+      "values": {
+        "window": "靠窗座位",
+        "aisle": "靠过道座位"
+      }
+    },
+    {
+      "key": "departureplan",
+      "title": "延误时先做的事",
+      "values": {
+        "wait": "在最新登机口等候",
+        "ask": "先询问新的出发时间"
+      }
+    },
+    {
+      "key": "transfer",
+      "title": "去森林酒店的接驳",
+      "values": {
+        "taxi": "出租车，公园路十号",
+        "pickup": "预约司机在机场出口接人"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-airport-journey-teach-checkin",
+      "kind": "teach",
+      "title": "先把值机和座位词句放在一起",
+      "prompt": "这次练习使用模拟航班 AB123，行李箱已安排托运。只用本页的模拟信息，不填真实证件号码；看过词卡与例句后再继续。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-journey-checkin"
+    },
+    {
+      "id": "unit-airport-journey-passport",
+      "kind": "express",
+      "title": "在值机柜台说明航班",
+      "prompt": "先交护照并说明模拟航班 AB123。可以写一句，也可以先自己说完再对照。",
+      "requiresWordIds": ["word-passport", "word-flight", "word-number"],
+      "line": "Your passport and flight number, please.",
+      "lineTranslation": "请给我护照和航班号。",
+      "speaker": "值机工作人员",
+      "options": [
+        {
+          "id": "airport-journey-passport-ready",
+          "english": "Here is my passport. My flight is AB123.",
+          "translation": "这是我的护照。我的航班是 AB123。",
+          "wordIds": ["word-passport", "word-flight"],
+          "acceptable": true,
+          "feedback": "你交出了护照，并用本页的模拟航班号说明了行程。",
+          "accepted": [
+            "Here is my passport. I am on flight AB123.",
+            "Here's my passport. My flight is AB123.",
+            "My flight is AB123. Here is my passport."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-seat",
+      "kind": "choice",
+      "title": "选一个舒服的座位",
+      "prompt": "这次模拟航班有靠窗和靠过道两种座位，按你的偏好选一种。两种选择都可以继续。",
+      "requiresWordIds": ["word-seat", "word-window", "word-aisle", "word-please"],
+      "line": "Would you like a window seat or an aisle seat?",
+      "lineTranslation": "你想要靠窗还是靠过道的座位？",
+      "speaker": "值机工作人员",
+      "options": [
+        {
+          "id": "airport-journey-seat-window",
+          "english": "A window seat, please.",
+          "translation": "靠窗座位，谢谢。",
+          "wordIds": ["word-seat", "word-window", "word-please"],
+          "acceptable": true,
+          "feedback": "这次选择靠窗座位，后面的确认会按靠窗回应。",
+          "effects": {
+            "seat": "window"
+          }
+        },
+        {
+          "id": "airport-journey-seat-aisle",
+          "english": "An aisle seat, please.",
+          "translation": "靠过道座位，谢谢。",
+          "wordIds": ["word-seat", "word-aisle", "word-please"],
+          "acceptable": true,
+          "feedback": "这次选择靠过道座位，后面的确认会按靠过道回应。",
+          "effects": {
+            "seat": "aisle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-confirm-seat",
+      "kind": "express",
+      "title": "确认你刚才选的座位",
+      "prompt": "工作人员复述了座位，按自己刚才的选择确认。",
+      "requiresWordIds": ["word-seat", "word-window", "word-aisle", "word-please"],
+      "speaker": "值机工作人员",
+      "cases": [
+        {
+          "when": {
+            "seat": "window"
+          },
+          "prompt": "你刚才选了靠窗座位。确认这个安排。",
+          "line": "A window seat. Is that right?",
+          "lineTranslation": "靠窗座位，对吗？",
+          "options": [
+            {
+              "id": "airport-journey-confirm-seat-window",
+              "english": "I'd like a window seat, please.",
+              "translation": "我想要靠窗座位，谢谢。",
+              "wordIds": ["word-seat", "word-window", "word-please"],
+              "acceptable": true,
+              "feedback": "确认的是你实际选择的靠窗座位。",
+              "accepted": [
+                "A window seat, please.",
+                "Could I have a window seat, please?",
+                "Can I have a window seat, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "aisle"
+          },
+          "prompt": "你刚才选了靠过道座位。确认这个安排。",
+          "line": "An aisle seat. Is that right?",
+          "lineTranslation": "靠过道座位，对吗？",
+          "options": [
+            {
+              "id": "airport-journey-confirm-seat-aisle",
+              "english": "I'd like an aisle seat, please.",
+              "translation": "我想要靠过道座位，谢谢。",
+              "wordIds": ["word-seat", "word-aisle", "word-please"],
+              "acceptable": true,
+              "feedback": "确认的是你实际选择的靠过道座位。",
+              "accepted": [
+                "An aisle seat, please.",
+                "Could I have an aisle seat, please?",
+                "Can I have an aisle seat, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-teach-departure",
+      "kind": "teach",
+      "title": "再看屏幕、登机口和出发词句",
+      "prompt": "先把登机口、航站楼、出发时间和延误的词句放在一起。下一页的模拟屏幕会更新旧信息，按新通知行动。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-journey-departure"
+    },
+    {
+      "id": "unit-airport-journey-current-gate",
+      "kind": "recognize",
+      "title": "核对最新的登机口",
+      "prompt": "模拟屏幕显示 AB123 在二号航站楼、二号登机口，航班晚点。原来的一号登机口已经不是当前安排。找到现在的登机口。",
+      "requiresWordIds": [
+        "word-flight",
+        "word-screen",
+        "word-gate",
+        "word-terminal",
+        "word-one",
+        "word-two",
+        "word-delay",
+        "word-board"
+      ],
+      "line": "AB123. Terminal two. Gate two. The flight is delayed.",
+      "lineTranslation": "AB123。二号航站楼。二号登机口。航班晚点了。",
+      "speaker": "模拟航班屏幕",
+      "options": [
+        {
+          "id": "airport-journey-current-gate-two",
+          "english": "Gate two.",
+          "translation": "二号登机口。",
+          "wordIds": ["word-gate", "word-two"],
+          "acceptable": true,
+          "feedback": "你按当前屏幕找到了二号登机口。"
+        },
+        {
+          "id": "airport-journey-old-gate-one",
+          "english": "Gate one.",
+          "translation": "一号登机口。",
+          "wordIds": ["word-gate", "word-one"],
+          "acceptable": false,
+          "feedback": "一号是旧信息；当前屏幕已经更新为二号登机口。"
+        },
+        {
+          "id": "airport-journey-early-board",
+          "english": "Board now.",
+          "translation": "现在登机。",
+          "wordIds": ["word-board"],
+          "acceptable": false,
+          "feedback": "当前通知是晚点，还没有说可以登机。先核对二号登机口。"
+        }
+      ],
+      "clarification": {
+        "english": "Which gate is it now?",
+        "translation": "现在是哪个登机口？",
+        "reply": "Gate two, in terminal two.",
+        "replyTranslation": "二号登机口，在二号航站楼。"
+      }
+    },
+    {
+      "id": "unit-airport-journey-delay-plan",
+      "kind": "choice",
+      "title": "航班晚点时先做什么",
+      "prompt": "按最新二号登机口等候，或先向工作人员询问新的出发时间，都可以继续这次模拟旅程。",
+      "requiresWordIds": [
+        "word-flight",
+        "word-delay",
+        "word-gate",
+        "word-two",
+        "word-wait",
+        "word-departure",
+        "word-time",
+        "word-board"
+      ],
+      "line": "Your flight is delayed. Please wait at gate two.",
+      "lineTranslation": "你的航班晚点了。请在二号登机口等候。",
+      "speaker": "登机口工作人员",
+      "options": [
+        {
+          "id": "airport-journey-delay-wait",
+          "english": "I'll wait at gate two.",
+          "translation": "我会在二号登机口等候。",
+          "wordIds": ["word-wait", "word-gate", "word-two"],
+          "acceptable": true,
+          "feedback": "这次选择先在最新二号登机口等候。",
+          "effects": {
+            "departureplan": "wait"
+          }
+        },
+        {
+          "id": "airport-journey-delay-ask",
+          "english": "I'll ask about the departure time.",
+          "translation": "我会先问清出发时间。",
+          "wordIds": ["word-departure", "word-time"],
+          "acceptable": true,
+          "feedback": "这次选择先问新的出发时间，后面会给你相应的表达。",
+          "effects": {
+            "departureplan": "ask"
+          }
+        },
+        {
+          "id": "airport-journey-delay-board",
+          "english": "I'll board now.",
+          "translation": "我现在就登机。",
+          "wordIds": ["word-board"],
+          "acceptable": false,
+          "feedback": "还没有收到可以登机的通知。可以在最新登机口等候，也可以先问清时间。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-confirm-delay-plan",
+      "kind": "express",
+      "title": "按自己的安排接住延误",
+      "prompt": "根据你刚才选择的做法说一句。问时间和在最新登机口等候都是有效回应。",
+      "requiresWordIds": ["word-wait", "word-gate", "word-two", "word-departure", "word-time"],
+      "speaker": "登机口工作人员",
+      "cases": [
+        {
+          "when": {
+            "departureplan": "wait"
+          },
+          "prompt": "你选择在二号登机口等候。告诉工作人员你会在哪里等。",
+          "line": "Will you wait at gate two?",
+          "lineTranslation": "你会在二号登机口等候吗？",
+          "options": [
+            {
+              "id": "airport-journey-confirm-delay-wait",
+              "english": "I'll wait at gate two.",
+              "translation": "我会在二号登机口等候。",
+              "wordIds": ["word-wait", "word-gate", "word-two"],
+              "acceptable": true,
+              "feedback": "你说明了这次实际选择的等候地点。接下来再听新的登机通知。",
+              "accepted": [
+                "I will wait at gate two.",
+                "I'm going to wait at gate two.",
+                "I'll wait here at gate two."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "departureplan": "ask"
+          },
+          "prompt": "你选择先问新的出发时间。向工作人员提出这个问题。",
+          "line": "How can I help?",
+          "lineTranslation": "有什么需要帮忙的吗？",
+          "options": [
+            {
+              "id": "airport-journey-confirm-delay-ask",
+              "english": "What is the new departure time?",
+              "translation": "新的出发时间是什么时候？",
+              "wordIds": ["word-departure", "word-time"],
+              "acceptable": true,
+              "feedback": "你提出了新的出发时间问题。接下来以工作人员更新的登机通知为准。",
+              "accepted": [
+                "Could you tell me the departure time?",
+                "What is the departure time now?",
+                "What's the new departure time?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-updated-boarding",
+      "kind": "recognize",
+      "title": "新的广播说可以登机了",
+      "prompt": "等候或询问时间后，模拟广播更新为现在可以登机。找到这条广播里“登机”的意思和地点。",
+      "requiresWordIds": ["word-flight", "word-board", "word-gate", "word-one", "word-two", "word-wait"],
+      "line": "We can board flight AB123 now at gate two.",
+      "lineTranslation": "现在可以在二号登机口登上 AB123 航班。",
+      "speaker": "模拟机场广播",
+      "options": [
+        {
+          "id": "airport-journey-updated-board-two",
+          "english": "Board at gate two.",
+          "translation": "在二号登机口登机。",
+          "wordIds": ["word-board", "word-gate", "word-two"],
+          "acceptable": true,
+          "feedback": "你按更新后的广播，在二号登机口继续模拟行程。"
+        },
+        {
+          "id": "airport-journey-updated-old-gate",
+          "english": "Board at gate one.",
+          "translation": "在一号登机口登机。",
+          "wordIds": ["word-board", "word-gate", "word-one"],
+          "acceptable": false,
+          "feedback": "广播说的是二号登机口，一号旧信息已经失效。"
+        },
+        {
+          "id": "airport-journey-updated-still-wait",
+          "english": "Wait at gate two.",
+          "translation": "在二号登机口继续等。",
+          "wordIds": ["word-wait", "word-gate", "word-two"],
+          "acceptable": false,
+          "feedback": "wait 表示等候；这条广播传达的是现在在二号登机口 board 登机。再对照两个词的意思。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-teach-arrival",
+      "kind": "teach",
+      "title": "落地前再看行李和接驳词句",
+      "prompt": "接下来进入模拟国际航班落地情境：行李箱已经托运，先按标识领取行李，再通过海关去出口。酒店和接人信息都使用本页的模拟资料。",
+      "requiresWordIds": [],
+      "groupId": "group-airport-journey-arrival"
+    },
+    {
+      "id": "unit-airport-journey-baggage-claim",
+      "kind": "recognize",
+      "title": "先找到行李提取处",
+      "prompt": "你需要先领取托运行李。模拟标识显示行李提取处在左边、海关往前走，找到领取行李的标识。",
+      "requiresWordIds": [
+        "word-baggage",
+        "word-claim",
+        "word-customs",
+        "word-exit",
+        "word-left",
+        "word-straight"
+      ],
+      "line": "Baggage claim: left. Customs: straight ahead.",
+      "lineTranslation": "行李提取处：左边。海关：直行。",
+      "speaker": "模拟到达区标识",
+      "options": [
+        {
+          "id": "airport-journey-claim-baggage",
+          "english": "Baggage claim.",
+          "translation": "行李提取处。",
+          "wordIds": ["word-baggage", "word-claim"],
+          "acceptable": true,
+          "feedback": "你找到了领取托运行李的地方。模拟情境中先取行李，再按标识通过海关去出口。"
+        },
+        {
+          "id": "airport-journey-claim-customs",
+          "english": "Customs.",
+          "translation": "海关。",
+          "wordIds": ["word-customs"],
+          "acceptable": false,
+          "feedback": "customs 是海关；这次先找 baggage claim 行李提取处。"
+        },
+        {
+          "id": "airport-journey-claim-exit",
+          "english": "Exit.",
+          "translation": "出口。",
+          "wordIds": ["word-exit"],
+          "acceptable": false,
+          "feedback": "exit 是出口；先领取托运行李，再去出口。"
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-ask-help",
+      "kind": "order",
+      "title": "在出口先向工作人员求助",
+      "prompt": "行李已领取，模拟行程已经通过海关到出口。把这句礼貌求助拼出来，再选择去酒店的接驳。",
+      "requiresWordIds": ["word-help", "word-please"],
+      "line": "How can I help?",
+      "lineTranslation": "有什么需要帮忙的吗？",
+      "speaker": "出口服务台工作人员",
+      "tokens": ["Can", "you", "help", "me,", "please?"],
+      "options": [
+        {
+          "id": "airport-journey-ask-help-ready",
+          "english": "Can you help me, please?",
+          "translation": "你可以帮我吗？",
+          "wordIds": ["word-help", "word-please"],
+          "acceptable": true,
+          "feedback": "你礼貌地提出了求助，接下来选择本次需要的接驳。",
+          "accepted": ["Could you help me, please?", "Please help me.", "Can you help me please?"]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-transfer",
+      "kind": "choice",
+      "title": "选出租车，或联系已有预约的司机",
+      "prompt": "这次模拟要去 Forest Hotel（森林酒店），地址是 10 Park Road（公园路十号）。出租车和已预约司机都可选；选择会改变下一句需要确认的信息。",
+      "requiresWordIds": [
+        "word-taxi",
+        "word-hotel",
+        "word-address",
+        "word-road",
+        "word-driver",
+        "word-pick",
+        "word-up",
+        "word-phone",
+        "word-exit",
+        "word-airport",
+        "word-please"
+      ],
+      "line": "A taxi, or your driver?",
+      "lineTranslation": "出租车，还是你的预约司机？",
+      "speaker": "出口服务台工作人员",
+      "options": [
+        {
+          "id": "airport-journey-transfer-taxi",
+          "english": "I'd like a taxi to Forest Hotel, please.",
+          "translation": "我想乘出租车去森林酒店，谢谢。",
+          "wordIds": ["word-taxi", "word-hotel", "word-please"],
+          "acceptable": true,
+          "feedback": "这次选择出租车，后面要确认酒店地址。",
+          "effects": {
+            "transfer": "taxi"
+          }
+        },
+        {
+          "id": "airport-journey-transfer-pickup",
+          "english": "I'll phone the driver to pick me up.",
+          "translation": "我会打电话请已预约的司机来接我。",
+          "wordIds": ["word-phone", "word-driver", "word-pick", "word-up"],
+          "acceptable": true,
+          "feedback": "这次选择联系已有预约的司机，后面要确认机场出口接人。",
+          "effects": {
+            "transfer": "pickup"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-confirm-transfer",
+      "kind": "express",
+      "title": "把接驳需要的信息说清楚",
+      "prompt": "按刚才的选择：坐出租车时确认模拟酒店地址，联系司机时确认机场出口接人。",
+      "requiresWordIds": [
+        "word-taxi",
+        "word-hotel",
+        "word-address",
+        "word-road",
+        "word-driver",
+        "word-pick",
+        "word-up",
+        "word-exit",
+        "word-airport",
+        "word-please"
+      ],
+      "speaker": "司机",
+      "cases": [
+        {
+          "when": {
+            "transfer": "taxi"
+          },
+          "prompt": "你选择坐出租车。告诉司机森林酒店的模拟地址：10 Park Road，公园路十号。",
+          "line": "What is the hotel address?",
+          "lineTranslation": "酒店的地址是什么？",
+          "options": [
+            {
+              "id": "airport-journey-confirm-taxi-address",
+              "english": "The hotel address is 10 Park Road.",
+              "translation": "酒店地址是公园路十号。",
+              "wordIds": ["word-hotel", "word-address", "word-road"],
+              "acceptable": true,
+              "feedback": "你说出了本页的酒店地址，接驳结果按出租车记录。",
+              "accepted": [
+                "The address is 10 Park Road.",
+                "Forest Hotel, 10 Park Road, please.",
+                "Please take me to Forest Hotel at 10 Park Road."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "transfer": "pickup"
+          },
+          "prompt": "你选择联系已有预约的司机。用本页词句确认在机场出口接人，不填写真实电话号码。",
+          "line": "Where should I pick you up?",
+          "lineTranslation": "我应该在哪里接你？",
+          "options": [
+            {
+              "id": "airport-journey-confirm-pickup-exit",
+              "english": "Please pick me up at the airport exit.",
+              "translation": "请在机场出口接我。",
+              "wordIds": ["word-pick", "word-up", "word-airport", "word-exit", "word-please"],
+              "acceptable": true,
+              "feedback": "你确认了机场出口接人，接驳结果按预约司机记录。",
+              "accepted": [
+                "Can you pick me up at the airport exit?",
+                "Could you pick me up at the airport exit?",
+                "Pick me up at the airport exit, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-airport-journey-review",
+      "kind": "review",
+      "title": "把你实际选择的一趟行程串起来",
+      "prompt": "按本次座位、延误做法和接驳选择回顾这趟模拟旅程。",
+      "requiresWordIds": [
+        "word-seat",
+        "word-window",
+        "word-aisle",
+        "word-gate",
+        "word-wait",
+        "word-departure",
+        "word-taxi",
+        "word-driver",
+        "word-address",
+        "word-exit",
+        "word-hotel"
+      ],
+      "cases": [
+        {
+          "when": {
+            "seat": "window",
+            "departureplan": "wait",
+            "transfer": "taxi"
+          },
+          "prompt": "本次选择：靠窗座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-window-wait-taxi-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-window-wait-taxi-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "window",
+            "departureplan": "wait",
+            "transfer": "pickup"
+          },
+          "prompt": "本次选择：靠窗座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-window-wait-pickup-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-window-wait-pickup-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "window",
+            "departureplan": "ask",
+            "transfer": "taxi"
+          },
+          "prompt": "本次选择：靠窗座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-window-ask-taxi-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-window-ask-taxi-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "window",
+            "departureplan": "ask",
+            "transfer": "pickup"
+          },
+          "prompt": "本次选择：靠窗座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-window-ask-pickup-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-window-ask-pickup-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠窗座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "aisle",
+            "departureplan": "wait",
+            "transfer": "taxi"
+          },
+          "prompt": "本次选择：靠过道座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-aisle-wait-taxi-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-aisle-wait-taxi-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "aisle",
+            "departureplan": "wait",
+            "transfer": "pickup"
+          },
+          "prompt": "本次选择：靠过道座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-aisle-wait-pickup-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-aisle-wait-pickup-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，在二号登机口等候，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "aisle",
+            "departureplan": "ask",
+            "transfer": "taxi"
+          },
+          "prompt": "本次选择：靠过道座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-aisle-ask-taxi-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-aisle-ask-taxi-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择出租车去公园路十号的森林酒店。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "seat": "aisle",
+            "departureplan": "ask",
+            "transfer": "pickup"
+          },
+          "prompt": "本次选择：靠过道座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。词卡和参考都可以使用，选一种回顾方式。",
+          "options": [
+            {
+              "id": "airport-journey-review-aisle-ask-pickup-ready",
+              "english": "我已按本页词句完成这次流程，想再换一种选择练。",
+              "translation": "记录本次完成，再换情境使用。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。记录的是这次有支持的练习过程。"
+            },
+            {
+              "id": "airport-journey-review-aisle-ask-pickup-revisit",
+              "english": "我完成了这次流程，还想回看其中的词句。",
+              "translation": "完成事实保留，需要时可以再看词卡。",
+              "wordIds": ["word-seat", "word-gate", "word-hotel"],
+              "acceptable": true,
+              "feedback": "本次选择：靠过道座位，先询问新的出发时间，再按更新通知在二号登机口登机，最后选择预约司机在机场出口接人。回看词卡是正常练习方式，不影响这次完成。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "选座、核对最新登机口，再带着行李去酒店。",
+    "icon": "plane",
+    "minutes": 15,
+    "order": 15,
+    "theme": "travel"
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-journey-checkin",
+  "type": "application",
+  "title": "到酒店前后的小旅程",
+  "description": "咖啡缺货时改点，向酒店说明预订并选择早餐，再问清车站方向。最后把饮料请求用到酒店的新情境。",
+  "contextDefaults": {
+    "drink": null,
+    "breakfast": null,
+    "route": null
+  },
+  "words": [
+    {
+      "id": "word-coffee",
+      "english": "coffee",
+      "translation": "咖啡",
+      "example": "A coffee, please.",
+      "exampleTranslation": "请给我一杯咖啡。"
+    },
+    {
+      "id": "word-tea",
+      "english": "tea",
+      "translation": "茶",
+      "example": "I'd like tea, please.",
+      "exampleTranslation": "我想要茶，谢谢。"
+    },
+    {
+      "id": "word-water",
+      "english": "water",
+      "translation": "水",
+      "example": "Water, please.",
+      "exampleTranslation": "请给我水。"
+    },
+    {
+      "id": "word-sandwich",
+      "english": "sandwich",
+      "translation": "三明治",
+      "example": "A sandwich, please.",
+      "exampleTranslation": "请给我一个三明治。"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Tea, please.",
+      "exampleTranslation": "请给我茶。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "Can I have tea, please?",
+      "exampleTranslation": "可以给我茶吗？"
+    },
+    {
+      "id": "word-yes",
+      "english": "yes",
+      "translation": "是；好的",
+      "example": "Yes, please.",
+      "exampleTranslation": "好的，谢谢。"
+    },
+    {
+      "id": "word-no",
+      "english": "no",
+      "translation": "不；不要",
+      "example": "No, thanks.",
+      "exampleTranslation": "不用了，谢谢。"
+    },
+    {
+      "id": "word-thanks",
+      "english": "thanks",
+      "translation": "谢谢",
+      "example": "Thanks!",
+      "exampleTranslation": "谢谢！"
+    },
+    {
+      "id": "word-hotel",
+      "english": "hotel",
+      "translation": "酒店",
+      "example": "The hotel is here.",
+      "exampleTranslation": "酒店在这里。"
+    },
+    {
+      "id": "word-room",
+      "english": "room",
+      "translation": "房间",
+      "example": "Your room is ready.",
+      "exampleTranslation": "你的房间准备好了。"
+    },
+    {
+      "id": "word-reservation",
+      "english": "reservation",
+      "translation": "预订",
+      "example": "I have a reservation.",
+      "exampleTranslation": "我有预订。"
+    },
+    {
+      "id": "word-breakfast",
+      "english": "breakfast",
+      "translation": "早餐",
+      "example": "Breakfast is at seven.",
+      "exampleTranslation": "早餐在七点。"
+    },
+    {
+      "id": "word-station",
+      "english": "station",
+      "translation": "车站",
+      "example": "Where is the station?",
+      "exampleTranslation": "车站在哪里？"
+    },
+    {
+      "id": "word-left",
+      "english": "left",
+      "translation": "左边；向左",
+      "example": "Turn left.",
+      "exampleTranslation": "向左转。"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-journey-drinks",
+      "title": "点单会用到的词",
+      "wordIds": ["word-coffee", "word-tea", "word-water", "word-sandwich"]
+    },
+    {
+      "id": "group-journey-polite",
+      "title": "请求、确认和感谢",
+      "wordIds": ["word-please", "word-have", "word-yes", "word-no", "word-thanks"]
+    },
+    {
+      "id": "group-journey-travel",
+      "title": "入住和出发会用到的词",
+      "wordIds": [
+        "word-hotel",
+        "word-room",
+        "word-reservation",
+        "word-breakfast",
+        "word-station",
+        "word-left"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "drink",
+      "title": "你改点的饮料",
+      "values": {
+        "tea": "茶",
+        "water": "水"
+      }
+    },
+    {
+      "key": "breakfast",
+      "title": "酒店早餐",
+      "values": {
+        "yes": "选择了早餐",
+        "no": "谢绝了早餐"
+      }
+    },
+    {
+      "key": "route",
+      "title": "下一站",
+      "values": {
+        "station": "向左去车站"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-journey-checkin-teach-drinks",
+      "kind": "teach",
+      "title": "先认点单词句",
+      "prompt": "先看中英文和例句，也可以点朗读。看过这一组后再进入练习。",
+      "groupId": "group-journey-drinks",
+      "requiresWordIds": []
+    },
+    {
+      "id": "unit-journey-checkin-teach-polite",
+      "kind": "teach",
+      "title": "带上礼貌表达",
+      "prompt": "先看中英文和例句，也可以点朗读。看过这一组后再进入练习。",
+      "groupId": "group-journey-polite",
+      "requiresWordIds": []
+    },
+    {
+      "id": "unit-journey-checkin-teach-travel",
+      "kind": "teach",
+      "title": "先认入住与出发词句",
+      "prompt": "先看中英文和例句，也可以点朗读。看过这一组后再进入练习。",
+      "groupId": "group-journey-travel",
+      "requiresWordIds": []
+    },
+    {
+      "id": "unit-journey-checkin-cafe",
+      "kind": "choice",
+      "title": "咖啡卖完了，改点一杯",
+      "prompt": "这家店咖啡已卖完。接住店员的话，选择一杯可以提供的饮料。",
+      "requiresWordIds": ["word-coffee", "word-tea", "word-water", "word-please"],
+      "line": "We're out of coffee. Would you like tea or water?",
+      "lineTranslation": "咖啡卖完了。你想要茶还是水？",
+      "speaker": "店员艾米",
+      "clarification": {
+        "english": "Could you say that again, please?",
+        "translation": "可以请你再说一遍吗？",
+        "reply": "Tea or water. Both are available.",
+        "replyTranslation": "茶或者水，两种都有。"
+      },
+      "options": [
+        {
+          "id": "cafe-tea",
+          "english": "Tea, please.",
+          "translation": "请给我茶。",
+          "wordIds": ["word-tea", "word-please"],
+          "acceptable": true,
+          "feedback": "这次订单改成了茶。",
+          "effects": {
+            "drink": "tea"
+          }
+        },
+        {
+          "id": "cafe-water",
+          "english": "Water, please.",
+          "translation": "请给我水。",
+          "wordIds": ["word-water", "word-please"],
+          "acceptable": true,
+          "feedback": "这次订单改成了水。",
+          "effects": {
+            "drink": "water"
+          }
+        },
+        {
+          "id": "cafe-coffee",
+          "english": "Coffee, please.",
+          "translation": "请给我咖啡。",
+          "wordIds": ["word-coffee", "word-please"],
+          "acceptable": false,
+          "feedback": "这家店的咖啡已卖完。可以改点茶或水，也可以用英语问清楚。"
+        }
+      ]
+    },
+    {
+      "id": "unit-journey-checkin-confirm",
+      "kind": "express",
+      "title": "核对你自己的订单",
+      "prompt": "店员重复订单，你来确认刚才选的饮料。",
+      "requiresWordIds": ["word-tea", "word-water", "word-yes", "word-please", "word-no", "word-thanks"],
+      "speaker": "店员艾米",
+      "cases": [
+        {
+          "when": {
+            "drink": "tea"
+          },
+          "line": "Tea. Is that right?",
+          "lineTranslation": "茶，对吗？",
+          "prompt": "你刚才选的是茶。确认订单是茶。",
+          "options": [
+            {
+              "id": "confirm-tea",
+              "english": "Yes, tea, please.",
+              "translation": "是的，茶，谢谢。",
+              "wordIds": ["word-yes", "word-tea", "word-please"],
+              "acceptable": true,
+              "feedback": "你核对过了这次的茶订单。",
+              "accepted": [
+                "Yes, tea, please.",
+                "Yes, tea.",
+                "Tea, please.",
+                "Yes, please.",
+                "That is right.",
+                "Yes, that is right."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "drink": "water"
+          },
+          "line": "Water. Is that right?",
+          "lineTranslation": "水，对吗？",
+          "prompt": "你刚才选的是水。确认订单是水。",
+          "options": [
+            {
+              "id": "confirm-water",
+              "english": "Yes, water, please.",
+              "translation": "是的，水，谢谢。",
+              "wordIds": ["word-yes", "word-water", "word-please"],
+              "acceptable": true,
+              "feedback": "你核对过了这次的水订单。",
+              "accepted": [
+                "Yes, water, please.",
+                "Yes, water.",
+                "Water, please.",
+                "Yes, please.",
+                "That is right.",
+                "Yes, that is right."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-journey-checkin-reservation",
+      "kind": "express",
+      "title": "在酒店说明预订",
+      "prompt": "你已经预订了房间。向接待员说明这件事。",
+      "requiresWordIds": ["word-have", "word-reservation", "word-room"],
+      "line": "Do you have a reservation?",
+      "lineTranslation": "你有预订吗？",
+      "speaker": "酒店接待员米卡",
+      "options": [
+        {
+          "id": "hotel-reservation",
+          "english": "I have a reservation.",
+          "translation": "我有预订。",
+          "wordIds": ["word-have", "word-reservation"],
+          "acceptable": true,
+          "feedback": "接待员听到了你的预订说明。",
+          "accepted": [
+            "I have a reservation.",
+            "Yes, I have a reservation.",
+            "I booked a room.",
+            "I've booked a room.",
+            "I have booked a room.",
+            "I have a booking."
+          ]
+        }
+      ],
+      "pitfall": "reservation 表示预订。I have a reservation 中要保留 a；I booked a room 也是自然说法。"
+    },
+    {
+      "id": "unit-journey-checkin-breakfast",
+      "kind": "choice",
+      "title": "要不要酒店早餐",
+      "prompt": "你的房间准备好了。是否加早餐由你选择，两种回应都合理。",
+      "requiresWordIds": ["word-breakfast", "word-room", "word-yes", "word-no", "word-please", "word-thanks"],
+      "line": "Your room is ready. Would you like breakfast?",
+      "lineTranslation": "你的房间准备好了。你想要早餐吗？",
+      "speaker": "酒店接待员米卡",
+      "clarification": {
+        "english": "What time is breakfast?",
+        "translation": "早餐是几点？",
+        "reply": "Breakfast starts at seven.",
+        "replyTranslation": "早餐七点开始。"
+      },
+      "options": [
+        {
+          "id": "breakfast-yes",
+          "english": "Yes, please.",
+          "translation": "好的，谢谢。",
+          "wordIds": ["word-yes", "word-please"],
+          "acceptable": true,
+          "feedback": "酒店这次为你安排了早餐。",
+          "effects": {
+            "breakfast": "yes"
+          }
+        },
+        {
+          "id": "breakfast-no",
+          "english": "No, thanks.",
+          "translation": "不用了，谢谢。",
+          "wordIds": ["word-no", "word-thanks"],
+          "acceptable": true,
+          "feedback": "你这次选择不加早餐，房间预订保持不变。",
+          "effects": {
+            "breakfast": "no"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-journey-checkin-station",
+      "kind": "choice",
+      "title": "问清楚，再去车站",
+      "prompt": "离开酒店去车站。可以先用英语问清方向，再选择下一步。",
+      "requiresWordIds": ["word-station", "word-hotel", "word-left"],
+      "line": "The station is near the hotel. Turn left.",
+      "lineTranslation": "车站就在酒店附近。向左转。",
+      "speaker": "酒店接待员米卡",
+      "clarification": {
+        "english": "Which way is the station?",
+        "translation": "去车站往哪个方向？",
+        "reply": "Turn left outside the hotel.",
+        "replyTranslation": "出了酒店向左转。"
+      },
+      "options": [
+        {
+          "id": "route-station",
+          "english": "Turn left and go to the station.",
+          "translation": "向左，去车站。",
+          "wordIds": ["word-left", "word-station"],
+          "acceptable": true,
+          "feedback": "你根据刚才的方向选择了向左去车站。",
+          "effects": {
+            "route": "station"
+          }
+        },
+        {
+          "id": "route-stay",
+          "english": "Stay at the hotel.",
+          "translation": "留在酒店。",
+          "wordIds": ["word-hotel"],
+          "acceptable": false,
+          "feedback": "这次准备去车站。可以先问清方向，再选择出发。"
+        }
+      ]
+    },
+    {
+      "id": "unit-journey-checkin-transfer",
+      "kind": "express",
+      "title": "换个地方，把请求再用一次",
+      "prompt": "出发前，你想在酒店再要一杯刚才选的饮料。换了角色和地方，试着自己表达。",
+      "requiresWordIds": ["word-have", "word-tea", "word-water", "word-please"],
+      "speaker": "酒店接待员米卡",
+      "line": "How can I help?",
+      "lineTranslation": "有什么我可以帮你的吗？",
+      "cases": [
+        {
+          "when": {
+            "drink": "tea"
+          },
+          "prompt": "在酒店礼貌地问：可以给我一杯茶吗？",
+          "options": [
+            {
+              "id": "transfer-tea",
+              "english": "Can I have tea, please?",
+              "translation": "可以给我茶吗？",
+              "wordIds": ["word-have", "word-tea", "word-please"],
+              "acceptable": true,
+              "feedback": "你把茶的请求用到了酒店情境。",
+              "accepted": [
+                "Can I have tea, please?",
+                "Could I have tea, please?",
+                "Tea, please.",
+                "May I have tea, please?",
+                "I'd like tea, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "drink": "water"
+          },
+          "prompt": "在酒店礼貌地问：可以给我一杯水吗？",
+          "options": [
+            {
+              "id": "transfer-water",
+              "english": "Can I have water, please?",
+              "translation": "可以给我水吗？",
+              "wordIds": ["word-have", "word-water", "word-please"],
+              "acceptable": true,
+              "feedback": "你把水的请求用到了酒店情境。",
+              "accepted": [
+                "Can I have water, please?",
+                "Could I have water, please?",
+                "Water, please.",
+                "May I have water, please?",
+                "I'd like water, please."
+              ]
+            }
+          ]
+        }
+      ],
+      "pitfall": "表达同一需求可以换说法。先自己试一句，再按需要查看示例。"
+    },
+    {
+      "id": "unit-journey-checkin-review",
+      "kind": "review",
+      "title": "回顾这次真正做的选择",
+      "prompt": "回顾你改点的饮料、早餐选择和车站方向。你的选择决定了这次情境结果；下面只是自己的下一步想法。",
+      "requiresWordIds": [],
+      "options": [
+        {
+          "id": "journey-ready",
+          "english": "愿意再换个情境试一次",
+          "translation": "下一步自我报告。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你愿意在新情境中再试一次。"
+        },
+        {
+          "id": "journey-revisit",
+          "english": "想先回看词句和示例",
+          "translation": "下一步自我报告。",
+          "wordIds": [],
+          "acceptable": true,
+          "feedback": "已记录你想回看；完成页可以重新打开这组。"
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "改点饮料、办理入住，再问清车站方向。",
+    "icon": "compass",
+    "minutes": 12,
+    "order": 3,
+    "theme": "travel"
+  }
+}

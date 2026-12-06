@@ -1,0 +1,1061 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-dining-choices-day",
+  "type": "application",
+  "title": "综合：读配料，再选点心、主菜和份量",
+  "description": "按给定模拟菜单读明确配料，选择蛋糕或麦片、肉或海鲜、小份或大份，再按三个选择点餐并读明确给餐回复。",
+  "contextDefaults": {
+    "snack": null,
+    "dish": null,
+    "portion": null
+  },
+  "words": [
+    {
+      "id": "word-nut",
+      "english": "nut",
+      "translation": "坚果",
+      "example": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal.",
+      "exampleTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。"
+    },
+    {
+      "id": "word-dairy",
+      "english": "dairy",
+      "translation": "乳制品",
+      "example": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal.",
+      "exampleTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。"
+    },
+    {
+      "id": "word-ingredient",
+      "english": "ingredient",
+      "translation": "配料；成分",
+      "example": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal.",
+      "exampleTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。"
+    },
+    {
+      "id": "word-cake",
+      "english": "cake",
+      "translation": "蛋糕",
+      "example": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal. A piece of cake, please. Can I have a small portion of meat and a piece of cake, please? Could I have a small portion of meat and a piece of cake, please? I'd like a small portion of meat and a piece of cake, please. May I have a small portion of meat and a piece of cake, please? Can I have a large portion of meat and a piece of cake, please? Could I have a large portion of meat and a piece of cake, please? I'd like a large portion of meat and a piece of cake, please. May I have a large portion of meat and a piece of cake, please? Can I have a small portion of seafood and a piece of cake, please? Could I have a small portion of seafood and a piece of cake, please? I'd like a small portion of seafood and a piece of cake, please. May I have a small portion of seafood and a piece of cake, please? Can I have a large portion of seafood and a piece of cake, please? Could I have a large portion of seafood and a piece of cake, please? I'd like a large portion of seafood and a piece of cake, please. May I have a large portion of seafood and a piece of cake, please?",
+      "exampleTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。 请给我一块蛋糕。 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？"
+    },
+    {
+      "id": "word-gluten",
+      "english": "gluten",
+      "translation": "麸质",
+      "example": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal.",
+      "exampleTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。"
+    },
+    {
+      "id": "word-honey",
+      "english": "honey",
+      "translation": "蜂蜜",
+      "example": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal.",
+      "exampleTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。"
+    },
+    {
+      "id": "word-cereal",
+      "english": "cereal",
+      "translation": "早餐麦片",
+      "example": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal. A bowl of cereal, please. Can I have a small portion of meat and a bowl of cereal, please? Could I have a small portion of meat and a bowl of cereal, please? I'd like a small portion of meat and a bowl of cereal, please. May I have a small portion of meat and a bowl of cereal, please? Can I have a large portion of meat and a bowl of cereal, please? Could I have a large portion of meat and a bowl of cereal, please? I'd like a large portion of meat and a bowl of cereal, please. May I have a large portion of meat and a bowl of cereal, please? Can I have a small portion of seafood and a bowl of cereal, please? Could I have a small portion of seafood and a bowl of cereal, please? I'd like a small portion of seafood and a bowl of cereal, please. May I have a small portion of seafood and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please? Could I have a large portion of seafood and a bowl of cereal, please? I'd like a large portion of seafood and a bowl of cereal, please. May I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。 请给我一碗早餐麦片。 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-seafood",
+      "english": "seafood",
+      "translation": "海鲜",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic. The seafood dish, please. Can I have a small portion of seafood and a piece of cake, please? Can I have a large portion of seafood and a piece of cake, please? Can I have a small portion of seafood and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。 请给我海鲜菜。 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-dish",
+      "english": "dish",
+      "translation": "菜肴（一道菜）",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic. The meat dish, please. The seafood dish, please.",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。 请给我肉菜。 请给我海鲜菜。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic. Can I have the menu, please? Can I have a small portion of meat and a piece of cake, please? Can I have a large portion of meat and a piece of cake, please? Can I have a small portion of seafood and a piece of cake, please? Can I have a large portion of seafood and a piece of cake, please? Can I have a small portion of meat and a bowl of cereal, please? Can I have a large portion of meat and a bowl of cereal, please? Can I have a small portion of seafood and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。 可以请你给我菜单吗？ 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-shrimp",
+      "english": "shrimp",
+      "translation": "虾",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic.",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。"
+    },
+    {
+      "id": "word-tuna",
+      "english": "tuna",
+      "translation": "金枪鱼",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic.",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。"
+    },
+    {
+      "id": "word-meat",
+      "english": "meat",
+      "translation": "肉",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic. The meat dish, please. Can I have a small portion of meat and a piece of cake, please? Can I have a large portion of meat and a piece of cake, please? Can I have a small portion of meat and a bowl of cereal, please? Can I have a large portion of meat and a bowl of cereal, please?",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。 请给我肉菜。 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-beef",
+      "english": "beef",
+      "translation": "牛肉",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic.",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。"
+    },
+    {
+      "id": "word-mushroom",
+      "english": "mushroom",
+      "translation": "蘑菇",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic.",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。"
+    },
+    {
+      "id": "word-garlic",
+      "english": "garlic",
+      "translation": "大蒜",
+      "example": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic.",
+      "exampleTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。"
+    },
+    {
+      "id": "word-waiter",
+      "english": "waiter",
+      "translation": "服务员",
+      "example": "The waiter can serve a small or large portion.",
+      "exampleTranslation": "服务员可以供应小份或大份。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "The waiter can serve a small or large portion. Can I have the menu, please? Can I have a small portion of meat and a piece of cake, please? Can I have a large portion of meat and a piece of cake, please? Can I have a small portion of seafood and a piece of cake, please? Can I have a large portion of seafood and a piece of cake, please? Can I have a small portion of meat and a bowl of cereal, please? Can I have a large portion of meat and a bowl of cereal, please? Can I have a small portion of seafood and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "服务员可以供应小份或大份。 可以请你给我菜单吗？ 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-serve",
+      "english": "serve",
+      "translation": "供应；端上食物",
+      "example": "The waiter can serve a small or large portion.",
+      "exampleTranslation": "服务员可以供应小份或大份。"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "The waiter can serve a small or large portion. A small portion, please. Can I have a small portion of meat and a piece of cake, please? Can I have a small portion of seafood and a piece of cake, please? Can I have a small portion of meat and a bowl of cereal, please? Can I have a small portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "服务员可以供应小份或大份。 请给我一小份主菜。 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-large",
+      "english": "large",
+      "translation": "大的；大码的",
+      "example": "The waiter can serve a small or large portion. A large portion, please. Can I have a large portion of meat and a piece of cake, please? Can I have a large portion of seafood and a piece of cake, please? Can I have a large portion of meat and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "服务员可以供应小份或大份。 请给我一大份主菜。 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-portion",
+      "english": "portion",
+      "translation": "一份；一份食物",
+      "example": "The waiter can serve a small or large portion. A small portion, please. A large portion, please. Can I have a small portion of meat and a piece of cake, please? Can I have a large portion of meat and a piece of cake, please? Can I have a small portion of seafood and a piece of cake, please? Can I have a large portion of seafood and a piece of cake, please? Can I have a small portion of meat and a bowl of cereal, please? Can I have a large portion of meat and a bowl of cereal, please? Can I have a small portion of seafood and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "服务员可以供应小份或大份。 请给我一小份主菜。 请给我一大份主菜。 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-menu",
+      "english": "menu",
+      "translation": "菜单",
+      "example": "Can I have the menu, please?",
+      "exampleTranslation": "可以请你给我菜单吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Can I have the menu, please? A piece of cake, please. A bowl of cereal, please. The meat dish, please. The seafood dish, please. A small portion, please. A large portion, please. Can I have a small portion of meat and a piece of cake, please? Can I have a large portion of meat and a piece of cake, please? Can I have a small portion of seafood and a piece of cake, please? Can I have a large portion of seafood and a piece of cake, please? Can I have a small portion of meat and a bowl of cereal, please? Can I have a large portion of meat and a bowl of cereal, please? Can I have a small portion of seafood and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "可以请你给我菜单吗？ 请给我一块蛋糕。 请给我一碗早餐麦片。 请给我肉菜。 请给我海鲜菜。 请给我一小份主菜。 请给我一大份主菜。 可以请你给我一小份肉和一块蛋糕吗？ 可以请你给我一大份肉和一块蛋糕吗？ 可以请你给我一小份海鲜和一块蛋糕吗？ 可以请你给我一大份海鲜和一块蛋糕吗？ 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    },
+    {
+      "id": "word-bowl",
+      "english": "bowl",
+      "translation": "碗",
+      "example": "A bowl of cereal, please. Can I have a small portion of meat and a bowl of cereal, please? Can I have a large portion of meat and a bowl of cereal, please? Can I have a small portion of seafood and a bowl of cereal, please? Can I have a large portion of seafood and a bowl of cereal, please?",
+      "exampleTranslation": "请给我一碗早餐麦片。 可以请你给我一小份肉和一碗早餐麦片吗？ 可以请你给我一大份肉和一碗早餐麦片吗？ 可以请你给我一小份海鲜和一碗早餐麦片吗？ 可以请你给我一大份海鲜和一碗早餐麦片吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-dining-choices-day-1",
+      "title": "点心的明确配料清单",
+      "wordIds": [
+        "word-nut",
+        "word-dairy",
+        "word-ingredient",
+        "word-cake",
+        "word-gluten",
+        "word-honey",
+        "word-cereal",
+        "word-seafood",
+        "word-dish"
+      ]
+    },
+    {
+      "id": "group-dining-choices-day-2",
+      "title": "主菜与固定和可选份量",
+      "wordIds": [
+        "word-have",
+        "word-shrimp",
+        "word-tuna",
+        "word-meat",
+        "word-beef",
+        "word-mushroom",
+        "word-garlic",
+        "word-waiter",
+        "word-can"
+      ]
+    },
+    {
+      "id": "group-dining-choices-day-3",
+      "title": "结合三项选择完整点餐",
+      "wordIds": [
+        "word-serve",
+        "word-small",
+        "word-large",
+        "word-portion",
+        "word-menu",
+        "word-please",
+        "word-bowl"
+      ]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "snack",
+      "title": "本次请求并收到的模拟点心",
+      "values": {
+        "cake": "一块蛋糕",
+        "cereal": "一碗早餐麦片"
+      }
+    },
+    {
+      "key": "dish",
+      "title": "本次请求并收到的模拟主菜",
+      "values": {
+        "meat": "肉菜",
+        "seafood": "海鲜菜"
+      }
+    },
+    {
+      "key": "portion",
+      "title": "本次主菜的实际所选份量",
+      "values": {
+        "small": "一小份",
+        "large": "一大份"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-dining-choices-day-teach-1",
+      "kind": "teach",
+      "title": "点心的明确配料清单",
+      "prompt": "先看模拟菜单配料与八种完整订单说法；nut/nuts 是基本词与复数的关系。",
+      "requiresWordIds": [],
+      "groupId": "group-dining-choices-day-1"
+    },
+    {
+      "id": "unit-dining-choices-day-teach-2",
+      "kind": "teach",
+      "title": "主菜与固定和可选份量",
+      "prompt": "主菜用 a small/large portion of meat/seafood；点心固定 a piece of cake / a bowl of cereal。",
+      "requiresWordIds": [],
+      "groupId": "group-dining-choices-day-2"
+    },
+    {
+      "id": "unit-dining-choices-day-teach-3",
+      "kind": "teach",
+      "title": "结合三项选择完整点餐",
+      "prompt": "菜单资料只说明列示配料；表达后明确给餐回复才确认收到所选食物。",
+      "requiresWordIds": [],
+      "groupId": "group-dining-choices-day-3"
+    },
+    {
+      "id": "unit-dining-choices-day-snack-ingredients",
+      "kind": "recognize",
+      "title": "读两个点心的明确配料",
+      "prompt": "本菜单明确给定：蛋糕列坚果和乳制品；麦片列麸质和蜂蜜。本题只读配料清单，没有扮演有过敏需求的顾客或作医学判断。",
+      "requiresWordIds": [
+        "word-nut",
+        "word-dairy",
+        "word-ingredient",
+        "word-cake",
+        "word-gluten",
+        "word-honey",
+        "word-cereal"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal.",
+      "lineTranslation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。",
+      "options": [
+        {
+          "id": "dining-choices-day-snack-ingredients-match",
+          "english": "Nuts and dairy are ingredients in this cake. Gluten and honey are ingredients in this cereal.",
+          "translation": "坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。",
+          "wordIds": [
+            "word-nut",
+            "word-dairy",
+            "word-ingredient",
+            "word-cake",
+            "word-gluten",
+            "word-honey",
+            "word-cereal"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。"
+        },
+        {
+          "id": "dining-choices-day-snack-ingredients-other",
+          "english": "Gluten and honey are ingredients in this cake. Nuts and dairy are ingredients in this cereal.",
+          "translation": "麸质和蜂蜜是这款蛋糕的配料；坚果和乳制品是这份麦片的配料。",
+          "wordIds": [
+            "word-gluten",
+            "word-honey",
+            "word-ingredient",
+            "word-cake",
+            "word-nut",
+            "word-dairy",
+            "word-cereal"
+          ],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“坚果和乳制品是这款蛋糕的配料；麸质和蜂蜜是这份麦片的配料。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-dish-ingredients",
+      "kind": "recognize",
+      "title": "读海鲜菜与肉菜的配料",
+      "prompt": "给定菜单的海鲜菜有虾与金枪鱼，肉菜有牛肉、蘑菇和大蒜；这里只按这两道样例菜读。",
+      "requiresWordIds": [
+        "word-seafood",
+        "word-dish",
+        "word-have",
+        "word-shrimp",
+        "word-tuna",
+        "word-meat",
+        "word-beef",
+        "word-mushroom",
+        "word-garlic"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic.",
+      "lineTranslation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。",
+      "options": [
+        {
+          "id": "dining-choices-day-dish-ingredients-match",
+          "english": "The seafood dish has shrimp and tuna. The meat dish has beef, mushrooms and garlic.",
+          "translation": "海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。",
+          "wordIds": [
+            "word-seafood",
+            "word-dish",
+            "word-have",
+            "word-shrimp",
+            "word-tuna",
+            "word-meat",
+            "word-beef",
+            "word-mushroom",
+            "word-garlic"
+          ],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。"
+        },
+        {
+          "id": "dining-choices-day-dish-ingredients-other",
+          "english": "The seafood dish has beef. The meat dish has tuna.",
+          "translation": "海鲜菜里有牛肉；肉菜里有金枪鱼。",
+          "wordIds": ["word-seafood", "word-dish", "word-have", "word-beef", "word-meat", "word-tuna"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“海鲜菜里有虾和金枪鱼；肉菜里有牛肉、蘑菇和大蒜。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-serve-portions",
+      "kind": "recognize",
+      "title": "读明确可供应的大小份",
+      "prompt": "模拟服务员明确可以供应主菜的小份或大份；点心固定为一块蛋糕或一碗麦片，不随主菜份量变化。",
+      "requiresWordIds": [
+        "word-waiter",
+        "word-can",
+        "word-serve",
+        "word-small",
+        "word-large",
+        "word-portion"
+      ],
+      "speaker": "模拟资料卡",
+      "line": "The waiter can serve a small or large portion.",
+      "lineTranslation": "服务员可以供应小份或大份。",
+      "options": [
+        {
+          "id": "dining-choices-day-serve-portions-match",
+          "english": "The waiter can serve a small or large portion.",
+          "translation": "服务员可以供应小份或大份。",
+          "wordIds": ["word-waiter", "word-can", "word-serve", "word-small", "word-large", "word-portion"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：服务员可以供应小份或大份。"
+        },
+        {
+          "id": "dining-choices-day-serve-portions-other",
+          "english": "The waiter can serve only a small portion.",
+          "translation": "服务员只能供应小份。",
+          "wordIds": ["word-waiter", "word-can", "word-serve", "word-small", "word-portion"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“服务员可以供应小份或大份。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-order-menu",
+      "kind": "order",
+      "title": "拼出请求菜单的整句",
+      "prompt": "练一次请求给定模拟菜单的句子，再按菜单选食物。",
+      "requiresWordIds": ["word-can", "word-have", "word-menu", "word-please"],
+      "tokens": ["Can I have", "the menu", "please"],
+      "options": [
+        {
+          "id": "dining-choices-day-order-menu-sentence",
+          "english": "Can I have the menu, please?",
+          "translation": "可以请你给我菜单吗？",
+          "wordIds": ["word-can", "word-have", "word-menu", "word-please"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：可以请你给我菜单吗？"
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-choose-snack",
+      "kind": "choice",
+      "title": "选择固定份量的点心",
+      "prompt": "点心两种：一块蛋糕，或一碗早餐麦片。配料沿用上面的明确清单。",
+      "requiresWordIds": ["word-cake", "word-please", "word-bowl", "word-cereal"],
+      "speaker": "模拟服务员",
+      "line": "Would you like a piece of cake or a bowl of cereal?",
+      "lineTranslation": "你想要一块蛋糕还是一碗早餐麦片？",
+      "options": [
+        {
+          "id": "dining-choices-day-choose-snack-cake",
+          "english": "A piece of cake, please.",
+          "translation": "请给我一块蛋糕。",
+          "wordIds": ["word-cake", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一块蛋糕”，后续按这个真实选择表达。",
+          "effects": {
+            "snack": "cake"
+          }
+        },
+        {
+          "id": "dining-choices-day-choose-snack-cereal",
+          "english": "A bowl of cereal, please.",
+          "translation": "请给我一碗早餐麦片。",
+          "wordIds": ["word-bowl", "word-cereal", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一碗麦片”，后续按这个真实选择表达。",
+          "effects": {
+            "snack": "cereal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-choose-dish",
+      "kind": "choice",
+      "title": "选择肉菜或海鲜菜",
+      "prompt": "菜单明确给定两道主菜的配料；选择本次主菜，下一步再选它的份量。",
+      "requiresWordIds": ["word-meat", "word-dish", "word-please", "word-seafood"],
+      "speaker": "模拟服务员",
+      "line": "Would you like the meat dish or the seafood dish?",
+      "lineTranslation": "你想要肉菜还是海鲜菜？",
+      "clarification": {
+        "english": "What is in the seafood dish?",
+        "translation": "海鲜菜里有什么？",
+        "reply": "The listed ingredients are shrimp and tuna.",
+        "replyTranslation": "列示配料是虾和金枪鱼。"
+      },
+      "options": [
+        {
+          "id": "dining-choices-day-choose-dish-meat",
+          "english": "The meat dish, please.",
+          "translation": "请给我肉菜。",
+          "wordIds": ["word-meat", "word-dish", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“肉菜”，后续按这个真实选择表达。",
+          "effects": {
+            "dish": "meat"
+          }
+        },
+        {
+          "id": "dining-choices-day-choose-dish-seafood",
+          "english": "The seafood dish, please.",
+          "translation": "请给我海鲜菜。",
+          "wordIds": ["word-seafood", "word-dish", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“海鲜菜”，后续按这个真实选择表达。",
+          "effects": {
+            "dish": "seafood"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-choose-portion",
+      "kind": "choice",
+      "title": "选择主菜的大小份",
+      "prompt": "大小份只改变刚才所选主菜的份量，点心仍是一块蛋糕或一碗麦片。",
+      "requiresWordIds": ["word-small", "word-portion", "word-please", "word-large"],
+      "speaker": "模拟服务员",
+      "line": "Would you like a small or large portion of your main dish?",
+      "lineTranslation": "你想要主菜的小份还是大份？",
+      "options": [
+        {
+          "id": "dining-choices-day-choose-portion-small",
+          "english": "A small portion, please.",
+          "translation": "请给我一小份主菜。",
+          "wordIds": ["word-small", "word-portion", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“小份主菜”，后续按这个真实选择表达。",
+          "effects": {
+            "portion": "small"
+          }
+        },
+        {
+          "id": "dining-choices-day-choose-portion-large",
+          "english": "A large portion, please.",
+          "translation": "请给我一大份主菜。",
+          "wordIds": ["word-large", "word-portion", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“大份主菜”，后续按这个真实选择表达。",
+          "effects": {
+            "portion": "large"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-express-final",
+      "kind": "express",
+      "title": "按三项真实选择完成模拟点餐",
+      "prompt": "点心、主菜和主菜份量都已选择。请把它们一起表达，再读明确给餐回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-have",
+        "word-small",
+        "word-portion",
+        "word-meat",
+        "word-cake",
+        "word-please",
+        "word-large",
+        "word-seafood",
+        "word-cereal",
+        "word-bowl"
+      ],
+      "speaker": "模拟服务员",
+      "cases": [
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "meat",
+            "portion": "small"
+          },
+          "prompt": "你实际选择一小份肉和一块蛋糕。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cake-meat-small",
+              "english": "Can I have a small portion of meat and a piece of cake, please?",
+              "translation": "可以请你给我一小份肉和一块蛋糕吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-small",
+                "word-portion",
+                "word-meat",
+                "word-cake",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your small portion of meat and your piece of cake.”——这是你的一小份肉和一块蛋糕。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a small portion of meat and a piece of cake, please?",
+                "I'd like a small portion of meat and a piece of cake, please.",
+                "May I have a small portion of meat and a piece of cake, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "meat",
+            "portion": "large"
+          },
+          "prompt": "你实际选择一大份肉和一块蛋糕。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cake-meat-large",
+              "english": "Can I have a large portion of meat and a piece of cake, please?",
+              "translation": "可以请你给我一大份肉和一块蛋糕吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-large",
+                "word-portion",
+                "word-meat",
+                "word-cake",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your large portion of meat and your piece of cake.”——这是你的一大份肉和一块蛋糕。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a large portion of meat and a piece of cake, please?",
+                "I'd like a large portion of meat and a piece of cake, please.",
+                "May I have a large portion of meat and a piece of cake, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "seafood",
+            "portion": "small"
+          },
+          "prompt": "你实际选择一小份海鲜和一块蛋糕。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cake-seafood-small",
+              "english": "Can I have a small portion of seafood and a piece of cake, please?",
+              "translation": "可以请你给我一小份海鲜和一块蛋糕吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-small",
+                "word-portion",
+                "word-seafood",
+                "word-cake",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your small portion of seafood and your piece of cake.”——这是你的一小份海鲜和一块蛋糕。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a small portion of seafood and a piece of cake, please?",
+                "I'd like a small portion of seafood and a piece of cake, please.",
+                "May I have a small portion of seafood and a piece of cake, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "seafood",
+            "portion": "large"
+          },
+          "prompt": "你实际选择一大份海鲜和一块蛋糕。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cake-seafood-large",
+              "english": "Can I have a large portion of seafood and a piece of cake, please?",
+              "translation": "可以请你给我一大份海鲜和一块蛋糕吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-large",
+                "word-portion",
+                "word-seafood",
+                "word-cake",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your large portion of seafood and your piece of cake.”——这是你的一大份海鲜和一块蛋糕。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a large portion of seafood and a piece of cake, please?",
+                "I'd like a large portion of seafood and a piece of cake, please.",
+                "May I have a large portion of seafood and a piece of cake, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "meat",
+            "portion": "small"
+          },
+          "prompt": "你实际选择一小份肉和一碗早餐麦片。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cereal-meat-small",
+              "english": "Can I have a small portion of meat and a bowl of cereal, please?",
+              "translation": "可以请你给我一小份肉和一碗早餐麦片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-small",
+                "word-portion",
+                "word-meat",
+                "word-cereal",
+                "word-bowl",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your small portion of meat and your bowl of cereal.”——这是你的一小份肉和一碗早餐麦片。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a small portion of meat and a bowl of cereal, please?",
+                "I'd like a small portion of meat and a bowl of cereal, please.",
+                "May I have a small portion of meat and a bowl of cereal, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "meat",
+            "portion": "large"
+          },
+          "prompt": "你实际选择一大份肉和一碗早餐麦片。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cereal-meat-large",
+              "english": "Can I have a large portion of meat and a bowl of cereal, please?",
+              "translation": "可以请你给我一大份肉和一碗早餐麦片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-large",
+                "word-portion",
+                "word-meat",
+                "word-cereal",
+                "word-bowl",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your large portion of meat and your bowl of cereal.”——这是你的一大份肉和一碗早餐麦片。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a large portion of meat and a bowl of cereal, please?",
+                "I'd like a large portion of meat and a bowl of cereal, please.",
+                "May I have a large portion of meat and a bowl of cereal, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "seafood",
+            "portion": "small"
+          },
+          "prompt": "你实际选择一小份海鲜和一碗早餐麦片。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cereal-seafood-small",
+              "english": "Can I have a small portion of seafood and a bowl of cereal, please?",
+              "translation": "可以请你给我一小份海鲜和一碗早餐麦片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-small",
+                "word-portion",
+                "word-seafood",
+                "word-cereal",
+                "word-bowl",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your small portion of seafood and your bowl of cereal.”——这是你的一小份海鲜和一碗早餐麦片。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a small portion of seafood and a bowl of cereal, please?",
+                "I'd like a small portion of seafood and a bowl of cereal, please.",
+                "May I have a small portion of seafood and a bowl of cereal, please?"
+              ]
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "seafood",
+            "portion": "large"
+          },
+          "prompt": "你实际选择一大份海鲜和一碗早餐麦片。点心份量固定，按这三个选择提出完整请求。",
+          "line": "Please tell me your main dish, its portion and your snack.",
+          "lineTranslation": "请告诉我你的主菜、主菜份量和点心。",
+          "options": [
+            {
+              "id": "dining-choices-day-express-final-cereal-seafood-large",
+              "english": "Can I have a large portion of seafood and a bowl of cereal, please?",
+              "translation": "可以请你给我一大份海鲜和一碗早餐麦片吗？",
+              "wordIds": [
+                "word-can",
+                "word-have",
+                "word-large",
+                "word-portion",
+                "word-seafood",
+                "word-cereal",
+                "word-bowl",
+                "word-please"
+              ],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your large portion of seafood and your bowl of cereal.”——这是你的一大份海鲜和一碗早餐麦片。本练习现在确认给出这份实际所选订单；成分信息只属于给定菜单。",
+              "accepted": [
+                "Could I have a large portion of seafood and a bowl of cereal, please?",
+                "I'd like a large portion of seafood and a bowl of cereal, please.",
+                "May I have a large portion of seafood and a bowl of cereal, please?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-dining-choices-day-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "meat",
+            "portion": "small"
+          },
+          "prompt": "你本次实际选择一小份肉，加一块蛋糕。完整请求后，服务员明确给出这些所选食物。你此前读到蛋糕清单列坚果和乳制品，肉菜清单列牛肉、蘑菇和大蒜；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "meat",
+            "portion": "large"
+          },
+          "prompt": "你本次实际选择一大份肉，加一块蛋糕。完整请求后，服务员明确给出这些所选食物。你此前读到蛋糕清单列坚果和乳制品，肉菜清单列牛肉、蘑菇和大蒜；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "seafood",
+            "portion": "small"
+          },
+          "prompt": "你本次实际选择一小份海鲜，加一块蛋糕。完整请求后，服务员明确给出这些所选食物。你此前读到蛋糕清单列坚果和乳制品，海鲜菜清单列虾和金枪鱼；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cake",
+            "dish": "seafood",
+            "portion": "large"
+          },
+          "prompt": "你本次实际选择一大份海鲜，加一块蛋糕。完整请求后，服务员明确给出这些所选食物。你此前读到蛋糕清单列坚果和乳制品，海鲜菜清单列虾和金枪鱼；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "meat",
+            "portion": "small"
+          },
+          "prompt": "你本次实际选择一小份肉，加一碗早餐麦片。完整请求后，服务员明确给出这些所选食物。你此前读到麦片清单列麸质和蜂蜜，肉菜清单列牛肉、蘑菇和大蒜；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "meat",
+            "portion": "large"
+          },
+          "prompt": "你本次实际选择一大份肉，加一碗早餐麦片。完整请求后，服务员明确给出这些所选食物。你此前读到麦片清单列麸质和蜂蜜，肉菜清单列牛肉、蘑菇和大蒜；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "seafood",
+            "portion": "small"
+          },
+          "prompt": "你本次实际选择一小份海鲜，加一碗早餐麦片。完整请求后，服务员明确给出这些所选食物。你此前读到麦片清单列麸质和蜂蜜，海鲜菜清单列虾和金枪鱼；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": {
+            "snack": "cereal",
+            "dish": "seafood",
+            "portion": "large"
+          },
+          "prompt": "你本次实际选择一大份海鲜，加一碗早餐麦片。完整请求后，服务员明确给出这些所选食物。你此前读到麦片清单列麸质和蜂蜜，海鲜菜清单列虾和金枪鱼；这些只描述模拟清单。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dining-choices-day-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dining-choices-day-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "按给定模拟菜单读明确配料，选择蛋糕或麦片、肉或海鲜、小份或大份，再按三个选择点餐并读明确给餐回复。",
+    "icon": "cup",
+    "minutes": 15,
+    "order": 75,
+    "theme": "food"
+  }
+}

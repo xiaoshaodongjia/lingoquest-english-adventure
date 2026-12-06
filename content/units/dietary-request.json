@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-dietary-request",
+  "type": "teaching",
+  "title": "读明确配料清单，再问成分和份量",
+  "description": "用虚构顾客和菜单卡分清过敏、坚果、乳制品、麸质、风味与吃饱，再问汤的列示成分并请求一小份或一大份。",
+  "contextDefaults": { "portion": null },
+  "words": [
+    {
+      "id": "word-allergy",
+      "english": "allergy",
+      "translation": "过敏",
+      "example": "I have a nut allergy. Nuts are an ingredient in this cake.",
+      "exampleTranslation": "我对坚果过敏。坚果是这款蛋糕的一种配料。"
+    },
+    {
+      "id": "word-ingredient",
+      "english": "ingredient",
+      "translation": "配料；成分",
+      "example": "I have a nut allergy. Nuts are an ingredient in this cake. Is gluten listed as an ingredient in this soup?",
+      "exampleTranslation": "我对坚果过敏。坚果是这款蛋糕的一种配料。 这道汤的配料清单列有麸质吗？"
+    },
+    {
+      "id": "word-nut",
+      "english": "nut",
+      "translation": "坚果",
+      "example": "I have a nut allergy. Nuts are an ingredient in this cake.",
+      "exampleTranslation": "我对坚果过敏。坚果是这款蛋糕的一种配料。"
+    },
+    {
+      "id": "word-dairy",
+      "english": "dairy",
+      "translation": "乳制品",
+      "example": "This list names dairy and gluten.",
+      "exampleTranslation": "这份清单列有乳制品和麸质。"
+    },
+    {
+      "id": "word-gluten",
+      "english": "gluten",
+      "translation": "麸质",
+      "example": "This list names dairy and gluten. Is gluten listed as an ingredient in this soup? Does the ingredient list for this soup include gluten? Can you tell me whether gluten is on this soup's ingredient list? Could you check whether gluten is listed as an ingredient in this soup?",
+      "exampleTranslation": "这份清单列有乳制品和麸质。 这道汤的配料清单列有麸质吗？ 这道汤的配料清单列有麸质吗？ 这道汤的配料清单列有麸质吗？ 这道汤的配料清单列有麸质吗？"
+    },
+    {
+      "id": "word-portion",
+      "english": "portion",
+      "translation": "一份；一份食物",
+      "example": "Please serve a small portion. A small portion, please. A large portion, please. Can you serve a small portion, please? Could you serve a small portion, please? I'd like you to serve a small portion, please. Can you serve a large portion, please? Could you serve a large portion, please? Please serve a large portion. I'd like you to serve a large portion, please.",
+      "exampleTranslation": "可以请你供应一小份吗？ 请给我一小份。 请给我一大份。 可以请你供应一小份吗？ 可以请你供应一小份吗？ 可以请你供应一小份吗？ 可以请你供应一大份吗？ 可以请你供应一大份吗？ 可以请你供应一大份吗？ 可以请你供应一大份吗？"
+    },
+    {
+      "id": "word-serve",
+      "english": "serve",
+      "translation": "供应；端上食物",
+      "example": "Please serve a small portion. Can you serve a small portion, please? Can you serve a large portion, please?",
+      "exampleTranslation": "请供应一小份。 可以请你供应一小份吗？ 可以请你供应一大份吗？"
+    },
+    {
+      "id": "word-taste",
+      "english": "taste",
+      "translation": "尝起来；品尝",
+      "example": "The soup tastes sweet, not salty. Its flavor is sweet.",
+      "exampleTranslation": "汤尝起来是甜的，不是咸的，它的味道是甜的。"
+    },
+    {
+      "id": "word-flavor",
+      "english": "flavor",
+      "translation": "风味；味道",
+      "example": "The soup tastes sweet, not salty. Its flavor is sweet.",
+      "exampleTranslation": "汤尝起来是甜的，不是咸的，它的味道是甜的。"
+    },
+    {
+      "id": "word-full",
+      "english": "full",
+      "translation": "吃饱的",
+      "example": "I am full. I do not need more food. I am full.",
+      "exampleTranslation": "我吃饱了，不需要更多食物。 我吃饱了。"
+    },
+    {
+      "id": "word-have",
+      "english": "have",
+      "translation": "有；Can I have 表示请求",
+      "example": "I have a nut allergy. Nuts are an ingredient in this cake.",
+      "exampleTranslation": "我对坚果过敏。坚果是这款蛋糕的一种配料。"
+    },
+    {
+      "id": "word-cake",
+      "english": "cake",
+      "translation": "蛋糕",
+      "example": "I have a nut allergy. Nuts are an ingredient in this cake.",
+      "exampleTranslation": "我对坚果过敏。坚果是这款蛋糕的一种配料。"
+    },
+    {
+      "id": "word-soup",
+      "english": "soup",
+      "translation": "汤",
+      "example": "The soup tastes sweet, not salty. Its flavor is sweet. Is gluten listed as an ingredient in this soup?",
+      "exampleTranslation": "汤尝起来是甜的，不是咸的，它的味道是甜的。 这道汤的配料清单列有麸质吗？"
+    },
+    {
+      "id": "word-please",
+      "english": "please",
+      "translation": "请；用于礼貌请求",
+      "example": "Please serve a small portion. A small portion, please. A large portion, please. Can you serve a small portion, please? Can you serve a large portion, please?",
+      "exampleTranslation": "请供应一小份。 请给我一小份。 请给我一大份。 可以请你供应一小份吗？ 可以请你供应一大份吗？"
+    },
+    {
+      "id": "word-small",
+      "english": "small",
+      "translation": "小的；小码的",
+      "example": "Please serve a small portion. A small portion, please. Can you serve a small portion, please?",
+      "exampleTranslation": "请供应一小份。 请给我一小份。 可以请你供应一小份吗？"
+    },
+    {
+      "id": "word-large",
+      "english": "large",
+      "translation": "大的；大码的",
+      "example": "A large portion, please. Can you serve a large portion, please?",
+      "exampleTranslation": "请给我一大份。 可以请你供应一大份吗？"
+    },
+    {
+      "id": "word-sweet",
+      "english": "sweet",
+      "translation": "甜的",
+      "example": "The soup tastes sweet, not salty. Its flavor is sweet.",
+      "exampleTranslation": "汤尝起来是甜的，不是咸的，它的味道是甜的。"
+    },
+    {
+      "id": "word-salty",
+      "english": "salty",
+      "translation": "咸的",
+      "example": "The soup tastes sweet, not salty. Its flavor is sweet.",
+      "exampleTranslation": "汤尝起来是甜的，不是咸的，它的味道是甜的。"
+    },
+    {
+      "id": "word-be",
+      "english": "be",
+      "translation": "是；处于（am/is/are 等词形）",
+      "example": "I am full. I do not need more food. I am full.",
+      "exampleTranslation": "我吃饱了，不需要更多食物。 我吃饱了。"
+    },
+    {
+      "id": "word-do",
+      "english": "do",
+      "translation": "做；用于疑问或否定的助动词",
+      "example": "I am full. I do not need more food.",
+      "exampleTranslation": "我吃饱了，不需要更多食物。"
+    },
+    {
+      "id": "word-need",
+      "english": "need",
+      "translation": "需要",
+      "example": "I am full. I do not need more food.",
+      "exampleTranslation": "我吃饱了，不需要更多食物。"
+    },
+    {
+      "id": "word-food",
+      "english": "food",
+      "translation": "食物",
+      "example": "I am full. I do not need more food.",
+      "exampleTranslation": "我吃饱了，不需要更多食物。"
+    },
+    {
+      "id": "word-can",
+      "english": "can",
+      "translation": "能；可以",
+      "example": "Can you serve a small portion, please? Can you serve a large portion, please?",
+      "exampleTranslation": "可以请你供应一小份吗？ 可以请你供应一大份吗？"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-dietary-request-1",
+      "title": "过敏、坚果与明确配料",
+      "wordIds": [
+        "word-allergy",
+        "word-ingredient",
+        "word-nut",
+        "word-dairy",
+        "word-gluten",
+        "word-portion",
+        "word-serve",
+        "word-taste"
+      ]
+    },
+    {
+      "id": "group-dietary-request-2",
+      "title": "乳制品、麸质、份量与风味",
+      "wordIds": [
+        "word-flavor",
+        "word-full",
+        "word-have",
+        "word-cake",
+        "word-soup",
+        "word-please",
+        "word-small",
+        "word-large"
+      ]
+    },
+    {
+      "id": "group-dietary-request-3",
+      "title": "吃饱、询问清单与供应请求",
+      "wordIds": ["word-sweet", "word-salty", "word-be", "word-do", "word-need", "word-food", "word-can"]
+    }
+  ],
+  "resultFields": [
+    {
+      "key": "portion",
+      "title": "本次请求并收到的模拟份量",
+      "values": { "small": "一小份", "large": "一大份" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unit-dietary-request-teach-1",
+      "kind": "teach",
+      "title": "过敏、坚果与明确配料",
+      "prompt": "全部需求都是虚构角色卡；allergy、nut、dairy、gluten 是不同词。free 的意思是免费的，它与配料清单是不同的信息。",
+      "requiresWordIds": [],
+      "groupId": "group-dietary-request-1"
+    },
+    {
+      "id": "unit-dietary-request-teach-2",
+      "kind": "teach",
+      "title": "乳制品、麸质、份量与风味",
+      "prompt": "每张样品卡的成分与口味独立给定；先看完整成分询问和份量请求。",
+      "requiresWordIds": [],
+      "groupId": "group-dietary-request-2"
+    },
+    {
+      "id": "unit-dietary-request-teach-3",
+      "kind": "teach",
+      "title": "吃饱、询问清单与供应请求",
+      "prompt": "“清单未列某配料”只描述清单。完整说法先提供，后面的回复也只按给定资料。",
+      "requiresWordIds": [],
+      "groupId": "group-dietary-request-3"
+    },
+    {
+      "id": "unit-dietary-request-allergy-nut",
+      "kind": "recognize",
+      "title": "读虚构顾客的坚果过敏卡",
+      "prompt": "这是虚构角色的需求：nut allergy。蛋糕清单明确有 nuts；这里只读需求和清单，不选择是否食用。nut 是基本单数，nuts 是复数。",
+      "requiresWordIds": [
+        "word-have",
+        "word-nut",
+        "word-allergy",
+        "word-ingredient",
+        "word-cake",
+        "word-dairy",
+        "word-soup"
+      ],
+      "speaker": "虚构顾客的需求卡",
+      "line": "I have a nut allergy. Nuts are an ingredient in this cake.",
+      "lineTranslation": "我对坚果过敏。坚果是这款蛋糕的一种配料。",
+      "options": [
+        {
+          "id": "dietary-request-allergy-nut-match",
+          "english": "I have a nut allergy. Nuts are an ingredient in this cake.",
+          "translation": "我对坚果过敏。坚果是这款蛋糕的一种配料。",
+          "wordIds": ["word-have", "word-nut", "word-allergy", "word-ingredient", "word-cake"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我对坚果过敏。坚果是这款蛋糕的一种配料。"
+        },
+        {
+          "id": "dietary-request-allergy-nut-other",
+          "english": "I have a dairy allergy. Dairy is an ingredient in this soup.",
+          "translation": "我对乳制品过敏。乳制品是这道汤的一种配料。",
+          "wordIds": ["word-have", "word-dairy", "word-allergy", "word-ingredient", "word-soup"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我对坚果过敏。坚果是这款蛋糕的一种配料。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-dairy-gluten",
+      "kind": "recognize",
+      "title": "读清单里的乳制品和麸质",
+      "prompt": "独立样品B的成分栏明确列 Dairy / Gluten。gluten 是麸质；dairy 是乳制品；两词不能混为一词。",
+      "requiresWordIds": ["word-dairy", "word-gluten", "word-nut"],
+      "speaker": "模拟资料卡",
+      "line": "This list names dairy and gluten.",
+      "lineTranslation": "这份清单列有乳制品和麸质。",
+      "options": [
+        {
+          "id": "dietary-request-dairy-gluten-match",
+          "english": "This list names dairy and gluten.",
+          "translation": "这份清单列有乳制品和麸质。",
+          "wordIds": ["word-dairy", "word-gluten"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：这份清单列有乳制品和麸质。"
+        },
+        {
+          "id": "dietary-request-dairy-gluten-other",
+          "english": "This list names nuts.",
+          "translation": "这份清单列有坚果。",
+          "wordIds": ["word-nut"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“这份清单列有乳制品和麸质。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-serve-portion",
+      "kind": "recognize",
+      "title": "读供应一小份的请求",
+      "prompt": "独立订单卡C给定 Small portion。选请求供应一小份的整句。",
+      "requiresWordIds": ["word-please", "word-serve", "word-small", "word-portion", "word-large"],
+      "speaker": "虚构点餐单",
+      "line": "Please serve a small portion.",
+      "lineTranslation": "请供应一小份。",
+      "options": [
+        {
+          "id": "dietary-request-serve-portion-match",
+          "english": "Please serve a small portion.",
+          "translation": "请供应一小份。",
+          "wordIds": ["word-please", "word-serve", "word-small", "word-portion"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：请供应一小份。"
+        },
+        {
+          "id": "dietary-request-serve-portion-other",
+          "english": "Please serve a large portion.",
+          "translation": "请供应一大份。",
+          "wordIds": ["word-please", "word-serve", "word-large", "word-portion"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“请供应一小份。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-taste-flavor",
+      "kind": "recognize",
+      "title": "读尝起来与风味",
+      "prompt": "样品D的给定说明是甜味。taste 在本句是“尝起来”，flavor 是名词“风味”。",
+      "requiresWordIds": ["word-soup", "word-taste", "word-sweet", "word-salty", "word-flavor"],
+      "speaker": "模拟资料卡",
+      "line": "The soup tastes sweet. Its flavor is sweet.",
+      "lineTranslation": "汤尝起来是甜的，它的味道是甜的。",
+      "options": [
+        {
+          "id": "dietary-request-taste-flavor-match",
+          "english": "The soup tastes sweet, not salty. Its flavor is sweet.",
+          "translation": "汤尝起来是甜的，不是咸的，它的味道是甜的。",
+          "wordIds": ["word-soup", "word-taste", "word-sweet", "word-salty", "word-flavor"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：汤尝起来是甜的，不是咸的，它的味道是甜的。"
+        },
+        {
+          "id": "dietary-request-taste-flavor-other",
+          "english": "The soup tastes salty. Its flavor is salty.",
+          "translation": "汤尝起来是咸的，它的味道是咸的。",
+          "wordIds": ["word-soup", "word-taste", "word-salty", "word-flavor"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“汤尝起来是甜的，不是咸的，它的味道是甜的。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-full",
+      "kind": "recognize",
+      "title": "表达虚构角色已经吃饱",
+      "prompt": "独立用餐角色卡E明确说已经吃饱，不是想再要食物。",
+      "requiresWordIds": ["word-be", "word-full", "word-do", "word-need", "word-food"],
+      "speaker": "虚构顾客",
+      "line": "I am full.",
+      "lineTranslation": "我吃饱了。",
+      "options": [
+        {
+          "id": "dietary-request-full-match",
+          "english": "I am full. I do not need more food.",
+          "translation": "我吃饱了，不需要更多食物。",
+          "wordIds": ["word-be", "word-full", "word-do", "word-need", "word-food"],
+          "acceptable": true,
+          "feedback": "与本页明确给定的资料一致：我吃饱了，不需要更多食物。"
+        },
+        {
+          "id": "dietary-request-full-other",
+          "english": "I need more food.",
+          "translation": "我需要更多食物。",
+          "wordIds": ["word-need", "word-food"],
+          "acceptable": false,
+          "feedback": "请回到本页给定资料；它说的是“我吃饱了，不需要更多食物。”。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-order-full",
+      "kind": "order",
+      "title": "拼出已经吃饱的整句",
+      "prompt": "按卡E的给定角色状态拼句。",
+      "requiresWordIds": ["word-be", "word-full"],
+      "tokens": ["I", "am", "full"],
+      "options": [
+        {
+          "id": "dietary-request-order-full-sentence",
+          "english": "I am full.",
+          "translation": "我吃饱了。",
+          "wordIds": ["word-be", "word-full"],
+          "acceptable": true,
+          "feedback": "你拼出了已教整句：我吃饱了。"
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-express-gluten",
+      "kind": "express",
+      "title": "问清这道汤的列示成分",
+      "prompt": "现在使用一张独立汤单：列示配料为蘑菇和大蒜。请问配料清单是否列有麸质，再读服务员对这份清单的明确回答；这不是对实际制作或共用设备的保证。",
+      "requiresWordIds": ["word-gluten", "word-ingredient", "word-soup"],
+      "speaker": "模拟服务员",
+      "line": "You may ask about the ingredient list for this soup.",
+      "lineTranslation": "你可以询问这道汤的配料清单。",
+      "clarification": {
+        "english": "Does the cake list name nuts?",
+        "translation": "蛋糕清单列有坚果吗？",
+        "reply": "Yes. The cake list names nuts. The soup list does not.",
+        "replyTranslation": "有，蛋糕清单列有坚果，汤的清单没有列坚果。"
+      },
+      "options": [
+        {
+          "id": "dietary-request-express-gluten-question",
+          "english": "Is gluten listed as an ingredient in this soup?",
+          "translation": "这道汤的配料清单列有麸质吗？",
+          "wordIds": ["word-gluten", "word-ingredient", "word-soup"],
+          "acceptable": true,
+          "feedback": "服务员明确模拟回复：“The listed ingredients for this soup are mushrooms and garlic. Gluten is not on this list.”——这道汤列示的配料是蘑菇和大蒜，清单上没有麸质。这个回复只说明给定清单，没有说明实际制作或共用设备。",
+          "accepted": [
+            "Does the ingredient list for this soup include gluten?",
+            "Can you tell me whether gluten is on this soup's ingredient list?",
+            "Could you check whether gluten is listed as an ingredient in this soup?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-choose-portion",
+      "kind": "choice",
+      "title": "选择本次模拟汤的份量",
+      "prompt": "这张独立汤单提供小份和大份。选择份量只表达需求，不把前面的配料询问当成医学判断。",
+      "requiresWordIds": ["word-small", "word-portion", "word-please", "word-large"],
+      "speaker": "模拟服务员",
+      "line": "Would you like a small portion or a large portion?",
+      "lineTranslation": "你想要一小份还是一大份？",
+      "options": [
+        {
+          "id": "dietary-request-choose-portion-small",
+          "english": "A small portion, please.",
+          "translation": "请给我一小份。",
+          "wordIds": ["word-small", "word-portion", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一小份”，后续按这个真实选择表达。",
+          "effects": { "portion": "small" }
+        },
+        {
+          "id": "dietary-request-choose-portion-large",
+          "english": "A large portion, please.",
+          "translation": "请给我一大份。",
+          "wordIds": ["word-large", "word-portion", "word-please"],
+          "acceptable": true,
+          "feedback": "你选择了“一大份”，后续按这个真实选择表达。",
+          "effects": { "portion": "large" }
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-express-portion",
+      "kind": "express",
+      "title": "请求实际选择的份量",
+      "prompt": "请服务员按刚才所选份量供应这道模拟汤，随后读明确给餐回复。",
+      "requiresWordIds": [
+        "word-can",
+        "word-serve",
+        "word-small",
+        "word-portion",
+        "word-please",
+        "word-large"
+      ],
+      "speaker": "模拟服务员",
+      "cases": [
+        {
+          "when": { "portion": "small" },
+          "prompt": "你实际选择一小份。请提出供应请求。",
+          "line": "How much would you like?",
+          "lineTranslation": "你想要多少？",
+          "options": [
+            {
+              "id": "dietary-request-express-portion-small",
+              "english": "Can you serve a small portion, please?",
+              "translation": "可以请你供应一小份吗？",
+              "wordIds": ["word-can", "word-serve", "word-small", "word-portion", "word-please"],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your small portion of soup.”——这是你的一小份汤。本模拟确认给出所选份量，配料回答仍只限于列示清单。",
+              "accepted": [
+                "Could you serve a small portion, please?",
+                "Please serve a small portion.",
+                "I'd like you to serve a small portion, please."
+              ]
+            }
+          ]
+        },
+        {
+          "when": { "portion": "large" },
+          "prompt": "你实际选择一大份。请提出供应请求。",
+          "line": "How much would you like?",
+          "lineTranslation": "你想要多少？",
+          "options": [
+            {
+              "id": "dietary-request-express-portion-large",
+              "english": "Can you serve a large portion, please?",
+              "translation": "可以请你供应一大份吗？",
+              "wordIds": ["word-can", "word-serve", "word-large", "word-portion", "word-please"],
+              "acceptable": true,
+              "feedback": "服务员明确模拟回复：“Here is your large portion of soup.”——这是你的一大份汤。本模拟确认给出所选份量，配料回答仍只限于列示清单。",
+              "accepted": [
+                "Could you serve a large portion, please?",
+                "Please serve a large portion.",
+                "I'd like you to serve a large portion, please."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-dietary-request-review",
+      "kind": "review",
+      "title": "回顾本次实际选择和明确回复",
+      "prompt": "按刚才实际选择回顾，然后选择你愿意怎样继续练习。",
+      "requiresWordIds": [],
+      "cases": [
+        {
+          "when": { "portion": "small" },
+          "prompt": "你读了虚构顾客的坚果过敏卡及独立样品清单，分清 dairy 与 gluten、portion/serve、taste/flavor 与 full。你询问汤的麸质，服务员只确认给定清单列蘑菇与大蒜、未列麸质；没有制作或共用设备保证。本次实际请求一小份汤，并收到明确给餐回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dietary-request-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dietary-request-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        },
+        {
+          "when": { "portion": "large" },
+          "prompt": "你读了虚构顾客的坚果过敏卡及独立样品清单，分清 dairy 与 gluten、portion/serve、taste/flavor 与 full。你询问汤的麸质，服务员只确认给定清单列蘑菇与大蒜、未列麸质；没有制作或共用设备保证。本次实际请求一大份汤，并收到明确给餐回复。选择下一步练习意愿。",
+          "options": [
+            {
+              "id": "dietary-request-review-cards",
+              "english": "想回看词卡和整句，再表达一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意先回看本课词卡与整句。"
+            },
+            {
+              "id": "dietary-request-review-change",
+              "english": "想换一种选择再练一次",
+              "translation": "选择你愿意怎样继续练习。",
+              "wordIds": [],
+              "acceptable": true,
+              "feedback": "你愿意换一种本课情境再练习。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "summary": "用虚构顾客和菜单卡分清过敏、坚果、乳制品、麸质、风味与吃饱，再问汤的列示成分并请求一小份或一大份。",
+    "icon": "cup",
+    "minutes": 12,
+    "order": 74,
+    "theme": "food"
+  }
+}
